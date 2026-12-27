@@ -2,7 +2,7 @@
 
 > Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
 
-For one batch of [missing-icons.md](missing-icons.md), e.g. "do R01". The
+For one batch of [missing-icons.md](missing-icons.md), e.g. "do D01". The
 rules are in [AGENTS.md](../AGENTS.md) and, through it, in the sister's
 rulebook; read both first. Do **one batch per session**.
 
@@ -11,39 +11,17 @@ option), and `<scratch>` a temporary directory outside the repository.
 
 | Batch | What | Steps |
 |---|---|---|
-| **R** | the theme had this icon, the sister has the picture | "Old icons" |
-| **N** | the theme had this icon, the sister doesn't have it yet | "Old icons", with step 4 of "Drawing batches" |
 | **D** | new picture for missing IDE icons | "Drawing batches" |
 | **A** | only mappings | "Mapping batches" |
-
-## Old icons (R and N)
-
-1. **Look.** `B show R01`, then `B refs R01 -o <scratch>/refs.png` and view it. It
-   shows the IDE's icon, the theme's old image (from git) and the sister's version of each line. If the
-   sister's picture means something else, treat the line as **N**. If an IDE path
-   doesn't suit the picture at all, note it for the report.
-2. **N only: design in the sister first**, steps 3 and 4 of "Drawing batches". The
-   old image shows the idea; don't copy its artwork.
-3. **Bring it here**, step 5 of "Drawing batches", under the
-   name in the list. Add the `Source: KDE-plasma-luna` line and the AI
-   marker as AGENTS.md says under "Clean slate". Tags:
-   - **[corner]**: place the sister's picture in the corner and size of the old mark.
-   - **[no 16]**: draw the 16 px version here from the sister's master.
-   - **[merge]**: make only the image it names and map this line to it with
-     `--to <path>=<image>` in step 4. If one picture doesn't suit both, treat the
-     line as **N**.
-   - **[other IDE]**: only for IDEs that aren't installed here, such as Android Studio.
-4. **Map.** `B map R01 -n`, read it, then `B map R01`. It adds all paths of the lines.
-5. **Verify, record and report**, steps 7 to 9 of "Drawing batches", with `B done R01`.
-   It ticks a line only if all its paths are mapped to images with a `Source` line.
 
 ## Drawing batches (D)
 
 1. **Look.** `B show D03`, then `B refs D03 -o <scratch>/refs.png` and view it.
-   The IDE's icons show the **meaning** only: never copy their shapes, and
+   The IDE's icon and its name decide the **meaning**, nothing else does, least of all
+   the icons this theme had before. Never copy the IDE's shapes, and
    never put their files in the repository.
 2. **Reuse.** For each line, first look for a picture that already fits:
-   `B parts folder clock -o <scratch>/parts.png` here, then the sister's
+   the spare images in the list, `B parts folder clock -o <scratch>/parts.png` here, then the sister's
    `icons-svg/`. Lines with the same meaning share one picture. If one here
    fits, go straight to step 6; if one in the sister fits, to step 5.
 3. **Concept.** At most 3 objects per icon, from existing Luna artwork where

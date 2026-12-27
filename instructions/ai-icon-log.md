@@ -31,6 +31,184 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — mappings of R01 to R08 checked against the IDE's own icons — mapping, new-mark changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "We should not use my prior created icons as base for this clean slate approach", "This only applies to icons created in this repo". The maintainer chose to redo all of it from the IDE's meaning.
+- **Why:** no artwork of the old icons was reused, but their mappings had decided which picture an IDE icon gets, and the R and N batches were a list of them.
+- **Check:** all 1,562 mappings, in 753 groups of twins. For 577 groups the IDE's own icon was looked at next to ours. The other 176 belong to IDEs that aren't installed and were judged by their names only.
+- **Result:** 1,333 mappings: 1,260 unchanged, 73 moved to a picture that fits better, 229 removed because no picture here fits. The removed ones show the IDE's icon until a D batch makes them; 56 of them are in no installed IDE and therefore not in the work list.
+- **new-mark:** moved from the top right, its place in the old theme, to the bottom right, where the IDE has it. The other eight corner marks are in the IDE's corner.
+- **Spare images:** 16 are used by no IDE path now. They are kept for the D batches and listed in missing-icons.md.
+- **Work list and tool:** the R and N batches are gone, `icon-batches.py` no longer reads the old theme from git, `sister-matches.json` is deleted, and the D and A batches are numbered anew.
+- **Verification:** every target exists; `check-icon.py --ai` for new-mark before the outer shadow: 0 errors. Not tried in a running IDE.
+- **Moved:**
+  - `actions/clock/history` → `actions/edit/search`: `/actions/searchWithHistory.svg`, `/expui/inline/searchHistory.svg`, `/inline/searchHistory.svg`
+  - `actions/code/class` → `actions/code/abstract-class`: `/org/jetbrains/kotlin/idea/icons/abstractClassKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/expui/abstractClassKotlin.svg`
+  - `actions/code/class` → `actions/window/view-list-tree`: `/studio/icons/shell/tool-windows/component-tree.svg`
+  - `actions/code/class` → `mime/schema`: `/icons/schema.svg`, `/icons/expui/schema.svg`, `/icons/newui/schema.svg`
+  - `actions/code/watch` → `actions/symbols/eye`: `/icons/tools/read.svg`
+  - `actions/draw/color-picker` → `objects/stopwatch`: `/resharper/DotTraceCore/UtrProfile.svg`, `/resharper/expui/DotTraceCore/UtrProfile.svg`
+  - `actions/edit/redo` → `actions/navigation/move-forward`: `/diff/arrowRight.svg`
+  - `actions/favourites/favourites` → `actions/tag/tag`: `/icons/new/currentBranchFavoriteLabel.svg`, `/icons/review/branchCurrent.svg`, `/icons/currentBranchFavoriteLabel.svg`
+  - `actions/file/document-preview` → `actions/window/view-right`: `/actions/previewDetails.svg`, `/expui/general/previewVertically.svg`
+  - `actions/localization/character-set` → `actions/text/grammar-inspection`: `/general/inspectionsTypos.svg`, `/expui/general/inspections/inspectionsTypos.svg`
+  - `actions/refresh/refresh-arrows` → `objects/update`: `/plugins/updated.svg`
+  - `actions/symbols/cancel` → `actions/edit/undo`: `/actions/inlineDropFrame.svg`
+  - `actions/symbols/error` → `actions/symbols/warning`: `/toolwindows/toolWindowProblems.svg`, `/toolwindows/toolWindowProblemsEmpty.svg`, `/toolwindows/problems.svg`, `/expui/toolwindows/problems.svg`, `/expui/toolwindows/problems@20x20.svg`
+  - `actions/symbols/help` → `actions/symbols/question`: `/general/questionDialog.svg`, `/expui/general/questionDialog.svg`
+  - `actions/test/coverage` → `mime/document`: `/toolwindows/documentation.svg`
+  - `actions/text/add-to-dictionary` → `actions/text/grammar-inspection`: `/icons/newui/addToDictionary.svg`, `/icons/spellcheck.svg`
+  - `actions/text/data-comment` → `mime/xml`: `/resharper/PsiXml/XmlNode.svg`, `/resharper/PsiXaml/XamlPredefinedObjectElement.svg`, `/resharper/expui/PsiXml/XmlNode.svg`, `/resharper/expui/PsiXaml/XamlPredefinedObjectElement.svg`
+  - `actions/window/split-vertically` → `actions/window/view-right-new`: `/actions/splitVertically.svg`, `/expui/diff/sideBySide.svg`, `/expui/general/splitVertically.svg`
+  - `actions/window/view-right-new` → `actions/window/split-vertically`: `/actions/splitHorizontally.svg`, `/expui/general/splitHorizontally.svg`
+  - `actions/window/window` → `actions/window/window-maximize`: `/actions/moveToWindow.svg`
+  - `actions/window/window-maximize` → `actions/window/window-minimize`: `/general/openInToolWindow.svg`, `/expui/general/openInToolWindow.svg`
+  - `devices/cellphone` → `devices/virtual-cellphone`: `/studio/icons/layout-editor/toolbar/virtual-devices.svg`
+  - `devices/keyboard` → `actions/edit/edit`: `/icons/chat/editMode.svg`, `/icons/expui/chat/editMode.svg`
+  - `mime/archive` → `actions/file/store-document`: `/expui/vcs/shelve.svg`, `/vcs/Shelve.svg`
+  - `mime/core-dump` → `actions/video/camera`: `/actions/dump.svg`, `/expui/run/dumpThreads.svg`
+  - `mime/file` → `mime/unknown-file`: `/fileTypes/unknown.svg`, `/expui/fileTypes/unknown.svg`
+  - `mime/image-file` → `mime/resource-file`: `/resharper/LiveTemplatesResx/Resx.svg`, `/resharper/expui/LiveTemplatesResx/Resx.svg`
+  - `mime/library` → `mime/archive`: `/nodes/ppJar.svg`
+  - `mime/unknown-file` → `actions/symbols/question`: `/resharper/ProjectModel/Unknown.svg`, `/resharper/UnitTesting/StatusUnknown.svg`, `/nodes/unknown.svg`, `/expui/nodes/unknown.svg`, `/resharper/expui/ProjectModel/Unknown.svg`, `/resharper/expui/UnitTesting/StatusUnknown.svg`
+  - `network/globe` → `actions/localization/character-set`: `/studio/icons/layout-editor/toolbar/language.svg`
+  - `objects/book` → `mime/library`: `/nodes/ppLib.svg`
+  - `places/folder` → `places/document-folder`: `/expui/nodes/sourceRoot.svg`, `/nodes/sourceRoot.svg`
+  - `places/folder` → `places/folder-opened`: `/expui/inline/browse.svg`, `/resharper/Ide/FolderOpened.svg`, `/inline/browse.svg`, `/general/openDisk.svg`, `/general/openDiskHover.svg`, `/resharper/expui/Ide/FolderOpened.svg`
+  - `places/folder` → `places/resources-folder`: `/rider/nodes/folderResources.svg`
+- **Removed, by the picture they had:**
+  - `actions/alignment/align-horizontal-baseline`: `/studio/icons/layout-editor/toolbar/barrier-horizontal.svg`
+  - `actions/alignment/align-vertical-baseline`: `/studio/icons/layout-editor/toolbar/barrier-vertical.svg`
+  - `actions/build/build`: `/icons/gradle.svg`, `/icons/expui/gradle.svg`, `/icons/toolWindowGradle.svg`, `/icons/expui/gradle@20x20.svg`, `/rider/roslyn/RoslynStatus.svg`
+  - `actions/clock/history`: `/studio/icons/emulator/toolbar/snapshots.svg`
+  - `actions/clock/recent`: `/resharper/DotProfiler/TempStorage.svg`, `/resharper/expui/DotProfiler/TempStorage.svg`
+  - `actions/code/brackets`: `/ide/localScope.svg`, `/expui/ide/localScope.svg`, `/ide/localScopeAction.svg`
+  - `actions/code/event`: `/icons/chat/mode/codeGeneration.svg`, `/studio/icons/layout-editor/palette/request-focus.svg`
+  - `actions/code/git`: `/org/jetbrains/plugins/gitlab/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow@20x20.svg`
+  - `actions/code/internal`: `/expui/toolwindows/messages.svg`, `/toolwindows/messages.svg`, `/toolwindows/toolWindowMessages.svg`, `/expui/toolwindows/messages@20x20.svg`
+  - `actions/code/module`: `/rider/templates/TemplateAspire.svg`, `/rider/expui/templates/TemplateAspire.svg`, `/icons/serviceAspire.svg`, `/icons/runConfigAspire.svg`, `/icons/expui/serviceAspire.svg`, `/icons/expui/runConfigAspire.svg`
+  - `actions/code/package`: `/expui/actions/deploy.svg`, `/actions/deploy.svg`, `/nodes/deploy.svg`
+  - `actions/code/struct`: `/studio/icons/layout-editor/palette/flow.svg`
+  - `actions/code/text-box`: `/studio/icons/layout-editor/palette/image-button.svg`
+  - `actions/code/threads`: `/rider/debugger/tasks.svg`, `/rider/expui/debugger/tasks.svg`
+  - `actions/code/variable`: `/org/jetbrains/kotlin/idea/icons/objectKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg`
+  - `actions/edit/search`: `/actions/replace.svg`, `/expui/actions/replace.svg`
+  - `actions/favourites/favourites-add`: `/icons/Like.svg`, `/icons/expui/Like.svg`
+  - `actions/favourites/favourites-remove`: `/icons/Dislike.svg`, `/icons/expui/Dislike.svg`, `/icons/DislikeSelected.svg`, `/icons/expui/DislikeSelected.svg`
+  - `actions/file/add-file`: `/resharper/ServicesNavigation/UsageInstanceCreation.svg`, `/resharper/expui/ServicesNavigation/UsageInstanceCreation.svg`
+  - `actions/file/export`: `/resharper/ServicesNavigation/UsageRead.svg`, `/resharper/expui/ServicesNavigation/UsageRead.svg`
+  - `actions/folder/import`: `/resharper/ServicesNavigation/UsageWrite.svg`, `/resharper/expui/ServicesNavigation/UsageWrite.svg`, `/studio/icons/layout-editor/palette/include.svg`
+  - `actions/folder/new-folder`: `/actions/generatedFolder.svg`, `/expui/nodes/generatedSource.svg`, `/modules/generatedSourceRoot.svg`, `/nodes/generatedSource.svg`, `/expui/nodes/generated.svg`, `/expui/actions/generated.svg`, `/modules/generatedFolder.svg`
+  - `actions/layout/service-layout`: `/studio/icons/layout-editor/palette/nav-host-fragment.svg`, `/studio/icons/layout-editor/palette/coordinator-layout.svg`
+  - `actions/map/coordinate`: `/studio/icons/layout-editor/palette/constraint-set.svg`, `/studio/icons/layout-editor/toolbar/infer-constraints.svg`
+  - `actions/network/connected`: `/icons/toolWindowEndpoints.svg`, `/icons/endpointsAction.svg`, `/icons/expui/endpoints.svg`, `/icons/expui/endpoints@20x20.svg`
+  - `actions/refresh/refresh`: `/rider/debugger/hotReload.svg`, `/rider/expui/debugger/hotReload.svg`
+  - `actions/run/run`: `/actions/startDebugger.svg`, `/resharper/Common/Debug.svg`, `/toolwindows/toolWindowDebugger.svg`, `/icons/chat/send.svg`, `/general/startDebugger.svg`, `/icons/expui/chat/send.svg`, `/expui/run/debug.svg`, `/resharper/expui/Common/Debug.svg`, `/expui/toolwindows/debug.svg`, `/expui/toolwindows/debug@20x20.svg`
+  - `actions/selection/cursor`: `/general/locate.svg`, `/studio/icons/layout-editor/toolbar/pan-tool.svg`, `/expui/general/locate.svg`
+  - `actions/selection/select-all`: `/studio/icons/layout-editor/palette/constraint-layout.svg`
+  - `actions/shop/cart`: `/icons/chat/model/ruby.svg`, `/studio/icons/layout-editor/palette/ad-view.svg`
+  - `actions/step/step-over`: `/expui/inline/newLine.svg`, `/actions/searchNewLine.svg`, `/actions/searchNewLineHover.svg`, `/inline/newLine.svg`
+  - `actions/symbols/eye`: `/general/tbHidden.svg`, `/actions/toggleVisibility.svg`, `/actions/showCode.svg`, `/expui/actions/toggleVisibility.svg`
+  - `actions/symbols/help`: `/resharper/Bulb/GhostBulb.svg`, `/resharper/expui/Bulb/GhostBulb.svg`
+  - `actions/system/activities`: `/icons/task.svg`, `/studio/icons/shell/filetree/activity.svg`
+  - `actions/user/user`: `/icons/agent.svg`
+  - `actions/user/users`: `/codeWithMe/cwmLogoToolbar.svg`
+  - `actions/view/preview`: `/studio/icons/layout-editor/toolbar/theme-button.svg`
+  - `actions/window/view-right-new`: `/expui/general/previewHorizontally.svg`, `/general/previewHorizontally.svg`, `/actions/previewDetailsVertically.svg`
+  - `actions/window/window-disabled`: `/icons/chat/context/autoContextOff.svg`
+  - `actions/window/window-maximize`: `/studio/icons/layout-editor/palette/view-switcher.svg`
+  - `apps/learn`: `/icons/skills.svg`, `/icons/skills@32x32.svg`
+  - `apps/services`: `/expui/webReferences/openApi.svg`, `/webReferences/openApi.svg`, `/icons/oas/openapi.svg`, `/icons/expui/openApi.svg`, `/webreferences/openapi.svg`
+  - `apps/visual-studio`: `/toolbar/Xcode.svg`, `/icons/AzureDevOpsToolWindow.svg`, `/icons/main.svg`, `/icons/AzureDevOpsToolWindow@20x20.svg`
+  - `devices/cpu`: `/icons/chat/model/brain.svg`
+  - `devices/dram`: `/resharper/DpaCore/Loh.svg`, `/resharper/DpaCore/Soh.svg`, `/resharper/expui/DpaCore/Loh.svg`, `/resharper/expui/DpaCore/Soh.svg`
+  - `devices/server`: `/scope/production.svg`, `/expui/nodes/mcpServerWidget.svg`, `/nodes/mcpServerWidget.svg`
+  - `emblems/checkmark`: `/icons/markUnread.svg`, `/studio/icons/avd/status-decorator-online.svg`
+  - `mime/config-file`: `/fileTypes/css.svg`, `/fileTypes/yaml.svg`, `/icons/toml-file.svg`, `/icons/newui/toml.svg`, `/expui/fileTypes/css.svg`, `/expui/fileTypes/yaml.svg`, `/images/intellij/python/community/impl/conda/common/expui/yaml.svg`, `/expui/fileTypes/toml.svg`
+  - `mime/document`: `/nodes/template.svg`, `/icons/MarkdownPlugin.svg`, `/icons/dockerRegistry.svg`, `/expui/fileTypes/markdown.svg`, `/icons/expui/dockerRegistry.svg`, `/fileTypes/markdown.svg`, `/expui/nodes/template.svg`, `/icons/expui/markdown.svg`
+  - `mime/file`: `/fileTypes/custom.svg`, `/expui/fileTypes/groovy.svg`, `/fileTypes/groovy.svg`, `/icons/groovy/groovyFile.svg`, `/icons/groovy/groovy_16x16.svg`, `/icons/groovy/newui/groovy.svg`, `/icons/groovy/groovy_outsideSources.svg`
+  - `mime/html`: `/com/intellij/ws/rest/client/icons/expui/httpRequestsFiletype.svg`, `/icons/httpRequestsFiletype.svg`, `/icons/expui/httpRequestsFiletype.svg`, `/com/intellij/ws/rest/client/icons/httpRequestsFiletype.svg`, `/com/intellij/ws/rest/client/icons/http_requests_filetype.svg`
+  - `mime/iso-file`: `/icons/expui/imagesList.svg`, `/icons/imagesList.svg`, `/icons/workloads.svg`, `/icons/ImagesList_2.svg`, `/icons/newui/workloads.svg`
+  - `mime/json`: `/resharper/ServicesNavigation/UsageMethodParameterDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageMethodParameterDeclaration.svg`
+  - `mime/list-file`: `/actions/report.svg`, `/expui/actions/report.svg`, `/resharper/ServicesNavigation/UsagePropertyTypeDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsagePropertyTypeDeclaration.svg`
+  - `mime/makefile`: `/icons/gradleFile.svg`
+  - `mime/razor-file`: `/nodes/annotationtype.svg`, `/org/jetbrains/kotlin/idea/icons/annotationKotlin.svg`, `/expui/nodes/annotation.svg`, `/org/jetbrains/kotlin/idea/icons/expui/annotationKotlin.svg`
+  - `mime/schema`: `/resharper/ServicesNavigation/UsageExtendedType.svg`, `/resharper/expui/ServicesNavigation/UsageExtendedType.svg`
+  - `mime/script-file`: `/fileTypes/javaScript.svg`, `/icons/fileTypes/TypeScriptFile.svg`, `/icons/fileTypes/TypeScriptTest.svg`, `/icons/typescript/TypeScript_Compiler.svg`, `/icons/com/jetbrains/pythonCore/python/pythonConsoleToolWindow.svg`, `/fileTypes/TypeScriptFile.svg`, `/expui/fileTypes/javaScript.svg`, `/icons/JavaScript_debug_configuration.svg`, `/icons/expui/javaScriptDebugConfiguration.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/js.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/js.svg`, `/expui/fileTypes/typeScript.svg`, `/icons/expui/fileTypes/typeScript.svg`, `/icons/expui/fileTypes/tsTest.svg`, `/icons/expui/typescript/toolWindowTypeScript.svg`, `/icons/expui/typescript/toolWindowTypeScript@20x20.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow@20x20.svg`
+  - `mime/symbol-file`: `/resharper/ServicesNavigation/UsageFieldTypeDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageFieldTypeDeclaration.svg`
+  - `mime/xml`: `/resharper/ServicesNavigation/UsageTypeArgument.svg`, `/resharper/expui/ServicesNavigation/UsageTypeArgument.svg`
+  - `objects/compass`: `/studio/icons/shell/tool-windows/app-quality-insights.svg`
+  - `objects/plugin`: `/nodes/Module.svg`, `/expui/nodes/module.svg`, `/expui/nodes/module8x8.svg`, `/nodes/module.svg`, `/nodes/module8x8.svg`, `/studio/icons/shell/filetree/android-module.svg`, `/actions/moduleDirectory.svg`
+  - `objects/script`: `/fileTypes/manifest.svg`, `/studio/icons/shell/filetree/manifest-file.svg`, `/expui/fileTypes/manifest.svg`
+  - `objects/stopwatch`: `/resharper/DpaCore/ToolWindowIcon.svg`, `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/toolWindowDPA.svg`, `/studio/illustrations/common/disconnect-profiler.svg`
+  - `objects/tools`: `/nodes/toolbox.svg`, `/studio/icons/layout-editor/toolbar/android-api.svg`
+  - `objects/update`: `/rider/runConfigurations/IISApplication.svg`, `/rider/expui/runConfigurations/IISApplication.svg`
+  - `objects/wand`: `/icons/air.svg`, `/icons/junie.svg`, `/icons/air@20x20.svg`, `/icons/junieGray.svg`, `/icons/claudeGray.svg`, `/intui/icons/bot-toolwindow.svg`, `/icons/agentSetup/clients/air.svg`
+  - `places/folder`: `/rider/fileTypes/folderGit.svg`, `/rider/expui/fileTypes/folderGit.svg`, `/resharper/CodeCompletion/Abbreviation.svg`, `/resharper/ExternalSources/HeadersRoot.svg`, `/resharper/AssemblyExplorer/FolderReferencesOpened.svg`, `/unityIcons/Explorer/FolderGit.svg`, `/expui/unityIcons/Explorer/FolderGit.svg`, `/resharper/DotCover/CoverageTreeNodeSolutionFolder.svg`, `/resharper/AssemblyExplorer/FolderReferencesClosed.svg`
+
+### 2026-12-27 — internal shadows of external-link and seven page icons — changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "external-link.svg has 2 shadows, document-left.svg and right has non-soft light inner shadow for some reason"
+- **external-link:** the sister's 16 px drawing already has a pale blue shadow under the arrow; the agent had added a blurred one in R07. That one is removed.
+- **Page icons:** `actions/file/document-left`, `document-right`, `add-list`, `edit-scheme`, `actions/clock/recent` and `actions/refresh/refresh-scheduled` had the blurred black shadow, which the sister's rule 8 asks for in generated `actions/` icons. They now have the crisp one of the `mime/` icons, dropped to the left because the object sticks out on the right. `actions/file/document-edit` had none, although the sister's master has one; it has the same now.
+- **Rule:** in this repository the crisp shadow applies to every file page, see AGENTS.md. The sister's rule is unchanged.
+- **Tool:** `lift()` in `icon_port.py` has the option `page` for pages that aren't in the usual place.
+- **Verification:** all icons with an internal shadow, a page or the pale blue were compared with the sister's files. `check-icon.py --ai` before the outer shadow: 0 errors for all eight. Viewed in Inkscape and in jsvg, the SVG engine of the IDE. Not tried in a running IDE.
+
+### 2026-12-27 — R08: 36 device, window, alignment, layout, transform and audio icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R08"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/alignment/align-horizontal-baseline` <- `actions/alignment/align-horizontal-baseline`
+  - `actions/alignment/align-horizontal-center` <- `actions/alignment/align-horizontal-center`
+  - `actions/alignment/align-horizontal-left` <- `actions/alignment/align-horizontal-left`
+  - `actions/alignment/align-horizontal-node` <- `actions/alignment/align-horizontal-node`
+  - `actions/alignment/align-horizontal-right-out` <- `actions/alignment/align-horizontal-right-out`
+  - `actions/alignment/align-horizontal-right` <- `actions/alignment/align-horizontal-right`
+  - `actions/alignment/align-horizontal-top-out` <- `actions/alignment/align-vertical-top-out`
+  - `actions/alignment/align-vertical-baseline` <- `actions/alignment/align-vertical-baseline`
+  - `actions/alignment/align-vertical-bottom` <- `actions/alignment/align-vertical-bottom`
+  - `actions/alignment/align-vertical-center` <- `actions/alignment/align-vertical-center`
+  - `actions/alignment/align-vertical-node` <- `actions/alignment/align-vertical-node`
+  - `actions/alignment/align-vertical-top` <- `actions/alignment/align-vertical-top`
+  - `actions/draw/color-mode-invert-image` <- `actions/draw/color-mode-invert-image.16`
+  - `actions/draw/draw-path` <- `actions/draw/draw-path.16`
+  - `actions/favourites/favourites-add` <- `actions/favourites/favourites-add.16`
+  - `actions/favourites/favourites-remove` <- `actions/favourites/favourites-remove.16`
+  - `actions/folder/folder-share` <- `places/folder-publicshare.16`
+  - `actions/layout/checkbox` <- `actions/gnumeric/gnumeric-object-checkbox.16`
+  - `actions/layout/service-layout` <- `apps/process-system`
+  - `actions/map/coordinate` <- `actions/draw/coordinate-axes`
+  - `actions/menu/dropdown` <- `actions/menu/dropdown`
+  - `actions/shop/cart` <- `actions/shop/cart.16`
+  - `actions/system/shutdown` <- `actions/system/system-shutdown`
+  - `actions/tab/tab` <- `actions/tab/tab.16`
+  - `actions/transform/rotate-left` <- `actions/draw/object-rotate-left.16`
+  - `actions/transform/rotate-right` <- `actions/draw/object-rotate-right.16`
+  - `actions/video/camera` <- `devices/camera-photo`
+  - `actions/view/preview` <- `actions/view/preview.16`
+  - `actions/window/view-right-close` <- `actions/window/view-right-close.16`
+  - `actions/window/view-right` <- `actions/window/view-sidetree.16`
+  - `actions/window/window-disabled` <- `actions/window/window-blocked.16`
+  - `devices/peripherals` <- `actions/window/dialog-input-devices.16`
+  - `devices/virtual-cellphone` <- `devices/virtual-cellphone`
+  - `network/pair-wireless` <- `network/pair-wireless`
+  - `preferences/sound` <- `devices/sound-h.16`
+  - `status/audio/sound-medium` <- `devices/sound-m.16`
+  - The sister has no `.16.svg` of 19 of them. The 12 alignment icons among these are 16 px drawings already, but 11 to 14 px long.
+  - Redrawn on whole pixels at 15 px, same picture: the lines of the 12 alignment icons (letters and arrows are the sister's), the line and nodes of `draw-path` (pen and nodes are the sister's) and all of `coordinate`, whose letters x, y, z are larger than in the master, where they would be 2 px high.
+  - `color-mode-invert-image` and `preview` are enlarged from 14 to 15 px.
+- **Shadow:** one outer shadow per icon; none for the 12 alignment icons, `draw-path` and `coordinate` (sister's section 7.3; the sister's `draw-path` has none at 16 px either). Internal shadows, blurred, where the sister has them: `folder-share`, `view-right-close`, `service-layout`.
+- **Mappings:** 56, all paths of R08. They belong to IDEs that are not installed here, mostly Android Studio, so their own pictures could not be viewed; the choice of picture is that of the old theme.
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors for all 36. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** the white ring of `shutdown` is 1 px instead of 1.25 px, the limit at 16 px.
+- **Open issues:** `/icons/chat/model/ruby.svg` shows the shopping cart, as in the old theme; the name suggests something else.
+
 ### 2026-12-27 — class, abstract-class, build: no shadow on their lines — changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

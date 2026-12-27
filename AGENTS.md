@@ -50,12 +50,14 @@ The AI marker is `modified by` if the sister's file has no
 AI marker, because then the drawing is the maintainer's; otherwise copy the sister's
 markers and add your own line.
 
-- The old icons are in git, commit `51e9832`. Look at them to see what is meant, but
-  don't bring their artwork back.
-- Work in batches ("do R01"): follow
+- **The icons this repository had before are not a basis for anything**: not for artwork,
+  not for which picture an IDE icon gets, not for names or work lists. Don't look them
+  up in git. The picture follows from the **IDE's own icon and its name**. This is only about the
+  old icons of this repository: the drawings in KDE-plasma-luna, also the maintainer's, are the source.
+- Work in batches ("do D01"): follow
   [instructions/batch-icons.md](instructions/batch-icons.md), from the list in
   [instructions/missing-icons.md](instructions/missing-icons.md). One batch per
-  session, in the order R, N, D, A.
+  session.
 
 ### New designs: sister first, then here
 
@@ -83,8 +85,7 @@ when it combines existing parts.
   add the icon only here.
 - To change the design later, change it in the sister first.
 - Each repository gets its own commit, and only when asked.
-- An old icon of this theme whose picture the sister doesn't have is a new
-  design too (N batches). Only mappings and corrections stay in this repository alone.
+- Only mappings and corrections stay in this repository alone.
 
 ### Folders
 
@@ -144,11 +145,16 @@ How to draw it:
 - Only a Gaussian blur, no `feOffset` or `feDropShadow`.
 - The soft edge of the shadow may be cut off by the canvas; the artwork may not.
 
-**Internal shadow on a file page (`mime/`):** the sister uses black with
+**Internal shadow on a file page**, in every folder here, also in `actions/`, where
+the sister's generated icons have the blurred one: the sister's `mime/` icons use black with
 `mix-blend-mode:soft-light`. **The IDE can't draw that and shows solid black**, so
 never use it here. Soft light with black squares each colour channel of what lies below,
 so draw the same sharp silhouette, moved by (0.5, 0.5) and clipped to the page,
 with the page's gradient squared: `#5ca3ff` to `#ffffff`.
+
+**Never two internal shadows:** some of the sister's 16 px drawings contain their own,
+a pale blue (`#99ccff`) copy of the object behind it (`actions/network/link`). Keep
+that one and add none.
 
 ### Checking
 

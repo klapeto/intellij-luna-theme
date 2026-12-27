@@ -138,15 +138,18 @@ def grow(*objects, strokes=ip.STROKES_16):
     return out
 
 
-def lift(obj, style, left=False):
+def lift(obj, style, left=False, page=PAGE[0]):
     """Mark an object that lies on another one: it gets the sister's internal shadow.
 
-    style  'soft' on a file page (mime/), 'blur' on everything else; see rule 8 in section 5
-           of the sister's icon-generation.md. Only where the sister's icon has one too.
+    style  'soft' on a file page (in every folder, see AGENTS.md), 'blur' on everything else;
+           see rule 8 in section 5 of the sister's icon-generation.md. Only where the sister's
+           icon has one too, and not if the drawing already contains its own (a pale blue
+           #99ccff copy of the object behind it, as in actions/network/link).
     left   for an object that sticks out on the right of the one below
+    page   for 'soft': the left edge of the page, if it isn't at PAGE
     """
     assert style in ('soft', 'blur')
-    obj.set('data-inner', style + ('-left' if left else ''))
+    obj.set('data-inner', style + ('-left' if left else '') + f'@{page}')
     return obj
 
 
@@ -317,6 +320,7 @@ class Port:
 
     def _inner(self, id, style, shape, below):
         """Internal shadow: shape and below are (path data, transform); values from the sister."""
+        style, page = style.split('@')
         dx = -.5 if style.endswith('left') else .5
         tr = lambda p, x=0, y=0: f'{f"translate({x},{y})" if x or y else ""} {p[1] or ""}'.strip()
         at = lambda s: f' transform="{s}"' if s else ''
@@ -326,7 +330,8 @@ class Port:
             g = group(f'{id}-inner', '', f'<linearGradient id="{id}-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">'
                       '<stop offset="0" stop-color="#5ca3ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>'
                       f'<clipPath id="{id}-on"><path d="{shape[0]}"{at(tr(shape, dx, .5))}/></clipPath>')
-            g.append(ET.fromstring(f'<path xmlns="http://www.w3.org/2000/svg" d="{SHEET}" clip-path="url(#{id}-on)" fill="url(#{id}-soft)"/>'))
+            move = float(page) - PAGE[0]
+            g.append(ET.fromstring(f'<g xmlns="http://www.w3.org/2000/svg" clip-path="url(#{id}-on)"><path d="{SHEET}"{at(f"translate({move:g})" if move else "")} fill="url(#{id}-soft)"/></g>'))
             return g
         g = group(f'{id}-inner', f'<path d="{shape[0]}"{at(tr(shape, dx, .4))} style="opacity:0.5;filter:url(#{id}-lift)"/>',
                   f'<filter id="{id}-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>'
