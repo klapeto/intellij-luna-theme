@@ -31,6 +31,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D12, code symbols, folders and plugin states: 21 icons, 81 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D12"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/class-table`, `method-reference`, `variable-key`, `actions/table/table-search`, `mime/file-locked`, `objects/key-cap`, `plugin-download`, `plugin-off`, `plugin-restart`, `places/folder-blue-build`, `folder-extracted`, `folder-orange-build`.
+- **Pictures the sister already had, 5:** `actions/uml/exception`, `places/folder-important`, `folder-log`, `folder-tar`, `folder-text`, from their `.16.svg`. The four folders got their internal shadow in the sister first.
+- **Corner marks, 4:** `emblems/lock-mark` and `success-mark` (bottom right), `test-mark` (top right), `excluded-mark` (top left), where the IDE has them.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under the lines of `class-table` and under `excluded-mark`. Crisp blue internal shadow on `file-locked`; blurred on the others with an object in front, to the lower left on folders.
+- **Choices:** entry points `run`, lambda `anonymous-method`, JSF renderer `edit`, MCP server the plug as in D05, Javadoc folder `folder-text`, models `schema`, module group `group-by-module-group`, several type definitions `code-typedef`, a bookmark with a key `key-cap`. Paths that share one IDE picture but not its meaning are split: J2EE parameter `variable` and class initializer `constructor`; Java module `module` and running container `server` (the stopped one has `server-stopped`).
+- **Left out:** the folder with the GitHub logo and the empty placeholder dot, 2 paths.
+- **Mapped:**
+  - `actions/code/anonymous-method`: `/nodes/lambda.svg`, `/expui/nodes/lambda.svg`
+  - `actions/code/class-table`: `/nodes/modelClass.svg`, `/expui/nodes/modelClass.svg`
+  - `actions/code/code-typedef`: `/nodes/multipleTypeDefinitions.svg`, `/expui/nodes/multipleTypeDefinitions.svg`
+  - `actions/code/constructor`: `/nodes/classInitializer.svg`, `/expui/nodes/classInitializer.svg`
+  - `actions/code/group-by-module-group`: `/nodes/moduleGroup.svg`, `/expui/nodes/moduleGroup.svg`
+  - `actions/code/method-reference`: `/nodes/methodReference.svg`, `/expui/nodes/methodReference.svg`
+  - `actions/code/module`: `/nodes/ideaModule.svg`, `/expui/fileTypes/ideaModule.svg`, `/nodes/javaModule.svg`, `/expui/nodes/moduleJava.svg`
+  - `actions/code/variable`: `/nodes/gvariable.svg`, `/expui/nodes/gvariable.svg`, `/nodes/j2eeParameter.svg`
+  - `actions/code/variable-key`: `/nodes/fieldPK.svg`
+  - `actions/edit/edit`: `/nodes/jsf/renderer.svg`
+  - `actions/file/add-file`: `/nodes/include.svg`, `/expui/nodes/include.svg`
+  - `actions/network/connected`: `/expui/nodes/mcpServer.svg`, `/expui/nodes/mcpServerWidget.svg`
+  - `actions/run/run`: `/nodes/entryPoints.svg`, `/expui/nodes/entryPoints.svg`
+  - `actions/table/table-search`: `/nodes/dataSchema.svg`, `/expui/nodes/dataSchema.svg`, `/gutter/dataSchema.svg`, `/expui/gutter/dataSchema.svg`
+  - `actions/uml/exception`: `/nodes/exceptionClass.svg`, `/expui/nodes/exception.svg`
+  - `devices/server`: `/icons/SingleRunningContainer.svg`, `/icons/expui/singleRunningContainer.svg`, `/icons/newui/singleRunningContainer.svg`
+  - `emblems/error-mark-bottom`: `/nodes/errorMark.svg`
+  - `emblems/excluded-mark`: `/nodes/excludedFromCompile.svg`
+  - `emblems/important`: `/nodes/errorIntroduction.svg`, `/expui/nodes/errorIntroduction.svg`
+  - `emblems/lock-mark`: `/nodes/locked.svg`, `/modifiers/locked.svg`, `/expui/nodes/locked.svg`
+  - `emblems/success-mark`: `/nodes/doneMark.svg`
+  - `emblems/test-mark`: `/nodes/junitTestMark.svg`, `/expui/nodes/junitTestMark.svg`, `/runConfigurations/testMark.svg`, `/expui/runConfigurations/junitTestMark.svg`
+  - `mime/file-locked`: `/nodes/filePrivate.svg`
+  - `mime/schema`: `/nodes/models.svg`, `/expui/nodes/models.svg`
+  - `objects/key-cap`: `/nodes/mnemonic.svg`, `/expui/bookmarks/mnemonic.svg`, `/gutter/mnemonic.svg`, `/expui/gutter/mnemonic.svg`
+  - `objects/plugin`: `/nodes/pluginJB.svg`, `/expui/nodes/pluginJB.svg`
+  - `objects/plugin-download`: `/nodes/pluginnotinstalled.svg`
+  - `objects/plugin-off`: `/nodes/pluginobsolete.svg`
+  - `objects/plugin-restart`: `/nodes/pluginRestart.svg`
+  - `places/folder-blue-build`: `/expui/nodes/generatedSource.svg`, `/modules/generatedSourceRoot.svg`
+  - `places/folder-extracted`: `/nodes/extractedFolder.svg`, `/expui/nodes/extractedFolder.svg`
+  - `places/folder-important`: `/nodes/inspectionResults.svg`
+  - `places/folder-log`: `/nodes/logFolder.svg`, `/expui/nodes/logFolder.svg`
+  - `places/folder-module`: `/nodes/Module.svg`, `/expui/nodes/module.svg`, `/expui/nodes/module8x8.svg`
+  - `places/folder-orange-build`: `/expui/nodes/excludedGenerated.svg`, `/modules/excludedGeneratedRoot.svg`
+  - `places/folder-project`: `/nodes/ideaProject.svg`, `/expui/nodes/ideaProject.svg`, `/nodes/enterpriseProject.svg`
+  - `places/folder-tar`: `/nodes/jarDirectory.svg`, `/expui/nodes/jarDirectory.svg`
+  - `places/folder-text`: `/nodes/javaDocFolder.svg`, `/expui/nodes/javaDocFolder.svg`
+  - `places/library-folder`: `/nodes/nativeLibrariesFolder.svg`, `/expui/nodes/nativeLibrariesFolder.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the IDE may draw the letter of a bookmark on top of `key-cap`; check that it is readable.
+
 ### 2026-12-27 — D11, corner marks, folders and code symbols: 32 icons, 58 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

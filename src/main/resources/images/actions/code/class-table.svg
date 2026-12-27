@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/class-table.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="lines-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="tiles20-class37-linearGradient1217">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="tiles20-class37-stop1213" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="tiles20-class37-stop1215" />
+  </linearGradient>
+  <linearGradient id="tiles20-class37-linearGradient1211">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="tiles20-class37-stop1207" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="tiles20-class37-stop1209" />
+  </linearGradient>
+  <linearGradient id="tiles20-class37-linearGradient1172">
+   <stop id="tiles20-class37-stop1168" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="tiles20-class37-stop1170" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="tiles20-class37-linearGradient1166">
+   <stop id="tiles20-class37-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="tiles20-class37-stop1164" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="tiles20-class37-linearGradient1125">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="tiles20-class37-stop1121" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="tiles20-class37-stop1123" />
+  </linearGradient>
+  <linearGradient id="tiles20-class37-linearGradient1117">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="tiles20-class37-stop1113" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="tiles20-class37-stop1115" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="123.19199" x2="20.958782" y1="123.1142" x1="-19.166828" id="tiles20-class37-linearGradient1226-7-2" xlink:href="#tiles20-class37-linearGradient1211" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="133.46864" x2="24.762819" y1="131.37627" x1="-22.381079" id="tiles20-class37-linearGradient1218-3-8" xlink:href="#tiles20-class37-linearGradient1217" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient xlink:href="#tiles20-class37-linearGradient1125" id="tiles20-class37-linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#tiles20-class37-linearGradient1117" id="tiles20-class37-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#tiles20-class37-linearGradient1172" id="tiles20-class37-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#tiles20-class37-linearGradient1166" id="tiles20-class37-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 12.147 12.219 C 11.992 12.064 11.778 11.968 11.543 11.968 L 6.23 11.968 C 5.761 11.968 5.375 12.353 5.375 12.823 L 5.375 15.554 C 5.375 16.024 5.761 16.409 6.23 16.409 L 11.543 16.409 C 12.013 16.409 12.398 16.024 12.398 15.554 L 12.398 12.823 C 12.398 12.588 12.302 12.374 12.147 12.219 z M 15.988 18.918 C 15.85 18.78 15.662 18.693 15.454 18.693 L 10.999 18.693 C 10.584 18.693 10.242 19.035 10.242 19.45 L 10.242 21.739 C 10.242 22.154 10.582 22.497 10.998 22.497 L 15.452 22.497 C 15.868 22.497 16.211 22.154 16.211 21.739 L 16.211 19.45 C 16.211 19.242 16.125 19.055 15.988 18.918 z M 11.289 23.617 C 11.151 23.479 10.962 23.392 10.755 23.392 L 6.3 23.392 C 5.885 23.392 5.543 23.734 5.543 24.149 L 5.542 26.44 C 5.542 26.855 5.885 27.198 6.3 27.198 L 10.753 27.197 C 11.168 27.197 11.512 26.853 11.512 26.438 L 11.512 24.149 C 11.512 23.941 11.426 23.754 11.289 23.617 z " transform="translate(6.0000,6.2103) scale(0.83026,0.83026) translate(-7.2800,-7.5333) translate(-12.567709) rotate(-45)" />
+  </clipPath>
+  <linearGradient id="front21-table38-linearGradient34105">
+   <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="front21-table38-stop34101" />
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="1" id="front21-table38-stop34103" />
+  </linearGradient>
+  <linearGradient id="front21-table38-linearGradient20111">
+   <stop style="stop-color:#0083d7;stop-opacity:1" offset="0" id="front21-table38-stop20107" />
+   <stop style="stop-color:#003399;stop-opacity:1" offset="1" id="front21-table38-stop20109" />
+  </linearGradient>
+  <linearGradient id="front21-table38-linearGradient13415">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="front21-table38-stop13411" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" id="front21-table38-stop13413" />
+  </linearGradient>
+  <linearGradient id="front21-table38-linearGradient1388">
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="front21-table38-stop1384" />
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="1" id="front21-table38-stop1386" />
+  </linearGradient>
+  <linearGradient xlink:href="#front21-table38-linearGradient1388" id="front21-table38-linearGradient1390" x1="19.567709" y1="7" x2="32.443821" y2="6.9972224" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front21-table38-linearGradient13415" id="front21-table38-linearGradient13417" x1="20.567709" y1="6.5" x2="32.342709" y2="6.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front21-table38-linearGradient20111" id="front21-table38-linearGradient20113" x1="19.857172" y1="8.863759" x2="32.443821" y2="16.130278" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front21-table38-linearGradient34105" id="front21-table38-linearGradient34107" x1="21.174728" y1="8.4245739" x2="31.994652" y2="16.130278" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="lines-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#lines-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.0000,6.2103) scale(0.83026,0.83026) translate(-7.2800,-7.5333)">
+     <g transform="translate(-12.567709)">
+      <rect width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <rect width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.5000,11.1092) scale(0.60921,0.60921) translate(-7.4933,-7.5067)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="stroke-width:0.65877773;stroke-dasharray:none">
+       <rect width="12.297184" x="19.857172" y="7.1070185" height="8.7837029" style="fill:#000000;stroke:#000000;stroke-width:0.65877773;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+       <rect width="12.297184" height="2.6351111" x="19.857172" y="5.3502779" style="fill:#000000;stroke:#000000;stroke-width:0.65877773;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="lines">
+  <g id="lines19-class">
+   <g transform="translate(6.0000,6.2103) scale(0.83026,0.83026) translate(-7.2800,-7.5333)">
+    <g transform="translate(-12.567709)" id="lines19-class37-layer1">
+     <path class="no-shadow" style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="M 16.067709,3.7081613 V 12.5 h 6" id="lines19-class37-path1" />
+     <path class="no-shadow" style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="m 16.721192,5.75 h 4.846517" id="lines19-class37-path2" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="tiles">
+  <g id="tiles20-class">
+   <g transform="translate(6.0000,6.2103) scale(0.83026,0.83026) translate(-7.2800,-7.5333)">
+    <g transform="translate(-12.567709)" id="tiles20-class37-layer1">
+     <rect style="fill:url(#tiles20-class37-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#tiles20-class37-linearGradient1218-3-8);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="tiles20-class37-rect1134-6-2" width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" />
+     <rect style="fill:url(#tiles20-class37-linearGradient1);fill-opacity:1;fill-rule:evenodd;stroke:url(#tiles20-class37-linearGradient2);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="tiles20-class37-rect1134-3" width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+     <rect y="23.642557" x="5.7927289" height="3.3040991" width="5.4688535" id="tiles20-class37-rect1134-6-1" style="fill:url(#tiles20-class37-linearGradient3);fill-opacity:1;fill-rule:evenodd;stroke:url(#tiles20-class37-linearGradient4);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 19.529 5.023 L 19.529 8.315 L 19.529 16.219 L 32.485 16.219 L 32.485 6.777 L 32.485 5.023 L 19.529 5.023 z " transform="translate(0.5,0.4) translate(10.5000,11.1092) scale(0.60921,0.60921) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front21-table">
+   <g transform="translate(10.5000,11.1092) scale(0.60921,0.60921) translate(-7.4933,-7.5067)">
+    <g transform="translate(-12.567709)" id="front21-table38-layer1">
+     <g id="front21-table38-g34295" transform="matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="stroke-width:0.65877773;stroke-miterlimit:4;stroke-dasharray:none">
+      <rect style="fill:url(#front21-table38-linearGradient34107);fill-opacity:1;fill-rule:evenodd;stroke:url(#front21-table38-linearGradient20113);stroke-width:0.65877773;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="front21-table38-rect931" width="12.297184" x="19.857172" y="7.1070185" height="8.7837029" />
+      <rect style="fill:url(#front21-table38-linearGradient13417);fill-opacity:1;fill-rule:evenodd;stroke:url(#front21-table38-linearGradient1390);stroke-width:0.65877773;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="front21-table38-rect1302" width="12.297184" height="2.6351111" x="19.857172" y="5.3502779" />
+     </g>
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 16.067709,5 v 8" id="front21-table38-path34456-3" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 20.067709,5 v 8" id="front21-table38-path34456-3-6" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 24.067709,5 v 8" id="front21-table38-path34456-3-2" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,7.5 h 13" id="front21-table38-path34456-3-5" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,10.5 h 13" id="front21-table38-path34456-3-5-3" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

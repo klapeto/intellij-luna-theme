@@ -13,7 +13,7 @@ If something here is missing or wrong, that is a bug. Please open an issue.
 
 | Area | AI involvement |
 |---|---|
-| Icon images (`src/main/resources/images/`) | 544 icons brought from KDE-plasma-luna by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`), 156 of them designed there by AI for this theme and 187 laid out for 16 px by AI, mostly because the sister has no 16 px version. Each names its source and carries a marker. The old icons, some of them redrawn or corrected by AI, were removed on 2026-12-27 by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`) at the maintainer's request; the icon log has the details. |
+| Icon images (`src/main/resources/images/`) | 565 icons brought from KDE-plasma-luna by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`), 168 of them designed there by AI for this theme and 191 laid out for 16 px by AI, mostly because the sister has no 16 px version. Each names its source and carries a marker. The old icons, some of them redrawn or corrected by AI, were removed on 2026-12-27 by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`) at the maintainer's request; the icon log has the details. |
 | Icon mappings (`src/main/resources/theme/luna.theme.json`) | Written by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`), batch by batch; listed in the icon log. JSON has no comments, so the file itself carries no marker. |
 | Agent instructions, icon tooling and disclosure files | AI-written, directed by the maintainer (see below). |
 

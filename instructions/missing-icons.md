@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 533 icons for 2524 IDE paths. The number of D designs is an upper limit: many
+Already done: 554 icons for 2605 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Folder with the GitHub logo | 1 |
+| Empty placeholder, a 4 px dot | 1 |
 | Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring | 6 |
 | Logo of CVS | 2 |
 | Blank icons | 41 |
@@ -94,7 +96,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D09 (done) | Gutter, hierarchy and code symbols (1 of 5) | 41 | 88 |
 | D10 (done) | Gutter, hierarchy and code symbols (2 of 5) | 38 | 42 |
 | D11 (done) | Gutter, hierarchy and code symbols (3 of 5) | 39 | 58 |
-| D12 | Gutter, hierarchy and code symbols (4 of 5) | 42 | 83 |
+| D12 (done) | Gutter, hierarchy and code symbols (4 of 5) | 40 | 81 |
 | D13 | Gutter, hierarchy and code symbols (5 of 5) | 43 | 92 |
 | D14 | Run, debug, test and profile (1 of 3) | 37 | 68 |
 | D15 | Run, debug, test and profile (2 of 3) | 37 | 69 |
@@ -619,48 +621,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D12: Gutter, hierarchy and code symbols (4 of 5)
 
-- [ ] `/nodes/dataSchema.svg`; also: `/expui/nodes/dataSchema.svg`; same name: `/gutter/dataSchema.svg`, `/expui/gutter/dataSchema.svg`
-- [ ] `/nodes/doneMark.svg`
-- [ ] `/nodes/entryPoints.svg`; also: `/expui/nodes/entryPoints.svg`
-- [ ] `/nodes/errorIntroduction.svg`; also: `/expui/nodes/errorIntroduction.svg`
-- [ ] `/nodes/errorMark.svg` **[overlay]**
-- [ ] `/nodes/exceptionClass.svg`; also: `/expui/nodes/exception.svg`; sister: actions/uml/exception
-- [ ] `/nodes/excludedFromCompile.svg`
-- [ ] `/expui/nodes/excludedGenerated.svg`; also: `/modules/excludedGeneratedRoot.svg`
-- [ ] `/nodes/extractedFolder.svg`; also: `/expui/nodes/extractedFolder.svg`
-- [ ] `/nodes/fieldPK.svg`
-- [ ] `/nodes/filePrivate.svg`
-- [ ] `/expui/nodes/folderGithub.svg`
-- [ ] `/expui/nodes/generatedSource.svg`; also: `/modules/generatedSourceRoot.svg`
-- [ ] `/nodes/gvariable.svg`; also: `/expui/nodes/gvariable.svg`
-- [ ] `/nodes/ideaModule.svg`; also: `/expui/fileTypes/ideaModule.svg`
-- [ ] `/nodes/ideaProject.svg`; also: `/expui/nodes/ideaProject.svg`, `/nodes/enterpriseProject.svg`
-- [ ] `/nodes/include.svg`; also: `/expui/nodes/include.svg`
-- [ ] `/nodes/inspectionResults.svg`
-- [ ] `/nodes/j2eeParameter.svg`; also: `/nodes/classInitializer.svg`, `/expui/nodes/classInitializer.svg`
-- [ ] `/nodes/jarDirectory.svg`; also: `/expui/nodes/jarDirectory.svg`
-- [ ] `/nodes/javaDocFolder.svg`; also: `/expui/nodes/javaDocFolder.svg`
-- [ ] `/nodes/javaModule.svg`; also: `/expui/nodes/moduleJava.svg`, `/icons/SingleRunningContainer.svg`, `/icons/expui/singleRunningContainer.svg`, `/icons/newui/singleRunningContainer.svg`
-- [ ] `/nodes/jsf/renderer.svg`
-- [ ] `/nodes/junitTestMark.svg`; also: `/expui/nodes/junitTestMark.svg`, `/runConfigurations/testMark.svg`, `/expui/runConfigurations/junitTestMark.svg`
-- [ ] `/nodes/lambda.svg`; also: `/expui/nodes/lambda.svg`
-- [ ] `/nodes/locked.svg` **[overlay]**; also: `/modifiers/locked.svg`, `/expui/nodes/locked.svg`
-- [ ] `/nodes/logFolder.svg`; also: `/expui/nodes/logFolder.svg`
-- [ ] `/expui/nodes/mcpServer.svg`
-- [ ] `/expui/nodes/mcpServerWidget.svg`
-- [ ] `/nodes/methodReference.svg`; also: `/expui/nodes/methodReference.svg`
-- [ ] `/nodes/mnemonic.svg`; also: `/expui/bookmarks/mnemonic.svg`; same name: `/gutter/mnemonic.svg`, `/expui/gutter/mnemonic.svg`
-- [ ] `/nodes/modelClass.svg`; also: `/expui/nodes/modelClass.svg`
-- [ ] `/nodes/models.svg`; also: `/expui/nodes/models.svg`
-- [ ] `/nodes/Module.svg`; also: `/expui/nodes/module.svg`; same name: `/expui/nodes/module8x8.svg`; sister: actions/code/module
-- [ ] `/nodes/moduleGroup.svg`; also: `/expui/nodes/moduleGroup.svg`
-- [ ] `/nodes/multipleTypeDefinitions.svg`; also: `/expui/nodes/multipleTypeDefinitions.svg`
-- [ ] `/nodes/nativeLibrariesFolder.svg`; also: `/expui/nodes/nativeLibrariesFolder.svg`
-- [ ] `/nodes/nodePlaceholder.svg`
-- [ ] `/nodes/pluginJB.svg`; also: `/expui/nodes/pluginJB.svg`
-- [ ] `/nodes/pluginnotinstalled.svg`
-- [ ] `/nodes/pluginobsolete.svg`
-- [ ] `/nodes/pluginRestart.svg`
+- [x] `/nodes/dataSchema.svg`; also: `/expui/nodes/dataSchema.svg`; same name: `/gutter/dataSchema.svg`, `/expui/gutter/dataSchema.svg`
+- [x] `/nodes/doneMark.svg`
+- [x] `/nodes/entryPoints.svg`; also: `/expui/nodes/entryPoints.svg`
+- [x] `/nodes/errorIntroduction.svg`; also: `/expui/nodes/errorIntroduction.svg`
+- [x] `/nodes/errorMark.svg` **[overlay]**
+- [x] `/nodes/exceptionClass.svg`; also: `/expui/nodes/exception.svg`; sister: actions/uml/exception
+- [x] `/nodes/excludedFromCompile.svg`
+- [x] `/expui/nodes/excludedGenerated.svg`; also: `/modules/excludedGeneratedRoot.svg`
+- [x] `/nodes/extractedFolder.svg`; also: `/expui/nodes/extractedFolder.svg`
+- [x] `/nodes/fieldPK.svg`
+- [x] `/nodes/filePrivate.svg`
+- [x] `/expui/nodes/generatedSource.svg`; also: `/modules/generatedSourceRoot.svg`
+- [x] `/nodes/gvariable.svg`; also: `/expui/nodes/gvariable.svg`
+- [x] `/nodes/ideaModule.svg`; also: `/expui/fileTypes/ideaModule.svg`
+- [x] `/nodes/ideaProject.svg`; also: `/expui/nodes/ideaProject.svg`, `/nodes/enterpriseProject.svg`
+- [x] `/nodes/include.svg`; also: `/expui/nodes/include.svg`
+- [x] `/nodes/inspectionResults.svg`
+- [x] `/nodes/j2eeParameter.svg`; also: `/nodes/classInitializer.svg`, `/expui/nodes/classInitializer.svg`
+- [x] `/nodes/jarDirectory.svg`; also: `/expui/nodes/jarDirectory.svg`
+- [x] `/nodes/javaDocFolder.svg`; also: `/expui/nodes/javaDocFolder.svg`
+- [x] `/nodes/javaModule.svg`; also: `/expui/nodes/moduleJava.svg`, `/icons/SingleRunningContainer.svg`, `/icons/expui/singleRunningContainer.svg`, `/icons/newui/singleRunningContainer.svg`
+- [x] `/nodes/jsf/renderer.svg`
+- [x] `/nodes/junitTestMark.svg`; also: `/expui/nodes/junitTestMark.svg`, `/runConfigurations/testMark.svg`, `/expui/runConfigurations/junitTestMark.svg`
+- [x] `/nodes/lambda.svg`; also: `/expui/nodes/lambda.svg`
+- [x] `/nodes/locked.svg` **[overlay]**; also: `/modifiers/locked.svg`, `/expui/nodes/locked.svg`
+- [x] `/nodes/logFolder.svg`; also: `/expui/nodes/logFolder.svg`
+- [x] `/expui/nodes/mcpServer.svg`
+- [x] `/expui/nodes/mcpServerWidget.svg`
+- [x] `/nodes/methodReference.svg`; also: `/expui/nodes/methodReference.svg`
+- [x] `/nodes/mnemonic.svg`; also: `/expui/bookmarks/mnemonic.svg`; same name: `/gutter/mnemonic.svg`, `/expui/gutter/mnemonic.svg`
+- [x] `/nodes/modelClass.svg`; also: `/expui/nodes/modelClass.svg`
+- [x] `/nodes/models.svg`; also: `/expui/nodes/models.svg`
+- [x] `/nodes/Module.svg`; also: `/expui/nodes/module.svg`; same name: `/expui/nodes/module8x8.svg`; sister: actions/code/module
+- [x] `/nodes/moduleGroup.svg`; also: `/expui/nodes/moduleGroup.svg`
+- [x] `/nodes/multipleTypeDefinitions.svg`; also: `/expui/nodes/multipleTypeDefinitions.svg`
+- [x] `/nodes/nativeLibrariesFolder.svg`; also: `/expui/nodes/nativeLibrariesFolder.svg`
+- [x] `/nodes/pluginJB.svg`; also: `/expui/nodes/pluginJB.svg`
+- [x] `/nodes/pluginnotinstalled.svg`
+- [x] `/nodes/pluginobsolete.svg`
+- [x] `/nodes/pluginRestart.svg`
 
 ## D13: Gutter, hierarchy and code symbols (5 of 5)
 
