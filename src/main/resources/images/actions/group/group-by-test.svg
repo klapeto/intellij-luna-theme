@@ -1,102 +1,48 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   version="1.1"
-   viewBox="0 0 256 256"
-   id="svg16"
-   sodipodi:docname="groupByTestProduction.svg"
-   inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <sodipodi:namedview
-     id="namedview18"
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1.0"
-     inkscape:pageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     showgrid="false"
-     inkscape:zoom="1.4980469"
-     inkscape:cx="-19.024772"
-     inkscape:cy="-7.6766623"
-     inkscape:window-width="3840"
-     inkscape:window-height="2043"
-     inkscape:window-x="3840"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg16" />
-  <defs
-     id="defs6">
-    <style
-       id="current-color-scheme"
-       type="text/css">.ColorScheme-Text {
-        color:#232629;
-      }</style>
-    <filter
-       id="filter26366"
-       x="-0.044560997"
-       y="-0.086088058"
-       width="1.089122"
-       height="1.1721761"
-       color-interpolation-filters="sRGB">
-      <feGaussianBlur
-         stdDeviation="4.4932227"
-         id="feGaussianBlur3" />
-    </filter>
-    <filter
-       inkscape:collect="always"
-       style="color-interpolation-filters:sRGB"
-       id="filter1076"
-       x="-0.15394442"
-       y="-0.10224749"
-       width="1.3078888"
-       height="1.204495">
-      <feGaussianBlur
-         inkscape:collect="always"
-         stdDeviation="9.625908"
-         id="feGaussianBlur1078" />
-    </filter>
-  </defs>
-  <rect
-     x="28"
-     y="28"
-     width="200"
-     height="200"
-     fill="none"
-     stop-color="#000000"
-     stroke="#524d42"
-     stroke-dasharray="30, 30"
-     stroke-linecap="round"
-     stroke-width="15"
-     id="rect8" />
-  <g
-     id="g1121"
-     transform="matrix(0.71553486,0,0,0.71553486,33.770866,34.046563)">
-    <path
-       id="path1047"
-       style="color:#000000;opacity:0.83;fill:#000000;fill-opacity:1;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none;filter:url(#filter1076)"
-       d="m 150.18392,20.607008 a 5.0005,5.0005 0 0 0 -3.53906,1.478515 L 67.047206,102.30037 a 5.0005,5.0005 0 0 0 -0.0098,0.0195 5.0005,5.0005 0 0 0 -1.158203,2.05273 5.0005,5.0005 0 0 0 -0.125,0.64063 5.0005,5.0005 0 0 0 -0.158203,0.80859 v 80.21485 a 5.0005,5.0005 0 0 0 1.599609,3.66601 l 59.851571,55.53321 a 5.0005,5.0005 0 0 0 0.31054,0.21289 5.0005,5.0005 0 0 0 0.33594,0.23437 5.0005,5.0005 0 0 0 1.90625,0.81446 5.0005,5.0005 0 0 0 2.05664,-0.12696 5.0005,5.0005 0 0 0 0.41602,-0.11328 5.0005,5.0005 0 0 0 1.73437,-1.01367 5.0005,5.0005 0 0 0 0.0937,-0.0547 l 80.21484,-76.51367 a 5.0005,5.0005 0 0 0 1.54883,-3.61719 V 86.077711 a 5.0005,5.0005 0 0 0 -0.0176,-0.09375 5.0005,5.0005 0 0 0 -0.33007,-1.685547 5.0005,5.0005 0 0 0 -0.0586,-0.164062 5.0005,5.0005 0 0 0 -1,-1.521485 5.0005,5.0005 0 0 0 -0.0293,-0.03516 5.0005,5.0005 0 0 0 -0.0293,-0.03516 L 153.72874,22.071843 A 5.0005,5.0005 0 0 0 150.18381,20.607 Z" />
-    <g
-       id="g1867"
-       transform="matrix(-1.1213825,0,0,1.1213825,354.67805,-32.089793)"
-       style="stroke-width:8.91756;stroke-miterlimit:4;stroke-dasharray:none">
-      <path
-         sodipodi:nodetypes="ccccc"
-         id="path1781"
-         d="m 140.91072,92.891924 53.92407,-53.924073 70.98169,71.531939 -53.37383,48.97186 z"
-         style="fill:#00ea00;fill-opacity:1;stroke:#25b725;stroke-width:8.91756;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         sodipodi:nodetypes="ccccc"
-         id="path1779"
-         d="M 212.44265,159.47165 140.91072,92.891924 v 70.431446 l 71.53193,68.23046 z"
-         style="fill:#009900;fill-opacity:1;stroke:#3e7b3e;stroke-width:8.91756;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <path
-         sodipodi:nodetypes="ccccc"
-         id="path1777"
-         d="m 212.44265,159.47165 53.37383,-48.97186 v 71.53193 l -53.37383,49.52211 z"
-         style="fill:#5bd85b;fill-opacity:1;stroke:#43b843;stroke-width:8.91756;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    </g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="frame-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <filter id="test-blur" x="-0.1776" y="-0.1254" width="1.3552" height="1.2508">
+   <feGaussianBlur stdDeviation="0.5120" />
+  </filter>
+ </defs>
+ <g id="frame-shadow" style="opacity:0.75;filter:url(#frame-blur)" transform="translate(0.5,0.5)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.06736,1.06736) translate(-7.9867,-7.9867)">
+    <rect x="1.4687501" y="1.46875" width="13.03125" height="13.03125" fill="none" stop-color="#000000" stroke-dasharray="30, 30" id="s-frame41-rect16" style="stroke-width:0.93689;stroke-linecap:round;stroke-dasharray:2, 2;stroke-dashoffset:0;stroke:#000000" />
+   </g>
   </g>
+ </g>
+ <g id="frame">
+  <g transform="translate(7.5000,7.5000) scale(1.06736,1.06736) translate(-7.9867,-7.9867)">
+   <rect x="1.4687501" y="1.46875" width="13.03125" height="13.03125" fill="none" stop-color="#000000" stroke="#524d42" stroke-dasharray="30, 30" id="frame41-rect16" style="stroke-width:0.93689;stroke-linecap:round;stroke-dasharray:2, 2;stroke-dashoffset:0" />
+  </g>
+ </g>
+ <g id="test-shadow" style="opacity:0.75;filter:url(#test-blur)" transform="translate(0.5,0.5)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.72485,0.72485) translate(-8.0000,-7.2400)">
+    <g id="s-test42-layer1" transform="translate(-12.567709)">
+     <g id="s-test42-g1867" transform="matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" style="stroke-width:6.85843961;stroke-dasharray:none">
+      <path id="s-test42-path1781" d="m 141.63764,86.977204 54.86752,-41.150637 68.58439,61.725953 -52.6469,51.91913 z" style="fill:#000000;stroke:#000000;stroke-width:6.85843961;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" />
+      <path id="s-test42-path1779" d="m 210.22204,148.70316 -68.5844,-61.725956 v 75.442836 l 68.5844,61.72596 z" style="fill:#000000;stroke:#000000;stroke-width:6.85843961;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" />
+      <path id="s-test42-path1777" d="m 210.22204,148.70316 54.86751,-41.15064 v 75.44284 L 210.22204,224.146 Z" style="fill:#000000;stroke:#000000;stroke-width:6.85843961;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="test">
+  <g transform="translate(7.5000,7.5000) scale(0.72485,0.72485) translate(-8.0000,-7.2400)">
+   <g id="test42-layer1" transform="translate(-12.567709)">
+    <g id="test42-g1867" transform="matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" style="stroke-width:6.85843961;stroke-dasharray:none">
+     <path id="test42-path1781" d="m 141.63764,86.977204 54.86752,-41.150637 68.58439,61.725953 -52.6469,51.91913 z" style="fill:#99ff66;fill-opacity:1;stroke:#66cc33;stroke-width:6.85843961;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="test42-path1779" d="m 210.22204,148.70316 -68.5844,-61.725956 v 75.442836 l 68.5844,61.72596 z" style="fill:#006600;fill-opacity:1;stroke:#2a4b2a;stroke-width:6.85843961;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="test42-path1777" d="m 210.22204,148.70316 54.86751,-41.15064 v 75.44284 L 210.22204,224.146 Z" style="fill:#66cc33;fill-opacity:1;stroke:#009900;stroke-width:6.85843961;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
 </svg>

@@ -31,6 +31,51 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — 27 old 256 px icons redrawn at 16 px (batch 1: test, run, profile, group, code, debug) — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Before start generating, lets fix existing ones", then "Go ahead" on the plan to redraw the remaining 256 px icons in batches.
+- **Concept:** each icon keeps the idea and layout of its 256 px version, with fewer details so that it reads at 16 px. The pink cubes and boxes became red, like the maintainer's own 16 px `function`, `class`, `module` and `struct`.
+- **Based on:** 16 px parts of this theme: `unit-test`, `unit-test-fixture`, `coverage`, `run`, `stop`, `reset`, `clock`, `dram`, `window`, `group`, `class`, `module`, `struct`, `function`, `text`, `file`, `shortcut`, `error-mark`; the play button from KDE-plasma-luna `actions/player/start.16`. Drawn from scratch: speed lines, stack pages, curved arrows, the bag of `delegate`, the arrow of `extension-method`, the cards and people of `enum-member`.
+- **SVG:** in `src/main/resources/images/`:
+  - `actions/code/`: `anonymous-method`, `extension-method`, `delegate`, `enum-member`
+  - `actions/debug/`: `parallel-stacks`, `set-next-statement`, `show-current-frame`
+  - `actions/group/`: `group-by-class`, `group-by-file`, `group-by-method`, `group-by-module`, `group-by-package`, `group-by-prefix`, `group-by-test`
+  - `actions/player/`: `restart`
+  - `actions/profile/`: `profile-run`, `profile-memory`, `profile-attach-window`
+  - `actions/run/`: `run-with-coverage`
+  - `actions/test/`: `unit-test-run`, `unit-test-run-all`, `unit-test-run-failed`, `unit-test-rerun`, `unit-test-stop`, `unit-test-continuous`, `unit-test-coverage`, `unit-test-gem`
+- **Shadow:** built in, one per object, 0.030625 × (width + height) of the object; opacity 0.75, offset 0.5/0.5. The silhouette is a black copy of the object's shapes in one group, not one joined path.
+- **Mappings:** none
+- **Verification:** `check-icon.py --ai` before the shadow: 0 errors for all 27. Compared with the old versions at 16 and 64 px, and drawn with jsvg, the SVG engine of the IDE (Rider's copy), at both sizes. Not tried in a running IDE.
+- **Deviations:** some small parts have strokes of 0.3 to 0.4 px, because they are scaled down.
+- **Open issues:** `class-pink`, `constructor-pink` and `method` are still 256 px; nothing uses them.
+
+### 2026-12-27 — 41 icons without a size, number-text-box — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Before start generating, lets fix existing ones", then "Go ahead" on the small fixes.
+- **Concept:** unchanged.
+- **Based on:** the icons themselves.
+- **SVG:** added `width="16" height="16"` to:
+  - `actions/code/`: `interface-lollipop`
+  - `actions/debug/`: `breakpoint-disabled`, `breakpoint-verified`, `breakpoint`, `breakpoints-mute`, `breakpoints-view`, `evaluate-expression`
+  - `actions/file/`: `add-file`, `add-list`, `documents`, `edit-scheme`, `list-changes`, `list-undo`
+  - `actions/folder/`: `add-to-folder`, `new-folder`
+  - `actions/symbols/`: `new-mark`
+  - `actions/text/`: `data-comment`, `string-format-value`, `string-value`
+  - `actions/window/`: `window-inspect-code`, `window-inspect`
+  - `mime/`: `cmake-file`, `cpp`, `csharp`, `data-schema`, `font-file`, `h`, `html`, `ignore-file`, `json`, `makefile`, `script-file`, `xml`
+  - `objects/`: `assembly-reference`, `assembly`, `script`
+  - `objects/project/`: `csharp-project`, `project-in-progress`, `project-structure`, `project-unloaded`
+  - `places/`: `assembly-folder`
+  - Removed a screenshot of the Visual Studio toolbox, embedded outside the visible area, from `actions/layout/number-text-box`.
+- **Shadow:** unchanged
+- **Mappings:** none
+- **Verification:** rendered at 64 px before and after: no pixel differs.
+- **Deviations:** none
+- **Open issues:** none
+
 ### 2026-12-27 — 611 icons — renamed, mapping, 10 deleted
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,59 +1,106 @@
-<svg version="1.1" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<linearGradient id="linearGradient1700" x1="317.29" x2="260.22" y1="273.64" y2="181.26" gradientTransform="matrix(.79215 0 0 .79215 -38.181 -35.811)" gradientUnits="userSpaceOnUse">
-<stop stop-color="#129900" offset="0"/>
-<stop stop-color="#9dff7e" offset="1"/>
-</linearGradient>
-<linearGradient id="linearGradient13092" x1="147.64" x2="106.66" y1="169.42" y2="38.477" gradientTransform="matrix(.79215 0 0 .79215 82.211 65.64)" gradientUnits="userSpaceOnUse">
-<stop stop-color="#0d6c00" offset="0"/>
-<stop stop-color="#1acc00" offset="1"/>
-</linearGradient>
-<filter id="filter862" x="-.18756" y="-.091372" width="1.3751" height="1.1827" color-interpolation-filters="sRGB">
-<feGaussianBlur stdDeviation="7.892224"/>
-</filter>
-<filter id="filter930" x="-.12288" y="-.12288" width="1.2458" height="1.2458" color-interpolation-filters="sRGB">
-<feGaussianBlur stdDeviation="12.303607"/>
-</filter>
-<linearGradient id="linearGradient1500" x1="-48.914" x2="-53.542" y1="4.4843" y2="-.22512" gradientTransform="matrix(.88889 0 0 .88889 61.383 1.1906)" gradientUnits="userSpaceOnUse">
-<stop stop-color="#c7c7f6" offset="0"/>
-<stop stop-color="#adadad" offset=".5"/>
-<stop stop-color="#fdfdfd" offset="1"/>
-</linearGradient>
-<linearGradient id="linearGradient1502" x1="-49.345" x2="-53.314" y1="4.8948" y2="-.39688" gradientTransform="matrix(.88889 0 0 .88889 61.383 1.1906)" gradientUnits="userSpaceOnUse">
-<stop stop-color="#353535" offset="0"/>
-<stop stop-color="#a5a5a5" offset="1"/>
-</linearGradient>
-<radialGradient id="radialGradient936" cx="-52.314" cy="1.4549" r="2.9104" gradientTransform="matrix(.62683 .68753 -.67166 .61236 48.727 37.626)" gradientUnits="userSpaceOnUse">
-<stop stop-color="#e9ffff" offset="0"/>
-<stop stop-color="#c1f4ff" offset=".64871"/>
-<stop stop-color="#a2d5ff" offset="1"/>
-</radialGradient>
-<linearGradient id="linearGradient928" x1="-49.742" x2="-52.917" y1="4.3656" y2=".26458" gradientTransform="matrix(.88889 0 0 .88889 61.383 1.1906)" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
-<stop stop-color="#4e5256" offset="0"/>
-<stop stop-color="#9fa5ab" offset="1"/>
-</linearGradient>
-</defs>
-<g transform="matrix(.77434 0 0 .77434 -9.0873 .029185)">
-<path d="m146.72 14c-66.329 2e-6 -120.15 53.824-120.15 120.15 0 66.329 53.824 120.15 120.15 120.15 66.257 0 120.02-53.71 120.14-119.94 2e-5 -3e-3 2e-3 -6e-3 2e-3 -0.01a2.5 2.5 0 0 0 0.01-0.20312 2.5 2.5 0 0 0-0.01-0.20703c-0.11333-66.232-53.884-119.95-120.14-119.95z" color="#000000" color-rendering="auto" dominant-baseline="auto" filter="url(#filter930)" image-rendering="auto" opacity=".83" shape-rendering="auto" solid-color="#000000" stop-color="#000000" style="font-feature-settings:normal;font-variant-alternates:normal;font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;font-variant-position:normal;font-variation-settings:normal;inline-size:0;isolation:auto;mix-blend-mode:normal;shape-margin:0;shape-padding:0;text-decoration-color:#000000;text-decoration-line:none;text-decoration-style:solid;text-indent:0;text-orientation:mixed;text-transform:none;white-space:normal"/>
-<g transform="matrix(38.481,0,0,38.481,-473.64,-2.5905)">
-<circle cx="15.757" cy="3.1897" r="3.0574" fill="url(#linearGradient1500)" stroke="url(#linearGradient1502)" stroke-linecap="round" stroke-linejoin="round" stroke-width=".12993"/>
-<circle cx="15.757" cy="3.1897" r="2.4694" fill="url(#radialGradient936)"/>
-<path d="m14.312 3.3587c-0.0013-1.2759 0.6626-1.8013 1.9849-1.9039 0.33955-0.71885-1.3938-0.99043-2.1521-0.17387-1.5884 1.7103-0.628 2.6478 0.16725 2.0777z" fill="#fff"/>
-<circle cx="15.757" cy="3.1897" r="2.4694" fill="none" stroke="url(#linearGradient928)" stroke-linecap="round" stroke-linejoin="round" stroke-width=".12993"/>
-<path d="m17.548 2.0525c0.39905 0.86052 0.25323 1.6552-0.61024 2.4278-0.86347 0.77258-2.147 0.75641-2.5825 0.26942 0.5932 0.71645 1.8777 0.91057 2.8599-0.00299s0.80376-1.8759 0.33291-2.6942z" fill="#fff"/>
-<circle cx="13.758" cy="3.1897" r=".23519" fill="#fda552"/>
-<path d="m15.89 3.4555h1.1753" fill="none" stroke="#9fd2ff" stroke-linecap="round" stroke-width=".26458"/>
-<circle cx="15.875" cy="3.3073" r=".42074" fill="#9fd2ff"/>
-<g stroke="#333" stroke-linecap="round">
-<path d="m15.743 3.175 1.3229 1e-7" fill="none" stroke-width=".39871"/>
-<path d="m15.743 3.175 1.3229-1.3229" fill="none" stroke-width=".39871"/>
-<circle cx="15.743" cy="3.175" r=".27928" fill="#b2b2b2" stroke-linejoin="round" stroke-width=".26458"/>
-</g>
-<circle cx="15.757" cy="1.1906" r=".23519" fill="#fda552"/>
-<circle cx="15.757" cy="5.1888" r=".23519" fill="#e63e12"/>
-<circle cx="17.756" cy="3.1897" r=".23519" fill="#e63e12"/>
-</g>
-</g>
-<path transform="matrix(.79215 0 0 .79215 56.948 45.263)" d="m147.04 59.183v207.3l100.99-103.65z" color="#000000" filter="url(#filter862)" opacity=".83" stroke-width="5" style="-inkscape-stroke:none;mix-blend-mode:normal"/>
-<path d="m163.88 84.992v154.47l75.254-77.235z" fill="url(#linearGradient1700)" stroke="url(#linearGradient13092)" stroke-width="3.9608"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs id="defs">
+  <filter id="clock-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.6492" />
+  </filter>
+  <linearGradient id="clock20-linearGradient910">
+   <stop id="clock20-stop904" offset="0" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop style="stop-color:#adadad;stop-opacity:1" offset="0.5" id="clock20-stop906" />
+   <stop id="clock20-stop908" offset="1" style="stop-color:#fdfdfd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="clock20-linearGradient894">
+   <stop id="clock20-stop890" offset="0" style="stop-color:#353535;stop-opacity:1" />
+   <stop id="clock20-stop892" offset="1" style="stop-color:#a5a5a5;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="clock20-linearGradient888">
+   <stop id="clock20-stop884" offset="0" style="stop-color:#4e5256;stop-opacity:1" />
+   <stop id="clock20-stop886" offset="1" style="stop-color:#9fa5ab;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="clock20-linearGradient934">
+   <stop style="stop-color:#deffff;stop-opacity:1" offset="0" id="clock20-stop930" />
+   <stop id="clock20-stop1358" offset="0.64871162" style="stop-color:#b4e2ff;stop-opacity:1" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="clock20-stop932" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.88888894,0,0,0.88888894,61.383336,1.190625)" xlink:href="#clock20-linearGradient888" id="clock20-linearGradient928" x1="-49.741669" y1="4.3656249" x2="-52.916668" y2="0.26458332" gradientUnits="userSpaceOnUse" spreadMethod="reflect" />
+  <radialGradient xlink:href="#clock20-linearGradient934" id="clock20-radialGradient936" cx="-52.313507" cy="1.4548606" fx="-52.313507" fy="1.4548606" r="2.9104166" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.62683241,0.68752562,-0.67165687,0.61236452,48.726656,37.626386)" />
+  <linearGradient gradientTransform="matrix(0.88888894,0,0,0.88888894,61.383336,1.190625)" xlink:href="#clock20-linearGradient910" id="clock20-linearGradient1500" gradientUnits="userSpaceOnUse" x1="-48.914181" y1="4.4842973" x2="-53.541794" y2="-0.22511943" />
+  <linearGradient gradientTransform="matrix(0.88888894,0,0,0.88888894,61.383336,1.190625)" xlink:href="#clock20-linearGradient894" id="clock20-linearGradient1502" gradientUnits="userSpaceOnUse" x1="-49.344791" y1="4.8947916" x2="-53.313541" y2="-0.39687502" />
+  <filter id="run-blur" x="-0.2244" y="-0.1093" width="1.4487" height="1.2186">
+   <feGaussianBlur stdDeviation="0.5010" />
+  </filter>
+  <linearGradient id="run21-linearGradient13090">
+   <stop style="stop-color:#006600;stop-opacity:1" offset="0" id="run21-stop13086" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="1" id="run21-stop13088" />
+  </linearGradient>
+  <linearGradient id="run21-linearGradient1698">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="run21-stop1694" />
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="1" id="run21-stop1696" />
+  </linearGradient>
+  <linearGradient xlink:href="#run21-linearGradient1698" id="run21-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05788816,0,0,0.05788816,3.0239525,-6.4720393)" />
+  <linearGradient xlink:href="#run21-linearGradient13090" id="run21-linearGradient13092" x1="148.29961" y1="173.03317" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05788816,0,0,0.05788816,11.821482,0.94173601)" />
+ </defs>
+ <g id="clock-shadow" style="opacity:0.75;filter:url(#clock-blur)" transform="translate(0.5,0.5)">
+  <g>
+   <g transform="translate(5.3000,5.3000) scale(0.75714,0.75714) translate(-7.0000,-7.0000)">
+    <g transform="translate(-12.567709)" id="s-clock20-layer1">
+     <g id="s-clock20-g951" transform="matrix(2.2140449,0,0,2.2140449,-15.319901,-0.0621373)">
+      <circle r="3.0574076" cy="3.1896992" cx="15.757408" id="s-clock20-path878" style="fill:#000000;stroke:#000000;stroke-width:0.208453;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" />
+      <circle r="2.4694445" cy="3.1896992" cx="15.757408" id="s-clock20-circle1360" style="fill:#000000;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-linejoin:round" />
+      <path id="s-clock20-path1362" d="M 14.311619,3.3586892 C 14.310319,2.0827431 14.974222,1.557403 16.296512,1.4548246 16.636066,0.73597838 14.90275,0.46439758 14.144365,1.2809594 12.55595,2.9912243 13.516362,3.9287769 14.311619,3.3586892 Z" style="fill:#000000;stroke:none;stroke-width:0.235185px;stroke-linecap:butt;stroke-linejoin:miter" />
+      <circle style="fill:none;stroke:#000000;stroke-width:0.208453;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" id="s-clock20-circle912" cx="15.757408" cy="3.1896992" r="2.4694445" />
+      <path style="fill:#000000;stroke:none;stroke-width:0.235185px;stroke-linecap:butt;stroke-linejoin:miter" d="m 17.54783,2.0524854 c 0.399047,0.8605215 0.253227,1.6552123 -0.610238,2.4277972 -0.863466,0.7725848 -2.14697,0.7564089 -2.582522,0.2694183 0.593201,0.7164527 1.877725,0.9105729 2.859852,-0.00299 C 18.197049,3.833148 18.01868,2.8708517 17.54783,2.0524798 Z" id="s-clock20-path1362-6" />
+      <circle style="fill:#000000;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-dasharray:none" id="s-clock20-path912" cx="13.758333" cy="3.1896992" r="0.23518519" />
+      <path id="s-clock20-path1463" d="m 15.890312,3.4555075 h 1.175314" style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none" />
+      <circle r="0.42074165" style="fill:#000000;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-linejoin:round" id="s-clock20-circle1461" cx="15.874999" cy="3.3072915" />
+      <path id="s-clock20-path1407" d="m 15.742709,3.1750001 1.322917,10e-8" style="fill:none;stroke:#000000;stroke-width:0.398712;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none" />
+      <path id="s-clock20-path1405" d="M 15.742709,3.1750001 17.065626,1.8520834" style="fill:none;stroke:#000000;stroke-width:0.398712;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none" />
+      <circle r="0.27928242" cy="3.175" cx="15.742709" id="s-clock20-path1385" style="fill:#000000;stroke:#000000;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" />
+      <circle r="0.23518519" cy="1.1906248" cx="15.757406" id="s-clock20-path912-3" style="fill:#000000;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-dasharray:none" />
+      <circle style="fill:#000000;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-dasharray:none" id="s-clock20-path912-3-6" cx="15.757406" cy="5.1887732" r="0.23518519" />
+      <circle r="0.23518519" cy="3.1896992" cx="17.756479" id="s-clock20-path912-3-6-7" style="fill:#000000;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="clock">
+  <g transform="translate(5.3000,5.3000) scale(0.75714,0.75714) translate(-7.0000,-7.0000)">
+   <g transform="translate(-12.567709)" id="clock20-layer1">
+    <g id="clock20-g951" transform="matrix(2.2140449,0,0,2.2140449,-15.319901,-0.0621373)">
+     <circle r="3.0574076" cy="3.1896992" cx="15.757408" id="clock20-path878" style="fill:url(#clock20-linearGradient1500);fill-opacity:1;stroke:url(#clock20-linearGradient1502);stroke-width:0.208453;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <circle r="2.4694445" cy="3.1896992" cx="15.757408" id="clock20-circle1360" style="fill:url(#clock20-radialGradient936);fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-linejoin:round" />
+     <path id="clock20-path1362" d="M 14.311619,3.3586892 C 14.310319,2.0827431 14.974222,1.557403 16.296512,1.4548246 16.636066,0.73597838 14.90275,0.46439758 14.144365,1.2809594 12.55595,2.9912243 13.516362,3.9287769 14.311619,3.3586892 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.235185px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+     <circle style="fill:none;fill-opacity:1;stroke:url(#clock20-linearGradient928);stroke-width:0.208453;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="clock20-circle912" cx="15.757408" cy="3.1896992" r="2.4694445" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.235185px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 17.54783,2.0524854 c 0.399047,0.8605215 0.253227,1.6552123 -0.610238,2.4277972 -0.863466,0.7725848 -2.14697,0.7564089 -2.582522,0.2694183 0.593201,0.7164527 1.877725,0.9105729 2.859852,-0.00299 C 18.197049,3.833148 18.01868,2.8708517 17.54783,2.0524798 Z" id="clock20-path1362-6" />
+     <circle style="fill:#ff9933;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="clock20-path912" cx="13.758333" cy="3.1896992" r="0.23518519" />
+     <path id="clock20-path1463" d="m 15.890312,3.4555075 h 1.175314" style="fill:#99ccff;stroke:#99ccff;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <circle r="0.42074165" style="fill:#99ccff;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="clock20-circle1461" cx="15.874999" cy="3.3072915" />
+     <path id="clock20-path1407" d="m 15.742709,3.1750001 1.322917,10e-8" style="fill:none;stroke:#333333;stroke-width:0.398712;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="clock20-path1405" d="M 15.742709,3.1750001 17.065626,1.8520834" style="fill:none;stroke:#333333;stroke-width:0.398712;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <circle r="0.27928242" cy="3.175" cx="15.742709" id="clock20-path1385" style="fill:#b2b2b2;fill-opacity:1;stroke:#333333;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <circle r="0.23518519" cy="1.1906248" cx="15.757406" id="clock20-path912-3" style="fill:#ff9933;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <circle style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="clock20-path912-3-6" cx="15.757406" cy="5.1887732" r="0.23518519" />
+     <circle r="0.23518519" cy="3.1896992" cx="17.756479" id="clock20-path912-3-6-7" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="run-shadow" style="opacity:0.75;filter:url(#run-blur)" transform="translate(0.5,0.5)">
+  <g>
+   <g transform="translate(12.3202,9.5000) scale(0.87766,0.87766) translate(-8.0133,-8.0000)">
+    <g transform="translate(-12.567709)" id="s-run21-layer1">
+     <path style="opacity:1;fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none" d="M 17.789352,2.3559052 V 13.644095 l 5.499376,-5.6440948 z" id="s-run21-path969" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="run">
+  <g transform="translate(12.3202,9.5000) scale(0.87766,0.87766) translate(-8.0133,-8.0000)">
+   <g transform="translate(-12.567709)" id="run21-layer1">
+    <path style="opacity:1;fill:url(#run21-linearGradient1700);fill-opacity:1;stroke:url(#run21-linearGradient13092);stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 17.789352,2.3559052 V 13.644095 l 5.499376,-5.6440948 z" id="run21-path969" />
+   </g>
+  </g>
+ </g>
 </svg>

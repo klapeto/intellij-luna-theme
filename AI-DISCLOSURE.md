@@ -13,7 +13,7 @@ If something here is missing or wrong, that is a bug. Please open an issue.
 
 | Area | AI involvement |
 |---|---|
-| Icon images (`src/main/resources/images/`) | None drawn or edited by AI on record. 241 duplicate files removed and the others sorted into topic folders by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`); listed in the icon log. |
+| Icon images (`src/main/resources/images/`) | 27 redrawn at 16 px from existing Luna parts and 42 corrected without a visible change, by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`); each carries a marker. 241 duplicate files removed and the others sorted into topic folders by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`); listed in the icon log. |
 | Icon mappings (`src/main/resources/theme/luna.theme.json`) | 21 mappings corrected, and those of removed or moved files redirected, by AI (Claude Code, Claude Opus 5.6 / `claude-opus-5-6`); listed in [instructions/ai-icon-log.md](instructions/ai-icon-log.md). JSON has no comments, so the file itself carries no marker. |
 | Agent instructions, icon tooling and disclosure files | AI-written, directed by the maintainer (see below). |
 
