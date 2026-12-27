@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D03, running, debugging and navigation: 24 icons, 70 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D03"
+- **New designs, 16:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/java-add`, `actions/code/restart-frame`, `actions/code/step-out-block`, `actions/debug/bug-disabled`, `actions/edit/find-shortcut`, `actions/navigation/go-first-off`, `actions/navigation/go-last-off`, `actions/navigation/pan-horizontal`, `actions/navigation/pan-vertical`, `actions/run/memory-profile`, `actions/run/rerun-auto`, `actions/run/run-all`, `actions/run/stop-and-restart`, `actions/text/match-words`, `actions/window/editor-preview`, `actions/window/editor-preview-bottom`.
+- **Pictures the sister already had, 8:** `actions/navigation/drag-handle`, `actions/navigation/go-first`, `actions/navigation/go-last`, `actions/navigation/pan-down`, `actions/navigation/pan-start`, `actions/view/view-hidden`, `actions/window/view-list-text`, `emblems/dropdown-mark`. `drag-handle`, `pan-start` and `pan-down` are its `*-symbolic` names; `dropdown-mark` is `pan-down` as a small mark at the lower right (overlay); `view-hidden` was laid out for 16 px from its master.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for `match-words` and `step-out-block` (letters, thin lines). Internal shadow, blurred: `rerun-auto`, `stop-and-restart`, `memory-profile`, `find-shortcut`, `java-add`, `bug-disabled`, `view-hidden`, as in the sister's masters.
+- **Left out, 2 paths:** `/general/divider.svg` and `/general/dropPlace.svg` are separator lines 2 px wide; a 16 px icon would push the layout apart. `icon-batches.py` now leaves them out.
+- **Mapped:**
+  - `actions/code/java-add`: `/general/addJdk.svg`
+  - `actions/code/refactor-code`: `/actions/suggestedRefactoringBulb.svg`, `/expui/actions/suggestedRefactoringBulb.svg`
+  - `actions/code/restart-frame`: `/actions/restartFrame.svg`, `/expui/run/restartFrame.svg`
+  - `actions/code/step-out-block`: `/actions/stepOutCodeBlock.svg`, `/expui/run/stepOutCodeBlock.svg`
+  - `actions/debug/bug-disabled`: `/general/debugDisabled.svg`, `/expui/general/debugDisabled.svg`, `/rider/general/debugDisabled.svg`, `/rider/expui/general/debugDisabled.svg`
+  - `actions/edit/find-shortcut`: `/actions/shortcutFilter.svg`, `/expui/actions/shortcutFilter.svg`
+  - `actions/file/add-list`: `/codeStyle/AddNewSectionRule.svg`
+  - `actions/folder/import`: `/actions/showImportStatements.svg`, `/expui/actions/showImportStatements.svg`
+  - `actions/menu/menu-more`: `/general/ellipsis.svg`
+  - `actions/navigation/drag-handle`: `/general/drag.svg`, `/expui/general/drag.svg`, `/rider/general/drag.svg`, `/rider/expui/general/drag.svg`
+  - `actions/navigation/go-first`: `/expui/duplicates/sendToTheLeft.svg`
+  - `actions/navigation/go-first-off`: `/expui/duplicates/sendToTheLeftGrayed.svg`
+  - `actions/navigation/go-last`: `/expui/duplicates/sendToTheRight.svg`
+  - `actions/navigation/go-last-off`: `/expui/duplicates/sendToTheRightGrayed.svg`
+  - `actions/navigation/pan-down`: `/general/arrowDownSmall.svg`, `/general/buttonDropTriangle.svg`, `/expui/general/chevronDownLargeWhite.svg`
+  - `actions/navigation/pan-end`: `/general/arrowRight.svg`, `/general/chevron-right.svg`, `/expui/general/chevronRight.svg`
+  - `actions/navigation/pan-horizontal`: `/general/arrowSplitCenterH.svg`
+  - `actions/navigation/pan-start`: `/general/arrowLeft.svg`, `/general/chevron-left.svg`, `/actions/arrowCollapse.svg`, `/expui/general/chevronLeft.svg`
+  - `actions/navigation/pan-vertical`: `/general/arrowSplitCenterV.svg`
+  - `actions/navigation/scroll-sync`: `/actions/syncPanels.svg`
+  - `actions/run/memory-profile`: `/actions/startMemoryProfile.svg`, `/expui/actions/startMemoryProfile.svg`
+  - `actions/run/rerun-auto`: `/actions/rerunAutomatically.svg`, `/expui/actions/rerunAutomatically.svg`
+  - `actions/run/run-all`: `/actions/runAll.svg`, `/expui/actions/runAll.svg`, `/tips/images/app.actions.runAll.svg`
+  - `actions/run/stop-and-restart`: `/actions/restart.svg`, `/expui/run/restart.svg`, `/icons/restartResource.svg`, `/actions/stopAndRestart.svg`, `/expui/actions/restartStop.svg`, `/actions/stopRefresh.svg`, `/expui/actions/stopRefresh.svg`
+  - `actions/symbols/eye`: `/actions/showCode.svg`, `/actions/toggleVisibility.svg`, `/expui/actions/toggleVisibility.svg`
+  - `actions/text/match-words`: `/actions/words.svg`, `/actions/wordsHovered.svg`, `/actions/wordsSelected.svg`, `/expui/inline/exactWords.svg`
+  - `actions/view/view-hidden`: `/expui/actions/unshare.svg`
+  - `actions/window/editor-preview`: `/expui/general/editorPreview.svg`, `/general/layoutEditorPreview.svg`
+  - `actions/window/editor-preview-bottom`: `/expui/general/editorPreviewVertical.svg`
+  - `actions/window/view-list-text`: `/expui/general/editorOnly.svg`, `/general/layoutEditorOnly.svg`
+  - `emblems/dropdown-mark`: `/general/dropdown.svg`, `/expui/general/dropdown.svg`, `/general/dropdownGutter.svg`, `/expui/general/dropdownGutter.svg`
+  - `mime/image-file`: `/expui/actions/viewAsImage.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; drawn with the SVG engine of the installed Rider; all 2,025 targets exist and no earlier mapping changed. Not tried in a running IDE.
+- **Corrected before the commit:** the maintainer (klapeto) noticed that `go-first` and `go-last` looked like the scaled 48 px icon. `icon_port.py` had thinned the 1.76 px lines of the sister's `.16.svg` to 1 px. They are kept now, also in `go-first-off` and `go-last-off` (stroke exception: single white glyph on a disc), and `icon_port.py` takes over such an exception from the sister's file by itself. It also reports thinned lines now, and AGENTS.md has a rule about it. `status/mail/mail-attachment` of D01 had lost its outline the same way: built again with it (stroke exception: single bent wire with an outline), and without the outer shadow, which filled the gaps between the wires.
+- **Open issues:** none.
+
 ### 2026-12-27 — D02, editor actions and window layout: 37 icons, 71 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

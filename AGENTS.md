@@ -156,6 +156,19 @@ with the page's gradient squared: `#5ca3ff` to `#ffffff`.
 a pale blue (`#99ccff`) copy of the object behind it (`actions/network/link`). Keep
 that one and add none.
 
+### The sister's 16 px drawing stays as it is
+
+If the sister has a `.16.svg`, the icon here must look the same at 16 px, apart from the
+shadows. Being built from that file isn't enough: `icon_port.py` limits strokes to 1 px, and
+that once turned the bold arrows of `go-first` and `go-last` into thin ones.
+
+- Keep the strokes of the `.16.svg`. A `luna: stroke-exception` line in it is taken over by
+  itself; if it has none but its lines are thicker than 1 px, pass `glyph='<reason>'`.
+- `icon_port.py` prints `THINNED` when it makes a line of a `.16.svg` thinner. Don't ignore
+  it: keep the stroke, or say in the log why the thinner line is right.
+- Enlarge both at 16 px, the sister's `.16.svg` and the final icon, and compare them side by
+  side. The same goes for variants made from such a drawing, such as a grey one, also in the sister.
+
 ### Checking
 
 The sister's `check-icon.py` counts the outer shadow as artwork and reports false

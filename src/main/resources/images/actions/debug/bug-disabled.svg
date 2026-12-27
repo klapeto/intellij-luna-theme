@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/debug/bug-disabled.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back11-bug59-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </radialGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 32.888 -0.496 A 3.5 3.5 0 0 0 30.784 0.285 A 3.5 3.5 0 0 0 30.288 5.213 L 37.049 13.492 C 35.434 15.937 34.495 18.853 34.495 21.995 C 34.495 22.6 34.532 23.196 34.6 23.783 C 32.323 25.14 30.205 26.787 28.275 28.681 L 11.779 18.975 A 3.5 3.5 0 0 0 9.12 18.615 A 3.5 3.5 0 0 0 6.986 20.222 A 3.5 3.5 0 0 0 8.218 25.015 L 23.723 34.135 C 20.666 38.582 18.442 43.816 17.323 49.504 L 3.005 49.504 A 3.5 3.5 0 0 0 -0.496 53.005 A 3.5 3.5 0 0 0 3.005 56.505 L 16.526 56.505 C 16.51 57.003 16.496 57.491 16.496 57.993 C 16.496 63.568 17.535 68.909 19.411 73.723 L 7.782 83.293 A 3.5 3.5 0 0 0 7.302 88.221 A 3.5 3.5 0 0 0 12.23 88.702 L 22.611 80.153 C 28.643 90.001 38.596 96.499 50 96.499 C 61.404 96.499 71.357 90.001 77.389 80.153 L 87.77 88.702 A 3.5 3.5 0 0 0 92.698 88.221 A 3.5 3.5 0 0 0 92.218 83.293 L 80.589 73.723 L 80.589 73.708 C 82.465 68.894 83.504 63.568 83.504 57.993 C 83.504 57.491 83.49 57.003 83.474 56.505 L 96.995 56.505 A 3.5 3.5 0 0 0 100.496 53.005 A 3.5 3.5 0 0 0 96.995 49.504 L 82.677 49.504 C 81.558 43.816 79.334 38.582 76.277 34.135 L 91.782 25.015 A 3.5 3.5 0 0 0 93.014 20.222 A 3.5 3.5 0 0 0 90.88 18.615 A 3.5 3.5 0 0 0 88.221 18.975 L 71.725 28.681 C 69.795 26.787 67.677 25.14 65.4 23.783 C 65.468 23.196 65.505 22.6 65.505 21.995 C 65.505 18.853 64.566 15.937 62.951 13.492 L 69.712 5.213 A 3.5 3.5 0 0 0 69.216 0.285 A 3.5 3.5 0 0 0 66.647 -0.481 A 3.5 3.5 0 0 0 64.288 0.781 L 57.858 8.639 C 55.552 7.276 52.865 6.505 50 6.505 C 47.135 6.505 44.448 7.276 42.142 8.639 L 35.712 0.781 A 3.5 3.5 0 0 0 33.353 -0.481 A 3.5 3.5 0 0 0 32.888 -0.496 z " transform="translate(6.5000,6.2725) scale(0.13000,0.13000) translate(-50.0000,-48.2500)" />
+  </clipPath>
+  <linearGradient id="front12-cross60-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,6.2725) scale(0.13000,0.13000) translate(-50.0000,-48.2500)">
+     <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:7;stroke-linecap:round" />
+     <circle cx="50" cy="22" r="14" style="fill:#000000;stroke:#000000;stroke-width:3" />
+     <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:#000000;stroke:#000000;stroke-width:5" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.2500,11.2500) scale(0.07812,0.07812) translate(-50.0000,-50.0000)">
+     <path d="M20 5 L50 35 L80 5 L95 20 L65 50 L95 80 L80 95 L50 65 L20 95 L5 80 L35 50 L5 20 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-bug">
+   <g transform="translate(6.5000,6.2725) scale(0.13000,0.13000) translate(-50.0000,-48.2500)">
+    <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:7;stroke-linecap:round" />
+    <circle cx="50" cy="22" r="14" style="fill:#333333;stroke:#000000;stroke-width:3" />
+    <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:url(#back11-bug59-a);stroke:#700000;stroke-width:5" />
+    <path d="M50 24 V93" style="fill:none;stroke:#700000;stroke-width:5" />
+    <circle cx="35" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+    <circle cx="65" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+    <circle cx="35" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+    <circle cx="65" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 19.998 1.997 A 3 3 0 0 0 17.873 2.872 L 2.872 17.873 A 3 3 0 0 0 2.872 22.123 L 30.749 50 L 2.872 77.877 A 3 3 0 0 0 2.872 82.127 L 17.873 97.128 A 3 3 0 0 0 22.123 97.128 L 50 69.251 L 77.877 97.128 A 3 3 0 0 0 82.127 97.128 L 97.128 82.127 A 3 3 0 0 0 97.128 77.877 L 69.251 50 L 97.128 22.123 A 3 3 0 0 0 97.128 17.873 L 82.127 2.872 A 3 3 0 0 0 77.877 2.872 L 50 30.749 L 22.123 2.872 A 3 3 0 0 0 19.998 1.997 z " transform="translate(0.5,0.4) translate(11.2500,11.2500) scale(0.07812,0.07812) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front12-cross">
+   <g transform="translate(11.2500,11.2500) scale(0.07812,0.07812) translate(-50.0000,-50.0000)">
+    <path d="M20 5 L50 35 L80 5 L95 20 L65 50 L95 80 L80 95 L50 65 L20 95 L5 80 L35 50 L5 20 z" style="fill:url(#front12-cross60-a);stroke:#990000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

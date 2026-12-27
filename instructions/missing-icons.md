@@ -11,10 +11,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
-| **D**: new picture for missing IDE icons | 3792 | 3792 | 6299 |
+| **D**: new picture for missing IDE icons | 3790 | 3790 | 6297 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 330 icons for 1955 IDE paths. The number of D designs is an upper limit: many
+Already done: 354 icons for 2025 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -69,6 +69,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Promotion, "what's new", surveys and onboarding | 73 |
 | Internal tools of the IDE developers | 28 |
 | Pictures larger than 24 px (illustrations and large logos) | 321 |
+| Separator lines, 2 px wide | 2 |
 | Blank icons | 41 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
@@ -80,7 +81,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 |---|---|---|---|
 | D01 (done) | Editor, actions and general controls (1 of 5) | 39 | 67 |
 | D02 (done) | Editor, actions and general controls (2 of 5) | 39 | 71 |
-| D03 | Editor, actions and general controls (3 of 5) | 40 | 72 |
+| D03 (done) | Editor, actions and general controls (3 of 5) | 38 | 70 |
 | D04 | Editor, actions and general controls (4 of 5) | 39 | 61 |
 | D05 | Editor, actions and general controls (5 of 5) | 40 | 92 |
 | D06 | Tool windows, notifications and status (1 of 3) | 31 | 37 |
@@ -263,46 +264,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D03: Editor, actions and general controls (3 of 5)
 
-- [ ] `/actions/rerunAutomatically.svg`; also: `/expui/actions/rerunAutomatically.svg`
-- [ ] `/actions/restart.svg`; also: `/expui/run/restart.svg`, `/icons/restartResource.svg`
-- [ ] `/actions/restartFrame.svg`; also: `/expui/run/restartFrame.svg`
-- [ ] `/actions/runAll.svg`; also: `/expui/actions/runAll.svg`, `/tips/images/app.actions.runAll.svg`
-- [ ] `/actions/shortcutFilter.svg`; also: `/expui/actions/shortcutFilter.svg`
-- [ ] `/actions/showCode.svg`; also: `/actions/toggleVisibility.svg`, `/expui/actions/toggleVisibility.svg`
-- [ ] `/actions/showImportStatements.svg`; also: `/expui/actions/showImportStatements.svg`
-- [ ] `/actions/startMemoryProfile.svg`; also: `/expui/actions/startMemoryProfile.svg`
-- [ ] `/actions/stepOutCodeBlock.svg`; also: `/expui/run/stepOutCodeBlock.svg`
-- [ ] `/actions/stopAndRestart.svg`; also: `/expui/actions/restartStop.svg`
-- [ ] `/actions/stopRefresh.svg`; also: `/expui/actions/stopRefresh.svg`
-- [ ] `/actions/suggestedRefactoringBulb.svg`; also: `/expui/actions/suggestedRefactoringBulb.svg`
-- [ ] `/actions/syncPanels.svg`
-- [ ] `/expui/actions/unshare.svg`
-- [ ] `/expui/actions/viewAsImage.svg`
-- [ ] `/actions/words.svg`; also: `/actions/wordsHovered.svg`, `/actions/wordsSelected.svg`, `/expui/inline/exactWords.svg`; sister: apps/words
-- [ ] `/codeStyle/AddNewSectionRule.svg`
-- [ ] `/expui/duplicates/sendToTheLeft.svg`
-- [ ] `/expui/duplicates/sendToTheLeftGrayed.svg`
-- [ ] `/expui/duplicates/sendToTheRight.svg`
-- [ ] `/expui/duplicates/sendToTheRightGrayed.svg`
-- [ ] `/general/addJdk.svg`
-- [ ] `/general/arrowDownSmall.svg` (9×5)
-- [ ] `/general/arrowLeft.svg`; also: `/general/chevron-left.svg`, `/actions/arrowCollapse.svg`, `/expui/general/chevronLeft.svg`
-- [ ] `/general/arrowRight.svg`
-- [ ] `/general/arrowSplitCenterH.svg`
-- [ ] `/general/arrowSplitCenterV.svg`
-- [ ] `/general/buttonDropTriangle.svg` (8×4)
-- [ ] `/general/chevron-right.svg`; also: `/expui/general/chevronRight.svg`
-- [ ] `/expui/general/chevronDownLargeWhite.svg`
-- [ ] `/general/debugDisabled.svg`; also: `/expui/general/debugDisabled.svg`, `/rider/general/debugDisabled.svg`, `/rider/expui/general/debugDisabled.svg`
-- [ ] `/general/divider.svg` (2×19)
-- [ ] `/general/drag.svg`; also: `/expui/general/drag.svg`, `/rider/general/drag.svg`, `/rider/expui/general/drag.svg`
-- [ ] `/general/dropdown.svg` **[overlay]**; also: `/expui/general/dropdown.svg`; sister: actions/menu/dropdown
-- [ ] `/general/dropdownGutter.svg` (13×13); also: `/expui/general/dropdownGutter.svg`
-- [ ] `/general/dropPlace.svg` (2×20)
-- [ ] `/expui/general/editorOnly.svg`; also: `/general/layoutEditorOnly.svg`
-- [ ] `/expui/general/editorPreview.svg`; also: `/general/layoutEditorPreview.svg`
-- [ ] `/expui/general/editorPreviewVertical.svg`
-- [ ] `/general/ellipsis.svg` (9×9)
+- [x] `/actions/rerunAutomatically.svg`; also: `/expui/actions/rerunAutomatically.svg`
+- [x] `/actions/restart.svg`; also: `/expui/run/restart.svg`, `/icons/restartResource.svg`
+- [x] `/actions/restartFrame.svg`; also: `/expui/run/restartFrame.svg`
+- [x] `/actions/runAll.svg`; also: `/expui/actions/runAll.svg`, `/tips/images/app.actions.runAll.svg`
+- [x] `/actions/shortcutFilter.svg`; also: `/expui/actions/shortcutFilter.svg`
+- [x] `/actions/showCode.svg`; also: `/actions/toggleVisibility.svg`, `/expui/actions/toggleVisibility.svg`
+- [x] `/actions/showImportStatements.svg`; also: `/expui/actions/showImportStatements.svg`
+- [x] `/actions/startMemoryProfile.svg`; also: `/expui/actions/startMemoryProfile.svg`
+- [x] `/actions/stepOutCodeBlock.svg`; also: `/expui/run/stepOutCodeBlock.svg`
+- [x] `/actions/stopAndRestart.svg`; also: `/expui/actions/restartStop.svg`
+- [x] `/actions/stopRefresh.svg`; also: `/expui/actions/stopRefresh.svg`
+- [x] `/actions/suggestedRefactoringBulb.svg`; also: `/expui/actions/suggestedRefactoringBulb.svg`
+- [x] `/actions/syncPanels.svg`
+- [x] `/expui/actions/unshare.svg`
+- [x] `/expui/actions/viewAsImage.svg`
+- [x] `/actions/words.svg`; also: `/actions/wordsHovered.svg`, `/actions/wordsSelected.svg`, `/expui/inline/exactWords.svg`; sister: apps/words
+- [x] `/codeStyle/AddNewSectionRule.svg`
+- [x] `/expui/duplicates/sendToTheLeft.svg`
+- [x] `/expui/duplicates/sendToTheLeftGrayed.svg`
+- [x] `/expui/duplicates/sendToTheRight.svg`
+- [x] `/expui/duplicates/sendToTheRightGrayed.svg`
+- [x] `/general/addJdk.svg`
+- [x] `/general/arrowDownSmall.svg` (9×5)
+- [x] `/general/arrowLeft.svg`; also: `/general/chevron-left.svg`, `/actions/arrowCollapse.svg`, `/expui/general/chevronLeft.svg`
+- [x] `/general/arrowRight.svg`
+- [x] `/general/arrowSplitCenterH.svg`
+- [x] `/general/arrowSplitCenterV.svg`
+- [x] `/general/buttonDropTriangle.svg` (8×4)
+- [x] `/general/chevron-right.svg`; also: `/expui/general/chevronRight.svg`
+- [x] `/expui/general/chevronDownLargeWhite.svg`
+- [x] `/general/debugDisabled.svg`; also: `/expui/general/debugDisabled.svg`, `/rider/general/debugDisabled.svg`, `/rider/expui/general/debugDisabled.svg`
+- [x] `/general/drag.svg`; also: `/expui/general/drag.svg`, `/rider/general/drag.svg`, `/rider/expui/general/drag.svg`
+- [x] `/general/dropdown.svg` **[overlay]**; also: `/expui/general/dropdown.svg`; sister: actions/menu/dropdown
+- [x] `/general/dropdownGutter.svg` (13×13); also: `/expui/general/dropdownGutter.svg`
+- [x] `/expui/general/editorOnly.svg`; also: `/general/layoutEditorOnly.svg`
+- [x] `/expui/general/editorPreview.svg`; also: `/general/layoutEditorPreview.svg`
+- [x] `/expui/general/editorPreviewVertical.svg`
+- [x] `/general/ellipsis.svg` (9×9)
 
 ## D04: Editor, actions and general controls (4 of 5)
 

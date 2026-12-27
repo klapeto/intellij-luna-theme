@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/restart-frame.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back14-top-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back14-middle-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back14-bottom-f" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back14-arrows12-arrows67-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0.35" y="0.35" width="11.3" height="3.3" style="fill:#000000;stroke:#000000;stroke-width:0.7" />
+  </g>
+  <g>
+   <rect x="0.35" y="5.35" width="11.3" height="3.3" style="fill:#000000;stroke:#000000;stroke-width:0.7" />
+  </g>
+  <g>
+   <rect x="0.35" y="10.35" width="11.3" height="3.3" style="fill:#000000;stroke:#000000;stroke-width:0.7" />
+  </g>
+  <g>
+   <g transform="translate(10.8398,10.3000) scale(0.62279,0.62279) translate(-7.5067,-7.5467)">
+    <g>
+     <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)">
+      <path d="M8 46 C8 24 22 14 40 14 H58 V2 L88 24 L58 46 V34 H42 C34 34 28 38 28 46 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M92 54 C92 76 78 86 60 86 H42 V98 L12 76 L42 54 V66 H58 C66 66 72 62 72 54 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-top">
+   <rect x="0.35" y="0.35" width="11.3" height="3.3" style="fill:url(#back14-top-f);stroke:#996600;stroke-width:0.7" />
+  </g>
+  <g id="back14-middle">
+   <rect x="0.35" y="5.35" width="11.3" height="3.3" style="fill:url(#back14-middle-f);stroke:#003399;stroke-width:0.7" />
+  </g>
+  <g id="back14-bottom">
+   <rect x="0.35" y="10.35" width="11.3" height="3.3" style="fill:url(#back14-bottom-f);stroke:#003399;stroke-width:0.7" />
+  </g>
+  <g id="back14-arrows">
+   <g transform="translate(10.8398,10.3000) scale(0.62279,0.62279) translate(-7.5067,-7.5467)">
+    <g id="back14-arrows12-arrows">
+     <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)">
+      <path d="M8 46 C8 24 22 14 40 14 H58 V2 L88 24 L58 46 V34 H42 C34 34 28 38 28 46 z" style="fill:url(#back14-arrows12-arrows67-g);stroke:#006600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M92 54 C92 76 78 86 60 86 H42 V98 L12 76 L42 54 V66 H58 C66 66 72 62 72 54 z" style="fill:url(#back14-arrows12-arrows67-g);stroke:#006600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

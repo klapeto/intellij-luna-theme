@@ -109,6 +109,29 @@ def split(name, front, box=(0, 0, 15, 15), drop=()):
     return out
 
 
+def _report_thinned(g, name, limit):
+    """Say so when the stroke limit makes lines of the sister's 16 px drawing thinner (AGENTS.md)."""
+    found = []
+
+    def walk(e, k, width, stroke):
+        if not isinstance(e.tag, str) or e.tag == ip._q('defs'):
+            return
+        k *= ip._scale(e.get('transform'))
+        d = ip._style(e)
+        width = d.get('stroke-width') or e.get('stroke-width') or width
+        stroke = d.get('stroke') or e.get('stroke') or stroke
+        if e.tag.split('}')[-1] in ip.SHAPES and stroke not in (None, 'none'):
+            w = float(re.match(r'[\d.eE+-]+', width or '1')[0]) * k
+            if w > limit * 1.1:
+                found.append(w)
+        for c in e:
+            walk(c, k, width, stroke)
+    walk(g, 1, None, None)
+    if found:
+        print(f'THINNED {os.path.basename(name)} ({g.get("id")}): {len(found)} line(s), up to {max(found):.2f} px, cut to {limit} px; '
+              'compare with the .16.svg at 16 px, keep them with glyph=')
+
+
 def whole(name, id, keep=(), drop=(), strokes=ip.STROKES_16):
     """A 16 px sister icon, or some elements of it, exactly where they are."""
     r, vb = ip.load(pick(name, keep, drop))
@@ -117,6 +140,7 @@ def whole(name, id, keep=(), drop=(), strokes=ip.STROKES_16):
     r = ip._prefix(r, f'{id}{ip._count[0]}-')
     g = ET.Element(ip._q('g'), {'id': id})
     g.extend(list(r))
+    _report_thinned(g, name, strokes[1])
     ip._clamp(g, 1, *strokes)
     return g
 
@@ -184,11 +208,15 @@ class Port:
 
     def icon(self, name, sister, top=(), drop=(), then=(), full=False, inner=None, left=False, glyph=None):
         """The sister's 16 px icon. top, then: ids that form a second and a third object in front.
-        full: enlarge it to 15 px. inner, left: internal shadow of these objects, see lift(). glyph: see compose()."""
+        full: enlarge it to 15 px. inner, left: internal shadow of these objects, see lift().
+        glyph: see compose(); a stroke-exception line in the sister's drawing is taken over by itself."""
         src = source(sister)
         ids = [e.get('id') for e in ip.load(src)[0].iter()]
         for i in [*top, *drop, *then]:
             assert i in ids, f'{src} has no {i}'
+        if not glyph:                        # strokes over 1 px that the sister allows in this drawing stay
+            m = re.search(r'luna: stroke-exception: (.*?) -->', (SISTER / f'icons-svg/{src}.svg').read_text(encoding='utf-8'))
+            glyph = m and m[1]
         w = GLYPH if glyph else ip.STROKES_16
         objs = [whole(src, 'back', drop=[*drop, *top, *then], strokes=w)]
         objs += [whole(src, n, keep=k, drop=drop, strokes=w) for n, k in (('front', top), ('top', then)) if k]

@@ -47,6 +47,7 @@ LEFT_OUT = [
     ('Godot engine node types', r'/godot_editor/'),
     ('Icon set for the branding of GitHub Actions', r'^/icons/action/'),
     ('Internal tools of the IDE developers', r'^/com/intellij/internal/'),
+    ('Separator lines, 2 px wide', r'^/general/(divider|dropPlace)\.svg$'),
 ]
 # Batches of drawings in order of priority: (title, pattern on path or "jar:" + plugin folder)
 TOPICS = [

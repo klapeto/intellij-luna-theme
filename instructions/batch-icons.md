@@ -44,6 +44,8 @@ option), and `<scratch>` a temporary directory outside the repository.
    AGENTS.md ("Checking"). Add the outer shadow, except to line icons ("Shadows"), look at the final SVGs at 16 and 64 px next to
    existing icons, and copy them to `src/main/resources/images/<folder>/<name>.svg`
    with `cp -n`, after making sure that no file has that name.
+   Compare every icon that has a `.16.svg` with it at 16 px, side by side, and act on each
+   `THINNED` line the library prints (AGENTS.md, "The sister's 16 px drawing stays as it is").
    Sizes: a line with a size, such as (12×12), is drawn smaller by the IDE. The
    theme's icons are 16×16; use the smaller size only if the maintainer asks.
 6. **Map.** `B map D03 --to /expui/actions/addLink.svg=actions/edit/add-link … -n`,
