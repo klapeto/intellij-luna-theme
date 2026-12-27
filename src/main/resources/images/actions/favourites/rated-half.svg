@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/favourites/rated-half.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back6-linearGradient1019">
+   <stop id="back6-stop1015" offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0.2" id="back6-stop1031" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0.40000001" id="back6-stop1023" />
+   <stop id="back6-stop1033" offset="0.60000002" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop id="back6-stop1029" offset="0.80000001" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop id="back6-stop1017" offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.97265847,0,0,0.97265847,4.0975415,5.7097235)" gradientUnits="userSpaceOnUse" y2="10.641655" x2="18.747946" y1="35" x1="57.567711" id="back6-linearGradient1021" xlink:href="#back6-linearGradient1019" />
+ </defs>
+ <g id="back">
+  <g id="back6-layer1" transform="translate(-12.567709)">
+   <g transform="matrix(1.0240214,0,0,1.0240214,-4.441224,-5.8515273)" id="back6-g1005">
+    <g id="back6-g3" transform="matrix(0.32604495,0,0,0.32604495,11.195301,3.8521055)">
+     <path id="back6-path1035" style="fill:url(#back6-linearGradient1021);fill-opacity:1;stroke:none;stroke-width:0.972659;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 39.03989,6.6679171 c -0.931296,0.031859 -1.866358,0.5499827 -2.101854,1.4438327 L 33.342759,21.758544 19.726482,20.785817 c -2.124668,-0.151762 -2.806709,2.668255 -0.972728,3.89091 l 11.670822,7.781819 -5.348093,12.157186 c -0.846511,1.923892 1.316364,4.138772 3.402639,2.431819 L 39.148607,38.317799 V 6.6717317 c -0.03641,-2.497e-4 -0.07226,-0.00506 -0.108717,-0.00381 z" />
+     <path style="fill:none;stroke:#ffffff;stroke-width:1.95308;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 37.879071,7.0526927 34.133962,23.088596 18.429397,21.265484" id="back6-path1037" />
+     <g id="back6-path1-3-5">
+      <path style="color:#000000;fill:#ffff99;fill-rule:evenodd;stroke-linecap:round;-inkscape-stroke:none" d="M 26.911804,47.168128 39.25143,36.641249" id="back6-path2" />
+      <path id="back6-path3" style="color:#000000;fill:#ffff99;fill-rule:evenodd;stroke-linecap:round;-inkscape-stroke:none" d="m 39.148607,35.689527 a 0.97654003,0.97654003 0 0 0 -0.532139,0.209804 L 26.278087,46.425768 a 0.97654003,0.97654003 0 0 0 -0.110624,1.377077 0.97654003,0.97654003 0 0 0 1.377077,0.10681 l 11.604067,-9.897026 z" />
+     </g>
+     <path style="fill:none;stroke:#ffffff;stroke-width:1.83777;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 25.451907,46.334878 31.999413,31.93992" id="back6-path1043" />
+     <path style="fill:#ffff99;fill-rule:evenodd;stroke:#ffff99;stroke-width:1.95308;stroke-linecap:round;stroke-dasharray:none" d="M 17.858874,23.317206 31.999413,31.93992" id="back6-path1-3" />
+     <path style="fill:none;fill-opacity:1;stroke:#996600;stroke-width:1.46461119;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 33.343152,21.758588 36.261128,8.6276988 c 0.637069,-2.8668122 4.802079,-2.956728 5.349622,0 l 2.431646,13.1308892 13.617219,-1.458987 c 2.940908,-0.315098 4.594235,3.354463 1.458988,5.349622 l -10.699243,6.808608 4.863292,11.671903 c 1.091948,2.620679 -1.669747,5.354469 -4.376962,2.917975 l -9.726586,-8.753927 -9.726585,8.267598 c -3.283783,2.791215 -5.929656,0.328566 -4.376963,-2.917976 L 30.425178,32.457831 19.239605,25.649223 c -3.097116,-1.885203 -2.266334,-5.779468 1.458988,-5.349622 z" id="back6-path997" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

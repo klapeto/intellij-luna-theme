@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/favourites/like-liked.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back1-heart76-h" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9980;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b30000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.15625,0.15625) translate(-50.0000,-51.5000)">
+    <path d="M50 94 C20 68 4 52 4 31 C4 6 38 0 50 25 C62 0 96 6 96 31 C96 52 80 68 50 94 z" style="fill:#000000;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-heart">
+   <g transform="translate(7.5000,7.5000) scale(0.15625,0.15625) translate(-50.0000,-51.5000)">
+    <path d="M50 94 C20 68 4 52 4 31 C4 6 38 0 50 25 C62 0 96 6 96 31 C96 52 80 68 50 94 z" style="fill:url(#back1-heart76-h);stroke:#800000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M14 32 C14 18 24 13 33 16" style="fill:none;stroke:#ffe0d6;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

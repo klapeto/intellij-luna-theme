@@ -31,6 +31,45 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D06, tool windows, notifications and status, part 1: 17 icons, 36 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D06"
+- **New designs, 11:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/favourites/dislike`, `actions/favourites/dislike-off`, `actions/favourites/like-off`, `actions/favourites/rated-quarter`, `actions/favourites/rated-three-quarters`, `actions/player/media-record-off`, `actions/symbols/dot`, `actions/view/view-syntax`, `objects/gift`, `objects/scope`, `objects/scope-shared`.
+- **Pictures the sister already had, 6:** `actions/favourites/like-liked`, `actions/favourites/rated-half`, `actions/folder/folder-open-recent`, `actions/player/media-record` from their `.16.svg`; `actions/comment/edit-comment` and `network/cloud` have none and were scaled down from the master.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for the heart outlines, the partly filled stars (as `rating-off`) and the braces of `view-syntax`. Internal shadow, blurred: the pencil of `edit-comment` and the hand of `scope-shared`, as in the sister's masters.
+- **Choices:** like and dislike are a heart and a broken heart, because the sister rules forbid hands: outline for not chosen, red for chosen. The four frames of the macro recording are two lit and two unlit record discs, so it blinks. Highlighting level: eye for all problems, eye with braces for syntax only, crossed-out eye for none. `rating2` and `rating3` share the half star. `errorPoint` gets the error disc.
+- **Left out, 1 path:** `/ide/NavBarSeparator.svg`, a separator 5 px wide; a 16 px icon would push the navigation bar apart. `icon-batches.py` now leaves it out.
+- **Mapped:**
+  - `actions/comment/edit-comment`: `/ide/feedback.svg`
+  - `actions/favourites/dislike`: `/ide/dislikeSelected.svg`
+  - `actions/favourites/dislike-off`: `/ide/dislike.svg`, `/ide/dislikeDimmed.svg`
+  - `actions/favourites/like-liked`: `/ide/likeSelected.svg`
+  - `actions/favourites/like-off`: `/ide/like.svg`, `/ide/likeDimmed.svg`
+  - `actions/favourites/rated-half`: `/ide/rating2.svg`, `/ide/rating3.svg`
+  - `actions/favourites/rated-quarter`: `/ide/rating1.svg`
+  - `actions/favourites/rated-three-quarters`: `/ide/rating4.svg`
+  - `actions/folder/folder-open-recent`: `/ide/runAnything/openRecentProject.svg`
+  - `actions/navigation/external-link`: `/ide/externalLinkArrowWhite.svg`, `/expui/ide/externalLinkWhite.svg`
+  - `actions/navigation/pan-down`: `/ide/notification/dropTriangle.svg`
+  - `actions/navigation/pan-end`: `/ide/link.svg`
+  - `actions/navigation/pan-vertical`: `/ide/statusbar_arrows.svg`
+  - `actions/player/media-record`: `/ide/macro/recording_1.svg`, `/ide/macro/recording_2.svg`
+  - `actions/player/media-record-off`: `/ide/macro/recording_3.svg`, `/ide/macro/recording_4.svg`
+  - `actions/symbols/dot`: `/ide/grayDot.svg`, `/icons/localChanges.svg`, `/icons/expui/localChanges.svg`
+  - `actions/symbols/error`: `/ide/errorPoint.svg`
+  - `actions/symbols/eye`: `/ide/hectorOn.svg`
+  - `actions/view/view-hidden`: `/ide/hectorOff.svg`
+  - `actions/view/view-syntax`: `/ide/hectorSyntax.svg`
+  - `network/cloud`: `/expui/build/completionCloud.svg`
+  - `objects/gift`: `/ide/gift.svg`, `/expui/ide/gift.svg`
+  - `objects/scope`: `/ide/localScope.svg`, `/expui/ide/localScope.svg`, `/ide/localScopeAction.svg`
+  - `objects/scope-shared`: `/expui/ide/sharedScope.svg`
+  - `places/home`: `/expui/build/completionLocalCache.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the IDE draws `errorPoint` (6 px), `grayDot`, `link`, `statusbar_arrows` and `dropTriangle` much smaller than 16 px.
+
 ### 2026-12-27 — places/folder-android, places/folder-module, places/folder-project, places/folder-windows — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -11,10 +11,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
-| **D**: new picture for missing IDE icons | 3785 | 3785 | 6287 |
+| **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 397 icons for 2173 IDE paths. The number of D designs is an upper limit: many
+Already done: 414 icons for 2209 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -70,7 +70,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Internal tools of the IDE developers | 28 |
 | Pictures larger than 24 px (illustrations and large logos) | 321 |
 | Logos of Godot and Xcode | 10 |
-| Separator lines, 2 px wide | 2 |
+| Narrow separators, 2 to 5 px wide | 3 |
 | Blank icons | 41 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
@@ -85,7 +85,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D03 (done) | Editor, actions and general controls (3 of 5) | 38 | 70 |
 | D04 (done) | Editor, actions and general controls (4 of 5) | 39 | 61 |
 | D05 (done) | Editor, actions and general controls (5 of 5) | 37 | 87 |
-| D06 | Tool windows, notifications and status (1 of 3) | 31 | 37 |
+| D06 (done) | Tool windows, notifications and status (1 of 3) | 30 | 36 |
 | D07 | Tool windows, notifications and status (2 of 3) | 31 | 66 |
 | D08 | Tool windows, notifications and status (3 of 3) | 31 | 61 |
 | D09 | Gutter, hierarchy and code symbols (1 of 5) | 42 | 92 |
@@ -388,37 +388,36 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D06: Tool windows, notifications and status (1 of 3)
 
-- [ ] `/expui/build/completionCloud.svg`
-- [ ] `/expui/build/completionLocalCache.svg`
-- [ ] `/ide/dislike.svg` (20×20)
-- [ ] `/ide/dislikeDimmed.svg` (20×20)
-- [ ] `/ide/dislikeSelected.svg` (20×20)
-- [ ] `/ide/errorPoint.svg` (6×6)
-- [ ] `/ide/externalLinkArrowWhite.svg` (14×14); also: `/expui/ide/externalLinkWhite.svg`
-- [ ] `/ide/feedback.svg`
-- [ ] `/ide/gift.svg`; also: `/expui/ide/gift.svg`
-- [ ] `/ide/grayDot.svg`; also: `/icons/localChanges.svg`, `/icons/expui/localChanges.svg`
-- [ ] `/ide/hectorOff.svg`
-- [ ] `/ide/hectorOn.svg`
-- [ ] `/ide/hectorSyntax.svg`
-- [ ] `/ide/like.svg` (20×20)
-- [ ] `/ide/likeDimmed.svg` (20×20)
-- [ ] `/ide/likeSelected.svg` (20×20)
-- [ ] `/ide/link.svg` (12×12); sister: actions/network/link
-- [ ] `/ide/localScope.svg`; also: `/expui/ide/localScope.svg`, `/ide/localScopeAction.svg`
-- [ ] `/ide/macro/recording_1.svg`
-- [ ] `/ide/macro/recording_2.svg`
-- [ ] `/ide/macro/recording_3.svg`
-- [ ] `/ide/macro/recording_4.svg`
-- [ ] `/ide/NavBarSeparator.svg` (5×15)
-- [ ] `/ide/notification/dropTriangle.svg`
-- [ ] `/ide/rating1.svg` (11×11)
-- [ ] `/ide/rating2.svg` (11×11)
-- [ ] `/ide/rating3.svg` (11×11)
-- [ ] `/ide/rating4.svg` (11×11)
-- [ ] `/ide/runAnything/openRecentProject.svg`
-- [ ] `/expui/ide/sharedScope.svg`
-- [ ] `/ide/statusbar_arrows.svg` (7×10)
+- [x] `/expui/build/completionCloud.svg`
+- [x] `/expui/build/completionLocalCache.svg`
+- [x] `/ide/dislike.svg` (20×20)
+- [x] `/ide/dislikeDimmed.svg` (20×20)
+- [x] `/ide/dislikeSelected.svg` (20×20)
+- [x] `/ide/errorPoint.svg` (6×6)
+- [x] `/ide/externalLinkArrowWhite.svg` (14×14); also: `/expui/ide/externalLinkWhite.svg`
+- [x] `/ide/feedback.svg`
+- [x] `/ide/gift.svg`; also: `/expui/ide/gift.svg`
+- [x] `/ide/grayDot.svg`; also: `/icons/localChanges.svg`, `/icons/expui/localChanges.svg`
+- [x] `/ide/hectorOff.svg`
+- [x] `/ide/hectorOn.svg`
+- [x] `/ide/hectorSyntax.svg`
+- [x] `/ide/like.svg` (20×20)
+- [x] `/ide/likeDimmed.svg` (20×20)
+- [x] `/ide/likeSelected.svg` (20×20)
+- [x] `/ide/link.svg` (12×12); sister: actions/network/link
+- [x] `/ide/localScope.svg`; also: `/expui/ide/localScope.svg`, `/ide/localScopeAction.svg`
+- [x] `/ide/macro/recording_1.svg`
+- [x] `/ide/macro/recording_2.svg`
+- [x] `/ide/macro/recording_3.svg`
+- [x] `/ide/macro/recording_4.svg`
+- [x] `/ide/notification/dropTriangle.svg`
+- [x] `/ide/rating1.svg` (11×11)
+- [x] `/ide/rating2.svg` (11×11)
+- [x] `/ide/rating3.svg` (11×11)
+- [x] `/ide/rating4.svg` (11×11)
+- [x] `/ide/runAnything/openRecentProject.svg`
+- [x] `/expui/ide/sharedScope.svg`
+- [x] `/ide/statusbar_arrows.svg` (7×10)
 
 ## D07: Tool windows, notifications and status (2 of 3)
 

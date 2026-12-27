@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/player/media-record-off.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back9-disc16-disc81-linearGradient1024">
+   <stop style="stop-color:#282836;stop-opacity:1" offset="0" id="back9-disc16-disc81-stop1020" />
+   <stop style="stop-color:#9898a6;stop-opacity:1" offset="1" id="back9-disc16-disc81-stop1022" />
+  </linearGradient>
+  <linearGradient id="back9-disc16-disc81-linearGradient1018">
+   <stop style="stop-color:#282836;stop-opacity:1" offset="0" id="back9-disc16-disc81-stop1012" />
+   <stop id="back9-disc16-disc81-stop1014" offset="0.69999999" style="stop-color:#9898a6;stop-opacity:1" />
+   <stop style="stop-color:#c1c1cf;stop-opacity:1" offset="1" id="back9-disc16-disc81-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#back9-disc16-disc81-linearGradient1018" id="back9-disc16-disc81-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.5071635,0,0,2.5071635,26.535408,-7.2596157)" />
+  <linearGradient xlink:href="#back9-disc16-disc81-linearGradient1024" id="back9-disc16-disc81-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.91081534,0,0,0.91081534,-0.18737169,-0.08645755)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.00089,1.00089) translate(-7.4933,-7.4933)">
+    <g>
+     <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+      <g transform="translate(-12.567709)">
+       <circle cx="20.067709" cy="7.4999995" r="7.1310492" style="fill:#000000;stroke:#000000;stroke-width:0.737901;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-disc">
+   <g transform="translate(7.5000,7.5000) scale(1.00089,1.00089) translate(-7.4933,-7.4933)">
+    <g id="back9-disc16-disc">
+     <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+      <g id="back9-disc16-disc81-layer1" transform="translate(-12.567709)">
+       <path id="back9-disc16-disc81-path905" d="M 18.559603,10.858372 V 4.0212724 l 4.099453,3.646453 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <circle style="fill:url(#back9-disc16-disc81-linearGradient1492-3);fill-opacity:1;stroke:url(#back9-disc16-disc81-linearGradient903-3);stroke-width:0.737901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back9-disc16-disc81-path1464-9" cx="20.067709" cy="7.4999995" r="7.1310492" />
+      </g>
+     </g>
+    </g>
+    <g id="back9-disc16-glyph">
+     <circle cx="7.5" cy="7.5" r="3.1" style="fill:#ffffff;stroke:none;stroke-width:0" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
