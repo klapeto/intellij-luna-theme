@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/network/transfer.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back16-up21-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back16-down22-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(3.7500,6.4655) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+    <path d="M38 97 V38 H24 L50 3 L76 38 H62 V97 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g>
+   <g transform="translate(11.2500,8.5345) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+    <path d="M38 3 V62 H24 L50 97 L76 62 H62 V3 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back16-up">
+   <g transform="translate(3.7500,6.4655) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+    <path d="M38 97 V38 H24 L50 3 L76 38 H62 V97 z" style="fill:url(#back16-up21-a);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g id="back16-down">
+   <g transform="translate(11.2500,8.5345) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+    <path d="M38 3 V62 H24 L50 97 L76 62 H62 V3 z" style="fill:url(#back16-down22-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

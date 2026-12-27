@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 414 icons for 2209 IDE paths. The number of D designs is an upper limit: many
+Already done: 433 icons for 2275 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -86,7 +86,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D04 (done) | Editor, actions and general controls (4 of 5) | 39 | 61 |
 | D05 (done) | Editor, actions and general controls (5 of 5) | 37 | 87 |
 | D06 (done) | Tool windows, notifications and status (1 of 3) | 30 | 36 |
-| D07 | Tool windows, notifications and status (2 of 3) | 31 | 66 |
+| D07 (done) | Tool windows, notifications and status (2 of 3) | 31 | 66 |
 | D08 | Tool windows, notifications and status (3 of 3) | 31 | 61 |
 | D09 | Gutter, hierarchy and code symbols (1 of 5) | 42 | 92 |
 | D10 | Gutter, hierarchy and code symbols (2 of 5) | 42 | 47 |
@@ -421,37 +421,37 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D07: Tool windows, notifications and status (2 of 3)
 
-- [ ] `/ide/upDown.svg`
-- [ ] `/images/expui/transfer.svg`; also: `/images/transferToolWindow.svg`, `/expui/toolwindows/dataflow.svg`, `/toolwindows/toolWindowAnalyzeDataflow.svg`, `/images/expui/transfer@20x20.svg`, `/expui/toolwindows/dataflow@20x20.svg`
-- [ ] `/images/expui/webServer.svg`; also: `/images/webServerToolWindow.svg`, `/expui/toolwindows/webServer.svg`, `/toolwindows/toolWindowServer.svg`, `/images/expui/webServer@20x20.svg`, `/expui/toolwindows/webServer@20x20.svg`
-- [ ] `/process/progressPauseHover.svg` (14×14); also: `/expui/progress/pauseHovered.svg`, `/process/progressPauseSmallHover.svg`
-- [ ] `/process/progressResumeHover.svg` (14×14); also: `/expui/progress/resumeHovered.svg`, `/process/progressResumeSmallHover.svg`
-- [ ] `/process/step_1.svg`
-- [ ] `/process/step_2.svg`
-- [ ] `/process/step_3.svg`
-- [ ] `/process/step_4.svg`
-- [ ] `/process/step_5.svg`
-- [ ] `/process/step_6.svg`
-- [ ] `/process/step_7.svg`
-- [ ] `/process/step_8.svg`
-- [ ] `/process/step_mask.svg`
-- [ ] `/process/step_passive.svg`
-- [ ] `/process/stopHovered.svg` (14×14); also: `/process/stopSmallHovered.svg`, `/expui/progress/stopHovered.svg`
-- [ ] `/scope/production.svg`; also: `/nodes/configFolder.svg`, `/expui/build/taskGroup.svg`
-- [ ] `/scope/scratches.svg`; also: `/expui/fileTypes/scratches.svg`
-- [ ] `/status/failedInProgress.svg`; also: `/expui/status/failedInProgress.svg`
-- [ ] `/expui/toolwindows/ant.svg`; also: `/toolwindows/toolWindowAnt.svg`, `/expui/toolwindows/ant@20x20.svg`
-- [ ] `/expui/toolwindows/changes.svg`; also: `/expui/toolwindows/changes@20x20.svg`
-- [ ] `/expui/toolwindows/debug.svg`; also: `/toolwindows/toolWindowDebugger.svg`, `/expui/toolwindows/debug@20x20.svg`
-- [ ] `/expui/toolwindows/dependencies.svg`; also: `/expui/toolwindows/dependencies@20x20.svg`
-- [ ] `/toolwindows/errorEvents.svg` (13×13); same name: `/ide/notification/errorEvents.svg`
-- [ ] `/expui/toolwindows/hierarchy.svg`; also: `/toolwindows/toolWindowHierarchy.svg`, `/expui/toolwindows/hierarchy@20x20.svg`
-- [ ] `/toolwindows/infoEvents.svg` (13×13); same name: `/ide/notification/infoEvents.svg`
-- [ ] `/expui/toolwindows/meetNewUi.svg`; also: `/expui/toolwindows/meetNewUi@20x20.svg`
-- [ ] `/expui/toolwindows/messages.svg`; also: `/expui/toolwindows/messages@20x20.svg`
-- [ ] `/toolwindows/noEvents.svg` (13×13); same name: `/ide/notification/noEvents.svg`
-- [ ] `/expui/toolwindows/palette.svg`; also: `/toolwindows/toolWindowPalette.svg`, `/expui/toolwindows/palette@20x20.svg`
-- [ ] `/toolwindows/problemsEmpty.svg` (13×13)
+- [x] `/ide/upDown.svg`
+- [x] `/images/expui/transfer.svg`; also: `/images/transferToolWindow.svg`, `/expui/toolwindows/dataflow.svg`, `/toolwindows/toolWindowAnalyzeDataflow.svg`, `/images/expui/transfer@20x20.svg`, `/expui/toolwindows/dataflow@20x20.svg`
+- [x] `/images/expui/webServer.svg`; also: `/images/webServerToolWindow.svg`, `/expui/toolwindows/webServer.svg`, `/toolwindows/toolWindowServer.svg`, `/images/expui/webServer@20x20.svg`, `/expui/toolwindows/webServer@20x20.svg`
+- [x] `/process/progressPauseHover.svg` (14×14); also: `/expui/progress/pauseHovered.svg`, `/process/progressPauseSmallHover.svg`
+- [x] `/process/progressResumeHover.svg` (14×14); also: `/expui/progress/resumeHovered.svg`, `/process/progressResumeSmallHover.svg`
+- [x] `/process/step_1.svg`
+- [x] `/process/step_2.svg`
+- [x] `/process/step_3.svg`
+- [x] `/process/step_4.svg`
+- [x] `/process/step_5.svg`
+- [x] `/process/step_6.svg`
+- [x] `/process/step_7.svg`
+- [x] `/process/step_8.svg`
+- [x] `/process/step_mask.svg`
+- [x] `/process/step_passive.svg`
+- [x] `/process/stopHovered.svg` (14×14); also: `/process/stopSmallHovered.svg`, `/expui/progress/stopHovered.svg`
+- [x] `/scope/production.svg`; also: `/nodes/configFolder.svg`, `/expui/build/taskGroup.svg`
+- [x] `/scope/scratches.svg`; also: `/expui/fileTypes/scratches.svg`
+- [x] `/status/failedInProgress.svg`; also: `/expui/status/failedInProgress.svg`
+- [x] `/expui/toolwindows/ant.svg`; also: `/toolwindows/toolWindowAnt.svg`, `/expui/toolwindows/ant@20x20.svg`
+- [x] `/expui/toolwindows/changes.svg`; also: `/expui/toolwindows/changes@20x20.svg`
+- [x] `/expui/toolwindows/debug.svg`; also: `/toolwindows/toolWindowDebugger.svg`, `/expui/toolwindows/debug@20x20.svg`
+- [x] `/expui/toolwindows/dependencies.svg`; also: `/expui/toolwindows/dependencies@20x20.svg`
+- [x] `/toolwindows/errorEvents.svg` (13×13); same name: `/ide/notification/errorEvents.svg`
+- [x] `/expui/toolwindows/hierarchy.svg`; also: `/toolwindows/toolWindowHierarchy.svg`, `/expui/toolwindows/hierarchy@20x20.svg`
+- [x] `/toolwindows/infoEvents.svg` (13×13); same name: `/ide/notification/infoEvents.svg`
+- [x] `/expui/toolwindows/meetNewUi.svg`; also: `/expui/toolwindows/meetNewUi@20x20.svg`
+- [x] `/expui/toolwindows/messages.svg`; also: `/expui/toolwindows/messages@20x20.svg`
+- [x] `/toolwindows/noEvents.svg` (13×13); same name: `/ide/notification/noEvents.svg`
+- [x] `/expui/toolwindows/palette.svg`; also: `/toolwindows/toolWindowPalette.svg`, `/expui/toolwindows/palette@20x20.svg`
+- [x] `/toolwindows/problemsEmpty.svg` (13×13)
 
 ## D08: Tool windows, notifications and status (3 of 3)
 

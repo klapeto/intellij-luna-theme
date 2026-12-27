@@ -31,6 +31,47 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D07, tool windows, notifications and status, part 2: 19 icons, 66 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D07"
+- **New designs, 19:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/hierarchy`, `actions/network/transfer`, `actions/notification/notification-blank`, `actions/notification/notification-error`, `actions/notification/notification-info`, `actions/run/run-error`, `apps/console-recent`, `network/web-server`, `objects/ant`, `objects/gears`, `status/process/process-idle`, `status/process/process-working-1` to `-8`.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for the `process-*` rings (small balls, as in the sister at 16 px) and the lines of `hierarchy`. Internal shadow, blurred: `web-server`, `console-recent` and `run-error`, as in the sister's masters.
+- **Choices:** hovered progress buttons get the normal pause, start and stop. `step_mask` shares `process-idle` with `step_passive`. Production code and task groups get the gears, scratch files the console with a clock, "messages" the lines of `view-list-text`, the form designer's palette the tools, "Meet the new UI" the wand like "enable new UI". A test run that has failed but still goes on gets `run-error`.
+- **Mapped:**
+  - `actions/code/dependency-analyzer`: `/expui/toolwindows/dependencies.svg`, `/expui/toolwindows/dependencies@20x20.svg`
+  - `actions/code/hierarchy`: `/expui/toolwindows/hierarchy.svg`, `/toolwindows/toolWindowHierarchy.svg`, `/expui/toolwindows/hierarchy@20x20.svg`
+  - `actions/debug/bug`: `/expui/toolwindows/debug.svg`, `/toolwindows/toolWindowDebugger.svg`, `/expui/toolwindows/debug@20x20.svg`
+  - `actions/network/transfer`: `/ide/upDown.svg`, `/images/expui/transfer.svg`, `/images/transferToolWindow.svg`, `/expui/toolwindows/dataflow.svg`, `/toolwindows/toolWindowAnalyzeDataflow.svg`, `/images/expui/transfer@20x20.svg`, `/expui/toolwindows/dataflow@20x20.svg`
+  - `actions/notification/notification-blank`: `/toolwindows/noEvents.svg`, `/ide/notification/noEvents.svg`
+  - `actions/notification/notification-error`: `/toolwindows/errorEvents.svg`, `/ide/notification/errorEvents.svg`
+  - `actions/notification/notification-info`: `/toolwindows/infoEvents.svg`, `/ide/notification/infoEvents.svg`
+  - `actions/player/pause`: `/process/progressPauseHover.svg`, `/expui/progress/pauseHovered.svg`, `/process/progressPauseSmallHover.svg`
+  - `actions/player/start`: `/process/progressResumeHover.svg`, `/expui/progress/resumeHovered.svg`, `/process/progressResumeSmallHover.svg`
+  - `actions/player/stop`: `/process/stopHovered.svg`, `/process/stopSmallHovered.svg`, `/expui/progress/stopHovered.svg`
+  - `actions/run/run-error`: `/status/failedInProgress.svg`, `/expui/status/failedInProgress.svg`
+  - `actions/symbols/warning`: `/toolwindows/problemsEmpty.svg`
+  - `actions/vcs/vcs-diff`: `/expui/toolwindows/changes.svg`, `/expui/toolwindows/changes@20x20.svg`
+  - `actions/window/view-list-text`: `/expui/toolwindows/messages.svg`, `/expui/toolwindows/messages@20x20.svg`
+  - `apps/console-recent`: `/scope/scratches.svg`, `/expui/fileTypes/scratches.svg`
+  - `network/web-server`: `/images/expui/webServer.svg`, `/images/webServerToolWindow.svg`, `/expui/toolwindows/webServer.svg`, `/toolwindows/toolWindowServer.svg`, `/images/expui/webServer@20x20.svg`, `/expui/toolwindows/webServer@20x20.svg`
+  - `objects/ant`: `/expui/toolwindows/ant.svg`, `/toolwindows/toolWindowAnt.svg`, `/expui/toolwindows/ant@20x20.svg`
+  - `objects/gears`: `/scope/production.svg`, `/nodes/configFolder.svg`, `/expui/build/taskGroup.svg`
+  - `objects/tools`: `/expui/toolwindows/palette.svg`, `/toolwindows/toolWindowPalette.svg`, `/expui/toolwindows/palette@20x20.svg`
+  - `objects/wand`: `/expui/toolwindows/meetNewUi.svg`, `/expui/toolwindows/meetNewUi@20x20.svg`
+  - `status/process/process-idle`: `/process/step_mask.svg`, `/process/step_passive.svg`
+  - `status/process/process-working-1`: `/process/step_1.svg`
+  - `status/process/process-working-2`: `/process/step_2.svg`
+  - `status/process/process-working-3`: `/process/step_3.svg`
+  - `status/process/process-working-4`: `/process/step_4.svg`
+  - `status/process/process-working-5`: `/process/step_5.svg`
+  - `status/process/process-working-6`: `/process/step_6.svg`
+  - `status/process/process-working-7`: `/process/step_7.svg`
+  - `status/process/process-working-8`: `/process/step_8.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** `actions/symbols/dot` of D06 is nearly the same as the sister's older `actions/system/notification-progress-inactive`.
+
 ### 2026-12-27 — D06, tool windows, notifications and status, part 1: 17 icons, 36 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
