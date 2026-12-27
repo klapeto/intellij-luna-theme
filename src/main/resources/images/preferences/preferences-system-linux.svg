@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/preferences/preferences-system-linux.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back19-p1-b" x1="0" y1="0" x2="1" y2="0.8">
+   <stop offset="0" stop-color="#666666" />
+   <stop offset="0.35" stop-color="#333333" />
+   <stop offset="1" stop-color="#000000" />
+  </linearGradient>
+  <linearGradient id="back19-p1-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.6" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ccccff" />
+  </linearGradient>
+  <linearGradient id="back19-p1-o" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset="0.45" stop-color="#ffcc00" />
+   <stop offset="1" stop-color="#ff9933" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="matrix(0.32832,0,0,0.32832,0.1129,-0.1231)">
+   <path d="M22.5,1 C16,1 13.6,5.8 14,12 C14.4,18 8.4,22 6.6,31 C5.4,37 8.6,43 14,43.6 H31 C36.4,43 39.6,37 38.4,31 C36.6,22 30.6,18 31,12 C31.4,5.8 29,1 22.5,1 Z" style="fill:#000000;stroke:#000000;stroke-width:1.2;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M8.6,31.4 C10.4,30.4 12,31.4 13.4,34 L17.2,40.4 C18.8,43.4 16.4,46 13,45.4 L4.2,43.8 C1.4,43.2 1.6,41 2.6,39 C3.4,37.2 2.4,35.4 3.6,34.4 C4.8,33.4 6.8,33 8.6,31.4 Z" style="fill:#000000;stroke:#000000;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M36.4,31.4 C34.6,30.4 33,31.4 31.6,34 L27.8,40.4 C26.2,43.4 28.6,46 32,45.4 L40.8,43.8 C43.6,43.2 43.4,41 42.4,39 C41.6,37.2 42.6,35.4 41.4,34.4 C40.2,33.4 38.2,33 36.4,31.4 Z" style="fill:#000000;stroke:#000000;stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back19-penguin" transform="matrix(0.32832,0,0,0.32832,0.1129,-0.1231)">
+   <path d="M22.5,1 C16,1 13.6,5.8 14,12 C14.4,18 8.4,22 6.6,31 C5.4,37 8.6,43 14,43.6 H31 C36.4,43 39.6,37 38.4,31 C36.6,22 30.6,18 31,12 C31.4,5.8 29,1 22.5,1 Z" fill="url(#back19-p1-b)" stroke="#000000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M22.5,16 C16.8,17.6 12.4,25 12.4,32 C12.4,39 16.6,42 22.5,42 C28.4,42 32.6,39 32.6,32 C32.6,25 28.2,17.6 22.5,16 Z" fill="url(#back19-p1-w)" />
+   <path d="M16.4,5.5 C17.2,3.6 18.8,2.6 21,2.4" fill="none" stroke="#9999cc" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M8.8,31 C9.8,26 12,23 14,20.6" fill="none" stroke="#666699" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+   <ellipse cx="19.3" cy="9.4" rx="2.7" ry="3.5" fill="#ffffff" />
+   <ellipse cx="25.8" cy="9.4" rx="2.7" ry="3.5" fill="#ffffff" />
+   <circle cx="20.2" cy="10" r="1.4" fill="#000000" />
+   <circle cx="24.9" cy="10" r="1.4" fill="#000000" />
+   <path d="M16.8,14 C18.6,12.4 20.6,11.4 22.5,11.4 C24.4,11.4 26.4,12.4 28.2,14 C26.8,16.6 24.6,18.2 22.5,18.2 C20.4,18.2 18.2,16.6 16.8,14 Z" fill="url(#back19-p1-o)" stroke="#996600" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:0.91375" />
+   <path d="M17.6,14.3 C20.6,15.8 24.4,15.8 27.4,14.3" fill="none" stroke="#996600" stroke-linejoin="round" stroke-linecap="round" style="stroke-width:0.91375" />
+   <path id="back19-p1-f" d="M8.6,31.4 C10.4,30.4 12,31.4 13.4,34 L17.2,40.4 C18.8,43.4 16.4,46 13,45.4 L4.2,43.8 C1.4,43.2 1.6,41 2.6,39 C3.4,37.2 2.4,35.4 3.6,34.4 C4.8,33.4 6.8,33 8.6,31.4 Z" fill="url(#back19-p1-o)" stroke="#996600" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M36.4,31.4 C34.6,30.4 33,31.4 31.6,34 L27.8,40.4 C26.2,43.4 28.6,46 32,45.4 L40.8,43.8 C43.6,43.2 43.4,41 42.4,39 C41.6,37.2 42.6,35.4 41.4,34.4 C40.2,33.4 38.2,33 36.4,31.4 Z" fill="url(#back19-p1-o)" stroke="#996600" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+ </g>
+</svg>

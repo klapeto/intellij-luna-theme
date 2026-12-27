@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 638 icons for 2831 IDE paths. The number of D designs is an upper limit: many
+Already done: 654 icons for 2907 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
 | Folder with the GitHub logo | 1 |
@@ -102,7 +103,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D13 (done) | Gutter, hierarchy and code symbols (5 of 5) | 42 | 91 |
 | D14 (done) | Run, debug, test and profile (1 of 3) | 37 | 68 |
 | D15 (done) | Run, debug, test and profile (2 of 3) | 36 | 67 |
-| D16 | Run, debug, test and profile (3 of 3) | 37 | 78 |
+| D16 (done) | Run, debug, test and profile (3 of 3) | 35 | 76 |
 | D17 | Version control, diff and review (1 of 3) | 30 | 48 |
 | D18 | Version control, diff and review (2 of 3) | 31 | 33 |
 | D19 | Version control, diff and review (3 of 3) | 31 | 41 |
@@ -790,43 +791,41 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D16: Run, debug, test and profile (3 of 3)
 
-- [ ] `/debugger/viewBreakpoints.svg`; also: `/expui/run/viewBreakpoints.svg`
-- [ ] `/debugger/watchLastReturnValue.svg`; also: `/expui/debugger/watchLastReturnValue.svg`
-- [ ] `/fileTypes/javaScript.svg`; also: `/expui/fileTypes/javaScript.svg`, `/icons/JavaScript_debug_configuration.svg`, `/icons/expui/javaScriptDebugConfiguration.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/js.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/js.svg`
-- [ ] `/icons/actions/debuggerSync.svg`; also: `/expui/debugger/debuggerSync.svg`
-- [ ] `/icons/expui/breakpointExceptionUnsuspendent.svg` (14×14)
-- [ ] `/icons/expui/breakpointExceptionUnsuspendentDisabled.svg` (14×14)
-- [ ] `/icons/expui/detach.svg`; also: `/rider/debugger/detach.svg`, `/rider/expui/debugger/detach.svg`
-- [ ] `/icons/expui/javaScriptRemote.svg`; also: `/icons/JavaScript_remote_debug_configuration.svg`
-- [ ] `/icons/pinToTop/unpinnedItem.svg`; also: `/expui/debugger/pinToTop/unpinnedItem.svg`
-- [ ] `/icons/returnValue.svg`; also: `/icons/expui/returnValue.svg`
-- [ ] `/icons/expui/sourceMapDisable.svg`
-- [ ] `/icons/statusNotRun.svg`; also: `/expui/run/testNotRunYet.svg`, `/runConfigurations/testNotRan.svg`
-- [ ] `/icons/stream_debugger.svg`; also: `/icons/expui/traceStream.svg`
-- [ ] `/icons/vagrant.svg`
-- [ ] `/icons/valueMuted.svg`; also: `/icons/expui/valueMuted.svg`
-- [ ] `/profiler/collapseNode.svg` (9×9); also: `/expui/profiler/collapseNode.svg`
-- [ ] `/profiler/expandNode.svg` (9×9); also: `/expui/profiler/expandNode.svg`
-- [ ] `/profiler/rec.svg` (12×12); also: `/expui/profiler/rec.svg`
-- [ ] `/expui/run/restartFailedTests.svg`; also: `/runConfigurations/rerunFailedTests.svg`
-- [ ] `/expui/run/testCustom.svg`; also: `/runConfigurations/testCustom.svg`
-- [ ] `/expui/run/testFailed.svg`; also: `/runConfigurations/testFailed.svg`, `/runConfigurations/toolbarFailed.svg`
-- [ ] `/expui/run/testIgnored.svg`; also: `/runConfigurations/testIgnored.svg`
-- [ ] `/expui/run/testPassedIgnored.svg`; also: `/runConfigurations/testPassedIgnored.svg`, `/runConfigurations/toolbarPassedIgnored.svg`
-- [ ] `/expui/run/testPaused.svg`; also: `/runConfigurations/testPaused.svg`
-- [ ] `/expui/run/testSkipped.svg`; also: `/runConfigurations/testSkipped.svg`, `/runConfigurations/toolbarSkipped.svg`
-- [ ] `/expui/run/testTerminated.svg`; also: `/runConfigurations/testTerminated.svg`, `/runConfigurations/toolbarTerminated.svg`
-- [ ] `/expui/run/testUnknown.svg`; also: `/runConfigurations/testUnknown.svg`
-- [ ] `/expui/run/widget/restart.svg`
-- [ ] `/runConfigurations/compound.svg`; also: `/expui/runConfigurations/compound.svg`
-- [ ] `/runConfigurations/hidePassed.svg`
-- [ ] `/runConfigurations/ignoredTest.svg`; also: `/expui/runConfigurations/ignoredTest.svg`
-- [ ] `/runConfigurations/multiLaunch.svg`; also: `/rider/runConfigurations/multiRun.svg`, `/expui/runConfigurations/multiLaunch.svg`, `/rider/expui/runConfigurations/multiRun.svg`
-- [ ] `/runConfigurations/remote.svg`; also: `/expui/runConfigurations/applicationRemote.svg`
-- [ ] `/runConfigurations/remoteDebug.svg`; also: `/expui/runConfigurations/remoteDebug.svg`
-- [ ] `/runConfigurations/tomcat.svg`
-- [ ] `/runConfigurations/web_app.svg`; also: `/expui/runConfigurations/webApp.svg`
-- [ ] `/runConfigurations/wsl.svg`
+- [x] `/debugger/viewBreakpoints.svg`; also: `/expui/run/viewBreakpoints.svg`
+- [x] `/debugger/watchLastReturnValue.svg`; also: `/expui/debugger/watchLastReturnValue.svg`
+- [x] `/fileTypes/javaScript.svg`; also: `/expui/fileTypes/javaScript.svg`, `/icons/JavaScript_debug_configuration.svg`, `/icons/expui/javaScriptDebugConfiguration.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/js.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/js.svg`
+- [x] `/icons/actions/debuggerSync.svg`; also: `/expui/debugger/debuggerSync.svg`
+- [x] `/icons/expui/breakpointExceptionUnsuspendent.svg` (14×14)
+- [x] `/icons/expui/breakpointExceptionUnsuspendentDisabled.svg` (14×14)
+- [x] `/icons/expui/detach.svg`; also: `/rider/debugger/detach.svg`, `/rider/expui/debugger/detach.svg`
+- [x] `/icons/expui/javaScriptRemote.svg`; also: `/icons/JavaScript_remote_debug_configuration.svg`
+- [x] `/icons/pinToTop/unpinnedItem.svg`; also: `/expui/debugger/pinToTop/unpinnedItem.svg`
+- [x] `/icons/returnValue.svg`; also: `/icons/expui/returnValue.svg`
+- [x] `/icons/expui/sourceMapDisable.svg`
+- [x] `/icons/statusNotRun.svg`; also: `/expui/run/testNotRunYet.svg`, `/runConfigurations/testNotRan.svg`
+- [x] `/icons/stream_debugger.svg`; also: `/icons/expui/traceStream.svg`
+- [x] `/icons/valueMuted.svg`; also: `/icons/expui/valueMuted.svg`
+- [x] `/profiler/collapseNode.svg` (9×9); also: `/expui/profiler/collapseNode.svg`
+- [x] `/profiler/expandNode.svg` (9×9); also: `/expui/profiler/expandNode.svg`
+- [x] `/profiler/rec.svg` (12×12); also: `/expui/profiler/rec.svg`
+- [x] `/expui/run/restartFailedTests.svg`; also: `/runConfigurations/rerunFailedTests.svg`
+- [x] `/expui/run/testCustom.svg`; also: `/runConfigurations/testCustom.svg`
+- [x] `/expui/run/testFailed.svg`; also: `/runConfigurations/testFailed.svg`, `/runConfigurations/toolbarFailed.svg`
+- [x] `/expui/run/testIgnored.svg`; also: `/runConfigurations/testIgnored.svg`
+- [x] `/expui/run/testPassedIgnored.svg`; also: `/runConfigurations/testPassedIgnored.svg`, `/runConfigurations/toolbarPassedIgnored.svg`
+- [x] `/expui/run/testPaused.svg`; also: `/runConfigurations/testPaused.svg`
+- [x] `/expui/run/testSkipped.svg`; also: `/runConfigurations/testSkipped.svg`, `/runConfigurations/toolbarSkipped.svg`
+- [x] `/expui/run/testTerminated.svg`; also: `/runConfigurations/testTerminated.svg`, `/runConfigurations/toolbarTerminated.svg`
+- [x] `/expui/run/testUnknown.svg`; also: `/runConfigurations/testUnknown.svg`
+- [x] `/expui/run/widget/restart.svg`
+- [x] `/runConfigurations/compound.svg`; also: `/expui/runConfigurations/compound.svg`
+- [x] `/runConfigurations/hidePassed.svg`
+- [x] `/runConfigurations/ignoredTest.svg`; also: `/expui/runConfigurations/ignoredTest.svg`
+- [x] `/runConfigurations/multiLaunch.svg`; also: `/rider/runConfigurations/multiRun.svg`, `/expui/runConfigurations/multiLaunch.svg`, `/rider/expui/runConfigurations/multiRun.svg`
+- [x] `/runConfigurations/remote.svg`; also: `/expui/runConfigurations/applicationRemote.svg`
+- [x] `/runConfigurations/remoteDebug.svg`; also: `/expui/runConfigurations/remoteDebug.svg`
+- [x] `/runConfigurations/web_app.svg`; also: `/expui/runConfigurations/webApp.svg`
+- [x] `/runConfigurations/wsl.svg`
 
 ## D17: Version control, diff and review (1 of 3)
 

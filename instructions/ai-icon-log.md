@@ -31,6 +31,53 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D16, test states, run configurations and debugger: 16 icons, 76 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D16"
+- **New designs, 14:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/code-context-off`, `function-watch`, `stream-trace`, `variable-off`, `actions/debug/remote-debug`, `actions/edit/filter-check`, `actions/run/rerun-error`, `actions/symbols/skipped`, `actions/tools/pin-off`, `actions/window/tree-node-collapse`, `tree-node-expand`, `window-globe`, `emblems/checkmark-cancel`, `places/folder-run`.
+- **Pictures the sister already had, 2:** `actions/player/waveform`, `preferences/preferences-system-linux`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under the glasses, braces, waveform and the lines of `stream-trace`. Blurred internal shadow under an object in front, to the lower left on the folder.
+- **Choices:** a failed test has the yellow `warning` and an error the red `error`, as in the editor margin (D09). A terminated test `delete-off`, an ignored one `cancel-off`, one not run yet the grey ball. JavaScript has `script-file`, which the sister uses for it too; its remote configuration and other remote ones `remote-desktop`. Detach the unplugged globe `disconnect`, WSL the penguin, a yellow exception breakpoint the normal bolt.
+- **Left out:** the logos of Tomcat and Vagrant, 2 paths.
+- **Mapped:**
+  - `actions/code/code-context-off`: `/icons/expui/sourceMapDisable.svg`
+  - `actions/code/function-watch`: `/debugger/watchLastReturnValue.svg`, `/expui/debugger/watchLastReturnValue.svg`, `/icons/returnValue.svg`, `/icons/expui/returnValue.svg`
+  - `actions/code/stream-trace`: `/icons/stream_debugger.svg`, `/icons/expui/traceStream.svg`
+  - `actions/code/variable-off`: `/icons/valueMuted.svg`, `/icons/expui/valueMuted.svg`
+  - `actions/debug/breakpoint-multiple`: `/debugger/viewBreakpoints.svg`, `/expui/run/viewBreakpoints.svg`
+  - `actions/debug/bug-restart`: `/icons/actions/debuggerSync.svg`, `/expui/debugger/debuggerSync.svg`
+  - `actions/debug/remote-debug`: `/runConfigurations/remoteDebug.svg`, `/expui/runConfigurations/remoteDebug.svg`
+  - `actions/edit/delete-off`: `/expui/run/testTerminated.svg`, `/runConfigurations/testTerminated.svg`, `/runConfigurations/toolbarTerminated.svg`
+  - `actions/edit/filter-check`: `/runConfigurations/hidePassed.svg`
+  - `actions/network/disconnect`: `/icons/expui/detach.svg`, `/rider/debugger/detach.svg`, `/rider/expui/debugger/detach.svg`
+  - `actions/player/media-record`: `/profiler/rec.svg`, `/expui/profiler/rec.svg`
+  - `actions/player/pause`: `/expui/run/testPaused.svg`, `/runConfigurations/testPaused.svg`
+  - `actions/player/waveform`: `/expui/run/testCustom.svg`, `/runConfigurations/testCustom.svg`
+  - `actions/run/rerun-error`: `/expui/run/restartFailedTests.svg`, `/runConfigurations/rerunFailedTests.svg`
+  - `actions/run/run-all`: `/runConfigurations/multiLaunch.svg`, `/rider/runConfigurations/multiRun.svg`, `/expui/runConfigurations/multiLaunch.svg`, `/rider/expui/runConfigurations/multiRun.svg`
+  - `actions/run/stop-and-restart`: `/expui/run/widget/restart.svg`
+  - `actions/symbols/cancel-off`: `/expui/run/testIgnored.svg`, `/runConfigurations/testIgnored.svg`
+  - `actions/symbols/question`: `/expui/run/testUnknown.svg`, `/runConfigurations/testUnknown.svg`
+  - `actions/symbols/skipped`: `/expui/run/testSkipped.svg`, `/runConfigurations/testSkipped.svg`, `/runConfigurations/toolbarSkipped.svg`
+  - `actions/symbols/warning`: `/expui/run/testFailed.svg`, `/runConfigurations/testFailed.svg`, `/runConfigurations/toolbarFailed.svg`
+  - `actions/system/notification-progress-inactive`: `/icons/statusNotRun.svg`, `/expui/run/testNotRunYet.svg`, `/runConfigurations/testNotRan.svg`
+  - `actions/test/unit-test-ignored`: `/runConfigurations/ignoredTest.svg`, `/expui/runConfigurations/ignoredTest.svg`
+  - `actions/tools/pin-off`: `/icons/pinToTop/unpinnedItem.svg`, `/expui/debugger/pinToTop/unpinnedItem.svg`
+  - `actions/uml/exception`: `/icons/expui/breakpointExceptionUnsuspendent.svg`
+  - `actions/uml/exception-off`: `/icons/expui/breakpointExceptionUnsuspendentDisabled.svg`
+  - `actions/window/tree-node-collapse`: `/profiler/collapseNode.svg`, `/expui/profiler/collapseNode.svg`
+  - `actions/window/tree-node-expand`: `/profiler/expandNode.svg`, `/expui/profiler/expandNode.svg`
+  - `actions/window/window-globe`: `/runConfigurations/web_app.svg`, `/expui/runConfigurations/webApp.svg`
+  - `apps/remote-desktop`: `/icons/expui/javaScriptRemote.svg`, `/icons/JavaScript_remote_debug_configuration.svg`, `/runConfigurations/remote.svg`, `/expui/runConfigurations/applicationRemote.svg`
+  - `emblems/checkmark-cancel`: `/expui/run/testPassedIgnored.svg`, `/runConfigurations/testPassedIgnored.svg`, `/runConfigurations/toolbarPassedIgnored.svg`
+  - `mime/script-file`: `/fileTypes/javaScript.svg`, `/expui/fileTypes/javaScript.svg`, `/icons/JavaScript_debug_configuration.svg`, `/icons/expui/javaScriptDebugConfiguration.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/js.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/js.svg`
+  - `places/folder-run`: `/runConfigurations/compound.svg`, `/expui/runConfigurations/compound.svg`
+  - `preferences/preferences-system-linux`: `/runConfigurations/wsl.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the IDE draws the tree boxes of the profiler at 9 px, ours are 16 px.
+
 ### 2026-12-28 — D15, stepping, stack frames, threads and breakpoints: 25 icons, 67 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

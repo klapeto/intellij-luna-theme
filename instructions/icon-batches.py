@@ -54,6 +54,7 @@ LEFT_OUT = [
     ('Empty placeholder, a 4 px dot', r'^/nodes/nodePlaceholder\.svg$'),
     ('Logo of JetBrains Toolbox', r'^/nodes/toolbox\.svg$'),
     ('Question mark on a breakpoint, 7 px wide', r'^/(debugger/question_badge|expui/breakpoints/questionBadge)\.svg$'),
+    ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]
