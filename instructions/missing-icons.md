@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 554 icons for 2605 IDE paths. The number of D designs is an upper limit: many
+Already done: 578 icons for 2696 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logo of JetBrains Toolbox | 1 |
 | Folder with the GitHub logo | 1 |
 | Empty placeholder, a 4 px dot | 1 |
 | Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring | 6 |
@@ -97,7 +98,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D10 (done) | Gutter, hierarchy and code symbols (2 of 5) | 38 | 42 |
 | D11 (done) | Gutter, hierarchy and code symbols (3 of 5) | 39 | 58 |
 | D12 (done) | Gutter, hierarchy and code symbols (4 of 5) | 40 | 81 |
-| D13 | Gutter, hierarchy and code symbols (5 of 5) | 43 | 92 |
+| D13 (done) | Gutter, hierarchy and code symbols (5 of 5) | 42 | 91 |
 | D14 | Run, debug, test and profile (1 of 3) | 37 | 68 |
 | D15 | Run, debug, test and profile (2 of 3) | 37 | 69 |
 | D16 | Run, debug, test and profile (3 of 3) | 37 | 78 |
@@ -664,49 +665,48 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D13: Gutter, hierarchy and code symbols (5 of 5)
 
-- [ ] `/nodes/ppInvalid.svg`; also: `/nodes/unknownJdk.svg`, `/expui/nodes/ppInvalid.svg`, `/rider/schemaComparison/elementUnsupported.svg`, `/rider/expui/schemaComparison/elementUnsupported.svg`
-- [ ] `/nodes/private.svg`; also: `/nodes/c_private.svg`, `/expui/nodes/accessPrivate.svg`
-- [ ] `/nodes/processMark.svg`; also: `/expui/nodes/processMark.svg`
-- [ ] `/nodes/property.svg`; also: `/nodes/propertyRead.svg`, `/nodes/propertyWrite.svg`, `/expui/nodes/property.svg`, `/nodes/propertyReadWrite.svg`, `/nodes/propertyReadStatic.svg`, `/nodes/propertyWriteStatic.svg`, `/nodes/propertyReadWriteStatic.svg`
-- [ ] `/nodes/protected.svg`; also: `/nodes/c_protected.svg`, `/expui/nodes/accessProtected.svg`
-- [ ] `/nodes/public.svg`; also: `/nodes/c_public.svg`, `/expui/nodes/accessPublic.svg`
-- [ ] `/nodes/record.svg`; also: `/expui/nodes/record.svg`; same name: `/modifiers/record.svg`
-- [ ] `/nodes/resourceBundle.svg`; also: `/expui/nodes/resourceBundle.svg`
-- [ ] `/nodes/runnableMark.svg`; also: `/expui/nodes/runnableMark.svg`
-- [ ] `/nodes/rw-access.svg`
-- [ ] `/nodes/servlet.svg`; also: `/expui/nodes/servlet.svg`
-- [ ] `/nodes/shared.svg`; also: `/expui/nodes/shared.svg`; sister: actions/network/shared
-- [ ] `/nodes/sortBySeverity.svg`; also: `/expui/nodes/sortBySeverity.svg`
-- [ ] `/expui/nodes/starEmpty.svg`; also: `/nodes/notFavoriteOnHover.svg`
-- [ ] `/nodes/static.svg`; also: `/expui/nodes/static.svg`; sister: actions/code/static
-- [ ] `/nodes/tabAlert.svg`; also: `/expui/nodes/tabAlert.svg`
-- [ ] `/nodes/tabPin.svg`
-- [ ] `/nodes/target.svg`
-- [ ] `/nodes/template.svg`; also: `/expui/nodes/template.svg`
-- [ ] `/nodes/test.svg`; also: `/expui/nodes/test.svg`; same name: `/modifiers/test.svg`
-- [ ] `/nodes/testGroup.svg`; also: `/expui/nodes/testGroup.svg`
-- [ ] `/nodes/testIgnored.svg`; also: `/expui/nodes/testIgnored.svg`
-- [ ] `/nodes/testSourceFolder.svg`; also: `/expui/nodes/testSourceFolder.svg`
-- [ ] `/nodes/toolbox.svg`
-- [ ] `/nodes/type.svg`; also: `/expui/nodes/type.svg`
-- [ ] `/expui/nodes/unloadedProject.svg`
-- [ ] `/nodes/upFolder.svg`; also: `/expui/nodes/upFolder.svg`
-- [ ] `/nodes/upLevel.svg`; also: `/expui/nodes/upLevel.svg`
-- [ ] `/nodes/warningIntroduction.svg`; also: `/expui/nodes/warningIntroduction.svg`
-- [ ] `/nodes/warningMark.svg` **[overlay]**
-- [ ] `/nodes/weblistener.svg`
-- [ ] `/nodes/word.svg`; also: `/expui/nodes/word.svg`; sister: apps/word
-- [ ] `/objectBrowser/abbreviatePackageNames.svg`; also: `/expui/objectBrowser/abbreviatePackageNames.svg`
-- [ ] `/objectBrowser/compactEmptyPackages.svg`; also: `/expui/objectBrowser/compactEmptyPackages.svg`
-- [ ] `/objectBrowser/flattenModules.svg`; also: `/expui/objectBrowser/flattenModules.svg`
-- [ ] `/objectBrowser/flattenPackages.svg`; also: `/expui/objectBrowser/flattenPackages.svg`
-- [ ] `/objectBrowser/sortedByUsage.svg`; also: `/expui/objectBrowser/sortByUsage.svg`
-- [ ] `/objectBrowser/visibilitySort.svg`; also: `/expui/objectBrowser/sortByVisibility.svg`
-- [ ] `/webreferences/messageQueue.svg`; also: `/expui/webReferences/messageQueue.svg`
-- [ ] `/webreferences/webSocket.svg`; also: `/expui/webReferences/webSocket.svg`
-- [ ] `/xml/css_class.svg`; also: `/expui/xml/cssClass.svg`
-- [ ] `/xml/html5.svg`
-- [ ] `/xml/html_id.svg`; also: `/expui/xml/id.svg`
+- [x] `/nodes/ppInvalid.svg`; also: `/nodes/unknownJdk.svg`, `/expui/nodes/ppInvalid.svg`, `/rider/schemaComparison/elementUnsupported.svg`, `/rider/expui/schemaComparison/elementUnsupported.svg`
+- [x] `/nodes/private.svg`; also: `/nodes/c_private.svg`, `/expui/nodes/accessPrivate.svg`
+- [x] `/nodes/processMark.svg`; also: `/expui/nodes/processMark.svg`
+- [x] `/nodes/property.svg`; also: `/nodes/propertyRead.svg`, `/nodes/propertyWrite.svg`, `/expui/nodes/property.svg`, `/nodes/propertyReadWrite.svg`, `/nodes/propertyReadStatic.svg`, `/nodes/propertyWriteStatic.svg`, `/nodes/propertyReadWriteStatic.svg`
+- [x] `/nodes/protected.svg`; also: `/nodes/c_protected.svg`, `/expui/nodes/accessProtected.svg`
+- [x] `/nodes/public.svg`; also: `/nodes/c_public.svg`, `/expui/nodes/accessPublic.svg`
+- [x] `/nodes/record.svg`; also: `/expui/nodes/record.svg`; same name: `/modifiers/record.svg`
+- [x] `/nodes/resourceBundle.svg`; also: `/expui/nodes/resourceBundle.svg`
+- [x] `/nodes/runnableMark.svg`; also: `/expui/nodes/runnableMark.svg`
+- [x] `/nodes/rw-access.svg`
+- [x] `/nodes/servlet.svg`; also: `/expui/nodes/servlet.svg`
+- [x] `/nodes/shared.svg`; also: `/expui/nodes/shared.svg`; sister: actions/network/shared
+- [x] `/nodes/sortBySeverity.svg`; also: `/expui/nodes/sortBySeverity.svg`
+- [x] `/expui/nodes/starEmpty.svg`; also: `/nodes/notFavoriteOnHover.svg`
+- [x] `/nodes/static.svg`; also: `/expui/nodes/static.svg`; sister: actions/code/static
+- [x] `/nodes/tabAlert.svg`; also: `/expui/nodes/tabAlert.svg`
+- [x] `/nodes/tabPin.svg`
+- [x] `/nodes/target.svg`
+- [x] `/nodes/template.svg`; also: `/expui/nodes/template.svg`
+- [x] `/nodes/test.svg`; also: `/expui/nodes/test.svg`; same name: `/modifiers/test.svg`
+- [x] `/nodes/testGroup.svg`; also: `/expui/nodes/testGroup.svg`
+- [x] `/nodes/testIgnored.svg`; also: `/expui/nodes/testIgnored.svg`
+- [x] `/nodes/testSourceFolder.svg`; also: `/expui/nodes/testSourceFolder.svg`
+- [x] `/nodes/type.svg`; also: `/expui/nodes/type.svg`
+- [x] `/expui/nodes/unloadedProject.svg`
+- [x] `/nodes/upFolder.svg`; also: `/expui/nodes/upFolder.svg`
+- [x] `/nodes/upLevel.svg`; also: `/expui/nodes/upLevel.svg`
+- [x] `/nodes/warningIntroduction.svg`; also: `/expui/nodes/warningIntroduction.svg`
+- [x] `/nodes/warningMark.svg` **[overlay]**
+- [x] `/nodes/weblistener.svg`
+- [x] `/nodes/word.svg`; also: `/expui/nodes/word.svg`; sister: apps/word
+- [x] `/objectBrowser/abbreviatePackageNames.svg`; also: `/expui/objectBrowser/abbreviatePackageNames.svg`
+- [x] `/objectBrowser/compactEmptyPackages.svg`; also: `/expui/objectBrowser/compactEmptyPackages.svg`
+- [x] `/objectBrowser/flattenModules.svg`; also: `/expui/objectBrowser/flattenModules.svg`
+- [x] `/objectBrowser/flattenPackages.svg`; also: `/expui/objectBrowser/flattenPackages.svg`
+- [x] `/objectBrowser/sortedByUsage.svg`; also: `/expui/objectBrowser/sortByUsage.svg`
+- [x] `/objectBrowser/visibilitySort.svg`; also: `/expui/objectBrowser/sortByVisibility.svg`
+- [x] `/webreferences/messageQueue.svg`; also: `/expui/webReferences/messageQueue.svg`
+- [x] `/webreferences/webSocket.svg`; also: `/expui/webReferences/webSocket.svg`
+- [x] `/xml/css_class.svg`; also: `/expui/xml/cssClass.svg`
+- [x] `/xml/html5.svg`
+- [x] `/xml/html_id.svg`; also: `/expui/xml/id.svg`
 
 ## D14: Run, debug, test and profile (1 of 3)
 

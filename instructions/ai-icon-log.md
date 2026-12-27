@@ -31,6 +31,65 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D13, properties, tests, tree options and marks: 24 icons, 91 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D13"
+- **New designs, 13:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/group-by-severity`, `package-abbreviate`, `property`, `variable-read-write`, `actions/test/unit-test-ignored`, `actions/sort/sort-by-usage`, `sort-by-visibility`, `actions/window/view-list-tree-compact`, `view-list-tree-module`, `view-list-tree-package`, `network/globe-headphones`, `globe-transfer`, `places/folder-test`.
+- **Pictures the sister already had, 5:** `actions/mail/mail-queue`, `actions/navigation/go-parent-folder`, `places/folder-grey`, `folder-templates`, and `actions/code/static`, enlarged from the sister's small tile to 15 px. `go-parent-folder` and `folder-templates` got their internal shadow in the sister first.
+- **Corner marks, 6:** `emblems/process-mark`, `record-mark`, `test-mark-bottom`, `warning-mark-bottom` (bottom right), `run-mark`, `pin-mark-right` (top right), where the IDE has them.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under the brackets of `group-by-severity`. Blurred internal shadow under an object in front, to the lower left on folders.
+- **Choices:** private, protected and public are the closed lock, the key and the open lock, as in the IDE. Property reads and writes share one IDE picture; they are split into `variable-read`, `variable-write` and `variable-read-write`. Unknown or invalid SDK `question`, record `struct`, servlet `server`, shared `shortcut-mark`, a tab that needs attention `warning-mark-bottom`, Ant target `scope`, file template `folder-templates`, type `code-typedef`, unloaded project `folder-grey`, the grey "!" of a warning section the yellow `warning`, HTML5 `mime/html` instead of its logo, HTML id `hash-sign`. `/modifiers/record.svg` and `/modifiers/test.svg` are corner marks and only share the name with their lines, so they have marks.
+- **Left out:** the logo of JetBrains Toolbox, 1 path.
+- **Mapped:**
+  - `actions/code/class`: `/xml/css_class.svg`, `/expui/xml/cssClass.svg`
+  - `actions/code/code-typedef`: `/nodes/type.svg`, `/expui/nodes/type.svg`
+  - `actions/code/group-by-severity`: `/nodes/sortBySeverity.svg`, `/expui/nodes/sortBySeverity.svg`
+  - `actions/code/package-abbreviate`: `/objectBrowser/abbreviatePackageNames.svg`, `/expui/objectBrowser/abbreviatePackageNames.svg`
+  - `actions/code/property`: `/nodes/property.svg`, `/expui/nodes/property.svg`
+  - `actions/code/static`: `/nodes/static.svg`, `/expui/nodes/static.svg`
+  - `actions/code/struct`: `/nodes/record.svg`, `/expui/nodes/record.svg`
+  - `actions/code/variable-read`: `/nodes/propertyRead.svg`, `/nodes/propertyReadStatic.svg`
+  - `actions/code/variable-read-write`: `/nodes/propertyReadWrite.svg`, `/nodes/propertyReadWriteStatic.svg`, `/nodes/rw-access.svg`
+  - `actions/code/variable-write`: `/nodes/propertyWrite.svg`, `/nodes/propertyWriteStatic.svg`
+  - `actions/favourites/rating-off`: `/expui/nodes/starEmpty.svg`, `/nodes/notFavoriteOnHover.svg`
+  - `actions/mail/mail-queue`: `/webreferences/messageQueue.svg`, `/expui/webReferences/messageQueue.svg`
+  - `actions/navigation/go-parent-folder`: `/nodes/upFolder.svg`, `/expui/nodes/upFolder.svg`
+  - `actions/navigation/move-up`: `/nodes/upLevel.svg`, `/expui/nodes/upLevel.svg`
+  - `actions/security/lock`: `/nodes/private.svg`, `/nodes/c_private.svg`, `/expui/nodes/accessPrivate.svg`
+  - `actions/security/unlock`: `/nodes/public.svg`, `/nodes/c_public.svg`, `/expui/nodes/accessPublic.svg`
+  - `actions/sort/sort-by-usage`: `/objectBrowser/sortedByUsage.svg`, `/expui/objectBrowser/sortByUsage.svg`
+  - `actions/sort/sort-by-visibility`: `/objectBrowser/visibilitySort.svg`, `/expui/objectBrowser/sortByVisibility.svg`
+  - `actions/symbols/question`: `/nodes/ppInvalid.svg`, `/nodes/unknownJdk.svg`, `/expui/nodes/ppInvalid.svg`, `/rider/schemaComparison/elementUnsupported.svg`, `/rider/expui/schemaComparison/elementUnsupported.svg`
+  - `actions/symbols/warning`: `/nodes/warningIntroduction.svg`, `/expui/nodes/warningIntroduction.svg`
+  - `actions/test/unit-test`: `/nodes/test.svg`, `/expui/nodes/test.svg`
+  - `actions/test/unit-test-ignored`: `/nodes/testIgnored.svg`, `/expui/nodes/testIgnored.svg`
+  - `actions/text/hash-sign`: `/xml/html_id.svg`, `/expui/xml/id.svg`
+  - `actions/text/match-words`: `/nodes/word.svg`, `/expui/nodes/word.svg`
+  - `actions/window/view-list-tree-compact`: `/objectBrowser/compactEmptyPackages.svg`, `/expui/objectBrowser/compactEmptyPackages.svg`
+  - `actions/window/view-list-tree-module`: `/objectBrowser/flattenModules.svg`, `/expui/objectBrowser/flattenModules.svg`
+  - `actions/window/view-list-tree-package`: `/objectBrowser/flattenPackages.svg`, `/expui/objectBrowser/flattenPackages.svg`
+  - `devices/server`: `/nodes/servlet.svg`, `/expui/nodes/servlet.svg`
+  - `emblems/pin-mark-right`: `/nodes/tabPin.svg`
+  - `emblems/process-mark`: `/nodes/processMark.svg`, `/expui/nodes/processMark.svg`
+  - `emblems/record-mark`: `/modifiers/record.svg`
+  - `emblems/run-mark`: `/nodes/runnableMark.svg`, `/expui/nodes/runnableMark.svg`
+  - `emblems/shortcut-mark`: `/nodes/shared.svg`, `/expui/nodes/shared.svg`
+  - `emblems/test-mark-bottom`: `/modifiers/test.svg`
+  - `emblems/warning-mark-bottom`: `/nodes/tabAlert.svg`, `/expui/nodes/tabAlert.svg`, `/nodes/warningMark.svg`
+  - `mime/html`: `/xml/html5.svg`
+  - `network/globe-headphones`: `/nodes/weblistener.svg`
+  - `network/globe-transfer`: `/webreferences/webSocket.svg`, `/expui/webReferences/webSocket.svg`
+  - `objects/key`: `/nodes/protected.svg`, `/nodes/c_protected.svg`, `/expui/nodes/accessProtected.svg`
+  - `objects/scope`: `/nodes/target.svg`
+  - `places/folder-grey`: `/expui/nodes/unloadedProject.svg`
+  - `places/folder-templates`: `/nodes/template.svg`, `/expui/nodes/template.svg`
+  - `places/folder-test`: `/nodes/testGroup.svg`, `/expui/nodes/testGroup.svg`, `/nodes/testSourceFolder.svg`, `/expui/nodes/testSourceFolder.svg`
+  - `places/resources-folder`: `/nodes/resourceBundle.svg`, `/expui/nodes/resourceBundle.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-27 — D12, code symbols, folders and plugin states: 21 icons, 81 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

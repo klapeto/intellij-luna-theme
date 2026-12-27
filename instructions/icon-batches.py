@@ -52,6 +52,7 @@ LEFT_OUT = [
     ('Logo of CVS', r'^/nodes/cvs_(global|roots)\.svg$'),
     ('Folder with the GitHub logo', r'^/expui/nodes/folderGithub\.svg$'),
     ('Empty placeholder, a 4 px dot', r'^/nodes/nodePlaceholder\.svg$'),
+    ('Logo of JetBrains Toolbox', r'^/nodes/toolbox\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]
