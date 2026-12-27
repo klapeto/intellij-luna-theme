@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3720 | 3720 | 6203 |
 | **A**: only mappings, to be checked | 0 | 0 | 580 |
 
-Already done: 263 icons for 1467 IDE paths. The number of D designs is an upper limit: many
+Already done: 263 icons for 1801 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -4236,140 +4236,140 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## A02: Same name, to be checked (1 of 5)
 
-- [ ] `actions/build/build` <- `/expui/run/widget/build.svg` **[check]**
+- [x] `actions/build/build` <- `/expui/run/widget/build.svg` **[check]**
 - [ ] `actions/build/build` <- `/modifiers/build.svg` **[check]**
-- [ ] `actions/build/build` <- `/rider/expui/actions/compile.svg`, `/rider/expui/actions/compile@20x20.svg` **[check]**
-- [ ] `actions/clock/history` <- `/resharper/AIChat/History.svg`, `/resharper/expui/AIChat/History.svg` **[check]**
-- [ ] `actions/code/abstract-class` <- `/icons/groovy/abstractClass.svg`, `/icons/groovy/newui/abstractClass.svg` **[check]**
-- [ ] `actions/code/brackets` <- `/icons/namespace.svg`, `/icons/newui/namespace.svg` **[check]**
+- [x] `actions/build/build` <- `/rider/expui/actions/compile.svg`, `/rider/expui/actions/compile@20x20.svg` **[check]**
+- [x] `actions/clock/history` <- `/resharper/AIChat/History.svg`, `/resharper/expui/AIChat/History.svg` **[check]**
+- [x] `actions/code/abstract-class` <- `/icons/groovy/abstractClass.svg`, `/icons/groovy/newui/abstractClass.svg` **[check]**
+- [x] `actions/code/brackets` <- `/icons/namespace.svg`, `/icons/newui/namespace.svg` **[check]**
 - [ ] `actions/code/branch` <- `/icons/branch.svg` **[check]**
-- [ ] `actions/code/class` <- `/hierarchy/class.svg`, `/general/inheritedMethod.svg`, `/expui/hierarchy/classHierarchy.svg` **[check]**
-- [ ] `actions/code/class` <- `/icons/groovy/class.svg`, `/icons/codeAssistantClass.svg`, `/icons/groovy/newui/class.svg`, `/icons/expui/codeAssistantClass.svg` **[check]**
-- [ ] `actions/code/constant` <- `/icons/constant.svg` **[check]**
-- [ ] `actions/code/constant` <- `/icons/nodes/constant.svg`, `/icons/expui/nodes/constant.svg` **[check]**
-- [ ] `actions/code/constant` <- `/nodes/constant.svg`, `/expui/nodes/constant.svg` **[check]**
-- [ ] `actions/code/constructor` <- `/icons/constructor.svg`, `/nodes/constructor.svg`, `/expui/nodes/constructor.svg`, `/icons/expui/constructor.svg` **[check]**
-- [ ] `actions/code/constructor` <- `/rider/Diagramming/constructor.svg`, `/rider/expui/Diagramming/constructor.svg` **[check]**
-- [ ] `actions/code/enum` <- `/icons/groovy/enum.svg`, `/icons/groovy/newui/enum.svg` **[check]**
-- [ ] `actions/code/enum` <- `/icons/nodes/enum.svg`, `/icons/expui/nodes/enum.svg`, `/icons/codeAssistantEnum.svg`, `/icons/expui/codeAssistantEnum.svg` **[check]**
-- [ ] `actions/code/event` <- `/icons/cdi/event.svg`, `/icons/cdi/newui/event.svg` **[check]**
-- [ ] `actions/code/event` <- `/icons/cdi/gutter/event.svg` **[check]**
+- [x] `actions/code/class` <- `/hierarchy/class.svg`, `/general/inheritedMethod.svg`, `/expui/hierarchy/classHierarchy.svg` **[check]**
+- [x] `actions/code/class` <- `/icons/groovy/class.svg`, `/icons/codeAssistantClass.svg`, `/icons/groovy/newui/class.svg`, `/icons/expui/codeAssistantClass.svg` **[check]**
+- [x] `actions/code/constant` <- `/icons/constant.svg` **[check]**
+- [x] `actions/code/constant` <- `/icons/nodes/constant.svg`, `/icons/expui/nodes/constant.svg` **[check]**
+- [x] `actions/code/constant` <- `/nodes/constant.svg`, `/expui/nodes/constant.svg` **[check]**
+- [x] `actions/code/constructor` <- `/icons/constructor.svg`, `/nodes/constructor.svg`, `/expui/nodes/constructor.svg`, `/icons/expui/constructor.svg` **[check]**
+- [x] `actions/code/constructor` <- `/rider/Diagramming/constructor.svg`, `/rider/expui/Diagramming/constructor.svg` **[check]**
+- [x] `actions/code/enum` <- `/icons/groovy/enum.svg`, `/icons/groovy/newui/enum.svg` **[check]**
+- [x] `actions/code/enum` <- `/icons/nodes/enum.svg`, `/icons/expui/nodes/enum.svg`, `/icons/codeAssistantEnum.svg`, `/icons/expui/codeAssistantEnum.svg` **[check]**
+- [x] `actions/code/event` <- `/icons/cdi/event.svg`, `/icons/cdi/newui/event.svg` **[check]**
+- [x] `actions/code/event` <- `/icons/cdi/gutter/event.svg` **[check]**
 - [ ] `actions/code/function` <- `/icons/fileTypes/closure.svg` **[check]**
-- [ ] `actions/code/function` <- `/icons/function.svg`, `/icons/expui/function.svg` **[check]**
-- [ ] `actions/code/function` <- `/icons/groovy/method.svg`, `/icons/codeAssistantMember.svg`, `/icons/groovy/newui/method.svg`, `/icons/expui/codeAssistantMember.svg` **[check]**
-- [ ] `actions/code/function` <- `/icons/nodes/function.svg`, `/icons/expui/nodes/function.svg` **[check]**
-- [ ] `actions/code/function` <- `/icons/nodes/method.svg`, `/icons/expui/nodes/method.svg` **[check]**
-- [ ] `actions/code/function` <- `/resharper/CallHierarchy/Closure.svg` **[check]**
-- [ ] `actions/code/function` <- `/resharper/DotTraceLegacy/Method.svg` **[check]**
-- [ ] `actions/code/function` <- `/resharper/PsiBuildScripts/Function.svg` **[check]**
+- [x] `actions/code/function` <- `/icons/function.svg`, `/icons/expui/function.svg` **[check]**
+- [x] `actions/code/function` <- `/icons/groovy/method.svg`, `/icons/codeAssistantMember.svg`, `/icons/groovy/newui/method.svg`, `/icons/expui/codeAssistantMember.svg` **[check]**
+- [x] `actions/code/function` <- `/icons/nodes/function.svg`, `/icons/expui/nodes/function.svg` **[check]**
+- [x] `actions/code/function` <- `/icons/nodes/method.svg`, `/icons/expui/nodes/method.svg` **[check]**
+- [x] `actions/code/function` <- `/resharper/CallHierarchy/Closure.svg` **[check]**
+- [x] `actions/code/function` <- `/resharper/DotTraceLegacy/Method.svg` **[check]**
+- [x] `actions/code/function` <- `/resharper/PsiBuildScripts/Function.svg` **[check]**
 - [ ] `actions/code/git` <- `/modifiers/git.svg` **[check]**
-- [ ] `actions/code/interface` <- `/icons/groovy/interface.svg`, `/icons/groovy/newui/interface.svg` **[check]**
-- [ ] `actions/code/interface` <- `/resharper/PsiSymbols/Interface.svg`, `/resharper/expui/PsiSymbols/Interface.svg`, `/resharper/DotCover/CoverageTreeNodeInterface.svg`, `/resharper/expui/DotCover/CoverageTreeNodeInterface.svg` **[check]**
-- [ ] `actions/code/keyword` <- `/actions/highlighting.svg`, `/expui/actions/highlighting.svg` **[check]**
+- [x] `actions/code/interface` <- `/icons/groovy/interface.svg`, `/icons/groovy/newui/interface.svg` **[check]**
+- [x] `actions/code/interface` <- `/resharper/PsiSymbols/Interface.svg`, `/resharper/expui/PsiSymbols/Interface.svg`, `/resharper/DotCover/CoverageTreeNodeInterface.svg`, `/resharper/expui/DotCover/CoverageTreeNodeInterface.svg` **[check]**
+- [x] `actions/code/keyword` <- `/actions/highlighting.svg`, `/expui/actions/highlighting.svg` **[check]**
 - [ ] `actions/code/module` <- `/expui/nodes/module8x8.svg` **[check]**
-- [ ] `actions/code/module` <- `/icons/nodes/module.svg`, `/icons/expui/nodes/module.svg` **[check]**
+- [x] `actions/code/module` <- `/icons/nodes/module.svg`, `/icons/expui/nodes/module.svg` **[check]**
 - [ ] `actions/code/module` <- `/modifiers/module.svg` **[check]**
 - [ ] `actions/code/module` <- `/nodes/Module.svg`, `/expui/nodes/module.svg`, `/actions/moduleDirectory.svg` **[check]**
-- [ ] `actions/code/package` <- `/icons/com/jetbrains/python/packaging/package.svg` **[check]**
-- [ ] `actions/code/package` <- `/icons/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages@20x20.svg` **[check]**
+- [x] `actions/code/package` <- `/icons/com/jetbrains/python/packaging/package.svg` **[check]**
+- [x] `actions/code/package` <- `/icons/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages@20x20.svg` **[check]**
 - [ ] `actions/code/package` <- `/modifiers/package.svg` **[check]**
 - [ ] `actions/code/package` <- `/nodes/models.svg`, `/icons/package.svg`, `/icons/STM32CubeMX.svg`, `/expui/nodes/models.svg`, `/icons/expui/package.svg`, `/icons/expui/STM32CubeMX.svg` **[check]**
 - [ ] `actions/code/package` <- `/rider/android/sdk_manager.svg` **[check]**
-- [ ] `actions/code/solution` <- `/resharper/DotTraceCore/Solution.svg` **[check]**
-- [ ] `actions/code/struct` <- `/icons/nodes/struct.svg`, `/icons/expui/nodes/struct.svg`, `/icons/codeAssistantStruct.svg`, `/icons/expui/codeAssistantStruct.svg` **[check]**
-- [ ] `actions/code/threads` <- `/resharper/DotTraceCore/Threads.svg` **[check]**
-- [ ] `actions/code/threads` <- `/resharper/DotTraceLegacy/Threads.svg` **[check]**
-- [ ] `actions/code/variable` <- `/icons/argument.svg`, `/icons/expui/argument.svg` **[check]**
-- [ ] `actions/code/variable` <- `/icons/groovy/field.svg`, `/icons/groovy/newui/field.svg` **[check]**
-- [ ] `actions/code/variable` <- `/icons/groovy/variable.svg`, `/icons/groovy/newui/variable.svg`, `/org/jetbrains/kotlin/idea/icons/value.svg`, `/org/jetbrains/kotlin/idea/icons/expui/value.svg` **[check]** or: actions/code/constant
-- [ ] `actions/code/variable` <- `/icons/nodes/field.svg`, `/icons/expui/nodes/field.svg`, `/icons/codeAssistantField.svg`, `/icons/expui/codeAssistantField.svg` **[check]**
-- [ ] `actions/code/variable` <- `/icons/variables.svg`, `/icons/expui/variables.svg` **[check]**
+- [x] `actions/code/solution` <- `/resharper/DotTraceCore/Solution.svg` **[check]**
+- [x] `actions/code/struct` <- `/icons/nodes/struct.svg`, `/icons/expui/nodes/struct.svg`, `/icons/codeAssistantStruct.svg`, `/icons/expui/codeAssistantStruct.svg` **[check]**
+- [x] `actions/code/threads` <- `/resharper/DotTraceCore/Threads.svg` **[check]**
+- [x] `actions/code/threads` <- `/resharper/DotTraceLegacy/Threads.svg` **[check]**
+- [x] `actions/code/variable` <- `/icons/argument.svg`, `/icons/expui/argument.svg` **[check]**
+- [x] `actions/code/variable` <- `/icons/groovy/field.svg`, `/icons/groovy/newui/field.svg` **[check]**
+- [x] `actions/code/variable` <- `/icons/groovy/variable.svg`, `/icons/groovy/newui/variable.svg`, `/org/jetbrains/kotlin/idea/icons/value.svg`, `/org/jetbrains/kotlin/idea/icons/expui/value.svg` **[check]** or: actions/code/constant
+- [x] `actions/code/variable` <- `/icons/nodes/field.svg`, `/icons/expui/nodes/field.svg`, `/icons/codeAssistantField.svg`, `/icons/expui/codeAssistantField.svg` **[check]**
+- [x] `actions/code/variable` <- `/icons/variables.svg`, `/icons/expui/variables.svg` **[check]**
 
 ## A03: Same name, to be checked (2 of 5)
 
-- [ ] `actions/code/variable` <- `/nodes/field.svg`, `/expui/nodes/field.svg` **[check]**
-- [ ] `actions/code/variable` <- `/nodes/variable.svg`, `/expui/nodes/variable.svg` **[check]**
+- [x] `actions/code/variable` <- `/nodes/field.svg`, `/expui/nodes/field.svg` **[check]**
+- [x] `actions/code/variable` <- `/nodes/variable.svg`, `/expui/nodes/variable.svg` **[check]**
 - [ ] `actions/code/variable` <- `/resharper/ExternalSources/FieldValue.svg` **[check]**
 - [ ] `actions/code/watch` <- `/modifiers/watch.svg` **[check]**
-- [ ] `actions/draw/color-picker` <- `/icons/colorPicker.svg` **[check]**
-- [ ] `actions/edit/copy` <- `/icons/newui/copy.svg` **[check]**
-- [ ] `actions/edit/copy` <- `/resharper/DotProfiler/Copy.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/actions/uninstall.svg`, `/expui/actions/uninstall.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/icons/delete.svg` **[check]**
+- [x] `actions/draw/color-picker` <- `/icons/colorPicker.svg` **[check]**
+- [x] `actions/edit/copy` <- `/icons/newui/copy.svg` **[check]**
+- [x] `actions/edit/copy` <- `/resharper/DotProfiler/Copy.svg` **[check]**
+- [x] `actions/edit/delete` <- `/actions/uninstall.svg`, `/expui/actions/uninstall.svg` **[check]**
+- [x] `actions/edit/delete` <- `/icons/delete.svg` **[check]**
 - [ ] `actions/edit/delete` <- `/icons/spring_data/delete.svg`, `/icons/newui/spring_data/delete.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/icons/tools/delete.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/resharper/Common/Delete.svg`, `/resharper/expui/Common/Delete.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/resharper/DotProfiler/Delete.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc@20x20.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/icons/tools/edit.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/images/intellij/python/pytools/frontend/expui/edit.svg` **[check]**
+- [x] `actions/edit/delete` <- `/icons/tools/delete.svg` **[check]**
+- [x] `actions/edit/delete` <- `/resharper/Common/Delete.svg`, `/resharper/expui/Common/Delete.svg` **[check]**
+- [x] `actions/edit/delete` <- `/resharper/DotProfiler/Delete.svg` **[check]**
+- [x] `actions/edit/delete` <- `/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc@20x20.svg` **[check]**
+- [x] `actions/edit/edit` <- `/icons/tools/edit.svg` **[check]**
+- [x] `actions/edit/edit` <- `/images/intellij/python/pytools/frontend/expui/edit.svg` **[check]**
 - [ ] `actions/edit/edit` <- `/modifiers/edit.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/resharper/DotProfiler/Edit.svg` **[check]**
-- [ ] `actions/edit/filter` <- `/icons/filterHistory.svg`, `/icons/expui/filterHistory.svg` **[check]**
-- [ ] `actions/edit/filter` <- `/resharper/Common/Filter.svg`, `/resharper/expui/Common/Filter.svg` **[check]**
-- [ ] `actions/edit/filter` <- `/resharper/RiderDotMemorySvg/Filter.svg` **[check]**
-- [ ] `actions/edit/paste` <- `/resharper/Common/Paste16x16.svg`, `/resharper/expui/Common/Paste16x16.svg` **[check]**
-- [ ] `actions/edit/redo` <- `/resharper/Common/Redo.svg` **[check]**
-- [ ] `actions/edit/reset` <- `/icons/rollbackDB.svg`, `/icons/expui/rollback.svg` **[check]**
+- [x] `actions/edit/edit` <- `/resharper/DotProfiler/Edit.svg` **[check]**
+- [x] `actions/edit/filter` <- `/icons/filterHistory.svg`, `/icons/expui/filterHistory.svg` **[check]**
+- [x] `actions/edit/filter` <- `/resharper/Common/Filter.svg`, `/resharper/expui/Common/Filter.svg` **[check]**
+- [x] `actions/edit/filter` <- `/resharper/RiderDotMemorySvg/Filter.svg` **[check]**
+- [x] `actions/edit/paste` <- `/resharper/Common/Paste16x16.svg`, `/resharper/expui/Common/Paste16x16.svg` **[check]**
+- [x] `actions/edit/redo` <- `/resharper/Common/Redo.svg` **[check]**
+- [x] `actions/edit/reset` <- `/icons/rollbackDB.svg`, `/icons/expui/rollback.svg` **[check]**
 - [ ] `actions/edit/search` <- `/modifiers/search.svg` **[check]**
-- [ ] `actions/edit/search` <- `/rider/gdScript/search.svg`, `/rider/expui/gdScript/search.svg` **[check]**
-- [ ] `actions/edit/undo` <- `/resharper/Common/Undo.svg`, `/resharper/expui/Common/Undo.svg` **[check]**
-- [ ] `actions/favourites/favourites` <- `/icons/star.svg` **[check]**
-- [ ] `actions/favourites/favourites` <- `/ide/rating.svg` **[check]**
+- [x] `actions/edit/search` <- `/rider/gdScript/search.svg`, `/rider/expui/gdScript/search.svg` **[check]**
+- [x] `actions/edit/undo` <- `/resharper/Common/Undo.svg`, `/resharper/expui/Common/Undo.svg` **[check]**
+- [x] `actions/favourites/favourites` <- `/icons/star.svg` **[check]**
+- [x] `actions/favourites/favourites` <- `/ide/rating.svg` **[check]**
 - [ ] `actions/favourites/favourites` <- `/modifiers/star.svg` **[check]**
-- [ ] `actions/favourites/favourites` <- `/resharper/DotProfiler/Favorite.svg` **[check]**
-- [ ] `actions/favourites/favourites` <- `/resharper/FeaturesInspections/Bookmarks.svg` **[check]**
-- [ ] `actions/file/add-file` <- `/resharper/FeaturesEnvironment/AddFile.svg`, `/resharper/expui/FeaturesEnvironment/AddFile.svg` **[check]**
-- [ ] `actions/file/diff` <- `/resharper/LocalHistory/Diff.svg`, `/resharper/expui/LocalHistory/Diff.svg` **[check]**
-- [ ] `actions/file/document-edit` <- `/resharper/Common/DocumentEdit.svg` **[check]**
-- [ ] `actions/file/document-edit` <- `/scope/changedFiles.svg`, `/expui/fileTypes/changedFile.svg` **[check]**
-- [ ] `actions/file/document-left` <- `/resharper/PsiFeaturesUnsorted/AutoScrollToSource.svg`, `/resharper/expui/PsiFeaturesUnsorted/AutoScrollToSource.svg` **[check]**
+- [x] `actions/favourites/favourites` <- `/resharper/DotProfiler/Favorite.svg` **[check]**
+- [x] `actions/favourites/favourites` <- `/resharper/FeaturesInspections/Bookmarks.svg` **[check]**
+- [x] `actions/file/add-file` <- `/resharper/FeaturesEnvironment/AddFile.svg`, `/resharper/expui/FeaturesEnvironment/AddFile.svg` **[check]**
+- [x] `actions/file/diff` <- `/resharper/LocalHistory/Diff.svg`, `/resharper/expui/LocalHistory/Diff.svg` **[check]**
+- [x] `actions/file/document-edit` <- `/resharper/Common/DocumentEdit.svg` **[check]**
+- [x] `actions/file/document-edit` <- `/scope/changedFiles.svg`, `/expui/fileTypes/changedFile.svg` **[check]**
+- [x] `actions/file/document-left` <- `/resharper/PsiFeaturesUnsorted/AutoScrollToSource.svg`, `/resharper/expui/PsiFeaturesUnsorted/AutoScrollToSource.svg` **[check]**
 - [ ] `actions/file/document-preview` <- `/icons/preview.svg` **[check]** or: actions/view/preview
-- [ ] `actions/file/document-preview` <- `/rider/gdScript/preview.svg`, `/rider/expui/gdScript/preview.svg` **[check]** or: actions/view/preview
-- [ ] `actions/file/export` <- `/resharper/Common/Export.svg`, `/resharper/expui/Common/Export.svg` **[check]**
-- [ ] `actions/file/export` <- `/resharper/DotProfiler/Export.svg` **[check]**
-- [ ] `actions/folder/folder-move` <- `/icons/tools/move.svg` **[check]**
+- [x] `actions/file/document-preview` <- `/rider/gdScript/preview.svg`, `/rider/expui/gdScript/preview.svg` **[check]** or: actions/view/preview
+- [x] `actions/file/export` <- `/resharper/Common/Export.svg`, `/resharper/expui/Common/Export.svg` **[check]**
+- [x] `actions/file/export` <- `/resharper/DotProfiler/Export.svg` **[check]**
+- [x] `actions/folder/folder-move` <- `/icons/tools/move.svg` **[check]**
 - [ ] `actions/folder/folder-share` <- `/modifiers/share.svg` **[check]**
-- [ ] `actions/folder/import` <- `/resharper/DotProfiler/Import.svg` **[check]**
-- [ ] `actions/folder/import` <- `/resharper/Options/ImportLayer4.svg`, `/resharper/StructuralSearch/Import.svg`, `/resharper/LiveTemplates/ImportLiveTemplate.svg` **[check]**
-- [ ] `actions/folder/new-folder` <- `/resharper/LiveTemplates/NewFolderLiveTemplate.svg`, `/resharper/PsiFeaturesVisualStudioBackend/NewFolder.svg` **[check]**
+- [x] `actions/folder/import` <- `/resharper/DotProfiler/Import.svg` **[check]**
+- [x] `actions/folder/import` <- `/resharper/Options/ImportLayer4.svg`, `/resharper/StructuralSearch/Import.svg`, `/resharper/LiveTemplates/ImportLiveTemplate.svg` **[check]**
+- [x] `actions/folder/new-folder` <- `/resharper/LiveTemplates/NewFolderLiveTemplate.svg`, `/resharper/PsiFeaturesVisualStudioBackend/NewFolder.svg` **[check]**
 - [ ] `actions/im/chat` <- `/modifiers/chat.svg` **[check]**
-- [ ] `actions/im/chat` <- `/resharper/Common/Chat.svg` **[check]**
+- [x] `actions/im/chat` <- `/resharper/Common/Chat.svg` **[check]**
 - [ ] `actions/layout/checkbox` <- `/resharper/PsiServices/Switch.svg` **[check]**
 
 ## A04: Same name, to be checked (3 of 5)
 
 - [ ] `actions/menu/dropdown` <- `/general/dropdown.svg`, `/expui/general/dropdown.svg` **[check]**
-- [ ] `actions/menu/dropdown` <- `/resharper/Common/DropDown.svg` **[check]**
+- [x] `actions/menu/dropdown` <- `/resharper/Common/DropDown.svg` **[check]**
 - [ ] `actions/menu/dropdown` <- `/resharper/DotProfiler/Spinner.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/expui/general/windowsMenu@20x20.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/resharper/Common/More.svg`, `/resharper/expui/Common/More.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/resharper/PsiServices/Collapse.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/icons/pinChatTab.svg`, `/icons/expui/expand.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/resharper/Common/Expand.svg` **[check]**
-- [ ] `actions/navigation/external-link` <- `/resharper/DotProfiler/ExternalLink.svg` **[check]**
-- [ ] `actions/navigation/move-back` <- `/resharper/Common/Left.svg`, `/resharper/expui/Common/Left.svg`, `/resharper/DotTraceCore/DotTraceBack.svg`, `/resharper/expui/DotTraceCore/DotTraceBack.svg` **[check]**
+- [x] `actions/menu/menu-more` <- `/expui/general/windowsMenu@20x20.svg` **[check]**
+- [x] `actions/menu/menu-more` <- `/resharper/Common/More.svg`, `/resharper/expui/Common/More.svg` **[check]**
+- [x] `actions/navigation/collapse` <- `/resharper/PsiServices/Collapse.svg` **[check]**
+- [x] `actions/navigation/expand` <- `/icons/pinChatTab.svg`, `/icons/expui/expand.svg` **[check]**
+- [x] `actions/navigation/expand` <- `/resharper/Common/Expand.svg` **[check]**
+- [x] `actions/navigation/external-link` <- `/resharper/DotProfiler/ExternalLink.svg` **[check]**
+- [x] `actions/navigation/move-back` <- `/resharper/Common/Left.svg`, `/resharper/expui/Common/Left.svg`, `/resharper/DotTraceCore/DotTraceBack.svg`, `/resharper/expui/DotTraceCore/DotTraceBack.svg` **[check]**
 - [ ] `actions/navigation/move-down` <- `/modifiers/down.svg` **[check]**
 - [ ] `actions/navigation/move-forward` <- `/ide/link.svg`, `/general/arrowRight.svg`, `/actions/arrowExpand.svg`, `/icons/ide/menuArrow.svg`, `/general/chevron-right.svg`, `/expui/general/chevronRight.svg`, `/icons/ide/menuArrowSelected.svg` **[check]**
 - [ ] `actions/navigation/move-forward` <- `/modifiers/arrowright.svg` **[check]**
-- [ ] `actions/navigation/move-forward` <- `/resharper/Common/Forward.svg` **[check]**
-- [ ] `actions/navigation/move-forward` <- `/vcs/arrow_right.svg`, `/expui/vcs/arrowRight.svg` **[check]**
-- [ ] `actions/player/pause` <- `/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause@20x20.svg` **[check]**
-- [ ] `actions/player/start` <- `/actions/resume.svg`, `/expui/run/resume.svg` **[check]**
+- [x] `actions/navigation/move-forward` <- `/resharper/Common/Forward.svg` **[check]**
+- [x] `actions/navigation/move-forward` <- `/vcs/arrow_right.svg`, `/expui/vcs/arrowRight.svg` **[check]**
+- [x] `actions/player/pause` <- `/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause@20x20.svg` **[check]**
+- [x] `actions/player/start` <- `/actions/resume.svg`, `/expui/run/resume.svg` **[check]**
 - [ ] `actions/player/stop` <- `/modifiers/stop.svg`, `/icons/newui/modStop.svg`, `/expui/remoteServers/suspendScaled.svg` **[check]**
 - [ ] `actions/player/stop` <- `/modifiers/suspend.svg` **[check]**
-- [ ] `actions/player/stop` <- `/resharper/AIChat/Stop.svg`, `/resharper/expui/AIChat/Stop.svg` **[check]**
-- [ ] `actions/player/stop` <- `/resharper/Common/Stop.svg` **[check]**
-- [ ] `actions/player/stop` <- `/rider/schemaComparison/stop.svg`, `/resharper/UnitTesting/StopTest.svg`, `/rider/expui/schemaComparison/stop.svg`, `/resharper/expui/UnitTesting/StopTest.svg` **[check]**
+- [x] `actions/player/stop` <- `/resharper/AIChat/Stop.svg`, `/resharper/expui/AIChat/Stop.svg` **[check]**
+- [x] `actions/player/stop` <- `/resharper/Common/Stop.svg` **[check]**
+- [x] `actions/player/stop` <- `/rider/schemaComparison/stop.svg`, `/resharper/UnitTesting/StopTest.svg`, `/rider/expui/schemaComparison/stop.svg`, `/resharper/expui/UnitTesting/StopTest.svg` **[check]**
 - [ ] `actions/refresh/refresh` <- `/modifiers/refresh.svg` **[check]**
-- [ ] `actions/refresh/refresh` <- `/plugins/refresh.svg` **[check]**
-- [ ] `actions/refresh/refresh` <- `/resharper/Common/Refresh.svg`, `/resharper/expui/Common/Refresh.svg` **[check]**
-- [ ] `actions/refresh/refresh` <- `/resharper/DotProfiler/Refresh.svg` **[check]**
-- [ ] `actions/run/run` <- `/expui/run/run.svg`, `/actions/execute.svg`, `/debugger/executeCurrentStatement.svg`, `/expui/debugger/executeCurrentStatement.svg` **[check]**
-- [ ] `actions/run/run` <- `/expui/toolwindows/run.svg`, `/toolwindows/toolWindowRun.svg`, `/expui/toolwindows/run@20x20.svg` **[check]**
-- [ ] `actions/run/run` <- `/icons/run.svg` **[check]**
+- [x] `actions/refresh/refresh` <- `/plugins/refresh.svg` **[check]**
+- [x] `actions/refresh/refresh` <- `/resharper/Common/Refresh.svg`, `/resharper/expui/Common/Refresh.svg` **[check]**
+- [x] `actions/refresh/refresh` <- `/resharper/DotProfiler/Refresh.svg` **[check]**
+- [x] `actions/run/run` <- `/expui/run/run.svg`, `/actions/execute.svg`, `/debugger/executeCurrentStatement.svg`, `/expui/debugger/executeCurrentStatement.svg` **[check]**
+- [x] `actions/run/run` <- `/expui/toolwindows/run.svg`, `/toolwindows/toolWindowRun.svg`, `/expui/toolwindows/run@20x20.svg` **[check]**
+- [x] `actions/run/run` <- `/icons/run.svg` **[check]**
 - [ ] `actions/run/run` <- `/modifiers/run.svg`, `/expui/remoteServers/resumeScaled.svg` **[check]**
-- [ ] `actions/run/run` <- `/resharper/PsiBuildScripts/Run.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoDebug.svg` **[check]**
+- [x] `actions/run/run` <- `/resharper/PsiBuildScripts/Run.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoDebug.svg` **[check]**
 - [ ] `actions/save/save-all` <- `/icons/spring_data/save.svg`, `/icons/newui/spring_data/save.svg` **[check]**
 - [ ] `actions/save/save-all` <- `/modifiers/save.svg` **[check]**
 - [ ] `actions/save/save-all` <- `/resharper/Common/Save.svg`, `/resharper/expui/Common/Save.svg` **[check]**
@@ -4378,116 +4378,116 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/security/lock` <- `/icons/locked.svg`, `/icons/expui/locked.svg` **[check]**
 - [ ] `actions/security/lock` <- `/nodes/locked.svg`, `/modifiers/locked.svg`, `/expui/nodes/locked.svg` **[check]**
 - [ ] `actions/security/unlock` <- `/resharper/CallHierarchy/ReadWrite.svg`, `/resharper/PsiSymbols/ModifiersReadWrite.svg`, `/resharper/expui/CallHierarchy/ReadWrite.svg`, `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg` **[check]**
-- [ ] `actions/selection/select-none` <- `/resharper/RiderDotMemorySvg/Unselectall.svg`, `/resharper/RiderDotMemorySvg/UnselectallRiderLight.svg` **[check]**
-- [ ] `actions/step/step-out` <- `/resharper/Debugger/StepOut.svg` **[check]**
-- [ ] `actions/step/step-over` <- `/resharper/Debugger/TraceOver.svg` **[check]**
-- [ ] `actions/step/trace-into` <- `/resharper/Debugger/TraceInto.svg` **[check]**
-- [ ] `actions/symbols/add` <- `/icons/add.svg` **[check]**
-- [ ] `actions/symbols/add` <- `/resharper/AIChat/Add.svg`, `/resharper/AIChat/Attach.svg`, `/resharper/expui/AIChat/Add.svg`, `/resharper/expui/AIChat/Attach.svg` **[check]**
+- [x] `actions/selection/select-none` <- `/resharper/RiderDotMemorySvg/Unselectall.svg`, `/resharper/RiderDotMemorySvg/UnselectallRiderLight.svg` **[check]**
+- [x] `actions/step/step-out` <- `/resharper/Debugger/StepOut.svg` **[check]**
+- [x] `actions/step/step-over` <- `/resharper/Debugger/TraceOver.svg` **[check]**
+- [x] `actions/step/trace-into` <- `/resharper/Debugger/TraceInto.svg` **[check]**
+- [x] `actions/symbols/add` <- `/icons/add.svg` **[check]**
+- [x] `actions/symbols/add` <- `/resharper/AIChat/Add.svg`, `/resharper/AIChat/Attach.svg`, `/resharper/expui/AIChat/Add.svg`, `/resharper/expui/AIChat/Attach.svg` **[check]**
 - [ ] `actions/symbols/add` <- `/resharper/CallHierarchy/Add.svg` **[check]**
-- [ ] `actions/symbols/add` <- `/resharper/DotProfiler/Add.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/general/inspectionsErrorEmpty.svg`, `/expui/general/inspections/inspectionsErrorEmpty.svg` **[check]**
+- [x] `actions/symbols/add` <- `/resharper/DotProfiler/Add.svg` **[check]**
+- [x] `actions/symbols/error` <- `/general/inspectionsErrorEmpty.svg`, `/expui/general/inspections/inspectionsErrorEmpty.svg` **[check]**
 
 ## A05: Same name, to be checked (4 of 5)
 
-- [ ] `actions/symbols/error` <- `/icons/failed.svg`, `/icons/newui/failed.svg`, `/icons/inspectionKts/error.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/resharper/AIChat/Error.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/resharper/Common/Error.svg`, `/resharper/expui/Common/Error.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/resharper/MessageBox/ErrorDialog.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/unityIcons/ide/error.svg`, `/expui/unityIcons/ide/error.svg` **[check]**
+- [x] `actions/symbols/error` <- `/icons/failed.svg`, `/icons/newui/failed.svg`, `/icons/inspectionKts/error.svg` **[check]**
+- [x] `actions/symbols/error` <- `/resharper/AIChat/Error.svg` **[check]**
+- [x] `actions/symbols/error` <- `/resharper/Common/Error.svg`, `/resharper/expui/Common/Error.svg` **[check]**
+- [x] `actions/symbols/error` <- `/resharper/MessageBox/ErrorDialog.svg` **[check]**
+- [x] `actions/symbols/error` <- `/unityIcons/ide/error.svg`, `/expui/unityIcons/ide/error.svg` **[check]**
 - [ ] `actions/symbols/eye` <- `/resharper/CallHierarchy/Read.svg`, `/resharper/PsiSymbols/ModifiersRead.svg`, `/resharper/expui/CallHierarchy/Read.svg`, `/resharper/expui/PsiSymbols/ModifiersRead.svg` **[check]**
-- [ ] `actions/symbols/help` <- `/icons/ContextHelp.svg` **[check]**
+- [x] `actions/symbols/help` <- `/icons/ContextHelp.svg` **[check]**
 - [ ] `actions/symbols/information` <- `/expui/toolwindows/messages.svg`, `/toolwindows/toolWindowMessages.svg`, `/expui/toolwindows/messages@20x20.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/icons/info.svg`, `/icons/severityNone.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/resharper/AIChat/Information.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/resharper/Common/Info.svg`, `/resharper/expui/Common/Info.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/resharper/DesignSystem/Info.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/resharper/DotProfiler/Info.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/resharper/DotTraceCore/Info.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/resharper/MessageBox/InformationDialog.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/unityIcons/ide/info.svg`, `/expui/unityIcons/ide/info.svg` **[check]**
-- [ ] `actions/symbols/question` <- `/icons/newui/unknown.svg` **[check]** or: mime/unknown-file
-- [ ] `actions/symbols/question` <- `/resharper/DotCover/Unknown.svg` **[check]** or: mime/unknown-file
-- [ ] `actions/symbols/question` <- `/resharper/MessageBox/QuestionDialog.svg` **[check]**
-- [ ] `actions/symbols/remove` <- `/debugger/killProcess.svg`, `/expui/run/killProcess.svg` **[check]**
-- [ ] `actions/symbols/remove` <- `/diff/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [ ] `actions/symbols/remove` <- `/icons/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [ ] `actions/symbols/remove` <- `/resharper/DotProfiler/Remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [ ] `actions/symbols/remove` <- `/welcome/recentProjects/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [ ] `actions/symbols/warning` <- `/resharper/DotProfiler/Warning.svg` **[check]**
-- [ ] `actions/symbols/warning` <- `/resharper/MessageBox/WarningDialog.svg` **[check]**
+- [x] `actions/symbols/information` <- `/icons/info.svg`, `/icons/severityNone.svg` **[check]**
+- [x] `actions/symbols/information` <- `/resharper/AIChat/Information.svg` **[check]**
+- [x] `actions/symbols/information` <- `/resharper/Common/Info.svg`, `/resharper/expui/Common/Info.svg` **[check]**
+- [x] `actions/symbols/information` <- `/resharper/DesignSystem/Info.svg` **[check]**
+- [x] `actions/symbols/information` <- `/resharper/DotProfiler/Info.svg` **[check]**
+- [x] `actions/symbols/information` <- `/resharper/DotTraceCore/Info.svg` **[check]**
+- [x] `actions/symbols/information` <- `/resharper/MessageBox/InformationDialog.svg` **[check]**
+- [x] `actions/symbols/information` <- `/unityIcons/ide/info.svg`, `/expui/unityIcons/ide/info.svg` **[check]**
+- [x] `actions/symbols/question` <- `/icons/newui/unknown.svg` **[check]** or: mime/unknown-file
+- [x] `actions/symbols/question` <- `/resharper/DotCover/Unknown.svg` **[check]** or: mime/unknown-file
+- [x] `actions/symbols/question` <- `/resharper/MessageBox/QuestionDialog.svg` **[check]**
+- [x] `actions/symbols/remove` <- `/debugger/killProcess.svg`, `/expui/run/killProcess.svg` **[check]**
+- [x] `actions/symbols/remove` <- `/diff/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
+- [x] `actions/symbols/remove` <- `/icons/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
+- [x] `actions/symbols/remove` <- `/resharper/DotProfiler/Remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
+- [x] `actions/symbols/remove` <- `/welcome/recentProjects/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
+- [x] `actions/symbols/warning` <- `/resharper/DotProfiler/Warning.svg` **[check]**
+- [x] `actions/symbols/warning` <- `/resharper/MessageBox/WarningDialog.svg` **[check]**
 - [ ] `actions/system/activities` <- `/icons/categories/Activities.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg` **[check]**
-- [ ] `actions/system/shutdown` <- `/resharper/DpaCore/Power.svg`, `/resharper/expui/DpaCore/Power.svg` **[check]**
-- [ ] `actions/table/table` <- `/icons/editor_actions/table.svg`, `/icons/expui/editorActions/table.svg` **[check]**
+- [x] `actions/system/shutdown` <- `/resharper/DpaCore/Power.svg`, `/resharper/expui/DpaCore/Power.svg` **[check]**
+- [x] `actions/table/table` <- `/icons/editor_actions/table.svg`, `/icons/expui/editorActions/table.svg` **[check]**
 - [ ] `actions/table/table` <- `/modifiers/table.svg` **[check]**
-- [ ] `actions/tag/tag` <- `/nodes/tag.svg`, `/expui/nodes/tag.svg` **[check]**
-- [ ] `actions/test/unit-test` <- `/resharper/DotProfilerAppKind/UnitTest.svg` **[check]**
+- [x] `actions/tag/tag` <- `/nodes/tag.svg`, `/expui/nodes/tag.svg` **[check]**
+- [x] `actions/test/unit-test` <- `/resharper/DotProfilerAppKind/UnitTest.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/icons/categories/Flags.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/icons/settings.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/images/intellij/python/pytools/frontend/expui/settings.svg` **[check]**
+- [x] `actions/tools/configure` <- `/icons/settings.svg` **[check]**
+- [x] `actions/tools/configure` <- `/images/intellij/python/pytools/frontend/expui/settings.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/modifiers/gear.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/resharper/AlteringFeatu/Gear.svg`, `/resharper/PsiBuildScripts/Settings.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/resharper/Common/Settings.svg` **[check]**
+- [x] `actions/tools/configure` <- `/resharper/AlteringFeatu/Gear.svg`, `/resharper/PsiBuildScripts/Settings.svg` **[check]**
+- [x] `actions/tools/configure` <- `/resharper/Common/Settings.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/resharper/ToolWindowButtons/Options.svg` **[check]**
-- [ ] `actions/tools/pin` <- `/resharper/Common/Pin.svg`, `/resharper/expui/Common/Pin.svg` **[check]**
-- [ ] `actions/user/users` <- `/codeWithMe/users.svg`, `/icons/expui/userGroup.svg`, `/expui/codeWithMe/cwmUsers.svg`, `/expui/codeWithMe/cwmUsers@20x20.svg` **[check]**
-- [ ] `actions/window/view-right` <- `/resharper/RiderDotMemorySvg/PreviewDetails.svg` **[check]**
-- [ ] `actions/window/window-minimize` <- `/resharper/Common/Hide.svg` **[check]**
-- [ ] `actions/zoom/zoom-in` <- `/resharper/Diagramming/ZoomIn.svg` **[check]**
-- [ ] `actions/zoom/zoom-out` <- `/resharper/Diagramming/ZoomOut.svg` **[check]**
-- [ ] `apps/application` <- `/rider/runConfigurations/application.svg`, `/rider/expui/runConfigurations/application.svg` **[check]**
-- [ ] `apps/console` <- `/icons/terminal.svg` **[check]**
+- [x] `actions/tools/pin` <- `/resharper/Common/Pin.svg`, `/resharper/expui/Common/Pin.svg` **[check]**
+- [x] `actions/user/users` <- `/codeWithMe/users.svg`, `/icons/expui/userGroup.svg`, `/expui/codeWithMe/cwmUsers.svg`, `/expui/codeWithMe/cwmUsers@20x20.svg` **[check]**
+- [x] `actions/window/view-right` <- `/resharper/RiderDotMemorySvg/PreviewDetails.svg` **[check]**
+- [x] `actions/window/window-minimize` <- `/resharper/Common/Hide.svg` **[check]**
+- [x] `actions/zoom/zoom-in` <- `/resharper/Diagramming/ZoomIn.svg` **[check]**
+- [x] `actions/zoom/zoom-out` <- `/resharper/Diagramming/ZoomOut.svg` **[check]**
+- [x] `apps/application` <- `/rider/runConfigurations/application.svg`, `/rider/expui/runConfigurations/application.svg` **[check]**
+- [x] `apps/console` <- `/icons/terminal.svg` **[check]**
 - [ ] `apps/console` <- `/modifiers/console.svg` **[check]**
-- [ ] `apps/console` <- `/rider/welcome/terminal.svg`, `/rider/expui/welcome/terminal.svg` **[check]**
+- [x] `apps/console` <- `/rider/welcome/terminal.svg`, `/rider/expui/welcome/terminal.svg` **[check]**
 
 ## A06: Same name, to be checked (5 of 5)
 
-- [ ] `apps/learn` <- `/expui/general/learn.svg` **[check]**
-- [ ] `apps/services` <- `/icons/services.svg`, `/icons/newui/services.svg` **[check]**
-- [ ] `devices/cellphone` <- `/resharper/Xamarin/XamarinApplePhone.svg`, `/resharper/expui/Xamarin/XamarinApplePhone.svg` **[check]**
-- [ ] `devices/dram` <- `/resharper/DotProfiler/ProfileMemory.svg`, `/resharper/expui/DotProfiler/ProfileMemory.svg` **[check]**
-- [ ] `devices/hard-disk` <- `/icons/toolwindowFileSystem.svg` **[check]**
-- [ ] `devices/hard-disk` <- `/rider/toolwindows/toolwindowFileSystem.svg` **[check]**
-- [ ] `emblems/checkmark` <- `/resharper/AIChat/Success.svg` **[check]**
-- [ ] `emblems/checkmark` <- `/resharper/Common/Success.svg` **[check]**
-- [ ] `emblems/checkmark` <- `/resharper/DotTraceCore/Checked.svg`, `/resharper/expui/DotTraceCore/Checked.svg` **[check]**
+- [x] `apps/learn` <- `/expui/general/learn.svg` **[check]**
+- [x] `apps/services` <- `/icons/services.svg`, `/icons/newui/services.svg` **[check]**
+- [x] `devices/cellphone` <- `/resharper/Xamarin/XamarinApplePhone.svg`, `/resharper/expui/Xamarin/XamarinApplePhone.svg` **[check]**
+- [x] `devices/dram` <- `/resharper/DotProfiler/ProfileMemory.svg`, `/resharper/expui/DotProfiler/ProfileMemory.svg` **[check]**
+- [x] `devices/hard-disk` <- `/icons/toolwindowFileSystem.svg` **[check]**
+- [x] `devices/hard-disk` <- `/rider/toolwindows/toolwindowFileSystem.svg` **[check]**
+- [x] `emblems/checkmark` <- `/resharper/AIChat/Success.svg` **[check]**
+- [x] `emblems/checkmark` <- `/resharper/Common/Success.svg` **[check]**
+- [x] `emblems/checkmark` <- `/resharper/DotTraceCore/Checked.svg`, `/resharper/expui/DotTraceCore/Checked.svg` **[check]**
 - [ ] `emblems/error-mark` <- `/nodes/errorMark.svg` **[check]**
 - [ ] `emblems/warning-mark` <- `/nodes/warningMark.svg` **[check]**
 - [ ] `mime/config-file` <- `/fileTypes/manifest.svg`, `/expui/fileTypes/manifest.svg` **[check]**
 - [ ] `mime/config-file` <- `/icons/config.svg`, `/icons/expui/config.svg` **[check]**
-- [ ] `mime/config-file` <- `/icons/configFile.svg` **[check]**
+- [x] `mime/config-file` <- `/icons/configFile.svg` **[check]**
 - [ ] `mime/config-file` <- `/modifiers/config.svg` **[check]**
-- [ ] `mime/core-dump` <- `/rider/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer@20x20.svg` **[check]**
-- [ ] `mime/html` <- `/resharper/Ide/Html.svg`, `/resharper/Ide/ExportHtml.svg`, `/resharper/expui/Ide/Html.svg`, `/resharper/expui/Ide/ExportHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtmlLike.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtmlLike.svg` **[check]**
-- [ ] `mime/html` <- `/resharper/PsiHtml/Html.svg` **[check]**
-- [ ] `mime/image-file` <- `/icons/image.svg` **[check]**
-- [ ] `mime/json` <- `/resharper/PsiJavaScript/Json.svg`, `/resharper/expui/PsiJavaScript/Json.svg` **[check]**
+- [x] `mime/core-dump` <- `/rider/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer@20x20.svg` **[check]**
+- [x] `mime/html` <- `/resharper/Ide/Html.svg`, `/resharper/Ide/ExportHtml.svg`, `/resharper/expui/Ide/Html.svg`, `/resharper/expui/Ide/ExportHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtmlLike.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtmlLike.svg` **[check]**
+- [x] `mime/html` <- `/resharper/PsiHtml/Html.svg` **[check]**
+- [x] `mime/image-file` <- `/icons/image.svg` **[check]**
+- [x] `mime/json` <- `/resharper/PsiJavaScript/Json.svg`, `/resharper/expui/PsiJavaScript/Json.svg` **[check]**
 - [ ] `mime/library` <- `/modifiers/library.svg` **[check]**
-- [ ] `mime/library` <- `/resharper/Options/Library.svg`, `/resharper/expui/Options/Library.svg`, `/resharper/GrammarAndSpelling/Spelling.svg`, `/resharper/expui/GrammarAndSpelling/Spelling.svg` **[check]**
+- [x] `mime/library` <- `/resharper/Options/Library.svg`, `/resharper/expui/Options/Library.svg`, `/resharper/GrammarAndSpelling/Spelling.svg`, `/resharper/expui/GrammarAndSpelling/Spelling.svg` **[check]**
 - [ ] `mime/schema` <- `/modifiers/schema.svg` **[check]**
 - [ ] `mime/text-file` <- `/icons/text.svg` **[check]**
-- [ ] `network/globe` <- `/gutter/web.svg`, `/expui/gutter/web.svg` **[check]**
-- [ ] `network/globe` <- `/icons/embeds/web.svg` **[check]**
+- [x] `network/globe` <- `/gutter/web.svg`, `/expui/gutter/web.svg` **[check]**
+- [x] `network/globe` <- `/icons/embeds/web.svg` **[check]**
 - [ ] `network/globe` <- `/modifiers/web.svg`, `/icons/WebOverlay.svg`, `/icons/expui/webOverlay.svg` **[check]**
-- [ ] `objects/clock` <- `/icons/clock.svg`, `/icons/expui/toolWindowTimer.svg`, `/icons/newui/toolWindowTimer.svg`, `/icons/expui/toolWindowTimer@20x20.svg` **[check]**
+- [x] `objects/clock` <- `/icons/clock.svg`, `/icons/expui/toolWindowTimer.svg`, `/icons/newui/toolWindowTimer.svg`, `/icons/expui/toolWindowTimer@20x20.svg` **[check]**
 - [ ] `objects/clock` <- `/modifiers/clock.svg` **[check]**
-- [ ] `objects/database` <- `/icons/sql.svg`, `/icons/expui/sql.svg`, `/icons/newui/sql.svg`, `/expui/fileTypes/sql.svg` **[check]**
+- [x] `objects/database` <- `/icons/sql.svg`, `/icons/expui/sql.svg`, `/icons/newui/sql.svg`, `/expui/fileTypes/sql.svg` **[check]**
 - [ ] `objects/key` <- `/modifiers/key.svg` **[check]**
-- [ ] `objects/plugin` <- `/icons/plugin.svg` **[check]**
-- [ ] `objects/plugin` <- `/rider/welcome/plugin.svg`, `/rider/expui/welcome/plugin.svg` **[check]**
-- [ ] `objects/script` <- `/rider/schemaComparison/script.svg`, `/rider/expui/schemaComparison/script.svg` **[check]**
-- [ ] `objects/stopwatch` <- `/actions/stopWatch.svg`, `/expui/actions/stopWatch.svg` **[check]**
-- [ ] `objects/stopwatch` <- `/debugger/overhead.svg`, `/expui/debugger/overhead.svg`, `/expui/toolwindows/profiler.svg`, `/toolwindows/toolWindowProfiler.svg`, `/expui/toolwindows/profiler@20x20.svg` **[check]**
+- [x] `objects/plugin` <- `/icons/plugin.svg` **[check]**
+- [x] `objects/plugin` <- `/rider/welcome/plugin.svg`, `/rider/expui/welcome/plugin.svg` **[check]**
+- [x] `objects/script` <- `/rider/schemaComparison/script.svg`, `/rider/expui/schemaComparison/script.svg` **[check]**
+- [x] `objects/stopwatch` <- `/actions/stopWatch.svg`, `/expui/actions/stopWatch.svg` **[check]**
+- [x] `objects/stopwatch` <- `/debugger/overhead.svg`, `/expui/debugger/overhead.svg`, `/expui/toolwindows/profiler.svg`, `/toolwindows/toolWindowProfiler.svg`, `/expui/toolwindows/profiler@20x20.svg` **[check]**
 - [ ] `objects/tools` <- `/nodes/toolbox.svg` **[check]**
-- [ ] `objects/tools` <- `/resharper/Ide/Tools.svg` **[check]**
-- [ ] `objects/update` <- `/icons/ideUpdate.svg` **[check]**
+- [x] `objects/tools` <- `/resharper/Ide/Tools.svg` **[check]**
+- [x] `objects/update` <- `/icons/ideUpdate.svg` **[check]**
 - [ ] `objects/update` <- `/icons/spring_data/update.svg`, `/icons/newui/spring_data/update.svg` **[check]**
-- [ ] `objects/update` <- `/rider/schemaComparison/update.svg`, `/rider/expui/schemaComparison/update.svg` **[check]**
-- [ ] `objects/update` <- `/vcs/clone.svg`, `/actions/checkOut.svg`, `/expui/vcs/update.svg`, `/expui/vcs/update@20x20.svg` **[check]**
-- [ ] `objects/wand` <- `/rider/gdScript/aiAssistant.svg`, `/rider/expui/gdScript/aiAssistant.svg` **[check]** or: actions/im/chat
-- [ ] `places/folder` <- `/icons/folder.svg`, `/icons/expui/folder.svg` **[check]**
-- [ ] `places/folder` <- `/icons/folders/folder.svg` **[check]**
-- [ ] `places/folder` <- `/resharper/DotProfiler/Folder.svg` **[check]**
-- [ ] `places/home` <- `/expui/general/home.svg` **[check]**
+- [x] `objects/update` <- `/rider/schemaComparison/update.svg`, `/rider/expui/schemaComparison/update.svg` **[check]**
+- [x] `objects/update` <- `/vcs/clone.svg`, `/actions/checkOut.svg`, `/expui/vcs/update.svg`, `/expui/vcs/update@20x20.svg` **[check]**
+- [x] `objects/wand` <- `/rider/gdScript/aiAssistant.svg`, `/rider/expui/gdScript/aiAssistant.svg` **[check]** or: actions/im/chat
+- [x] `places/folder` <- `/icons/folder.svg`, `/icons/expui/folder.svg` **[check]**
+- [x] `places/folder` <- `/icons/folders/folder.svg` **[check]**
+- [x] `places/folder` <- `/resharper/DotProfiler/Folder.svg` **[check]**
+- [x] `places/home` <- `/expui/general/home.svg` **[check]**
 - [ ] `places/home` <- `/javaee/home.svg`, `/expui/javaee/home.svg`, `/icons/javaee/home.svg`, `/icons/javaee/newui/home.svg` **[check]**
-- [ ] `preferences/preferences` <- `/resharper/Common/Properties.svg`, `/resharper/expui/Common/Properties.svg` **[check]** or: mime/config-file
+- [x] `preferences/preferences` <- `/resharper/Common/Properties.svg`, `/resharper/expui/Common/Properties.svg` **[check]** or: mime/config-file

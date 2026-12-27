@@ -31,6 +31,121 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — A02 to A06: 334 more IDE paths for existing icons — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do all Axx"
+- **Check:** in these batches only the names matched, so every IDE icon was looked at next to the picture it would get.
+- **Not mapped, 99 paths:** they stay open in the list and need a drawing or another icon from the sister:
+  - corner overlay: `/modifiers/build.svg`, `/modifiers/git.svg`, `/modifiers/module.svg`, `/modifiers/package.svg`, `/modifiers/watch.svg`, `/modifiers/edit.svg`, `/modifiers/search.svg`, `/modifiers/star.svg`, `/modifiers/share.svg`, `/modifiers/chat.svg`, `/general/dropdown.svg`, `/expui/general/dropdown.svg`, `/modifiers/down.svg`, `/modifiers/arrowright.svg`, `/modifiers/stop.svg`, `/expui/remoteServers/suspendScaled.svg`, `/icons/newui/modStop.svg`, `/modifiers/suspend.svg`, `/modifiers/refresh.svg`, `/modifiers/run.svg`, `/expui/remoteServers/resumeScaled.svg`, `/modifiers/save.svg`, `/icons/com/jetbrains/python/psi/nodes/lock.svg`, `/icons/locked.svg`, `/icons/expui/locked.svg`, `/nodes/locked.svg`, `/modifiers/locked.svg`, `/expui/nodes/locked.svg`, `/resharper/CallHierarchy/ReadWrite.svg`, `/resharper/PsiSymbols/ModifiersReadWrite.svg`, `/resharper/expui/CallHierarchy/ReadWrite.svg`, `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg`, `/resharper/CallHierarchy/Add.svg`, `/resharper/CallHierarchy/Read.svg`, `/resharper/PsiSymbols/ModifiersRead.svg`, `/resharper/expui/CallHierarchy/Read.svg`, `/resharper/expui/PsiSymbols/ModifiersRead.svg`, `/modifiers/table.svg`, `/modifiers/gear.svg`, `/modifiers/console.svg`, `/nodes/errorMark.svg`, `/nodes/warningMark.svg`, `/modifiers/config.svg`, `/modifiers/library.svg`, `/modifiers/schema.svg`, `/modifiers/web.svg`, `/icons/expui/webOverlay.svg`, `/icons/WebOverlay.svg`, `/modifiers/clock.svg`, `/modifiers/key.svg`
+  - submenu and expander arrows: `/ide/link.svg`, `/general/arrowRight.svg`, `/actions/arrowExpand.svg`, `/icons/ide/menuArrow.svg`, `/general/chevron-right.svg`, `/expui/general/chevronRight.svg`, `/icons/ide/menuArrowSelected.svg`, `/resharper/ToolWindowButtons/Options.svg`
+  - logo or product: `/icons/fileTypes/closure.svg`, `/icons/STM32CubeMX.svg`, `/icons/expui/STM32CubeMX.svg`, `/rider/android/sdk_manager.svg`, `/icons/spring_data/delete.svg`, `/icons/newui/spring_data/delete.svg`, `/icons/spring_data/save.svg`, `/icons/newui/spring_data/save.svg`, `/icons/config.svg`, `/icons/expui/config.svg`, `/nodes/toolbox.svg`, `/icons/spring_data/update.svg`, `/icons/newui/spring_data/update.svg`
+  - module folder: `/expui/nodes/module8x8.svg`, `/nodes/Module.svg`, `/expui/nodes/module.svg`, `/actions/moduleDirectory.svg`
+  - single disk, ours is save-all: `/resharper/Common/Save.svg`, `/resharper/expui/Common/Save.svg`, `/resharper/DotProfiler/Save.svg`
+  - other meaning: `/icons/branch.svg`, `/nodes/models.svg`, `/expui/nodes/models.svg`, `/resharper/ExternalSources/FieldValue.svg`, `/icons/preview.svg`, `/resharper/PsiServices/Switch.svg`, `/resharper/DotProfiler/Spinner.svg`, `/expui/toolwindows/messages.svg`, `/toolwindows/toolWindowMessages.svg`, `/expui/toolwindows/messages@20x20.svg`, `/icons/categories/Activities.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg`, `/icons/categories/Flags.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg`, `/fileTypes/manifest.svg`, `/expui/fileTypes/manifest.svg`, `/icons/text.svg`, `/javaee/home.svg`, `/expui/javaee/home.svg`, `/icons/javaee/newui/home.svg`, `/icons/javaee/home.svg`
+- **Verification:** no existing mapping changed; all 1,801 targets exist; twins of the new mappings have the same picture. Not tried in a running IDE.
+- **Mapped:**
+  - `actions/build/build`: `/expui/run/widget/build.svg`, `/rider/expui/actions/compile.svg`, `/rider/expui/actions/compile@20x20.svg`
+  - `actions/clock/history`: `/resharper/AIChat/History.svg`, `/resharper/expui/AIChat/History.svg`
+  - `actions/code/abstract-class`: `/icons/groovy/abstractClass.svg`, `/icons/groovy/newui/abstractClass.svg`
+  - `actions/code/brackets`: `/icons/namespace.svg`, `/icons/newui/namespace.svg`
+  - `actions/code/class`: `/hierarchy/class.svg`, `/general/inheritedMethod.svg`, `/expui/hierarchy/classHierarchy.svg`, `/icons/groovy/class.svg`, `/icons/codeAssistantClass.svg`, `/icons/groovy/newui/class.svg`, `/icons/expui/codeAssistantClass.svg`
+  - `actions/code/constant`: `/icons/constant.svg`, `/icons/nodes/constant.svg`, `/icons/expui/nodes/constant.svg`, `/nodes/constant.svg`, `/expui/nodes/constant.svg`
+  - `actions/code/constructor`: `/icons/constructor.svg`, `/nodes/constructor.svg`, `/expui/nodes/constructor.svg`, `/icons/expui/constructor.svg`, `/rider/Diagramming/constructor.svg`, `/rider/expui/Diagramming/constructor.svg`
+  - `actions/code/enum`: `/icons/groovy/enum.svg`, `/icons/groovy/newui/enum.svg`, `/icons/nodes/enum.svg`, `/icons/expui/nodes/enum.svg`, `/icons/expui/codeAssistantEnum.svg`, `/icons/codeAssistantEnum.svg`
+  - `actions/code/event`: `/icons/cdi/event.svg`, `/icons/cdi/newui/event.svg`, `/icons/cdi/gutter/event.svg`
+  - `actions/code/function`: `/icons/function.svg`, `/icons/expui/function.svg`, `/icons/groovy/method.svg`, `/icons/codeAssistantMember.svg`, `/icons/groovy/newui/method.svg`, `/icons/expui/codeAssistantMember.svg`, `/icons/nodes/function.svg`, `/icons/expui/nodes/function.svg`, `/icons/nodes/method.svg`, `/icons/expui/nodes/method.svg`, `/resharper/CallHierarchy/Closure.svg`, `/resharper/DotTraceLegacy/Method.svg`, `/resharper/PsiBuildScripts/Function.svg`
+  - `actions/code/interface`: `/icons/groovy/interface.svg`, `/icons/groovy/newui/interface.svg`, `/resharper/PsiSymbols/Interface.svg`, `/resharper/expui/PsiSymbols/Interface.svg`, `/resharper/expui/DotCover/CoverageTreeNodeInterface.svg`, `/resharper/DotCover/CoverageTreeNodeInterface.svg`
+  - `actions/code/keyword`: `/actions/highlighting.svg`, `/expui/actions/highlighting.svg`
+  - `actions/code/module`: `/icons/nodes/module.svg`, `/icons/expui/nodes/module.svg`
+  - `actions/code/package`: `/icons/expui/package.svg`, `/icons/com/jetbrains/python/packaging/package.svg`, `/icons/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages@20x20.svg`, `/icons/package.svg`
+  - `actions/code/solution`: `/resharper/DotTraceCore/Solution.svg`
+  - `actions/code/struct`: `/icons/nodes/struct.svg`, `/icons/expui/nodes/struct.svg`, `/icons/expui/codeAssistantStruct.svg`, `/icons/codeAssistantStruct.svg`
+  - `actions/code/threads`: `/resharper/DotTraceCore/Threads.svg`, `/resharper/DotTraceLegacy/Threads.svg`
+  - `actions/code/variable`: `/icons/argument.svg`, `/icons/expui/argument.svg`, `/icons/groovy/field.svg`, `/icons/groovy/newui/field.svg`, `/icons/groovy/variable.svg`, `/icons/groovy/newui/variable.svg`, `/org/jetbrains/kotlin/idea/icons/value.svg`, `/org/jetbrains/kotlin/idea/icons/expui/value.svg`, `/icons/nodes/field.svg`, `/icons/expui/nodes/field.svg`, `/icons/expui/codeAssistantField.svg`, `/icons/codeAssistantField.svg`, `/icons/variables.svg`, `/icons/expui/variables.svg`, `/nodes/field.svg`, `/expui/nodes/field.svg`, `/nodes/variable.svg`, `/expui/nodes/variable.svg`
+  - `actions/draw/color-picker`: `/icons/colorPicker.svg`
+  - `actions/edit/copy`: `/icons/newui/copy.svg`, `/resharper/DotProfiler/Copy.svg`
+  - `actions/edit/delete`: `/actions/uninstall.svg`, `/expui/actions/uninstall.svg`, `/icons/delete.svg`, `/icons/tools/delete.svg`, `/resharper/Common/Delete.svg`, `/resharper/expui/Common/Delete.svg`, `/resharper/DotProfiler/Delete.svg`, `/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc@20x20.svg`, `/resharper/DotProfiler/Remove.svg`
+  - `actions/edit/edit`: `/icons/tools/edit.svg`, `/images/intellij/python/pytools/frontend/expui/edit.svg`, `/resharper/DotProfiler/Edit.svg`
+  - `actions/edit/filter`: `/icons/filterHistory.svg`, `/icons/expui/filterHistory.svg`, `/resharper/Common/Filter.svg`, `/resharper/expui/Common/Filter.svg`, `/resharper/RiderDotMemorySvg/Filter.svg`
+  - `actions/edit/paste`: `/resharper/Common/Paste16x16.svg`, `/resharper/expui/Common/Paste16x16.svg`
+  - `actions/edit/redo`: `/resharper/Common/Redo.svg`
+  - `actions/edit/reset`: `/icons/rollbackDB.svg`, `/icons/expui/rollback.svg`
+  - `actions/edit/search`: `/rider/gdScript/search.svg`, `/rider/expui/gdScript/search.svg`
+  - `actions/edit/undo`: `/resharper/Common/Undo.svg`, `/resharper/expui/Common/Undo.svg`
+  - `actions/favourites/favourites`: `/icons/star.svg`, `/ide/rating.svg`, `/resharper/DotProfiler/Favorite.svg`, `/resharper/FeaturesInspections/Bookmarks.svg`
+  - `actions/file/add-file`: `/resharper/FeaturesEnvironment/AddFile.svg`, `/resharper/expui/FeaturesEnvironment/AddFile.svg`
+  - `actions/file/diff`: `/resharper/LocalHistory/Diff.svg`, `/resharper/expui/LocalHistory/Diff.svg`
+  - `actions/file/document-edit`: `/resharper/Common/DocumentEdit.svg`, `/scope/changedFiles.svg`, `/expui/fileTypes/changedFile.svg`
+  - `actions/file/document-left`: `/resharper/PsiFeaturesUnsorted/AutoScrollToSource.svg`, `/resharper/expui/PsiFeaturesUnsorted/AutoScrollToSource.svg`
+  - `actions/file/export`: `/resharper/Common/Export.svg`, `/resharper/expui/Common/Export.svg`, `/resharper/DotProfiler/Export.svg`
+  - `actions/folder/folder-move`: `/icons/tools/move.svg`
+  - `actions/folder/import`: `/resharper/DotProfiler/Import.svg`, `/resharper/Options/ImportLayer4.svg`, `/resharper/StructuralSearch/Import.svg`, `/resharper/LiveTemplates/ImportLiveTemplate.svg`
+  - `actions/folder/new-folder`: `/resharper/LiveTemplates/NewFolderLiveTemplate.svg`, `/resharper/PsiFeaturesVisualStudioBackend/NewFolder.svg`
+  - `actions/im/chat`: `/resharper/Common/Chat.svg`
+  - `actions/menu/dropdown`: `/resharper/Common/DropDown.svg`
+  - `actions/menu/menu-more`: `/expui/general/windowsMenu@20x20.svg`, `/resharper/Common/More.svg`, `/resharper/expui/Common/More.svg`
+  - `actions/navigation/collapse`: `/resharper/PsiServices/Collapse.svg`
+  - `actions/navigation/expand`: `/icons/pinChatTab.svg`, `/icons/expui/expand.svg`, `/resharper/Common/Expand.svg`
+  - `actions/navigation/external-link`: `/resharper/DotProfiler/ExternalLink.svg`
+  - `actions/navigation/move-back`: `/resharper/Common/Left.svg`, `/resharper/expui/Common/Left.svg`, `/resharper/DotTraceCore/DotTraceBack.svg`, `/resharper/expui/DotTraceCore/DotTraceBack.svg`
+  - `actions/navigation/move-forward`: `/resharper/Common/Forward.svg`, `/vcs/arrow_right.svg`, `/expui/vcs/arrowRight.svg`
+  - `actions/player/pause`: `/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause@20x20.svg`
+  - `actions/player/start`: `/actions/resume.svg`, `/expui/run/resume.svg`
+  - `actions/player/stop`: `/resharper/AIChat/Stop.svg`, `/resharper/expui/AIChat/Stop.svg`, `/resharper/Common/Stop.svg`, `/rider/schemaComparison/stop.svg`, `/resharper/UnitTesting/StopTest.svg`, `/rider/expui/schemaComparison/stop.svg`, `/resharper/expui/UnitTesting/StopTest.svg`
+  - `actions/refresh/refresh`: `/plugins/refresh.svg`, `/resharper/Common/Refresh.svg`, `/resharper/expui/Common/Refresh.svg`, `/resharper/DotProfiler/Refresh.svg`
+  - `actions/run/run`: `/expui/run/run.svg`, `/actions/execute.svg`, `/debugger/executeCurrentStatement.svg`, `/expui/debugger/executeCurrentStatement.svg`, `/expui/toolwindows/run.svg`, `/toolwindows/toolWindowRun.svg`, `/expui/toolwindows/run@20x20.svg`, `/icons/run.svg`, `/resharper/PsiBuildScripts/Run.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoDebug.svg`
+  - `actions/selection/select-none`: `/resharper/RiderDotMemorySvg/Unselectall.svg`, `/resharper/RiderDotMemorySvg/UnselectallRiderLight.svg`
+  - `actions/step/step-out`: `/resharper/Debugger/StepOut.svg`
+  - `actions/step/step-over`: `/resharper/Debugger/TraceOver.svg`
+  - `actions/step/trace-into`: `/resharper/Debugger/TraceInto.svg`
+  - `actions/symbols/add`: `/icons/add.svg`, `/resharper/AIChat/Add.svg`, `/resharper/AIChat/Attach.svg`, `/resharper/expui/AIChat/Add.svg`, `/resharper/expui/AIChat/Attach.svg`, `/resharper/DotProfiler/Add.svg`
+  - `actions/symbols/error`: `/general/inspectionsErrorEmpty.svg`, `/expui/general/inspections/inspectionsErrorEmpty.svg`, `/icons/failed.svg`, `/icons/newui/failed.svg`, `/icons/inspectionKts/error.svg`, `/resharper/AIChat/Error.svg`, `/resharper/Common/Error.svg`, `/resharper/expui/Common/Error.svg`, `/resharper/MessageBox/ErrorDialog.svg`, `/unityIcons/ide/error.svg`, `/expui/unityIcons/ide/error.svg`
+  - `actions/symbols/help`: `/icons/ContextHelp.svg`, `/resharper/DotTraceCore/Info.svg`
+  - `actions/symbols/information`: `/icons/info.svg`, `/icons/severityNone.svg`, `/resharper/AIChat/Information.svg`, `/resharper/Common/Info.svg`, `/resharper/expui/Common/Info.svg`, `/resharper/DesignSystem/Info.svg`, `/resharper/DotProfiler/Info.svg`, `/resharper/MessageBox/InformationDialog.svg`, `/unityIcons/ide/info.svg`, `/expui/unityIcons/ide/info.svg`
+  - `actions/symbols/question`: `/icons/newui/unknown.svg`, `/resharper/DotCover/Unknown.svg`, `/resharper/MessageBox/QuestionDialog.svg`
+  - `actions/symbols/remove`: `/debugger/killProcess.svg`, `/expui/run/killProcess.svg`, `/diff/remove.svg`, `/icons/remove.svg`, `/welcome/recentProjects/remove.svg`
+  - `actions/symbols/warning`: `/resharper/DotProfiler/Warning.svg`, `/resharper/MessageBox/WarningDialog.svg`
+  - `actions/system/shutdown`: `/resharper/DpaCore/Power.svg`, `/resharper/expui/DpaCore/Power.svg`
+  - `actions/table/table`: `/icons/editor_actions/table.svg`, `/icons/expui/editorActions/table.svg`
+  - `actions/test/unit-test`: `/resharper/DotProfilerAppKind/UnitTest.svg`
+  - `actions/text/grammar-inspection`: `/resharper/expui/GrammarAndSpelling/Spelling.svg`, `/resharper/GrammarAndSpelling/Spelling.svg`
+  - `actions/tools/configure`: `/icons/settings.svg`, `/images/intellij/python/pytools/frontend/expui/settings.svg`, `/resharper/AlteringFeatu/Gear.svg`, `/resharper/PsiBuildScripts/Settings.svg`, `/resharper/Common/Settings.svg`, `/resharper/Common/Properties.svg`, `/resharper/expui/Common/Properties.svg`
+  - `actions/tools/pin`: `/resharper/Common/Pin.svg`, `/resharper/expui/Common/Pin.svg`
+  - `actions/user/users`: `/codeWithMe/users.svg`, `/icons/expui/userGroup.svg`, `/expui/codeWithMe/cwmUsers.svg`, `/expui/codeWithMe/cwmUsers@20x20.svg`
+  - `actions/vcs/fetch`: `/vcs/clone.svg`, `/actions/checkOut.svg`, `/expui/vcs/update.svg`, `/expui/vcs/update@20x20.svg`
+  - `actions/view/preview`: `/rider/gdScript/preview.svg`, `/rider/expui/gdScript/preview.svg`
+  - `actions/window/view-right`: `/resharper/RiderDotMemorySvg/PreviewDetails.svg`
+  - `actions/window/window-minimize`: `/resharper/Common/Hide.svg`
+  - `actions/zoom/zoom-in`: `/resharper/Diagramming/ZoomIn.svg`
+  - `actions/zoom/zoom-out`: `/resharper/Diagramming/ZoomOut.svg`
+  - `apps/application`: `/rider/runConfigurations/application.svg`, `/rider/expui/runConfigurations/application.svg`
+  - `apps/console`: `/icons/terminal.svg`, `/rider/welcome/terminal.svg`, `/rider/expui/welcome/terminal.svg`
+  - `apps/learn`: `/expui/general/learn.svg`
+  - `apps/services`: `/icons/services.svg`, `/icons/newui/services.svg`
+  - `devices/cellphone`: `/resharper/Xamarin/XamarinApplePhone.svg`, `/resharper/expui/Xamarin/XamarinApplePhone.svg`
+  - `devices/dram`: `/resharper/DotProfiler/ProfileMemory.svg`, `/resharper/expui/DotProfiler/ProfileMemory.svg`
+  - `devices/hard-disk`: `/icons/toolwindowFileSystem.svg`, `/rider/toolwindows/toolwindowFileSystem.svg`
+  - `emblems/checkmark`: `/resharper/AIChat/Success.svg`, `/resharper/Common/Success.svg`, `/resharper/DotTraceCore/Checked.svg`, `/resharper/expui/DotTraceCore/Checked.svg`
+  - `mime/config-file`: `/icons/configFile.svg`
+  - `mime/core-dump`: `/rider/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer@20x20.svg`
+  - `mime/html`: `/resharper/Ide/Html.svg`, `/resharper/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtmlLike.svg`, `/resharper/Ide/ExportHtml.svg`, `/resharper/expui/Ide/Html.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtmlLike.svg`, `/resharper/expui/Ide/ExportHtml.svg`, `/resharper/PsiHtml/Html.svg`
+  - `mime/image-file`: `/icons/image.svg`
+  - `mime/json`: `/resharper/PsiJavaScript/Json.svg`, `/resharper/expui/PsiJavaScript/Json.svg`
+  - `mime/library`: `/resharper/Options/Library.svg`, `/resharper/expui/Options/Library.svg`
+  - `mime/xml`: `/nodes/tag.svg`, `/expui/nodes/tag.svg`
+  - `network/globe`: `/gutter/web.svg`, `/expui/gutter/web.svg`, `/icons/embeds/web.svg`
+  - `objects/clock`: `/icons/clock.svg`, `/icons/expui/toolWindowTimer.svg`, `/icons/newui/toolWindowTimer.svg`, `/icons/expui/toolWindowTimer@20x20.svg`
+  - `objects/database`: `/icons/sql.svg`, `/icons/expui/sql.svg`, `/expui/fileTypes/sql.svg`, `/icons/newui/sql.svg`
+  - `objects/plugin`: `/icons/plugin.svg`, `/rider/welcome/plugin.svg`, `/rider/expui/welcome/plugin.svg`
+  - `objects/script`: `/rider/schemaComparison/script.svg`, `/rider/expui/schemaComparison/script.svg`
+  - `objects/stopwatch`: `/actions/stopWatch.svg`, `/expui/actions/stopWatch.svg`, `/debugger/overhead.svg`, `/expui/debugger/overhead.svg`, `/expui/toolwindows/profiler.svg`, `/toolwindows/toolWindowProfiler.svg`, `/expui/toolwindows/profiler@20x20.svg`
+  - `objects/tools`: `/resharper/Ide/Tools.svg`
+  - `objects/update`: `/icons/ideUpdate.svg`, `/rider/schemaComparison/update.svg`, `/rider/expui/schemaComparison/update.svg`
+  - `objects/wand`: `/rider/gdScript/aiAssistant.svg`, `/rider/expui/gdScript/aiAssistant.svg`
+  - `places/folder`: `/icons/folder.svg`, `/icons/expui/folder.svg`, `/icons/folders/folder.svg`, `/resharper/DotProfiler/Folder.svg`
+  - `places/home`: `/expui/general/home.svg`
+
 ### 2026-12-27 — A01: 134 more IDE paths for existing icons — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
