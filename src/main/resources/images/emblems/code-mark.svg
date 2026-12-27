@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-right -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/xml-node.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1176" y="-0.1960" width="1.2352" height="1.3920">
+   <feGaussianBlur stdDeviation="0.3675" />
+  </filter>
+  <linearGradient id="mark12-linearGradient19433">
+   <stop style="stop-color:#c4b27f;stop-opacity:1" offset="0" id="mark12-stop19429" />
+   <stop style="stop-color:#745737;stop-opacity:1" offset="1" id="mark12-stop19431" />
+  </linearGradient>
+  <linearGradient id="mark12-linearGradient1135">
+   <stop style="stop-color:#e1d464;stop-opacity:1" offset="0" id="mark12-stop1131" />
+   <stop style="stop-color:#f6f3b5;stop-opacity:1" offset="1" id="mark12-stop1133" />
+  </linearGradient>
+  <linearGradient xlink:href="#mark12-linearGradient1135" id="mark12-linearGradient1137" x1="3" y1="11" x2="2" y2="6.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#mark12-linearGradient19433" id="mark12-linearGradient19435" x1="1" y1="4" x2="8" y2="12" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(11.2500,12.7487) scale(0.49956,0.49956) translate(-7.5067,-7.4933)">
+   <g>
+    <rect width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(11.2500,12.7487) scale(0.49956,0.49956) translate(-7.5067,-7.4933)">
+   <g id="mark12-g29720">
+    <rect style="fill:url(#mark12-linearGradient1137);fill-rule:evenodd;stroke:url(#mark12-linearGradient19435);stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;fill-opacity:1" id="mark12-rect1027" width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" />
+    <g transform="matrix(1.0155827,0,0,1.0155827,-0.70344484,-0.62059927)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" id="mark12-g6">
+     <path d="M 6.4683,5.8496 3.8595,7.9957 6.4683,10.1024" id="mark12-path2" />
+     <path d="m 9.3747,5.823 2.6415,2.173 -2.6415,2.1331" id="mark12-path4" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

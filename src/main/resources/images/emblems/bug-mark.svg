@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-right -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/debug/bug.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1446" y="-0.1495" width="1.2891" height="1.2991">
+   <feGaussianBlur stdDeviation="0.4517" />
+  </filter>
+  <radialGradient id="mark20-bug2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(11.2500,11.3827) scale(0.49779,0.49779) translate(-7.5333,-7.4800)">
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-48.2500)">
+     <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:6.6667;stroke-linecap:round" />
+     <circle cx="50" cy="22" r="14" style="fill:#000000;stroke:#000000;stroke-width:4.0178" />
+     <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:#000000;stroke:#000000;stroke-width:5" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(11.2500,11.3827) scale(0.49779,0.49779) translate(-7.5333,-7.4800)">
+   <g id="mark20-bug">
+    <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-48.2500)">
+     <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:6.6667;stroke-linecap:round" />
+     <circle cx="50" cy="22" r="14" style="fill:#333333;stroke:#000000;stroke-width:4.0178" />
+     <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:url(#mark20-bug2-a);stroke:#700000;stroke-width:5" />
+     <path d="M50 24 V93" style="fill:none;stroke:#700000;stroke-width:5" />
+     <circle cx="35" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+     <circle cx="65" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+     <circle cx="35" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+     <circle cx="65" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

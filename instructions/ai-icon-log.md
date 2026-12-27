@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D10, corner marks of code symbols: 35 icons, 42 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D10"
+- **Icons:** `emblems/`: approved-mark, ball-mark, bean-mark, book-mark, braces-mark, bug-mark, build-mark, cancel-mark, chat-mark, clock-mark, cloud-mark, code-mark, console-mark, copy-mark, cross-mark, crosshairs-mark, cup-mark, database-mark, down-mark, error-mark-bottom, factory-mark, gear-mark, gears-mark, git-mark, group-mark, key-mark, memory-mark, module-mark, package-mark, pencil-mark, plugin-mark, stopwatch-mark, table-mark, transfer-mark, user-mark. The whole batch is overlays: the IDE puts them on another icon. Each is one sister picture, 7.5 px, in the bottom right corner, where the IDE has them; the rest stays empty.
+- **New designs, 2:** `objects/coffee-bean` and `objects/factory`, made in KDE-plasma-luna first, see its log of the same day. Here only their marks exist (`bean-mark`, `factory-mark`), as no IDE path needs them in full size yet.
+- **Based on:** each SVG names its source. Parts of a picture: `gear-mark` (one of the two gears), `cup-mark` (without the plus), `gears-mark` (the gears of `folder-build`).
+- **Outer shadow:** none for the marks of lines and signs: `approved`, `cross`, `braces`, `crosshairs`, `git`, `group`.
+- **Choices:** benchmark `stopwatch-mark`, embeddable `plugin-mark`, generated `gears-mark`, contexts `copy-mark`, data `table-mark`, inside `shortcut-mark`, items `list-mark`, failed `error-mark-bottom` (`error-mark` sits at the top right).
+- **Left out:** marks with the logos of GitHub, JetBrains, JavaScript and Kotlin, 5 paths.
+- **Mapped:**
+  - `emblems/approved-mark`: `/modifiers/check.svg`
+  - `emblems/ball-mark`: `/modifiers/dot.svg`
+  - `emblems/bean-mark`: `/modifiers/bean.svg`
+  - `emblems/book-mark`: `/modifiers/library.svg`
+  - `emblems/braces-mark`: `/modifiers/braces.svg`
+  - `emblems/bug-mark`: `/modifiers/debug.svg`, `/icons/greenBugOverlap.svg`, `/icons/expui/greenBugOverlap.svg`
+  - `emblems/build-mark`: `/modifiers/build.svg`
+  - `emblems/cancel-mark`: `/modifiers/blocked.svg`
+  - `emblems/chat-mark`: `/modifiers/chat.svg`
+  - `emblems/clock-mark`: `/modifiers/clock.svg`
+  - `emblems/cloud-mark`: `/modifiers/cloud.svg`
+  - `emblems/code-mark`: `/modifiers/code.svg`
+  - `emblems/console-mark`: `/modifiers/console.svg`
+  - `emblems/copy-mark`: `/modifiers/contexts.svg`, `/fileTypes/contextsModifier.svg`, `/expui/fileTypes/contextsModifier.svg`
+  - `emblems/cross-mark`: `/modifiers/cross.svg`
+  - `emblems/crosshairs-mark`: `/modifiers/goTo.svg`
+  - `emblems/cup-mark`: `/modifiers/cup.svg`
+  - `emblems/database-mark`: `/modifiers/db.svg`
+  - `emblems/down-mark`: `/modifiers/down.svg`
+  - `emblems/error-mark-bottom`: `/modifiers/failed.svg`
+  - `emblems/factory-mark`: `/modifiers/factory.svg`
+  - `emblems/gear-mark`: `/modifiers/config.svg`, `/modifiers/gear.svg`
+  - `emblems/gears-mark`: `/modifiers/generated.svg`
+  - `emblems/git-mark`: `/modifiers/git.svg`
+  - `emblems/group-mark`: `/modifiers/group.svg`
+  - `emblems/key-mark`: `/modifiers/key.svg`
+  - `emblems/list-mark`: `/modifiers/items.svg`
+  - `emblems/memory-mark`: `/modifiers/memory.svg`
+  - `emblems/module-mark`: `/modifiers/module.svg`
+  - `emblems/package-mark`: `/modifiers/package.svg`
+  - `emblems/pencil-mark`: `/modifiers/edit.svg`
+  - `emblems/plugin-mark`: `/modifiers/embeddable.svg`
+  - `emblems/shortcut-mark`: `/modifiers/inside.svg`
+  - `emblems/stopwatch-mark`: `/modifiers/bench.svg`
+  - `emblems/table-mark`: `/modifiers/data.svg`
+  - `emblems/transfer-mark`: `/modifiers/flow.svg`
+  - `emblems/user-mark`: `/modifiers/client.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each mark compared with the full picture at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** fine details are lost at 7.5 px, most in `console`, `code`, `group` and `memory`.
+
 ### 2026-12-27 — D09, gutter, hierarchy and code symbols, part 1: 24 icons, 88 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

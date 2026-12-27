@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-right -->
+<!-- Source: KDE-plasma-luna icons-svg/objects/coffee-bean.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1509" y="-0.1433" width="1.3017" height="1.2866">
+   <feGaussianBlur stdDeviation="0.4479" />
+  </filter>
+  <radialGradient id="mark1-bean2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(11.4498,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+     <g transform="rotate(40 50 50)">
+      <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:#000000;stroke:#000000;stroke-width:5" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(11.4498,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">
+   <g id="mark1-bean">
+    <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+     <g transform="rotate(40 50 50)">
+      <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#mark1-bean2-a);stroke:#663300;stroke-width:5" />
+      <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:5.6889;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

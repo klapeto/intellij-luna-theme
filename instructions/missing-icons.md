@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 466 icons for 2424 IDE paths. The number of D designs is an upper limit: many
+Already done: 501 icons for 2466 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin | 5 |
 | Blank icons | 41 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
@@ -90,7 +91,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D07 (done) | Tool windows, notifications and status (2 of 3) | 31 | 66 |
 | D08 (done) | Tool windows, notifications and status (3 of 3) | 31 | 61 |
 | D09 (done) | Gutter, hierarchy and code symbols (1 of 5) | 41 | 88 |
-| D10 | Gutter, hierarchy and code symbols (2 of 5) | 42 | 47 |
+| D10 (done) | Gutter, hierarchy and code symbols (2 of 5) | 38 | 42 |
 | D11 | Gutter, hierarchy and code symbols (3 of 5) | 42 | 61 |
 | D12 | Gutter, hierarchy and code symbols (4 of 5) | 42 | 83 |
 | D13 | Gutter, hierarchy and code symbols (5 of 5) | 43 | 92 |
@@ -534,48 +535,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D10: Gutter, hierarchy and code symbols (2 of 5)
 
-- [ ] `/modifiers/bean.svg`
-- [ ] `/modifiers/bench.svg`
-- [ ] `/modifiers/blocked.svg`
-- [ ] `/modifiers/braces.svg`
-- [ ] `/modifiers/build.svg` **[overlay]**; sister: actions/code/build
-- [ ] `/modifiers/chat.svg` **[overlay]**
-- [ ] `/modifiers/check.svg`
-- [ ] `/modifiers/client.svg`
-- [ ] `/modifiers/clock.svg` **[overlay]**; sister: objects/clock
-- [ ] `/modifiers/cloud.svg`; sister: network/cloud
-- [ ] `/modifiers/code.svg`
-- [ ] `/modifiers/config.svg` **[overlay]**
-- [ ] `/modifiers/console.svg` **[overlay]**; sister: apps/console
-- [ ] `/modifiers/contexts.svg`; also: `/fileTypes/contextsModifier.svg`, `/expui/fileTypes/contextsModifier.svg`
-- [ ] `/modifiers/cross.svg`
-- [ ] `/modifiers/cup.svg`
-- [ ] `/modifiers/data.svg`
-- [ ] `/modifiers/db.svg`
-- [ ] `/modifiers/debug.svg`; also: `/icons/greenBugOverlap.svg`, `/icons/expui/greenBugOverlap.svg`
-- [ ] `/modifiers/dot.svg`
-- [ ] `/modifiers/down.svg` **[overlay]**
-- [ ] `/modifiers/edit.svg` **[overlay]**
-- [ ] `/modifiers/embeddable.svg`
-- [ ] `/modifiers/factory.svg`
-- [ ] `/modifiers/failed.svg` **[overlay]**
-- [ ] `/modifiers/flow.svg`
-- [ ] `/modifiers/gear.svg` **[overlay]**
-- [ ] `/modifiers/generated.svg`
-- [ ] `/modifiers/git.svg` **[overlay]**; sister: actions/code/git
-- [ ] `/modifiers/github.svg`
-- [ ] `/modifiers/goTo.svg`
-- [ ] `/modifiers/group.svg`
-- [ ] `/modifiers/inside.svg`
-- [ ] `/modifiers/items.svg`
-- [ ] `/modifiers/jetbrains.svg`
-- [ ] `/modifiers/js.svg`
-- [ ] `/modifiers/key.svg` **[overlay]**; sister: objects/key
-- [ ] `/modifiers/kotlin.svg`; also: `/icons/kotlinLayer.svg`
-- [ ] `/modifiers/library.svg` **[overlay]**; sister: mime/library
-- [ ] `/modifiers/memory.svg`; sister: devices/memory
-- [ ] `/modifiers/module.svg` **[overlay]**; sister: actions/code/module
-- [ ] `/modifiers/package.svg` **[overlay]**; sister: actions/code/package
+- [x] `/modifiers/bean.svg`
+- [x] `/modifiers/bench.svg`
+- [x] `/modifiers/blocked.svg`
+- [x] `/modifiers/braces.svg`
+- [x] `/modifiers/build.svg` **[overlay]**; sister: actions/code/build
+- [x] `/modifiers/chat.svg` **[overlay]**
+- [x] `/modifiers/check.svg`
+- [x] `/modifiers/client.svg`
+- [x] `/modifiers/clock.svg` **[overlay]**; sister: objects/clock
+- [x] `/modifiers/cloud.svg`; sister: network/cloud
+- [x] `/modifiers/code.svg`
+- [x] `/modifiers/config.svg` **[overlay]**
+- [x] `/modifiers/console.svg` **[overlay]**; sister: apps/console
+- [x] `/modifiers/contexts.svg`; also: `/fileTypes/contextsModifier.svg`, `/expui/fileTypes/contextsModifier.svg`
+- [x] `/modifiers/cross.svg`
+- [x] `/modifiers/cup.svg`
+- [x] `/modifiers/data.svg`
+- [x] `/modifiers/db.svg`
+- [x] `/modifiers/debug.svg`; also: `/icons/greenBugOverlap.svg`, `/icons/expui/greenBugOverlap.svg`
+- [x] `/modifiers/dot.svg`
+- [x] `/modifiers/down.svg` **[overlay]**
+- [x] `/modifiers/edit.svg` **[overlay]**
+- [x] `/modifiers/embeddable.svg`
+- [x] `/modifiers/factory.svg`
+- [x] `/modifiers/failed.svg` **[overlay]**
+- [x] `/modifiers/flow.svg`
+- [x] `/modifiers/gear.svg` **[overlay]**
+- [x] `/modifiers/generated.svg`
+- [x] `/modifiers/git.svg` **[overlay]**; sister: actions/code/git
+- [x] `/modifiers/goTo.svg`
+- [x] `/modifiers/group.svg`
+- [x] `/modifiers/inside.svg`
+- [x] `/modifiers/items.svg`
+- [x] `/modifiers/key.svg` **[overlay]**; sister: objects/key
+- [x] `/modifiers/library.svg` **[overlay]**; sister: mime/library
+- [x] `/modifiers/memory.svg`; sister: devices/memory
+- [x] `/modifiers/module.svg` **[overlay]**; sister: actions/code/module
+- [x] `/modifiers/package.svg` **[overlay]**; sister: actions/code/package
 
 ## D11: Gutter, hierarchy and code symbols (3 of 5)
 
