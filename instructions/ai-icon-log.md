@@ -31,6 +31,15 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — places/folder-android, places/folder-module, places/folder-project, places/folder-windows — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "fix the folders", after the same change in `folder-build`.
+- **Change:** the object on the folder has the blurred internal shadow now, to the lower left, because it sticks out on the right. Added to the sister's `.16.svg` files first, then the four icons were built again from them. The drawings and the mappings are the same.
+- **Decision:** the maintainer compared the blurred black shadow with soft light on these four and `folder-build`, and kept the blurred black one for folders.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared at 16 px, enlarged, with the sister's PNGs and with the versions before; drawn with the SVG engine of the installed Rider. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-27 — D05, debugging, "add" buttons and other controls: 20 icons, 87 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
