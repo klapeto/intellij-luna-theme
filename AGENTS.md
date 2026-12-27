@@ -11,7 +11,7 @@ replaced through the `icons` section of
 Icon work follows the rules of the sister repository **KDE-plasma-luna**,
 expected next to this one at `../KDE-plasma-luna`
 (<https://github.com/klapeto/KDE-plasma-luna>). If it isn't there, stop and
-ask. Read it, but never write to it from a task in this repository.
+ask. Write to it only to add a new design, see "New designs".
 
 - Rulebook: `../KDE-plasma-luna/instructions/icon-generation.md`
 - Procedure: `../KDE-plasma-luna/instructions/create-icon.md`
@@ -23,7 +23,7 @@ review questions.
 
 | Topic | Rule in this repository |
 |---|---|
-| Canvas | One SVG per icon, `width="16" height="16" viewBox="0 0 16 16"`. Follow the sister rules for 16 px variants. No 48 px master and no `.16.svg` files. |
+| Canvas | Here, one SVG per icon, `width="16" height="16" viewBox="0 0 16 16"`. Follow the sister rules for 16 px variants. The 48 px master and the `.16.svg` stay in the sister repository. |
 | Output | The SVG itself is what the IDE loads. No PNGs, no Krita, no `render-icon.sh`. |
 | Shadow | Built into the SVG, see below. |
 | Size | Long side of the artwork 15 px, in the box 0..15, centred on (7.5, 7.5). The shadow is not counted and uses the rest of the canvas. |
@@ -37,6 +37,36 @@ The sister's batch lists, `index.theme` and removal script don't apply here.
 **Batches of missing icons** ("do D03"): follow
 [instructions/batch-icons.md](instructions/batch-icons.md), from the list in
 [instructions/missing-icons.md](instructions/missing-icons.md). One batch per session.
+
+### New designs: sister first, then here
+
+A new design is made **for the sister repository and added there**, and only
+then brought here. A design is new if neither repository has that picture yet,
+also when it combines existing parts.
+
+1. **Search both repositories** for a fitting picture. Found here: map it.
+   Found in the sister: go to step 4.
+2. **Make it in the sister**, by its own rules only: 48 px master, `.16.svg`
+   (always, since this theme needs one), its checks and review questions, no
+   drop shadow. The exceptions in this file don't count there.
+3. **Add it to the sister** with its procedure to the end: SVGs in
+   `icons-svg/`, rendered PNGs, its log, disclosure and README. If no
+   application requests such an icon by name, use the SVG's name as the icon
+   name, and say so in its log.
+4. **Bring it here** from the `.16.svg` with the exceptions above: leave out the
+   sister's internal shadows (`cast_shadow`), check it, add the shadow of this
+   theme to each object, save, map and log it. If an older sister icon has no
+   `.16.svg`, draw the 16 px version here from its master. Same picture and, where the
+   folders match, the same name. The log names the sister's file under "Based on".
+
+- Look at `git status` in the sister before starting. Leave changes that aren't
+  yours alone; if they touch files you need, stop and ask.
+- If a step in the sister fails, such as the rendering, stop and report. Don't
+  add the icon only here.
+- To change the design later, change it in the sister first.
+- Each repository gets its own commit, and only when asked.
+- **Not a new design:** redrawing an old icon of this theme at 16 px with the
+  same picture, corrections, and mappings. These stay in this repository.
 
 ### Folders
 

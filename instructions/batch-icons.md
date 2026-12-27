@@ -16,14 +16,21 @@ option), and `<scratch>` a temporary directory outside the repository.
    never put their files in the repository.
 2. **Reuse.** For each line, first look for a picture that already fits:
    `B parts folder clock -o <scratch>/parts.png` here, then the sister's
-   `icons-svg/`. Lines with the same meaning share one picture. If one fits,
-   go straight to step 6.
+   `icons-svg/`. Lines with the same meaning share one picture. If one here
+   fits, go straight to step 6; if one in the sister fits, to step 5.
 3. **Concept.** At most 3 objects per icon, from existing Luna artwork where
    possible, and one consistent badge per meaning across the batch. Check that
    the **same name** paths really mean the same.
-4. **Draw** each icon as `<scratch>/svg/<name>.16.svg`, without its shadow, and
-   check it as described in AGENTS.md ("Checking"). Fix every error.
-5. **Finish.** Add the shadows, look at the final SVGs at 16 and 64 px next to
+4. **Draw in the sister first**, as AGENTS.md says under "New designs": all new
+   icons of the batch with 48 px master and `.16.svg`, by steps 3 to 5 of the
+   sister's `instructions/batch-icons.md` and with its `icon_parts.py`, then
+   rendered, checked and recorded there. Its commands that take a batch name
+   (`B render D03`, `B link`, `B done`) are for its own list: use
+   `check-icon.py` and `render-icon.sh` from its `create-icon.md` instead. Run
+   nothing else with Inkscape or Krita while it renders.
+5. **Bring them here.** Copy each `.16.svg` to `<scratch>/svg/<name>.16.svg`,
+   leave out the sister's internal shadows, and check it as described in
+   AGENTS.md ("Checking"). Add the shadows, look at the final SVGs at 16 and 64 px next to
    existing icons, and copy them to `src/main/resources/images/<folder>/<name>.svg`
    with `cp -n`, after making sure that no file has that name.
    Sizes: a line with a size, such as (12×12), is drawn smaller by the IDE. The
@@ -34,9 +41,11 @@ option), and `<scratch>` a temporary directory outside the repository.
 7. **Verify** with the mapping check in AGENTS.md.
 8. **Record.** One entry for the batch in [ai-icon-log.md](ai-icon-log.md), the
    summaries in `AI-DISCLOSURE.md` and `README.md`, then `B done D03`, which
-   ticks the lines whose paths are all mapped.
+   ticks the lines whose paths are all mapped. The sister has its own entry
+   from step 4.
 9. **Report** the concept, what needs the maintainer's eye and what was
-   skipped. Don't commit unless asked.
+   skipped, for both repositories. Don't commit unless asked; each repository
+   gets its own commit.
 
 ## Mapping batches (A)
 
