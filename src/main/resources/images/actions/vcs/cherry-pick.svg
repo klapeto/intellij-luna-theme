@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/cherry-pick.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="cherry-pick32-linearGradient1172">
+   <stop style="stop-color:#499fe3;stop-opacity:1" offset="0" id="cherry-pick32-stop1168" />
+   <stop style="stop-color:#99cdff;stop-opacity:1" offset="1" id="cherry-pick32-stop1170" />
+  </linearGradient>
+  <linearGradient id="cherry-pick32-linearGradient1166">
+   <stop style="stop-color:#003399;stop-opacity:1" offset="0" id="cherry-pick32-stop1162" />
+   <stop style="stop-color:#5b9bd8;stop-opacity:1" offset="1" id="cherry-pick32-stop1164" />
+  </linearGradient>
+  <linearGradient id="cherry-pick32-linearGradient1125">
+   <stop id="cherry-pick32-stop1121" offset="0" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop id="cherry-pick32-stop1123" offset="1" style="stop-color:#fbb9fb;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="cherry-pick32-linearGradient1117">
+   <stop id="cherry-pick32-stop1113" offset="0" style="stop-color:#333399;stop-opacity:1" />
+   <stop id="cherry-pick32-stop1115" offset="1" style="stop-color:#9999ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#cherry-pick32-linearGradient1117" id="cherry-pick32-linearGradient1218" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.0189533,0,0,2.0189533,31.356272,-15.997702)" />
+  <linearGradient xlink:href="#cherry-pick32-linearGradient1125" id="cherry-pick32-linearGradient1226" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.0189533,0,0,2.0189533,31.356272,-15.997702)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="121.259" x2="8.4128761" y1="143.38161" x1="8.4128761" id="cherry-pick32-linearGradient1226-7" xlink:href="#cherry-pick32-linearGradient1172" gradientTransform="matrix(2.0189533,0,0,2.0189533,-54.449849,-101.80382)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="118.30983" x2="1.2367043" y1="147.55653" x1="0.66918129" id="cherry-pick32-linearGradient1218-3" xlink:href="#cherry-pick32-linearGradient1166" gradientTransform="matrix(2.0189533,0,0,2.0189533,-54.449849,-101.80382)" />
+  <linearGradient id="cherry-pick32-linearGradient1046">
+   <stop id="cherry-pick32-stop1042" offset="0" style="stop-color:#159a0c;stop-opacity:1" />
+   <stop id="cherry-pick32-stop1044" offset="1" style="stop-color:#8cf25a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0,17.792792,-17.792792,0,270.31355,214.51995)" gradientUnits="userSpaceOnUse" y2="12.090645" x2="-9.9337091" y1="10.396957" x1="-5.2192626" id="cherry-pick32-linearGradient1048" xlink:href="#cherry-pick32-linearGradient1046" />
+ </defs>
+ <g id="cherry-pick">
+  <g transform="translate(7.5000,7.5000) scale(0.06346,0.06346) translate(-121.6000,-124.8000)">
+   <g id="cherry-pick32-layer1" transform="translate(-12.567709)">
+    <g id="cherry-pick32-g4003" transform="matrix(1.1133795,0,0,1.1133795,-16.975622,2.532662)">
+     <path style="fill:none;stroke:#000000;stroke-width:14.153;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 210.82068,168.64084 H 69.202159" id="cherry-pick32-path2427" />
+     <rect ry="36.710636" rx="36.710636" transform="rotate(-45)" y="223.22462" x="-14.944547" height="73.421272" width="73.421272" id="cherry-pick32-rect1134" style="fill:url(#cherry-pick32-linearGradient1226);fill-opacity:1;fill-rule:evenodd;stroke:url(#cherry-pick32-linearGradient1218);stroke-width:11.4721;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <rect ry="36.710636" rx="36.710636" style="fill:url(#cherry-pick32-linearGradient1226-7);fill-opacity:1;fill-rule:evenodd;stroke:url(#cherry-pick32-linearGradient1218-3);stroke-width:11.4721;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="cherry-pick32-rect1134-6" width="73.421272" height="73.421272" x="-100.75069" y="137.41849" transform="rotate(-45)" />
+    </g>
+    <path style="fill:url(#cherry-pick32-linearGradient1048);fill-opacity:1;stroke:#418924;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none" d="M 86.714167,14.443693 V 77.997325 H 124.37559 L 72.591137,139.19711 18.45287,77.997325 H 51.406593 V 14.443693 Z" id="cherry-pick32-path1040" />
+   </g>
+  </g>
+ </g>
+</svg>

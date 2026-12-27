@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/step-into.svg -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/step-over.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="arrow30-linearGradient40991">
+   <stop stop-color="#5080e0" offset="0" id="arrow30-e2" />
+   <stop stop-color="#305090" offset="1" id="arrow30-e3" />
+  </linearGradient>
+  <linearGradient id="arrow30-linearGradient40993" x1="-25.432" x2="-20.932" y1="-9.1114" y2="-5.6114" gradientUnits="userSpaceOnUse" xlink:href="#arrow30-linearGradient40991" />
+ </defs>
+ <g id="step">
+  <g id="lines">
+   <g id="text" transform="translate(0,1)">
+    <path d="m 14.5,3.5 h -7" id="text31-path10" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,11.5 h -7" id="text31-path12" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,5.5 h -4" id="text31-path14" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,7.5 h -4" id="text31-path16" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,9.5 h -4" id="text31-path18" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+   </g>
+  </g>
+  <g id="arrow">
+   <g transform="translate(4.1000,6.1000) scale(0.06301,0.06301) translate(-81.7067,-80.0000)">
+    <g transform="translate(-12.568)" id="arrow30-e4">
+     <g transform="translate(0 25.111)" id="arrow30-e5">
+      <g transform="matrix(15.829 0 0 15.829 449.53 183.41)" fill="none" stroke-linecap="round" id="arrow30-e6">
+       <g stroke="url(#arrow30-linearGradient40993)" stroke-width="1.2" id="arrow30-e13">
+        <path d="m-18.932-6.6114h-5c-1.108 0-2-0.892-2-2v-1c0-1.108 0.892-2 2-2h5" stop-color="#000000" stroke-linejoin="round" id="arrow30-e14" style="stroke-width:1.0026" />
+        <g id="arrow30-e15">
+         <path d="m-18.932-6.6114-3.5-2" id="arrow30-e16" style="stroke-width:1.0026" />
+         <path d="m-18.932-6.6114-3.5 2" id="arrow30-e17" style="stroke-width:1.0026" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

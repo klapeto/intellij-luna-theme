@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/graphs/graph-line.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="line-chart-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="line-chart39-linearGradient34105">
+   <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="line-chart39-stop34101" />
+   <stop style="stop-color:#abd5ff;stop-opacity:1" offset="1" id="line-chart39-stop34103" />
+  </linearGradient>
+  <linearGradient id="line-chart39-linearGradient20111">
+   <stop style="stop-color:#71b8ff;stop-opacity:1" offset="0" id="line-chart39-stop20107" />
+   <stop style="stop-color:#004890;stop-opacity:1" offset="1" id="line-chart39-stop20109" />
+  </linearGradient>
+  <linearGradient xlink:href="#line-chart39-linearGradient20111" id="line-chart39-linearGradient20113" x1="19.701408" y1="7.858849" x2="30.69928" y2="19.679127" gradientUnits="userSpaceOnUse" gradientTransform="matrix(17.810761,0,0,17.810761,-332.94808,-129.2449)" />
+  <linearGradient xlink:href="#line-chart39-linearGradient34105" id="line-chart39-linearGradient34107" x1="20.302391" y1="8.0833445" x2="31.484051" y2="19.258547" gradientUnits="userSpaceOnUse" gradientTransform="matrix(17.810761,0,0,17.810761,-332.94808,-129.2449)" />
+ </defs>
+ <g id="line-chart-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#line-chart-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.06522,0.06522) translate(-114.9867,-114.9867)">
+   <g transform="translate(-12.567709)">
+    <g transform="translate(2,2)" style="stroke-width:10;stroke-dasharray:none">
+     <rect width="220" x="15.567709" y="3" height="220" style="fill:#000000;stroke-width:10;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     <rect width="220" x="15.567709" y="3" height="220" style="fill:none;stroke:#000000;stroke-width:10;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="line-chart">
+  <g transform="translate(7.5000,7.5000) scale(0.06522,0.06522) translate(-114.9867,-114.9867)">
+   <g id="line-chart39-layer1" transform="translate(-12.567709)">
+    <g id="line-chart39-g9055" transform="translate(2,2)" style="stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none">
+     <rect style="fill:url(#line-chart39-linearGradient34107);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="line-chart39-rect931" width="220" x="15.567709" y="3" height="220" />
+     <g id="line-chart39-g5428" style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,186.33334 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-7" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,149.66667 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-9" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,113 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-2" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,76.333336 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-0" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,39.666668 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-23" />
+     </g>
+     <g id="line-chart39-g5428-7" transform="rotate(90,125.56771,113)" style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,186.33334 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-7-2" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,149.66667 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-9-8" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,113 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-2-9" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,76.333336 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-0-7" />
+      <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,39.666668 H 236.06771" id="line-chart39-path42816-6-27-0-7-8-23-3" />
+     </g>
+     <rect style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#line-chart39-linearGradient20113);stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="line-chart39-rect5820" width="220" x="15.567709" y="3" height="220" />
+     <path style="fill:none;stroke:#e80000;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 24.080449,170.30179 81.157283,110.50259 98.907141,155.30212 142.88908,87.440699 166.56272,136.54207 218.531,63.322157" id="line-chart39-path6023" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

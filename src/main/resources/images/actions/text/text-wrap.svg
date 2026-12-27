@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/text/text-wrap.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back22-flow-arrow16-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back22-lines">
+   <path d="M0 1.5 H15 M0 4.5 H15 M0 7.5 H6 M0 10.5 H6 M0 13.5 H6" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+  </g>
+  <g id="back22-flow-arrow">
+   <g transform="translate(10.7000,11.2020) scale(0.08731,0.08731) translate(-50.7500,-53.0000)">
+    <path d="M4 12 H50 C74 12 84 26 84 48 V58 H98 L74 94 L50 58 H64 V48 C64 36 60 32 50 32 H4 z" style="fill:url(#back22-flow-arrow16-b);stroke:#003399;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R06: 36 window, refresh, network, tool, text, user, run and version control icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R06"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/build/build` <- `actions/code/build.16`
+  - `actions/favourites/favourites` <- `actions/favourites/favourites.16`
+  - `actions/favourites/rating-off` <- `actions/favourites/unrated.16`
+  - `actions/network/connected` <- `network/connect-internet`
+  - `actions/network/disconnect` <- `network/disconnect-internet`
+  - `actions/network/download` <- `actions/network/edit-download.16`
+  - `actions/network/upload` <- `actions/network/upload.16`
+  - `actions/refresh/refresh-arrows` <- `actions/refresh/refresh`
+  - `actions/refresh/refresh-scheduled` <- `actions/refresh/auto-reload`, `actions/refresh/refresh-page.16`
+  - `actions/refresh/refresh` <- `actions/refresh/refresh-page.16`
+  - `actions/run/run` <- `actions/code/run`
+  - `actions/security/lock` <- `actions/security/lock.16`
+  - `actions/security/unlock` <- `actions/security/unlock.16`
+  - `actions/step/run-to-caret` <- `actions/navigation/bbox-next.16`
+  - `actions/step/step-out` <- `actions/code/step-out`, `actions/code/step-over.16`
+  - `actions/step/step-over` <- `actions/code/step-over.16`
+  - `actions/step/trace-into` <- `actions/code/step-into`, `actions/code/step-over.16`
+  - `actions/text/add-to-dictionary` <- `actions/text/add-to-dictionary`
+  - `actions/text/data-comment` <- `actions/code/xml-node`
+  - `actions/text/grammar-inspection` <- `actions/text/grammar-inspection`
+  - `actions/text/text-wrap` <- `actions/text/text-wrap.16`
+  - `actions/tools/configure` <- `actions/tools/configure`
+  - `actions/tools/pin` <- `actions/tools/pin`
+  - `actions/user/user` <- `actions/user/user`
+  - `actions/user/users` <- `actions/user/users`
+  - `actions/vcs/cherry-pick` <- `actions/code/cherry-pick`
+  - `actions/vcs/fetch` <- `actions/code/fetch.16`
+  - `actions/vcs/merge` <- `actions/code/merge-2.16`
+  - `actions/vcs/pull-request` <- `actions/code/pull-request.16`
+  - `actions/window/window-maximize` <- `actions/window/window-maximize.16`
+  - `actions/window/window-minimize` <- `actions/window/window-minimize.16`
+  - `network/browser` <- `network/browser`
+  - `network/globe` <- `network/globe-light`
+  - `network/network` <- `status/network/network-connected`
+  - `objects/chart/line-chart` <- `actions/graphs/graph-line.16`
+  - `objects/chart/pie` <- `objects/pie-chart.16`
+  - The sister has no 16 px version of 15 of them; these are the master, scaled, except: `refresh-scheduled` puts the master's clock on the 16 px page of `refresh-page`, and `step-out` and `trace-into` have the master's arrow with the 16 px text lines of `step-over`.
+  - `network` is made from the master although there is a 16 px version, because that one has dark screens and the master lit ones.
+  - `step-over` is moved up 1 px into the content box. `grammar-inspection` is 16 px wide in the sister and reduced to 15 px.
+- **Shadow:** one outer shadow per icon. Internal shadows, blurred, where the sister has them: `refresh-scheduled`, `add-to-dictionary`.
+- **Mappings:** 251, all paths of R06.
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors for all 36. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** outlines thinner than 0.3 px in the sister are 0.3 px here.
+- **Tool:** in `icon_port.py`, `x.svg` in the list of sources names the master although a 16 px version exists.
+
 ### 2026-12-27 — R05: 33 navigation, device, folder, player, test and window icons — new, mapping; 2 icons changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

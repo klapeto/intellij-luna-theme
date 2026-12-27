@@ -186,7 +186,8 @@ class Port:
         self.compose(name, [sister], *objs, glyph=glyph)
 
     def compose(self, name, sisters, *objects, badge=None, glyph=None):
-        """An icon from <g> parts, back to front; sisters: where they come from.
+        """An icon from <g> parts, back to front; sisters: where they come from
+        ('x.svg' if it is the master although a 16 px version exists).
         badge: corner of a small overlay mark, such as 'top-right'; it may be smaller than 15 px.
         glyph: reason why a very simple icon keeps strokes over 1 px, such as 'single arrow glyph';
         fit() its parts with strokes=GLYPH (guide 6.4)."""
@@ -382,7 +383,7 @@ class Port:
 
         files, self.blur = [], {}
         for k, (name, sisters, objs) in enumerate(self.icons):
-            srcs = [source(s) for s in sisters]
+            srcs = [s[:-4] if s.endswith('.svg') else source(s) for s in sisters]
             marks = [m for s in srcs for m in re.findall(r'<!-- AI: .*?-->', (SISTER / f'icons-svg/{s}.svg').read_text(encoding='utf-8'))]
             head = [self.badges[name]] if name in self.badges else []
             head += [f'<!-- Source: KDE-plasma-luna icons-svg/{s}.svg -->' for s in srcs] + list(dict.fromkeys(marks))

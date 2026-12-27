@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/step-over.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back27-linearGradient1832">
+   <stop stop-color="#5080e0" offset="0" id="back27-stop1828" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop stop-color="#305090" offset="1" id="back27-stop1830" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back27-linearGradient40991">
+   <stop stop-color="#5080e0" offset="0" id="back27-stop2" />
+   <stop stop-color="#305090" offset="1" id="back27-stop4" />
+  </linearGradient>
+  <linearGradient xlink:href="#back27-linearGradient1832" id="back27-linearGradient250" gradientUnits="userSpaceOnUse" x1="-25.431999" y1="-9.1113997" x2="-20.931999" y2="-5.6114001" gradientTransform="matrix(0.98639822,0,0,0.98639822,26.140487,13.109938)" />
+  <linearGradient xlink:href="#back27-linearGradient40991" id="back27-linearGradient256" gradientUnits="userSpaceOnUse" x1="-25.431999" y1="-9.1113997" x2="-20.931999" y2="-5.6114001" />
+ </defs>
+ <g id="back">
+  <g transform="translate(7.5,7.5) scale(0.99911) translate(-7.5067,-8.4933)">
+   <g>
+    <path d="m 14.5,3.5 h -7" id="back27-path10" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,11.5 h -7" id="back27-path12" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,5.5 h -4" id="back27-path14" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,7.5 h -4" id="back27-path16" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,9.5 h -4" id="back27-path18" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 7.5,13.5 h -5 c -1.0929292,0 -2,-0.90707 -2,-2 v -8 c 0,-1.0929292 0.9750797,-2 2.0680089,-2 H 7.5" stop-color="#000000" stroke-linejoin="round" id="back27-path22" style="fill:none;stroke:url(#back27-linearGradient250);stroke-width:1;stroke-linecap:round;stroke-dasharray:none" />
+    <g id="back27-g28" style="fill:none;stroke:url(#back27-linearGradient256);stroke-width:1.01378934;stroke-linecap:round;stroke-dasharray:none" transform="matrix(0.98639822,0,0,0.98639822,26.140487,13.109938)">
+     <path d="M -18.897527,0.3954407 -22.44579,-1.632138" id="back27-path24" style="stroke:#003399;stroke-width:1.0138;stroke-dasharray:none" />
+     <path d="M -18.897527,0.3954407 -22.44579,2.4230194" id="back27-path26" style="stroke:#003399;stroke-width:1.0138;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

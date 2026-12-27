@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/step-out.svg -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/step-over.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="arrow28-linearGradient40991">
+   <stop stop-color="#5080e0" offset="0" id="arrow28-stop2" />
+   <stop stop-color="#305090" offset="1" id="arrow28-stop4" />
+  </linearGradient>
+  <linearGradient id="arrow28-linearGradient40993" x1="-25.432" x2="-20.932" y1="-9.1114" y2="-5.6114" gradientUnits="userSpaceOnUse" xlink:href="#arrow28-linearGradient40991" />
+  <linearGradient xlink:href="#arrow28-linearGradient40991" id="arrow28-linearGradient1036" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+  <linearGradient xlink:href="#arrow28-linearGradient40991" id="arrow28-linearGradient1038" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+  <linearGradient xlink:href="#arrow28-linearGradient40991" id="arrow28-linearGradient1040" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+  <linearGradient xlink:href="#arrow28-linearGradient40991" id="arrow28-linearGradient1042" gradientUnits="userSpaceOnUse" x1="-25.432" y1="-9.1114" x2="-20.932" y2="-5.6114" />
+ </defs>
+ <g id="step">
+  <g id="lines">
+   <g id="text" transform="translate(0,2)">
+    <path d="m 14.5,3.5 h -7" id="text29-path10" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,11.5 h -7" id="text29-path12" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,5.5 h -4" id="text29-path14" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,7.5 h -4" id="text29-path16" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+    <path d="m 14.5,9.5 h -4" id="text29-path18" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:square;stroke-dasharray:none" />
+   </g>
+  </g>
+  <g id="arrow">
+   <g transform="translate(4.1000,5.1000) scale(0.06301,0.06301) translate(-81.7067,-65.0667)">
+    <g stroke="url(#arrow28-linearGradient40993)" stroke-width="1.2" id="arrow28-g30" style="fill:none;stroke:url(#arrow28-linearGradient40993);stroke-linecap:round" transform="matrix(15.829,0,0,-15.829,436.962,-63.169178)">
+     <path d="m -18.932,-6.6114 h -5 c -1.108,0 -2,-0.892 -2,-2 v -1 c 0,-1.108 0.892,-2 2,-2 h 5" stop-color="#000000" stroke-linejoin="round" id="arrow28-path22" style="stroke:url(#arrow28-linearGradient1036);stroke-width:1.0026" />
+     <g id="arrow28-g28" style="stroke:url(#arrow28-linearGradient1042)">
+      <path d="m -18.932,-6.6114 -3.5,-2" id="arrow28-path24" style="stroke:url(#arrow28-linearGradient1038);stroke-width:1.0026" />
+      <path d="m -18.932,-6.6114 -3.5,2" id="arrow28-path26" style="stroke:url(#arrow28-linearGradient1040);stroke-width:1.0026" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

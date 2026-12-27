@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/pie-chart.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1378" y="-0.1575" width="1.2756" height="1.3150">
+   <feGaussianBlur stdDeviation="0.8613" />
+  </filter>
+  <linearGradient id="back40-linearGradient80612">
+   <stop style="stop-color:#4a44b5;stop-opacity:1;" offset="0" id="back40-stop80608" />
+   <stop style="stop-color:#6160c5;stop-opacity:1" offset="1" id="back40-stop80610" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient46400">
+   <stop style="stop-color:#6666cc;stop-opacity:1" offset="0" id="back40-stop46396" />
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="1" id="back40-stop46398" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient24015">
+   <stop style="stop-color:#d5dff5;stop-opacity:1" offset="0" id="back40-stop24011" />
+   <stop style="stop-color:#a4a6fd;stop-opacity:1" offset="0.5" id="back40-stop24125" />
+   <stop style="stop-color:#5555b3;stop-opacity:1" offset="1" id="back40-stop24013" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient2623">
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" id="back40-stop2619" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="back40-stop2621" />
+  </linearGradient>
+  <linearGradient xlink:href="#back40-linearGradient2623" id="back40-linearGradient2625" x1="-88.432289" y1="5" x2="-88.432289" y2="18" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back40-linearGradient24015" id="back40-linearGradient24017" x1="-103.93326" y1="32" x2="-64.932289" y2="32" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back40-linearGradient46400" id="back40-linearGradient46402" x1="84.432289" y1="7.3047762" x2="84.432289" y2="37.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back40-linearGradient80612" id="back40-linearGradient80614" x1="-93.10762" y1="35.094875" x2="-93.10762" y2="9.6877928" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="translate(-12.567709)">
+   <g transform="matrix(0.33333333,0,0,0.33333333,48.878483,-0.24281169)">
+    <g>
+     <path d="M -100.81445,4.7285156 C -112.69748,4.758606 -120.5,13.15625 -120.5,19.5 V 23 H -101 L -97,9.5 V 5 c -1.3125,-0.1875 -2.585175,-0.2745972 -3.81445,-0.2714844 z" transform="translate(12.567709)" style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+    <g>
+     <g>
+      <path d="M -92.103516,6.5117188 -97,22 h -19.5 v 4 c -0.10745,8.835903 8.73045,16 19.5,16 10.769553,0 19.5,-7.163444 19.5,-16 v -4 h -0.002 A 19.5,16 0 0 0 -92.103516,6.5117188 Z" transform="translate(12.567709)" style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back40-layer1" transform="translate(-12.567709)">
+   <g id="back40-g110276" transform="matrix(0.33333333,0,0,0.33333333,48.878483,-0.24281169)">
+    <g id="back40-g101553">
+     <path id="back40-path90437" style="fill:#005fc5;fill-opacity:1;stroke:#003399;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -100.81445,4.7285156 C -112.69748,4.758606 -120.5,13.15625 -120.5,19.5 V 23 H -101 L -97,9.5 V 5 c -1.3125,-0.1875 -2.585175,-0.2745972 -3.81445,-0.2714844 z" transform="translate(12.567709)" />
+     <g id="back40-g63182">
+      <path style="opacity:1;fill:#0066cc;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -107.93229,19.5 V 23 h 19.499999 l 4,-13.5 V 5 Z" id="back40-path2271" />
+      <path style="opacity:1;fill:url(#back40-linearGradient2625);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -107.93229,19.5 h 18.999999 l 4.5,-14.5 c -14,-2 -23.499999,7.5 -23.499999,14.5 z" id="back40-path2103" />
+     </g>
+    </g>
+    <g id="back40-g101560">
+     <g id="back40-g63285">
+      <path id="back40-path63840" style="fill:#6c6cd2;fill-opacity:1;fill-rule:evenodd;stroke:url(#back40-linearGradient80614);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="M -92.103516,6.5117188 -97,22 h -19.5 v 4 c -0.10745,8.835903 8.73045,16 19.5,16 10.769553,0 19.5,-7.163444 19.5,-16 v -4 h -0.002 A 19.5,16 0 0 0 -92.103516,6.5117188 Z" transform="translate(12.567709)" />
+      <g id="back40-g63789">
+       <path id="back40-ellipse1454" style="opacity:1;fill:url(#back40-linearGradient24017);fill-opacity:1;fill-rule:evenodd;stroke-width:11.472;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m -64.932291,26 c 0,8.836556 -8.730447,16 -19.5,16 -10.769553,0 -19.607449,-7.164097 -19.499999,-16 v -4 h 38.999999 z" />
+       <path id="back40-path1117" style="opacity:1;fill:url(#back40-linearGradient46402);fill-rule:evenodd;stroke-width:11.472;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" transform="scale(-1,1)" d="M 103.93229,22 A 19.5,16 0 0 1 86.080041,37.942776 19.5,16 0 0 1 65.21076,24.694333 19.5,16 0 0 1 79.536094,6.5125673 L 84.432289,22 Z" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

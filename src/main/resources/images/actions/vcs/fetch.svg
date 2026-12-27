@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/fetch.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back33-linearGradient4">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="back33-stop4" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="back33-stop5" />
+  </linearGradient>
+  <linearGradient id="back33-linearGradient1048" x1="-5.379364" x2="-10.5116" y1="11.325687" y2="11.325687" gradientTransform="matrix(0,2.0458919,-2.0458919,0,31.171132,23.505597)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#159a0c" offset="0" id="back33-stop1" />
+   <stop stop-color="#8cf25a" offset="1" id="back33-stop2" />
+  </linearGradient>
+  <linearGradient xlink:href="#back33-linearGradient4" id="back33-linearGradient5" x1="8" y1="0.5" x2="8" y2="14.802428" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <path d="M 10.5,0.48490608 V 7.5 h 4 l -6.5,7 -6.5,-7 h 4 v -7 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+ </g>
+ <g id="back">
+  <path d="M 10.5,0.48490608 V 7.5 h 4 l -6.5,7 -6.5,-7 h 4 v -7 z" fill="url(#back33-linearGradient1048)" stroke="#418924" id="back33-path3" style="fill:url(#back33-linearGradient1048);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke:url(#back33-linearGradient5)" />
+ </g>
+</svg>
