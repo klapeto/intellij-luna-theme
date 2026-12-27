@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D05, debugging, "add" buttons and other controls: 20 icons, 87 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D05"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/class-add`, `actions/code/regex-add`, `actions/code/variable-read`, `actions/code/variable-write`, `actions/database/database-add`, `actions/debug/bug`, `actions/debug/bug-restart`, `actions/network/server-deploy`, `actions/network/server-undeploy`, `actions/run/run-add`, `actions/table/table-pages`, `places/folder-orange-add`.
+- **Pictures the sister already had, 8:** `actions/edit/insert-image`, `actions/edit/newline`, `actions/pim/view-task`, `actions/snap/snap`, `actions/vcs/split`, `actions/vcs/vcs-diff`, `places/folder-build`, `status/image-missing`, all from their `.16.svg`.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none under the lines of `newline` and `class-add` and the sign of `regex-add`; the solid parts have one. Internal shadow: crisp blue on the page of `image-missing`; blurred on `class-add`, `insert-image` and the eight others with an object in front, as in the sister's masters.
+- **Choices:** the diagram and layout icons get `mime/schema`, as `diagramAction` has; JSON objects, sets and code cells the braces; "MCP" the plug, "skill" the building blocks of `module`, "thinking" the bulb; adding a Jira or YouTrack server the plain plus, because their logos are not drawn.
+- **Left out, 10 paths:** the logos of Godot and Xcode, also those of D37 and D42; `icon-batches.py` now leaves them out.
+- **Mapped:**
+  - `actions/code/brackets`: `/icons/set.svg`, `/json/object.svg`, `/icons/expui/set.svg`, `/icons/mongoField.svg`, `/expui/json/object.svg`, `/actions/prettyPrint.svg`, `/icons/expui/mongoField.svg`, `/toolwindows/toolWindowJsonPath.svg`, `/expui/toolwindows/toolWindowJsonPath.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/codeCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/codeCell.svg`, `/expui/toolwindows/toolWindowJsonPath@20x20.svg`
+  - `actions/code/bulb`: `/icons/tools/thinking.svg`
+  - `actions/code/class-add`: `/toolbarDecorator/addClass.svg`
+  - `actions/code/module`: `/icons/tools/skill.svg`
+  - `actions/code/regex-add`: `/toolbarDecorator/addPattern.svg`
+  - `actions/code/variable-read`: `/nodes/read-access.svg`, `/actions/showReadAccess.svg`, `/expui/actions/showReadAccess.svg`
+  - `actions/code/variable-write`: `/nodes/write-access.svg`, `/actions/showWriteAccess.svg`, `/expui/actions/showWriteAccess.svg`
+  - `actions/database/database-add`: `/toolbarDecorator/addRemoteDatasource.svg`
+  - `actions/debug/bug`: `/expui/run/debug.svg`, `/actions/startDebugger.svg`
+  - `actions/debug/bug-restart`: `/expui/run/restartDebug.svg`, `/actions/restartDebugger.svg`, `/icons/restartResourceWithDebugger.svg`
+  - `actions/draw/color-picker`: `/ide/pipetteRollover.svg`, `/ide/pipette_rollover.svg`, `/expui/image/colorPickerRollover.svg`
+  - `actions/edit/insert-image`: `/toolbarDecorator/addIcon.svg`
+  - `actions/edit/newline`: `/expui/inline/newLine.svg`, `/actions/searchNewLine.svg`, `/actions/searchNewLineHover.svg`, `/toolbarDecorator/addBlankLine.svg`
+  - `actions/file/export`: `/toolbarDecorator/exportSmall.svg`
+  - `actions/folder/new-folder`: `/toolbarDecorator/addFolder.svg`
+  - `actions/menu/menu-more`: `/icons/associated.svg`, `/actions/moreHorizontal.svg`, `/expui/general/moreHorizontal.svg`, `/expui/general/moreHorizontal@20x20.svg`
+  - `actions/network/connected`: `/icons/tools/mcp.svg`
+  - `actions/network/download`: `/icons/tools/retrieveData.svg`
+  - `actions/network/server-deploy`: `/nodes/deploy.svg`, `/expui/actions/deploy.svg`
+  - `actions/network/server-undeploy`: `/nodes/undeploy.svg`, `/expui/actions/undeploy.svg`
+  - `actions/pim/view-task`: `/icons/tools/plan.svg`
+  - `actions/refresh/refresh-arrows`: `/icons/tools/switchMode.svg`
+  - `actions/run/run-add`: `/toolbar/addSlot.svg`
+  - `actions/selection/cursor`: `/graph/nodeSelectionMode.svg`
+  - `actions/snap/snap`: `/graph/snapToGrid.svg`
+  - `actions/symbols/add`: `/toolbarDecorator/addJira.svg`, `/toolbarDecorator/addYouTrack.svg`
+  - `actions/table/table-pages`: `/table/pagination.svg`, `/expui/table/pagination.svg`
+  - `actions/vcs/split`: `/modules/split.svg`, `/expui/actions/split.svg`
+  - `actions/vcs/vcs-diff`: `/expui/vcs/changes.svg`, `/actions/listChanges.svg`
+  - `actions/window/view-list-tree`: `/general/treeHovered.svg`, `/expui/general/treeHovered.svg`, `/general/treeSelected.svg`, `/expui/general/treeSelected.svg`
+  - `mime/schema`: `/graph/layout.svg`, `/general/layout.svg`, `/icons/erDiagram.svg`, `/expui/general/layout.svg`, `/expui/general/related.svg`, `/icons/newui/erDiagram.svg`, `/debugger/restoreLayout.svg`, `/expui/graph/graphLayout.svg`, `/rider/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/expui/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram@20x20.svg`
+  - `places/folder-build`: `/expui/nodes/generated.svg`, `/actions/generatedFolder.svg`, `/expui/actions/generated.svg`, `/modules/generatedFolder.svg`
+  - `places/folder-orange-add`: `/modules/addExcludedRoot.svg`, `/expui/actions/addExcludedRoot.svg`
+  - `status/image-missing`: `/expui/stub.svg`, `/expui/stub@20x20.svg`, `/actions/stub.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; every icon compared at 16 px, enlarged, side by side with the sister's drawing; drawn with the SVG engine of the installed Rider; all 2,173 targets exist and no earlier mapping changed. Not tried in a running IDE.
+- **Corrected before the commit:** the maintainer (klapeto) asked for an inner shadow in `folder-build`. The gears have the blurred one now, added to the sister's `.16.svg` first.
+- **Open issues:** none.
+
 ### 2026-12-27 — D04, editor and general controls: 19 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

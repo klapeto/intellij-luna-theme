@@ -11,10 +11,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
-| **D**: new picture for missing IDE icons | 3790 | 3790 | 6297 |
+| **D**: new picture for missing IDE icons | 3785 | 3785 | 6287 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 375 icons for 2086 IDE paths. The number of D designs is an upper limit: many
+Already done: 397 icons for 2173 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -69,6 +69,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Promotion, "what's new", surveys and onboarding | 73 |
 | Internal tools of the IDE developers | 28 |
 | Pictures larger than 24 px (illustrations and large logos) | 321 |
+| Logos of Godot and Xcode | 10 |
 | Separator lines, 2 px wide | 2 |
 | Blank icons | 41 |
 
@@ -83,7 +84,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D02 (done) | Editor, actions and general controls (2 of 5) | 39 | 71 |
 | D03 (done) | Editor, actions and general controls (3 of 5) | 38 | 70 |
 | D04 (done) | Editor, actions and general controls (4 of 5) | 39 | 61 |
-| D05 | Editor, actions and general controls (5 of 5) | 40 | 92 |
+| D05 (done) | Editor, actions and general controls (5 of 5) | 37 | 87 |
 | D06 | Tool windows, notifications and status (1 of 3) | 31 | 37 |
 | D07 | Tool windows, notifications and status (2 of 3) | 31 | 66 |
 | D08 | Tool windows, notifications and status (3 of 3) | 31 | 61 |
@@ -115,12 +116,12 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D34 | AI Assistant and Air (3 of 5) | 40 | 51 |
 | D35 | AI Assistant and Air (4 of 5) | 41 | 50 |
 | D36 | AI Assistant and Air (5 of 5) | 41 | 52 |
-| D37 | Rider (1 of 6) | 41 | 115 |
+| D37 | Rider (1 of 6) | 40 | 113 |
 | D38 | Rider (2 of 6) | 41 | 71 |
 | D39 | Rider (3 of 6) | 42 | 69 |
 | D40 | Rider (4 of 6) | 41 | 84 |
 | D41 | Rider (5 of 6) | 41 | 83 |
-| D42 | Rider (6 of 6) | 42 | 90 |
+| D42 | Rider (6 of 6) | 41 | 87 |
 | D43 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
 | D44 | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
 | D45 | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
@@ -347,46 +348,43 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D05: Editor, actions and general controls (5 of 5)
 
-- [ ] `/general/treeHovered.svg`; also: `/expui/general/treeHovered.svg`
-- [ ] `/general/treeSelected.svg`; also: `/expui/general/treeSelected.svg`
-- [ ] `/expui/Godot.svg`
-- [ ] `/graph/layout.svg`; also: `/general/layout.svg`, `/icons/erDiagram.svg`, `/expui/general/layout.svg`, `/expui/general/related.svg`, `/icons/newui/erDiagram.svg`, `/debugger/restoreLayout.svg`, `/expui/graph/graphLayout.svg`, `/rider/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/expui/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram@20x20.svg`
-- [ ] `/graph/nodeSelectionMode.svg`
-- [ ] `/graph/snapToGrid.svg`
-- [ ] `/icons/associated.svg`; also: `/actions/moreHorizontal.svg`, `/expui/general/moreHorizontal.svg`, `/expui/general/moreHorizontal@20x20.svg`
-- [ ] `/Icons/GodotDisconnected.svg`; also: `/expui/GodotDisconnected.svg`, `/icons/GodotDisconnected.svg`
-- [ ] `/icons/set.svg`; also: `/json/object.svg`, `/icons/expui/set.svg`, `/icons/mongoField.svg`, `/expui/json/object.svg`, `/actions/prettyPrint.svg`, `/icons/expui/mongoField.svg`, `/toolwindows/toolWindowJsonPath.svg`, `/expui/toolwindows/toolWindowJsonPath.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/codeCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/codeCell.svg`, `/expui/toolwindows/toolWindowJsonPath@20x20.svg`
-- [ ] `/icons/tools/mcp.svg`
-- [ ] `/icons/tools/plan.svg`
-- [ ] `/icons/tools/retrieveData.svg`
-- [ ] `/icons/tools/skill.svg`
-- [ ] `/icons/tools/switchMode.svg`
-- [ ] `/icons/tools/thinking.svg`
-- [ ] `/ide/pipetteRollover.svg`; also: `/ide/pipette_rollover.svg`, `/expui/image/colorPickerRollover.svg`
-- [ ] `/expui/inline/newLine.svg`; also: `/actions/searchNewLine.svg`, `/actions/searchNewLineHover.svg`; sister: actions/edit/newline
-- [ ] `/modules/addExcludedRoot.svg`; also: `/expui/actions/addExcludedRoot.svg`
-- [ ] `/modules/split.svg`; also: `/expui/actions/split.svg`; sister: actions/vcs/split
-- [ ] `/nodes/deploy.svg`; also: `/expui/actions/deploy.svg`
-- [ ] `/expui/nodes/generated.svg`; also: `/actions/generatedFolder.svg`, `/expui/actions/generated.svg`, `/modules/generatedFolder.svg`
-- [ ] `/nodes/read-access.svg`; also: `/actions/showReadAccess.svg`, `/expui/actions/showReadAccess.svg`
-- [ ] `/nodes/undeploy.svg`; also: `/expui/actions/undeploy.svg`
-- [ ] `/nodes/write-access.svg`; also: `/actions/showWriteAccess.svg`, `/expui/actions/showWriteAccess.svg`
-- [ ] `/expui/run/debug.svg`; also: `/actions/startDebugger.svg`
-- [ ] `/expui/run/restartDebug.svg`; also: `/actions/restartDebugger.svg`, `/icons/restartResourceWithDebugger.svg`
-- [ ] `/expui/stub.svg`; also: `/expui/stub@20x20.svg`; same name: `/actions/stub.svg`
-- [ ] `/table/pagination.svg`; also: `/expui/table/pagination.svg`
-- [ ] `/toolbar/addSlot.svg`
-- [ ] `/toolbar/Xcode.svg`
-- [ ] `/toolbarDecorator/addBlankLine.svg`
-- [ ] `/toolbarDecorator/addClass.svg`
-- [ ] `/toolbarDecorator/addFolder.svg`
-- [ ] `/toolbarDecorator/addIcon.svg`
-- [ ] `/toolbarDecorator/addJira.svg`
-- [ ] `/toolbarDecorator/addPattern.svg`
-- [ ] `/toolbarDecorator/addRemoteDatasource.svg`
-- [ ] `/toolbarDecorator/addYouTrack.svg`
-- [ ] `/toolbarDecorator/exportSmall.svg`
-- [ ] `/expui/vcs/changes.svg`; also: `/actions/listChanges.svg`
+- [x] `/general/treeHovered.svg`; also: `/expui/general/treeHovered.svg`
+- [x] `/general/treeSelected.svg`; also: `/expui/general/treeSelected.svg`
+- [x] `/graph/layout.svg`; also: `/general/layout.svg`, `/icons/erDiagram.svg`, `/expui/general/layout.svg`, `/expui/general/related.svg`, `/icons/newui/erDiagram.svg`, `/debugger/restoreLayout.svg`, `/expui/graph/graphLayout.svg`, `/rider/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/expui/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram@20x20.svg`
+- [x] `/graph/nodeSelectionMode.svg`
+- [x] `/graph/snapToGrid.svg`
+- [x] `/icons/associated.svg`; also: `/actions/moreHorizontal.svg`, `/expui/general/moreHorizontal.svg`, `/expui/general/moreHorizontal@20x20.svg`
+- [x] `/icons/set.svg`; also: `/json/object.svg`, `/icons/expui/set.svg`, `/icons/mongoField.svg`, `/expui/json/object.svg`, `/actions/prettyPrint.svg`, `/icons/expui/mongoField.svg`, `/toolwindows/toolWindowJsonPath.svg`, `/expui/toolwindows/toolWindowJsonPath.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/codeCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/codeCell.svg`, `/expui/toolwindows/toolWindowJsonPath@20x20.svg`
+- [x] `/icons/tools/mcp.svg`
+- [x] `/icons/tools/plan.svg`
+- [x] `/icons/tools/retrieveData.svg`
+- [x] `/icons/tools/skill.svg`
+- [x] `/icons/tools/switchMode.svg`
+- [x] `/icons/tools/thinking.svg`
+- [x] `/ide/pipetteRollover.svg`; also: `/ide/pipette_rollover.svg`, `/expui/image/colorPickerRollover.svg`
+- [x] `/expui/inline/newLine.svg`; also: `/actions/searchNewLine.svg`, `/actions/searchNewLineHover.svg`; sister: actions/edit/newline
+- [x] `/modules/addExcludedRoot.svg`; also: `/expui/actions/addExcludedRoot.svg`
+- [x] `/modules/split.svg`; also: `/expui/actions/split.svg`; sister: actions/vcs/split
+- [x] `/nodes/deploy.svg`; also: `/expui/actions/deploy.svg`
+- [x] `/expui/nodes/generated.svg`; also: `/actions/generatedFolder.svg`, `/expui/actions/generated.svg`, `/modules/generatedFolder.svg`
+- [x] `/nodes/read-access.svg`; also: `/actions/showReadAccess.svg`, `/expui/actions/showReadAccess.svg`
+- [x] `/nodes/undeploy.svg`; also: `/expui/actions/undeploy.svg`
+- [x] `/nodes/write-access.svg`; also: `/actions/showWriteAccess.svg`, `/expui/actions/showWriteAccess.svg`
+- [x] `/expui/run/debug.svg`; also: `/actions/startDebugger.svg`
+- [x] `/expui/run/restartDebug.svg`; also: `/actions/restartDebugger.svg`, `/icons/restartResourceWithDebugger.svg`
+- [x] `/expui/stub.svg`; also: `/expui/stub@20x20.svg`; same name: `/actions/stub.svg`
+- [x] `/table/pagination.svg`; also: `/expui/table/pagination.svg`
+- [x] `/toolbar/addSlot.svg`
+- [x] `/toolbarDecorator/addBlankLine.svg`
+- [x] `/toolbarDecorator/addClass.svg`
+- [x] `/toolbarDecorator/addFolder.svg`
+- [x] `/toolbarDecorator/addIcon.svg`
+- [x] `/toolbarDecorator/addJira.svg`
+- [x] `/toolbarDecorator/addPattern.svg`
+- [x] `/toolbarDecorator/addRemoteDatasource.svg`
+- [x] `/toolbarDecorator/addYouTrack.svg`
+- [x] `/toolbarDecorator/exportSmall.svg`
+- [x] `/expui/vcs/changes.svg`; also: `/actions/listChanges.svg`
 
 ## D06: Tool windows, notifications and status (1 of 3)
 
@@ -1669,7 +1667,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/FsharpScript.svg`; also: `/expui/icons/FsharpScript.svg`, `/resharper/ProjectModel/FsharpScript.svg`, `/resharper/expui/ProjectModel/FsharpScript.svg`
 - [ ] `/icons/FsharpSignature.svg` (16×16.08); also: `/expui/icons/FsharpSignature.svg`, `/resharper/ProjectModel/FsharpSignature.svg`, `/resharper/expui/ProjectModel/FsharpSignature.svg`
 - [ ] `/icons/GDScript.svg`
-- [ ] `/icons/Godot.svg`; also: `/resharper/Icons/Godot.svg`
 - [ ] `/icons/Logo/Noesis.svg`; also: `/icons/Logo/expui/Noesis.svg`
 - [ ] `/icons/RefactorThis(RiderDay).svg`; also: `/rider/actions/refactoringBulb.svg`, `/resharper/Refactorings/RefactorThis.svg`, `/rider/expui/actions/refactoringBulb.svg`, `/resharper/expui/Refactorings/RefactorThis.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`
 - [ ] `/icons/runConfiguration.svg`
@@ -1913,7 +1910,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/toolwindows/toolWindowUnreal.svg` (13×13)
 - [ ] `/rider/toolwindows/toolwindowUnrealBuildTool.svg` (13×13); also: `/rider/expui/toolwindows/toolwindowUnrealBuildTool.svg`, `/rider/expui/toolwindows/toolwindowUnrealBuildTool@20x20.svg`
 - [ ] `/rider/toolwindows/toolWindowWPFPreview.svg` (13×13)
-- [ ] `/rider/toolwindows/Xcode.svg` (13×13); also: `/rider/expui/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode@20x20.svg`
 - [ ] `/rider/unitTesting/abbreviatePackageNames.svg`; also: `/rider/expui/unitTesting/abbreviatePackageNames.svg`
 - [ ] `/rider/unitTesting/reRun.svg`; also: `/resharper/UnitTesting/Rerun.svg`, `/rider/expui/unitTesting/reRun.svg`, `/resharper/expui/UnitTesting/Rerun.svg`
 - [ ] `/rider/unitTesting/RunFailedTests.svg`; also: `/rider/expui/unitTesting/RunFailedTests.svg`

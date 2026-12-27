@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/vcs/vcs-diff.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back26-arrows28-linearGradient10" x1="14.243" x2="13.027" y1="6.7371998" y2="6.7463002" gradientTransform="matrix(5.5601188,0,0,-5.5601188,-64.850305,42.18114)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#66cc33" offset="0" id="back26-arrows28-stop9" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop stop-color="#99ff66" offset="1" id="back26-arrows28-stop10" />
+  </linearGradient>
+  <linearGradient id="back26-arrows28-linearGradient11407" x1="14.243" x2="13.027" y1="6.7371998" y2="6.7463002" gradientTransform="matrix(5.5601188,0,0,-5.5601188,-64.850305,42.18114)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#66cc33" offset="0" id="back26-arrows28-stop1" />
+   <stop stop-color="#99ff66" offset="1" id="back26-arrows28-stop2" />
+  </linearGradient>
+  <linearGradient id="back26-arrows28-linearGradient11461" x1="14.243" x2="13.027" y1="6.7371998" y2="6.7463002" gradientTransform="matrix(-5.5601188,0,0,-5.5601188,80.133483,47.937887)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#e50d00" offset="0" id="back26-arrows28-stop3" />
+   <stop stop-color="#ff794b" offset="1" id="back26-arrows28-stop4" />
+  </linearGradient>
+  <linearGradient xlink:href="#back26-arrows28-linearGradient10" id="back26-arrows28-linearGradient9" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.5601188,0,0,-5.5601188,-64.850305,42.18114)" x1="14.181407" y1="6.6871123" x2="13.012366" y2="6.6871123" />
+  <linearGradient xlink:href="#back26-arrows28-linearGradient11461" id="back26-arrows28-linearGradient11" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-5.5601188,0,0,-5.5601188,79.850306,48.18114)" x1="14.181407" y1="6.6871123" x2="13.012366" y2="6.6871123" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.99734,0.99734) translate(-7.5067,-8.0000)">
+    <path d="m 10.5,9 -4,-4 4,-4 v 2.5 h 4 v 3 h -4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    <path d="m 4.5,15 4,-4 -4,-4 V 9.5 H 0.50000003 v 3 H 4.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back26-arrows">
+   <g transform="translate(7.5000,7.5000) scale(0.99734,0.99734) translate(-7.5067,-8.0000)">
+    <path d="m 10.5,9 -4,-4 4,-4 v 2.5 h 4 v 3 h -4 z" fill="url(#back26-arrows28-linearGradient11407)" stroke="#018913" id="back26-arrows28-path5" style="fill:url(#back26-arrows28-linearGradient9);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" />
+    <path d="m 4.5,15 4,-4 -4,-4 V 9.5 H 0.50000003 v 3 H 4.5 Z" fill="url(#back26-arrows28-linearGradient11407)" stroke="#018913" id="back26-arrows28-path5-9" style="fill:url(#back26-arrows28-linearGradient11);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke:#990000" />
+   </g>
+  </g>
+ </g>
+</svg>

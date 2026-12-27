@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/class-add.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="lines-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="tiles20-class21-linearGradient1217">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="tiles20-class21-stop1213" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="tiles20-class21-stop1215" />
+  </linearGradient>
+  <linearGradient id="tiles20-class21-linearGradient1211">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="tiles20-class21-stop1207" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="tiles20-class21-stop1209" />
+  </linearGradient>
+  <linearGradient id="tiles20-class21-linearGradient1172">
+   <stop id="tiles20-class21-stop1168" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="tiles20-class21-stop1170" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="tiles20-class21-linearGradient1166">
+   <stop id="tiles20-class21-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="tiles20-class21-stop1164" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="tiles20-class21-linearGradient1125">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="tiles20-class21-stop1121" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="tiles20-class21-stop1123" />
+  </linearGradient>
+  <linearGradient id="tiles20-class21-linearGradient1117">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="tiles20-class21-stop1113" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="tiles20-class21-stop1115" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="123.19199" x2="20.958782" y1="123.1142" x1="-19.166828" id="tiles20-class21-linearGradient1226-7-2" xlink:href="#tiles20-class21-linearGradient1211" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="133.46864" x2="24.762819" y1="131.37627" x1="-22.381079" id="tiles20-class21-linearGradient1218-3-8" xlink:href="#tiles20-class21-linearGradient1217" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient xlink:href="#tiles20-class21-linearGradient1125" id="tiles20-class21-linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#tiles20-class21-linearGradient1117" id="tiles20-class21-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#tiles20-class21-linearGradient1172" id="tiles20-class21-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#tiles20-class21-linearGradient1166" id="tiles20-class21-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <filter id="plus-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="plus-on">
+   <path d="M 12.147 12.219 C 11.992 12.064 11.777 11.969 11.542 11.969 L 6.229 11.969 C 5.76 11.969 5.375 12.353 5.375 12.823 L 5.376 15.555 C 5.376 16.024 5.761 16.409 6.231 16.409 L 11.543 16.409 C 12.013 16.409 12.398 16.024 12.398 15.555 L 12.398 12.825 C 12.398 12.59 12.302 12.375 12.147 12.219 z M 15.987 18.917 C 15.849 18.779 15.662 18.694 15.454 18.694 L 10.997 18.694 C 10.582 18.694 10.242 19.037 10.242 19.452 L 10.242 21.74 C 10.242 22.155 10.582 22.498 10.997 22.498 L 15.454 22.498 C 15.87 22.498 16.211 22.157 16.211 21.741 L 16.211 19.451 C 16.211 19.243 16.125 19.054 15.987 18.917 z M 11.288 23.615 C 11.151 23.478 10.962 23.394 10.754 23.394 L 6.302 23.393 C 5.886 23.393 5.543 23.736 5.543 24.151 L 5.543 26.438 C 5.543 26.854 5.886 27.197 6.302 27.197 L 10.754 27.199 C 11.169 27.199 11.512 26.855 11.512 26.44 L 11.511 24.151 C 11.511 23.943 11.426 23.753 11.288 23.615 z " transform="translate(8.2371,7.0000) scale(0.93583,0.93583) translate(-7.2800,-7.5333) translate(-12.567709) rotate(-45)" />
+  </clipPath>
+  <linearGradient id="plus21-plus22-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="plus21-plus22-stop853" />
+   <stop id="plus21-plus22-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="plus21-plus22-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="plus21-plus22-radialGradient920" xlink:href="#plus21-plus22-linearGradient855" />
+ </defs>
+ <g id="lines-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#lines-blur)">
+  <g>
+   <g>
+    <g transform="translate(8.2371,7.0000) scale(0.93583,0.93583) translate(-7.2800,-7.5333)">
+     <g transform="translate(-12.567709)">
+      <rect width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <rect width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <rect y="23.642557" x="5.7927289" height="3.3040991" width="5.4688535" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(3.5000,11.5000) scale(0.58333,0.58333) translate(-8.0000,-8.0000)">
+     <g transform="translate(-91.93755,-88.636871)">
+      <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="lines">
+  <g id="lines19-class">
+   <g transform="translate(8.2371,7.0000) scale(0.93583,0.93583) translate(-7.2800,-7.5333)">
+    <g transform="translate(-12.567709)" id="lines19-class21-layer1">
+     <path class="no-shadow" style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="M 16.067709,3.7081613 V 12.5 h 6" id="lines19-class21-path1" />
+     <path class="no-shadow" style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="m 16.721192,5.75 h 4.846517" id="lines19-class21-path2" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="tiles">
+  <g id="tiles20-class">
+   <g transform="translate(8.2371,7.0000) scale(0.93583,0.93583) translate(-7.2800,-7.5333)">
+    <g transform="translate(-12.567709)" id="tiles20-class21-layer1">
+     <rect style="fill:url(#tiles20-class21-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#tiles20-class21-linearGradient1218-3-8);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="tiles20-class21-rect1134-6-2" width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" />
+     <rect style="fill:url(#tiles20-class21-linearGradient1);fill-opacity:1;fill-rule:evenodd;stroke:url(#tiles20-class21-linearGradient2);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="tiles20-class21-rect1134-3" width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+     <rect y="23.642557" x="5.7927289" height="3.3040991" width="5.4688535" id="tiles20-class21-rect1134-6-1" style="fill:url(#tiles20-class21-linearGradient3);fill-opacity:1;fill-rule:evenodd;stroke:url(#tiles20-class21-linearGradient4);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="plus-inner" clip-path="url(#plus-on)">
+  <path d="M 97.939 90.637 L 97.939 94.638 L 93.938 94.638 L 93.938 98.636 L 97.939 98.636 L 97.939 102.637 L 101.936 102.634 L 101.936 98.636 L 105.938 98.636 L 105.938 94.638 L 101.936 94.638 L 101.936 90.637 L 97.939 90.637 z " transform="translate(0.5,0.4) translate(3.5000,11.5000) scale(0.58333,0.58333) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#plus-lift)" />
+ </g>
+ <g id="plus">
+  <g id="plus21-plus">
+   <g transform="translate(3.5000,11.5000) scale(0.58333,0.58333) translate(-8.0000,-8.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="plus21-plus22-layer1">
+     <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#plus21-plus22-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="plus21-plus22-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
