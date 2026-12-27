@@ -129,7 +129,7 @@ page, box, disc, window, glossy tile) keep it. If in doubt, compare both version
 at 16 px.
 
 If lines stand beside a solid object, only the object has a shadow, as in
-`select-all` (dashed frame, pointer): mark the lines with `line()`. If the icon
+`select-all` (dashed frame, pointer) and `class` (lines, tiles): mark the lines with `line()`. If the icon
 is still blurry at 16 px, leave the shadow out altogether, as in `text-wrap`.
 
 How to draw it:

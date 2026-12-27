@@ -31,6 +31,16 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — class, abstract-class, build: no shadow on their lines — changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Lets fix existing icons here that are affected by the shadow updated guidelines"
+- **Rule:** the sister's section 7.3 now decides per shape: lines and plain letters have no shadow, solid objects beside them keep theirs.
+- **Change:** the outer shadow lies only under the solid parts; the drawings are the same. Without shadow: the connecting lines of `actions/code/class` and `actions/code/abstract-class`, the letter A of the latter, and the three line arrows of `actions/build/build`.
+- **Checked and left as they are:** all 221 icons with an outer shadow were viewed at 16 and 48 px. In the others the lines lie on a background or belong to a solid object (cables, speed lines, sound waves). The 22 icons without a shadow stay so: at 16 px their solid parts would blur the lines beside them (rule B).
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors for all three. Compared at 16 px with the former version and with no shadow at all; viewed in jsvg, the SVG engine of the IDE. Not tried in a running IDE.
+- **Open issues:** the sister's own PNGs `code-class` and `run-build` still have the shadow under the lines; not changed, because they are outside this task.
+
 ### 2026-12-27 — R07: 35 tag, clock, zoom, selection, sort, project, database, menu, file and device icons — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
