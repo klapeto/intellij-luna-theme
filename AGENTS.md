@@ -34,6 +34,10 @@ review questions.
 
 The sister's batch lists, `index.theme` and removal script don't apply here.
 
+**Batches of missing icons** ("do D03"): follow
+[instructions/batch-icons.md](instructions/batch-icons.md), from the list in
+[instructions/missing-icons.md](instructions/missing-icons.md). One batch per session.
+
 ### Folders
 
 Icons are sorted by topic like the sister's `icons-svg/`: `actions/<topic>/`,

@@ -38,7 +38,7 @@ To keep everything working, do not remove `<!-- ... -->` sections.
 
 ## AI usage
 
-The agent instructions (`AGENTS.md`, `CLAUDE.md`), the disclosure files, 21 icon mapping corrections, the removal of duplicate icons and their sorting into folders were made with AI tools (Claude Code, Claude Opus 5.6). No AI-made icon images are recorded.
+The agent instructions (`AGENTS.md`, `CLAUDE.md`), the icon tooling in `instructions/`, the disclosure files, 21 icon mapping corrections, the removal of duplicate icons and their sorting into folders were made with AI tools (Claude Code, Claude Opus 5.6). No AI-made icon images are recorded.
 
 Every recorded use of AI is listed in [AI-DISCLOSURE.md](AI-DISCLOSURE.md), and AI work on icons is logged in [instructions/ai-icon-log.md](instructions/ai-icon-log.md).
 

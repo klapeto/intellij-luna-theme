@@ -1,0 +1,58 @@
+# Make one batch of missing icons: procedure
+
+> Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
+
+For one batch of [missing-icons.md](missing-icons.md), e.g. "do D03". The
+rules are in [AGENTS.md](../AGENTS.md) and, through it, in the sister's
+rulebook; read both first. Do **one batch per session**.
+
+`B` below is `python3 instructions/icon-batches.py` (its docstring lists every
+option), and `<scratch>` a temporary directory outside the repository.
+
+## Drawing batches (D)
+
+1. **Look.** `B show D03`, then `B refs D03 -o <scratch>/refs.png` and view it.
+   The IDE's icons show the **meaning** only: never copy their shapes, and
+   never put their files in the repository.
+2. **Reuse.** For each line, first look for a picture that already fits:
+   `B parts folder clock -o <scratch>/parts.png` here, then the sister's
+   `icons-svg/`. Lines with the same meaning share one picture. If one fits,
+   go straight to step 6.
+3. **Concept.** At most 3 objects per icon, from existing Luna artwork where
+   possible, and one consistent badge per meaning across the batch. Check that
+   the **same name** paths really mean the same.
+4. **Draw** each icon as `<scratch>/svg/<name>.16.svg`, without its shadow, and
+   check it as described in AGENTS.md ("Checking"). Fix every error.
+5. **Finish.** Add the shadows, look at the final SVGs at 16 and 64 px next to
+   existing icons, and copy them to `src/main/resources/images/<folder>/<name>.svg`
+   with `cp -n`, after making sure that no file has that name.
+   Sizes: a line with a size, such as (12×12), is drawn smaller by the IDE. The
+   theme's icons are 16×16; use the smaller size only if the maintainer asks.
+6. **Map.** `B map D03 --to /expui/actions/addLink.svg=actions/edit/add-link … -n`,
+   read it, then again without `-n`. One `--to` covers all paths of the line;
+   leave out those that don't fit with `--skip`.
+7. **Verify** with the mapping check in AGENTS.md.
+8. **Record.** One entry for the batch in [ai-icon-log.md](ai-icon-log.md), the
+   summaries in `AI-DISCLOSURE.md` and `README.md`, then `B done D03`, which
+   ticks the lines whose paths are all mapped.
+9. **Report** the concept, what needs the maintainer's eye and what was
+   skipped. Don't commit unless asked.
+
+## Mapping batches (A)
+
+No drawing: `B show A01`, `B refs A01 -o <scratch>/refs.png` (each IDE icon is
+followed by the image it would get), view it, then `B map A01`.
+
+- Plain lines are mapped as listed. Leave one out with `--skip` if the picture
+  is wrong.
+- **[choose]** and **[check]** lines are mapped only with
+  `--to <path>=<image>`. If no image fits, say so in the report; the icon then
+  needs a drawing.
+
+Then steps 7 to 9.
+
+## Building the list again
+
+`B build --force` compares the installed IDEs with the theme again, for example
+after an IDE update. It drops what is mapped by now and **renumbers the
+batches**, so do it between batches, not during one.
