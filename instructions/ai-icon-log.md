@@ -31,6 +31,47 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D08, tool windows, notifications and status, part 3: 9 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D08"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/edit/delete-off`, `actions/notification/notification-warning`, `actions/run/profile-android`, `actions/table/table-view`, `actions/window/view-two-lists`.
+- **Pictures the sister already had, 4:** `actions/archive/archive-extract`, `mime/application-x-designer`, `places/folder-git` from their `.16.svg`; `actions/code/xml-node` has none and was scaled down from the master.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for `delete-off` (as `actions/symbols/remove`). Internal shadow: crisp blue on the page of `application-x-designer`; blurred on `archive-extract` (instead of the sister's soft light, which the IDE can't draw), `profile-android`, `table-view` and `folder-git` (added in the sister at 16 px too).
+- **Choices:** duplicates get `copy`, module dependencies the picture of "dependencies", the repositories window the folder with the git nodes, a remote project `remote-desktop`, "Ask AI" the chat balloon like the AI assistant, JetBrains Academy `learn`. `/ide/outgoingChangesOn.svg` has the same IDE picture as "unshelve", but gets `upload`, the counterpart of `fetch` for incoming changes. White and "selected" versions share the normal icon.
+- **Mapped:**
+  - `actions/archive/archive-extract`: `/vcs/Unshelve.svg`, `/expui/vcs/unshelve.svg`, `/vcs/unshelveSilent.svg`
+  - `actions/code/branch`: `/welcome/fromVCSTab.svg`, `/expui/welcome/fromVCSTab.svg`, `/welcome/fromVCSTabSelected.svg`
+  - `actions/code/dependency-analyzer`: `/toolwindows/toolWindowModuleDependencies.svg`
+  - `actions/code/module`: `/toolwindows/toolWindowComponents.svg`, `/expui/toolwindows/toolWindowComponents.svg`, `/expui/toolwindows/toolWindowComponents@20x20.svg`
+  - `actions/code/variable`: `/toolwindows/toolWindowVariableView.svg`, `/expui/toolwindows/toolWindowVariableView.svg`, `/expui/toolwindows/toolWindowVariableView@20x20.svg`
+  - `actions/code/xml-node`: `/toolwindows/toolWindowDevMode.svg`, `/expui/toolwindows/toolWindowDevMode.svg`, `/expui/toolwindows/toolWindowDevMode@20x20.svg`
+  - `actions/edit/copy`: `/expui/toolwindows/toolWindowDuplicates.svg`, `/expui/toolwindows/toolWindowDuplicates@20x20.svg`
+  - `actions/edit/delete-off`: `/welcome/recentProjects/removeDisabled-hover.svg`, `/welcome/recentProjects/removeDisabled.svg`
+  - `actions/favourites/favourites`: `/toolwindows/toolWindowFavorites.svg`
+  - `actions/file/document-analyze`: `/toolwindows/toolWindowInspection.svg`, `/expui/toolwindows/toolWindowInspection.svg`, `/expui/toolwindows/toolWindowInspection@20x20.svg`
+  - `actions/folder/folder-open`: `/welcome/openSelected.svg`
+  - `actions/im/chat`: `/toolwindows/toolWindowAskAI.svg`, `/expui/toolwindows/toolWindowAskAI.svg`, `/rider/toolwindows/toolWindowAskAI.svg`, `/rider/expui/toolwindows/toolWindowAskAI.svg`, `/expui/toolwindows/toolWindowAskAI@20x20.svg`, `/rider/expui/toolwindows/toolWindowAskAI@20x20.svg`
+  - `actions/menu/menu-more`: `/toolwindows/toolWindowOverflow.svg`, `/expui/toolwindows/toolWindowOverflow.svg`, `/expui/toolwindows/toolWindowOverflow@20x20.svg`
+  - `actions/network/upload`: `/ide/outgoingChangesOn.svg`
+  - `actions/notification/notification-warning`: `/toolwindows/warningEvents.svg`, `/ide/notification/warningEvents.svg`
+  - `actions/run/profile-android`: `/expui/toolwindows/profilerAndroid.svg`, `/toolwindows/toolWindowProfilerAndroid.svg`, `/expui/toolwindows/profilerAndroid@20x20.svg`
+  - `actions/run/run-with-coverage`: `/toolwindows/toolWindowRunWithCoverage.svg`, `/expui/toolwindows/toolWindowRunWithCoverage.svg`, `/expui/toolwindows/toolWindowRunWithCoverage@20x20.svg`
+  - `actions/security/lock`: `/ultimate/lockWhite.svg`, `/ultimate/pycharmLock.svg`
+  - `actions/symbols/add`: `/welcome/createNewProjectTab.svg`, `/expui/welcome/createNewProjectTab.svg`, `/welcome/createNewProjectTabSelected.svg`
+  - `actions/symbols/remove`: `/welcome/recentProjects/remove-hover.svg`
+  - `actions/table/table-view`: `/toolwindows/toolWindowDataView.svg`, `/expui/toolwindows/toolWindowDataView.svg`, `/expui/toolwindows/toolWindowDataView@20x20.svg`
+  - `actions/window/view-list-text`: `/toolwindows/toolWindowMessages.svg`
+  - `actions/window/view-two-lists`: `/toolwindows/toolWindowCommander.svg`
+  - `apps/learn`: `/welcome/learnTab/jetBrainsAcademy.svg`
+  - `apps/remote-desktop`: `/welcome/recentProjects/remoteProject.svg`
+  - `mime/application-x-designer`: `/toolwindows/toolWindowUIDesigner.svg`
+  - `objects/book`: `/expui/toolwindows/task.svg`, `/expui/toolwindows/task@20x20.svg`
+  - `places/folder-git`: `/expui/toolwindows/repositories.svg`, `/expui/toolwindows/repositories@20x20.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-27 — actions/system/notification-progress-inactive replaces actions/symbols/dot — new, mapping, deletion
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

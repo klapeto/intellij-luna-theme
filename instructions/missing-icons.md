@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 433 icons for 2275 IDE paths. The number of D designs is an upper limit: many
+Already done: 442 icons for 2336 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -87,7 +87,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D05 (done) | Editor, actions and general controls (5 of 5) | 37 | 87 |
 | D06 (done) | Tool windows, notifications and status (1 of 3) | 30 | 36 |
 | D07 (done) | Tool windows, notifications and status (2 of 3) | 31 | 66 |
-| D08 | Tool windows, notifications and status (3 of 3) | 31 | 61 |
+| D08 (done) | Tool windows, notifications and status (3 of 3) | 31 | 61 |
 | D09 | Gutter, hierarchy and code symbols (1 of 5) | 42 | 92 |
 | D10 | Gutter, hierarchy and code symbols (2 of 5) | 42 | 47 |
 | D11 | Gutter, hierarchy and code symbols (3 of 5) | 42 | 61 |
@@ -455,37 +455,37 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D08: Tool windows, notifications and status (3 of 3)
 
-- [ ] `/expui/toolwindows/profilerAndroid.svg`; also: `/toolwindows/toolWindowProfilerAndroid.svg`, `/expui/toolwindows/profilerAndroid@20x20.svg`
-- [ ] `/expui/toolwindows/repositories.svg`; also: `/expui/toolwindows/repositories@20x20.svg`
-- [ ] `/expui/toolwindows/task.svg`; also: `/expui/toolwindows/task@20x20.svg`
-- [ ] `/toolwindows/toolWindowAskAI.svg` (13×13); also: `/expui/toolwindows/toolWindowAskAI.svg`, `/rider/toolwindows/toolWindowAskAI.svg`, `/rider/expui/toolwindows/toolWindowAskAI.svg`, `/expui/toolwindows/toolWindowAskAI@20x20.svg`, `/rider/expui/toolwindows/toolWindowAskAI@20x20.svg`
-- [ ] `/toolwindows/toolWindowCommander.svg` (13×13)
-- [ ] `/toolwindows/toolWindowComponents.svg` (13×13); also: `/expui/toolwindows/toolWindowComponents.svg`, `/expui/toolwindows/toolWindowComponents@20x20.svg`
-- [ ] `/toolwindows/toolWindowDataView.svg` (13×13); also: `/expui/toolwindows/toolWindowDataView.svg`, `/expui/toolwindows/toolWindowDataView@20x20.svg`
-- [ ] `/toolwindows/toolWindowDevMode.svg` (13×13); also: `/expui/toolwindows/toolWindowDevMode.svg`, `/expui/toolwindows/toolWindowDevMode@20x20.svg`
-- [ ] `/expui/toolwindows/toolWindowDuplicates.svg`; also: `/expui/toolwindows/toolWindowDuplicates@20x20.svg`
-- [ ] `/toolwindows/toolWindowFavorites.svg` (13×13)
-- [ ] `/toolwindows/toolWindowInspection.svg` (13×13); also: `/expui/toolwindows/toolWindowInspection.svg`, `/expui/toolwindows/toolWindowInspection@20x20.svg`
-- [ ] `/toolwindows/toolWindowMessages.svg` (13×13)
-- [ ] `/toolwindows/toolWindowModuleDependencies.svg` (13×13)
-- [ ] `/toolwindows/toolWindowOverflow.svg` (13×13); also: `/expui/toolwindows/toolWindowOverflow.svg`, `/expui/toolwindows/toolWindowOverflow@20x20.svg`
-- [ ] `/toolwindows/toolWindowRunWithCoverage.svg` (13×13); also: `/expui/toolwindows/toolWindowRunWithCoverage.svg`, `/expui/toolwindows/toolWindowRunWithCoverage@20x20.svg`
-- [ ] `/toolwindows/toolWindowUIDesigner.svg` (13×13)
-- [ ] `/toolwindows/toolWindowVariableView.svg` (13×13); also: `/expui/toolwindows/toolWindowVariableView.svg`, `/expui/toolwindows/toolWindowVariableView@20x20.svg`
-- [ ] `/toolwindows/warningEvents.svg` (13×13); same name: `/ide/notification/warningEvents.svg`
-- [ ] `/ultimate/lockWhite.svg`
-- [ ] `/ultimate/pycharmLock.svg`
-- [ ] `/vcs/Unshelve.svg`; also: `/expui/vcs/unshelve.svg`, `/vcs/unshelveSilent.svg`, `/ide/outgoingChangesOn.svg`
-- [ ] `/welcome/createNewProjectTab.svg` (24×24); also: `/expui/welcome/createNewProjectTab.svg`
-- [ ] `/welcome/createNewProjectTabSelected.svg` (24×24)
-- [ ] `/welcome/fromVCSTab.svg` (24×24); also: `/expui/welcome/fromVCSTab.svg`
-- [ ] `/welcome/fromVCSTabSelected.svg` (24×24)
-- [ ] `/welcome/learnTab/jetBrainsAcademy.svg`
-- [ ] `/welcome/openSelected.svg` (24×24)
-- [ ] `/welcome/recentProjects/remoteProject.svg`
-- [ ] `/welcome/recentProjects/remove-hover.svg` (10×10)
-- [ ] `/welcome/recentProjects/removeDisabled-hover.svg` (10×10)
-- [ ] `/welcome/recentProjects/removeDisabled.svg` (10×10)
+- [x] `/expui/toolwindows/profilerAndroid.svg`; also: `/toolwindows/toolWindowProfilerAndroid.svg`, `/expui/toolwindows/profilerAndroid@20x20.svg`
+- [x] `/expui/toolwindows/repositories.svg`; also: `/expui/toolwindows/repositories@20x20.svg`
+- [x] `/expui/toolwindows/task.svg`; also: `/expui/toolwindows/task@20x20.svg`
+- [x] `/toolwindows/toolWindowAskAI.svg` (13×13); also: `/expui/toolwindows/toolWindowAskAI.svg`, `/rider/toolwindows/toolWindowAskAI.svg`, `/rider/expui/toolwindows/toolWindowAskAI.svg`, `/expui/toolwindows/toolWindowAskAI@20x20.svg`, `/rider/expui/toolwindows/toolWindowAskAI@20x20.svg`
+- [x] `/toolwindows/toolWindowCommander.svg` (13×13)
+- [x] `/toolwindows/toolWindowComponents.svg` (13×13); also: `/expui/toolwindows/toolWindowComponents.svg`, `/expui/toolwindows/toolWindowComponents@20x20.svg`
+- [x] `/toolwindows/toolWindowDataView.svg` (13×13); also: `/expui/toolwindows/toolWindowDataView.svg`, `/expui/toolwindows/toolWindowDataView@20x20.svg`
+- [x] `/toolwindows/toolWindowDevMode.svg` (13×13); also: `/expui/toolwindows/toolWindowDevMode.svg`, `/expui/toolwindows/toolWindowDevMode@20x20.svg`
+- [x] `/expui/toolwindows/toolWindowDuplicates.svg`; also: `/expui/toolwindows/toolWindowDuplicates@20x20.svg`
+- [x] `/toolwindows/toolWindowFavorites.svg` (13×13)
+- [x] `/toolwindows/toolWindowInspection.svg` (13×13); also: `/expui/toolwindows/toolWindowInspection.svg`, `/expui/toolwindows/toolWindowInspection@20x20.svg`
+- [x] `/toolwindows/toolWindowMessages.svg` (13×13)
+- [x] `/toolwindows/toolWindowModuleDependencies.svg` (13×13)
+- [x] `/toolwindows/toolWindowOverflow.svg` (13×13); also: `/expui/toolwindows/toolWindowOverflow.svg`, `/expui/toolwindows/toolWindowOverflow@20x20.svg`
+- [x] `/toolwindows/toolWindowRunWithCoverage.svg` (13×13); also: `/expui/toolwindows/toolWindowRunWithCoverage.svg`, `/expui/toolwindows/toolWindowRunWithCoverage@20x20.svg`
+- [x] `/toolwindows/toolWindowUIDesigner.svg` (13×13)
+- [x] `/toolwindows/toolWindowVariableView.svg` (13×13); also: `/expui/toolwindows/toolWindowVariableView.svg`, `/expui/toolwindows/toolWindowVariableView@20x20.svg`
+- [x] `/toolwindows/warningEvents.svg` (13×13); same name: `/ide/notification/warningEvents.svg`
+- [x] `/ultimate/lockWhite.svg`
+- [x] `/ultimate/pycharmLock.svg`
+- [x] `/vcs/Unshelve.svg`; also: `/expui/vcs/unshelve.svg`, `/vcs/unshelveSilent.svg`, `/ide/outgoingChangesOn.svg`
+- [x] `/welcome/createNewProjectTab.svg` (24×24); also: `/expui/welcome/createNewProjectTab.svg`
+- [x] `/welcome/createNewProjectTabSelected.svg` (24×24)
+- [x] `/welcome/fromVCSTab.svg` (24×24); also: `/expui/welcome/fromVCSTab.svg`
+- [x] `/welcome/fromVCSTabSelected.svg` (24×24)
+- [x] `/welcome/learnTab/jetBrainsAcademy.svg`
+- [x] `/welcome/openSelected.svg` (24×24)
+- [x] `/welcome/recentProjects/remoteProject.svg`
+- [x] `/welcome/recentProjects/remove-hover.svg` (10×10)
+- [x] `/welcome/recentProjects/removeDisabled-hover.svg` (10×10)
+- [x] `/welcome/recentProjects/removeDisabled.svg` (10×10)
 
 ## D09: Gutter, hierarchy and code symbols (1 of 5)
 
