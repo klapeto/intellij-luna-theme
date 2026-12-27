@@ -34,18 +34,35 @@ review questions.
 
 The sister's batch lists, `index.theme` and removal script don't apply here.
 
-**Batches of missing icons** ("do D03"): follow
-[instructions/batch-icons.md](instructions/batch-icons.md), from the list in
-[instructions/missing-icons.md](instructions/missing-icons.md). One batch per session.
+### Clean slate
+
+The old icons and their mappings were removed on 2026-12-27. **Every icon now comes
+from the sister repository.** Until a batch adds an icon, the IDE shows its own.
+Each icon names its source in the sister, in a
+line below `<svg>`, next to the AI marker:
+
+```xml
+<!-- Source: KDE-plasma-luna icons-svg/<path>.svg -->
+```
+
+The AI marker is `modified by` if the sister's file has no
+AI marker, because then the drawing is the maintainer's; otherwise copy the sister's
+markers and add your own line.
+
+- The old icons are in git, commit `51e9832`. Look at them to see what is meant, but
+  don't bring their artwork back.
+- Work in batches ("do R01"): follow
+  [instructions/batch-icons.md](instructions/batch-icons.md), from the list in
+  [instructions/missing-icons.md](instructions/missing-icons.md). One batch per
+  session, in the order R, N, D, A.
 
 ### New designs: sister first, then here
 
 A new design is made **for the sister repository and added there**, and only
-then brought here. A design is new if neither repository has that picture yet,
-also when it combines existing parts.
+then brought here. A design is new if the sister doesn't have that picture yet, also
+when it combines existing parts.
 
-1. **Search both repositories** for a fitting picture. Found here: map it.
-   Found in the sister: go to step 4.
+1. **Search both repositories** for a fitting picture. Found here: map it. Found in the sister: go to step 4.
 2. **Make it in the sister**, by its own rules only: 48 px master, `.16.svg`
    (always, since this theme needs one), its checks and review questions, no
    drop shadow. The exceptions in this file don't count there.
@@ -65,8 +82,8 @@ also when it combines existing parts.
   add the icon only here.
 - To change the design later, change it in the sister first.
 - Each repository gets its own commit, and only when asked.
-- **Not a new design:** redrawing an old icon of this theme at 16 px with the
-  same picture, corrections, and mappings. These stay in this repository.
+- An old icon of this theme whose picture the sister doesn't have is a new
+  design too (N batches). Only mappings and corrections stay in this repository alone.
 
 ### Folders
 

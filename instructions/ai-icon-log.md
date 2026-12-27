@@ -31,6 +31,19 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — all 585 old icons — deleted, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Lets start a clean slate with the new rules in mind. We will replace all icons here", then "Lets remove all old from here, we should start clear".
+- **Concept:** every icon is made anew through KDE-plasma-luna, in the batches of `missing-icons.md`.
+- **Based on:** none
+- **SVG:** deleted every SVG in `src/main/resources/images/` except the two in `theme/`, which aren't icons. The files are in commit `51e9832`.
+- **Shadow:** none
+- **Mappings:** all 1,485 lines of `icons` in `luna.theme.json` removed.
+- **Verification:** the IDE paths in the work list are the same as before the removal; nothing else in the theme file changed.
+- **Deviations:** none
+- **Open issues:** until the batches are done, the IDE shows its own icons.
+
 ### 2026-12-27 — 24 duplicates — deleted, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

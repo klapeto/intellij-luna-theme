@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
-"""Find the IDE icons this theme doesn't cover, and work through them in batches.
+"""Make the icons of this theme anew, in batches: the ones it had and the missing ones.
 
 Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
 
-Usage (from the repository root; BATCH is an ID such as D03 or A01):
+Usage (from the repository root; BATCH is an ID such as R01, N02, D03 or A01):
     icon-batches.py build [--force]          write instructions/missing-icons.md from the installed IDEs
     icon-batches.py show  BATCH              lines of the batch that are still open
-    icon-batches.py refs  BATCH -o SHEET.png picture of the IDE's own icons (reference only)
+    icon-batches.py refs  BATCH -o SHEET.png picture of the IDE's own icons (reference only), each followed by
+                                             the theme's image (the old one from git until there is a new one)
+                                             and the sister's version where there is one
     icon-batches.py parts WORD... -o SHEET.png  picture of this theme's icons whose path contains a word
     icon-batches.py map   BATCH [--to NAME=IMAGE ...] [--skip NAME ...] [-n]
-                                             add the mappings. A lines go to the image they name; D lines,
+                                             add the mappings. R, N and A lines go to the image they name; D lines,
                                              [check] and [choose] lines only with --to. NAME is the first path
                                              (or, on an A line, any path) of the line and stands for the whole
                                              line; IMAGE is a path under images/ without .svg.
                                              Never changes an existing mapping. -n = dry run
-    icon-batches.py done  BATCH              tick the lines whose paths are all mapped
+    icon-batches.py done  BATCH              tick the lines whose paths are all mapped to images with a
+                                             "Source: KDE-plasma-luna" line
 
 IDEs are read from the JetBrains Toolbox folder, or from $JETBRAINS_APPS.
 Needs: inkscape and Pillow for refs and parts. See instructions/batch-icons.md.
@@ -26,9 +29,11 @@ RES = ROOT / 'src/main/resources'
 THEME = RES / 'theme/luna.theme.json'
 LIST = ROOT / 'instructions/missing-icons.md'
 SISTER = ROOT.parent / 'KDE-plasma-luna/icons-svg'
+OLD = '51e9832'        # last commit with the old icons and their mappings
+MATCHES = ROOT / 'instructions/sister-matches.json'  # {image here: same picture in the sister}, confirmed by eye
 APPS = pathlib.Path(os.environ.get('JETBRAINS_APPS', pathlib.Path.home() / '.local/share/JetBrains/Toolbox/apps'))
 MAX_SIZE = 24          # px; larger pictures are illustrations
-D_SIZE, A_SIZE = 45, 60  # most lines per batch
+R_SIZE, N_SIZE, D_SIZE, A_SIZE = 40, 35, 45, 60  # most lines per batch
 
 # Not listed: (title, pattern on the path)
 LEFT_OUT = [
@@ -80,6 +85,40 @@ def die(msg):
 
 def theme():
     return json.loads(THEME.read_text(encoding='utf-8'))['icons']
+
+
+def git(*args):
+    r = subprocess.run(['git', '-C', str(ROOT), *args], capture_output=True)
+    if r.returncode:
+        die(f'git {" ".join(args)}: {r.stderr.decode().strip()}')
+    return r.stdout
+
+
+def old_theme():
+    """The mappings of the old icons, without those of theme/ (not icons, still here)."""
+    d = json.loads(git('show', f'{OLD}:{THEME.relative_to(ROOT).as_posix()}'))['icons']
+    return {k: v for k, v in d.items() if not v.startswith('/images/theme/') and k == k.strip()}
+
+
+def old_images():
+    d = (RES / 'images').relative_to(ROOT).as_posix() + '/'
+    names = git('ls-tree', '-r', '--name-only', OLD, d).decode().splitlines()
+    return [n[len(d):-4] for n in names if n.endswith('.svg') and not n.startswith(d + 'theme/')]
+
+
+def image(name):
+    return RES / f'images/{name}.svg'
+
+
+def replaced(name):
+    """Is this image here, brought from the sister?"""
+    return image(name).is_file() and '<!-- Source: KDE-plasma-luna ' in image(name).read_text(encoding='utf-8')
+
+
+def sister_svg(name):
+    """The sister's 16 px version if it has one, else its master."""
+    f = SISTER / f'{name}.16.svg'
+    return f if f.is_file() else SISTER / f'{name}.svg'
 
 
 def jars():
@@ -159,7 +198,7 @@ def sheet(items, out, width=6):
                     q = Image.open(f).convert('RGBA').resize((64, 64), Image.NEAREST)
                     im.paste(q, (x + 20 + j * 90, y + 2), q)
                 else:
-                    d.text((x + 20 + j * 90, y + 20), 'failed', fill='red')
+                    d.text((x + 20 + j * 90, y + 20), str(items[i][1]) if items[i][1] == 'not installed' else 'failed', fill='red')
             for j, part in enumerate(label.rsplit('/', 1) if '/' in label else ['', label]):
                 d.text((x + 4, y + 69 + j * 12), part[-36:], fill='black')
         im.save(out)
@@ -172,7 +211,8 @@ def build(a):
     if LIST.exists() and not a.force:
         die(f'{LIST.name} exists. Building again renumbers the batches; use --force')
     icons, pairs, ides, blank = scan()
-    mapped = theme()
+    now, old = theme(), old_theme()
+    mapped = {**old, **now}
     parent = {p: p for p in set(icons) | set(mapped)}
 
     def find(x):
@@ -200,22 +240,26 @@ def build(a):
     by_name = collections.defaultdict(collections.Counter)
     for k, v in mapped.items():
         by_name[norm(k)][v[8:-4]] += 1
-    for f in (RES / 'images').rglob('*.svg'):
-        by_name[norm(f.name)][f.relative_to(RES / 'images').as_posix()[:-4]] += 1
+    for v in set(mapped.values()):
+        by_name[norm(v)][v[8:-4]] += 1
     sister = collections.defaultdict(set)
     for f in SISTER.rglob('*.svg'):
         n = re.sub(r'\.\d\d$', '', f.stem)
         sister[norm(n)].add(f'{f.relative_to(SISTER).parent.as_posix()}/{n}')
 
     left, sure, check, draw = collections.Counter(), [], [], collections.defaultdict(list)
-    big = 0
+    big, twins = 0, collections.defaultdict(list)
     for g in groups.values():
         new = [p for p in g if p in icons and p not in mapped]
         if not new:
             continue
         targets = collections.Counter(mapped[p][8:-4] for p in g if p in mapped)
         if targets:
-            sure.append((targets.most_common(), new))
+            only = next(iter(targets))
+            if len(targets) == 1 and not replaced(only):
+                twins[only] += new                       # done together with the image
+            else:
+                sure.append((targets.most_common(), new))
             continue
         if min(max(icons[p]['size']) for p in new) > MAX_SIZE:
             big += len(new)
@@ -250,6 +294,52 @@ def build(a):
 
     q = lambda ps: ', '.join(f'`{p}`' for p in ps)
     table, body, dl, dn = [], [], 0, 0
+
+    # images to replace: R from the sister, N to be designed in the sister first
+    users = collections.defaultdict(list)
+    for k, v in sorted(mapped.items(), key=lambda x: (x[0] not in icons, len(x[0]), x[0])):
+        if not v.startswith('/images/theme/'):
+            users[v[8:-4]].append(k)
+    match = json.loads(MATCHES.read_text(encoding='utf-8'))
+    images = sorted(set(old_images()) | set(users))
+    unused = [n for n in images if n not in users]
+    open_ = {n: [p for p in users[n] if p not in now] for n in users}
+    todo = [n for n in images if open_.get(n)]
+    ready = len(users) - len(todo)
+    owner, count = {}, {}
+    for n in sorted(todo, key=lambda n: -len(users[n])):
+        if n in match:
+            owner.setdefault(match[n], n)                # the most used one keeps its name
+    for kind, size, title in (('R', R_SIZE, 'Bring from the sister'), ('N', N_SIZE, 'Design in the sister')):
+        folders = collections.defaultdict(list)
+        for n in todo:
+            if (n in match) == (kind == 'R'):
+                folders[n.rsplit('/', 1)[0]].append(n)
+        seen = lambda n: sum(p in icons for p in open_[n] + twins[n])
+        order = sorted(folders, key=lambda d: -sum(map(seen, folders[d])))
+        rows = sorted((n for d in order for n in folders[d]), key=lambda n: not seen(n))  # not in these IDEs: last
+        paths = 0
+        for no, part in enumerate(chunks(rows, size) if rows else [], 1):
+            lines, names = [], 0
+            for n in part:
+                l = f'- [ ] `{n}` <- {q(open_[n])}'
+                if twins[n]:
+                    l += f'; new: {q(twins[n])}'
+                if not seen(n):
+                    l += ' **[other IDE]**'
+                if n in match:
+                    s, _, corner = match[n].partition(' ')
+                    l += f'; sister: {s}' + (' **[corner]**' if corner else '')
+                    l += '' if sister_svg(s).name.endswith('.16.svg') else ' **[no 16]**'
+                    if owner[match[n]] != n:
+                        l += f' **[merge]** into {owner[match[n]]}'
+                lines.append(l)
+                names += len(open_[n]) + len(twins[n])
+            t = f'{title}: ' + ', '.join(dict.fromkeys(n.rsplit('/', 1)[0].replace('actions/', '') for n in part))
+            table.append(f'| {kind}{no:02} | {t} | {len(part)} | {names} |')
+            body.append(f'## {kind}{no:02}: {t}\n\n' + '\n'.join(lines) + '\n')
+            paths += names
+        count[kind] = (len(rows), paths)
     no = 0
     for i, (title, _) in enumerate(TOPICS):
         parts = chunks(draw[i], D_SIZE) if draw[i] else []
@@ -296,40 +386,58 @@ def build(a):
     left['Pictures larger than 24 px (illustrations and large logos)'] = big
     left['Blank icons'] = len(blank - set(mapped))
     import datetime
-    LIST.write_text(f'''# IDE icons missing from the theme
+    LIST.write_text(f'''# Icon work list
 
 > Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
 
-Work list for covering the rest of the IDE icons in batches. Made by
+Work list for the clean slate: the old icons were removed, and every icon now comes
+from KDE-plasma-luna, first those the theme had, then the missing ones. Made by
 `python3 instructions/icon-batches.py build` on {datetime.date.today()}, which compares
-the icons inside the installed IDEs with `luna.theme.json`. It does not update itself.
+the icons inside the installed IDEs with the old and the current `luna.theme.json`. It does not update itself.
 
 IDEs compared: {', '.join(ides)}.
 
-| | Icons to draw | IDE paths covered |
-|---|---|---|
-| New drawings (D batches) | {dl} | {dn} |
-| Known twins of icons the theme already covers | 0 | {an} |
-| Same name as an existing icon, to be checked | 0 | {cn} |
-| **Total** | **{dl}** | **{dn + an + cn}** |
+| Batches | Icons | Designs to make in the sister | IDE paths |
+|---|---|---|---|
+| **R**: the theme had it, the sister has the picture | {count['R'][0]} | 0 | {count['R'][1]} |
+| **N**: the theme had it, the sister doesn't have it yet | {count['N'][0]} | {count['N'][0]} | {count['N'][1]} |
+| **D**: new picture for missing IDE icons | {dl} | {dl} | {dn} |
+| **A**: only mappings, to be checked | 0 | 0 | {an + cn} |
 
-The number of drawings is an upper limit: many lines can share a picture with
-another line or with an existing icon.
+Already done: {ready}. The number of D designs is an upper limit: many lines can
+share a picture with another line or with an existing icon.
 
 ## How to use it
 
 - Ask for a batch by its ID, for example "do D03". Follow [batch-icons.md](batch-icons.md).
-- Batches are in order of priority: first what every IDE shows, then single
-  languages and products. Skip those of IDEs you don't use.
+- Do the **R** batches first, then **N**, then **D** and **A**. In R and N the most used
+  folders come first; in D first what every IDE shows, then single languages and
+  products. Skip those of IDEs you don't use.
+- An **R** or **N** line is an icon the theme had: `image` <- the IDE paths that used it.
+  Save the new image under that name. `refs` shows the old one, from commit {OLD}.
+  - **new**: IDE paths that aren't mapped yet and are twins of these.
+  - **sister**: the same picture in KDE-plasma-luna, confirmed by eye.
+  - **[corner]**: a small mark in a corner here, but a full icon there. Keep the corner
+    and the size of the old mark.
+  - **[no 16]**: the sister has only the master. Draw the 16 px version here.
+  - **[other IDE]**: none of the installed IDEs has these paths. They come last.
+  - **[merge]**: another image has the same picture. Map to that one, with `--to`.
 - A **D** line is one picture to make: the IDE path, its size if it isn't
   16×16, then more paths for the same picture.
   - **also**: the IDE's own twins (New UI, `@20x20`, identical files).
   - **same name**: other icons with that name in the same topic. Check that
     they mean the same; leave them out if not.
   - **sister**: KDE-plasma-luna has an SVG with that name. Look at it first.
-- An **A** line needs no drawing: `existing image` <- IDE paths to map to it.
+- An **A** line needs no drawing: `existing image` <- IDE paths to map to it. The image
+  must be made before.
   - **[choose]**: the twins are mapped to different images today.
   - **[check]**: only the name matches. Look at both pictures first.
+
+## Unused images
+
+No IDE path used these {len(unused)} old images, so no batch makes them again:
+
+{chr(10).join(f'- {n}' for n in unused)}
 
 ## Left out
 
@@ -342,12 +450,13 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## Batches
 
-| Batch | Contents | Drawings | IDE paths |
+| Batch | Contents | Icons | IDE paths |
 |---|---|---|---|
 {chr(10).join(table)}
 
 {chr(10).join(body)}''', encoding='utf-8')
-    print(f'{LIST.relative_to(ROOT)}: {len(table)} batches, {dl} drawings, {dn + an + cn} paths, left out {sum(left.values())}')
+    print(f'{LIST.relative_to(ROOT)}: {len(table)} batches; old ones: {count["R"]} from the sister, {count["N"]} designed there; '
+          f'{dl} new; {dn} + {an + cn} paths; {len(unused)} dropped; left out {sum(left.values())}')
 
 
 # ---------------------------------------------------------------- batches
@@ -366,7 +475,8 @@ def parse(batch):
         if m:
             target = re.match(r'- \[.\] `([^`]+)` <- ', l)
             tag = re.search(r'\*\*\[(check|choose)\]\*\*', l)
-            out.append(dict(line=l, done=m[1] == 'x', target=target and target[1], tag=tag and tag[1],
+            sis = re.search(r'; sister: (\S+)', l) if not l.startswith('- [ ] `/') else None
+            out.append(dict(line=l, sister=sis and sis[1], done=m[1] == 'x', target=target and target[1], tag=tag and tag[1],
                             names=re.findall(r'`(/[^`]+\.svg)`', l)))
     return out
 
@@ -379,6 +489,7 @@ def show(a):
 
 def refs(a):
     want = {r['names'][0]: r for r in parse(a.batch) if not r['done']}
+    old = set(old_images())
     with tempfile.TemporaryDirectory() as tmp:
         files, items = {}, []
         for _, _, z in jars():
@@ -388,9 +499,15 @@ def refs(a):
                 files['/' + n] = pathlib.Path(tmp, f'{len(files)}.svg')
                 files['/' + n].write_bytes(z.read(n))
         for p, r in want.items():
-            items.append((p[1:-4], files.get(p, 'missing')))
+            items.append((p[1:-4], files.get(p, 'not installed')))
             if r['target']:
-                items.append(('-> ' + r['target'], RES / f'images/{r["target"]}.svg'))
+                f = image(r['target'])
+                if not f.is_file() and r['target'] in old:
+                    f = pathlib.Path(tmp, f'old{len(items)}.svg')
+                    f.write_bytes(git('show', f'{OLD}:{image(r["target"]).relative_to(ROOT).as_posix()}'))
+                items.append(('-> ' + r['target'], f))
+            if r['sister']:
+                items.append(('sister: ' + r['sister'], sister_svg(r['sister'])))
         if items:
             sheet(items, a.out)
 
@@ -424,7 +541,8 @@ def map_(a):
     s = THEME.read_bytes().decode('utf-8')
     i = re.search(r'"icons"\s*:\s*\{', s).end()
     end = i + re.search(r'\s*\}', s[i:]).start()  # the icons object holds only strings
-    s = s[:end] + ''.join(f',\n    "{n}": "/images/{t}.svg"' for n, t in new.items()) + s[end:]
+    lines = ''.join(f',\n    "{n}": "/images/{t}.svg"' for n, t in new.items())
+    s = s[:end] + (lines if have else lines[1:]) + ('' if have else '\n  ') + s[end:]
     assert json.loads(s)['icons'] == {**have, **{n: f'/images/{t}.svg' for n, t in new.items()}}
     THEME.write_bytes(s.encode('utf-8'))
 
@@ -433,7 +551,7 @@ def done(a):
     have, (s, m) = theme(), section(a.batch)
     text, left = m[0], 0
     for r in parse(a.batch):
-        if all(n in have for n in r['names']):
+        if all(n in have and replaced(have[n][8:-4]) for n in r['names']):
             text = text.replace(r['line'], r['line'].replace('- [ ]', '- [x]', 1))
         else:
             left += 1
