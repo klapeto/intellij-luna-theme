@@ -31,6 +31,15 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — actions/system/notification-progress-inactive replaces actions/symbols/dot — new, mapping, deletion
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Do both", after the agent reported the duplicate it had made in batch D06.
+- **Change:** `dot` was nearly the same grey ball as the sister's older `notification-progress-inactive`. It was removed in both repositories, and the older ball was brought here from its `.16.svg`.
+- **Mapped:** `/ide/grayDot.svg`, `/icons/localChanges.svg`, `/icons/expui/localChanges.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-27 — D07, tool windows, notifications and status, part 2: 19 icons, 66 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
