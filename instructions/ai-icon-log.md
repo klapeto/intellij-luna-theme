@@ -31,6 +31,54 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D01, editor actions: 29 icons, 67 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D01"
+- **New designs, 20:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/` `bulb-off`, `bulb-wand`, `dependency-analyzer`, `find-dynamic-usages`, `group-by-class`, `-file`, `-folder`, `-function`, `-module`, `-module-group`, `-prefix`, `-test`; `actions/edit/` `clipboard-diff`, `find-backward`, `find-both-ways`, `find-forward`; `actions/file/diagram-diff`; `actions/selection/text-in-selection`; `actions/text/` `check-multicaret`, `match-case`.
+- **Pictures the sister already had, 9:** `actions/code/bulb` (its `games/games-hint`), `actions/edit/insert-link`, `actions/navigation/expand-all`, `actions/navigation/pan-end` (`pan-end-symbolic`), `actions/vcs/vcs-pull`, `actions/window/view-groups`, `apps/color-chooser` (`kcolorchooser`), `status/mail/mail-attachment` (enlarged to 15 px), `status/security/security-high`.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for `group-by-*`, `match-case`, `check-multicaret` and `text-in-selection` (thin lines and letters). Internal shadow: crisp blue on the page of `diagram-diff`; blurred in `clipboard-diff`, `dependency-analyzer`, `find-dynamic-usages`, `bulb-wand` and `color-chooser`, as in the sister's masters.
+- **Mapped:**
+  - `actions/code/bulb`: `/actions/intentionBulb.svg`, `/expui/codeInsight/intentionBulb.svg`
+  - `actions/code/bulb-off`: `/actions/intentionBulbGrey.svg`, `/expui/codeInsight/intentionBulbGrey.svg`
+  - `actions/code/bulb-wand`: `/expui/actions/aiIntentionBulb.svg`
+  - `actions/code/dependency-analyzer`: `/actions/dependencyAnalyzer.svg`, `/expui/build/dependencyAnalyzer.svg`
+  - `actions/code/find-dynamic-usages`: `/actions/dynamicUsages.svg`
+  - `actions/code/group-by-class`: `/actions/GroupByClass.svg`, `/expui/actions/groupByClass.svg`
+  - `actions/code/group-by-file`: `/actions/GroupByFile.svg`, `/expui/actions/groupByFile.svg`
+  - `actions/code/group-by-folder`: `/actions/GroupByPackage.svg`, `/expui/actions/groupByPackage.svg`
+  - `actions/code/group-by-function`: `/actions/groupByMethod.svg`, `/expui/actions/groupByMethod.svg`
+  - `actions/code/group-by-module`: `/actions/GroupByModule.svg`, `/expui/actions/groupByModule.svg`
+  - `actions/code/group-by-module-group`: `/actions/GroupByModuleGroup.svg`, `/expui/actions/groupByModuleGroup.svg`
+  - `actions/code/group-by-prefix`: `/actions/GroupByPrefix.svg`
+  - `actions/code/group-by-test`: `/actions/groupByTestProduction.svg`, `/expui/actions/groupByTestProduction.svg`
+  - `actions/edit/clipboard-diff`: `/actions/diffWithClipboard.svg`, `/expui/actions/diffWithClipboard.svg`
+  - `actions/edit/find-backward`: `/actions/findBackward.svg`, `/expui/actions/findBackward.svg`
+  - `actions/edit/find-both-ways`: `/actions/findEntireFile.svg`, `/expui/actions/findEntireFile.svg`
+  - `actions/edit/find-forward`: `/actions/findForward.svg`, `/expui/actions/findForward.svg`
+  - `actions/edit/insert-link`: `/expui/actions/addLink.svg`, `/toolbarDecorator/addLink.svg`
+  - `actions/edit/rename`: `/actions/inlayRenameInCommentsActive.svg`, `/expui/codeInsight/inlayRenameInCommentsActive.svg`
+  - `actions/edit/undo`: `/actions/inlineDropFrameSelected.svg`
+  - `actions/file/diagram-diff`: `/actions/diagramDiff.svg`, `/expui/actions/diagramDiff.svg`
+  - `actions/folder/new-folder`: `/expui/actions/addDirectory.svg`
+  - `actions/navigation/collapse`: `/actions/collapseall.svg`, `/expui/general/collapseAll.svg`
+  - `actions/navigation/exit`: `/actions/closeDarkGrey.svg`, `/actions/closeHovered.svg`, `/expui/general/closeSmallHovered.svg`
+  - `actions/navigation/expand-all`: `/actions/expandall.svg`, `/expui/general/expandAll.svg`
+  - `actions/navigation/pan-end`: `/actions/arrowExpand.svg`
+  - `actions/selection/text-in-selection`: `/actions/inSelection.svg`, `/expui/actions/inSelection.svg`
+  - `actions/text/check-multicaret`: `/actions/CheckMulticaret.svg`
+  - `actions/text/match-case`: `/actions/matchCase.svg`, `/expui/inline/matchCase.svg`, `/actions/matchCaseHovered.svg`, `/actions/matchCaseSelected.svg`
+  - `actions/vcs/vcs-pull`: `/actions/install.svg`, `/expui/actions/install.svg`
+  - `actions/window/view-groups`: `/actions/groupBy.svg`
+  - `apps/color-chooser`: `/actions/colors.svg`
+  - `mime/file`: `/actions/inlayRenameInNoCodeFiles.svg`, `/expui/codeInsight/inlayRenameInNoCodeFiles.svg`, `/actions/inlayRenameInNoCodeFilesActive.svg`, `/expui/codeInsight/inlayRenameInNoCodeFilesActive.svg`
+  - `objects/wand`: `/actions/enableNewUi.svg`, `/actions/enableNewUiSelected.svg`
+  - `status/mail/mail-attachment`: `/expui/actions/attach.svg`
+  - `status/security/security-high`: `/actions/inlaySecuredShield.svg`, `/expui/codeInsight/inlaySecuredShield.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; drawn with the SVG engine of the installed Rider; all 1,884 targets exist and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the wand of `bulb-wand` and the boxes of `diagram-diff` are hard to read at 16 px.
+
 ### 2026-12-27 — last mappings without a drawing, D batches rebuilt — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

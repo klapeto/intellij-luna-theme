@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/bulb-off.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1654" y="-0.1323" width="1.3308" height="1.2646">
+   <feGaussianBlur stdDeviation="0.8269" />
+  </filter>
+  <radialGradient id="back14-bulb41-light-bulb-bu" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f0f0fe;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cfcfdd;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="back14-bulb41-light-bulb-s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d8d8e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9f9fad;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.02646,1.02646) translate(-7.5067,-7.3067)">
+    <g>
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M23 .9 C12.6 .9 6.4 8 6.4 16.6 C6.4 24.6 14.6 27 15.4 34 H30.6 C31.4 27 39.6 24.6 39.6 16.6 C39.6 8 33.4 .9 23 .9 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="15.2" y="33.6" width="15.6" height="8" rx="1.4" style="fill:#000000;stroke:#000000;stroke-width:2.660" />
+      <path d="M18.6 42 H27.4 L25.6 45.2 H20.4 z" style="fill:#000000;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-bulb">
+   <g transform="translate(7.5000,7.5000) scale(1.02646,1.02646) translate(-7.5067,-7.3067)">
+    <g id="back14-bulb41-light-bulb">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M23 .9 C12.6 .9 6.4 8 6.4 16.6 C6.4 24.6 14.6 27 15.4 34 H30.6 C31.4 27 39.6 24.6 39.6 16.6 C39.6 8 33.4 .9 23 .9 z" style="fill:url(#back14-bulb41-light-bulb-bu);stroke:#80808e;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M19.4 33 L17.4 20 L21 23 L23 19.4 L25 23 L28.6 20 L26.6 33" style="fill:none;stroke:#8d8d9b;stroke-width:1.500;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M11.6 16 C11.6 10.6 15 6.4 20 5.8" style="fill:none;stroke:#ffffff;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="15.2" y="33.6" width="15.6" height="8" rx="1.4" style="fill:url(#back14-bulb41-light-bulb-s);stroke:#333341;stroke-width:2.660" />
+      <path d="M16 37.6 H30" style="fill:none;stroke:#333341;stroke-width:1.300;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M18.6 42 H27.4 L25.6 45.2 H20.4 z" style="fill:#333341;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

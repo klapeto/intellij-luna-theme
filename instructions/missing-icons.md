@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3792 | 3792 | 6299 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 263 icons for 1817 IDE paths. The number of D designs is an upper limit: many
+Already done: 292 icons for 1884 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -78,7 +78,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 | Batch | Contents | Icons | IDE paths |
 |---|---|---|---|
-| D01 | Editor, actions and general controls (1 of 5) | 39 | 67 |
+| D01 (done) | Editor, actions and general controls (1 of 5) | 39 | 67 |
 | D02 | Editor, actions and general controls (2 of 5) | 39 | 71 |
 | D03 | Editor, actions and general controls (3 of 5) | 40 | 72 |
 | D04 | Editor, actions and general controls (4 of 5) | 39 | 61 |
@@ -179,45 +179,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D01: Editor, actions and general controls (1 of 5)
 
-- [ ] `/expui/actions/addDirectory.svg`
-- [ ] `/expui/actions/addLink.svg`; also: `/toolbarDecorator/addLink.svg`
-- [ ] `/expui/actions/aiIntentionBulb.svg`
-- [ ] `/actions/arrowExpand.svg`
-- [ ] `/expui/actions/attach.svg`
-- [ ] `/actions/CheckMulticaret.svg`
-- [ ] `/actions/closeDarkGrey.svg`
-- [ ] `/actions/closeHovered.svg`; also: `/expui/general/closeSmallHovered.svg`
-- [ ] `/actions/collapseall.svg`; also: `/expui/general/collapseAll.svg`
-- [ ] `/actions/colors.svg`
-- [ ] `/actions/dependencyAnalyzer.svg`; also: `/expui/build/dependencyAnalyzer.svg`
-- [ ] `/actions/diagramDiff.svg`; also: `/expui/actions/diagramDiff.svg`
-- [ ] `/actions/diffWithClipboard.svg` (16×17); also: `/expui/actions/diffWithClipboard.svg`
-- [ ] `/actions/dynamicUsages.svg`
-- [ ] `/actions/enableNewUi.svg`
-- [ ] `/actions/enableNewUiSelected.svg`
-- [ ] `/actions/expandall.svg`; also: `/expui/general/expandAll.svg`; sister: actions/navigation/expand-all
-- [ ] `/actions/findBackward.svg`; also: `/expui/actions/findBackward.svg`
-- [ ] `/actions/findEntireFile.svg`; also: `/expui/actions/findEntireFile.svg`
-- [ ] `/actions/findForward.svg`; also: `/expui/actions/findForward.svg`
-- [ ] `/actions/groupBy.svg`
-- [ ] `/actions/GroupByClass.svg`; also: `/expui/actions/groupByClass.svg`
-- [ ] `/actions/GroupByFile.svg`; also: `/expui/actions/groupByFile.svg`
-- [ ] `/actions/groupByMethod.svg`; also: `/expui/actions/groupByMethod.svg`
-- [ ] `/actions/GroupByModule.svg`; also: `/expui/actions/groupByModule.svg`
-- [ ] `/actions/GroupByModuleGroup.svg`; also: `/expui/actions/groupByModuleGroup.svg`
-- [ ] `/actions/GroupByPackage.svg`; also: `/expui/actions/groupByPackage.svg`
-- [ ] `/actions/GroupByPrefix.svg`
-- [ ] `/actions/groupByTestProduction.svg`; also: `/expui/actions/groupByTestProduction.svg`
-- [ ] `/actions/inlayRenameInCommentsActive.svg` (12×12); also: `/expui/codeInsight/inlayRenameInCommentsActive.svg`
-- [ ] `/actions/inlayRenameInNoCodeFiles.svg` (12×12); also: `/expui/codeInsight/inlayRenameInNoCodeFiles.svg`
-- [ ] `/actions/inlayRenameInNoCodeFilesActive.svg` (12×12); also: `/expui/codeInsight/inlayRenameInNoCodeFilesActive.svg`
-- [ ] `/actions/inlaySecuredShield.svg` (12×12); also: `/expui/codeInsight/inlaySecuredShield.svg`
-- [ ] `/actions/inlineDropFrameSelected.svg` (12×12)
-- [ ] `/actions/inSelection.svg`; also: `/expui/actions/inSelection.svg`
-- [ ] `/actions/install.svg`; also: `/expui/actions/install.svg`
-- [ ] `/actions/intentionBulb.svg`; also: `/expui/codeInsight/intentionBulb.svg`
-- [ ] `/actions/intentionBulbGrey.svg`; also: `/expui/codeInsight/intentionBulbGrey.svg`
-- [ ] `/actions/matchCase.svg`; also: `/expui/inline/matchCase.svg`, `/actions/matchCaseHovered.svg`, `/actions/matchCaseSelected.svg`
+- [x] `/expui/actions/addDirectory.svg`
+- [x] `/expui/actions/addLink.svg`; also: `/toolbarDecorator/addLink.svg`
+- [x] `/expui/actions/aiIntentionBulb.svg`
+- [x] `/actions/arrowExpand.svg`
+- [x] `/expui/actions/attach.svg`
+- [x] `/actions/CheckMulticaret.svg`
+- [x] `/actions/closeDarkGrey.svg`
+- [x] `/actions/closeHovered.svg`; also: `/expui/general/closeSmallHovered.svg`
+- [x] `/actions/collapseall.svg`; also: `/expui/general/collapseAll.svg`
+- [x] `/actions/colors.svg`
+- [x] `/actions/dependencyAnalyzer.svg`; also: `/expui/build/dependencyAnalyzer.svg`
+- [x] `/actions/diagramDiff.svg`; also: `/expui/actions/diagramDiff.svg`
+- [x] `/actions/diffWithClipboard.svg` (16×17); also: `/expui/actions/diffWithClipboard.svg`
+- [x] `/actions/dynamicUsages.svg`
+- [x] `/actions/enableNewUi.svg`
+- [x] `/actions/enableNewUiSelected.svg`
+- [x] `/actions/expandall.svg`; also: `/expui/general/expandAll.svg`; sister: actions/navigation/expand-all
+- [x] `/actions/findBackward.svg`; also: `/expui/actions/findBackward.svg`
+- [x] `/actions/findEntireFile.svg`; also: `/expui/actions/findEntireFile.svg`
+- [x] `/actions/findForward.svg`; also: `/expui/actions/findForward.svg`
+- [x] `/actions/groupBy.svg`
+- [x] `/actions/GroupByClass.svg`; also: `/expui/actions/groupByClass.svg`
+- [x] `/actions/GroupByFile.svg`; also: `/expui/actions/groupByFile.svg`
+- [x] `/actions/groupByMethod.svg`; also: `/expui/actions/groupByMethod.svg`
+- [x] `/actions/GroupByModule.svg`; also: `/expui/actions/groupByModule.svg`
+- [x] `/actions/GroupByModuleGroup.svg`; also: `/expui/actions/groupByModuleGroup.svg`
+- [x] `/actions/GroupByPackage.svg`; also: `/expui/actions/groupByPackage.svg`
+- [x] `/actions/GroupByPrefix.svg`
+- [x] `/actions/groupByTestProduction.svg`; also: `/expui/actions/groupByTestProduction.svg`
+- [x] `/actions/inlayRenameInCommentsActive.svg` (12×12); also: `/expui/codeInsight/inlayRenameInCommentsActive.svg`
+- [x] `/actions/inlayRenameInNoCodeFiles.svg` (12×12); also: `/expui/codeInsight/inlayRenameInNoCodeFiles.svg`
+- [x] `/actions/inlayRenameInNoCodeFilesActive.svg` (12×12); also: `/expui/codeInsight/inlayRenameInNoCodeFilesActive.svg`
+- [x] `/actions/inlaySecuredShield.svg` (12×12); also: `/expui/codeInsight/inlaySecuredShield.svg`
+- [x] `/actions/inlineDropFrameSelected.svg` (12×12)
+- [x] `/actions/inSelection.svg`; also: `/expui/actions/inSelection.svg`
+- [x] `/actions/install.svg`; also: `/expui/actions/install.svg`
+- [x] `/actions/intentionBulb.svg`; also: `/expui/codeInsight/intentionBulb.svg`
+- [x] `/actions/intentionBulbGrey.svg`; also: `/expui/codeInsight/intentionBulbGrey.svg`
+- [x] `/actions/matchCase.svg`; also: `/expui/inline/matchCase.svg`, `/actions/matchCaseHovered.svg`, `/actions/matchCaseSelected.svg`
 
 ## D02: Editor, actions and general controls (2 of 5)
 
