@@ -31,6 +31,54 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D04, editor and general controls: 19 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D04"
+- **New designs, 15:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/method-implementing`, `actions/code/method-overridden`, `actions/code/method-overriding`, `actions/menu/separator`, `actions/refresh/refresh-auto`, `actions/run/run-with-coverage`, `actions/symbols/asterisk`, `actions/symbols/error-warning`, `actions/system/todo-important`, `actions/system/todo-question`, `actions/tab/tab-list`, `actions/text/hash-sign`, `actions/window/select-in`, `actions/window/window-bars`, `actions/window/window-bars-off`.
+- **Pictures the sister already had, 4:** `actions/misc/crosshairs`, `actions/navigation/go-bottom`, `actions/navigation/go-top`, `emblems/important`. `important` was laid out for 16 px from its master; `go-bottom` and `go-top` keep the 1.76 px strokes of the sister (stroke exception: single white glyph on a disc).
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for `separator` and `crosshairs` (thin lines). Internal shadow, blurred: the ten icons with an object in front, as in the sister's masters.
+- **Choices:** the "empty" inspection signs get the normal ones, as `inspectionsErrorEmpty` has; "highlighting off" gets the crossed-out eye, next to the eye of `inspectionsEye`; hovered and selected pins get the pin.
+- **Mapped:**
+  - `actions/code/method-implementing`: `/general/show_to_implement.svg`, `/general/implementingMethod.svg`, `/expui/general/showToImplement.svg`
+  - `actions/code/method-overridden`: `/general/overridenMethod.svg`, `/expui/general/overriddenMethod.svg`
+  - `actions/code/method-overriding`: `/general/overridingMethod.svg`, `/expui/general/overridingMethod.svg`
+  - `actions/code/project`: `/general/projectConfigurable.svg`, `/expui/general/projectConfigurable.svg`
+  - `actions/file/document-analyze`: `/expui/general/indentDetected.svg`
+  - `actions/menu/menu-more`: `/expui/general/menu.svg`
+  - `actions/menu/separator`: `/general/separatorH.svg`, `/expui/general/separatorHorizontal.svg`
+  - `actions/misc/crosshairs`: `/general/locate.svg`, `/expui/general/locate.svg`
+  - `actions/navigation/exit`: `/general/inlineClose.svg`, `/expui/inline/inlineClose.svg`, `/general/inlineCloseHover.svg`
+  - `actions/navigation/go-bottom`: `/expui/general/scrollDown.svg`, `/runConfigurations/scroll_down.svg`
+  - `actions/navigation/go-top`: `/expui/general/scrollUp.svg`, `/runConfigurations/scroll_up.svg`
+  - `actions/player/pause`: `/general/inspectionsPause.svg`, `/expui/general/inspections/inspectionsPause.svg`
+  - `actions/refresh/refresh-auto`: `/expui/general/refreshAuto.svg`
+  - `actions/run/run-with-coverage`: `/general/runWithCoverage.svg`, `/expui/run/runWithCoverage.svg`
+  - `actions/security/lock`: `/expui/general/lockedUltimate.svg`
+  - `actions/sort/sort`: `/expui/general/sortBy.svg`
+  - `actions/symbols/asterisk`: `/general/modified.svg`, `/expui/fileTypes/modified.svg`, `/general/modifiedSelected.svg`
+  - `actions/symbols/error-warning`: `/general/inspectionsMixed.svg`, `/expui/general/inspections/inspectionsMixed.svg`
+  - `actions/symbols/warning`: `/general/inspectionsWarningEmpty.svg`, `/expui/general/inspections/inspectionsWarningEmpty.svg`
+  - `actions/system/todo-important`: `/general/todoImportant.svg`
+  - `actions/system/todo-question`: `/general/todoQuestion.svg`
+  - `actions/tab/tab-list`: `/general/moreTabs.svg`
+  - `actions/text/hash-sign`: `/expui/general/hashtag.svg`
+  - `actions/tools/pin`: `/expui/general/pinHovered.svg`, `/expui/general/pinSelected.svg`, `/expui/general/pinSelectedHovered.svg`
+  - `actions/view/preview`: `/expui/general/previewOnly.svg`, `/general/layoutPreviewOnly.svg`
+  - `actions/view/view-hidden`: `/general/inspectionsTrafficOff.svg`, `/expui/general/inspections/inspectionsTrafficOff.svg`
+  - `actions/window/select-in`: `/expui/general/selectIn.svg`
+  - `actions/window/view-groups`: `/expui/general/groups.svg`
+  - `actions/window/window-bars`: `/general/tbShown.svg`
+  - `actions/window/window-bars-off`: `/general/tbHidden.svg`
+  - `devices/keyboard`: `/expui/general/keyboard.svg`
+  - `emblems/checkmark`: `/general/greenCheckmark.svg`, `/expui/general/greenCheckmark.svg`, `/general/inspectionsOKEmpty.svg`, `/expui/general/inspections/inspectionsOKEmpty.svg`
+  - `emblems/important`: `/general/exclMark.svg`
+  - `objects/book`: `/general/readerMode.svg`, `/expui/general/readerMode.svg`
+  - `places/folder-module`: `/general/projectStructure.svg`, `/expui/general/projectStructure.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; every icon compared at 16 px, enlarged, side by side with the sister's drawing; drawn with the SVG engine of the installed Rider; all 2,086 targets exist and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-27 — D03, running, debugging and navigation: 24 icons, 70 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

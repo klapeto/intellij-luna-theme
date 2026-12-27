@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3790 | 3790 | 6297 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 354 icons for 2025 IDE paths. The number of D designs is an upper limit: many
+Already done: 375 icons for 2086 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -82,7 +82,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D01 (done) | Editor, actions and general controls (1 of 5) | 39 | 67 |
 | D02 (done) | Editor, actions and general controls (2 of 5) | 39 | 71 |
 | D03 (done) | Editor, actions and general controls (3 of 5) | 38 | 70 |
-| D04 | Editor, actions and general controls (4 of 5) | 39 | 61 |
+| D04 (done) | Editor, actions and general controls (4 of 5) | 39 | 61 |
 | D05 | Editor, actions and general controls (5 of 5) | 40 | 92 |
 | D06 | Tool windows, notifications and status (1 of 3) | 31 | 37 |
 | D07 | Tool windows, notifications and status (2 of 3) | 31 | 66 |
@@ -305,45 +305,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D04: Editor, actions and general controls (4 of 5)
 
-- [ ] `/general/exclMark.svg`
-- [ ] `/general/greenCheckmark.svg`; also: `/expui/general/greenCheckmark.svg`
-- [ ] `/expui/general/groups.svg`
-- [ ] `/expui/general/hashtag.svg`
-- [ ] `/expui/general/indentDetected.svg`
-- [ ] `/general/inlineClose.svg`; also: `/expui/inline/inlineClose.svg`, `/general/inlineCloseHover.svg`
-- [ ] `/general/inspectionsMixed.svg`; also: `/expui/general/inspections/inspectionsMixed.svg`
-- [ ] `/general/inspectionsOKEmpty.svg`; also: `/expui/general/inspections/inspectionsOKEmpty.svg`
-- [ ] `/general/inspectionsPause.svg`; also: `/expui/general/inspections/inspectionsPause.svg`
-- [ ] `/general/inspectionsTrafficOff.svg`; also: `/expui/general/inspections/inspectionsTrafficOff.svg`
-- [ ] `/general/inspectionsWarningEmpty.svg`; also: `/expui/general/inspections/inspectionsWarningEmpty.svg`
-- [ ] `/expui/general/keyboard.svg`; sister: devices/keyboard
-- [ ] `/general/locate.svg`; also: `/expui/general/locate.svg`
-- [ ] `/expui/general/lockedUltimate.svg`
-- [ ] `/expui/general/menu.svg`; sister: actions/menu/menu
-- [ ] `/general/modified.svg` (13×13); also: `/expui/fileTypes/modified.svg`; sister: emblems/modified
-- [ ] `/general/modifiedSelected.svg` (13×13)
-- [ ] `/general/moreTabs.svg`
-- [ ] `/general/overridenMethod.svg`; also: `/expui/general/overriddenMethod.svg`
-- [ ] `/general/overridingMethod.svg`; also: `/expui/general/overridingMethod.svg`
-- [ ] `/expui/general/pinHovered.svg`
-- [ ] `/expui/general/pinSelected.svg`
-- [ ] `/expui/general/pinSelectedHovered.svg`
-- [ ] `/expui/general/previewOnly.svg`; also: `/general/layoutPreviewOnly.svg`
-- [ ] `/general/projectConfigurable.svg` (9×9); also: `/expui/general/projectConfigurable.svg`
-- [ ] `/general/projectStructure.svg`; also: `/expui/general/projectStructure.svg`
-- [ ] `/general/readerMode.svg`; also: `/expui/general/readerMode.svg`
-- [ ] `/expui/general/refreshAuto.svg`
-- [ ] `/general/runWithCoverage.svg`; also: `/expui/run/runWithCoverage.svg`
-- [ ] `/expui/general/scrollDown.svg`; also: `/runConfigurations/scroll_down.svg`
-- [ ] `/expui/general/scrollUp.svg`; also: `/runConfigurations/scroll_up.svg`
-- [ ] `/expui/general/selectIn.svg`
-- [ ] `/general/separatorH.svg`; also: `/expui/general/separatorHorizontal.svg`
-- [ ] `/general/show_to_implement.svg`; also: `/general/implementingMethod.svg`, `/expui/general/showToImplement.svg`
-- [ ] `/expui/general/sortBy.svg`
-- [ ] `/general/tbHidden.svg`
-- [ ] `/general/tbShown.svg`
-- [ ] `/general/todoImportant.svg`
-- [ ] `/general/todoQuestion.svg`
+- [x] `/general/exclMark.svg`
+- [x] `/general/greenCheckmark.svg`; also: `/expui/general/greenCheckmark.svg`
+- [x] `/expui/general/groups.svg`
+- [x] `/expui/general/hashtag.svg`
+- [x] `/expui/general/indentDetected.svg`
+- [x] `/general/inlineClose.svg`; also: `/expui/inline/inlineClose.svg`, `/general/inlineCloseHover.svg`
+- [x] `/general/inspectionsMixed.svg`; also: `/expui/general/inspections/inspectionsMixed.svg`
+- [x] `/general/inspectionsOKEmpty.svg`; also: `/expui/general/inspections/inspectionsOKEmpty.svg`
+- [x] `/general/inspectionsPause.svg`; also: `/expui/general/inspections/inspectionsPause.svg`
+- [x] `/general/inspectionsTrafficOff.svg`; also: `/expui/general/inspections/inspectionsTrafficOff.svg`
+- [x] `/general/inspectionsWarningEmpty.svg`; also: `/expui/general/inspections/inspectionsWarningEmpty.svg`
+- [x] `/expui/general/keyboard.svg`; sister: devices/keyboard
+- [x] `/general/locate.svg`; also: `/expui/general/locate.svg`
+- [x] `/expui/general/lockedUltimate.svg`
+- [x] `/expui/general/menu.svg`; sister: actions/menu/menu
+- [x] `/general/modified.svg` (13×13); also: `/expui/fileTypes/modified.svg`; sister: emblems/modified
+- [x] `/general/modifiedSelected.svg` (13×13)
+- [x] `/general/moreTabs.svg`
+- [x] `/general/overridenMethod.svg`; also: `/expui/general/overriddenMethod.svg`
+- [x] `/general/overridingMethod.svg`; also: `/expui/general/overridingMethod.svg`
+- [x] `/expui/general/pinHovered.svg`
+- [x] `/expui/general/pinSelected.svg`
+- [x] `/expui/general/pinSelectedHovered.svg`
+- [x] `/expui/general/previewOnly.svg`; also: `/general/layoutPreviewOnly.svg`
+- [x] `/general/projectConfigurable.svg` (9×9); also: `/expui/general/projectConfigurable.svg`
+- [x] `/general/projectStructure.svg`; also: `/expui/general/projectStructure.svg`
+- [x] `/general/readerMode.svg`; also: `/expui/general/readerMode.svg`
+- [x] `/expui/general/refreshAuto.svg`
+- [x] `/general/runWithCoverage.svg`; also: `/expui/run/runWithCoverage.svg`
+- [x] `/expui/general/scrollDown.svg`; also: `/runConfigurations/scroll_down.svg`
+- [x] `/expui/general/scrollUp.svg`; also: `/runConfigurations/scroll_up.svg`
+- [x] `/expui/general/selectIn.svg`
+- [x] `/general/separatorH.svg`; also: `/expui/general/separatorHorizontal.svg`
+- [x] `/general/show_to_implement.svg`; also: `/general/implementingMethod.svg`, `/expui/general/showToImplement.svg`
+- [x] `/expui/general/sortBy.svg`
+- [x] `/general/tbHidden.svg`
+- [x] `/general/tbShown.svg`
+- [x] `/general/todoImportant.svg`
+- [x] `/general/todoQuestion.svg`
 
 ## D05: Editor, actions and general controls (5 of 5)
 
