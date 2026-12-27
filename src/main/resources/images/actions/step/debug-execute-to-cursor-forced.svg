@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/debug/debug-execute-to-cursor-forced.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back29-step52-arrow-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back29-step">
+   <g transform="translate(7.5000,7.5000) scale(1.02459,1.02459) translate(-7.3733,-7.5067)">
+    <g id="back29-step52-arrow">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <rect x="1" y="13" width="4.4" height="20" rx="0.8" style="fill:url(#back29-step52-arrow-h);stroke:#990000;stroke-width:2.470" />
+      <g transform="rotate(90 17.2 23)">
+       <path d="M17.2 12.8 L27.799999999999997 24.200000000000003 H21.799999999999997 V33.2 H12.6 V24.200000000000003 H6.6 z" style="fill:url(#back29-step52-arrow-h);stroke:#990000;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+    <g id="back29-step52-text-cursor" class="no-shadow">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M32 3.4 C35.6 3.4 38 4.4 38 7.6 V38.4 C38 41.6 35.6 42.6 32 42.6 M44 3.4 C40.4 3.4 38 4.4 38 7.6 M38 38.4 C38 41.6 40.4 42.6 44 42.6" style="fill:none;stroke:#262659;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

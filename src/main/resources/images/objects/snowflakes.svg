@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/snowflakes.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient gradientUnits="userSpaceOnUse" id="back26-flake-large44-a" x1="0" y1="0" x2="100" y2="100">
+   <stop offset="0" style="stop-color:#66ccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" id="back26-flake-small45-a" x1="0" y1="0" x2="100" y2="100">
+   <stop offset="0" style="stop-color:#66ccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back26-flake-large" class="no-shadow">
+   <g transform="translate(4.3833,4.8000) scale(0.10000,0.10000) translate(-50.0000,-50.0000)">
+    <path d="M45.50 50.00 L45.50 29.00 L32.00 19.00 L37.00 11.50 L45.50 18.00 L45.50 2.00 L54.50 2.00 L54.50 18.00 L63.00 11.50 L68.00 19.00 L54.50 29.00 L54.50 50.00 z" style="fill:url(#back26-flake-large44-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M47.75 46.10 L65.94 35.60 L67.85 18.91 L76.84 19.49 L75.46 30.10 L89.32 22.10 L93.82 29.90 L79.96 37.90 L89.84 42.01 L85.85 50.09 L70.44 43.40 L52.25 53.90 z" style="fill:url(#back26-flake-large44-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M52.25 46.10 L70.44 56.60 L85.85 49.91 L89.84 57.99 L79.96 62.10 L93.82 70.10 L89.32 77.90 L75.46 69.90 L76.84 80.51 L67.85 81.09 L65.94 64.40 L47.75 53.90 z" style="fill:url(#back26-flake-large44-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M54.50 50.00 L54.50 71.00 L68.00 81.00 L63.00 88.50 L54.50 82.00 L54.50 98.00 L45.50 98.00 L45.50 82.00 L37.00 88.50 L32.00 81.00 L45.50 71.00 L45.50 50.00 z" style="fill:url(#back26-flake-large44-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M52.25 53.90 L34.06 64.40 L32.15 81.09 L23.16 80.51 L24.54 69.90 L10.68 77.90 L6.18 70.10 L20.04 62.10 L10.16 57.99 L14.15 49.91 L29.56 56.60 L47.75 46.10 z" style="fill:url(#back26-flake-large44-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M47.75 53.90 L29.56 43.40 L14.15 50.09 L10.16 42.01 L20.04 37.90 L6.18 29.90 L10.68 22.10 L24.54 30.10 L23.16 19.49 L32.15 18.91 L34.06 35.60 L52.25 46.10 z" style="fill:url(#back26-flake-large44-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g id="back26-flake-small" class="no-shadow">
+   <g transform="translate(11.6212,11.3000) scale(0.07708,0.07708) translate(-50.0000,-50.0000)">
+    <path d="M45.50 50.00 L45.50 29.00 L32.00 19.00 L37.00 11.50 L45.50 18.00 L45.50 2.00 L54.50 2.00 L54.50 18.00 L63.00 11.50 L68.00 19.00 L54.50 29.00 L54.50 50.00 z" style="fill:url(#back26-flake-small45-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M47.75 46.10 L65.94 35.60 L67.85 18.91 L76.84 19.49 L75.46 30.10 L89.32 22.10 L93.82 29.90 L79.96 37.90 L89.84 42.01 L85.85 50.09 L70.44 43.40 L52.25 53.90 z" style="fill:url(#back26-flake-small45-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M52.25 46.10 L70.44 56.60 L85.85 49.91 L89.84 57.99 L79.96 62.10 L93.82 70.10 L89.32 77.90 L75.46 69.90 L76.84 80.51 L67.85 81.09 L65.94 64.40 L47.75 53.90 z" style="fill:url(#back26-flake-small45-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M54.50 50.00 L54.50 71.00 L68.00 81.00 L63.00 88.50 L54.50 82.00 L54.50 98.00 L45.50 98.00 L45.50 82.00 L37.00 88.50 L32.00 81.00 L45.50 71.00 L45.50 50.00 z" style="fill:url(#back26-flake-small45-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M52.25 53.90 L34.06 64.40 L32.15 81.09 L23.16 80.51 L24.54 69.90 L10.68 77.90 L6.18 70.10 L20.04 62.10 L10.16 57.99 L14.15 49.91 L29.56 56.60 L47.75 46.10 z" style="fill:url(#back26-flake-small45-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M47.75 53.90 L29.56 43.40 L14.15 50.09 L10.16 42.01 L20.04 37.90 L6.18 29.90 L10.68 22.10 L24.54 30.10 L23.16 19.49 L32.15 18.91 L34.06 35.60 L52.25 46.10 z" style="fill:url(#back26-flake-small45-a);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

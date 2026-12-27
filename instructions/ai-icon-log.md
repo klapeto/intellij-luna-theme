@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D15, stepping, stack frames, threads and breakpoints: 25 icons, 67 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D15"
+- **New designs, 22:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: 8 breakpoints and `next-statement` in `actions/debug/`, 5 step icons in `actions/step/`, `actions/code/stack-frame`, `stack-frame-current`, `threads-check`, `variable-reference`, `variable-star`, `actions/photo/raindrop-single`, `objects/snowflake`, `snowflakes`.
+- **Picture the sister already had:** `actions/photo/raindrop`. **Corner marks, 2:** `emblems/thread-mark`, `gears-mark-left`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under the step lines, text cursor, snowflakes, `thread-mark` and the tick of `threads-check`. Blurred internal shadow under an object in front.
+- **Choices:** forced steps are red, as in the IDE; "smart step into" shows the method to choose, "step into my code" a user. Freeze is a snowflake, thaw a drop. A thread at a breakpoint has `breakpoint`, the current one `commit`, a frozen one `pause`, a running one `run`; a daemon thread the gears of a service. The prompt and the evaluation result have the small triangles `pan-end` and `pan-start`, the inspection severity `bug`, the variables tab `variable`.
+- **Left out:** the question mark on a breakpoint, 2 paths: the IDE puts the 7 px picture at a fixed offset, a 16 px one would cover the breakpoint.
+- **Mapped:**
+  - `actions/code/stack-frame`: `/debugger/frame.svg`, `/expui/debugger/frame.svg`
+  - `actions/code/stack-frame-current`: `/debugger/showCurrentFrame.svg`, `/expui/run/showCurrentFrame.svg`
+  - `actions/code/threads-check`: `/debugger/threadGroupCurrent.svg`, `/expui/debugger/threadGroupCurrent.svg`
+  - `actions/code/variable`: `/debugger/variablesTab.svg`, `/expui/debugger/variablesTab.svg`
+  - `actions/code/variable-reference`: `/debugger/selfreference.svg`, `/expui/debugger/selfReference.svg`
+  - `actions/code/variable-star`: `/debugger/specialVar.svg`, `/expui/debugger/specialVar.svg`
+  - `actions/debug/breakpoint`: `/debugger/threadAtBreakpoint.svg`, `/expui/debugger/threadAtBreakpoint.svg`
+  - `actions/debug/breakpoint-field-yellow-valid`: `/debugger/db_verified_no_suspend_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldUnsuspendentValid.svg`
+  - `actions/debug/breakpoint-lambda`: `/debugger/LambdaBreakpoint.svg`, `/expui/breakpoints/breakpointLambda.svg`
+  - `actions/debug/breakpoint-method-yellow-valid`: `/debugger/db_verified_no_suspend_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodUnsuspendentValid.svg`
+  - `actions/debug/breakpoint-multiple`: `/debugger/MultipleBreakpoints.svg`, `/expui/breakpoints/multipleBreakpoints.svg`
+  - `actions/debug/breakpoint-multiple-all-disabled`: `/debugger/multipleBreakpointsDisabled.svg`, `/expui/breakpoints/multipleBreakpointsDisabled.svg`
+  - `actions/debug/breakpoint-multiple-grey`: `/debugger/multipleBreakpointsMuted.svg`, `/expui/breakpoints/multipleBreakpointsMuted.svg`
+  - `actions/debug/breakpoint-mute`: `/debugger/muteBreakpoints.svg`, `/expui/run/muteBreakpoints.svg`
+  - `actions/debug/breakpoint-yellow-valid`: `/debugger/db_verified_no_suspend_breakpoint.svg`, `/expui/breakpoints/breakpointUnsuspendentValid.svg`
+  - `actions/debug/bug`: `/expui/debugger/inspectionSeverity.svg`
+  - `actions/debug/next-statement`: `/debugger/nextStatement.svg`, `/expui/debugger/nextStatement.svg`
+  - `actions/navigation/pan-end`: `/debugger/promptInput.svg`, `/expui/debugger/promptInput.svg`, `/debugger/promptInputHistory.svg`, `/expui/debugger/promptInputHistory.svg`
+  - `actions/navigation/pan-start`: `/debugger/evaluationResult.svg`, `/expui/debugger/evaluationResult.svg`
+  - `actions/network/connected`: `/debugger/threadStates/socket.svg`
+  - `actions/photo/raindrop`: `/debugger/thawAll.svg`, `/expui/debugger/thawAll.svg`
+  - `actions/photo/raindrop-single`: `/debugger/thaw.svg`, `/expui/debugger/thaw.svg`
+  - `actions/player/pause`: `/debugger/threadFrozen.svg`, `/expui/debugger/threadFrozen.svg`
+  - `actions/run/run`: `/debugger/threadRunning.svg`, `/expui/debugger/threadRunning.svg`
+  - `actions/step/debug-execute-to-cursor-forced`: `/debugger/forceRunToCursor.svg`, `/expui/run/forceRunToCursor.svg`
+  - `actions/step/debug-step-into-forced`: `/debugger/forceStepInto.svg`, `/expui/run/forceStepInto.svg`
+  - `actions/step/debug-step-into-function`: `/debugger/smartStepInto.svg`, `/expui/run/smartStepInto.svg`
+  - `actions/step/debug-step-into-user`: `/debugger/stepIntoMyCode.svg`, `/expui/debugger/stepIntoMyCode.svg`
+  - `actions/step/debug-step-over-forced`: `/debugger/forceStepOver.svg`, `/expui/run/forceStepOver.svg`
+  - `actions/symbols/commit`: `/debugger/threadCurrent.svg`, `/expui/debugger/threadCurrent.svg`
+  - `emblems/gears-mark`: `/expui/debugger/threadDaemon.svg`
+  - `emblems/gears-mark-left`: `/debugger/threadStates/daemon_sign.svg`
+  - `emblems/thread-mark`: `/expui/debugger/threadVirtual.svg`
+  - `objects/snowflake`: `/debugger/freeze.svg`, `/expui/debugger/freeze.svg`
+  - `objects/snowflakes`: `/debugger/freezeAll.svg`, `/expui/debugger/freezeAll.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** as in D14, breakpoints are 16 px here and 12 to 14 px in the IDE.
+
 ### 2026-12-28 — D14, breakpoints and watches: 35 icons, 68 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

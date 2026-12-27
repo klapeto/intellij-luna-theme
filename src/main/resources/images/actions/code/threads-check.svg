@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/threads-check.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="threads-blur" x="-0.1463" y="-0.1477" width="1.2926" height="1.2954">
+   <feGaussianBlur stdDeviation="0.8230" />
+  </filter>
+  <linearGradient id="threads34-threads71-linearGradient16226">
+   <stop style="stop-color:#003399;stop-opacity:1" offset="0" id="threads34-threads71-stop16222" />
+   <stop style="stop-color:#0083d7;stop-opacity:1" offset="1" id="threads34-threads71-stop16224" />
+  </linearGradient>
+  <linearGradient id="threads34-threads71-linearGradient1533">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="threads34-threads71-stop1529" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="threads34-threads71-stop1531" />
+  </linearGradient>
+  <linearGradient xlink:href="#threads34-threads71-linearGradient1533" id="threads34-threads71-linearGradient1535" x1="76.005203" y1="87.935036" x2="68.789299" y2="77.832764" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.86614177,0,0,0.86614177,-43.076073,-63.664208)" />
+  <linearGradient xlink:href="#threads34-threads71-linearGradient16226" id="threads34-threads71-linearGradient16228" x1="76.726791" y1="87.935036" x2="68.567711" y2="77" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.86614177,0,0,0.86614177,-43.076073,-63.664208)" />
+ </defs>
+ <g id="threads-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#threads-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.7500,6.6421) scale(0.89920,0.89920) translate(-7.8000,-7.4933)">
+     <g transform="translate(-12.567709)">
+      <rect width="11" height="14" x="15.067709" y="0.5" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <path d="m 13.356953,11.466667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+      <path d="m 19.126042,9.966667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="threads">
+  <g id="threads34-threads">
+   <g transform="translate(6.7500,6.6421) scale(0.89920,0.89920) translate(-7.8000,-7.4933)">
+    <g transform="translate(-12.567709)" id="threads34-threads71-layer1">
+     <rect style="fill:url(#threads34-threads71-linearGradient1535);fill-opacity:1;fill-rule:evenodd;stroke:url(#threads34-threads71-linearGradient16228);stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="threads34-threads71-rect1447" width="11" height="14" x="15.067709" y="0.5" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.567709,2.5 h 8" id="threads34-threads71-path56402" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.567709,4.5 h 8" id="threads34-threads71-path56402-3" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.567709,6.5 h 8" id="threads34-threads71-path56402-6" />
+     <path style="fill:none;stroke:#003399;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.356953,11.466667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="threads34-threads71-path470" />
+     <path style="fill:none;stroke:#ff3300;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 19.126042,9.966667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="threads34-threads71-path470-6" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="check">
+  <g id="check35-check" class="no-shadow">
+   <g transform="translate(11.7158,10.5000) scale(0.21107,0.21107) translate(-24.0400,-23.8000)">
+    <g id="check35-check72-layer1" transform="translate(-12.567709)">
+     <path d="m 23.567704,28.084948 q 6.305112,5.491566 10.474624,10.576357 l 1.220345,1.525437 0.915257,1.322046 0.813563,1.118654 Q 42.889824,16.28823 49.601714,4.999995" id="check35-check72-path64" style="fill:none;stroke:#10af04;stroke-width:4.7378;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

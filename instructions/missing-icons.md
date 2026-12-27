@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 613 icons for 2764 IDE paths. The number of D designs is an upper limit: many
+Already done: 638 icons for 2831 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
 | Folder with the GitHub logo | 1 |
 | Empty placeholder, a 4 px dot | 1 |
@@ -100,7 +101,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D12 (done) | Gutter, hierarchy and code symbols (4 of 5) | 40 | 81 |
 | D13 (done) | Gutter, hierarchy and code symbols (5 of 5) | 42 | 91 |
 | D14 (done) | Run, debug, test and profile (1 of 3) | 37 | 68 |
-| D15 | Run, debug, test and profile (2 of 3) | 37 | 69 |
+| D15 (done) | Run, debug, test and profile (2 of 3) | 36 | 67 |
 | D16 | Run, debug, test and profile (3 of 3) | 37 | 78 |
 | D17 | Version control, diff and review (1 of 3) | 30 | 48 |
 | D18 | Version control, diff and review (2 of 3) | 31 | 33 |
@@ -750,43 +751,42 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D15: Run, debug, test and profile (2 of 3)
 
-- [ ] `/debugger/db_verified_no_suspend_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointUnsuspendentValid.svg`
-- [ ] `/debugger/db_verified_no_suspend_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldUnsuspendentValid.svg`
-- [ ] `/debugger/db_verified_no_suspend_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodUnsuspendentValid.svg`
-- [ ] `/debugger/evaluationResult.svg`; also: `/expui/debugger/evaluationResult.svg`
-- [ ] `/debugger/forceRunToCursor.svg`; also: `/expui/run/forceRunToCursor.svg`
-- [ ] `/debugger/forceStepInto.svg`; also: `/expui/run/forceStepInto.svg`
-- [ ] `/debugger/forceStepOver.svg`; also: `/expui/run/forceStepOver.svg`
-- [ ] `/debugger/frame.svg`; also: `/expui/debugger/frame.svg`
-- [ ] `/debugger/freeze.svg`; also: `/expui/debugger/freeze.svg`
-- [ ] `/debugger/freezeAll.svg`; also: `/expui/debugger/freezeAll.svg`
-- [ ] `/expui/debugger/inspectionSeverity.svg`
-- [ ] `/debugger/LambdaBreakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointLambda.svg`
-- [ ] `/debugger/MultipleBreakpoints.svg` (12×12); also: `/expui/breakpoints/multipleBreakpoints.svg`
-- [ ] `/debugger/multipleBreakpointsDisabled.svg` (14×14); same name: `/expui/breakpoints/multipleBreakpointsDisabled.svg`
-- [ ] `/debugger/multipleBreakpointsMuted.svg` (14×14); same name: `/expui/breakpoints/multipleBreakpointsMuted.svg`
-- [ ] `/debugger/muteBreakpoints.svg`; also: `/expui/run/muteBreakpoints.svg`
-- [ ] `/debugger/nextStatement.svg` (12×12); also: `/expui/debugger/nextStatement.svg`
-- [ ] `/debugger/promptInput.svg`; also: `/expui/debugger/promptInput.svg`
-- [ ] `/debugger/promptInputHistory.svg`; also: `/expui/debugger/promptInputHistory.svg`
-- [ ] `/debugger/question_badge.svg` (7×9); also: `/expui/breakpoints/questionBadge.svg`
-- [ ] `/debugger/selfreference.svg`; also: `/expui/debugger/selfReference.svg`
-- [ ] `/debugger/showCurrentFrame.svg`; also: `/expui/run/showCurrentFrame.svg`
-- [ ] `/debugger/smartStepInto.svg`; also: `/expui/run/smartStepInto.svg`
-- [ ] `/debugger/specialVar.svg`; also: `/expui/debugger/specialVar.svg`
-- [ ] `/debugger/stepIntoMyCode.svg`; also: `/expui/debugger/stepIntoMyCode.svg`
-- [ ] `/debugger/thaw.svg`; also: `/expui/debugger/thaw.svg`
-- [ ] `/debugger/thawAll.svg`; also: `/expui/debugger/thawAll.svg`
-- [ ] `/debugger/threadAtBreakpoint.svg`; also: `/expui/debugger/threadAtBreakpoint.svg`
-- [ ] `/debugger/threadCurrent.svg`; also: `/expui/debugger/threadCurrent.svg`
-- [ ] `/expui/debugger/threadDaemon.svg`
-- [ ] `/debugger/threadFrozen.svg`; also: `/expui/debugger/threadFrozen.svg`
-- [ ] `/debugger/threadGroupCurrent.svg`; also: `/expui/debugger/threadGroupCurrent.svg`
-- [ ] `/debugger/threadRunning.svg`; also: `/expui/debugger/threadRunning.svg`
-- [ ] `/debugger/threadStates/daemon_sign.svg`
-- [ ] `/debugger/threadStates/socket.svg`
-- [ ] `/expui/debugger/threadVirtual.svg`
-- [ ] `/debugger/variablesTab.svg`; also: `/expui/debugger/variablesTab.svg`
+- [x] `/debugger/db_verified_no_suspend_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointUnsuspendentValid.svg`
+- [x] `/debugger/db_verified_no_suspend_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldUnsuspendentValid.svg`
+- [x] `/debugger/db_verified_no_suspend_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodUnsuspendentValid.svg`
+- [x] `/debugger/evaluationResult.svg`; also: `/expui/debugger/evaluationResult.svg`
+- [x] `/debugger/forceRunToCursor.svg`; also: `/expui/run/forceRunToCursor.svg`
+- [x] `/debugger/forceStepInto.svg`; also: `/expui/run/forceStepInto.svg`
+- [x] `/debugger/forceStepOver.svg`; also: `/expui/run/forceStepOver.svg`
+- [x] `/debugger/frame.svg`; also: `/expui/debugger/frame.svg`
+- [x] `/debugger/freeze.svg`; also: `/expui/debugger/freeze.svg`
+- [x] `/debugger/freezeAll.svg`; also: `/expui/debugger/freezeAll.svg`
+- [x] `/expui/debugger/inspectionSeverity.svg`
+- [x] `/debugger/LambdaBreakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointLambda.svg`
+- [x] `/debugger/MultipleBreakpoints.svg` (12×12); also: `/expui/breakpoints/multipleBreakpoints.svg`
+- [x] `/debugger/multipleBreakpointsDisabled.svg` (14×14); same name: `/expui/breakpoints/multipleBreakpointsDisabled.svg`
+- [x] `/debugger/multipleBreakpointsMuted.svg` (14×14); same name: `/expui/breakpoints/multipleBreakpointsMuted.svg`
+- [x] `/debugger/muteBreakpoints.svg`; also: `/expui/run/muteBreakpoints.svg`
+- [x] `/debugger/nextStatement.svg` (12×12); also: `/expui/debugger/nextStatement.svg`
+- [x] `/debugger/promptInput.svg`; also: `/expui/debugger/promptInput.svg`
+- [x] `/debugger/promptInputHistory.svg`; also: `/expui/debugger/promptInputHistory.svg`
+- [x] `/debugger/selfreference.svg`; also: `/expui/debugger/selfReference.svg`
+- [x] `/debugger/showCurrentFrame.svg`; also: `/expui/run/showCurrentFrame.svg`
+- [x] `/debugger/smartStepInto.svg`; also: `/expui/run/smartStepInto.svg`
+- [x] `/debugger/specialVar.svg`; also: `/expui/debugger/specialVar.svg`
+- [x] `/debugger/stepIntoMyCode.svg`; also: `/expui/debugger/stepIntoMyCode.svg`
+- [x] `/debugger/thaw.svg`; also: `/expui/debugger/thaw.svg`
+- [x] `/debugger/thawAll.svg`; also: `/expui/debugger/thawAll.svg`
+- [x] `/debugger/threadAtBreakpoint.svg`; also: `/expui/debugger/threadAtBreakpoint.svg`
+- [x] `/debugger/threadCurrent.svg`; also: `/expui/debugger/threadCurrent.svg`
+- [x] `/expui/debugger/threadDaemon.svg`
+- [x] `/debugger/threadFrozen.svg`; also: `/expui/debugger/threadFrozen.svg`
+- [x] `/debugger/threadGroupCurrent.svg`; also: `/expui/debugger/threadGroupCurrent.svg`
+- [x] `/debugger/threadRunning.svg`; also: `/expui/debugger/threadRunning.svg`
+- [x] `/debugger/threadStates/daemon_sign.svg`
+- [x] `/debugger/threadStates/socket.svg`
+- [x] `/expui/debugger/threadVirtual.svg`
+- [x] `/debugger/variablesTab.svg`; also: `/expui/debugger/variablesTab.svg`
 
 ## D16: Run, debug, test and profile (3 of 3)
 
