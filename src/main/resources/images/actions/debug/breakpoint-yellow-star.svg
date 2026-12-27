@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/debug/breakpoint-yellow-star.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back39-breakpoint88-a" cx="0.36" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </radialGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 50 0.698 C 22.811 0.698 0.698 22.811 0.698 50 C 0.698 77.189 22.811 99.302 50 99.302 C 77.189 99.302 99.302 77.189 99.302 50 C 99.302 22.811 77.189 0.698 50 0.698 z " transform="translate(6.5000,6.5000) scale(0.13176,0.13176) translate(-50.0000,-50.0000)" />
+  </clipPath>
+  <linearGradient id="front40-star89-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,6.5000) scale(0.13176,0.13176) translate(-50.0000,-50.0000)">
+     <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:#000000;stroke:#000000;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.5000,10.6800) scale(0.09000,0.09000) translate(-50.0000,-50.0000)">
+     <path d="M50 5 L63 36 L97 39 L71 61 L79 95 L50 77 L21 95 L29 61 L3 39 L37 36 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back39-breakpoint">
+   <g transform="translate(6.5000,6.5000) scale(0.13176,0.13176) translate(-50.0000,-50.0000)">
+    <path d="M4 50 A46 46 0 1 1 96 50 A46 46 0 1 1 4 50 z" style="fill:url(#back39-breakpoint88-a);stroke:#996600;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 50 1.993 A 3 3 0 0 0 47.244 3.838 L 34.939 33.178 L 2.734 36.021 A 3 3 0 0 0 1.063 41.294 L 25.651 62.106 L 18.077 94.311 A 3 3 0 0 0 22.591 97.544 L 50 80.53 L 77.409 97.544 A 3 3 0 0 0 81.923 94.311 L 74.349 62.106 L 98.937 41.294 A 3 3 0 0 0 97.266 36.021 L 65.061 33.178 L 52.756 3.838 A 3 3 0 0 0 50 1.993 z " transform="translate(0.5,0.4) translate(10.5000,10.6800) scale(0.09000,0.09000) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front40-star">
+   <g transform="translate(10.5000,10.6800) scale(0.09000,0.09000) translate(-50.0000,-50.0000)">
+    <path d="M50 5 L63 36 L97 39 L71 61 L79 95 L50 77 L21 95 L29 61 L3 39 L37 36 z" style="fill:url(#front40-star89-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

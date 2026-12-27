@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D14, breakpoints and watches: 35 icons, 68 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D14"
+- **New designs, 35:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: 30 breakpoints in `actions/debug/`, `actions/debug/bug-attach`, `actions/symbols/cancel-off`, `actions/uml/exception-off`, `actions/code/watch-add`, `class-watch`.
+- **Based on:** each SVG names its source.
+- **Meaning:** a disc is a line breakpoint, a diamond a method breakpoint, an eye a field watchpoint, as in the IDE. Red is active, grey muted, yellow doesn't suspend; a white hole means disabled, a small grey ball that it depends on another breakpoint, a check mark that it is verified.
+- **Shadows:** no outer shadow under the glasses and the lines of `class-watch`. Blurred internal shadow under an object in front.
+- **Choices:** the muted line breakpoint is the grey ball `notification-progress-inactive`, an invalid one the grey `cancel-off`, the array `array`.
+- **Mapped:**
+  - `actions/code/array`: `/debugger/db_array.svg`, `/expui/debugger/dbArray.svg`
+  - `actions/code/class-watch`: `/debugger/classLevelWatch.svg`, `/expui/debugger/classLevelWatch.svg`
+  - `actions/code/watch-add`: `/debugger/addToWatch.svg`, `/expui/debugger/addToWatch.svg`
+  - `actions/debug/breakpoint`: `/debugger/db_set_breakpoint.svg`, `/expui/breakpoints/breakpoint.svg`
+  - `actions/debug/breakpoint-dependent`: `/debugger/db_dep_line_breakpoint.svg`, `/expui/breakpoints/breakpointDependent.svg`
+  - `actions/debug/breakpoint-disabled`: `/debugger/db_disabled_breakpoint.svg`, `/expui/breakpoints/breakpointDisabled.svg`
+  - `actions/debug/breakpoint-field`: `/debugger/db_field_breakpoint.svg`, `/expui/breakpoints/breakpointField.svg`
+  - `actions/debug/breakpoint-field-dependent`: `/debugger/db_dep_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldDependent.svg`
+  - `actions/debug/breakpoint-field-disabled`: `/debugger/db_disabled_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldDisabled.svg`
+  - `actions/debug/breakpoint-field-grey`: `/debugger/db_muted_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldMuted.svg`
+  - `actions/debug/breakpoint-field-grey-dependent`: `/debugger/db_muted_dep_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldMutedDependent.svg`
+  - `actions/debug/breakpoint-field-grey-disabled`: `/debugger/db_muted_disabled_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldMutedDisabled.svg`
+  - `actions/debug/breakpoint-field-valid`: `/debugger/db_verified_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldValid.svg`
+  - `actions/debug/breakpoint-field-yellow`: `/debugger/db_no_suspend_field_breakpoint.svg`, `/expui/breakpoints/breakpointFieldUnsuspendent.svg`
+  - `actions/debug/breakpoint-field-yellow-disabled`: `/expui/breakpoints/breakpointFieldUnsuspendentDisabled.svg`
+  - `actions/debug/breakpoint-grey-dependent`: `/debugger/db_muted_dep_line_breakpoint.svg`, `/expui/breakpoints/breakpointMutedDependent.svg`
+  - `actions/debug/breakpoint-grey-disabled`: `/debugger/db_muted_disabled_breakpoint.svg`, `/expui/breakpoints/breakpointMutedDisabled.svg`
+  - `actions/debug/breakpoint-method`: `/debugger/db_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethod.svg`
+  - `actions/debug/breakpoint-method-dependent`: `/debugger/db_dep_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodDependent.svg`
+  - `actions/debug/breakpoint-method-disabled`: `/debugger/db_disabled_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodDisabled.svg`
+  - `actions/debug/breakpoint-method-grey`: `/debugger/db_muted_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodMuted.svg`
+  - `actions/debug/breakpoint-method-grey-dependent`: `/debugger/db_muted_dep_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodMutedDependent.svg`
+  - `actions/debug/breakpoint-method-grey-disabled`: `/debugger/db_muted_disabled_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodMutedDisabled.svg`
+  - `actions/debug/breakpoint-method-valid`: `/debugger/db_verified_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodValid.svg`
+  - `actions/debug/breakpoint-method-yellow`: `/debugger/db_no_suspend_method_breakpoint.svg`, `/expui/breakpoints/breakpointMethodUnsuspendent.svg`
+  - `actions/debug/breakpoint-method-yellow-disabled`: `/expui/breakpoints/breakpointMethodUnsuspendentDisabled.svg`
+  - `actions/debug/breakpoint-multiple-disabled`: `/debugger/db_disabled_breakpoint_process.svg`
+  - `actions/debug/breakpoint-obsolete`: `/debugger/db_obsolete.svg`, `/expui/breakpoints/breakpointObsolete.svg`
+  - `actions/debug/breakpoint-star`: `/expui/breakpoints/conditionalInstrumentation.svg`
+  - `actions/debug/breakpoint-valid`: `/debugger/db_verified_breakpoint.svg`, `/expui/breakpoints/breakpointValid.svg`
+  - `actions/debug/breakpoint-yellow`: `/debugger/db_no_suspend_breakpoint.svg`, `/expui/breakpoints/breakpointUnsuspendent.svg`
+  - `actions/debug/breakpoint-yellow-disabled`: `/expui/breakpoints/breakpointUnsuspendentDisabled.svg`
+  - `actions/debug/breakpoint-yellow-star`: `/expui/breakpoints/loggingInstrumentation.svg`
+  - `actions/debug/bug-attach`: `/debugger/attachToProcess.svg`, `/expui/run/attachToProcess.svg`
+  - `actions/symbols/cancel-off`: `/debugger/db_invalid_breakpoint.svg`, `/expui/breakpoints/breakpointInvalid.svg`
+  - `actions/system/notification-progress-inactive`: `/debugger/db_muted_breakpoint.svg`, `/expui/breakpoints/breakpointMuted.svg`
+  - `actions/uml/exception-off`: `/debugger/db_disabled_exception_breakpoint.svg`, `/expui/breakpoints/breakpointExceptionDisabled.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the IDE draws breakpoints at 12 to 14 px, ours are 16 px; check them in the editor margin.
+
 ### 2026-12-28 — D13, properties, tests, tree options and marks: 24 icons, 91 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

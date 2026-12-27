@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 578 icons for 2696 IDE paths. The number of D designs is an upper limit: many
+Already done: 613 icons for 2764 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -99,7 +99,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D11 (done) | Gutter, hierarchy and code symbols (3 of 5) | 39 | 58 |
 | D12 (done) | Gutter, hierarchy and code symbols (4 of 5) | 40 | 81 |
 | D13 (done) | Gutter, hierarchy and code symbols (5 of 5) | 42 | 91 |
-| D14 | Run, debug, test and profile (1 of 3) | 37 | 68 |
+| D14 (done) | Run, debug, test and profile (1 of 3) | 37 | 68 |
 | D15 | Run, debug, test and profile (2 of 3) | 37 | 69 |
 | D16 | Run, debug, test and profile (3 of 3) | 37 | 78 |
 | D17 | Version control, diff and review (1 of 3) | 30 | 48 |
@@ -710,43 +710,43 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D14: Run, debug, test and profile (1 of 3)
 
-- [ ] `/expui/breakpoints/breakpointFieldUnsuspendentDisabled.svg` (14×14)
-- [ ] `/expui/breakpoints/breakpointMethodUnsuspendentDisabled.svg` (14×14)
-- [ ] `/expui/breakpoints/breakpointUnsuspendentDisabled.svg` (14×14)
-- [ ] `/expui/breakpoints/conditionalInstrumentation.svg` (14×14)
-- [ ] `/expui/breakpoints/loggingInstrumentation.svg` (14×14)
-- [ ] `/debugger/addToWatch.svg`; also: `/expui/debugger/addToWatch.svg`
-- [ ] `/debugger/attachToProcess.svg`; also: `/expui/run/attachToProcess.svg`
-- [ ] `/debugger/classLevelWatch.svg`; also: `/expui/debugger/classLevelWatch.svg`
-- [ ] `/debugger/db_array.svg`; also: `/expui/debugger/dbArray.svg`
-- [ ] `/debugger/db_dep_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldDependent.svg`
-- [ ] `/debugger/db_dep_line_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointDependent.svg`
-- [ ] `/debugger/db_dep_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodDependent.svg`
-- [ ] `/debugger/db_disabled_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointDisabled.svg`
-- [ ] `/debugger/db_disabled_breakpoint_process.svg`
-- [ ] `/debugger/db_disabled_exception_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointExceptionDisabled.svg`
-- [ ] `/debugger/db_disabled_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldDisabled.svg`
-- [ ] `/debugger/db_disabled_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodDisabled.svg`
-- [ ] `/debugger/db_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointField.svg`
-- [ ] `/debugger/db_invalid_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointInvalid.svg`
-- [ ] `/debugger/db_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethod.svg`
-- [ ] `/debugger/db_muted_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMuted.svg`
-- [ ] `/debugger/db_muted_dep_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldMutedDependent.svg`
-- [ ] `/debugger/db_muted_dep_line_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMutedDependent.svg`
-- [ ] `/debugger/db_muted_dep_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodMutedDependent.svg`
-- [ ] `/debugger/db_muted_disabled_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMutedDisabled.svg`
-- [ ] `/debugger/db_muted_disabled_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldMutedDisabled.svg`
-- [ ] `/debugger/db_muted_disabled_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodMutedDisabled.svg`
-- [ ] `/debugger/db_muted_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldMuted.svg`
-- [ ] `/debugger/db_muted_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodMuted.svg`
-- [ ] `/debugger/db_no_suspend_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointUnsuspendent.svg`
-- [ ] `/debugger/db_no_suspend_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldUnsuspendent.svg`
-- [ ] `/debugger/db_no_suspend_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodUnsuspendent.svg`
-- [ ] `/debugger/db_obsolete.svg` (12×12); also: `/expui/breakpoints/breakpointObsolete.svg`
-- [ ] `/debugger/db_set_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpoint.svg`
-- [ ] `/debugger/db_verified_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointValid.svg`
-- [ ] `/debugger/db_verified_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldValid.svg`
-- [ ] `/debugger/db_verified_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodValid.svg`
+- [x] `/expui/breakpoints/breakpointFieldUnsuspendentDisabled.svg` (14×14)
+- [x] `/expui/breakpoints/breakpointMethodUnsuspendentDisabled.svg` (14×14)
+- [x] `/expui/breakpoints/breakpointUnsuspendentDisabled.svg` (14×14)
+- [x] `/expui/breakpoints/conditionalInstrumentation.svg` (14×14)
+- [x] `/expui/breakpoints/loggingInstrumentation.svg` (14×14)
+- [x] `/debugger/addToWatch.svg`; also: `/expui/debugger/addToWatch.svg`
+- [x] `/debugger/attachToProcess.svg`; also: `/expui/run/attachToProcess.svg`
+- [x] `/debugger/classLevelWatch.svg`; also: `/expui/debugger/classLevelWatch.svg`
+- [x] `/debugger/db_array.svg`; also: `/expui/debugger/dbArray.svg`
+- [x] `/debugger/db_dep_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldDependent.svg`
+- [x] `/debugger/db_dep_line_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointDependent.svg`
+- [x] `/debugger/db_dep_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodDependent.svg`
+- [x] `/debugger/db_disabled_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointDisabled.svg`
+- [x] `/debugger/db_disabled_breakpoint_process.svg`
+- [x] `/debugger/db_disabled_exception_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointExceptionDisabled.svg`
+- [x] `/debugger/db_disabled_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldDisabled.svg`
+- [x] `/debugger/db_disabled_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodDisabled.svg`
+- [x] `/debugger/db_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointField.svg`
+- [x] `/debugger/db_invalid_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointInvalid.svg`
+- [x] `/debugger/db_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethod.svg`
+- [x] `/debugger/db_muted_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMuted.svg`
+- [x] `/debugger/db_muted_dep_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldMutedDependent.svg`
+- [x] `/debugger/db_muted_dep_line_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMutedDependent.svg`
+- [x] `/debugger/db_muted_dep_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodMutedDependent.svg`
+- [x] `/debugger/db_muted_disabled_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMutedDisabled.svg`
+- [x] `/debugger/db_muted_disabled_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldMutedDisabled.svg`
+- [x] `/debugger/db_muted_disabled_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodMutedDisabled.svg`
+- [x] `/debugger/db_muted_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldMuted.svg`
+- [x] `/debugger/db_muted_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodMuted.svg`
+- [x] `/debugger/db_no_suspend_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointUnsuspendent.svg`
+- [x] `/debugger/db_no_suspend_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldUnsuspendent.svg`
+- [x] `/debugger/db_no_suspend_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodUnsuspendent.svg`
+- [x] `/debugger/db_obsolete.svg` (12×12); also: `/expui/breakpoints/breakpointObsolete.svg`
+- [x] `/debugger/db_set_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpoint.svg`
+- [x] `/debugger/db_verified_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointValid.svg`
+- [x] `/debugger/db_verified_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldValid.svg`
+- [x] `/debugger/db_verified_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodValid.svg`
 
 ## D15: Run, debug, test and profile (2 of 3)
 
