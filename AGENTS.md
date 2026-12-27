@@ -27,12 +27,29 @@ review questions.
 | Output | The SVG itself is what the IDE loads. No PNGs, no Krita, no `render-icon.sh`. |
 | Shadow | Built into the SVG, see below. |
 | Size | Long side of the artwork 15 px, in the box 0..15, centred on (7.5, 7.5). The shadow is not counted and uses the rest of the canvas. |
-| Names | Descriptive kebab-case (`folder-opened.svg`) directly in `src/main/resources/images/`. The older files in its subfolders stay where they are. |
+| Names | Descriptive kebab-case (`folder-opened.svg`) in a topic folder of `src/main/resources/images/`, see "Folders". |
 | Aliases | More lines in `luna.theme.json` pointing to the same SVG. No symlinks and no copies. |
 | Dark variants | None. No `_dark.svg` files. |
 | Records | This repository's own log and disclosure files, see "Disclosing AI usage". |
 
 The sister's batch lists, `index.theme` and removal script don't apply here.
+
+### Folders
+
+Icons are sorted by topic like the sister's `icons-svg/`: `actions/<topic>/`,
+`apps/`, `devices/`, `emblems/`, `mime/` (files), `network/`, `objects/`,
+`places/` (folders), `preferences/`, `status/<topic>/`, and `theme/` for
+images that aren't icons.
+
+- Use the folder the sister uses for the same icon. Exceptions: `build`,
+  `run`, `step`, `test`, `vcs` and `objects/project` have their own folders
+  here, because this theme has many icons of each.
+- Name the picture, not the place in the IDE that shows it.
+- Each file name exists only once in `images/`, whatever the folder.
+- No loose icons directly in `images/` or `actions/`, and no symlinks: a
+  mapping line does the same job.
+- Before adding a file, look for one that already shows the same thing.
+- When a file moves, update every mapping to it in the same change.
 
 ### Shadow
 
@@ -65,7 +82,7 @@ python3 -B ../KDE-plasma-luna/instructions/preview-icon.py <scratch>/<name>.16.s
 `--sibling` needs a PNG: export one from an icon here with
 `inkscape <icon>.svg -w 48 -h 48 -o <scratch>/<sibling>.png`.
 
-Then add the shadow, save as `src/main/resources/images/<name>.svg`, export
+Then add the shadow, save as `src/main/resources/images/<folder>/<name>.svg`, export
 the final SVG at 16 and 64 px and look at both next to existing icons.
 
 ### Mappings
@@ -79,7 +96,7 @@ the final SVG at 16 and 64 px and look at both next to existing icons.
 python3 - <<'PY'
 import json, pathlib
 r = pathlib.Path('src/main/resources')
-have = {'/' + p.relative_to(r).as_posix() for p in r.rglob('*.svg')}
+have = {'/' + p.relative_to(r).as_posix() for p in r.rglob('*.svg') if p.is_file()}
 icons = json.load(open(r / 'theme/luna.theme.json'))['icons']
 print([(k, v) for k, v in icons.items() if v not in have] or 'all targets exist')
 PY
