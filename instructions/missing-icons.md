@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3720 | 3720 | 6203 |
 | **A**: only mappings, to be checked | 0 | 0 | 580 |
 
-Already done: 263 icons for 1333 IDE paths. The number of D designs is an upper limit: many
+Already done: 263 icons for 1467 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -4191,48 +4191,48 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## A01: Known twins (1 of 1)
 
-- [ ] `actions/code/branch` <- `/icons/new/vcs.svg`, `/expui/toolwindows/vcs.svg`, `/expui/toolwindows/vcs@20x20.svg` **[choose]** or: actions/code/git
-- [ ] `actions/code/project` <- `/runConfigurations/applet.svg`, `/expui/runConfigurations/application.svg` **[choose]** or: apps/application
-- [ ] `actions/code/threads` <- `/debugger/threadGroup.svg`, `/debugger/threadSuspended.svg`
-- [ ] `actions/edit/edit` <- `/expui/general/edit.svg` **[choose]** or: actions/file/edit-scheme, actions/file/document-edit
-- [ ] `actions/file/store-document` <- `/icons/Stash.svg`, `/icons/Shelve.svg`, `/ide/incomingChangesOn.svg`
-- [ ] `actions/folder/folder-open` <- `/expui/general/open.svg`, `/expui/toolwindows/project.svg`, `/expui/toolwindows/project@20x20.svg` **[choose]** or: actions/code/project
-- [ ] `actions/localization/character-set` <- `/toolbar/locale.svg` **[choose]** or: preferences/localization
-- [ ] `actions/navigation/collapse` <- `/general/arrowUp.svg`, `/general/chevron-up.svg`, `/ide/notification/collapse.svg`, `/actions/findAndShowPrevMatches.svg`, `/ide/notification/collapseHover.svg`, `/actions/findAndShowPrevMatchesSmall.svg`
-- [ ] `actions/navigation/expand` <- `/general/arrowDown.svg`, `/general/chevron-down.svg`, `/ide/notification/expand.svg`, `/general/linkDropTriangle.svg`, `/ide/notification/expandHover.svg`, `/actions/findAndShowNextMatches.svg`, `/actions/findAndShowNextMatchesSmall.svg`
-- [ ] `actions/navigation/external-link` <- `/expui/ide/externalLink.svg`, `/ide/external_link_arrow.svg`, `/icons/expui/externalLink.svg`, `/icons/external_link_arrow.svg`
-- [ ] `actions/player/pause` <- `/process/progressPause.svg`, `/process/progressPauseSmall.svg`
-- [ ] `actions/run/run` <- `/expui/gutter/run.svg`
-- [ ] `actions/symbols/add` <- `/expui/general/add.svg`, `/expui/general/add@20x20.svg` **[choose]** or: actions/edit/caret-add
-- [ ] `actions/symbols/cancel` <- `/expui/general/close.svg`, `/ide/notification/close.svg`, `/codeWithMe/cwmTerminate.svg`, `/ide/notification/closeHover.svg`
-- [ ] `actions/symbols/commit` <- `/icons/commit.svg`, `/vcs/commitNode.svg`, `/expui/vcs/commit.svg`, `/icons/expui/commit.svg`, `/icons/statusEnabled.svg`, `/expui/run/testPassed.svg`, `/expui/toolwindows/commit.svg`, `/icons/expui/statusEnabled.svg`, `/runConfigurations/toolbarPassed.svg`, `/expui/general/inspections/inspectionsOK.svg`, `/expui/toolwindows/commit@20x20.svg` **[choose]** or: emblems/checkmark
-- [ ] `actions/symbols/create` <- `/rider/nuget/nugetInstall.svg`, `/resharper/expui/Common/Create.svg`, `/rider/expui/nuget/nugetInstall.svg`, `/resharper/UnitTesting/AppendSession.svg`, `/resharper/LiveTemplates/AddLiveTemplate.svg`, `/resharper/expui/UnitTesting/AppendSession.svg`, `/resharper/expui/LiveTemplates/AddLiveTemplate.svg`
+- [x] `actions/code/branch` <- `/icons/new/vcs.svg`, `/expui/toolwindows/vcs.svg`, `/expui/toolwindows/vcs@20x20.svg` **[choose]** or: actions/code/git
+- [x] `actions/code/project` <- `/runConfigurations/applet.svg`, `/expui/runConfigurations/application.svg` **[choose]** or: apps/application
+- [x] `actions/code/threads` <- `/debugger/threadGroup.svg`, `/debugger/threadSuspended.svg`
+- [x] `actions/edit/edit` <- `/expui/general/edit.svg` **[choose]** or: actions/file/edit-scheme, actions/file/document-edit
+- [x] `actions/file/store-document` <- `/icons/Stash.svg`, `/icons/Shelve.svg`, `/ide/incomingChangesOn.svg`
+- [x] `actions/folder/folder-open` <- `/expui/general/open.svg`, `/expui/toolwindows/project.svg`, `/expui/toolwindows/project@20x20.svg` **[choose]** or: actions/code/project
+- [x] `actions/localization/character-set` <- `/toolbar/locale.svg` **[choose]** or: preferences/localization
+- [x] `actions/navigation/collapse` <- `/general/arrowUp.svg`, `/general/chevron-up.svg`, `/ide/notification/collapse.svg`, `/actions/findAndShowPrevMatches.svg`, `/ide/notification/collapseHover.svg`, `/actions/findAndShowPrevMatchesSmall.svg`
+- [x] `actions/navigation/expand` <- `/general/arrowDown.svg`, `/general/chevron-down.svg`, `/ide/notification/expand.svg`, `/general/linkDropTriangle.svg`, `/ide/notification/expandHover.svg`, `/actions/findAndShowNextMatches.svg`, `/actions/findAndShowNextMatchesSmall.svg`
+- [x] `actions/navigation/external-link` <- `/expui/ide/externalLink.svg`, `/ide/external_link_arrow.svg`, `/icons/expui/externalLink.svg`, `/icons/external_link_arrow.svg`
+- [x] `actions/player/pause` <- `/process/progressPause.svg`, `/process/progressPauseSmall.svg`
+- [x] `actions/run/run` <- `/expui/gutter/run.svg`
+- [x] `actions/symbols/add` <- `/expui/general/add.svg`, `/expui/general/add@20x20.svg` **[choose]** or: actions/edit/caret-add
+- [x] `actions/symbols/cancel` <- `/expui/general/close.svg`, `/ide/notification/close.svg`, `/codeWithMe/cwmTerminate.svg`, `/ide/notification/closeHover.svg`
+- [x] `actions/symbols/commit` <- `/icons/commit.svg`, `/vcs/commitNode.svg`, `/expui/vcs/commit.svg`, `/icons/expui/commit.svg`, `/icons/statusEnabled.svg`, `/expui/run/testPassed.svg`, `/expui/toolwindows/commit.svg`, `/icons/expui/statusEnabled.svg`, `/runConfigurations/toolbarPassed.svg`, `/expui/general/inspections/inspectionsOK.svg`, `/expui/toolwindows/commit@20x20.svg` **[choose]** or: emblems/checkmark
+- [x] `actions/symbols/create` <- `/rider/nuget/nugetInstall.svg`, `/resharper/expui/Common/Create.svg`, `/rider/expui/nuget/nugetInstall.svg`, `/resharper/UnitTesting/AppendSession.svg`, `/resharper/LiveTemplates/AddLiveTemplate.svg`, `/resharper/expui/UnitTesting/AppendSession.svg`, `/resharper/expui/LiveTemplates/AddLiveTemplate.svg`
 - [ ] `actions/symbols/eye` <- `/actions/groupBy.svg`, `/icons/newui/show.svg`, `/expui/general/show.svg`
-- [ ] `actions/symbols/note` <- `/expui/status/infoOutline.svg` **[choose]** or: actions/symbols/information
-- [ ] `actions/symbols/warning` <- `/unityIcons/ide/warning.svg`, `/expui/unityIcons/ide/warning.svg`, `/resharper/expui/Common/Warning.svg`, `/resharper/ProjectModel/MissingFile.svg`, `/resharper/expui/ProjectModel/MissingFile.svg`, `/unityIcons/Explorer/UnityPackageUnresolved.svg`, `/expui/unityIcons/Explorer/UnityPackageUnresolved.svg`
-- [ ] `actions/tag/tag` <- `/expui/general/listFiles.svg` **[choose]** or: mime/list-file
-- [ ] `actions/test/unit-test` <- `/resharper/UnitTesting/TestFixture.svg`, `/resharper/expui/UnitTesting/StatusAll.svg`, `/resharper/expui/UnitTesting/TestFixture.svg`
-- [ ] `actions/tools/configure` <- `/expui/general/moreVertical.svg` **[choose]** or: actions/menu/menu-more
-- [ ] `actions/virtual-machine/virtual-machines` <- `/icons/Docker.svg`, `/expui/fileTypes/docker.svg`, `/icons/DockerComposeService.svg`, `/icons/expui/dockerComposeServiceUp.svg` **[choose]** or: mime/virtual-machine-file
-- [ ] `actions/window/view-list-tree` <- `/expui/general/showAsTree.svg`
-- [ ] `actions/window/window-maximize` <- `/actions/MoveTo2.svg`
-- [ ] `actions/zoom/zoom-original` <- `/general/actualZoom.svg`
-- [ ] `apps/calculator` <- `/debugger/db_evaluateNode.svg`, `/debugger/evaluateExpression.svg`
-- [ ] `apps/console` <- `/actions/runAnything.svg`, `/icons/expui/consoleRun.svg`, `/expui/general/runAnything.svg` **[choose]** or: actions/run/run
-- [ ] `apps/console` <- `/nodes/ssh.svg`, `/expui/nodes/ssh.svg`, `/icons/CMakeTarget_Executable.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/console.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/console.svg` **[choose]** or: mime/script-file, apps/application
-- [ ] `mime/archive` <- `/expui/fileTypes/archive.svg`
-- [ ] `mime/config-file` <- `/icons/gear.svg`, `/icons/task.svg`, `/icons/newui/task.svg`, `/icons/otherActions.svg`, `/icons/configuration.svg`, `/expui/general/settings.svg`, `/icons/newui/otherActions.svg`, `/icons/newui/configuration.svg`, `/expui/fileTypes/properties.svg`, `/expui/general/settings@20x20.svg` **[choose]** or: actions/tools/configure
-- [ ] `mime/core-dump` <- `/icons/register.svg`, `/icons/binaryData.svg`, `/fileTypes/binaryData.svg`, `/icons/expui/register.svg`, `/debugger/db_primitive.svg`, `/icons/expui/binaryData.svg`, `/expui/fileTypes/javaClass.svg`, `/expui/fileTypes/binaryData.svg` **[choose]** or: actions/code/class
-- [ ] `mime/document` <- `/expui/toolwindows/documentation@20x20.svg`
-- [ ] `mime/library` <- `/objectBrowser/showLibraryContents.svg`, `/expui/objectBrowser/showLibraryContents.svg`
-- [ ] `mime/resource-file` <- `/resharper/expui/PsiResx/ResxFile.svg`
-- [ ] `mime/signature-file` <- `/resharper/expui/ProjectModel/Certificate.svg` **[choose]** or: mime/certificate
+- [x] `actions/symbols/note` <- `/expui/status/infoOutline.svg` **[choose]** or: actions/symbols/information
+- [x] `actions/symbols/warning` <- `/unityIcons/ide/warning.svg`, `/expui/unityIcons/ide/warning.svg`, `/resharper/expui/Common/Warning.svg`, `/resharper/ProjectModel/MissingFile.svg`, `/resharper/expui/ProjectModel/MissingFile.svg`, `/unityIcons/Explorer/UnityPackageUnresolved.svg`, `/expui/unityIcons/Explorer/UnityPackageUnresolved.svg`
+- [x] `actions/tag/tag` <- `/expui/general/listFiles.svg` **[choose]** or: mime/list-file
+- [x] `actions/test/unit-test` <- `/resharper/UnitTesting/TestFixture.svg`, `/resharper/expui/UnitTesting/StatusAll.svg`, `/resharper/expui/UnitTesting/TestFixture.svg`
+- [x] `actions/tools/configure` <- `/expui/general/moreVertical.svg` **[choose]** or: actions/menu/menu-more
+- [x] `actions/virtual-machine/virtual-machines` <- `/icons/Docker.svg`, `/expui/fileTypes/docker.svg`, `/icons/DockerComposeService.svg`, `/icons/expui/dockerComposeServiceUp.svg` **[choose]** or: mime/virtual-machine-file
+- [x] `actions/window/view-list-tree` <- `/expui/general/showAsTree.svg`
+- [x] `actions/window/window-maximize` <- `/actions/MoveTo2.svg`
+- [x] `actions/zoom/zoom-original` <- `/general/actualZoom.svg`
+- [x] `apps/calculator` <- `/debugger/db_evaluateNode.svg`, `/debugger/evaluateExpression.svg`
+- [x] `apps/console` <- `/actions/runAnything.svg`, `/icons/expui/consoleRun.svg`, `/expui/general/runAnything.svg` **[choose]** or: actions/run/run
+- [x] `apps/console` <- `/nodes/ssh.svg`, `/expui/nodes/ssh.svg`, `/icons/CMakeTarget_Executable.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/console.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/console.svg` **[choose]** or: mime/script-file, apps/application
+- [x] `mime/archive` <- `/expui/fileTypes/archive.svg`
+- [x] `mime/config-file` <- `/icons/gear.svg`, `/icons/task.svg`, `/icons/newui/task.svg`, `/icons/otherActions.svg`, `/icons/configuration.svg`, `/expui/general/settings.svg`, `/icons/newui/otherActions.svg`, `/icons/newui/configuration.svg`, `/expui/fileTypes/properties.svg`, `/expui/general/settings@20x20.svg` **[choose]** or: actions/tools/configure
+- [x] `mime/core-dump` <- `/icons/register.svg`, `/icons/binaryData.svg`, `/fileTypes/binaryData.svg`, `/icons/expui/register.svg`, `/debugger/db_primitive.svg`, `/icons/expui/binaryData.svg`, `/expui/fileTypes/javaClass.svg`, `/expui/fileTypes/binaryData.svg` **[choose]** or: actions/code/class
+- [x] `mime/document` <- `/expui/toolwindows/documentation@20x20.svg`
+- [x] `mime/library` <- `/objectBrowser/showLibraryContents.svg`, `/expui/objectBrowser/showLibraryContents.svg`
+- [x] `mime/resource-file` <- `/resharper/expui/PsiResx/ResxFile.svg`
+- [x] `mime/signature-file` <- `/resharper/expui/ProjectModel/Certificate.svg` **[choose]** or: mime/certificate
 - [ ] `mime/text-file` <- `/icons/rule.svg`, `/actions/minimap.svg`, `/fileTypes/custom.svg`, `/expui/fileTypes/text.svg`, `/expui/actions/minimap.svg`
 - [ ] `objects/chart/line-chart` <- `/expui/stub.svg`, `/resharper/DpaCore/ToolWindowIcon.svg`, `/resharper/expui/DpaCore/Monitoring.svg`, `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/expui/stub@20x20.svg`, `/resharper/DpaCore/ToolWindowIcon@20x20.svg`, `/resharper/expui/DpaCore/Monitoring@20x20.svg`, `/resharper/expui/DpaCore/ToolWindowIcon@20x20.svg`
-- [ ] `objects/database` <- `/icons/Volume.svg`, `/icons/expui/dbms.svg`, `/icons/newui/dbms.svg`, `/icons/newui/volume.svg`, `/icons/newui/dbmsAction.svg`, `/icons/persistentVolumes.svg`, `/icons/newui/persistentVolume.svg`, `/icons/newui/persistentVolumes.svg`, `/icons/welcome/welcomeDatabase.svg`, `/icons/expui/dbms@20x20.svg` **[choose]** or: devices/hard-disk
+- [x] `objects/database` <- `/icons/Volume.svg`, `/icons/expui/dbms.svg`, `/icons/newui/dbms.svg`, `/icons/newui/volume.svg`, `/icons/newui/dbmsAction.svg`, `/icons/persistentVolumes.svg`, `/icons/newui/persistentVolume.svg`, `/icons/newui/persistentVolumes.svg`, `/icons/welcome/welcomeDatabase.svg`, `/icons/expui/dbms@20x20.svg` **[choose]** or: devices/hard-disk
 - [ ] `objects/plugin` <- `/expui/nodes/plugin.svg`, `/nodes/pluginRestart.svg`, `/nodes/pluginobsolete.svg`, `/nodes/pluginnotinstalled.svg`
-- [ ] `places/document-folder` <- `/icons/expui/objectGroup.svg` **[choose]** or: places/folder
-- [ ] `places/folder` <- `/rider/nodes/FolderSolution.svg`, `/rider/expui/nodes/FolderSolution.svg`, `/resharper/expui/ProjectModel/SolutionFolder.svg`
+- [x] `places/document-folder` <- `/icons/expui/objectGroup.svg` **[choose]** or: places/folder
+- [x] `places/folder` <- `/rider/nodes/FolderSolution.svg`, `/rider/expui/nodes/FolderSolution.svg`, `/resharper/expui/ProjectModel/SolutionFolder.svg`
 
 ## A02: Same name, to be checked (1 of 5)
 

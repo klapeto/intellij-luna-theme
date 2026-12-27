@@ -31,6 +31,64 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — A01: 134 more IDE paths for existing icons — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do A01"
+- **Check:** every IDE icon of the batch was looked at next to the picture it would get, and paths of one line were mapped separately where the IDE shows different pictures, for example the tick and the commit node.
+- **Not mapped, 13 paths:** no picture here fits, they need a drawing: `/actions/groupBy.svg`, `minimap` (2), `/fileTypes/custom.svg`, `/nodes/pluginRestart.svg`, `/nodes/pluginobsolete.svg`, `/nodes/pluginnotinstalled.svg`, `/expui/stub.svg` (2) and the `DpaCore/ToolWindowIcon` (4). Their four lines in A01 stay open.
+- **Verification:** no existing mapping changed; all 1,467 targets exist. Not tried in a running IDE.
+- **Mapped:**
+  - `actions/code/class`: `/expui/fileTypes/javaClass.svg`
+  - `actions/code/git`: `/icons/new/vcs.svg`, `/expui/toolwindows/vcs.svg`, `/expui/toolwindows/vcs@20x20.svg`
+  - `actions/code/project`: `/expui/toolwindows/project.svg`, `/expui/toolwindows/project@20x20.svg`
+  - `actions/code/threads`: `/debugger/threadGroup.svg`, `/debugger/threadSuspended.svg`
+  - `actions/edit/edit`: `/expui/general/edit.svg`
+  - `actions/file/store-document`: `/icons/Stash.svg`, `/icons/Shelve.svg`
+  - `actions/folder/folder-open`: `/expui/general/open.svg`
+  - `actions/localization/character-set`: `/toolbar/locale.svg`
+  - `actions/menu/menu-more`: `/expui/general/moreVertical.svg`
+  - `actions/navigation/collapse`: `/general/arrowUp.svg`, `/general/chevron-up.svg`, `/ide/notification/collapse.svg`, `/ide/notification/collapseHover.svg`
+  - `actions/navigation/exit`: `/expui/general/close.svg`, `/ide/notification/close.svg`, `/codeWithMe/cwmTerminate.svg`, `/ide/notification/closeHover.svg`
+  - `actions/navigation/expand`: `/general/arrowDown.svg`, `/general/chevron-down.svg`, `/ide/notification/expand.svg`, `/general/linkDropTriangle.svg`, `/ide/notification/expandHover.svg`
+  - `actions/navigation/external-link`: `/expui/ide/externalLink.svg`, `/ide/external_link_arrow.svg`, `/icons/expui/externalLink.svg`, `/icons/external_link_arrow.svg`
+  - `actions/navigation/move-down`: `/actions/findAndShowNextMatches.svg`, `/actions/findAndShowNextMatchesSmall.svg`
+  - `actions/navigation/move-up`: `/actions/findAndShowPrevMatches.svg`, `/actions/findAndShowPrevMatchesSmall.svg`
+  - `actions/player/pause`: `/process/progressPause.svg`, `/process/progressPauseSmall.svg`
+  - `actions/run/run`: `/expui/gutter/run.svg`, `/actions/runAnything.svg`, `/expui/general/runAnything.svg`
+  - `actions/symbols/add`: `/expui/general/add.svg`, `/expui/general/add@20x20.svg`, `/rider/nuget/nugetInstall.svg`, `/rider/expui/nuget/nugetInstall.svg`, `/resharper/UnitTesting/AppendSession.svg`, `/resharper/LiveTemplates/AddLiveTemplate.svg`, `/resharper/expui/UnitTesting/AppendSession.svg`, `/resharper/expui/LiveTemplates/AddLiveTemplate.svg`
+  - `actions/symbols/commit`: `/icons/commit.svg`, `/vcs/commitNode.svg`, `/expui/vcs/commit.svg`, `/icons/expui/commit.svg`, `/expui/toolwindows/commit.svg`, `/expui/toolwindows/commit@20x20.svg`
+  - `actions/symbols/create`: `/resharper/expui/Common/Create.svg`
+  - `actions/symbols/eye`: `/icons/newui/show.svg`, `/expui/general/show.svg`
+  - `actions/symbols/information`: `/expui/status/infoOutline.svg`
+  - `actions/symbols/warning`: `/unityIcons/ide/warning.svg`, `/expui/unityIcons/ide/warning.svg`, `/resharper/expui/Common/Warning.svg`, `/resharper/ProjectModel/MissingFile.svg`, `/resharper/expui/ProjectModel/MissingFile.svg`, `/unityIcons/Explorer/UnityPackageUnresolved.svg`, `/expui/unityIcons/Explorer/UnityPackageUnresolved.svg`
+  - `actions/test/unit-test`: `/resharper/UnitTesting/TestFixture.svg`, `/resharper/expui/UnitTesting/StatusAll.svg`, `/resharper/expui/UnitTesting/TestFixture.svg`
+  - `actions/tools/configure`: `/icons/gear.svg`, `/icons/task.svg`, `/icons/newui/task.svg`, `/icons/otherActions.svg`, `/icons/configuration.svg`, `/expui/general/settings.svg`, `/icons/newui/otherActions.svg`, `/icons/newui/configuration.svg`, `/expui/general/settings@20x20.svg`
+  - `actions/vcs/fetch`: `/ide/incomingChangesOn.svg`
+  - `actions/virtual-machine/virtual-machines`: `/icons/Docker.svg`, `/icons/DockerComposeService.svg`, `/icons/expui/dockerComposeServiceUp.svg`
+  - `actions/window/view-list-tree`: `/expui/general/showAsTree.svg`
+  - `actions/window/window-maximize`: `/actions/MoveTo2.svg`
+  - `actions/zoom/zoom-original`: `/general/actualZoom.svg`
+  - `apps/application`: `/runConfigurations/applet.svg`, `/expui/runConfigurations/application.svg`, `/icons/CMakeTarget_Executable.svg`
+  - `apps/calculator`: `/debugger/db_evaluateNode.svg`, `/debugger/evaluateExpression.svg`
+  - `apps/console`: `/icons/expui/consoleRun.svg`, `/nodes/ssh.svg`, `/expui/nodes/ssh.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/console.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/console.svg`
+  - `devices/hard-disk`: `/icons/Volume.svg`, `/icons/newui/volume.svg`, `/icons/persistentVolumes.svg`, `/icons/newui/persistentVolume.svg`, `/icons/newui/persistentVolumes.svg`
+  - `emblems/checkmark`: `/icons/statusEnabled.svg`, `/expui/run/testPassed.svg`, `/icons/expui/statusEnabled.svg`, `/runConfigurations/toolbarPassed.svg`, `/expui/general/inspections/inspectionsOK.svg`
+  - `mime/archive`: `/expui/fileTypes/archive.svg`
+  - `mime/certificate`: `/resharper/expui/ProjectModel/Certificate.svg`
+  - `mime/config-file`: `/expui/fileTypes/properties.svg`
+  - `mime/core-dump`: `/icons/register.svg`, `/icons/binaryData.svg`, `/fileTypes/binaryData.svg`, `/icons/expui/register.svg`, `/debugger/db_primitive.svg`, `/icons/expui/binaryData.svg`, `/expui/fileTypes/binaryData.svg`
+  - `mime/document`: `/expui/toolwindows/documentation@20x20.svg`
+  - `mime/library`: `/objectBrowser/showLibraryContents.svg`, `/expui/objectBrowser/showLibraryContents.svg`
+  - `mime/list-file`: `/expui/general/listFiles.svg`
+  - `mime/resource-file`: `/resharper/expui/PsiResx/ResxFile.svg`
+  - `mime/text-file`: `/icons/rule.svg`, `/expui/fileTypes/text.svg`
+  - `mime/virtual-machine-file`: `/expui/fileTypes/docker.svg`
+  - `objects/chart/line-chart`: `/resharper/expui/DpaCore/Monitoring.svg`, `/resharper/expui/DpaCore/Monitoring@20x20.svg`
+  - `objects/database`: `/icons/expui/dbms.svg`, `/icons/newui/dbms.svg`, `/icons/newui/dbmsAction.svg`, `/icons/welcome/welcomeDatabase.svg`, `/icons/expui/dbms@20x20.svg`
+  - `objects/plugin`: `/expui/nodes/plugin.svg`
+  - `places/folder`: `/icons/expui/objectGroup.svg`, `/rider/nodes/FolderSolution.svg`, `/rider/expui/nodes/FolderSolution.svg`, `/resharper/expui/ProjectModel/SolutionFolder.svg`
+
 ### 2026-12-27 — mappings of R01 to R08 checked against the IDE's own icons — mapping, new-mark changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
