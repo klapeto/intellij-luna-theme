@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/sort/sort-2.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="sort-alphabetically25-linearGradient27747">
+   <stop style="stop-color:#109fff;stop-opacity:1" offset="0" id="sort-alphabetically25-stop27743" />
+   <stop style="stop-color:#003399;stop-opacity:1" offset="1" id="sort-alphabetically25-stop27745" />
+  </linearGradient>
+  <linearGradient id="sort-alphabetically25-linearGradient1616">
+   <stop id="sort-alphabetically25-stop1612-5" offset="0" style="stop-color:#2fb119;stop-opacity:1" />
+   <stop id="sort-alphabetically25-stop1614-5" offset="1" style="stop-color:#8df35b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#sort-alphabetically25-linearGradient1616" id="sort-alphabetically25-linearGradient15711" x1="67.280045" y1="48.437843" x2="67.280045" y2="220.2859" gradientUnits="userSpaceOnUse" gradientTransform="translate(110.29792,-5.2862367e-4)" />
+  <linearGradient xlink:href="#sort-alphabetically25-linearGradient27747" id="sort-alphabetically25-linearGradient68971" gradientUnits="userSpaceOnUse" x1="52.430874" y1="126.9425" x2="121.91001" y2="126.9425" />
+  <linearGradient xlink:href="#sort-alphabetically25-linearGradient27747" id="sort-alphabetically25-linearGradient69133" gradientUnits="userSpaceOnUse" x1="9.1350848" y1="126.9425" x2="121.91001" y2="126.9425" />
+  <linearGradient xlink:href="#sort-alphabetically25-linearGradient27747" id="sort-alphabetically25-linearGradient69135" gradientUnits="userSpaceOnUse" x1="9.1350848" y1="126.9425" x2="121.91001" y2="126.9425" />
+  <linearGradient xlink:href="#sort-alphabetically25-linearGradient27747" id="sort-alphabetically25-linearGradient69137" gradientUnits="userSpaceOnUse" x1="9.1350848" y1="126.9425" x2="121.91001" y2="126.9425" />
+ </defs>
+ <g id="sort-alphabetically">
+  <g transform="translate(7.5000,7.5000) scale(0.06104,0.06104) translate(-124.1600,-126.7200)">
+   <path id="sort-alphabetically25-path880" d="M 177.17006,8.9418194 204.70563,184.78703 h 39.33656 l -66.87213,59.71205 -66.87214,-59.71205 h 39.33655 z" style="fill:url(#sort-alphabetically25-linearGradient15711);fill-opacity:1;stroke:#1d701d;stroke-width:5.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <g aria-label="A" id="sort-alphabetically25-text3705" style="font-weight:bold;font-size:160.391px;line-height:1.25;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:url(#sort-alphabetically25-linearGradient69133);fill-opacity:1;stroke-width:4.29619" transform="translate(-7.7160643)">
+    <path d="M 74.607195,86.017132 H 37.093869 l -4.464008,10.337702 q -2.192846,5.168846 -2.192846,8.536436 0,4.46401 3.602533,6.57854 2.11453,1.25305 10.416017,1.87958 v 2.89769 H 9.1350848 v -2.89769 q 5.7170622,-0.86148 9.3979102,-4.69896 3.680849,-3.91579 9.084647,-16.05476 L 65.600864,7.8578431 h 1.488002 L 105.38535,94.945147 q 5.48212,12.373913 9.00633,15.584873 2.66274,2.42779 7.51833,2.81937 v 2.89769 H 70.534767 v -2.89769 h 2.11453 q 6.186958,0 8.693067,-1.72295 1.72295,-1.25306 1.72295,-3.60253 0,-1.40969 -0.469895,-2.89769 -0.156632,-0.70485 -2.349478,-5.873697 z M 71.944454,80.221754 56.124637,43.648219 39.834926,80.221754 Z" id="sort-alphabetically25-path27719" style="fill:url(#sort-alphabetically25-linearGradient68971);fill-opacity:1" />
+   </g>
+   <g aria-label="Z" id="sort-alphabetically25-text3705-7" style="font-weight:bold;font-size:160.391px;line-height:1.25;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:url(#sort-alphabetically25-linearGradient69137);fill-opacity:1;stroke-width:4.29619" transform="translate(-7.7160643)">
+    <path d="M 110.04515,139.83076 47.62736,240.07514 h 20.205508 q 14.331814,0 20.048876,-1.80127 9.319594,-2.81937 16.054766,-10.3377 6.73517,-7.59665 9.31959,-20.28383 h 3.05432 l -4.30737,38.37481 H 14.734674 L 77.230779,145.62613 H 61.489278 q -9.162962,0 -12.060651,0.54822 -5.482115,1.0181 -10.337702,4.07242 -4.777271,2.97601 -7.988224,7.98823 -3.132637,5.01222 -4.933903,12.68718 h -2.897689 l 2.897689,-31.09142 z" id="sort-alphabetically25-path27722" style="fill:url(#sort-alphabetically25-linearGradient69135);fill-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>

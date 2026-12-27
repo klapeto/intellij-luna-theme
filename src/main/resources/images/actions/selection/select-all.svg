@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/selection/select-all.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="lines-blur" x="-0.1686" y="-0.1303" width="1.3371" height="1.2607">
+   <feGaussianBlur stdDeviation="0.6584" />
+  </filter>
+  <linearGradient id="pointer17-linearGradient1304">
+   <stop id="pointer17-stop1300" offset="0" style="stop-color:#a1d2ff;stop-opacity:1" />
+   <stop id="pointer17-stop1302" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.32321834,0,0,0.32321834,25.110318,0.02347391)" gradientUnits="userSpaceOnUse" y2="45.5" x2="-5.432291" y1="11.5" x1="-5.432291" id="pointer17-linearGradient1306" xlink:href="#pointer17-linearGradient1304" />
+ </defs>
+ <g id="lines-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#lines-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <path d="m 18.021399,3.2246937 c 1.136721,0.6181424 6.934542,4.8750347 8.726895,6.1411489 -0.770844,-0.024009 -1.935868,0.2049316 -2.747356,0.6774004 l 2.585748,3.20122 -1.616093,1.454482 -2.747355,-3.555402 c -0.792389,0.596683 -1.178765,1.344845 -1.444652,2.277334 -0.33143,-1.25453 -2.469962,-8.7489861 -2.757187,-10.1961833 z" style="fill:#000000;stroke:#000000;stroke-width:0.602764;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="lines">
+  <g transform="translate(-12.567709)" id="lines16-layer1">
+   <rect y="0.50000089" x="13.06771" height="10.000018" width="10.000018" id="lines16-rect1113" style="fill:none;fill-rule:evenodd;stroke:#524d42;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:2, 2;stroke-dashoffset:0;stop-color:#000000" />
+  </g>
+ </g>
+ <g id="pointer">
+  <g transform="translate(-12.567709)" id="pointer17-layer1">
+   <path id="pointer17-path1298" d="m 18.021399,3.2246937 c 1.136721,0.6181424 6.934542,4.8750347 8.726895,6.1411489 -0.770844,-0.024009 -1.935868,0.2049316 -2.747356,0.6774004 l 2.585748,3.20122 -1.616093,1.454482 -2.747355,-3.555402 c -0.792389,0.596683 -1.178765,1.344845 -1.444652,2.277334 -0.33143,-1.25453 -2.469962,-8.7489861 -2.757187,-10.1961833 z" style="fill:url(#pointer17-linearGradient1306);fill-opacity:1;stroke:#7075ad;stroke-width:0.602764;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+ </g>
+</svg>

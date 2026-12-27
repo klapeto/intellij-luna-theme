@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/call/call-start.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="call-start-blur" x="-0.1396" y="-0.1552" width="1.2793" height="1.3103">
+   <feGaussianBlur stdDeviation="0.8728" />
+  </filter>
+  <linearGradient id="call-start37-linearGradient14257">
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="0" id="call-start37-stop14253" />
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0.5" id="call-start37-stop27563" />
+   <stop style="stop-color:#ffe03c;stop-opacity:1" offset="0.86599267" id="call-start37-stop46537" />
+   <stop style="stop-color:#fffde9;stop-opacity:1" offset="1" id="call-start37-stop14255" />
+  </linearGradient>
+  <linearGradient xlink:href="#call-start37-linearGradient14257" id="call-start37-linearGradient14259" x1="-70.111496" y1="14.934465" x2="-75.980957" y2="7.8442326" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="call-start-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#call-start-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.36197,0.36197) translate(-24.0000,-23.2800)">
+   <g transform="matrix(1.4183127,0,0,1.4183127,125.87979,5.1518538)">
+    <path d="m -73.864728,17.725635 c -1.262734,-1.576707 -3.056224,-1.721287 -3.056224,-2.721287 0,-1 6.760553,-7.0207052 8.79306,-6.4159107 0.739804,0.2201366 0.453026,2.5632687 1.981847,3.2294137 1.44187,0.628257 8.369872,-5.6473623 8.365394,-6.6473523 -0.0075,-1.6793985 -3.00861,-4.79575952 -6.561611,-4.85313043 -7.116292,-0.11490796 -21.547987,13.37868873 -21.540457,18.65258673 0.0029,1.99973 2.642618,5.315785 3.774281,6.163924 1.477989,1.107697 9.359193,-6.0154 8.24371,-7.408244 z" style="fill:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt" />
+    <path d="m -73.864728,17.725635 c -1.262734,-1.576707 -3.056224,-1.721287 -3.056224,-2.721287 0,-1 6.760553,-7.0207052 8.79306,-6.4159107 0.739804,0.2201366 0.453026,2.5632687 1.981847,3.2294137 1.44187,0.628257 8.369872,-5.6473623 8.365394,-6.6473523 -0.0075,-1.6793985 -3.00861,-4.79575952 -6.561611,-4.85313043 -7.116292,-0.11490796 -21.547987,13.37868873 -21.540457,18.65258673 0.0029,1.99973 2.642618,5.315785 3.774281,6.163924 1.477989,1.107697 9.359193,-6.0154 8.24371,-7.408244 z" style="fill:none;stroke:#000000;stroke-width:1.05759;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="call-start">
+  <g transform="translate(7.5000,7.5000) scale(0.36197,0.36197) translate(-24.0000,-23.2800)">
+   <g id="call-start37-g185513" transform="matrix(1.4183127,0,0,1.4183127,125.87979,5.1518538)">
+    <path style="opacity:1;fill:url(#call-start37-linearGradient14259);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -73.864728,17.725635 c -1.262734,-1.576707 -3.056224,-1.721287 -3.056224,-2.721287 0,-1 6.760553,-7.0207052 8.79306,-6.4159107 0.739804,0.2201366 0.453026,2.5632687 1.981847,3.2294137 1.44187,0.628257 8.369872,-5.6473623 8.365394,-6.6473523 -0.0075,-1.6793985 -3.00861,-4.79575952 -6.561611,-4.85313043 -7.116292,-0.11490796 -21.547987,13.37868873 -21.540457,18.65258673 0.0029,1.99973 2.642618,5.315785 3.774281,6.163924 1.477989,1.107697 9.359193,-6.0154 8.24371,-7.408244 z" id="call-start37-path14398" />
+    <path style="opacity:1;fill:none;fill-opacity:1;stroke:#996600;stroke-width:1.05759;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m -73.864728,17.725635 c -1.262734,-1.576707 -3.056224,-1.721287 -3.056224,-2.721287 0,-1 6.760553,-7.0207052 8.79306,-6.4159107 0.739804,0.2201366 0.453026,2.5632687 1.981847,3.2294137 1.44187,0.628257 8.369872,-5.6473623 8.365394,-6.6473523 -0.0075,-1.6793985 -3.00861,-4.79575952 -6.561611,-4.85313043 -7.116292,-0.11490796 -21.547987,13.37868873 -21.540457,18.65258673 0.0029,1.99973 2.642618,5.315785 3.774281,6.163924 1.477989,1.107697 9.359193,-6.0154 8.24371,-7.408244 z" id="call-start37-path953" />
+    <path style="opacity:1;fill:none;stroke:#996600;stroke-width:1.05759;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m -75.753999,16.138959 c -2.342742,2.575246 -5.359146,5.348264 -8.095855,7.130385" id="call-start37-path5229" />
+    <path style="opacity:1;fill:none;stroke:#996600;stroke-width:1.05759;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m -67.540206,9.7638174 c 2.937239,-1.6935362 6.350157,-4.9380287 8.2182,-7.1773938" id="call-start37-path5815" />
+   </g>
+  </g>
+ </g>
+</svg>

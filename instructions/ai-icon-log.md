@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R07: 35 tag, clock, zoom, selection, sort, project, database, menu, file and device icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R07"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/call/call-start` <- `actions/call/call-start`
+  - `actions/clock/history` <- `actions/clock/history.16`
+  - `actions/clock/recent` <- `actions/file/document-recent`, `mime/document.16`
+  - `actions/database/database-changes` <- `actions/vcs/vcs-diff-cvs-cervisia.16`
+  - `actions/draw/color-picker` <- `actions/draw/color-picker.16`
+  - `actions/draw/grid` <- `actions/draw/grid.16`
+  - `actions/im/chat` <- `actions/comment/comment`
+  - `actions/layout/fit-content` <- `actions/zoom/zoom-expand.16`
+  - `actions/localization/character-set` <- `actions/localization/character-set.16`
+  - `actions/menu/menu-more` <- `actions/menu/menu.16`
+  - `actions/navigation/external-link` <- `actions/network/link.16`
+  - `actions/save/save-all` <- `actions/save/save-all`
+  - `actions/selection/cursor` <- `actions/selection/arrow.16`
+  - `actions/selection/select-all` <- `actions/selection/select-all.16`
+  - `actions/selection/select-none` <- `actions/selection/select-none.16`
+  - `actions/sort/sort-alphabetically` <- `actions/sort/sort-2`
+  - `actions/sort/sort` <- `actions/sort/sort.16`
+  - `actions/system/activities` <- `actions/system/activities`
+  - `actions/tab/tab-new` <- `actions/tab/new-tab`
+  - `actions/table/table` <- `actions/table/table.16`
+  - `actions/tag/tag-delete` <- `actions/tag/tag-delete`
+  - `actions/tag/tag` <- `actions/tag/tag.16`
+  - `actions/virtual-machine/virtual-machines` <- `apps/virtual-machine-manager`
+  - `actions/zoom/zoom-in` <- `actions/zoom/zoom-in`
+  - `actions/zoom/zoom-original` <- `actions/zoom/zoom-original`
+  - `actions/zoom/zoom-out` <- `actions/zoom/zoom-out`
+  - `devices/cpu` <- `devices/cpu.16`
+  - `devices/keyboard` <- `devices/keyboard`
+  - `mime/font-file` <- `mime/font-file-ttf.16`
+  - `objects/calendar` <- `objects/calendar`
+  - `objects/project/cpp-project` <- `mime/cpp-project-file`
+  - `objects/project/database-project` <- `mime/database-project`
+  - `preferences/localization` <- `preferences/localization`
+  - `preferences/preferences` <- `preferences/preferences`
+  - `status/notification/notification-new` <- `actions/notification/notification-active`
+  - The sister has no 16 px version of 19 of them; these are the master, scaled, except `recent`, which puts the master's clock on the 16 px page of `mime/document`.
+  - `color-picker` is enlarged and `external-link` reduced to 15 px.
+- **Shadow:** one outer shadow per icon, with two exceptions after the sister's section 7.3: `sort-alphabetically` has none, as in the sister's 16 px PNG `sort-name`; in `select-all` and `select-none` the dashed frame has none and the pointer has one, as in the sister's `edit-select-all-layers`. Internal shadows, blurred, where the sister has them: `tag-delete`, `recent`, `zoom-in`, `zoom-out`, `select-none`, `cpp-project`, `database-changes`, `preferences`, `tab-new`, `virtual-machines`, `external-link`.
+- **Mappings:** 118, all paths of R07 except one: `/org/jetbrains/kotlin/idea/icons/expui/kotlin.svg`, the Kotlin file icon, showed the to-do list of `activities` in the old theme. It is moved to the line of `mime/kotlin-file` in the work list.
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors for all 35. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** the white lines of `activities` are 1 px instead of 1.5 px, the limit at 16 px.
+- **Tool:** `icon_port.py` has the function `line` for lines beside solid objects, and no longer leaves the attribute `data-inner` in the shadow. Older icons still have it; it has no effect.
+
 ### 2026-12-27 — 21 line icons of R01 to R06 without outer shadow — changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

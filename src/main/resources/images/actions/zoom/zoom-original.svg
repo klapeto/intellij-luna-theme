@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/zoom/zoom-original.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="zoom-original-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="zoom-original13-linearGradient1090">
+   <stop style="stop-color:#cccccc;stop-opacity:1" offset="0" id="zoom-original13-stop1084" />
+   <stop id="zoom-original13-stop1086" offset="0.5" style="stop-color:#6c6c6c;stop-opacity:1" />
+   <stop style="stop-color:#aeaeae;stop-opacity:1" offset="1" id="zoom-original13-stop1088" />
+  </linearGradient>
+  <linearGradient id="zoom-original13-linearGradient1036">
+   <stop id="zoom-original13-stop1032" offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop style="stop-color:#6c6c6c;stop-opacity:1" offset="0.5" id="zoom-original13-stop1040" />
+   <stop id="zoom-original13-stop1034" offset="1" style="stop-color:#aeaeae;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(-13,8)" gradientUnits="userSpaceOnUse" y2="22.5" x2="-27.932291" y1="16.5" x1="-33.432289" id="zoom-original13-linearGradient1038" xlink:href="#zoom-original13-linearGradient1090" />
+  <linearGradient gradientTransform="translate(-27)" gradientUnits="userSpaceOnUse" y2="45.5" x2="-30.432291" y1="40.5" x1="-34.932289" id="zoom-original13-linearGradient1072" xlink:href="#zoom-original13-linearGradient1036" />
+  <linearGradient gradientTransform="matrix(0,-8.6456458,-7.0102284,0,100.16626,15.154729)" gradientUnits="userSpaceOnUse" y2="8.9143724" x2="-1.6334057" y1="7.7862825" x1="-2.7981372" id="zoom-original13-linearGradient1618" xlink:href="#zoom-original13-linearGradient1616" />
+  <linearGradient id="zoom-original13-linearGradient1616">
+   <stop id="zoom-original13-stop1612" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop id="zoom-original13-stop1614" offset="1" style="stop-color:#99ff66;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="zoom-original13-linearGradient1122-7">
+   <stop style="stop-color:#666699;stop-opacity:1" offset="0" id="zoom-original13-stop1118-5" />
+   <stop style="stop-color:#9999cc;stop-opacity:1" offset="1" id="zoom-original13-stop1120-3" />
+  </linearGradient>
+  <linearGradient id="zoom-original13-linearGradient1056-9">
+   <stop style="stop-color:#ff9933;stop-opacity:1" offset="0" id="zoom-original13-stop1052-1" />
+   <stop id="zoom-original13-stop1062-2" offset="0.25" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop id="zoom-original13-stop1060-7" offset="0.625" style="stop-color:#b56a49;stop-opacity:1" />
+   <stop style="stop-color:#9999cc;stop-opacity:1" offset="1" id="zoom-original13-stop1054-0" />
+  </linearGradient>
+  <linearGradient id="zoom-original13-linearGradient1005-0">
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="0" id="zoom-original13-stop1001-6" />
+   <stop id="zoom-original13-stop1009-2" offset="0.61435235" style="stop-color:#deffff;stop-opacity:1" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="zoom-original13-stop1003-6" />
+  </linearGradient>
+  <radialGradient xlink:href="#zoom-original13-linearGradient1005-0" id="zoom-original13-radialGradient1007-1" cx="41.694061" cy="24.957972" fx="41.694061" fy="24.957972" r="14.862405" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.86770839,-0.74222111,0.83566672,0.97695285,-7.339912,31.446016)" />
+  <linearGradient xlink:href="#zoom-original13-linearGradient1056-9" id="zoom-original13-linearGradient1058-9" x1="-4.432291" y1="32.5" x2="1.567709" y2="38.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(-51)" />
+  <linearGradient xlink:href="#zoom-original13-linearGradient1122-7" id="zoom-original13-linearGradient1124-3" x1="44.314995" y1="27" x2="27.814995" y2="4.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(6.348019)" />
+ </defs>
+ <g id="zoom-original-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#zoom-original-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.32439,0.32439) translate(-23.1200,-23.0400)">
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(0.86956518,0,0,0.86956518,1.639267,0)">
+     <g transform="matrix(1.0368475,0,0,1.0368475,-0.95987133,-1.024208)">
+      <g transform="translate(74.979128)">
+       <path d="m -45.417513,20.586479 c -0.119391,1.067555 -0.177082,4.112119 -0.01478,5.413521 -1.000859,-0.09007 -2.223342,-0.125857 -3,0.5 l 5.5,5.5 c 0.5,-0.5 0.5,-2 0.5,-3 1.929339,0.386163 4.302636,0.21991 6.110344,0.116837 z" style="fill:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt" />
+       <path d="m -61.432291,39 c -0.238415,0.308894 -0.964439,3.524373 0.5,5 1.524144,1.535788 4,1 5,0.5 z" style="fill:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt" />
+       <path d="m -48.432291,25.5 6,6.5 -13.5,13 -5.999999,-6 z" style="fill:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt" />
+      </g>
+      <g transform="translate(0.70898437)">
+       <g transform="matrix(0.975616,0,0,0.975616,0.67521522,0.024384)">
+        <circle r="14.362405" cy="15.862405" cx="42.553322" style="fill:#000000;stroke:#000000;stroke-width:1.0514;stroke-linejoin:round;stroke-linecap:square;stroke-dasharray:none;fill-rule:evenodd" />
+       </g>
+      </g>
+     </g>
+    </g>
+    <path d="M 56.504313,13.56297 C 58.116872,25.270331 50.367147,29.575434 43.520784,29.575434 V 21.569198 L 31.464653,33.006667 43.520784,45.587882 v -6.86248 c 14.940522,0 16.942786,-16.65019 12.983529,-25.162432 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="zoom-original">
+  <g transform="translate(7.5000,7.5000) scale(0.32439,0.32439) translate(-23.1200,-23.0400)">
+   <g transform="translate(-12.567709)" id="zoom-original13-layer1">
+    <g style="opacity:1" transform="translate(12.567709)" id="zoom-original13-g1400" />
+    <g id="zoom-original13-layer1-0" transform="matrix(0.86956518,0,0,0.86956518,1.639267,0)">
+     <g id="zoom-original13-g1400-2" transform="translate(12.567709)" style="opacity:1" />
+     <g transform="matrix(1.0368475,0,0,1.0368475,-0.95987133,-1.024208)" id="zoom-original13-g1329-3">
+      <g transform="translate(74.979128)" id="zoom-original13-g1096-7">
+       <path style="fill:url(#zoom-original13-linearGradient1038);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -45.417513,20.586479 c -0.119391,1.067555 -0.177082,4.112119 -0.01478,5.413521 -1.000859,-0.09007 -2.223342,-0.125857 -3,0.5 l 5.5,5.5 c 0.5,-0.5 0.5,-2 0.5,-3 1.929339,0.386163 4.302636,0.21991 6.110344,0.116837 z" id="zoom-original13-path1030-5" />
+       <path style="fill:url(#zoom-original13-linearGradient1072);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -61.432291,39 c -0.238415,0.308894 -0.964439,3.524373 0.5,5 1.524144,1.535788 4,1 5,0.5 z" id="zoom-original13-path1064-9" />
+       <path style="fill:none;stroke:#646365;stroke-width:1.0257;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -60.932291,40 4,4" id="zoom-original13-path1082-2" />
+       <path style="fill:url(#zoom-original13-linearGradient1058-9);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -48.432291,25.5 6,6.5 -13.5,13 -5.999999,-6 z" id="zoom-original13-path1042-2" />
+      </g>
+      <g transform="translate(0.70898437)" id="zoom-original13-g1226-8">
+       <g id="zoom-original13-g1218-9" transform="matrix(0.975616,0,0,0.975616,0.67521522,0.024384)">
+        <circle r="14.362405" cy="15.862405" cx="42.553322" id="zoom-original13-path999-7" style="fill:url(#zoom-original13-radialGradient1007-1);fill-opacity:1;fill-rule:evenodd;stroke:url(#zoom-original13-linearGradient1124-3);stroke-width:1.0514;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path d="M 42.477099,3.8606875 A 11.999998,11.999998 0 0 0 30.586157,15.860686 11.999998,11.999998 0 0 0 38.851462,27.263745 11.510202,11.510202 0 0 1 31.481565,16.524589 11.510202,11.510202 0 0 1 42.991767,5.0143859 11.510202,11.510202 0 0 1 54.501968,16.524589 a 11.510202,11.510202 0 0 1 -0.06696,1.235969 11.999998,11.999998 0 0 0 0.151149,-1.899872 11.999998,11.999998 0 0 0 -11.999998,-11.9999985 11.999998,11.999998 0 0 0 -0.109056,0 z" style="fill:#deffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.979593;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="zoom-original13-path1011-3" />
+        <g transform="translate(47.723019)" id="zoom-original13-g1028-6">
+         <circle style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#deffff;stroke-width:1.0514;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="zoom-original13-path1020-1" cx="-10.494791" cy="9.5625" r="4.4375" />
+         <circle style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="zoom-original13-path1024-2" cx="-12.182291" cy="7.75" r="2.75" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+    <path id="zoom-original13-path1610" d="M 56.504313,13.56297 C 58.116872,25.270331 50.367147,29.575434 43.520784,29.575434 V 21.569198 L 31.464653,33.006667 43.520784,45.587882 v -6.86248 c 14.940522,0 16.942786,-16.65019 12.983529,-25.162432 z" style="fill:url(#zoom-original13-linearGradient1618);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.80000019;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>

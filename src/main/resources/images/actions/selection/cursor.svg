@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/selection/arrow.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1683" y="-0.1305" width="1.3367" height="1.2609">
+   <feGaussianBlur stdDeviation="0.8154" />
+  </filter>
+  <linearGradient id="back15-linearGradient1304">
+   <stop id="back15-stop1300" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="back15-stop1302" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.4015788,0,0,0.4015788,23.750239,-3.602351)" gradientUnits="userSpaceOnUse" y2="45.5" x2="-5.432291" y1="11.5" x1="-5.432291" id="back15-linearGradient1306" xlink:href="#back15-linearGradient1304" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="translate(-12.567709)">
+   <path d="m 14.942694,0.37496636 c 1.412305,0.76800374 8.615739,6.05692844 10.842627,7.62999694 -0.957726,-0.029829 -2.405196,0.2546149 -3.41342,0.841628 l 3.212631,3.9773177 -2.007894,1.807104 -3.41342,-4.417366 c -0.984493,0.741341 -1.464542,1.670887 -1.794889,2.829446 C 17.956548,11.484418 15.299553,2.1730192 14.942694,0.37496636 Z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-layer1" transform="translate(-12.567709)">
+   <path id="back15-path1298" d="m 14.942694,0.37496636 c 1.412305,0.76800374 8.615739,6.05692844 10.842627,7.62999694 -0.957726,-0.029829 -2.405196,0.2546149 -3.41342,0.841628 l 3.212631,3.9773177 -2.007894,1.807104 -3.41342,-4.417366 c -0.984493,0.741341 -1.464542,1.670887 -1.794889,2.829446 C 17.956548,11.484418 15.299553,2.1730192 14.942694,0.37496636 Z" style="opacity:1;fill:url(#back15-linearGradient1306);fill-opacity:1;stroke:#666699;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+ </g>
+</svg>

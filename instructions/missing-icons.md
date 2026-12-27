@@ -101,7 +101,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | R04 (done) | Bring from the sister: edit, apps, file, emblems, navigation | 35 | 165 |
 | R05 (done) | Bring from the sister: navigation, devices, folder, player, test, window | 35 | 205 |
 | R06 (done) | Bring from the sister: window, refresh, network, tools, favourites, text, user, run, step, vcs, build, security, objects/chart | 36 | 251 |
-| R07 | Bring from the sister: tag, clock, draw, zoom, localization, selection, sort, objects/project, im, table, database, system, preferences, call, layout, save, tab, status/notification, menu, virtual-machine, mime, objects, navigation, devices | 35 | 119 |
+| R07 (done) | Bring from the sister: tag, clock, draw, zoom, localization, selection, sort, objects/project, im, table, database, system, preferences, call, layout, save, tab, status/notification, menu, virtual-machine, mime, objects, navigation, devices | 35 | 119 |
 | R08 | Bring from the sister: devices, folder, window, favourites, network, draw, system, preferences, layout, tab, menu, alignment, map, shop, transform, video, view, status/audio | 36 | 56 |
 | N01 | Design in the sister: code, mime | 34 | 96 |
 | N02 | Design in the sister: mime, navigation, run, places | 35 | 119 |
@@ -439,41 +439,41 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## R07: Bring from the sister: tag, clock, draw, zoom, localization, selection, sort, objects/project, im, table, database, system, preferences, call, layout, save, tab, status/notification, menu, virtual-machine, mime, objects, navigation, devices
 
-- [ ] `actions/tag/tag` <- `/actions/annotate.svg`, `/icons/new/branchLabel.svg`, `/icons/currentBranchLabel.svg`, `/icons/new/currentBranchLabel.svg`, `/resharper/PsiResx/ResxMetadata.svg`, `/resharper/ExternalSources/MetadataTree.svg`, `/vcs/currentBranchLabel.svg`; new: `/icons/branchLabel.svg`; sister: actions/tag/tag
-- [ ] `actions/tag/tag-delete` <- `/actions/deleteTag.svg`, `/actions/deleteTagHover.svg`; sister: actions/tag/tag-delete **[no 16]**
-- [ ] `actions/clock/history` <- `/vcs/history.svg`, `/vcs/historyInline.svg`, `/expui/general/history.svg`, `/actions/searchWithHistory.svg`, `/expui/inline/searchHistory.svg`, `/general/history.svg`, `/inline/searchHistory.svg`, `/studio/icons/emulator/toolbar/snapshots.svg`; new: `/vcs/historyInlineHovered.svg`; sister: actions/clock/history
-- [ ] `actions/clock/recent` <- `/resharper/DotProfiler/TempStorage.svg`, `/resharper/expui/DotProfiler/TempStorage.svg`; sister: actions/file/document-recent **[no 16]**
-- [ ] `actions/draw/color-picker` <- `/ide/pipette.svg`, `/expui/image/colorPicker.svg`, `/resharper/DotTraceCore/UtrProfile.svg`, `/resharper/DotProfiler/ProfileSampling.svg`, `/image/colorPicker.svg`, `/resharper/Configurations/ProfileSampling.svg`; new: `/resharper/expui/DotTraceCore/UtrProfile.svg`, `/resharper/expui/DotProfiler/ProfileSampling.svg`; sister: actions/draw/color-picker
-- [ ] `actions/draw/grid` <- `/graph/grid.svg`, `/expui/image/grid.svg`, `/image/grid.svg`; sister: actions/draw/grid
-- [ ] `actions/zoom/zoom-in` <- `/graph/zoomIn.svg`, `/general/zoomIn.svg`, `/expui/image/zoomIn.svg`, `/image/zoomIn.svg`, `/general/zoomin.svg`; sister: actions/zoom/zoom-in **[no 16]**
-- [ ] `actions/zoom/zoom-original` <- `/graph/actualZoom.svg`, `/expui/image/actualZoom.svg`, `/image/actualZoom.svg`, `/studio/icons/common/reset-zoom.svg`; sister: actions/zoom/zoom-original **[no 16]**
-- [ ] `actions/zoom/zoom-out` <- `/graph/zoomOut.svg`, `/general/zoomOut.svg`, `/expui/image/zoomOut.svg`, `/image/zoomOut.svg`; sister: actions/zoom/zoom-out **[no 16]**
-- [ ] `actions/localization/character-set` <- `/general/language.svg`, `/expui/general/language.svg`, `/general/inspectionsTypos.svg`, `/resharper/Services118n/Localization.svg`; new: `/expui/general/inspections/inspectionsTypos.svg`, `/resharper/expui/Services118n/Localization.svg`; sister: actions/localization/character-set
-- [ ] `actions/selection/cursor` <- `/general/locate.svg`, `/studio/icons/layout-editor/toolbar/pan-tool.svg`; new: `/expui/general/locate.svg`; sister: actions/selection/arrow
-- [ ] `actions/selection/select-all` <- `/actions/selectall.svg`, `/studio/icons/layout-editor/palette/constraint-layout.svg`; new: `/expui/actions/selectAll.svg`; sister: actions/selection/select-all
-- [ ] `actions/selection/select-none` <- `/actions/unselectAll.svg`; new: `/actions/unselectall.svg`, `/expui/actions/unselectAll.svg`; sister: actions/selection/select-none
-- [ ] `actions/sort/sort` <- `/runConfigurations/sortbyDuration.svg`; new: `/expui/runConfigurations/sortByDuration.svg`; sister: actions/sort/sort
-- [ ] `actions/sort/sort-alphabetically` <- `/icons/IntelliSort.svg`, `/objectBrowser/sorted.svg`; new: `/icons/new/intelliSort.svg`, `/expui/objectBrowser/sortAlphabetically.svg`; sister: actions/sort/sort-2 **[no 16]**
-- [ ] `objects/project/cpp-project` <- `/resharper/ProjectModel/CppProject.svg`; new: `/resharper/expui/ProjectModel/CppProject.svg`; sister: mime/cpp-project-file **[no 16]**
-- [ ] `objects/project/database-project` <- `/resharper/ProjectModel/DatabaseProject.svg`; new: `/rider/TemplateDatabaseProject.svg`, `/rider/expui/TemplateDatabaseProject.svg`, `/resharper/expui/ProjectModel/DatabaseProject.svg`; sister: mime/database-project **[no 16]**
-- [ ] `actions/im/chat` <- `/icons/toolWindowChat.svg`, `/icons/expui/toolWindowChat.svg`, `/icons/chat/chatMode.svg`, `/icons/expui/chat/chatMode.svg`; new: `/icons/aiAssistant.svg`, `/icons/toolWindowChat@20x20.svg`, `/icons/expui/toolWindowChat@20x20.svg`; sister: actions/comment/comment **[no 16]**
-- [ ] `actions/table/table` <- `/icons/table.svg`, `/expui/nodes/dataTables.svg`, `/nodes/dataTables.svg`, `/studio/icons/layout-editor/palette/table-layout.svg`; new: `/nodes/DataTables.svg`, `/icons/expui/table.svg`; sister: actions/table/table
-- [ ] `actions/database/database-changes` <- `/icons/expui/databaseChanges.svg`, `/icons/databaseChanges.svg`; new: `/icons/toolwindowDatabaseChanges.svg`, `/icons/expui/databaseChanges@20x20.svg`; sister: actions/vcs/vcs-diff-cvs-cervisia
-- [ ] `actions/system/activities` <- `/icons/task.svg`, `/general/todoDefault.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlin.svg`, `/studio/icons/shell/filetree/activity.svg`; sister: actions/system/activities **[no 16]**
-- [ ] `preferences/localization` <- `/general/localizationSettings.svg`, `/general/localization.svg`; sister: preferences/localization **[no 16]**
-- [ ] `preferences/preferences` <- `/actions/properties.svg`; new: `/expui/actions/properties.svg`; sister: preferences/preferences **[no 16]**
-- [ ] `actions/call/call-start` <- `/codeWithMe/cwmEnableCall.svg`, `/expui/codeWithMe/cwmEnableCall.svg`; sister: actions/call/call-start **[no 16]**
-- [ ] `actions/layout/fit-content` <- `/general/fitContent.svg`; new: `/expui/image/fitContent.svg`; sister: actions/zoom/zoom-expand
-- [ ] `actions/save/save-all` <- `/actions/menu-saveall.svg`; new: `/expui/general/save.svg`; sister: actions/save/save-all **[no 16]**
-- [ ] `actions/tab/tab-new` <- `/actions/openNewTab.svg`; new: `/expui/general/openNewTab.svg`; sister: actions/tab/new-tab **[no 16]**
-- [ ] `status/notification/notification-new` <- `/toolwindows/notificationsNew.svg`, `/toolwindows/notificationsNewImportant.svg`; sister: actions/notification/notification-active **[no 16]**
-- [ ] `actions/menu/menu-more` <- `/actions/more.svg`, `/general/windowsMenu.svg`; sister: actions/menu/menu
-- [ ] `actions/virtual-machine/virtual-machines` <- `/icons/expui/docker.svg`, `/icons/docker.svg`, `/studio/icons/shell/tool-windows/emulator.svg`, `/studio/icons/shell/tool-windows/emulator@20x20.svg`; sister: apps/virtual-machine-manager **[no 16]**
-- [ ] `mime/font-file` <- `/studio/icons/shell/filetree/font-file.svg` **[other IDE]**; sister: mime/font-file-ttf
-- [ ] `objects/calendar` <- `/studio/icons/layout-editor/palette/calendar-view.svg` **[other IDE]**; sister: objects/calendar **[no 16]**
-- [ ] `actions/navigation/external-link` <- `/ide/externalLink.svg` **[other IDE]**; sister: actions/network/link
-- [ ] `devices/cpu` <- `/icons/chat/model/brain.svg` **[other IDE]**; sister: devices/cpu
-- [ ] `devices/keyboard` <- `/icons/chat/editMode.svg`, `/icons/expui/chat/editMode.svg` **[other IDE]**; sister: devices/keyboard **[no 16]**
+- [x] `actions/tag/tag` <- `/actions/annotate.svg`, `/icons/new/branchLabel.svg`, `/icons/currentBranchLabel.svg`, `/icons/new/currentBranchLabel.svg`, `/resharper/PsiResx/ResxMetadata.svg`, `/resharper/ExternalSources/MetadataTree.svg`, `/vcs/currentBranchLabel.svg`; new: `/icons/branchLabel.svg`; sister: actions/tag/tag
+- [x] `actions/tag/tag-delete` <- `/actions/deleteTag.svg`, `/actions/deleteTagHover.svg`; sister: actions/tag/tag-delete **[no 16]**
+- [x] `actions/clock/history` <- `/vcs/history.svg`, `/vcs/historyInline.svg`, `/expui/general/history.svg`, `/actions/searchWithHistory.svg`, `/expui/inline/searchHistory.svg`, `/general/history.svg`, `/inline/searchHistory.svg`, `/studio/icons/emulator/toolbar/snapshots.svg`; new: `/vcs/historyInlineHovered.svg`; sister: actions/clock/history
+- [x] `actions/clock/recent` <- `/resharper/DotProfiler/TempStorage.svg`, `/resharper/expui/DotProfiler/TempStorage.svg`; sister: actions/file/document-recent **[no 16]**
+- [x] `actions/draw/color-picker` <- `/ide/pipette.svg`, `/expui/image/colorPicker.svg`, `/resharper/DotTraceCore/UtrProfile.svg`, `/resharper/DotProfiler/ProfileSampling.svg`, `/image/colorPicker.svg`, `/resharper/Configurations/ProfileSampling.svg`; new: `/resharper/expui/DotTraceCore/UtrProfile.svg`, `/resharper/expui/DotProfiler/ProfileSampling.svg`; sister: actions/draw/color-picker
+- [x] `actions/draw/grid` <- `/graph/grid.svg`, `/expui/image/grid.svg`, `/image/grid.svg`; sister: actions/draw/grid
+- [x] `actions/zoom/zoom-in` <- `/graph/zoomIn.svg`, `/general/zoomIn.svg`, `/expui/image/zoomIn.svg`, `/image/zoomIn.svg`, `/general/zoomin.svg`; sister: actions/zoom/zoom-in **[no 16]**
+- [x] `actions/zoom/zoom-original` <- `/graph/actualZoom.svg`, `/expui/image/actualZoom.svg`, `/image/actualZoom.svg`, `/studio/icons/common/reset-zoom.svg`; sister: actions/zoom/zoom-original **[no 16]**
+- [x] `actions/zoom/zoom-out` <- `/graph/zoomOut.svg`, `/general/zoomOut.svg`, `/expui/image/zoomOut.svg`, `/image/zoomOut.svg`; sister: actions/zoom/zoom-out **[no 16]**
+- [x] `actions/localization/character-set` <- `/general/language.svg`, `/expui/general/language.svg`, `/general/inspectionsTypos.svg`, `/resharper/Services118n/Localization.svg`; new: `/expui/general/inspections/inspectionsTypos.svg`, `/resharper/expui/Services118n/Localization.svg`; sister: actions/localization/character-set
+- [x] `actions/selection/cursor` <- `/general/locate.svg`, `/studio/icons/layout-editor/toolbar/pan-tool.svg`; new: `/expui/general/locate.svg`; sister: actions/selection/arrow
+- [x] `actions/selection/select-all` <- `/actions/selectall.svg`, `/studio/icons/layout-editor/palette/constraint-layout.svg`; new: `/expui/actions/selectAll.svg`; sister: actions/selection/select-all
+- [x] `actions/selection/select-none` <- `/actions/unselectAll.svg`; new: `/actions/unselectall.svg`, `/expui/actions/unselectAll.svg`; sister: actions/selection/select-none
+- [x] `actions/sort/sort` <- `/runConfigurations/sortbyDuration.svg`; new: `/expui/runConfigurations/sortByDuration.svg`; sister: actions/sort/sort
+- [x] `actions/sort/sort-alphabetically` <- `/icons/IntelliSort.svg`, `/objectBrowser/sorted.svg`; new: `/icons/new/intelliSort.svg`, `/expui/objectBrowser/sortAlphabetically.svg`; sister: actions/sort/sort-2 **[no 16]**
+- [x] `objects/project/cpp-project` <- `/resharper/ProjectModel/CppProject.svg`; new: `/resharper/expui/ProjectModel/CppProject.svg`; sister: mime/cpp-project-file **[no 16]**
+- [x] `objects/project/database-project` <- `/resharper/ProjectModel/DatabaseProject.svg`; new: `/rider/TemplateDatabaseProject.svg`, `/rider/expui/TemplateDatabaseProject.svg`, `/resharper/expui/ProjectModel/DatabaseProject.svg`; sister: mime/database-project **[no 16]**
+- [x] `actions/im/chat` <- `/icons/toolWindowChat.svg`, `/icons/expui/toolWindowChat.svg`, `/icons/chat/chatMode.svg`, `/icons/expui/chat/chatMode.svg`; new: `/icons/aiAssistant.svg`, `/icons/toolWindowChat@20x20.svg`, `/icons/expui/toolWindowChat@20x20.svg`; sister: actions/comment/comment **[no 16]**
+- [x] `actions/table/table` <- `/icons/table.svg`, `/expui/nodes/dataTables.svg`, `/nodes/dataTables.svg`, `/studio/icons/layout-editor/palette/table-layout.svg`; new: `/nodes/DataTables.svg`, `/icons/expui/table.svg`; sister: actions/table/table
+- [x] `actions/database/database-changes` <- `/icons/expui/databaseChanges.svg`, `/icons/databaseChanges.svg`; new: `/icons/toolwindowDatabaseChanges.svg`, `/icons/expui/databaseChanges@20x20.svg`; sister: actions/vcs/vcs-diff-cvs-cervisia
+- [x] `actions/system/activities` <- `/icons/task.svg`, `/general/todoDefault.svg`, `/studio/icons/shell/filetree/activity.svg`; sister: actions/system/activities **[no 16]**
+- [x] `preferences/localization` <- `/general/localizationSettings.svg`, `/general/localization.svg`; sister: preferences/localization **[no 16]**
+- [x] `preferences/preferences` <- `/actions/properties.svg`; new: `/expui/actions/properties.svg`; sister: preferences/preferences **[no 16]**
+- [x] `actions/call/call-start` <- `/codeWithMe/cwmEnableCall.svg`, `/expui/codeWithMe/cwmEnableCall.svg`; sister: actions/call/call-start **[no 16]**
+- [x] `actions/layout/fit-content` <- `/general/fitContent.svg`; new: `/expui/image/fitContent.svg`; sister: actions/zoom/zoom-expand
+- [x] `actions/save/save-all` <- `/actions/menu-saveall.svg`; new: `/expui/general/save.svg`; sister: actions/save/save-all **[no 16]**
+- [x] `actions/tab/tab-new` <- `/actions/openNewTab.svg`; new: `/expui/general/openNewTab.svg`; sister: actions/tab/new-tab **[no 16]**
+- [x] `status/notification/notification-new` <- `/toolwindows/notificationsNew.svg`, `/toolwindows/notificationsNewImportant.svg`; sister: actions/notification/notification-active **[no 16]**
+- [x] `actions/menu/menu-more` <- `/actions/more.svg`, `/general/windowsMenu.svg`; sister: actions/menu/menu
+- [x] `actions/virtual-machine/virtual-machines` <- `/icons/expui/docker.svg`, `/icons/docker.svg`, `/studio/icons/shell/tool-windows/emulator.svg`, `/studio/icons/shell/tool-windows/emulator@20x20.svg`; sister: apps/virtual-machine-manager **[no 16]**
+- [x] `mime/font-file` <- `/studio/icons/shell/filetree/font-file.svg` **[other IDE]**; sister: mime/font-file-ttf
+- [x] `objects/calendar` <- `/studio/icons/layout-editor/palette/calendar-view.svg` **[other IDE]**; sister: objects/calendar **[no 16]**
+- [x] `actions/navigation/external-link` <- `/ide/externalLink.svg` **[other IDE]**; sister: actions/network/link
+- [x] `devices/cpu` <- `/icons/chat/model/brain.svg` **[other IDE]**; sister: devices/cpu
+- [x] `devices/keyboard` <- `/icons/chat/editMode.svg`, `/icons/expui/chat/editMode.svg` **[other IDE]**; sister: devices/keyboard **[no 16]**
 
 ## R08: Bring from the sister: devices, folder, window, favourites, network, draw, system, preferences, layout, tab, menu, alignment, map, shop, transform, video, view, status/audio
 
@@ -556,7 +556,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `mime/data-schema` <- `/nodes/dataSchema.svg`; new: `/expui/nodes/dataSchema.svg`
 - [ ] `mime/ignore-file` <- `/vcs/ignore_file.svg`; new: `/expui/fileTypes/ignored.svg`
 - [ ] `mime/java-file` <- `/fileTypes/java.svg`; new: `/expui/fileTypes/java.svg`, `/fileTypes/javaOutsideSource.svg`
-- [ ] `mime/kotlin-file` <- `/org/jetbrains/kotlin/idea/icons/kotlin_file.svg`
+- [ ] `mime/kotlin-file` <- `/org/jetbrains/kotlin/idea/icons/kotlin_file.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlin.svg`
 - [ ] `mime/missing-file` <- `/resharper/ProjectModel/MissingFile.svg`
 - [ ] `mime/properties-file` <- `/resharper/ProjectModel/ProjectPropertiesFile.svg`; new: `/resharper/expui/ProjectModel/ProjectPropertiesFile.svg`
 - [ ] `mime/target-file` <- `/resharper/ProjectModel/ProjectTargetFile.svg`; new: `/resharper/expui/ProjectModel/ProjectTargetFile.svg`

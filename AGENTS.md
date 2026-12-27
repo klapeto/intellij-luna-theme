@@ -128,6 +128,10 @@ Treat a family alike: all icons in `actions/step/` have none. Solid objects (a
 page, box, disc, window, glossy tile) keep it. If in doubt, compare both versions
 at 16 px.
 
+If lines stand beside a solid object, only the object has a shadow, as in
+`select-all` (dashed frame, pointer): mark the lines with `line()`. If the icon
+is still blurry at 16 px, leave the shadow out altogether, as in `text-wrap`.
+
 How to draw it:
 
 - It is a copy of the icon's **outer silhouette, including its

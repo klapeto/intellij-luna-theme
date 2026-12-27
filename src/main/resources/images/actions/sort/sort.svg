@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/sort/sort.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1420" y="-0.1523" width="1.2840" height="1.3047">
+   <feGaussianBlur stdDeviation="0.8728" />
+  </filter>
+  <linearGradient id="back24-linearGradient1698">
+   <stop id="back24-stop1694" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="back24-stop1696" offset="1" style="stop-color:#3e9ade;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back24-linearGradient1686">
+   <stop style="stop-color:#3e9ade;stop-opacity:1" offset="0" id="back24-stop1682" />
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="1" id="back24-stop1684" />
+  </linearGradient>
+  <linearGradient xlink:href="#back24-linearGradient1686" id="back24-linearGradient3213-36-7-7" x1="148.28523" y1="91.616898" x2="24.502649" y2="55.642925" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05857044,0,0,0.06254521,5.5648691,-1.4801985)" />
+  <linearGradient xlink:href="#back24-linearGradient1698" id="back24-linearGradient3205-2-0-8" x1="144.01686" y1="95.614014" x2="15.965919" y2="55.642925" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05857044,0,0,0.06254521,5.5648691,-1.4801985)" />
+  <linearGradient xlink:href="#back24-linearGradient1686" id="back24-linearGradient2019" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05857044,0,0,0.06254521,5.5648691,3.5198015)" x1="148.28523" y1="91.616898" x2="24.502649" y2="55.642925" />
+  <linearGradient xlink:href="#back24-linearGradient1698" id="back24-linearGradient2021" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05857044,0,0,0.06254521,5.5648691,3.5198015)" x1="144.01686" y1="95.614014" x2="15.965919" y2="55.642925" />
+  <linearGradient xlink:href="#back24-linearGradient1686" id="back24-linearGradient2065" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05857044,0,0,0.06254521,5.5648691,8.5198015)" x1="148.28523" y1="91.616898" x2="24.502649" y2="55.642925" />
+  <linearGradient xlink:href="#back24-linearGradient1698" id="back24-linearGradient2067" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05857044,0,0,0.06254521,5.5648691,8.5198015)" x1="144.01686" y1="95.614014" x2="15.965919" y2="55.642925" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <rect y="1.5" x="6.5" height="3" width="8" ry="0.41309968" rx="0.41309968" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+  <rect y="6.5" x="6.5" height="3" width="8" ry="0.41309968" rx="0.41309968" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+  <rect y="11.5" x="6.5" height="3" width="8" ry="0.41309968" rx="0.41309968" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+  <path d="M 4.2478377,1.6976061 5.9688103,10.548328 H 8.4273439 L 4.2478377,14.481981 0.06833049,10.548328 H 2.5268642 Z" style="fill:#000000;stroke-width:1.02617px;stroke-linejoin:miter;stroke-linecap:butt" />
+ </g>
+ <g id="back">
+  <rect y="1.5" x="6.5" height="3" width="8" id="back24-rect3197-8-7-3" style="fill:url(#back24-linearGradient3213-36-7-7);fill-opacity:1;fill-rule:evenodd;stroke:url(#back24-linearGradient3205-2-0-8);stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" ry="0.41309968" rx="0.41309968" />
+  <rect y="6.5" x="6.5" height="3" width="8" id="back24-rect3197-8-7-3-1" style="fill:url(#back24-linearGradient2019);fill-opacity:1;fill-rule:evenodd;stroke:url(#back24-linearGradient2021);stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" ry="0.41309968" rx="0.41309968" />
+  <rect y="11.5" x="6.5" height="3" width="8" id="back24-rect3197-8-7-3-3" style="fill:url(#back24-linearGradient2065);fill-opacity:1;fill-rule:evenodd;stroke:url(#back24-linearGradient2067);stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" ry="0.41309968" rx="0.41309968" />
+  <path id="back24-path880" d="M 4.2478377,1.6976061 5.9688103,10.548328 H 8.4273439 L 4.2478377,14.481981 0.06833049,10.548328 H 2.5268642 Z" style="fill:#019901;fill-opacity:1;stroke:none;stroke-width:1.02617px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+ </g>
+</svg>

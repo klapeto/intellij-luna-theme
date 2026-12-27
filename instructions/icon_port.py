@@ -16,6 +16,7 @@ A library for throwaway scripts in a scratch directory (see instructions/batch-i
     out.compose('mime/x', ['mime/y'], fit('mime/file', PAGE, 'page'), lift(fit('mime/y', (4, 6, 8, 8), 'ball', keep=['g3']), 'soft'))
                                                              # drawn here from parts, back to front
     out.no_shadow('mime/x')                                  # only for icons made of thin lines or letters
+    # line(obj)                                              an object of thin lines beside solid ones: no outer shadow
     out.finish()                                             # checks, shadows, review sheet
 
 `finish` writes <scratch>/flat/<name>.16.svg (no shadow, checked with the sister's
@@ -149,6 +150,13 @@ def lift(obj, style, left=False):
     return obj
 
 
+def line(obj):
+    """Mark an object made of thin lines or plain letters in an icon that also has solid ones:
+    it gets no outer shadow, the others do. For icons of lines only, use Port.no_shadow()."""
+    obj.set('data-line', '1')
+    return obj
+
+
 def _render(files, px):
     """Render many SVGs at once: [(svg, png)]"""
     def run(k):
@@ -228,6 +236,7 @@ class Port:
     def _black(obj):
         """Copy of the object with everything drawn in black."""
         g = copy.deepcopy(obj)
+        g.attrib.pop('data-inner', None)
         faint = {e.get('id') for e in g.iter() for s in e
                  if s.tag == ip._q('stop') and re.search(r'stop-opacity:\s*0?\.?[0-8]?\d*(;|$)', s.get('style') or '')
                  and float(re.search(r'stop-opacity:\s*([\d.]+)', s.get('style'))[1]) < .5}
@@ -329,15 +338,18 @@ class Port:
         tmp = pathlib.Path(ip._tmp)
         jobs, plan, inner = [], [], []
         for name, _, objs in self.icons:
+            lines = [o.attrib.pop('data-line', None) for o in objs]
             black = [self._black(o) for o in objs]
-            b = black[0]
+            solid = [q for q, l in zip(black, lines) if not l]
+            assert solid, f'{name} has only lines: use no_shadow()'
+            b = solid[0]
             if len(objs) > 1:                                     # one outer shadow for the whole icon
                 b = ET.Element(ip._q('g'))
-                b.extend(copy.deepcopy(black))
+                b.extend(copy.deepcopy(solid))
             for i, o in enumerate(objs):
                 if o.get('data-inner'):
                     low = ET.Element(ip._q('g'))
-                    low.extend(copy.deepcopy(black[:i]))
+                    low.extend(copy.deepcopy([q for q, l in zip(black[:i], lines) if not l] or black[:i]))
                     inner += [(o, black[i]), (None, low)]
             n, k = len(list(_shapes(b))), len(plan)
             plan.append((objs[0], b, n))
