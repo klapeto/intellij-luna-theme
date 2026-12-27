@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/folder/folders.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="folders-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="folders19-linearGradient2067">
+   <stop style="stop-color:#edba42;stop-opacity:1" offset="0" id="folders19-stop2063" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="folders19-stop2065" />
+  </linearGradient>
+  <linearGradient id="folders19-linearGradient2059">
+   <stop id="folders19-stop2055" offset="0" style="stop-color:#ffd56f;stop-opacity:1" />
+   <stop style="stop-color:#fffe98;stop-opacity:1" offset="0.5" id="folders19-stop2100" />
+   <stop id="folders19-stop2057" offset="1" style="stop-color:#ffffe0;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient y2="2.6076741" x2="-17.701683" y1="6.4752192" x1="-17.669527" gradientTransform="translate(-2.8588687,0.17215515)" gradientUnits="userSpaceOnUse" id="folders19-linearGradient2474" xlink:href="#folders19-linearGradient2067" />
+  <linearGradient y2="4.7845073" x2="-8.9786987" y1="9.2108154" x1="-8.9786987" gradientTransform="translate(12.303124,-6.8791662)" gradientUnits="userSpaceOnUse" id="folders19-linearGradient2476" xlink:href="#folders19-linearGradient2059" />
+  <linearGradient y2="2.6076741" x2="-17.701683" y1="6.4752192" x1="-17.669527" gradientTransform="translate(-2.8588687,0.17215515)" gradientUnits="userSpaceOnUse" id="folders19-linearGradient2707" xlink:href="#folders19-linearGradient2067" />
+  <linearGradient y2="4.7845073" x2="-8.9786987" y1="9.2108154" x1="-8.9786987" gradientTransform="translate(12.303124,-6.8791662)" gradientUnits="userSpaceOnUse" id="folders19-linearGradient2709" xlink:href="#folders19-linearGradient2059" />
+ </defs>
+ <g id="folders-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#folders-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.05889,0.05889) translate(-127.3600,-126.2933)">
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(20.145447,0,0,20.145447,-241.19096,0.07788531)">
+     <g transform="translate(14.193553,5.5439087)">
+      <g transform="translate(23.486645,-6.2490976)">
+       <path d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+      <g>
+       <path d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+     <g transform="translate(15.978674,8.6813025)">
+      <g transform="translate(23.486645,-6.2490976)">
+       <path d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+      <g>
+       <path d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" style="fill:none;stroke:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="folders">
+  <g transform="translate(7.5000,7.5000) scale(0.05889,0.05889) translate(-127.3600,-126.2933)">
+   <g id="folders19-layer1" transform="translate(-12.567709)">
+    <g transform="matrix(20.145447,0,0,20.145447,-241.19096,0.07788531)" id="folders19-g2829">
+     <g transform="translate(14.193553,5.5439087)" id="folders19-g2098-0">
+      <g transform="translate(23.486645,-6.2490976)" id="folders19-g1722-8-6">
+       <path style="fill:url(#folders19-linearGradient2474);fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" id="folders19-path1612-5-2" />
+       <path style="fill:none;stroke:#fff9ec;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -16.85445,1.6049866 -4.097077,0.5457765 -0.808525,-1.0448296 -2.372049,0.2387808 -0.566354,1.0096419 0.386861,7.292457" id="folders19-path1624-0-9" />
+       <path id="folders19-path1717-6-9" d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" style="fill:none;fill-opacity:1;stroke:#cc9900;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+      <g id="folders19-g2087-0">
+       <path id="folders19-path2053-8" d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" style="fill:url(#folders19-linearGradient2476);fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path id="folders19-path2078-1" d="M 6.7787644,-2.9991427 6.8791672,1.7197917" style="fill:none;fill-opacity:1;stroke:#ffcc66;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+       <path id="folders19-path2069-3" d="M 8.9557637,-3.3314624 5.4239575,-2.7781246 4.4382106,-2.5364043 3.420221,-1.7456038 1.2809255,-1.4865007 0.60341842,-1.0363302 -0.74769771,3.5836178" style="fill:none;stroke:#fff9ec;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+       <path style="fill:none;fill-opacity:1;stroke:#cc9900;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" id="folders19-path2071-1" />
+      </g>
+     </g>
+     <g id="folders19-g2098-0-3" transform="translate(15.978674,8.6813025)">
+      <g id="folders19-g1722-8-6-9" transform="translate(23.486645,-6.2490976)">
+       <path id="folders19-path1612-5-2-1" d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" style="fill:url(#folders19-linearGradient2707);fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path id="folders19-path1624-0-9-9" d="m -16.85445,1.6049866 -4.097077,0.5457765 -0.808525,-1.0448296 -2.372049,0.2387808 -0.566354,1.0096419 0.386861,7.292457" style="fill:none;stroke:#fff9ec;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path style="fill:none;fill-opacity:1;stroke:#cc9900;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -17.014076,1.3627803 -3.83646,0.5291665 -0.79375,-1.05833323 -2.645833,0.26458333 -0.661459,1.190625 0.396876,7.6729167 7.9375,-1.984375 -0.132291,-6.3500001 z" id="folders19-path1717-6-9-6" />
+      </g>
+      <g id="folders19-g2087-0-9">
+       <path style="fill:url(#folders19-linearGradient2709);fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" id="folders19-path2053-8-3" />
+       <path style="fill:none;fill-opacity:1;stroke:#ffcc66;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 6.7787644,-2.9991427 6.8791672,1.7197917" id="folders19-path2078-1-3" />
+       <path style="fill:none;stroke:#fff9ec;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 8.9557637,-3.3314624 5.4239575,-2.7781246 4.4382106,-2.5364043 3.420221,-1.7456038 1.2809255,-1.4865007 0.60341842,-1.0363302 -0.74769771,3.5836178" id="folders19-path2069-3-8" />
+       <path id="folders19-path2071-1-0" d="M 0.39687396,-1.1906244 1.190624,-1.7197914 3.3072911,-1.9843747 4.3656244,-2.7781247 5.4239577,-3.042708 8.863541,-3.5718747 9.1281246,-3.042708 6.879166,1.7197922 -1.058333,3.7041668 Z" style="fill:none;fill-opacity:1;stroke:#cc9900;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

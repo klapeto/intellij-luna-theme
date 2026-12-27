@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: stroke-exception: single arrow glyph -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/expand.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="expand-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="expand2-linearGradient915">
+   <stop id="expand2-stop911" offset="0" style="stop-color:#abbfe6;stop-opacity:1" />
+   <stop id="expand2-stop913" offset="1" style="stop-color:#a7bce5;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="expand2-linearGradient1478">
+   <stop id="expand2-stop1474" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="0.5" id="expand2-stop1102" />
+   <stop id="expand2-stop1476" offset="1" style="stop-color:#e1e6f1;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(19.701793,0,0,19.701793,-237.96424,-2.9255366)" gradientUnits="userSpaceOnUse" y2="2.2426066" x2="14.686382" y1="10.295283" x1="23.392481" id="expand2-linearGradient917" xlink:href="#expand2-linearGradient915" />
+  <radialGradient gradientTransform="matrix(0.81483215,1.2497799,-0.8376847,0.54615414,62.415474,-76.076998)" gradientUnits="userSpaceOnUse" r="122.18085" fy="56.517151" fx="81.395996" cy="56.517151" cx="81.395996" id="expand2-radialGradient1100" xlink:href="#expand2-linearGradient1478" />
+ </defs>
+ <g id="expand-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#expand-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.33304,0.33304) translate(-22.5200,-22.5200)">
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(0.18828452,0,0,0.18828452,9.696643,-0.50476205)">
+     <circle r="112" cx="134.74855" cy="122.18085" style="fill:#000000;stroke:#000000;stroke-width:15;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="expand">
+  <g transform="translate(7.5000,7.5000) scale(0.33304,0.33304) translate(-22.5200,-22.5200)">
+   <g id="expand2-layer1" transform="translate(-12.567709)">
+    <g transform="matrix(0.18828452,0,0,0.18828452,9.696643,-0.50476205)" id="expand2-g1140">
+     <circle r="112" style="fill:url(#expand2-radialGradient1100);fill-opacity:1;stroke:url(#expand2-linearGradient917);stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="expand2-path1464" cx="134.74855" cy="122.18085" />
+     <g id="expand2-g1132">
+      <path id="expand2-path1519" d="M 134.74856,124.82088 95.542994,84.35891" style="fill:none;fill-opacity:1;stroke:#003ca5;stroke-width:20.4625;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:none;fill-opacity:1;stroke:#003ca5;stroke-width:20.4625;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 134.74856,124.82088 173.95411,84.35891" id="expand2-path1519-6" />
+      <path style="fill:none;fill-opacity:1;stroke:#003ca5;stroke-width:20.4625;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 134.74856,179.05783 95.542994,138.59586" id="expand2-path1519-67" />
+      <path id="expand2-path1519-6-5" d="m 134.74856,179.05783 39.20555,-40.46197" style="fill:none;fill-opacity:1;stroke:#003ca5;stroke-width:20.4625;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

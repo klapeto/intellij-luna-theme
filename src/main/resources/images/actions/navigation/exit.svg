@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: stroke-exception: single cross glyph -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/exit.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="exit-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient spreadMethod="pad" r="819.20001" id="exit1-gradient0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.0209,0,0,0.0209,-6.1,-6.25)" cy="0" cx="0">
+   <stop id="exit1-stop10" stop-color="#ff837d" offset="0.0" />
+   <stop id="exit1-stop12" stop-color="#e13300" offset="0.5843137254901961" />
+   <stop id="exit1-stop14" stop-color="#ab2200" offset="1.0" />
+  </radialGradient>
+ </defs>
+ <g id="exit-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#exit-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.32609,0.32609) translate(-23.0000,-23.0000)">
+   <g transform="matrix(2.0131291,0,0,2.0131291,24.560175,24.660827)">
+    <path d="m 9.55,-11.1 q 0.6,0.6 0.6,1.55 V 7.95 Q 10.15,8.85 9.5,9.5 8.9,10.1 8,10.1 H -9.5 q -0.95,0 -1.55,-0.65 -0.65,-0.6 -0.65,-1.5 v -17.5 q 0,-0.95 0.65,-1.55 0.6,-0.65 1.55,-0.65 H 8 q 0.9,0 1.55,0.65" style="fill:#000000;fill-rule:evenodd" />
+    <path d="m 9.55,-11.1 q 0.6,0.6 0.6,1.55 V 7.95 Q 10.15,8.85 9.5,9.5 8.9,10.1 8,10.1 H -9.5 q -0.95,0 -1.55,-0.65 -0.65,-0.6 -0.65,-1.5 v -17.5 q 0,-0.95 0.65,-1.55 0.6,-0.65 1.55,-0.65 H 8 q 0.9,0 1.55,0.65 z" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="exit">
+  <g transform="translate(7.5000,7.5000) scale(0.32609,0.32609) translate(-23.0000,-23.0000)">
+   <g id="exit1-g8" transform="matrix(2.0131291,0,0,2.0131291,24.560175,24.660827)">
+    <path style="fill:url(#exit1-gradient0)" id="exit1-path2" stroke="none" fill-rule="evenodd" fill="url(#exit1-gradient0)" d="m 9.55,-11.1 q 0.6,0.6 0.6,1.55 V 7.95 Q 10.15,8.85 9.5,9.5 8.9,10.1 8,10.1 H -9.5 q -0.95,0 -1.55,-0.65 -0.65,-0.6 -0.65,-1.5 v -17.5 q 0,-0.95 0.65,-1.55 0.6,-0.65 1.55,-0.65 H 8 q 0.9,0 1.55,0.65" />
+    <path id="exit1-path4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke="#ffffff" fill="none" d="m 9.55,-11.1 q 0.6,0.6 0.6,1.55 V 7.95 Q 10.15,8.85 9.5,9.5 8.9,10.1 8,10.1 H -9.5 q -0.95,0 -1.55,-0.65 -0.65,-0.6 -0.65,-1.5 v -17.5 q 0,-0.95 0.65,-1.55 0.6,-0.65 1.55,-0.65 H 8 q 0.9,0 1.55,0.65 z" />
+    <path id="exit1-path6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke="#ffffff" fill="none" d="M -6.1,-6.25 -0.75,-0.8 4.5,-6.3 M 4.45,4.55 -0.75,-0.8 -5.9,4.55" />
+   </g>
+  </g>
+ </g>
+</svg>

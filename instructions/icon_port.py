@@ -35,6 +35,7 @@ import numpy as np                                                         # noq
 from PIL import Image, ImageDraw                                           # noqa: E402
 
 BLUR, OPACITY, OFFSET = .030625, .75, .5     # images/Values.txt, see AGENTS.md "Shadow"
+GLYPH = (.3, 2.5)                            # strokes of a very simple icon, see compose(glyph=)
 PAGE = (1.5, 0, 12, 15)                      # where a file page sits
 SHEET = 'M2.5,1 h7.76 l2.24,2.8 V14 h-10 z'  # its surface, inside the border
 _picked = [0]
@@ -106,7 +107,7 @@ def split(name, front, box=(0, 0, 15, 15), drop=()):
     return out
 
 
-def whole(name, id, keep=(), drop=()):
+def whole(name, id, keep=(), drop=(), strokes=ip.STROKES_16):
     """A 16 px sister icon, or some elements of it, exactly where they are."""
     r, vb = ip.load(pick(name, keep, drop))
     assert vb[2] == vb[3] == 16, f'{name} is not a 16 px drawing'
@@ -114,11 +115,11 @@ def whole(name, id, keep=(), drop=()):
     r = ip._prefix(r, f'{id}{ip._count[0]}-')
     g = ET.Element(ip._q('g'), {'id': id})
     g.extend(list(r))
-    ip._clamp(g, 1, *ip.STROKES_16)
+    ip._clamp(g, 1, *strokes)
     return g
 
 
-def grow(*objects):
+def grow(*objects, strokes=ip.STROKES_16):
     """The objects enlarged together to the full 15 px, for sister icons that are a bit small."""
     f = os.path.join(ip._tmp, f'grow{ip._count[0]}')
     pathlib.Path(f + '.svg').write_text(Port._svg(None, objects))
@@ -130,7 +131,7 @@ def grow(*objects):
         i = ET.SubElement(g, ip._q('g'), {'transform': f'translate(7.5,7.5) scale({k:.5f}) translate({-(x + w / 2):.4f},{-(y + h / 2):.4f})'})
         i.append(copy.deepcopy(o))
         i[0].attrib.pop('id')
-        ip._clamp(g, 1, *ip.STROKES_16)
+        ip._clamp(g, 1, *strokes)
         out.append(g)
     return out
 
@@ -169,24 +170,29 @@ class Port:
         self.date = date or datetime.date.today().isoformat()
         self.icons, self.badges = [], {}
 
-    def icon(self, name, sister, top=(), drop=(), then=(), full=False, inner=None, left=False):
+    def icon(self, name, sister, top=(), drop=(), then=(), full=False, inner=None, left=False, glyph=None):
         """The sister's 16 px icon. top, then: ids that form a second and a third object in front.
-        full: enlarge it to 15 px. inner, left: internal shadow of these objects, see lift()."""
+        full: enlarge it to 15 px. inner, left: internal shadow of these objects, see lift(). glyph: see compose()."""
         src = source(sister)
         ids = [e.get('id') for e in ip.load(src)[0].iter()]
         for i in [*top, *drop, *then]:
             assert i in ids, f'{src} has no {i}'
-        objs = [whole(src, 'back', drop=[*drop, *top, *then])]
-        objs += [whole(src, n, keep=k, drop=drop) for n, k in (('front', top), ('top', then)) if k]
-        objs = grow(*objs) if full else objs
+        w = GLYPH if glyph else ip.STROKES_16
+        objs = [whole(src, 'back', drop=[*drop, *top, *then], strokes=w)]
+        objs += [whole(src, n, keep=k, drop=drop, strokes=w) for n, k in (('front', top), ('top', then)) if k]
+        objs = grow(*objs, strokes=w) if full else objs
         if inner:
             objs = [objs[0]] + [lift(q, inner, left) for q in objs[1:]]
-        self.compose(name, [sister], *objs)
+        self.compose(name, [sister], *objs, glyph=glyph)
 
-    def compose(self, name, sisters, *objects, badge=None):
+    def compose(self, name, sisters, *objects, badge=None, glyph=None):
         """An icon from <g> parts, back to front; sisters: where they come from.
-        badge: corner of a small overlay mark, such as 'top-right'; it may be smaller than 15 px."""
+        badge: corner of a small overlay mark, such as 'top-right'; it may be smaller than 15 px.
+        glyph: reason why a very simple icon keeps strokes over 1 px, such as 'single arrow glyph';
+        fit() its parts with strokes=GLYPH (guide 6.4)."""
         self.icons.append((name, sisters, objects))
+        if glyph:
+            self.badges[name] = f'<!-- luna: stroke-exception: {glyph} -->'
         if badge:
             self.badges[name] = f'<!-- luna: size-exception: overlay badge, {badge} -->'
 

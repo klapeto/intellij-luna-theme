@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R05: 33 navigation, device, folder, player, test and window icons — new, mapping; 2 icons changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R05"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/folder/folder-move` <- `actions/folder/move-file`
+  - `actions/folder/folder-open` <- `actions/folder/folder-open-2.16`
+  - `actions/folder/folders` <- `actions/folder/folders`
+  - `actions/folder/import` <- `actions/file/document-import.16`
+  - `actions/folder/new-folder` <- `actions/folder/folder-new.16`
+  - `actions/navigation/exit` <- `actions/navigation/exit`
+  - `actions/navigation/expand` <- `actions/navigation/expand`
+  - `actions/navigation/move-back` <- `actions/navigation/go-previous.16`
+  - `actions/navigation/move-down` <- `actions/navigation/go-down.16`
+  - `actions/navigation/move-forward` <- `actions/navigation/go-next.16`
+  - `actions/navigation/move-up` <- `actions/navigation/go-up.16`
+  - `actions/navigation/scroll-sync` <- `actions/window/synchronize-scrolling`
+  - `actions/player/pause` <- `actions/player/pause.16`
+  - `actions/player/play-first` <- `actions/player/skip-backwards.16`
+  - `actions/player/skip-forward` <- `actions/player/skip-forward.16`
+  - `actions/player/start` <- `actions/player/start.16`
+  - `actions/player/stop` <- `actions/player/stop.16`
+  - `actions/test/coverage` <- `preferences/security.16`
+  - `actions/test/unit-test` <- `actions/code/unit-test.16`
+  - `actions/window/split-vertically` <- `actions/window/split-vertically.16`
+  - `actions/window/swap-panels` <- `actions/window/swap-panels.16`
+  - `actions/window/view-list-tree` <- `actions/window/view-list-tree.16`
+  - `actions/window/view-right-new` <- `actions/window/view-right-new.16`
+  - `actions/window/window` <- `actions/window/window.16`
+  - `devices/cellphone` <- `devices/cellphone`
+  - `devices/dram` <- `devices/dram`
+  - `devices/hard-disk` <- `devices/hard-disk`
+  - `devices/hardware` <- `devices/hardware.16`
+  - `devices/microphone` <- `devices/microphone.16`
+  - `devices/mouse` <- `devices/mouse`
+  - `devices/power-save` <- `preferences/preferences-system-power-management.16`
+  - `devices/server-stopped` <- `status/virtual-machine/state_shutoff`
+  - `devices/server` <- `devices/server`
+  - The sister has no 16 px version of eleven of them; these are the master, scaled: `exit`, `expand`, `scroll-sync`, `cellphone`, `dram`, `hard-disk`, `mouse`, `server`, `server-stopped`, `folder-move`, `folders`.
+  - The four `move-*` icons are 16 px wide in the sister and are reduced to 15 px. `microphone` and `unit-test` are fitted to 15 px.
+- **Changed:** `actions/code/thread` (R02) and `actions/navigation/collapse` (R04). `icon_port.py` had cut their lines to 1 px; they have the sister's width again.
+- **Shadow:** one outer shadow per icon. Internal shadows, blurred, where the sister has them: `server-stopped`, `split-vertically`, `view-right-new`.
+- **Mappings:** 205, all paths of R05. `split-horizontally` is merged into `view-right-new`, and `view-tree` into `view-list-tree`. Also `/progress/pause.svg` -> `actions/player/pause`, which was open since R01.
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors for all 35. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** very simple icons with lines over 1 px carry the stroke-exception line (guide 6.4): `exit`, `expand`, `collapse`, `move-back`, `move-down`, `move-forward`, `move-up`, `pause`, `play-first`, `skip-forward`, `thread`. Outlines thinner than 0.3 px in the sister are 0.3 px here.
+- **Tool:** `icon_port.py` has the option `glyph` for this exception.
+
 ### 2026-12-27 — Shadows of 39 layered icons of R01 to R04 — changed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

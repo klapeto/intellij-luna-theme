@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: stroke-exception: single arrow glyph -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/go-previous.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient xlink:href="#back3-linearGradient1478" id="back3-linearGradient1492" x1="-0.79375196" y1="7.9375" x2="-4.233335" y2="3.8364582" gradientUnits="userSpaceOnUse" gradientTransform="matrix(8.1767584,0,0,8.1767584,57.661193,-24.136396)" />
+  <linearGradient id="back3-linearGradient1478">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="back3-stop1474" />
+   <stop id="back3-stop1496" offset="0.78260881" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop style="stop-color:#ccf4cc;stop-opacity:1" offset="1" id="back3-stop1476" />
+  </linearGradient>
+  <linearGradient xlink:href="#back3-linearGradient1" id="back3-linearGradient2" x1="75.965782" y1="22.114531" x2="232.74486" y2="210.99713" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.18749998,0,0,0.18749998,10.211261,1.937151e-6)" />
+  <linearGradient id="back3-linearGradient1">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="back3-stop1" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="back3-stop2" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="translate(7.5,7.5) scale(0.93750) translate(-8.0000,-8.0000)">
+   <g>
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(0.3229239,0,0,0.32292392,8.759122,0.24982532)">
+      <circle r="23.256912" cy="24.000002" cx="36.567707" style="fill:#000000;stroke:#000000;stroke-width:3.03345;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(7.5,7.5) scale(0.93750) translate(-8.0000,-8.0000)">
+   <g>
+    <g transform="translate(-12.567709)" id="back3-layer1">
+     <g id="back3-g891" transform="matrix(0.05923479,0,0,0.05923479,12.241208,0.41794423)">
+      <g style="fill:none;fill-opacity:1" transform="matrix(43.609383,0,0,43.609383,-93.083203,-125.84295)" id="back3-g1541">
+       <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="back3-path1519" />
+       <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="back3-path1521" />
+       <path id="back3-path1519-6" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+     </g>
+     <g id="back3-g2" transform="matrix(0.3229239,0,0,0.32292392,8.759122,0.24982532)">
+      <circle r="23.256912" cy="24.000002" cx="36.567707" id="back3-path1464" style="fill:url(#back3-linearGradient1492);fill-opacity:1;stroke:url(#back3-linearGradient2);stroke-width:3.03345;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <g style="fill:none;fill-opacity:1" transform="matrix(8.1767585,0,0,8.1767585,-7.2418377,-23.595549)" id="back3-g1541-3">
+       <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="back3-path1519-67" />
+       <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="back3-path1521-5" />
+       <path id="back3-path1519-6-3" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.79375;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
