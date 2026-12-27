@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/text/text-frame-link.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back24-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-link-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-link-on">
+   <path d="M 0.051 0.051 L 0.051 14.949 L 5.949 14.949 L 5.949 0.051 L 0.051 0.051 z M 9.051 0.051 L 9.051 14.949 L 14.949 14.949 L 14.949 0.051 L 9.051 0.051 z " />
+  </clipPath>
+  <linearGradient id="front-link25-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="0.5" y="0.5" width="5" height="14" style="fill:#000000;stroke:#000000;stroke-width:0.9" />
+   </g>
+   <g>
+    <rect x="9.5" y="0.5" width="5" height="14" style="fill:#000000;stroke:#000000;stroke-width:0.9" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="rotate(90 7.8 10.6)">
+     <path d="M7.8 6.6 L10.8 10.399999999999999 H8.9 V14.6 H6.699999999999999 V10.399999999999999 H4.8 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-frame-1">
+   <rect x="0.5" y="0.5" width="5" height="14" style="fill:url(#back24-a);stroke:#0066cc;stroke-width:0.9" />
+   <path d="M1.5 3.5 H4.5 M1.5 6.5 H4.5" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+  </g>
+  <g id="back24-frame-2">
+   <rect x="9.5" y="0.5" width="5" height="14" style="fill:url(#back24-a);stroke:#0066cc;stroke-width:0.9" />
+  </g>
+ </g>
+ <g id="front-link-inner" clip-path="url(#front-link-on)">
+  <path d="M 4.501 10.41 A 0.3 0.3 0 0 0 4.802 10.699 L 6.401 10.699 L 6.401 14.599 A 0.3 0.3 0 0 0 6.7 14.9 L 8.901 14.9 A 0.3 0.3 0 0 0 9.2 14.599 L 9.2 10.699 L 10.802 10.699 A 0.3 0.3 0 0 0 11.036 10.214 L 8.036 6.414 A 0.3 0.3 0 0 0 7.565 6.414 L 4.565 10.214 A 0.3 0.3 0 0 0 4.501 10.41 z " transform="translate(0.5,0.4) rotate(90 7.8 10.6)" style="opacity:0.5;filter:url(#front-link-lift)" />
+ </g>
+ <g id="front-link">
+  <g id="front-link25-link">
+   <g transform="rotate(90 7.8 10.6)">
+    <path d="M7.8 6.6 L10.8 10.399999999999999 H8.9 V14.6 H6.699999999999999 V10.399999999999999 H4.8 z" style="fill:url(#front-link25-g);stroke:#006600;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

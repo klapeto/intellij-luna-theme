@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/method-implemented.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back1-interface4-linearGradient4">
+   <stop id="back1-interface4-stop3" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="back1-interface4-stop4" offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-interface4-linearGradient2">
+   <stop id="back1-interface4-stop1" offset="0" style="stop-color:#0099ff;stop-opacity:1" />
+   <stop id="back1-interface4-stop2" offset="1" style="stop-color:#99ccff;stop-opacity:0" />
+  </linearGradient>
+  <linearGradient id="back1-interface4-linearGradient1260">
+   <stop id="back1-interface4-stop1256" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="back1-interface4-stop1258" offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-interface4-linearGradient1214">
+   <stop id="back1-interface4-stop1210" offset="0" style="stop-color:#0099ff;stop-opacity:1" />
+   <stop id="back1-interface4-stop1212" offset="1" style="stop-color:#99ccff;stop-opacity:0" />
+  </linearGradient>
+  <linearGradient id="back1-interface4-linearGradient1144">
+   <stop id="back1-interface4-stop1140" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0.5" id="back1-interface4-stop1148" />
+   <stop id="back1-interface4-stop1150" offset="0.94999999" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="back1-interface4-stop1142" offset="1" style="stop-color:#0099ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-interface4-linearGradient986">
+   <stop id="back1-interface4-stop982" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0.5" id="back1-interface4-stop992" />
+   <stop id="back1-interface4-stop984" offset="1" style="stop-color:#0099ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="158.32126" x2="156.42662" y1="153.6647" x1="151.61974" id="back1-interface4-linearGradient980" xlink:href="#back1-interface4-linearGradient1260" gradientTransform="matrix(0.45856874,0,0,0.45856874,-56.227933,-63.766008)" />
+  <radialGradient gradientTransform="matrix(0.35943522,0.35487409,-0.32218,0.32632091,8.6303512,-97.394659)" gradientUnits="userSpaceOnUse" r="4" fy="154.3755" fx="153.03362" cy="154.3755" cx="153.03362" id="back1-interface4-radialGradient990" xlink:href="#back1-interface4-linearGradient986" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="160.86139" x2="180.10364" y1="151.3634" x1="162.5125" id="back1-interface4-linearGradient1146" xlink:href="#back1-interface4-linearGradient1144" gradientTransform="matrix(0.45856874,0,0,0.45856874,-56.022189,-63.766008)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="156.5" x2="182.5677" y1="156.5" x1="161.5677" id="back1-interface4-linearGradient1180" xlink:href="#back1-interface4-linearGradient4" gradientTransform="matrix(0.45856874,0,0,0.45856874,-56.227933,-63.766008)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="156" x2="180.0677" y1="156" x1="181.5677" id="back1-interface4-linearGradient1216" xlink:href="#back1-interface4-linearGradient2" gradientTransform="matrix(0.45856874,0,0,0.45856874,-56.464283,-63.70027)" />
+  <linearGradient gradientTransform="matrix(0,0.45856874,-0.45856874,0,92.858578,-73.202965)" xlink:href="#back1-interface4-linearGradient1214" id="back1-interface4-linearGradient1216-6" x1="181.85866" y1="156" x2="180.0677" y2="156" gradientUnits="userSpaceOnUse" />
+  <filter id="front-arrow-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-arrow-on">
+   <path d="M 18.985 5.249 C 18.343 5.249 17.819 5.777 17.819 6.419 L 17.819 7.235 L 16.199 7.235 C 15.967 6.474 15.257 5.916 14.423 5.916 C 13.401 5.916 12.568 6.749 12.568 7.771 C 12.568 8.792 13.401 9.625 14.423 9.625 C 15.291 9.625 16.023 9.023 16.224 8.216 L 17.819 8.216 L 17.819 9.581 C 17.819 10.224 18.343 10.751 18.985 10.751 L 26.151 10.751 C 26.793 10.751 27.318 10.224 27.318 9.581 L 27.318 6.419 C 27.318 5.777 26.793 5.249 26.151 5.249 L 18.985 5.249 z " transform="translate(7.5000,2.7939) scale(1.01718,1.01718) translate(-7.3733,-8.0000) translate(-12.567709)" />
+  </clipPath>
+  <linearGradient id="front-arrow2-arrow5-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,2.7939) scale(1.01718,1.01718) translate(-7.3733,-8.0000)">
+     <g transform="translate(-12.567709)">
+      <path d="m 18.067709,7.7261648 h -3" style="fill:#000000;stroke:#000000;stroke-width:0.98311;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      <rect width="9" height="5" x="18.067709" y="5.5" rx="0.9171375" ry="0.9171375" style="fill:#000000;stroke-width:0.459;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <circle cx="14.4227" cy="7.7707152" r="1.6049906" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <rect ry="0.9171375" rx="0.9171375" y="5.5" x="18.067709" height="5" width="9" style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.1364,10.7500) scale(0.08586,0.08586) translate(-50.0000,-50.5000)">
+     <path d="M32 4 V48 H8 L50 97 L92 48 H68 V4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-interface">
+   <g transform="translate(7.5000,2.7939) scale(1.01718,1.01718) translate(-7.3733,-8.0000)">
+    <g transform="translate(-12.567709)" id="back1-interface4-layer1">
+     <path style="fill:#0066cc;fill-opacity:1;stroke:#003399;stroke-width:0.98311;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 18.067709,7.7261648 h -3" id="back1-interface4-path968" />
+     <rect style="fill:url(#back1-interface4-linearGradient1146);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.459;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="back1-interface4-rect964" width="9" height="5" x="18.067709" y="5.5" rx="0.9171375" ry="0.9171375" />
+     <circle style="fill:url(#back1-interface4-radialGradient990);fill-opacity:1;fill-rule:evenodd;stroke:url(#back1-interface4-linearGradient980);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="back1-interface4-path972" cx="14.4227" cy="7.7707152" r="1.6049906" />
+     <path style="fill:#0099ff;stroke:url(#back1-interface4-linearGradient1216);stroke-width:0.98311;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 26.567709,9.8290272 V 6.5" id="back1-interface4-path1208" />
+     <path id="back1-interface4-path1208-3" d="m 18.756109,9.8290272 7.8116,0" style="fill:#ced4e0;fill-opacity:1;stroke:url(#back1-interface4-linearGradient1216-6);stroke-width:0.98311;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <rect ry="0.9171375" rx="0.9171375" y="5.5" x="18.067709" height="5" width="9" id="back1-interface4-rect1218" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#back1-interface4-linearGradient1180);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-arrow-inner" clip-path="url(#front-arrow-on)">
+  <path d="M 32.01 1.001 A 3 3 0 0 0 29.008 4.004 L 29.008 44.995 L 8.011 44.995 A 3 3 0 0 0 5.714 49.954 L 47.729 98.953 A 3 3 0 0 0 52.278 98.953 L 94.271 49.954 A 3 3 0 0 0 91.996 44.995 L 71 44.995 L 71 4.004 A 3 3 0 0 0 67.997 1.001 L 32.01 1.001 z " transform="translate(0.5,0.4) translate(11.1364,10.7500) scale(0.08586,0.08586) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#front-arrow-lift)" />
+ </g>
+ <g id="front-arrow">
+  <g id="front-arrow2-arrow">
+   <g transform="translate(11.1364,10.7500) scale(0.08586,0.08586) translate(-50.0000,-50.5000)">
+    <path d="M32 4 V48 H8 L50 97 L92 48 H68 V4 z" style="fill:url(#front-arrow2-arrow5-a);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

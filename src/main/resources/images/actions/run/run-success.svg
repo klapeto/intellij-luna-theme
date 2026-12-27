@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/run/run-success.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back10-triangle27-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-checkmark-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-checkmark-on">
+   <path d="M 14.023 1.498 A 3.5 3.5 0 0 0 12.261 1.964 A 3.5 3.5 0 0 0 10.499 4.994 L 10.499 95.003 A 3.5 3.5 0 0 0 15.785 98.006 L 91.781 53.008 A 3.5 3.5 0 0 0 91.781 46.989 L 15.785 1.992 A 3.5 3.5 0 0 0 14.023 1.498 z " transform="translate(5.7500,6.7199) scale(0.13855,0.13855) translate(-52.0000,-50.0000)" />
+  </clipPath>
+  <linearGradient id="front-checkmark11-checkmark28-linearGradient1">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="front-checkmark11-checkmark28-stop1" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="front-checkmark11-checkmark28-stop2" />
+  </linearGradient>
+  <linearGradient xlink:href="#front-checkmark11-checkmark28-linearGradient1478" id="front-checkmark11-checkmark28-linearGradient1492" x1="-0.79375196" y1="7.9375" x2="-4.233335" y2="3.8364582" gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.665711,0,0,7.665711,54.842832,-22.627876)" />
+  <linearGradient id="front-checkmark11-checkmark28-linearGradient1478">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="front-checkmark11-checkmark28-stop1474" />
+   <stop id="front-checkmark11-checkmark28-stop1496" offset="0.78260881" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop style="stop-color:#ccf4cc;stop-opacity:1" offset="1" id="front-checkmark11-checkmark28-stop1476" />
+  </linearGradient>
+  <linearGradient xlink:href="#front-checkmark11-checkmark28-linearGradient1" id="front-checkmark11-checkmark28-linearGradient2" x1="23.637651" y1="3.9328227" x2="51.415421" y2="36.92701" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.7500,6.7199) scale(0.13855,0.13855) translate(-52.0000,-50.0000)">
+     <path d="M14 5 L90 50 L14 95 z" style="fill:#000000;stroke:#000000;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0000,11.0000) scale(0.53004,0.53004) translate(-7.5467,-7.5467)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)">
+       <circle r="21.803354" cy="22.5" cx="35.067707" style="fill:#000000;stroke-width:1.39329;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <circle r="21.803354" cy="22.5" cx="35.067707" style="fill:none;stroke:#000000;stroke-width:3.09783;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back10-triangle">
+   <g transform="translate(5.7500,6.7199) scale(0.13855,0.13855) translate(-52.0000,-50.0000)">
+    <path d="M14 5 L90 50 L14 95 z" style="fill:url(#back10-triangle27-a);stroke:#006600;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="front-checkmark-inner" clip-path="url(#front-checkmark-on)">
+  <path d="M 35.071 -0.852 C 22.192 -0.852 11.716 9.625 11.716 22.503 C 11.716 35.382 22.192 45.847 35.071 45.847 C 47.95 45.847 58.415 35.382 58.415 22.503 C 58.415 9.625 47.95 -0.852 35.071 -0.852 z " transform="translate(0.5,0.4) translate(11.0000,11.0000) scale(0.53004,0.53004) translate(-7.5467,-7.5467) translate(-12.567709) matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)" style="opacity:0.5;filter:url(#front-checkmark-lift)" />
+ </g>
+ <g id="front-checkmark">
+  <g id="front-checkmark11-checkmark">
+   <g transform="translate(11.0000,11.0000) scale(0.53004,0.53004) translate(-7.5467,-7.5467)">
+    <g id="front-checkmark11-checkmark28-layer1" transform="translate(-12.567709)">
+     <g id="front-checkmark11-checkmark28-g3" transform="matrix(0.32280694,0,0,0.32280693,8.7858844,0.27511793)">
+      <circle r="21.803354" cy="22.5" cx="35.067707" id="front-checkmark11-checkmark28-circle2" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.39329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="front-checkmark11-checkmark28-circle3" style="fill:url(#front-checkmark11-checkmark28-linearGradient1492);fill-opacity:1;stroke:none;stroke-width:1.39329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,0.69726562 A 21.803354,21.803354 0 0 0 13.264975,22.5 21.803354,21.803354 0 0 0 35.067709,44.302734 21.803354,21.803354 0 0 0 56.645834,25.625 a 21.997872,21.997872 0 0 0 0.0059,-0.06055 21.803354,21.803354 0 0 0 0.21875,-3.064453 21.997872,21.997872 0 0 0 -0.02539,-1.070312 21.803354,21.803354 0 0 0 0,-0.0098 21.997872,21.997872 0 0 0 -0.07813,-1.056641 21.803354,21.803354 0 0 0 -0.002,-0.01953 A 21.803354,21.803354 0 0 0 35.067709,0.69726562 Z M 41.513022,8.75 a 2.2192391,2.2192391 0 0 1 1.105468,0.3105469 2.2192391,2.2192391 0 0 1 0.773438,3.0410151 c -2.354542,3.959913 -4.801612,11.105018 -7.058594,21.183594 a 2.2194611,2.2194611 0 0 1 -3.960937,0.820313 l -0.470704,-0.650391 a 2.2194611,2.2194611 0 0 1 -0.03125,-0.04102 L 31.384115,32.70898 30.737631,31.900387 c -1.512905,-1.844478 -3.4523,-3.806177 -5.816406,-5.865235 A 2.2192391,2.2192391 0 0 1 24.706381,22.904297 2.2192391,2.2192391 0 0 1 27.83724,22.6875 c 2.002844,1.74441 3.740046,3.448835 5.234375,5.126953 1.991243,-7.97965 4.102093,-13.937768 6.50586,-17.9804686 A 2.2192391,2.2192391 0 0 1 41.513022,8.75 Z" />
+      <circle r="21.803354" cy="22.5" cx="35.067707" id="front-checkmark11-checkmark28-path1464" style="fill:none;fill-opacity:1;stroke:url(#front-checkmark11-checkmark28-linearGradient2);stroke-width:3.09783;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

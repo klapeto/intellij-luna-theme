@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-right -->
+<!-- Source: KDE-plasma-luna icons-svg/emblems/shortcut.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1650" y="-0.1326" width="1.3299" height="1.2651">
+   <feGaussianBlur stdDeviation="0.3866" />
+  </filter>
+  <linearGradient gradientTransform="matrix(0,3.5082488,-2.8446254,0,41.775419,11.260093)" gradientUnits="userSpaceOnUse" y2="5.9578447" x2="-0.60962754" y1="8.574192" x1="-2.6915843" id="mark37-linearGradient1618" xlink:href="#mark37-linearGradient1616" />
+  <linearGradient id="mark37-linearGradient1616">
+   <stop id="mark37-stop1612" offset="0" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop id="mark37-stop1614" offset="1" style="stop-color:#99ff66;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(12.2191,11.5000) scale(0.47727,0.47727) translate(-8.8133,-7.3333)">
+   <g transform="translate(-12.567709)">
+    <path d="M 22.354039,14.293331 C 23.506862,10.552822 21.904302,8.2218986 19.655623,7.7721646 L 15.942709,11.558434 V 0.375 h 10.88521 l -3.349541,3.3495432 c 4.047619,3.3730174 1.574074,8.5449768 -1.124339,10.5687878 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(12.2191,11.5000) scale(0.47727,0.47727) translate(-8.8133,-7.3333)">
+   <g id="mark37-layer1" transform="translate(-12.567709)">
+    <path style="opacity:1;fill:url(#mark37-linearGradient1618);fill-opacity:1;stroke:#009900;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1" d="M 22.354039,14.293331 C 23.506862,10.552822 21.904302,8.2218986 19.655623,7.7721646 L 15.942709,11.558434 V 0.375 h 10.88521 l -3.349541,3.3495432 c 4.047619,3.3730174 1.574074,8.5449768 -1.124339,10.5687878 z" id="mark37-path1610" />
+   </g>
+  </g>
+ </g>
+</svg>

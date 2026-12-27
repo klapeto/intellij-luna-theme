@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 442 icons for 2336 IDE paths. The number of D designs is an upper limit: many
+Already done: 466 icons for 2424 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -71,6 +71,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Pictures larger than 24 px (illustrations and large logos) | 321 |
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
+| Logo of OpenAPI | 4 |
 | Blank icons | 41 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
@@ -88,7 +89,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D06 (done) | Tool windows, notifications and status (1 of 3) | 30 | 36 |
 | D07 (done) | Tool windows, notifications and status (2 of 3) | 31 | 66 |
 | D08 (done) | Tool windows, notifications and status (3 of 3) | 31 | 61 |
-| D09 | Gutter, hierarchy and code symbols (1 of 5) | 42 | 92 |
+| D09 (done) | Gutter, hierarchy and code symbols (1 of 5) | 41 | 88 |
 | D10 | Gutter, hierarchy and code symbols (2 of 5) | 42 | 47 |
 | D11 | Gutter, hierarchy and code symbols (3 of 5) | 42 | 61 |
 | D12 | Gutter, hierarchy and code symbols (4 of 5) | 42 | 83 |
@@ -489,48 +490,47 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D09: Gutter, hierarchy and code symbols (1 of 5)
 
-- [ ] `/gutter/colors.svg` (12×12); also: `/expui/gutter/colors.svg`
-- [ ] `/gutter/extAnnotation.svg` (12×12); also: `/expui/gutter/extAnnotation.svg`
-- [ ] `/expui/gutter/fold.svg` (9×9)
-- [ ] `/expui/gutter/foldBottom.svg` (9×9)
-- [ ] `/gutter/implementedMethod.svg` (12×12); also: `/expui/gutter/implementedMethod.svg`
-- [ ] `/gutter/implementingFunctionalInterface.svg` (12×12); also: `/expui/gutter/implementingFunctionalInterface.svg`
-- [ ] `/gutter/implementingMethod.svg` (12×12); also: `/expui/gutter/implementingMethod.svg`
-- [ ] `/gutter/java9Service.svg` (12×12)
-- [ ] `/gutter/overridenMethod.svg` (12×12); also: `/expui/gutter/overridenMethod.svg`
-- [ ] `/gutter/overridingMethod.svg` (12×12); also: `/expui/gutter/overridingMethod.svg`
-- [ ] `/gutter/readAccess.svg` (12×12); also: `/expui/gutter/readAccess.svg`
-- [ ] `/gutter/recursiveMethod.svg` (12×12); also: `/expui/gutter/recursiveMethod.svg`
-- [ ] `/expui/gutter/rerun.svg` (14×14); also: `/runConfigurations/testState/run_run.svg`
-- [ ] `/expui/gutter/runError.svg` (14×14); also: `/runConfigurations/testState/red2.svg`
-- [ ] `/expui/gutter/runFailed.svg` (14×14); also: `/runConfigurations/testState/yellow2.svg`
-- [ ] `/expui/gutter/runInQueue.svg` (14×14)
-- [ ] `/expui/gutter/runSuccess.svg` (14×14); also: `/runConfigurations/testState/green2.svg`
-- [ ] `/gutter/siblingInheritedMethod.svg` (12×12); also: `/expui/gutter/siblingInheritedMethod.svg`
-- [ ] `/gutter/suggestedRefactoringBulb.svg` (12×12); also: `/expui/gutter/suggestedRefactoring.svg`
-- [ ] `/gutter/suggestedRefactoringBulbDisabled.svg` (13×12); also: `/expui/gutter/suggestedRefactoringDisabled.svg`
-- [ ] `/expui/gutter/unfold.svg` (9×9)
-- [ ] `/gutter/unique.svg` (8×8)
-- [ ] `/gutter/writeAccess.svg` (12×12); also: `/expui/gutter/writeAccess.svg`
-- [ ] `/hierarchy/methodDefined.svg` (8×8)
-- [ ] `/hierarchy/methodNotDefined.svg` (8×8)
-- [ ] `/hierarchy/shouldDefineMethod.svg` (8×8)
-- [ ] `/hierarchy/subtypes.svg`; also: `/expui/hierarchy/subtypes.svg`
-- [ ] `/hierarchy/supertypes.svg`; also: `/expui/hierarchy/supertypes.svg`
-- [ ] `/icons/aggregate.svg`; also: `/expui/nodes/attribute.svg`, `/icons/expui/aggregate.svg`, `/nodes/objectTypeAttribute.svg`
-- [ ] `/icons/col.svg`; also: `/icons/column.svg`, `/nodes/dataColumn.svg`, `/icons/expui/column.svg`, `/icons/newui/column.svg`, `/expui/nodes/dataColumn.svg`
-- [ ] `/icons/collation.svg`; also: `/icons/expui/collation.svg`, `/objectBrowser/sortByType.svg`, `/expui/objectBrowser/sortByType.svg`
-- [ ] `/icons/list.svg`; also: `/json/array.svg`, `/expui/json/array.svg`, `/icons/expui/list.svg`; same name: `/modifiers/list.svg`; sister: actions/file/list
-- [ ] `/icons/oas/openapi.svg`; also: `/icons/expui/openApi.svg`, `/webreferences/openapi.svg`, `/expui/webReferences/openApi.svg`
-- [ ] `/icons/resourceRoot.svg`; also: `/nodes/templateRoot.svg`, `/icons/virtualFolder.svg`, `/expui/nodes/templateRoot.svg`, `/icons/expui/virtualFolder.svg`
-- [ ] `/icons/synonym.svg`; also: `/nodes/related.svg`, `/expui/nodes/related.svg`, `/icons/expui/synonym.svg`
-- [ ] `/javaee/home.svg`; also: `/expui/javaee/home.svg`, `/icons/javaee/home.svg`, `/icons/javaee/newui/home.svg`; sister: places/home
-- [ ] `/javaee/persistenceEntity.svg`; also: `/expui/javaee/persistenceEntity.svg`
-- [ ] `/javaee/webModuleGroup.svg`; also: `/expui/javaee/webModuleGroup.svg`
-- [ ] `/javaee/WebServiceClient.svg`; also: `/expui/javaee/webServiceClient.svg`
-- [ ] `/modifiers/arrow.svg`; sister: actions/selection/arrow
-- [ ] `/modifiers/arrowright.svg` **[overlay]**
-- [ ] `/modifiers/asterisk.svg`
+- [x] `/gutter/colors.svg` (12×12); also: `/expui/gutter/colors.svg`
+- [x] `/gutter/extAnnotation.svg` (12×12); also: `/expui/gutter/extAnnotation.svg`
+- [x] `/expui/gutter/fold.svg` (9×9)
+- [x] `/expui/gutter/foldBottom.svg` (9×9)
+- [x] `/gutter/implementedMethod.svg` (12×12); also: `/expui/gutter/implementedMethod.svg`
+- [x] `/gutter/implementingFunctionalInterface.svg` (12×12); also: `/expui/gutter/implementingFunctionalInterface.svg`
+- [x] `/gutter/implementingMethod.svg` (12×12); also: `/expui/gutter/implementingMethod.svg`
+- [x] `/gutter/java9Service.svg` (12×12)
+- [x] `/gutter/overridenMethod.svg` (12×12); also: `/expui/gutter/overridenMethod.svg`
+- [x] `/gutter/overridingMethod.svg` (12×12); also: `/expui/gutter/overridingMethod.svg`
+- [x] `/gutter/readAccess.svg` (12×12); also: `/expui/gutter/readAccess.svg`
+- [x] `/gutter/recursiveMethod.svg` (12×12); also: `/expui/gutter/recursiveMethod.svg`
+- [x] `/expui/gutter/rerun.svg` (14×14); also: `/runConfigurations/testState/run_run.svg`
+- [x] `/expui/gutter/runError.svg` (14×14); also: `/runConfigurations/testState/red2.svg`
+- [x] `/expui/gutter/runFailed.svg` (14×14); also: `/runConfigurations/testState/yellow2.svg`
+- [x] `/expui/gutter/runInQueue.svg` (14×14)
+- [x] `/expui/gutter/runSuccess.svg` (14×14); also: `/runConfigurations/testState/green2.svg`
+- [x] `/gutter/siblingInheritedMethod.svg` (12×12); also: `/expui/gutter/siblingInheritedMethod.svg`
+- [x] `/gutter/suggestedRefactoringBulb.svg` (12×12); also: `/expui/gutter/suggestedRefactoring.svg`
+- [x] `/gutter/suggestedRefactoringBulbDisabled.svg` (13×12); also: `/expui/gutter/suggestedRefactoringDisabled.svg`
+- [x] `/expui/gutter/unfold.svg` (9×9)
+- [x] `/gutter/unique.svg` (8×8)
+- [x] `/gutter/writeAccess.svg` (12×12); also: `/expui/gutter/writeAccess.svg`
+- [x] `/hierarchy/methodDefined.svg` (8×8)
+- [x] `/hierarchy/methodNotDefined.svg` (8×8)
+- [x] `/hierarchy/shouldDefineMethod.svg` (8×8)
+- [x] `/hierarchy/subtypes.svg`; also: `/expui/hierarchy/subtypes.svg`
+- [x] `/hierarchy/supertypes.svg`; also: `/expui/hierarchy/supertypes.svg`
+- [x] `/icons/aggregate.svg`; also: `/expui/nodes/attribute.svg`, `/icons/expui/aggregate.svg`, `/nodes/objectTypeAttribute.svg`
+- [x] `/icons/col.svg`; also: `/icons/column.svg`, `/nodes/dataColumn.svg`, `/icons/expui/column.svg`, `/icons/newui/column.svg`, `/expui/nodes/dataColumn.svg`
+- [x] `/icons/collation.svg`; also: `/icons/expui/collation.svg`, `/objectBrowser/sortByType.svg`, `/expui/objectBrowser/sortByType.svg`
+- [x] `/icons/list.svg`; also: `/json/array.svg`, `/expui/json/array.svg`, `/icons/expui/list.svg`; same name: `/modifiers/list.svg`; sister: actions/file/list
+- [x] `/icons/resourceRoot.svg`; also: `/nodes/templateRoot.svg`, `/icons/virtualFolder.svg`, `/expui/nodes/templateRoot.svg`, `/icons/expui/virtualFolder.svg`
+- [x] `/icons/synonym.svg`; also: `/nodes/related.svg`, `/expui/nodes/related.svg`, `/icons/expui/synonym.svg`
+- [x] `/javaee/home.svg`; also: `/expui/javaee/home.svg`, `/icons/javaee/home.svg`, `/icons/javaee/newui/home.svg`; sister: places/home
+- [x] `/javaee/persistenceEntity.svg`; also: `/expui/javaee/persistenceEntity.svg`
+- [x] `/javaee/webModuleGroup.svg`; also: `/expui/javaee/webModuleGroup.svg`
+- [x] `/javaee/WebServiceClient.svg`; also: `/expui/javaee/webServiceClient.svg`
+- [x] `/modifiers/arrow.svg`; sister: actions/selection/arrow
+- [x] `/modifiers/arrowright.svg` **[overlay]**
+- [x] `/modifiers/asterisk.svg`
 
 ## D10: Gutter, hierarchy and code symbols (2 of 5)
 

@@ -31,6 +31,64 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D09, gutter, hierarchy and code symbols, part 1: 24 icons, 88 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D09"
+- **New designs, 15:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: array, database-table, globe-user, hierarchy-up, interface-home, method-implemented, method-implementing-anonymous, method-implementing-sibling, method-recursive, module-web, refactor-code-off, run-scheduled, run-success, run-warning, table-column.
+- **Pictures the sister already had, 5:** `actions/code/annotation`, `actions/navigation/pan-up`, `actions/text/text-frame-link`, `places/folder-violet` from their `.16.svg`; `actions/table/sum` has none and was scaled up from the master to the full 15 px.
+- **Corner marks, 4:** `emblems/arrow-right-mark`, `asterisk-mark`, `list-mark`, `shortcut-mark`: existing sister artwork, small in the bottom right corner, where the IDE has these overlays.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for `array`, `sum` and `refactor-code-off` (lines, letters). Blurred internal shadow where the sister's master has one.
+- **Choices:** the IDE's test states: error `run-error`, failed `run-warning`, passed `run-success`, waiting `run-scheduled`. "Should define method" gets `important`, a Java 9 service `services`, a synonym or related item two linked frames, resource and template roots the violet folder. Aggregate (`sum`) and attribute (`variable`) share one IDE picture, but not their meaning.
+- **Left out:** the OpenAPI logo, 4 paths.
+- **Mapped:**
+  - `actions/code/annotation`: `/gutter/extAnnotation.svg`, `/expui/gutter/extAnnotation.svg`
+  - `actions/code/array`: `/icons/list.svg`, `/json/array.svg`, `/expui/json/array.svg`, `/icons/expui/list.svg`
+  - `actions/code/hierarchy`: `/hierarchy/subtypes.svg`, `/expui/hierarchy/subtypes.svg`
+  - `actions/code/hierarchy-up`: `/hierarchy/supertypes.svg`, `/expui/hierarchy/supertypes.svg`
+  - `actions/code/interface-home`: `/javaee/home.svg`, `/expui/javaee/home.svg`, `/icons/javaee/home.svg`, `/icons/javaee/newui/home.svg`
+  - `actions/code/method-implemented`: `/gutter/implementedMethod.svg`, `/expui/gutter/implementedMethod.svg`
+  - `actions/code/method-implementing`: `/gutter/implementingMethod.svg`, `/expui/gutter/implementingMethod.svg`
+  - `actions/code/method-implementing-anonymous`: `/gutter/implementingFunctionalInterface.svg`, `/expui/gutter/implementingFunctionalInterface.svg`
+  - `actions/code/method-implementing-sibling`: `/gutter/siblingInheritedMethod.svg`, `/expui/gutter/siblingInheritedMethod.svg`
+  - `actions/code/method-overridden`: `/gutter/overridenMethod.svg`, `/expui/gutter/overridenMethod.svg`
+  - `actions/code/method-overriding`: `/gutter/overridingMethod.svg`, `/expui/gutter/overridingMethod.svg`
+  - `actions/code/method-recursive`: `/gutter/recursiveMethod.svg`, `/expui/gutter/recursiveMethod.svg`
+  - `actions/code/module-web`: `/javaee/webModuleGroup.svg`, `/expui/javaee/webModuleGroup.svg`
+  - `actions/code/refactor-code`: `/gutter/suggestedRefactoringBulb.svg`, `/expui/gutter/suggestedRefactoring.svg`
+  - `actions/code/refactor-code-off`: `/gutter/suggestedRefactoringBulbDisabled.svg`, `/expui/gutter/suggestedRefactoringDisabled.svg`
+  - `actions/code/variable`: `/expui/nodes/attribute.svg`, `/nodes/objectTypeAttribute.svg`
+  - `actions/code/variable-read`: `/gutter/readAccess.svg`, `/expui/gutter/readAccess.svg`
+  - `actions/code/variable-write`: `/gutter/writeAccess.svg`, `/expui/gutter/writeAccess.svg`
+  - `actions/navigation/pan-down`: `/expui/gutter/fold.svg`
+  - `actions/navigation/pan-end`: `/expui/gutter/unfold.svg`
+  - `actions/navigation/pan-up`: `/expui/gutter/foldBottom.svg`
+  - `actions/network/globe-user`: `/javaee/WebServiceClient.svg`, `/expui/javaee/webServiceClient.svg`
+  - `actions/run/rerun`: `/expui/gutter/rerun.svg`, `/runConfigurations/testState/run_run.svg`
+  - `actions/run/run-error`: `/expui/gutter/runError.svg`, `/runConfigurations/testState/red2.svg`
+  - `actions/run/run-scheduled`: `/expui/gutter/runInQueue.svg`
+  - `actions/run/run-success`: `/expui/gutter/runSuccess.svg`, `/runConfigurations/testState/green2.svg`
+  - `actions/run/run-warning`: `/expui/gutter/runFailed.svg`, `/runConfigurations/testState/yellow2.svg`
+  - `actions/sort/sort`: `/icons/collation.svg`, `/icons/expui/collation.svg`, `/objectBrowser/sortByType.svg`, `/expui/objectBrowser/sortByType.svg`
+  - `actions/symbols/add`: `/hierarchy/methodDefined.svg`
+  - `actions/symbols/asterisk`: `/gutter/unique.svg`
+  - `actions/symbols/remove-inline`: `/hierarchy/methodNotDefined.svg`
+  - `actions/table/sum`: `/icons/aggregate.svg`, `/icons/expui/aggregate.svg`
+  - `actions/table/table-column`: `/icons/col.svg`, `/icons/column.svg`, `/nodes/dataColumn.svg`, `/icons/expui/column.svg`, `/icons/newui/column.svg`, `/expui/nodes/dataColumn.svg`
+  - `actions/text/text-frame-link`: `/icons/synonym.svg`, `/nodes/related.svg`, `/expui/nodes/related.svg`, `/icons/expui/synonym.svg`
+  - `apps/color-chooser`: `/gutter/colors.svg`, `/expui/gutter/colors.svg`
+  - `apps/services`: `/gutter/java9Service.svg`
+  - `emblems/arrow-right-mark`: `/modifiers/arrowright.svg`
+  - `emblems/asterisk-mark`: `/modifiers/asterisk.svg`
+  - `emblems/important`: `/hierarchy/shouldDefineMethod.svg`
+  - `emblems/list-mark`: `/modifiers/list.svg`
+  - `emblems/shortcut-mark`: `/modifiers/arrow.svg`
+  - `objects/database-table`: `/javaee/persistenceEntity.svg`, `/expui/javaee/persistenceEntity.svg`
+  - `places/folder-violet`: `/icons/resourceRoot.svg`, `/nodes/templateRoot.svg`, `/icons/virtualFolder.svg`, `/expui/nodes/templateRoot.svg`, `/icons/expui/virtualFolder.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** many gutter icons are 8 to 12 px in the IDE and 16 px here.
+
 ### 2026-12-27 — D08, tool windows, notifications and status, part 3: 9 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

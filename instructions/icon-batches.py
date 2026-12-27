@@ -48,6 +48,7 @@ LEFT_OUT = [
     ('Icon set for the branding of GitHub Actions', r'^/icons/action/'),
     ('Internal tools of the IDE developers', r'^/com/intellij/internal/'),
     ('Logos of Godot and Xcode', r'^/((rider|resharper)/)?(expui/)?([Ii]cons/|toolbar/|toolwindows/)?(Godot(Disconnected)?|Xcode)(@20x20)?\.svg$'),
+    ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]
 # Batches of drawings in order of priority: (title, pattern on path or "jar:" + plugin folder)
