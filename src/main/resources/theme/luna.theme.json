@@ -1893,6 +1893,22 @@
     "/icons/expui/folder.svg": "/images/places/folder.svg",
     "/icons/folders/folder.svg": "/images/places/folder.svg",
     "/resharper/DotProfiler/Folder.svg": "/images/places/folder.svg",
-    "/expui/general/home.svg": "/images/places/home.svg"
+    "/expui/general/home.svg": "/images/places/home.svg",
+    "/rider/welcome/open.svg": "/images/actions/folder/folder-open.svg",
+    "/rider/expui/welcome/open.svg": "/images/actions/folder/folder-open.svg",
+    "/welcome/open.svg": "/images/actions/folder/folder-open.svg",
+    "/expui/welcome/open.svg": "/images/actions/folder/folder-open.svg",
+    "/actions/close.svg": "/images/actions/navigation/exit.svg",
+    "/expui/general/closeSmall.svg": "/images/actions/navigation/exit.svg",
+    "/icons/newui/close.svg": "/images/actions/navigation/exit.svg",
+    "/resharper/Common/Close.svg": "/images/actions/navigation/exit.svg",
+    "/resharper/expui/Common/Close.svg": "/images/actions/navigation/exit.svg",
+    "/resharper/ToolWindowButtons/Close.svg": "/images/actions/navigation/exit.svg",
+    "/resharper/ToolWindowButtons/CloseHover.svg": "/images/actions/navigation/exit.svg",
+    "/icons/expandHover.svg": "/images/actions/navigation/expand.svg",
+    "/unityIcons/actions/execute.svg": "/images/actions/run/run.svg",
+    "/expui/unityIcons/actions/execute.svg": "/images/actions/run/run.svg",
+    "/expui/unityIcons/actions/execute@20x20.svg": "/images/actions/run/run.svg",
+    "/resharper/PsiBuildScripts/Task.svg": "/images/actions/tools/configure.svg"
   }
 }

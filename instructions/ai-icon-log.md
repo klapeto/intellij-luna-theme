@@ -31,6 +31,15 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — last mappings without a drawing, D batches rebuilt — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Do both" (commit the A batches, then move their open paths into the D batches)
+- **Mapped, 16 paths** that the rebuilt list found by name, after looking at them: `/welcome/open.svg` and `/rider/welcome/open.svg` with their New UI versions → `actions/folder/folder-open`; `/actions/close.svg`, `/expui/general/closeSmall.svg`, `/icons/newui/close.svg`, `/resharper/Common/Close.svg`, `/resharper/expui/Common/Close.svg`, `/resharper/ToolWindowButtons/Close.svg`, `/resharper/ToolWindowButtons/CloseHover.svg` → `actions/navigation/exit`; `/icons/expandHover.svg` → `actions/navigation/expand`; `/unityIcons/actions/execute.svg` and its two New UI versions → `actions/run/run`; `/resharper/PsiBuildScripts/Task.svg` → `actions/tools/configure`.
+- **Needs a drawing, 120 paths:** 112 from A01 to A06 and 8 from the rebuilt list. They are in `needs-drawing.json` with the reason, and in the D batches. Corner marks are tagged **[overlay]** there.
+- **Work list:** built again. The D batches are renumbered, D01 to D98; there is no A batch left.
+- **Verification:** all 1,817 targets exist; no open path was lost in the rebuild. Not tried in a running IDE.
+
 ### 2026-12-27 — A02 to A06: 334 more IDE paths for existing icons — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

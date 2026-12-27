@@ -29,6 +29,7 @@ RES = ROOT / 'src/main/resources'
 THEME = RES / 'theme/luna.theme.json'
 LIST = ROOT / 'instructions/missing-icons.md'
 SISTER = ROOT.parent / 'KDE-plasma-luna/icons-svg'
+DRAW = ROOT / 'instructions/needs-drawing.json'  # {IDE path: why}: looked at, no existing icon fits, so it goes to D
 APPS = pathlib.Path(os.environ.get('JETBRAINS_APPS', pathlib.Path.home() / '.local/share/JetBrains/Toolbox/apps'))
 MAX_SIZE = 24          # px; larger pictures are illustrations
 D_SIZE, A_SIZE = 45, 60  # most lines per batch
@@ -227,8 +228,24 @@ def build(a):
 
     left, sure, check, draw = collections.Counter(), [], [], collections.defaultdict(list)
     big = 0
+    checked = json.loads(DRAW.read_text(encoding='utf-8'))
+    overlay = lambda new: any(checked.get(p) == 'overlay' for p in new)
+
+    def to_draw(new):
+        names = {norm(p) for p in new}
+        plug = new + ['jar:' + icons[p]['jar'].split('/')[1] if icons[p]['jar'].startswith('plugins/') else icons[p]['jar'] for p in new]
+        topic = next(i for i, (_, r) in enumerate(TOPICS) if any(re.search(r, p) for p in plug))
+        draw[topic].append((new, sorted(set().union(*(sister[n] for n in names if n in sister)))))
+
     for g in groups.values():
         new = [p for p in g if p in icons and p not in mapped]
+        no = [p for p in new if p in checked]
+        parts = collections.defaultdict(list)            # twins by table can still show different pictures
+        for p in no:
+            parts[norm(p), checked[p] == 'overlay'].append(p)
+        for part in parts.values():
+            to_draw(part)
+        new = [p for p in new if p not in checked]
         if not new:
             continue
         targets = collections.Counter(mapped[p][8:-4] for p in g if p in mapped)
@@ -247,15 +264,13 @@ def build(a):
         if hits:
             check.append((hits.most_common(), new))
             continue
-        plug = [p for p in new] + ['jar:' + icons[p]['jar'].split('/')[1] if icons[p]['jar'].startswith('plugins/') else icons[p]['jar'] for p in new]
-        topic = next(i for i, (_, r) in enumerate(TOPICS) if any(re.search(r, p) for p in plug))
-        draw[topic].append((new, sorted(set().union(*(sister[n] for n in names if n in sister)))))
+        to_draw(new)
 
     # icons of one topic with the same name share a line
     for t, rows in draw.items():
         one = {}
         for new, sis in rows:
-            k = norm(new[0])
+            k = norm(new[0]), overlay(new)          # an overlay is never the same picture
             if k in one:
                 one[k][2].append(new)
             else:
@@ -283,6 +298,8 @@ def build(a):
                 s = icons[new[0]]['size']
                 px = '' if s == [16, 16] or not s[0] else f' ({s[0]:g}×{s[1]:g})'
                 l = f'- [ ] `{new[0]}`{px}'
+                if overlay(new):
+                    l += ' **[overlay]**'
                 if new[1:]:
                     l += f'; also: {q(new[1:])}'
                 if more:
@@ -344,6 +361,8 @@ lines can share a picture with another line, with an existing icon or with one o
   products. Skip those of IDEs you don't use. Do **A** batches at any time.
 - A **D** line is one picture to make: the IDE path, its size if it isn't
   16×16, then more paths for the same picture.
+  - **[overlay]**: a small mark in a corner of another icon. Draw only the mark, in the
+    IDE's corner and about its size; the rest stays empty.
   - **also**: the IDE's own twins (New UI, `@20x20`, identical files).
   - **same name**: other icons with that name in the same topic. Check that
     they mean the same; leave them out if not.
@@ -351,6 +370,8 @@ lines can share a picture with another line, with an existing icon or with one o
 - An **A** line needs no drawing: `existing image` <- IDE paths to map to it.
   - **[choose]**: the twins are mapped to different images today.
   - **[check]**: only the name matches. Look at both pictures first.
+  - Paths for which no existing icon fits go into `needs-drawing.json`, with the reason.
+    The next `build` puts them into the D batches.
 
 ## Spare images
 

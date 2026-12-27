@@ -11,10 +11,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
-| **D**: new picture for missing IDE icons | 3720 | 3720 | 6203 |
-| **A**: only mappings, to be checked | 0 | 0 | 580 |
+| **D**: new picture for missing IDE icons | 3792 | 3792 | 6299 |
+| **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 263 icons for 1801 IDE paths. The number of D designs is an upper limit: many
+Already done: 263 icons for 1817 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -24,6 +24,8 @@ lines can share a picture with another line, with an existing icon or with one o
   products. Skip those of IDEs you don't use. Do **A** batches at any time.
 - A **D** line is one picture to make: the IDE path, its size if it isn't
   16×16, then more paths for the same picture.
+  - **[overlay]**: a small mark in a corner of another icon. Draw only the mark, in the
+    IDE's corner and about its size; the rest stays empty.
   - **also**: the IDE's own twins (New UI, `@20x20`, identical files).
   - **same name**: other icons with that name in the same topic. Check that
     they mean the same; leave them out if not.
@@ -31,6 +33,8 @@ lines can share a picture with another line, with an existing icon or with one o
 - An **A** line needs no drawing: `existing image` <- IDE paths to map to it.
   - **[choose]**: the twins are mapped to different images today.
   - **[check]**: only the name matches. Look at both pictures first.
+  - Paths for which no existing icon fits go into `needs-drawing.json`, with the reason.
+    The next `build` puts them into the D batches.
 
 ## Spare images
 
@@ -74,118 +78,113 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 | Batch | Contents | Icons | IDE paths |
 |---|---|---|---|
-| D01 | Editor, actions and general controls (1 of 5) | 38 | 68 |
-| D02 | Editor, actions and general controls (2 of 5) | 38 | 70 |
-| D03 | Editor, actions and general controls (3 of 5) | 38 | 67 |
-| D04 | Editor, actions and general controls (4 of 5) | 38 | 60 |
-| D05 | Editor, actions and general controls (5 of 5) | 39 | 89 |
-| D06 | Tool windows, notifications and status (1 of 3) | 30 | 36 |
-| D07 | Tool windows, notifications and status (2 of 3) | 30 | 64 |
-| D08 | Tool windows, notifications and status (3 of 3) | 31 | 62 |
-| D09 | Gutter, hierarchy and code symbols (1 of 4) | 43 | 90 |
-| D10 | Gutter, hierarchy and code symbols (2 of 4) | 44 | 59 |
-| D11 | Gutter, hierarchy and code symbols (3 of 4) | 44 | 87 |
-| D12 | Gutter, hierarchy and code symbols (4 of 4) | 44 | 95 |
-| D13 | Run, debug, test and profile (1 of 3) | 37 | 68 |
-| D14 | Run, debug, test and profile (2 of 3) | 37 | 69 |
-| D15 | Run, debug, test and profile (3 of 3) | 37 | 78 |
-| D16 | Version control, diff and review (1 of 3) | 30 | 48 |
-| D17 | Version control, diff and review (2 of 3) | 31 | 33 |
-| D18 | Version control, diff and review (3 of 3) | 31 | 41 |
-| D19 | File types and languages (1 of 2) | 31 | 64 |
-| D20 | File types and languages (2 of 2) | 31 | 78 |
-| D21 | Code With Me | 37 | 64 |
-| D22 | Databases (1 of 4) | 42 | 80 |
-| D23 | Databases (2 of 4) | 42 | 68 |
-| D24 | Databases (3 of 4) | 42 | 78 |
-| D25 | Databases (4 of 4) | 43 | 82 |
-| D26 | Terminal, web, markup and built-in tools (1 of 5) | 38 | 57 |
-| D27 | Terminal, web, markup and built-in tools (2 of 5) | 39 | 63 |
-| D28 | Terminal, web, markup and built-in tools (3 of 5) | 38 | 50 |
-| D29 | Terminal, web, markup and built-in tools (4 of 5) | 39 | 58 |
-| D30 | Terminal, web, markup and built-in tools (5 of 5) | 39 | 53 |
-| D31 | AI Assistant and Air (1 of 5) | 40 | 47 |
-| D32 | AI Assistant and Air (2 of 5) | 40 | 48 |
-| D33 | AI Assistant and Air (3 of 5) | 41 | 52 |
-| D34 | AI Assistant and Air (4 of 5) | 40 | 49 |
-| D35 | AI Assistant and Air (5 of 5) | 41 | 52 |
-| D36 | Rider (1 of 6) | 41 | 115 |
-| D37 | Rider (2 of 6) | 41 | 72 |
-| D38 | Rider (3 of 6) | 42 | 71 |
-| D39 | Rider (4 of 6) | 41 | 82 |
-| D40 | Rider (5 of 6) | 41 | 83 |
-| D41 | Rider (6 of 6) | 42 | 90 |
-| D42 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
-| D43 | ReSharper: symbols, projects and files (2 of 8) | 43 | 61 |
-| D44 | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
-| D45 | ReSharper: symbols, projects and files (4 of 8) | 43 | 86 |
-| D46 | ReSharper: symbols, projects and files (5 of 8) | 43 | 72 |
-| D47 | ReSharper: symbols, projects and files (6 of 8) | 43 | 66 |
-| D48 | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
-| D49 | ReSharper: symbols, projects and files (8 of 8) | 44 | 82 |
-| D50 | ReSharper: common, inspections and services (1 of 11) | 42 | 63 |
-| D51 | ReSharper: common, inspections and services (2 of 11) | 42 | 66 |
-| D52 | ReSharper: common, inspections and services (3 of 11) | 42 | 53 |
-| D53 | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
-| D54 | ReSharper: common, inspections and services (5 of 11) | 42 | 52 |
-| D55 | ReSharper: common, inspections and services (6 of 11) | 42 | 75 |
-| D56 | ReSharper: common, inspections and services (7 of 11) | 42 | 68 |
-| D57 | ReSharper: common, inspections and services (8 of 11) | 42 | 112 |
-| D58 | ReSharper: common, inspections and services (9 of 11) | 42 | 91 |
-| D59 | ReSharper: common, inspections and services (10 of 11) | 42 | 55 |
-| D60 | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
-| D61 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
-| D62 | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
-| D63 | Docker, Kubernetes and cloud (3 of 3) | 31 | 49 |
-| D64 | C, C++ and embedded (1 of 3) | 30 | 56 |
-| D65 | C, C++ and embedded (2 of 3) | 31 | 48 |
-| D66 | C, C++ and embedded (3 of 3) | 31 | 74 |
-| D67 | JavaScript, TypeScript and Node.js (1 of 3) | 30 | 38 |
-| D68 | JavaScript, TypeScript and Node.js (2 of 3) | 31 | 45 |
-| D69 | JavaScript, TypeScript and Node.js (3 of 3) | 31 | 36 |
-| D70 | Python and notebooks (1 of 2) | 38 | 55 |
-| D71 | Python and notebooks (2 of 2) | 39 | 61 |
-| D72 | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 44 | 80 |
-| D73 | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 45 | 81 |
-| D74 | Java and build tools (1 of 3) | 41 | 95 |
-| D75 | Java and build tools (2 of 3) | 41 | 89 |
-| D76 | Java and build tools (3 of 3) | 41 | 98 |
-| D77 | Spring | 21 | 35 |
-| D78 | JPA (1 of 2) | 24 | 49 |
-| D79 | JPA (2 of 2) | 25 | 53 |
-| D80 | Unity, Godot and game development | 40 | 78 |
-| D81 | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
-| D82 | dotMemory, dotTrace and dotCover (2 of 10) | 42 | 60 |
-| D83 | dotMemory, dotTrace and dotCover (3 of 10) | 43 | 57 |
-| D84 | dotMemory, dotTrace and dotCover (4 of 10) | 42 | 43 |
-| D85 | dotMemory, dotTrace and dotCover (5 of 10) | 43 | 51 |
-| D86 | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
-| D87 | dotMemory, dotTrace and dotCover (7 of 10) | 42 | 83 |
-| D88 | dotMemory, dotTrace and dotCover (8 of 10) | 43 | 49 |
-| D89 | dotMemory, dotTrace and dotCover (9 of 10) | 42 | 47 |
-| D90 | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
-| D91 | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
-| D92 | ReSharper: options, Visual Studio and product UI (2 of 5) | 38 | 55 |
-| D93 | ReSharper: options, Visual Studio and product UI (3 of 5) | 39 | 42 |
-| D94 | ReSharper: options, Visual Studio and product UI (4 of 5) | 38 | 40 |
-| D95 | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
-| D96 | Other platform icons (1 of 2) | 25 | 42 |
-| D97 | Other platform icons (2 of 2) | 25 | 49 |
-| A01 | Known twins (1 of 1) | 0 | 147 |
-| A02 | Same name, to be checked (1 of 5) | 0 | 102 |
-| A03 | Same name, to be checked (2 of 5) | 0 | 71 |
-| A04 | Same name, to be checked (3 of 5) | 0 | 91 |
-| A05 | Same name, to be checked (4 of 5) | 0 | 74 |
-| A06 | Same name, to be checked (5 of 5) | 0 | 95 |
+| D01 | Editor, actions and general controls (1 of 5) | 39 | 67 |
+| D02 | Editor, actions and general controls (2 of 5) | 39 | 71 |
+| D03 | Editor, actions and general controls (3 of 5) | 40 | 72 |
+| D04 | Editor, actions and general controls (4 of 5) | 39 | 61 |
+| D05 | Editor, actions and general controls (5 of 5) | 40 | 92 |
+| D06 | Tool windows, notifications and status (1 of 3) | 31 | 37 |
+| D07 | Tool windows, notifications and status (2 of 3) | 31 | 66 |
+| D08 | Tool windows, notifications and status (3 of 3) | 31 | 61 |
+| D09 | Gutter, hierarchy and code symbols (1 of 5) | 42 | 92 |
+| D10 | Gutter, hierarchy and code symbols (2 of 5) | 42 | 47 |
+| D11 | Gutter, hierarchy and code symbols (3 of 5) | 42 | 61 |
+| D12 | Gutter, hierarchy and code symbols (4 of 5) | 42 | 83 |
+| D13 | Gutter, hierarchy and code symbols (5 of 5) | 43 | 92 |
+| D14 | Run, debug, test and profile (1 of 3) | 37 | 68 |
+| D15 | Run, debug, test and profile (2 of 3) | 37 | 69 |
+| D16 | Run, debug, test and profile (3 of 3) | 37 | 78 |
+| D17 | Version control, diff and review (1 of 3) | 30 | 48 |
+| D18 | Version control, diff and review (2 of 3) | 31 | 33 |
+| D19 | Version control, diff and review (3 of 3) | 31 | 41 |
+| D20 | File types and languages (1 of 2) | 32 | 64 |
+| D21 | File types and languages (2 of 2) | 33 | 82 |
+| D22 | Code With Me | 37 | 64 |
+| D23 | Databases (1 of 4) | 42 | 80 |
+| D24 | Databases (2 of 4) | 43 | 69 |
+| D25 | Databases (3 of 4) | 42 | 79 |
+| D26 | Databases (4 of 4) | 43 | 82 |
+| D27 | Terminal, web, markup and built-in tools (1 of 5) | 38 | 58 |
+| D28 | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
+| D29 | Terminal, web, markup and built-in tools (3 of 5) | 39 | 51 |
+| D30 | Terminal, web, markup and built-in tools (4 of 5) | 39 | 58 |
+| D31 | Terminal, web, markup and built-in tools (5 of 5) | 39 | 53 |
+| D32 | AI Assistant and Air (1 of 5) | 40 | 45 |
+| D33 | AI Assistant and Air (2 of 5) | 41 | 51 |
+| D34 | AI Assistant and Air (3 of 5) | 40 | 51 |
+| D35 | AI Assistant and Air (4 of 5) | 41 | 50 |
+| D36 | AI Assistant and Air (5 of 5) | 41 | 52 |
+| D37 | Rider (1 of 6) | 41 | 115 |
+| D38 | Rider (2 of 6) | 41 | 71 |
+| D39 | Rider (3 of 6) | 42 | 69 |
+| D40 | Rider (4 of 6) | 41 | 84 |
+| D41 | Rider (5 of 6) | 41 | 83 |
+| D42 | Rider (6 of 6) | 42 | 90 |
+| D43 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
+| D44 | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
+| D45 | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
+| D46 | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
+| D47 | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
+| D48 | ReSharper: symbols, projects and files (6 of 8) | 44 | 63 |
+| D49 | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
+| D50 | ReSharper: symbols, projects and files (8 of 8) | 44 | 82 |
+| D51 | ReSharper: common, inspections and services (1 of 11) | 42 | 64 |
+| D52 | ReSharper: common, inspections and services (2 of 11) | 42 | 64 |
+| D53 | ReSharper: common, inspections and services (3 of 11) | 43 | 55 |
+| D54 | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
+| D55 | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
+| D56 | ReSharper: common, inspections and services (6 of 11) | 42 | 75 |
+| D57 | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
+| D58 | ReSharper: common, inspections and services (8 of 11) | 42 | 112 |
+| D59 | ReSharper: common, inspections and services (9 of 11) | 43 | 92 |
+| D60 | ReSharper: common, inspections and services (10 of 11) | 42 | 55 |
+| D61 | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
+| D62 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
+| D63 | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
+| D64 | Docker, Kubernetes and cloud (3 of 3) | 31 | 49 |
+| D65 | C, C++ and embedded (1 of 3) | 31 | 58 |
+| D66 | C, C++ and embedded (2 of 3) | 31 | 47 |
+| D67 | C, C++ and embedded (3 of 3) | 31 | 75 |
+| D68 | JavaScript, TypeScript and Node.js (1 of 3) | 31 | 40 |
+| D69 | JavaScript, TypeScript and Node.js (2 of 3) | 31 | 45 |
+| D70 | JavaScript, TypeScript and Node.js (3 of 3) | 32 | 36 |
+| D71 | Python and notebooks (1 of 2) | 39 | 56 |
+| D72 | Python and notebooks (2 of 2) | 39 | 61 |
+| D73 | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 44 | 80 |
+| D74 | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 45 | 81 |
+| D75 | Java and build tools (1 of 3) | 41 | 95 |
+| D76 | Java and build tools (2 of 3) | 41 | 89 |
+| D77 | Java and build tools (3 of 3) | 42 | 100 |
+| D78 | Spring | 22 | 37 |
+| D79 | JPA (1 of 2) | 26 | 51 |
+| D80 | JPA (2 of 2) | 26 | 57 |
+| D81 | Unity, Godot and game development | 39 | 75 |
+| D82 | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
+| D83 | dotMemory, dotTrace and dotCover (2 of 10) | 43 | 61 |
+| D84 | dotMemory, dotTrace and dotCover (3 of 10) | 43 | 57 |
+| D85 | dotMemory, dotTrace and dotCover (4 of 10) | 43 | 44 |
+| D86 | dotMemory, dotTrace and dotCover (5 of 10) | 43 | 51 |
+| D87 | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
+| D88 | dotMemory, dotTrace and dotCover (7 of 10) | 43 | 86 |
+| D89 | dotMemory, dotTrace and dotCover (8 of 10) | 43 | 50 |
+| D90 | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
+| D91 | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
+| D92 | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
+| D93 | ReSharper: options, Visual Studio and product UI (2 of 5) | 38 | 55 |
+| D94 | ReSharper: options, Visual Studio and product UI (3 of 5) | 38 | 41 |
+| D95 | ReSharper: options, Visual Studio and product UI (4 of 5) | 38 | 40 |
+| D96 | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
+| D97 | Other platform icons (1 of 2) | 27 | 44 |
+| D98 | Other platform icons (2 of 2) | 27 | 51 |
 
 ## D01: Editor, actions and general controls (1 of 5)
 
 - [ ] `/expui/actions/addDirectory.svg`
 - [ ] `/expui/actions/addLink.svg`; also: `/toolbarDecorator/addLink.svg`
 - [ ] `/expui/actions/aiIntentionBulb.svg`
-- [ ] `/expui/actions/attach.svg`; also: `/resharper/DotProfiler/AttachAiAnalyses.svg`
+- [ ] `/actions/arrowExpand.svg`
+- [ ] `/expui/actions/attach.svg`
 - [ ] `/actions/CheckMulticaret.svg`
-- [ ] `/actions/close.svg`; also: `/expui/general/closeSmall.svg`
 - [ ] `/actions/closeDarkGrey.svg`
 - [ ] `/actions/closeHovered.svg`; also: `/expui/general/closeSmallHovered.svg`
 - [ ] `/actions/collapseall.svg`; also: `/expui/general/collapseAll.svg`
@@ -200,6 +199,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/actions/findBackward.svg`; also: `/expui/actions/findBackward.svg`
 - [ ] `/actions/findEntireFile.svg`; also: `/expui/actions/findEntireFile.svg`
 - [ ] `/actions/findForward.svg`; also: `/expui/actions/findForward.svg`
+- [ ] `/actions/groupBy.svg`
 - [ ] `/actions/GroupByClass.svg`; also: `/expui/actions/groupByClass.svg`
 - [ ] `/actions/GroupByFile.svg`; also: `/expui/actions/groupByFile.svg`
 - [ ] `/actions/groupByMethod.svg`; also: `/expui/actions/groupByMethod.svg`
@@ -221,6 +221,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D02: Editor, actions and general controls (2 of 5)
 
+- [ ] `/actions/minimap.svg`; also: `/expui/actions/minimap.svg`
+- [ ] `/actions/moduleDirectory.svg`
 - [ ] `/actions/move-to-button.svg` (12×12); also: `/expui/actions/moveToButton.svg`
 - [ ] `/actions/moveToBottomRight.svg`; also: `/expui/actions/moveToBottomRight.svg`
 - [ ] `/expui/actions/moveToLeft.svg`
@@ -258,10 +260,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/actions/replace.svg`; also: `/expui/actions/replace.svg`
 - [ ] `/actions/report.svg` (14×14); also: `/expui/actions/report.svg`; sister: actions/file/report
 - [ ] `/actions/rerun.svg`; also: `/expui/run/rerun.svg`, `/icons/restartResourceWithoutDebugger.svg`
-- [ ] `/actions/rerunAutomatically.svg`; also: `/expui/actions/rerunAutomatically.svg`
 
 ## D03: Editor, actions and general controls (3 of 5)
 
+- [ ] `/actions/rerunAutomatically.svg`; also: `/expui/actions/rerunAutomatically.svg`
 - [ ] `/actions/restart.svg`; also: `/expui/run/restart.svg`, `/icons/restartResource.svg`
 - [ ] `/actions/restartFrame.svg`; also: `/expui/run/restartFrame.svg`
 - [ ] `/actions/runAll.svg`; also: `/expui/actions/runAll.svg`, `/tips/images/app.actions.runAll.svg`
@@ -272,7 +274,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/actions/stepOutCodeBlock.svg`; also: `/expui/run/stepOutCodeBlock.svg`
 - [ ] `/actions/stopAndRestart.svg`; also: `/expui/actions/restartStop.svg`
 - [ ] `/actions/stopRefresh.svg`; also: `/expui/actions/stopRefresh.svg`
-- [ ] `/actions/stub.svg`
 - [ ] `/actions/suggestedRefactoringBulb.svg`; also: `/expui/actions/suggestedRefactoringBulb.svg`
 - [ ] `/actions/syncPanels.svg`
 - [ ] `/expui/actions/unshare.svg`
@@ -286,23 +287,26 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/general/addJdk.svg`
 - [ ] `/general/arrowDownSmall.svg` (9×5)
 - [ ] `/general/arrowLeft.svg`; also: `/general/chevron-left.svg`, `/actions/arrowCollapse.svg`, `/expui/general/chevronLeft.svg`
+- [ ] `/general/arrowRight.svg`
 - [ ] `/general/arrowSplitCenterH.svg`
 - [ ] `/general/arrowSplitCenterV.svg`
 - [ ] `/general/buttonDropTriangle.svg` (8×4)
+- [ ] `/general/chevron-right.svg`; also: `/expui/general/chevronRight.svg`
 - [ ] `/expui/general/chevronDownLargeWhite.svg`
 - [ ] `/general/debugDisabled.svg`; also: `/expui/general/debugDisabled.svg`, `/rider/general/debugDisabled.svg`, `/rider/expui/general/debugDisabled.svg`
 - [ ] `/general/divider.svg` (2×19)
 - [ ] `/general/drag.svg`; also: `/expui/general/drag.svg`, `/rider/general/drag.svg`, `/rider/expui/general/drag.svg`
+- [ ] `/general/dropdown.svg` **[overlay]**; also: `/expui/general/dropdown.svg`; sister: actions/menu/dropdown
 - [ ] `/general/dropdownGutter.svg` (13×13); also: `/expui/general/dropdownGutter.svg`
 - [ ] `/general/dropPlace.svg` (2×20)
 - [ ] `/expui/general/editorOnly.svg`; also: `/general/layoutEditorOnly.svg`
 - [ ] `/expui/general/editorPreview.svg`; also: `/general/layoutEditorPreview.svg`
 - [ ] `/expui/general/editorPreviewVertical.svg`
 - [ ] `/general/ellipsis.svg` (9×9)
-- [ ] `/general/exclMark.svg`
 
 ## D04: Editor, actions and general controls (4 of 5)
 
+- [ ] `/general/exclMark.svg`
 - [ ] `/general/greenCheckmark.svg`; also: `/expui/general/greenCheckmark.svg`
 - [ ] `/expui/general/groups.svg`
 - [ ] `/expui/general/hashtag.svg`
@@ -370,6 +374,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/nodes/write-access.svg`; also: `/actions/showWriteAccess.svg`, `/expui/actions/showWriteAccess.svg`
 - [ ] `/expui/run/debug.svg`; also: `/actions/startDebugger.svg`
 - [ ] `/expui/run/restartDebug.svg`; also: `/actions/restartDebugger.svg`, `/icons/restartResourceWithDebugger.svg`
+- [ ] `/expui/stub.svg`; also: `/expui/stub@20x20.svg`; same name: `/actions/stub.svg`
 - [ ] `/table/pagination.svg`; also: `/expui/table/pagination.svg`
 - [ ] `/toolbar/addSlot.svg`
 - [ ] `/toolbar/Xcode.svg`
@@ -402,6 +407,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/ide/like.svg` (20×20)
 - [ ] `/ide/likeDimmed.svg` (20×20)
 - [ ] `/ide/likeSelected.svg` (20×20)
+- [ ] `/ide/link.svg` (12×12); sister: actions/network/link
 - [ ] `/ide/localScope.svg`; also: `/expui/ide/localScope.svg`, `/ide/localScopeAction.svg`
 - [ ] `/ide/macro/recording_1.svg`
 - [ ] `/ide/macro/recording_2.svg`
@@ -446,6 +452,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/expui/toolwindows/hierarchy.svg`; also: `/toolwindows/toolWindowHierarchy.svg`, `/expui/toolwindows/hierarchy@20x20.svg`
 - [ ] `/toolwindows/infoEvents.svg` (13×13); same name: `/ide/notification/infoEvents.svg`
 - [ ] `/expui/toolwindows/meetNewUi.svg`; also: `/expui/toolwindows/meetNewUi@20x20.svg`
+- [ ] `/expui/toolwindows/messages.svg`; also: `/expui/toolwindows/messages@20x20.svg`
 - [ ] `/toolwindows/noEvents.svg` (13×13); same name: `/ide/notification/noEvents.svg`
 - [ ] `/expui/toolwindows/palette.svg`; also: `/toolwindows/toolWindowPalette.svg`, `/expui/toolwindows/palette@20x20.svg`
 - [ ] `/toolwindows/problemsEmpty.svg` (13×13)
@@ -463,6 +470,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/expui/toolwindows/toolWindowDuplicates.svg`; also: `/expui/toolwindows/toolWindowDuplicates@20x20.svg`
 - [ ] `/toolwindows/toolWindowFavorites.svg` (13×13)
 - [ ] `/toolwindows/toolWindowInspection.svg` (13×13); also: `/expui/toolwindows/toolWindowInspection.svg`, `/expui/toolwindows/toolWindowInspection@20x20.svg`
+- [ ] `/toolwindows/toolWindowMessages.svg` (13×13)
 - [ ] `/toolwindows/toolWindowModuleDependencies.svg` (13×13)
 - [ ] `/toolwindows/toolWindowOverflow.svg` (13×13); also: `/expui/toolwindows/toolWindowOverflow.svg`, `/expui/toolwindows/toolWindowOverflow@20x20.svg`
 - [ ] `/toolwindows/toolWindowRunWithCoverage.svg` (13×13); also: `/expui/toolwindows/toolWindowRunWithCoverage.svg`, `/expui/toolwindows/toolWindowRunWithCoverage@20x20.svg`
@@ -477,14 +485,13 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/welcome/fromVCSTab.svg` (24×24); also: `/expui/welcome/fromVCSTab.svg`
 - [ ] `/welcome/fromVCSTabSelected.svg` (24×24)
 - [ ] `/welcome/learnTab/jetBrainsAcademy.svg`
-- [ ] `/welcome/open.svg` (24×24); also: `/expui/welcome/open.svg`
 - [ ] `/welcome/openSelected.svg` (24×24)
 - [ ] `/welcome/recentProjects/remoteProject.svg`
 - [ ] `/welcome/recentProjects/remove-hover.svg` (10×10)
 - [ ] `/welcome/recentProjects/removeDisabled-hover.svg` (10×10)
 - [ ] `/welcome/recentProjects/removeDisabled.svg` (10×10)
 
-## D09: Gutter, hierarchy and code symbols (1 of 4)
+## D09: Gutter, hierarchy and code symbols (1 of 5)
 
 - [ ] `/gutter/colors.svg` (12×12); also: `/expui/gutter/colors.svg`
 - [ ] `/gutter/extAnnotation.svg` (12×12); also: `/expui/gutter/extAnnotation.svg`
@@ -521,22 +528,29 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/oas/openapi.svg`; also: `/icons/expui/openApi.svg`, `/webreferences/openapi.svg`, `/expui/webReferences/openApi.svg`
 - [ ] `/icons/resourceRoot.svg`; also: `/nodes/templateRoot.svg`, `/icons/virtualFolder.svg`, `/expui/nodes/templateRoot.svg`, `/icons/expui/virtualFolder.svg`
 - [ ] `/icons/synonym.svg`; also: `/nodes/related.svg`, `/expui/nodes/related.svg`, `/icons/expui/synonym.svg`
+- [ ] `/javaee/home.svg`; also: `/expui/javaee/home.svg`, `/icons/javaee/home.svg`, `/icons/javaee/newui/home.svg`; sister: places/home
 - [ ] `/javaee/persistenceEntity.svg`; also: `/expui/javaee/persistenceEntity.svg`
 - [ ] `/javaee/webModuleGroup.svg`; also: `/expui/javaee/webModuleGroup.svg`
 - [ ] `/javaee/WebServiceClient.svg`; also: `/expui/javaee/webServiceClient.svg`
 - [ ] `/modifiers/arrow.svg`; sister: actions/selection/arrow
+- [ ] `/modifiers/arrowright.svg` **[overlay]**
 - [ ] `/modifiers/asterisk.svg`
+
+## D10: Gutter, hierarchy and code symbols (2 of 5)
+
 - [ ] `/modifiers/bean.svg`
 - [ ] `/modifiers/bench.svg`
 - [ ] `/modifiers/blocked.svg`
-
-## D10: Gutter, hierarchy and code symbols (2 of 4)
-
 - [ ] `/modifiers/braces.svg`
+- [ ] `/modifiers/build.svg` **[overlay]**; sister: actions/code/build
+- [ ] `/modifiers/chat.svg` **[overlay]**
 - [ ] `/modifiers/check.svg`
 - [ ] `/modifiers/client.svg`
+- [ ] `/modifiers/clock.svg` **[overlay]**; sister: objects/clock
 - [ ] `/modifiers/cloud.svg`; sister: network/cloud
 - [ ] `/modifiers/code.svg`
+- [ ] `/modifiers/config.svg` **[overlay]**
+- [ ] `/modifiers/console.svg` **[overlay]**; sister: apps/console
 - [ ] `/modifiers/contexts.svg`; also: `/fileTypes/contextsModifier.svg`, `/expui/fileTypes/contextsModifier.svg`
 - [ ] `/modifiers/cross.svg`
 - [ ] `/modifiers/cup.svg`
@@ -544,11 +558,15 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/modifiers/db.svg`
 - [ ] `/modifiers/debug.svg`; also: `/icons/greenBugOverlap.svg`, `/icons/expui/greenBugOverlap.svg`
 - [ ] `/modifiers/dot.svg`
+- [ ] `/modifiers/down.svg` **[overlay]**
+- [ ] `/modifiers/edit.svg` **[overlay]**
 - [ ] `/modifiers/embeddable.svg`
 - [ ] `/modifiers/factory.svg`
-- [ ] `/modifiers/failed.svg`
+- [ ] `/modifiers/failed.svg` **[overlay]**
 - [ ] `/modifiers/flow.svg`
+- [ ] `/modifiers/gear.svg` **[overlay]**
 - [ ] `/modifiers/generated.svg`
+- [ ] `/modifiers/git.svg` **[overlay]**; sister: actions/code/git
 - [ ] `/modifiers/github.svg`
 - [ ] `/modifiers/goTo.svg`
 - [ ] `/modifiers/group.svg`
@@ -556,15 +574,34 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/modifiers/items.svg`
 - [ ] `/modifiers/jetbrains.svg`
 - [ ] `/modifiers/js.svg`
+- [ ] `/modifiers/key.svg` **[overlay]**; sister: objects/key
 - [ ] `/modifiers/kotlin.svg`; also: `/icons/kotlinLayer.svg`
+- [ ] `/modifiers/library.svg` **[overlay]**; sister: mime/library
 - [ ] `/modifiers/memory.svg`; sister: devices/memory
+- [ ] `/modifiers/module.svg` **[overlay]**; sister: actions/code/module
+- [ ] `/modifiers/package.svg` **[overlay]**; sister: actions/code/package
+
+## D11: Gutter, hierarchy and code symbols (3 of 5)
+
 - [ ] `/modifiers/plug.svg`
 - [ ] `/modifiers/plus.svg`
 - [ ] `/modifiers/ref.svg`
+- [ ] `/modifiers/refresh.svg` **[overlay]**; sister: actions/refresh/refresh
 - [ ] `/modifiers/replay.svg`
 - [ ] `/modifiers/resources.svg`
+- [ ] `/modifiers/run.svg` **[overlay]**; sister: actions/code/run
+- [ ] `/modifiers/save.svg` **[overlay]**; sister: actions/save/save
+- [ ] `/modifiers/schema.svg` **[overlay]**; sister: mime/schema
+- [ ] `/modifiers/search.svg` **[overlay]**; sister: actions/edit/search
+- [ ] `/modifiers/share.svg` **[overlay]**
 - [ ] `/modifiers/snapshot.svg`
 - [ ] `/modifiers/spring.svg`
+- [ ] `/modifiers/star.svg` **[overlay]**
+- [ ] `/modifiers/stop.svg` **[overlay]**; sister: actions/player/stop
+- [ ] `/modifiers/suspend.svg` **[overlay]**
+- [ ] `/modifiers/table.svg` **[overlay]**; sister: actions/table/table
+- [ ] `/modifiers/watch.svg` **[overlay]**; sister: actions/code/watch
+- [ ] `/modifiers/web.svg` **[overlay]**
 - [ ] `/modifiers/zip.svg`
 - [ ] `/modules/annotation.svg`; also: `/expui/nodes/annotationFolder.svg`; sister: actions/code/annotation
 - [ ] `/modules/editFolder.svg`; also: `/expui/nodes/editFolder.svg`
@@ -576,9 +613,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/modules/unmarkWebroot.svg`; also: `/expui/nodes/unmarkWebRoot.svg`
 - [ ] `/nodes/abstractException.svg`; also: `/expui/nodes/abstractException.svg`
 - [ ] `/nodes/abstractMethod.svg`; also: `/expui/nodes/methodAbstract.svg`
-
-## D11: Gutter, hierarchy and code symbols (3 of 4)
-
 - [ ] `/nodes/alias.svg`; also: `/expui/nodes/alias.svg`
 - [ ] `/nodes/annotationtype.svg`; also: `/expui/nodes/annotation.svg`; sister: actions/code/annotation
 - [ ] `/nodes/anonymousClass.svg`; also: `/expui/nodes/classAnonymous.svg`
@@ -591,10 +625,14 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/nodes/customRegion.svg`
 - [ ] `/nodes/cvs_global.svg`
 - [ ] `/nodes/cvs_roots.svg`
+
+## D12: Gutter, hierarchy and code symbols (4 of 5)
+
 - [ ] `/nodes/dataSchema.svg`; also: `/expui/nodes/dataSchema.svg`; same name: `/gutter/dataSchema.svg`, `/expui/gutter/dataSchema.svg`
 - [ ] `/nodes/doneMark.svg`
 - [ ] `/nodes/entryPoints.svg`; also: `/expui/nodes/entryPoints.svg`
 - [ ] `/nodes/errorIntroduction.svg`; also: `/expui/nodes/errorIntroduction.svg`
+- [ ] `/nodes/errorMark.svg` **[overlay]**
 - [ ] `/nodes/exceptionClass.svg`; also: `/expui/nodes/exception.svg`; sister: actions/uml/exception
 - [ ] `/nodes/excludedFromCompile.svg`
 - [ ] `/expui/nodes/excludedGenerated.svg`; also: `/modules/excludedGeneratedRoot.svg`
@@ -615,20 +653,26 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/nodes/jsf/renderer.svg`
 - [ ] `/nodes/junitTestMark.svg`; also: `/expui/nodes/junitTestMark.svg`, `/runConfigurations/testMark.svg`, `/expui/runConfigurations/junitTestMark.svg`
 - [ ] `/nodes/lambda.svg`; also: `/expui/nodes/lambda.svg`
+- [ ] `/nodes/locked.svg` **[overlay]**; also: `/modifiers/locked.svg`, `/expui/nodes/locked.svg`
 - [ ] `/nodes/logFolder.svg`; also: `/expui/nodes/logFolder.svg`
 - [ ] `/expui/nodes/mcpServer.svg`
 - [ ] `/expui/nodes/mcpServerWidget.svg`
 - [ ] `/nodes/methodReference.svg`; also: `/expui/nodes/methodReference.svg`
 - [ ] `/nodes/mnemonic.svg`; also: `/expui/bookmarks/mnemonic.svg`; same name: `/gutter/mnemonic.svg`, `/expui/gutter/mnemonic.svg`
 - [ ] `/nodes/modelClass.svg`; also: `/expui/nodes/modelClass.svg`
+- [ ] `/nodes/models.svg`; also: `/expui/nodes/models.svg`
+- [ ] `/nodes/Module.svg`; also: `/expui/nodes/module.svg`; same name: `/expui/nodes/module8x8.svg`; sister: actions/code/module
 - [ ] `/nodes/moduleGroup.svg`; also: `/expui/nodes/moduleGroup.svg`
 - [ ] `/nodes/multipleTypeDefinitions.svg`; also: `/expui/nodes/multipleTypeDefinitions.svg`
-
-## D12: Gutter, hierarchy and code symbols (4 of 4)
-
 - [ ] `/nodes/nativeLibrariesFolder.svg`; also: `/expui/nodes/nativeLibrariesFolder.svg`
 - [ ] `/nodes/nodePlaceholder.svg`
 - [ ] `/nodes/pluginJB.svg`; also: `/expui/nodes/pluginJB.svg`
+- [ ] `/nodes/pluginnotinstalled.svg`
+- [ ] `/nodes/pluginobsolete.svg`
+- [ ] `/nodes/pluginRestart.svg`
+
+## D13: Gutter, hierarchy and code symbols (5 of 5)
+
 - [ ] `/nodes/ppInvalid.svg`; also: `/nodes/unknownJdk.svg`, `/expui/nodes/ppInvalid.svg`, `/rider/schemaComparison/elementUnsupported.svg`, `/rider/expui/schemaComparison/elementUnsupported.svg`
 - [ ] `/nodes/private.svg`; also: `/nodes/c_private.svg`, `/expui/nodes/accessPrivate.svg`
 - [ ] `/nodes/processMark.svg`; also: `/expui/nodes/processMark.svg`
@@ -652,11 +696,13 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/nodes/testGroup.svg`; also: `/expui/nodes/testGroup.svg`
 - [ ] `/nodes/testIgnored.svg`; also: `/expui/nodes/testIgnored.svg`
 - [ ] `/nodes/testSourceFolder.svg`; also: `/expui/nodes/testSourceFolder.svg`
+- [ ] `/nodes/toolbox.svg`
 - [ ] `/nodes/type.svg`; also: `/expui/nodes/type.svg`
 - [ ] `/expui/nodes/unloadedProject.svg`
 - [ ] `/nodes/upFolder.svg`; also: `/expui/nodes/upFolder.svg`
 - [ ] `/nodes/upLevel.svg`; also: `/expui/nodes/upLevel.svg`
 - [ ] `/nodes/warningIntroduction.svg`; also: `/expui/nodes/warningIntroduction.svg`
+- [ ] `/nodes/warningMark.svg` **[overlay]**
 - [ ] `/nodes/weblistener.svg`
 - [ ] `/nodes/word.svg`; also: `/expui/nodes/word.svg`; sister: apps/word
 - [ ] `/objectBrowser/abbreviatePackageNames.svg`; also: `/expui/objectBrowser/abbreviatePackageNames.svg`
@@ -671,7 +717,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/xml/html5.svg`
 - [ ] `/xml/html_id.svg`; also: `/expui/xml/id.svg`
 
-## D13: Run, debug, test and profile (1 of 3)
+## D14: Run, debug, test and profile (1 of 3)
 
 - [ ] `/expui/breakpoints/breakpointFieldUnsuspendentDisabled.svg` (14×14)
 - [ ] `/expui/breakpoints/breakpointMethodUnsuspendentDisabled.svg` (14×14)
@@ -711,7 +757,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/debugger/db_verified_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldValid.svg`
 - [ ] `/debugger/db_verified_method_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointMethodValid.svg`
 
-## D14: Run, debug, test and profile (2 of 3)
+## D15: Run, debug, test and profile (2 of 3)
 
 - [ ] `/debugger/db_verified_no_suspend_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointUnsuspendentValid.svg`
 - [ ] `/debugger/db_verified_no_suspend_field_breakpoint.svg` (12×12); also: `/expui/breakpoints/breakpointFieldUnsuspendentValid.svg`
@@ -751,7 +797,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/expui/debugger/threadVirtual.svg`
 - [ ] `/debugger/variablesTab.svg`; also: `/expui/debugger/variablesTab.svg`
 
-## D15: Run, debug, test and profile (3 of 3)
+## D16: Run, debug, test and profile (3 of 3)
 
 - [ ] `/debugger/viewBreakpoints.svg`; also: `/expui/run/viewBreakpoints.svg`
 - [ ] `/debugger/watchLastReturnValue.svg`; also: `/expui/debugger/watchLastReturnValue.svg`
@@ -791,7 +837,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/runConfigurations/web_app.svg`; also: `/expui/runConfigurations/webApp.svg`
 - [ ] `/runConfigurations/wsl.svg`
 
-## D16: Version control, diff and review (1 of 3)
+## D17: Version control, diff and review (1 of 3)
 
 - [ ] `/diff/applyNotConflicts.svg`; also: `/expui/diff/applyNotConflicts.svg`
 - [ ] `/diff/applyNotConflictsLeft.svg`; also: `/expui/diff/applyNotConflictsLeft.svg`
@@ -824,7 +870,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/CommitInline.svg`
 - [ ] `/icons/Common.svg`
 
-## D17: Version control, diff and review (2 of 3)
+## D18: Version control, diff and review (2 of 3)
 
 - [ ] `/icons/conflictc.svg`
 - [ ] `/icons/conflictcp.svg`
@@ -858,7 +904,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/pullRequestClosed.svg`; also: `/icons/expui/pullRequestClosed.svg`
 - [ ] `/icons/pullRequestOpen.svg`; also: `/icons/expui/pullRequestOpen.svg`
 
-## D18: Version control, diff and review (3 of 3)
+## D19: Version control, diff and review (3 of 3)
 
 - [ ] `/icons/review/commentHovered.svg`
 - [ ] `/icons/review/commentReadMany.svg`
@@ -892,7 +938,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/vcs/patch_applied.svg`; also: `/expui/vcs/patchApplied.svg`
 - [ ] `/vcs/ShowUnversionedFiles.svg`; also: `/expui/vcs/showUnversionedFiles.svg`
 
-## D19: File types and languages (1 of 2)
+## D20: File types and languages (1 of 2)
 
 - [ ] `/fileTypes/addAny.svg`; also: `/expui/fileTypes/addAny.svg`
 - [ ] `/fileTypes/as.svg`; also: `/expui/fileTypes/actionScript.svg`
@@ -902,6 +948,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/expui/fileTypes/cpp.svg`; also: `/icons/fileTypes/cpp.svg`, `/icons/expui/fileTypes/cpp.svg`
 - [ ] `/fileTypes/css.svg`; also: `/expui/fileTypes/css.svg`; sister: mime/css
 - [ ] `/expui/fileTypes/csv.svg`
+- [ ] `/fileTypes/custom.svg`
 - [ ] `/fileTypes/diagram.svg`; also: `/expui/fileTypes/diagram.svg`
 - [ ] `/expui/fileTypes/font.svg`
 - [ ] `/expui/fileTypes/gitignore.svg`
@@ -918,22 +965,24 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/fileTypes/jsp.svg`; also: `/expui/fileTypes/jsp.svg`
 - [ ] `/fileTypes/jspx.svg`; also: `/icons/fileTypes/jsx.svg`, `/expui/fileTypes/jspx.svg`, `/icons/expui/fileTypes/jsx.svg`
 - [ ] `/fileTypes/jupyter.svg`; also: `/expui/fileTypes/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyter.svg`
+- [ ] `/fileTypes/manifest.svg`; also: `/expui/fileTypes/manifest.svg`
 - [ ] `/fileTypes/microsoftWindows.svg`; also: `/rider/runConfigurations/uwp.svg`, `/expui/fileTypes/microsoftWindows.svg`, `/rider/expui/runConfigurations/uwp.svg`
 - [ ] `/expui/fileTypes/perl.svg`
 - [ ] `/fileTypes/regexp.svg`; also: `/expui/fileTypes/regexp.svg`
 - [ ] `/expui/fileTypes/rst.svg`
 - [ ] `/expui/fileTypes/swiftLang.svg`
 - [ ] `/expui/fileTypes/terraform.svg`
+
+## D21: File types and languages (2 of 2)
+
 - [ ] `/expui/fileTypes/typeScript.svg`; also: `/icons/fileTypes/TypeScriptFile.svg`, `/icons/expui/fileTypes/typeScript.svg`
-
-## D20: File types and languages (2 of 2)
-
 - [ ] `/fileTypes/wsdlFile.svg`; also: `/expui/fileTypes/wsdl.svg`
 - [ ] `/fileTypes/xsdFile.svg`; also: `/expui/fileTypes/xsd.svg`
 - [ ] `/fileTypes/yaml.svg`; also: `/expui/fileTypes/yaml.svg`, `/images/intellij/python/community/impl/conda/common/expui/yaml.svg`
 - [ ] `/icons/cuda.svg`; also: `/icons/expui/cuda.svg`, `/icons/fileTypes/cu.svg`, `/icons/expui/fileTypes/cu.svg`
 - [ ] `/icons/fileTypes/asm.svg`; also: `/icons/expui/fileTypes/asm.svg`
 - [ ] `/icons/fileTypes/cassandraFileType.svg`; also: `/icons/expui/fileTypes/cassandraFileType.svg`
+- [ ] `/icons/fileTypes/closure.svg`
 - [ ] `/icons/fileTypes/cuh.svg`; also: `/icons/expui/fileTypes/cuh.svg`
 - [ ] `/icons/fileTypes/eslint.svg`; also: `/icons/expui/fileTypes/eslint.svg`
 - [ ] `/icons/fileTypes/hiveFileType.svg`; also: `/icons/expui/fileTypes/hiveFileType.svg`
@@ -960,7 +1009,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/language/ruby.svg`
 - [ ] `/language/scala.svg`; also: `/expui/language/scala.svg`
 
-## D21: Code With Me
+## D22: Code With Me
 
 - [ ] `/codeWithMe/cwmAccessDotOff.svg` (12×16)
 - [ ] `/codeWithMe/cwmAccessDotOn.svg` (12×16)
@@ -1000,7 +1049,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/CodeWithMeProduct_20.svg` (20×20)
 - [ ] `/icons/collectionKey.svg`; also: `/icons/dataStructureKey.svg`, `/codeWithMe/cwmPermissions.svg`, `/icons/expui/collectionKey.svg`, `/icons/expui/dataStructureKey.svg`, `/expui/codeWithMe/cwmPermissions.svg`
 
-## D22: Databases (1 of 4)
+## D23: Databases (1 of 4)
 
 - [ ] `/icons/access_method.svg`; also: `/icons/expui/accessMethod.svg`
 - [ ] `/icons/adapter_script.svg`; also: `/icons/expui/adapterScript.svg`
@@ -1045,7 +1094,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/ddlDataSourceOverlay.svg`; also: `/icons/expui/ddlDataSourceOverlay.svg`
 - [ ] `/icons/ddlDbms.svg`; also: `/icons/expui/ddlDbms.svg`
 
-## D23: Databases (2 of 4)
+## D24: Databases (2 of 4)
 
 - [ ] `/icons/defaultConstraint.svg`; also: `/icons/expui/defaultConstraint.svg`
 - [ ] `/icons/driverBlue1.svg`
@@ -1089,10 +1138,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/indexUniqueFun.svg`; also: `/icons/expui/indexFunUnique.svg`
 - [ ] `/icons/jsonDocument.svg`; also: `/icons/expui/jsonDocument.svg`
 - [ ] `/icons/jsonDocumentKey.svg`; also: `/icons/expui/jsonDocumentKey.svg`
-
-## D24: Databases (3 of 4)
-
 - [ ] `/icons/level1.svg` (12×16)
+
+## D25: Databases (3 of 4)
+
 - [ ] `/icons/level1_declared.svg`; also: `/icons/expui/levelOneDeclared.svg`
 - [ ] `/icons/level1_details.svg`; also: `/icons/expui/levelOneDetails.svg`
 - [ ] `/icons/level1_inherited.svg`; also: `/icons/expui/levelOneInherited.svg`
@@ -1108,6 +1157,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/levelAutoInherited.svg`; also: `/icons/expui/levelAutoInherited.svg`
 - [ ] `/icons/levelZeroDetails.svg`
 - [ ] `/icons/listKey.svg`; also: `/icons/expui/listKey.svg`
+- [ ] `/icons/locked.svg` **[overlay]**; also: `/icons/expui/locked.svg`
 - [ ] `/icons/lockUltimate.svg`; also: `/icons/expui/lockUltimate.svg`
 - [ ] `/icons/expui/logOverlap.svg`
 - [ ] `/icons/macro.svg`; also: `/icons/expui/macro.svg`
@@ -1135,7 +1185,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/runDatabaseScript.svg`; also: `/icons/expui/runDatabaseScript.svg`
 - [ ] `/icons/runHistoryBlue.svg`
 
-## D25: Databases (4 of 4)
+## D26: Databases (4 of 4)
 
 - [ ] `/icons/scheduledEvent.svg`; also: `/icons/expui/scheduledEvent.svg`
 - [ ] `/icons/scripting_script.svg`; also: `/icons/expui/scriptingScript.svg`
@@ -1181,7 +1231,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/virtualView.svg`; also: `/icons/expui/virtualView.svg`
 - [ ] `/icons/warehouse.svg`
 
-## D26: Terminal, web, markup and built-in tools (1 of 5)
+## D27: Terminal, web, markup and built-in tools (1 of 5)
 
 - [ ] `/com/intellij/ws/rest/client/icons/http_requests_filetype.svg`; also: `/com/intellij/ws/rest/client/icons/expui/httpRequestsFiletype.svg`
 - [ ] `/com/intellij/ws/rest/client/icons/http_requests_run_configuration.svg`; also: `/com/intellij/ws/rest/client/icons/expui/httpRequestsRunConfiguration.svg`
@@ -1199,7 +1249,9 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/baseline-low.svg` (20×16)
 - [ ] `/icons/baseline-none.svg` (20×16)
 - [ ] `/icons/bug.svg`
+- [ ] `/icons/categories/Activities.svg` (20×22); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg`; sister: actions/system/activities
 - [ ] `/icons/categories/AnimalsAndNature.svg` (22×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/AnimalsAndNature.svg`
+- [ ] `/icons/categories/Flags.svg` (18×19); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg`
 - [ ] `/icons/categories/FoodAndDrink.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/FoodAndDrink.svg`
 - [ ] `/icons/categories/Objects.svg` (20×18); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Objects.svg`
 - [ ] `/icons/categories/RecentlyUsed.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/RecentlyUsed.svg`
@@ -1219,11 +1271,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/columns/numeric.svg`
 - [ ] `/icons/command.svg`
 - [ ] `/icons/connectActive.svg`
+
+## D28: Terminal, web, markup and built-in tools (2 of 5)
+
 - [ ] `/icons/connectPassive.svg`
 - [ ] `/icons/critical.svg`; also: `/icons/severityError.svg`; sister: emblems/critical
-
-## D27: Terminal, web, markup and built-in tools (2 of 5)
-
 - [ ] `/icons/custom_media.svg`
 - [ ] `/icons/custom_selectors.svg`
 - [ ] `/icons/dependencies.svg`; also: `/icons/expui/dependencies.svg`
@@ -1259,13 +1311,12 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/endpointGutter.svg` (12×12)
 - [ ] `/icons/entity.svg`; sister: actions/uml/entity
 - [ ] `/icons/exception.svg`; sister: actions/uml/exception
-- [ ] `/icons/expandHover.svg`
 - [ ] `/icons/freemarker-icon.svg`; also: `/icons/expui/freemarker.svg`
 - [ ] `/icons/goToDeclaration.svg` (12×12)
+
+## D29: Terminal, web, markup and built-in tools (3 of 5)
+
 - [ ] `/icons/goToImplementation.svg` (12×12)
-
-## D28: Terminal, web, markup and built-in tools (3 of 5)
-
 - [ ] `/icons/Grazie.svg`; same name: `/icons/stroke/Grazie.svg`
 - [ ] `/icons/GrazieCloudProcessing.svg`; same name: `/icons/stroke/GrazieCloudProcessing.svg`
 - [ ] `/icons/handlebars_icon.svg`; also: `/icons/expui/handlebars.svg`
@@ -1305,7 +1356,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/otherFile.svg`
 - [ ] `/icons/overrideProperty.svg` (14×14)
 
-## D29: Terminal, web, markup and built-in tools (4 of 5)
+## D30: Terminal, web, markup and built-in tools (4 of 5)
 
 - [ ] `/icons/partiallyOverridden.svg` (12×12)
 - [ ] `/icons/partiallyOverriding.svg` (12×12)
@@ -1347,7 +1398,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/styleWarning.svg`
 - [ ] `/icons/swagger.svg`
 
-## D30: Terminal, web, markup and built-in tools (5 of 5)
+## D31: Terminal, web, markup and built-in tools (5 of 5)
 
 - [ ] `/icons/tailwind_16.svg`
 - [ ] `/icons/tailwindClass.svg`
@@ -1389,7 +1440,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/org/intellij/images/icons/ThumbnailToolWindow.svg` (13×13)
 - [ ] `/org/jetbrains/plugins/sass/sass.svg`; also: `/org/jetbrains/plugins/sass/expui/sass.svg`
 
-## D31: AI Assistant and Air (1 of 5)
+## D32: AI Assistant and Air (1 of 5)
 
 - [ ] `/icons/acp.svg`
 - [ ] `/icons/addProject.svg`
@@ -1408,6 +1459,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/expui/applyCode.svg`
 - [ ] `/icons/assistantResponse.svg`
 - [ ] `/icons/attachSchema.svg`
+- [ ] `/icons/branch.svg`; sister: actions/code/branch
 - [ ] `/icons/bypassPermissionsWarning.svg`
 - [ ] `/icons/chatToolWindowClosed.svg` (20×20)
 - [ ] `/icons/chatToolWindowOpened.svg` (20×20)
@@ -1430,10 +1482,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/fixQueryProblems.svg`
 - [ ] `/icons/folders/folderDimmed.svg`
 - [ ] `/icons/folders/folderOpenedDimmed.svg`
+
+## D33: AI Assistant and Air (2 of 5)
+
 - [ ] `/icons/full-line.svg`; also: `/icons/status-bar/full-line.svg`, `/icons/status-bar/next-edit.svg`
-
-## D32: AI Assistant and Air (2 of 5)
-
 - [ ] `/icons/generateCommitMessage.svg`
 - [ ] `/icons/goal.svg`
 - [ ] `/icons/grazie.svg`
@@ -1475,7 +1527,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/openInNewSession.svg`
 - [ ] `/icons/openInWeb.svg`
 
-## D33: AI Assistant and Air (3 of 5)
+## D34: AI Assistant and Air (3 of 5)
 
 - [ ] `/icons/openRouter.svg`
 - [ ] `/icons/pi.svg`
@@ -1517,10 +1569,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/AIChat/AIColorHoverIcons12.svg` (12×12)
 - [ ] `/resharper/AIChat/AIColorPressedIcons12.svg` (12×12); same name: `/resharper/AIChat/AIColorPressedIcons16.svg`
 - [ ] `/resharper/AIChat/AIColorRestIcons12.svg` (12×12)
+
+## D35: AI Assistant and Air (4 of 5)
+
 - [ ] `/resharper/AIChat/AIMessagesDisliked16.svg`
-
-## D34: AI Assistant and Air (4 of 5)
-
 - [ ] `/resharper/AIChat/AIMessagesLiked16.svg`
 - [ ] `/resharper/AIChat/AIWelcome72.svg`
 - [ ] `/resharper/AIChat/AskAIChevronLeftDisabled.svg` (24×24)
@@ -1562,7 +1614,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/AIChat/FontSizeOther16.svg`
 - [ ] `/resharper/AIChat/FullSnippet12.svg`
 
-## D35: AI Assistant and Air (5 of 5)
+## D36: AI Assistant and Air (5 of 5)
 
 - [ ] `/resharper/AIChat/GitIcons16.svg`
 - [ ] `/resharper/AIChat/HelpOther16.svg`
@@ -1606,7 +1658,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Common/Bulb.svg`; also: `/resharper/AIChat/SmartMode.svg`, `/resharper/expui/Common/Bulb.svg`, `/resharper/expui/AIChat/SmartMode.svg`
 - [ ] `/resharper/Common/ReSharperLogo.svg`; also: `/resharper/AIChat/ReSharper16x16.svg`, `/resharper/Services/ReSharperServices16x16.svg`
 
-## D36: Rider (1 of 6)
+## D37: Rider (1 of 6)
 
 - [ ] `/icons/columnTypes/boolType.svg`; also: `/rider/debugger/table_view_boolType.svg`
 - [ ] `/icons/columnTypes/numericType.svg`; also: `/rider/debugger/table_view_numericType.svg`
@@ -1650,7 +1702,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/UnityObjectType/UnityGameObject.svg`; also: `/expui/resharper/UnityObjectType/UnityGameObject.svg`
 - [ ] `/resharper/UnityObjectType/UnityPackages.svg`; also: `/unityIcons/Explorer/UnityPackageDependency.svg`, `/expui/resharper/UnityObjectType/UnityPackages.svg`, `/expui/unityIcons/Explorer/UnityPackageDependency.svg`
 
-## D37: Rider (2 of 6)
+## D38: Rider (2 of 6)
 
 - [ ] `/resharper/UnityObjectType/UsageAnimationClip.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimationClip.svg`
 - [ ] `/resharper/UnityObjectType/UsageAnimatorState.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimatorState.svg`
@@ -1668,6 +1720,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/actions/solutionAnalysisOff.svg`; also: `/rider/expui/actions/solutionAnalysisOff.svg`
 - [ ] `/rider/actions/solutionAnalysisOn.svg`; also: `/rider/expui/actions/solutionAnalysisOn.svg`
 - [ ] `/rider/android/avd_manager.svg`
+- [ ] `/rider/android/sdk_manager.svg`
 - [ ] `/rider/codelens/insightGenericLens.svg`
 - [ ] `/rider/codelens/insightHotkey0.svg`
 - [ ] `/rider/codelens/insightHotkey1.svg`
@@ -1692,10 +1745,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/debugger/external.svg`
 - [ ] `/rider/debugger/followupStatement.svg`
 - [ ] `/rider/debugger/frameAsync.svg` (19×12); also: `/rider/expui/debugger/frameAsync.svg`
+
+## D39: Rider (3 of 6)
+
 - [ ] `/rider/debugger/frameAsyncEnumerable.svg` (19×12); also: `/rider/expui/debugger/frameAsyncEnumerable.svg`
-
-## D38: Rider (3 of 6)
-
 - [ ] `/rider/debugger/frameBreakpoint.svg` (19×12); also: `/rider/expui/debugger/frameBreakpoint.svg`
 - [ ] `/rider/debugger/frameEnumerable.svg` (19×12); also: `/rider/expui/debugger/frameEnumerable.svg`
 - [ ] `/rider/debugger/frameException.svg` (19×12); also: `/rider/expui/debugger/frameException.svg`
@@ -1737,10 +1790,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/Diagramming/injection.svg`; also: `/rider/expui/Diagramming/injection.svg`
 - [ ] `/rider/Diagramming/MetricDisplay.svg`; also: `/resharper/Diagramming/MetricDisplay.svg`, `/rider/expui/Diagramming/MetricDisplay.svg`, `/resharper/expui/Diagramming/MetricDisplay.svg`
 - [ ] `/rider/Diagramming/returnType.svg`; also: `/rider/expui/Diagramming/returnType.svg`
+
+## D40: Rider (4 of 6)
+
 - [ ] `/rider/Diagramming/TransitiveEdges.svg`; also: `/resharper/Diagramming/TransitiveEdges.svg`, `/rider/expui/Diagramming/TransitiveEdges.svg`, `/resharper/expui/Diagramming/TransitiveEdges.svg`
-
-## D39: Rider (4 of 6)
-
 - [ ] `/rider/Diagramming/usages.svg`; also: `/rider/expui/Diagramming/usages.svg`, `/resharper/PsiFeaturesUnsorted/FindDependentCode.svg`, `/resharper/expui/PsiFeaturesUnsorted/FindDependentCode.svg`
 - [ ] `/rider/fileTemplates/apiController.svg`; also: `/rider/fileTemplates/scaffoldedItem.svg`
 - [ ] `/rider/fileTemplates/apiControllerRW.svg`
@@ -1781,10 +1834,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/pencils/Pencils0Regular.svg`; also: `/rider/expui/pencils/Pencils0Regular.svg`
 - [ ] `/rider/pencils/Pencils1Pressed.svg`; also: `/rider/expui/pencils/Pencils1Pressed.svg`
 - [ ] `/rider/pencils/Pencils1Regular.svg`; also: `/rider/expui/pencils/Pencils1Regular.svg`
+
+## D41: Rider (5 of 6)
+
 - [ ] `/rider/pencils/Pencils2Pressed.svg`; also: `/rider/expui/pencils/Pencils2Pressed.svg`
-
-## D40: Rider (5 of 6)
-
 - [ ] `/rider/pencils/Pencils2Regular.svg`; also: `/rider/expui/pencils/Pencils2Regular.svg`
 - [ ] `/rider/pencils/Pencils3Pressed.svg`; also: `/rider/expui/pencils/Pencils3Pressed.svg`
 - [ ] `/rider/pencils/Pencils3Regular.svg`; also: `/rider/expui/pencils/Pencils3Regular.svg`
@@ -1825,10 +1878,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/templates/TemplateAppleApp.svg`; also: `/rider/expui/templates/TemplateAppleApp.svg`
 - [ ] `/rider/templates/TemplateBlazor.svg`; also: `/rider/expui/templates/TemplateBlazor.svg`
 - [ ] `/rider/templates/TemplateClassLibrary.svg`; also: `/rider/expui/templates/TemplateClassLibrary.svg`
+
+## D42: Rider (6 of 6)
+
 - [ ] `/rider/templates/TemplateConsoleApp.svg`; also: `/rider/expui/templates/TemplateConsoleApp.svg`
-
-## D41: Rider (6 of 6)
-
 - [ ] `/rider/templates/TemplateCustom.svg`; also: `/rider/expui/templates/TemplateCustom.svg`
 - [ ] `/rider/templates/TemplateDesktop.svg`; also: `/rider/expui/templates/TemplateDesktop.svg`
 - [ ] `/rider/templates/TemplateEndpoint.svg`; also: `/rider/expui/templates/TemplateEndpoint.svg`
@@ -1868,11 +1921,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/unreal/newClass.svg`; also: `/rider/unreal/connectionStatus.svg`
 - [ ] `/rider/welcome/csharpSingleFileApp.svg` (24×24); also: `/rider/expui/welcome/csharpSingleFileApp.svg`; same name: `/rider/fileTypes/csharpSingleFileApp.svg`, `/rider/expui/fileTypes/csharpSingleFileApp.svg`
 - [ ] `/rider/welcome/debug.svg` (24×24); also: `/rider/expui/welcome/debug.svg`
-- [ ] `/rider/welcome/open.svg` (24×24); also: `/rider/expui/welcome/open.svg`
 - [ ] `/rider/welcome/profile.svg` (24×24); also: `/rider/expui/welcome/profile.svg`
 - [ ] `/rider/wizard/resharper.svg` (20×20); also: `/transferSettings/resharper.svg`
 
-## D42: ReSharper: symbols, projects and files (1 of 8)
+## D43: ReSharper: symbols, projects and files (1 of 8)
 
 - [ ] `/resharper/AssemblyExplorer/AddNugetPackage.svg`; also: `/resharper/expui/AssemblyExplorer/AddNugetPackage.svg`
 - [ ] `/resharper/AssemblyExplorer/AddProcess.svg`; also: `/resharper/expui/AssemblyExplorer/AddProcess.svg`
@@ -1918,7 +1970,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Databases/Query.svg`; also: `/resharper/expui/Databases/Query.svg`
 - [ ] `/resharper/Databases/SqlColumn.svg`; also: `/resharper/expui/Databases/SqlColumn.svg`
 
-## D43: ReSharper: symbols, projects and files (2 of 8)
+## D44: ReSharper: symbols, projects and files (2 of 8)
 
 - [ ] `/resharper/Databases/SqlFile.svg`; also: `/resharper/expui/Databases/SqlFile.svg`
 - [ ] `/resharper/Databases/SqlForeignKey.svg`; also: `/resharper/expui/Databases/SqlForeignKey.svg`
@@ -1939,6 +1991,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/ExternalSources/EventMap.svg`
 - [ ] `/resharper/ExternalSources/ExternalSources.svg`; also: `/resharper/expui/ExternalSources/ExternalSources.svg`, `/resharper/FeaturesFinding/SourceBrowserOptionsPage.svg`, `/resharper/expui/FeaturesFinding/SourceBrowserOptionsPage.svg`
 - [ ] `/resharper/ExternalSources/FieldInfo.svg`
+- [ ] `/resharper/ExternalSources/FieldValue.svg`
 - [ ] `/resharper/ExternalSources/FlagChecked.svg`
 - [ ] `/resharper/ExternalSources/FlagUnchecked.svg`
 - [ ] `/resharper/ExternalSources/GenerationLog.svg`; also: `/resharper/UnitTestingFeature/SessionLog.svg`, `/resharper/expui/ExternalSources/GenerationLog.svg`, `/resharper/expui/UnitTestingFeature/SessionLog.svg`
@@ -1964,7 +2017,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/ExternalSources/PropertyMap.svg`
 - [ ] `/resharper/ExternalSources/Resource.svg`
 
-## D44: ReSharper: symbols, projects and files (3 of 8)
+## D45: ReSharper: symbols, projects and files (3 of 8)
 
 - [ ] `/resharper/ExternalSources/SourcesFromSymbolFiles.svg`; also: `/resharper/expui/ExternalSources/SourcesFromSymbolFiles.svg`
 - [ ] `/resharper/ExternalSources/StreamRoot.svg`
@@ -2010,7 +2063,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/LiveTemplatesResx/ScopeResx.svg`
 - [ ] `/resharper/Options/EditLayer1.svg`; also: `/resharper/LiveTemplates/ManageLayers.svg`
 
-## D45: ReSharper: symbols, projects and files (4 of 8)
+## D46: ReSharper: symbols, projects and files (4 of 8)
 
 - [ ] `/resharper/Options/ExportLayer2.svg`; also: `/resharper/LiveTemplates/ExportLiveTemplate.svg`
 - [ ] `/resharper/ProjectModel/Assemblies.svg`; also: `/resharper/expui/ProjectModel/Assemblies.svg`
@@ -2055,10 +2108,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/ProjectModel/VbasicCoreProject.svg`; also: `/resharper/expui/ProjectModel/VbasicCoreProject.svg`
 - [ ] `/resharper/ProjectModel/VbasicLegacyProject.svg`; also: `/resharper/expui/ProjectModel/VbasicLegacyProject.svg`
 - [ ] `/resharper/ProjectModel/VbasicProj.svg`; also: `/resharper/expui/ProjectModel/VbasicProj.svg`
-
-## D46: ReSharper: symbols, projects and files (5 of 8)
-
 - [ ] `/resharper/ProjectModel/VbasicProject.svg`; also: `/resharper/expui/ProjectModel/VbasicProject.svg`
+
+## D47: ReSharper: symbols, projects and files (5 of 8)
+
 - [ ] `/resharper/ProjectModel/WIXProject.svg`; also: `/resharper/expui/ProjectModel/WIXProject.svg`
 - [ ] `/resharper/PsiAsp/AspContent.svg`; also: `/resharper/expui/PsiAsp/AspContent.svg`
 - [ ] `/resharper/PsiAsp/AspContentPlaceholder.svg`; also: `/resharper/expui/PsiAsp/AspContentPlaceholder.svg`
@@ -2074,7 +2127,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/PsiBuildScripts/Metadata.svg`
 - [ ] `/resharper/PsiBuildScripts/PropertyGroup.svg`
 - [ ] `/resharper/PsiBuildScripts/Target.svg`
-- [ ] `/resharper/PsiBuildScripts/Task.svg`
 - [ ] `/resharper/PsiBuildScripts/UsingTask.svg`
 - [ ] `/resharper/PsiCSharp/AllParameters.svg`; also: `/resharper/expui/PsiCSharp/AllParameters.svg`
 - [ ] `/resharper/PsiCSharp/CSharpDestructor.svg`; also: `/resharper/expui/PsiCSharp/CSharpDestructor.svg`
@@ -2101,11 +2153,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/PsiFeaturesUnsorted/Navigate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Navigate.svg`
 - [ ] `/resharper/PsiFeaturesUnsorted/NavigateToSource.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/NavigateToSource.svg`
 - [ ] `/resharper/PsiFeaturesUnsorted/OverrideOptions.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/OverrideOptions.svg`
-
-## D47: ReSharper: symbols, projects and files (6 of 8)
-
 - [ ] `/resharper/PsiFeaturesUnsorted/OverrideOptionsBack.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/OverrideOptionsBack.svg`
 - [ ] `/resharper/PsiFeaturesUnsorted/Refactor.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Refactor.svg`, `/resharper/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`
+
+## D48: ReSharper: symbols, projects and files (6 of 8)
+
 - [ ] `/resharper/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`
 - [ ] `/resharper/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`
 - [ ] `/resharper/PsiFeaturesUnsortedOptions/BlankLines.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/BlankLines.svg`
@@ -2147,12 +2199,12 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/PsiResx/ResxRoot.svg`
 - [ ] `/resharper/PsiResx/ResxStringFormatValue.svg`
 - [ ] `/resharper/PsiResx/ResxStringValue.svg`; also: `/resharper/expui/PsiResx/ResxStringValue.svg`
-
-## D48: ReSharper: symbols, projects and files (7 of 8)
-
 - [ ] `/resharper/PsiServices/Empty.svg`
 - [ ] `/resharper/PsiServices/HasImplementations.svg`; also: `/resharper/expui/PsiServices/HasImplementations.svg`
 - [ ] `/resharper/PsiServices/HasOverrides.svg`; also: `/resharper/expui/PsiServices/HasOverrides.svg`
+
+## D49: ReSharper: symbols, projects and files (7 of 8)
+
 - [ ] `/resharper/PsiServices/Hides.svg`; also: `/resharper/expui/PsiServices/Hides.svg`
 - [ ] `/resharper/PsiServices/HidesAndImplements.svg`; also: `/resharper/expui/PsiServices/HidesAndImplements.svg`
 - [ ] `/resharper/PsiServices/Implements.svg`; also: `/resharper/expui/PsiServices/Implements.svg`
@@ -2160,6 +2212,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/PsiServices/Overrides.svg`; also: `/resharper/expui/PsiServices/Overrides.svg`
 - [ ] `/resharper/PsiServices/OverridesAndImplements.svg`; also: `/resharper/expui/PsiServices/OverridesAndImplements.svg`
 - [ ] `/resharper/PsiServices/QuasiImplements.svg`; also: `/resharper/expui/PsiServices/QuasiImplements.svg`
+- [ ] `/resharper/PsiServices/Switch.svg`
 - [ ] `/resharper/PsiServices/TypeConversionHint.svg`
 - [ ] `/resharper/PsiSymbols/AnonymousTypeProperty.svg`; also: `/resharper/expui/PsiSymbols/AnonymousTypeProperty.svg`
 - [ ] `/resharper/PsiSymbols/CppSource.svg`; also: `/resharper/expui/PsiSymbols/CppSource.svg`
@@ -2174,6 +2227,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/PsiSymbols/Macro.svg`; also: `/resharper/expui/PsiSymbols/Macro.svg`
 - [ ] `/resharper/PsiSymbols/ModifiersLambda.svg`; also: `/resharper/expui/PsiSymbols/ModifiersLambda.svg`
 - [ ] `/resharper/PsiSymbols/ModifiersProtected.svg`; also: `/resharper/expui/PsiSymbols/ModifiersProtected.svg`, `/resharper/PsiSymbols/ModifiersProtectedInternal.svg`, `/resharper/expui/PsiSymbols/ModifiersProtectedInternal.svg`
+- [ ] `/resharper/PsiSymbols/ModifiersRead.svg` **[overlay]**; also: `/resharper/expui/PsiSymbols/ModifiersRead.svg`
+- [ ] `/resharper/PsiSymbols/ModifiersReadWrite.svg` **[overlay]**; also: `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg`
 - [ ] `/resharper/PsiSymbols/ModifiersStatic.svg`; also: `/resharper/expui/PsiSymbols/ModifiersStatic.svg`
 - [ ] `/resharper/PsiSymbols/ModifiersVirtual.svg`; also: `/resharper/expui/PsiSymbols/ModifiersVirtual.svg`
 - [ ] `/resharper/PsiSymbols/Operator.svg`; also: `/resharper/expui/PsiSymbols/Operator.svg`, `/resharper/StructuralSearch/Expression.svg`, `/resharper/expui/StructuralSearch/Expression.svg`
@@ -2194,7 +2249,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/PsiSymbols/SyntheticVariable.svg`; also: `/resharper/expui/PsiSymbols/SyntheticVariable.svg`
 - [ ] `/resharper/PsiSymbols/Token.svg`; also: `/resharper/expui/PsiSymbols/Token.svg`
 
-## D49: ReSharper: symbols, projects and files (8 of 8)
+## D50: ReSharper: symbols, projects and files (8 of 8)
 
 - [ ] `/resharper/PsiSymbols/TypeDef.svg`; also: `/resharper/expui/PsiSymbols/TypeDef.svg`
 - [ ] `/resharper/PsiSymbols/Typeparameter.svg`; also: `/resharper/expui/PsiSymbols/Typeparameter.svg`
@@ -2241,7 +2296,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/UnrealProject/FolderUnrealEngine.svg`; also: `/resharper/expui/UnrealProject/FolderUnrealEngine.svg`
 - [ ] `/resharper/UnrealProject/FolderUnrealProject.svg`; also: `/resharper/expui/UnrealProject/FolderUnrealProject.svg`
 
-## D50: ReSharper: common, inspections and services (1 of 11)
+## D51: ReSharper: common, inspections and services (1 of 11)
 
 - [ ] `/resharper/AlteringFeatu/DisplayAlphabetic.svg`
 - [ ] `/resharper/AlteringFeatu/DisplayByType.svg`
@@ -2257,6 +2312,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Bulb/RedBulbVS.svg`; also: `/resharper/expui/Bulb/RedBulbVS.svg`
 - [ ] `/resharper/Bulb/YellowBulb.svg`; also: `/resharper/expui/Bulb/YellowBulb.svg`
 - [ ] `/resharper/Bulb/YellowBulbVS.svg`; also: `/resharper/expui/Bulb/YellowBulbVS.svg`
+- [ ] `/resharper/CallHierarchy/Add.svg` **[overlay]**; sister: actions/symbols/add
 - [ ] `/resharper/CallHierarchy/CalledArrow.svg`; also: `/resharper/expui/CallHierarchy/CalledArrow.svg`
 - [ ] `/resharper/CallHierarchy/CalledByArrow.svg`; also: `/resharper/expui/CallHierarchy/CalledByArrow.svg`
 - [ ] `/resharper/CallHierarchy/CalledVirtualArrow.svg`
@@ -2264,6 +2320,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/CallHierarchy/Initializer.svg`
 - [ ] `/resharper/CallHierarchy/Linq.svg`
 - [ ] `/resharper/CallHierarchy/Raise.svg`
+- [ ] `/resharper/CallHierarchy/Read.svg` **[overlay]**; also: `/resharper/expui/CallHierarchy/Read.svg`
+- [ ] `/resharper/CallHierarchy/ReadWrite.svg` **[overlay]**; also: `/resharper/expui/CallHierarchy/ReadWrite.svg`
 - [ ] `/resharper/CodeInsights/InsightApi.svg`
 - [ ] `/resharper/CodeInsights/InsightExtension.svg`
 - [ ] `/resharper/CodeInsights/InsightIL.svg`
@@ -2282,15 +2340,14 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Common/AIMain12Disabled.svg` (12×12)
 - [ ] `/resharper/Common/AIMenus12.svg` (12×12)
 - [ ] `/resharper/Common/AIStatus16.svg`
+
+## D52: ReSharper: common, inspections and services (2 of 11)
+
 - [ ] `/resharper/Common/Appearance.svg`; also: `/resharper/expui/Common/Appearance.svg`
 - [ ] `/resharper/Common/Backward.svg`
 - [ ] `/resharper/Common/BulbYellow.svg`
-
-## D51: ReSharper: common, inspections and services (2 of 11)
-
 - [ ] `/resharper/Common/Cleanup.svg`; also: `/resharper/expui/Common/Cleanup.svg`
 - [ ] `/resharper/Common/ClearSearch.svg`; also: `/resharper/expui/Common/ClearSearch.svg`
-- [ ] `/resharper/Common/Close.svg`; also: `/resharper/expui/Common/Close.svg`
 - [ ] `/resharper/Common/CloseTabStripItem.svg`; also: `/resharper/DotTraceCore/PlainListGroupByNone.svg`
 - [ ] `/resharper/Common/Clr.svg`
 - [ ] `/resharper/Common/CollapseAll.svg`; also: `/resharper/expui/Common/CollapseAll.svg`
@@ -2306,7 +2363,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Common/Duplicate.svg`; also: `/resharper/expui/Common/Duplicate.svg`
 - [ ] `/resharper/Common/Edit0.svg`
 - [ ] `/resharper/Common/ErrorLarge.svg`
-- [ ] `/resharper/Common/ErrorOff.svg`; also: `/resharper/StructuralSearch/SeverityNone.svg`
+- [ ] `/resharper/Common/ErrorOff.svg`
 - [ ] `/resharper/Common/ErrorOn.svg`
 - [ ] `/resharper/Common/ErrorRead.svg`
 - [ ] `/resharper/Common/ErrorSubmit.svg`
@@ -2328,11 +2385,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Common/MultiChat.svg`
 - [ ] `/resharper/Common/NativeModule.svg`
 - [ ] `/resharper/Common/NativeProcess.svg`
+
+## D53: ReSharper: common, inspections and services (3 of 11)
+
 - [ ] `/resharper/Common/PinnedTabStripItem.svg`
 - [ ] `/resharper/Common/Pointer.svg`; also: `/resharper/expui/Common/Pointer.svg`
-
-## D52: ReSharper: common, inspections and services (3 of 11)
-
 - [ ] `/resharper/Common/ProcessExplorer.svg`
 - [ ] `/resharper/Common/ProcessHierarchy.svg`
 - [ ] `/resharper/Common/QuickSearch.svg`; also: `/resharper/expui/Common/QuickSearch.svg`
@@ -2343,6 +2400,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Common/ReSharperOutOfProcessLarge.svg` (21×21)
 - [ ] `/resharper/Common/ResizeCornerLeft.svg`
 - [ ] `/resharper/Common/ResizeCornerRight.svg` (11×11); also: `/resharper/expui/Common/ResizeCornerRight.svg`
+- [ ] `/resharper/Common/Save.svg`; also: `/resharper/expui/Common/Save.svg`; sister: actions/save/save
 - [ ] `/resharper/Common/ScanText.svg`
 - [ ] `/resharper/Common/Send.svg`
 - [ ] `/resharper/Common/SendDisabled.svg`
@@ -2373,11 +2431,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Dfa/DfaTo.svg`; also: `/resharper/expui/Dfa/DfaTo.svg`
 - [ ] `/resharper/Diagramming/ArchScrollDown.svg`
 - [ ] `/resharper/Diagramming/ArchScrollUp.svg`
+
+## D54: ReSharper: common, inspections and services (4 of 11)
+
 - [ ] `/resharper/Diagramming/CollapseGraph.svg`
 - [ ] `/resharper/Diagramming/DiagramTypeDependency.svg`; also: `/resharper/expui/Diagramming/DiagramTypeDependency.svg`
-
-## D53: ReSharper: common, inspections and services (4 of 11)
-
 - [ ] `/resharper/Diagramming/ExpandGraph.svg`
 - [ ] `/resharper/Diagramming/GraphDiff.svg`
 - [ ] `/resharper/Diagramming/PossiblePaths.svg`
@@ -2418,11 +2476,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/FeaturesEnvironmentOptions/CodeStyle.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/CodeStyle.svg`
 - [ ] `/resharper/FeaturesEnvironmentOptions/FormattingStyle.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/FormattingStyle.svg`
 - [ ] `/resharper/FeaturesEnvironmentOptions/GlobalAnalysis.svg`
+
+## D55: ReSharper: common, inspections and services (5 of 11)
+
 - [ ] `/resharper/FeaturesEnvironmentOptions/NamingConvention.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/NamingConvention.svg`
 - [ ] `/resharper/FeaturesEnvironmentOptions/Persistence.svg`
-
-## D54: ReSharper: common, inspections and services (5 of 11)
-
 - [ ] `/resharper/FeaturesEnvironmentOptions/Quickfixes.svg`
 - [ ] `/resharper/FeaturesEnvironmentOptions/StringFormat.svg`
 - [ ] `/resharper/FeaturesEnvironmentOptions/TypeMembersLayout.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/TypeMembersLayout.svg`
@@ -2464,10 +2522,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/FeaturesInspections/Screw.svg`
 - [ ] `/resharper/FeaturesInspections/ShowUnusedReferences.svg`
 - [ ] `/resharper/FeaturesInspections/ToggleMembers.svg`
+
+## D56: ReSharper: common, inspections and services (6 of 11)
+
 - [ ] `/resharper/FeaturesInspections/Unsupported.svg`
-
-## D55: ReSharper: common, inspections and services (6 of 11)
-
 - [ ] `/resharper/FeaturesInspections/VirtualMembers.svg`
 - [ ] `/resharper/FeaturesIntellisense/CodeCompletionPage.svg`; also: `/resharper/expui/FeaturesIntellisense/CodeCompletionPage.svg`
 - [ ] `/resharper/FeaturesIntellisense/CompletionAppearance.svg`; also: `/resharper/expui/FeaturesIntellisense/CompletionAppearance.svg`
@@ -2509,10 +2567,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/RunMarkers/RunThis.svg`; also: `/resharper/UnitTesting/RunTest.svg`, `/resharper/expui/RunMarkers/RunThis.svg`, `/resharper/expui/UnitTesting/RunTest.svg`
 - [ ] `/resharper/Services/AnalyzeThis.svg`
 - [ ] `/resharper/Services/Base.svg`; sister: actions/code/base
+
+## D57: ReSharper: common, inspections and services (7 of 11)
+
 - [ ] `/resharper/Services/FileStorage.svg`
-
-## D56: ReSharper: common, inspections and services (7 of 11)
-
 - [ ] `/resharper/Services/FileTemplate.svg`
 - [ ] `/resharper/Services/FindResultsToolWindow.svg`
 - [ ] `/resharper/Services/Hierarchy.svg`; also: `/resharper/expui/Services/Hierarchy.svg`
@@ -2556,7 +2614,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/ServicesNavigation/UsageDefault.svg`; also: `/resharper/expui/ServicesNavigation/UsageDefault.svg`
 - [ ] `/resharper/ServicesNavigation/UsageDocumentation.svg`; also: `/resharper/expui/ServicesNavigation/UsageDocumentation.svg`
 
-## D57: ReSharper: common, inspections and services (8 of 11)
+## D58: ReSharper: common, inspections and services (8 of 11)
 
 - [ ] `/resharper/ServicesNavigation/UsageExtendedType.svg`; also: `/resharper/expui/ServicesNavigation/UsageExtendedType.svg`
 - [ ] `/resharper/ServicesNavigation/UsageExtensionMethod.svg`; also: `/resharper/expui/ServicesNavigation/UsageExtensionMethod.svg`
@@ -2601,7 +2659,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/SolutionAnalysis/AnalyzingErrors1.svg`; also: `/resharper/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors9.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors9.svg`
 - [ ] `/resharper/SolutionAnalysis/AnimationErrors1.svg`
 
-## D58: ReSharper: common, inspections and services (9 of 11)
+## D59: ReSharper: common, inspections and services (9 of 11)
 
 - [ ] `/resharper/SolutionAnalysis/AnimationErrors2.svg`
 - [ ] `/resharper/SolutionAnalysis/AnimationErrors3.svg`
@@ -2645,10 +2703,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/SolutionAnalysis/ReanalyzeAllFiles.svg`; also: `/resharper/expui/SolutionAnalysis/ReanalyzeAllFiles.svg`
 - [ ] `/resharper/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`; also: `/resharper/expui/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`
 - [ ] `/resharper/SolutionAnalysis/ShowIgnoredErrors.svg`; also: `/resharper/expui/SolutionAnalysis/ShowIgnoredErrors.svg`
-
-## D59: ReSharper: common, inspections and services (10 of 11)
-
 - [ ] `/resharper/SolutionAnalysis/SkipFile.svg`
+
+## D60: ReSharper: common, inspections and services (10 of 11)
+
 - [ ] `/resharper/SolutionAnalysis/SolutionAnalysisContinue.svg`
 - [ ] `/resharper/SolutionAnalysis/SolutionAnalysisError.svg`
 - [ ] `/resharper/SolutionAnalysis/SolutionAnalysisHint.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisHint.svg`
@@ -2670,6 +2728,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/StructuralSearch/RemovePattern.svg`; also: `/resharper/StructuralSearch/RemovePlaceholder.svg`
 - [ ] `/resharper/StructuralSearch/SeverityError.svg`
 - [ ] `/resharper/StructuralSearch/SeverityHint.svg`
+- [ ] `/resharper/StructuralSearch/SeverityNone.svg`
 - [ ] `/resharper/StructuralSearch/SeveritySuggestion.svg`
 - [ ] `/resharper/StructuralSearch/SeverityWarning.svg`
 - [ ] `/resharper/StructuralSearch/Statement.svg`; also: `/resharper/expui/StructuralSearch/Statement.svg`
@@ -2691,7 +2750,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/TreeProgress/Progress3.svg`
 - [ ] `/resharper/TreeProgress/Progress4.svg`
 
-## D60: ReSharper: common, inspections and services (11 of 11)
+## D61: ReSharper: common, inspections and services (11 of 11)
 
 - [ ] `/resharper/TreeProgress/Progress5.svg`
 - [ ] `/resharper/TreeProgress/Progress6.svg`
@@ -2737,7 +2796,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/UnitTestingXunit/Xunit.svg`; also: `/resharper/expui/UnitTestingXunit/Xunit.svg`
 - [ ] `/resharper/VsTest/VsTest.svg`; same name: `/resharper/UnitTestingVsTest/VsTest.svg`, `/resharper/expui/UnitTestingVsTest/VsTest.svg`
 
-## D61: Docker, Kubernetes and cloud (1 of 3)
+## D62: Docker, Kubernetes and cloud (1 of 3)
 
 - [ ] `/icons/autoRefresh.svg`; also: `/icons/newui/autoRefresh.svg`
 - [ ] `/icons/clusterRole.svg`; also: `/icons/newui/clusterRole.svg`
@@ -2770,7 +2829,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/helmNotes.svg`; also: `/icons/newui/helmNotes.svg`
 - [ ] `/icons/helmRequirementsLock.svg`; also: `/icons/newui/helmRequirementsLock.svg`
 
-## D62: Docker, Kubernetes and cloud (2 of 3)
+## D63: Docker, Kubernetes and cloud (2 of 3)
 
 - [ ] `/icons/helmRequirementsYaml.svg`; also: `/icons/newui/helmRequirements.svg`
 - [ ] `/icons/helmUndeployable.svg`; also: `/icons/newui/helmUndeployable.svg`
@@ -2789,7 +2848,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/newui/blankStateDebug.svg`
 - [ ] `/icons/newui/blankStateForwardPorts.svg`
 - [ ] `/icons/newui/blankStateShowLogs.svg`
-- [ ] `/icons/newui/close.svg`
 - [ ] `/icons/newui/clusterError.svg`
 - [ ] `/icons/newui/consoleCommand.svg`
 - [ ] `/icons/newui/copyInvisible.svg`
@@ -2803,10 +2861,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/newui/failedScaled.svg`
 - [ ] `/icons/newui/forwardPortsInvisible.svg`
 - [ ] `/icons/newui/horizontalPodAutoscaler.svg`
-
-## D63: Docker, Kubernetes and cloud (3 of 3)
-
 - [ ] `/icons/newui/limits.svg`
+
+## D64: Docker, Kubernetes and cloud (3 of 3)
+
+- [ ] `/icons/newui/modStop.svg` **[overlay]**
 - [ ] `/icons/newui/networkPolicy.svg`
 - [ ] `/icons/newui/pendingScaled.svg`
 - [ ] `/icons/newui/persistentVolumeClaim.svg`
@@ -2838,7 +2897,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/werf.svg`; also: `/icons/newui/werf.svg`
 - [ ] `/icons/workloads.svg`; also: `/icons/ImagesList_2.svg`, `/icons/newui/workloads.svg`, `/icons/expui/imagesList.svg`
 
-## D64: C, C++ and embedded (1 of 3)
+## D65: C, C++ and embedded (1 of 3)
 
 - [ ] `/icons/actionQualifiedNames.svg`; also: `/icons/expui/actionQualifiedNames.svg`
 - [ ] `/icons/addExecutable.svg`; also: `/icons/expui/addExecutable.svg`
@@ -2870,10 +2929,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/codeAssistantLocal.svg`; also: `/icons/expui/codeAssistantLocal.svg`
 - [ ] `/icons/codeAssistantMacro.svg`; also: `/icons/expui/codeAssistantMacro.svg`
 - [ ] `/icons/codeAssistantMemberOptional.svg`; also: `/icons/expui/codeAssistantMemberOptional.svg`
-
-## D65: C, C++ and embedded (2 of 3)
-
 - [ ] `/icons/codeAssistantNamespace.svg`; also: `/icons/expui/codeAssistantNamespace.svg`
+
+## D66: C, C++ and embedded (2 of 3)
+
 - [ ] `/icons/codeAssistantOperator.svg`; also: `/icons/expui/codeAssistantOperator.svg`
 - [ ] `/icons/codeAssistantParameter.svg`; also: `/icons/expui/codeAssistantParameter.svg`
 - [ ] `/icons/codeAssistantProperty.svg`; also: `/icons/expui/codeAssistantProperty.svg`
@@ -2904,10 +2963,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/meson.svg`; also: `/icons/expui/meson.svg`
 - [ ] `/icons/mesonRC.svg`; also: `/icons/expui/mesonRC.svg`
 - [ ] `/icons/mesonReload.svg`; also: `/icons/expui/mesonReload.svg`
-
-## D66: C, C++ and embedded (3 of 3)
-
 - [ ] `/icons/minGW.svg`
+
+## D67: C, C++ and embedded (3 of 3)
+
 - [ ] `/icons/modPlatformIO.svg`
 - [ ] `/icons/moduleTarget.svg`
 - [ ] `/icons/MSVC.svg`
@@ -2932,6 +2991,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/run/unrealStatusStop.svg`; also: `/icons/expui/run/unrealStatusStop.svg`, `/icons/expui/run/unrealStatusStop@20x20.svg`
 - [ ] `/icons/showCacheable.svg`; also: `/icons/OcdRunConfiguration.svg`, `/icons/expui/showCacheable.svg`, `/icons/expui/ocdRunConfiguration.svg`
 - [ ] `/icons/softwareFramework.svg`
+- [ ] `/icons/STM32CubeMX.svg`; also: `/icons/expui/STM32CubeMX.svg`
 - [ ] `/icons/toolWindowMeson.svg` (13×13); also: `/icons/expui/toolWindowMeson.svg`, `/icons/expui/toolWindowMeson@20x20.svg`
 - [ ] `/icons/toolWindowPlatformIO.svg`; also: `/icons/toolWindowPlatformIO@20x20.svg`
 - [ ] `/icons/toolWindows/toolWindowUnrealLog.svg` (13×13); also: `/icons/expui/toolWindows/toolWindowUnrealLog.svg`, `/icons/expui/toolWindows/toolWindowUnrealLog@20x20.svg`
@@ -2939,7 +2999,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/west.svg`
 - [ ] `/icons/westToolWindow.svg`; also: `/icons/westToolWindow@20x20.svg`
 
-## D67: JavaScript, TypeScript and Node.js (1 of 3)
+## D68: JavaScript, TypeScript and Node.js (1 of 3)
 
 - [ ] `/com/jetbrains/nodejs/icons/mocha.svg`
 - [ ] `/com/jetbrains/nodejs/icons/Navigate_inMainTree.svg`
@@ -2971,10 +3031,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/classes/alias.svg`; also: `/icons/expui/classes/alias.svg`
 - [ ] `/icons/classes/javaScriptAlias.svg`; also: `/icons/expui/classes/javaScriptAlias.svg`
 - [ ] `/icons/classes/javaScriptClass.svg`; also: `/icons/expui/classes/javaScriptClass.svg`
-
-## D68: JavaScript, TypeScript and Node.js (2 of 3)
-
 - [ ] `/icons/classes/javaScriptEnum.svg`; also: `/icons/expui/classes/javaScriptEnum.svg`
+
+## D69: JavaScript, TypeScript and Node.js (2 of 3)
+
 - [ ] `/icons/classes/javaScriptInterface.svg`; also: `/icons/expui/classes/javaScriptInterface.svg`
 - [ ] `/icons/classes/javaScriptModule.svg`; also: `/icons/expui/classes/javaScriptModule.svg`
 - [ ] `/icons/classes/typeScript_alias.svg`; also: `/icons/expui/classes/typeScriptAlias.svg`
@@ -3005,10 +3065,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/logos/jsx_16.svg`; also: `/org/jetbrains/kotlin/idea/icons/wizard/react.svg`
 - [ ] `/icons/logos/twitter-bootstrap-logo.svg`
 - [ ] `/icons/mcp.svg`
-
-## D69: JavaScript, TypeScript and Node.js (3 of 3)
-
 - [ ] `/icons/members/typeScript_index_signature.svg`; also: `/icons/expui/members/typeScriptIndexSignature.svg`
+
+## D70: JavaScript, TypeScript and Node.js (3 of 3)
+
 - [ ] `/icons/nextJsGen.svg`
 - [ ] `/icons/nodejs/express.svg`
 - [ ] `/icons/nodejs/nodejs.svg`
@@ -3019,6 +3079,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/nuxt.svg`
 - [ ] `/icons/playwright.svg`
 - [ ] `/icons/polygon.svg`
+- [ ] `/icons/preview.svg`; sister: actions/view/preview
 - [ ] `/icons/protractor/protractor.svg`
 - [ ] `/icons/react/conditionalStatement.svg`
 - [ ] `/icons/react/hook.svg`
@@ -3028,6 +3089,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/slot.svg`
 - [ ] `/icons/testing/testRunnerWatch.svg`
 - [ ] `/icons/testing/vitest/vitest.svg`
+- [ ] `/icons/text.svg`
 - [ ] `/icons/expui/typeEngine.svg`
 - [ ] `/icons/expui/typeEngineDisabled.svg`
 - [ ] `/icons/typescript/CompileTypeScript.svg`; also: `/icons/expui/typescript/compileTypeScript.svg`
@@ -3040,7 +3102,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/vector.svg`
 - [ ] `/icons/vite.svg`
 
-## D70: Python and notebooks (1 of 2)
+## D71: Python and notebooks (1 of 2)
 
 - [ ] `/icons/actions/runAndSelect.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndSelect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndSelect.svg`
 - [ ] `/icons/com/intellij/python/community/system/providers/expui/asdf.svg`
@@ -3057,6 +3119,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/com/jetbrains/python/packaging/repositoryFailed.svg`
 - [ ] `/icons/com/jetbrains/python/psi/iPythonNotebook.svg`
 - [ ] `/icons/com/jetbrains/python/psi/nodes/cyan-dot.svg`
+- [ ] `/icons/com/jetbrains/python/psi/nodes/lock.svg` **[overlay]**; sister: actions/security/lock
 - [ ] `/icons/com/jetbrains/python/psi/nodes/red-inv-triangle.svg`
 - [ ] `/icons/com/jetbrains/python/psi/propertyDeleter.svg`
 - [ ] `/icons/com/jetbrains/python/psi/propertyGetter.svg`
@@ -3081,7 +3144,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/fileIconGreyKotlin.svg`
 - [ ] `/icons/fileIconRunning.svg`
 
-## D71: Python and notebooks (2 of 2)
+## D72: Python and notebooks (2 of 2)
 
 - [ ] `/icons/jupyterVariablesToolWindow.svg`; also: `/icons/jupyterVariablesToolWindow@20x20.svg`
 - [ ] `/icons/logo.svg`; same name: `/images/intellij/python/hatch/common/expui/logo.svg`
@@ -3123,7 +3186,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/images/intellij/python/uv/common/expui/uv.svg`; also: `/icons/com/intellij/python/pyproject/expui/model/preview/uv.svg`
 - [ ] `/images/intellij/python/venv/common/expui/virtualEnv.svg`
 
-## D72: Go, Rust, Kotlin, Groovy and other languages (1 of 2)
+## D73: Go, Rust, Kotlin, Groovy and other languages (1 of 2)
 
 - [ ] `/icons/actixRS.svg`
 - [ ] `/icons/appEngine.svg`; also: `/icons/expui/appEngine.svg`
@@ -3170,7 +3233,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/runTest.svg`; also: `/icons/expui/runTest.svg`
 - [ ] `/icons/rust.svg`; also: `/icons/expui/rust.svg`, `/icons/toolWindow.svg`, `/icons/expui/toolWindow.svg`, `/icons/expui/rust@20x20.svg`
 
-## D73: Go, Rust, Kotlin, Groovy and other languages (2 of 2)
+## D74: Go, Rust, Kotlin, Groovy and other languages (2 of 2)
 
 - [ ] `/icons/rustBuild.svg`; also: `/icons/expui/rustBuild.svg`
 - [ ] `/icons/rustDocs.svg`; also: `/icons/expui/rustDocs.svg`
@@ -3218,7 +3281,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/org/jetbrains/kotlin/idea/icons/wizard/windows.svg`; sister: logos/windows
 - [ ] `/org/jetbrains/plugins/cucumber/icons/cucumber.svg`; also: `/org/jetbrains/plugins/cucumber/icons/newui/cucumber.svg`
 
-## D74: Java and build tools (1 of 3)
+## D75: Java and build tools (1 of 3)
 
 - [ ] `/icons/abstract_advice.svg`; also: `/icons/expui/abstractAdvice.svg`; same name: `/icons/gutter/abstract_advice.svg`
 - [ ] `/icons/add-db-from-config.svg` (12×12); also: `/icons/expui/add-db-from-config.svg`
@@ -3246,6 +3309,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/cdi/newui/showAutowiredCandidates.svg`; same name: `/icons/cdi/gutter/showAutowiredCandidates.svg`
 - [ ] `/icons/cdi/newui/showAutowiredDependencies.svg`; same name: `/icons/cdi/gutter/showAutowiredDependencies.svg`
 - [ ] `/icons/cdi/newui/showCacheable.svg`; same name: `/icons/cdi/gutter/showCacheable.svg`
+- [ ] `/icons/config.svg`; also: `/icons/expui/config.svg`
 - [ ] `/icons/converter.svg`; also: `/icons/jsf/converter.svg`, `/icons/newui/converter.svg`, `/icons/jsf/newui/converter.svg`
 - [ ] `/icons/ejb_artifact.svg`; also: `/icons/newui/ejbArtifact.svg`
 - [ ] `/icons/embeddable.svg`; also: `/icons/newui/embeddable.svg`, `/icons/javaee/persistenceEmbeddable.svg`, `/icons/javaee/newui/persistenceEmbeddable.svg`
@@ -3260,10 +3324,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/hibernate.svg`; also: `/icons/javaee/hibernate.svg`, `/icons/javaee/newui/hibernate.svg`
 - [ ] `/icons/inlayKtor.svg` (12×12)
 - [ ] `/icons/javaee/application_xml.svg`; also: `/icons/javaee/newui/applicationXml.svg`
+
+## D76: Java and build tools (2 of 3)
+
 - [ ] `/icons/javaee/buildOnFrameDeactivation.svg`; also: `/icons/javaee/newui/buildOnFrameDeactivation.svg`
-
-## D75: Java and build tools (2 of 3)
-
 - [ ] `/icons/javaee/ejb-jar_xml.svg`; also: `/icons/javaee/newui/ejb-jarXml.svg`
 - [ ] `/icons/javaee/ejbBusinessMethod.svg`; also: `/icons/javaee/newui/ejbBusinessMethod.svg`
 - [ ] `/icons/javaee/ejbClass.svg`; also: `/icons/javaee/newui/ejbClass.svg`
@@ -3304,10 +3368,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/lombok.svg`; also: `/icons/expui/lombok.svg`
 - [ ] `/icons/mappedSuperclass.svg`; also: `/icons/newui/mappedSuperclass.svg`, `/icons/javaee/persistenceMappedSuperclass.svg`, `/icons/javaee/newui/persistenceMappedSuperclass.svg`
 - [ ] `/icons/expui/maven.svg`; also: `/images/mavenProject.svg`, `/images/mavenRepoLocal.svg`, `/icons/repositoryLibraryLogo.svg`, `/images/expui/build/mavenProject.svg`
+
+## D77: Java and build tools (3 of 3)
+
 - [ ] `/icons/mavenBind.svg`; also: `/icons/expui/mavenBind.svg`
-
-## D76: Java and build tools (3 of 3)
-
 - [ ] `/icons/mavenBindChecksum.svg`; also: `/icons/expui/mavenBindChecksum.svg`
 - [ ] `/icons/mavenChecksum.svg`; also: `/icons/expui/mavenChecksum.svg`
 - [ ] `/icons/micronautLogo.svg`; also: `/icons/newui/micronautLogo.svg`
@@ -3350,7 +3414,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resources/icons/libValidator.svg`; also: `/resources/icons/expui/libValidator.svg`
 - [ ] `/resources/jboss.svg`
 
-## D77: Spring
+## D78: Spring
 
 - [ ] `/icons/expui/gutter/conditionError.svg` (14×14)
 - [ ] `/icons/expui/gutter/conditionSuccess.svg` (14×14)
@@ -3373,8 +3437,9 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/springRepositoryRun.svg` (12×12); also: `/icons/expui/springRepositoryRun.svg`
 - [ ] `/icons/expui/springRepositoryRunMongo.svg` (14×14)
 - [ ] `/icons/SpringSecurity.svg`; same name: `/icons/expui/springSecurity.svg`
+- [ ] `/icons/WebOverlay.svg` **[overlay]**; also: `/icons/expui/webOverlay.svg`
 
-## D78: JPA (1 of 2)
+## D79: JPA (1 of 2)
 
 - [ ] `/icons/addChangelog.svg`; also: `/icons/newui/addChangelog.svg`
 - [ ] `/icons/addChangeset.svg`; also: `/icons/newui/addChangeset.svg`
@@ -3400,11 +3465,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/mainChangelog.svg`; also: `/icons/newui/mainChangelog.svg`
 - [ ] `/icons/moveToAnotherChangelog.svg`; also: `/icons/newui/moveToAnotherChangelog.svg`
 - [ ] `/icons/newui/relations/manyToMany.svg`
-
-## D79: JPA (2 of 2)
-
 - [ ] `/icons/newui/relations/manyToOne.svg`
 - [ ] `/icons/newui/renameConstraint.svg`
+
+## D80: JPA (2 of 2)
+
 - [ ] `/icons/newui/spring_data/customRepositoryMethod.svg`
 - [ ] `/icons/newui/spring_data/modifyingRepositoryMethod.svg`
 - [ ] `/icons/newui/spring_data/transientEntityAttribute.svg`
@@ -3423,17 +3488,19 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/setLabel.svg`; also: `/icons/newui/setLabel.svg`
 - [ ] `/icons/spring_data/autowire.svg`; also: `/icons/showAutowiredDependencies.svg`, `/icons/newui/spring_data/autowire.svg`, `/icons/expui/showAutowiredDependencies.svg`
 - [ ] `/icons/spring_data/count.svg`; also: `/icons/newui/spring_data/count.svg`
+- [ ] `/icons/spring_data/delete.svg`; also: `/icons/newui/spring_data/delete.svg`; sister: actions/edit/delete
 - [ ] `/icons/spring_data/findCollection.svg`; also: `/icons/newui/spring_data/findCollection.svg`
 - [ ] `/icons/spring_data/findInstance.svg`; also: `/icons/newui/spring_data/findInstance.svg`
 - [ ] `/icons/spring_data/projection.svg`; also: `/icons/newui/spring_data/projection.svg`
 - [ ] `/icons/spring_data/queryMethod.svg`; also: `/icons/newui/spring_data/queryMethod.svg`
+- [ ] `/icons/spring_data/save.svg`; also: `/icons/newui/spring_data/save.svg`; sister: actions/save/save
+- [ ] `/icons/spring_data/update.svg`; also: `/icons/newui/spring_data/update.svg`
 - [ ] `/icons/sqlFile.svg`; also: `/icons/newui/sqlFile.svg`
 
-## D80: Unity, Godot and game development
+## D81: Unity, Godot and game development
 
 - [ ] `/resharper/Icons/TemplateGodot.svg`
 - [ ] `/unityIcons/actions/attachToUnityProcess.svg`; also: `/expui/unityIcons/actions/attachToUnityProcess.svg`, `/expui/unityIcons/actions/attachToUnityProcess@20x20.svg`
-- [ ] `/unityIcons/actions/execute.svg`; also: `/expui/unityIcons/actions/execute.svg`, `/expui/unityIcons/actions/execute@20x20.svg`
 - [ ] `/unityIcons/actions/refreshInUnity.svg`; also: `/expui/unityIcons/actions/refreshInUnity.svg`, `/expui/unityIcons/actions/refreshInUnity@20x20.svg`
 - [ ] `/unityIcons/actions/step.svg`; also: `/expui/unityIcons/actions/step.svg`, `/expui/unityIcons/actions/step@20x20.svg`; sister: apps/step
 - [ ] `/unityIcons/common/unityEditMode.svg`; also: `/expui/unityIcons/common/unityEditMode.svg`, `/expui/unityIcons/common/unityEditMode@20x20.svg`
@@ -3472,7 +3539,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`; also: `/expui/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`
 - [ ] `/unityIcons/profiler/snapshotStatusUpToDate.svg`; also: `/expui/unityIcons/profiler/snapshotStatusUpToDate.svg`
 
-## D81: dotMemory, dotTrace and dotCover (1 of 10)
+## D82: dotMemory, dotTrace and dotCover (1 of 10)
 
 - [ ] `/icons/flame.svg` (14×14); also: `/icons/expui/flame.svg`, `/resharper/DpaCore/Flame.svg`, `/resharper/expui/DpaCore/Flame.svg`
 - [ ] `/resharper/CodeCompletion/Abbreviation.svg`; also: `/resharper/DotCover/CoverageTreeNodeSolutionFolder.svg`
@@ -3517,7 +3584,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotCover/OptionsContinuousTesting.svg`
 - [ ] `/resharper/DotCover/OptionsEditor.svg`
 
-## D82: dotMemory, dotTrace and dotCover (2 of 10)
+## D83: dotMemory, dotTrace and dotCover (2 of 10)
 
 - [ ] `/resharper/DotCover/OptionsFiltering.svg`
 - [ ] `/resharper/DotCover/OptionsGeneral.svg`; also: `/resharper/Options/DotCoverIntegration.svg`
@@ -3550,6 +3617,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`; also: `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`
 - [ ] `/resharper/DotProfiler/AddGrey.svg`
 - [ ] `/resharper/DotProfiler/Attach.svg`
+- [ ] `/resharper/DotProfiler/AttachAiAnalyses.svg`
 - [ ] `/resharper/DotProfiler/ConfiguratorClosedList.svg`
 - [ ] `/resharper/DotProfiler/ConfiguratorError.svg`
 - [ ] `/resharper/DotProfiler/ConfiguratorHomeHide.svg`
@@ -3562,7 +3630,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotProfiler/EditName.svg` (14×13)
 - [ ] `/resharper/DotProfiler/ExportWorkspace.svg` (12×12)
 
-## D83: dotMemory, dotTrace and dotCover (3 of 10)
+## D84: dotMemory, dotTrace and dotCover (3 of 10)
 
 - [ ] `/resharper/DotProfiler/InactiveProcess.svg`
 - [ ] `/resharper/DotProfiler/InfoNotification.svg`
@@ -3581,7 +3649,9 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotProfiler/ProfilingNotAvailable.svg`; also: `/resharper/expui/DotProfiler/ProfilingNotAvailable.svg`
 - [ ] `/resharper/DotProfiler/RemoveRed.svg`
 - [ ] `/resharper/DotProfiler/Restart.svg`; also: `/resharper/expui/DotProfiler/Restart.svg`
+- [ ] `/resharper/DotProfiler/Save.svg`; sister: actions/save/save
 - [ ] `/resharper/DotProfiler/Shield.svg`
+- [ ] `/resharper/DotProfiler/Spinner.svg`
 - [ ] `/resharper/DotProfiler/StartRecording.svg`; also: `/resharper/expui/DotProfiler/StartRecording.svg`
 - [ ] `/resharper/DotProfiler/TempStorage.svg`; also: `/resharper/expui/DotProfiler/TempStorage.svg`
 - [ ] `/resharper/DotProfiler/UnityTimeline.svg`; also: `/resharper/expui/DotProfiler/UnityTimeline.svg`
@@ -3605,11 +3675,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotProfilerAppKind/RemoteAnyDotNet.svg`
 - [ ] `/resharper/DotProfilerAppKind/RemoteAnyDotNetMin.svg`
 - [ ] `/resharper/DotProfilerAppKind/RemoteCoreclr.svg`
+
+## D85: dotMemory, dotTrace and dotCover (4 of 10)
+
 - [ ] `/resharper/DotProfilerAppKind/RemoteCoreclrMin.svg`
 - [ ] `/resharper/DotProfilerAppKind/RemoteIis.svg`
-
-## D84: dotMemory, dotTrace and dotCover (4 of 10)
-
 - [ ] `/resharper/DotProfilerAppKind/RemoteIisExpress.svg`
 - [ ] `/resharper/DotProfilerAppKind/RemoteIisExpressMin.svg`
 - [ ] `/resharper/DotProfilerAppKind/RemoteIisMin.svg`
@@ -3651,10 +3721,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotTraceCore/CallTreeSearch.svg`
 - [ ] `/resharper/DotTraceCore/CallTreeSearchVs.svg`
 - [ ] `/resharper/DotTraceCore/CalltreeTransitionDown.svg`
+
+## D86: dotMemory, dotTrace and dotCover (5 of 10)
+
 - [ ] `/resharper/DotTraceCore/ChangeSnapshotOrder.svg`
-
-## D85: dotMemory, dotTrace and dotCover (5 of 10)
-
 - [ ] `/resharper/DotTraceCore/ClearFilters.svg`; also: `/resharper/expui/DotTraceCore/ClearFilters.svg`
 - [ ] `/resharper/DotTraceCore/CompareMode.svg`
 - [ ] `/resharper/DotTraceCore/DatailsTableOpen.svg`
@@ -3697,10 +3767,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotTraceCore/SearchNext.svg`
 - [ ] `/resharper/DotTraceCore/SearchReview.svg`
 - [ ] `/resharper/DotTraceCore/SnapshotOverview.svg`
+
+## D87: dotMemory, dotTrace and dotCover (6 of 10)
+
 - [ ] `/resharper/DotTraceCore/SortArrowDown.svg`
-
-## D86: dotMemory, dotTrace and dotCover (6 of 10)
-
 - [ ] `/resharper/DotTraceCore/SortArrowUp.svg`
 - [ ] `/resharper/DotTraceCore/SqlCommandEvent.svg`
 - [ ] `/resharper/DotTraceCore/SqlFilterMore.svg`
@@ -3742,10 +3812,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DotTraceLegacy/OpenTab.svg`
 - [ ] `/resharper/DotTraceLegacy/PlainList.svg`
 - [ ] `/resharper/DotTraceLegacy/SaveSnapshot.svg`
+
+## D88: dotMemory, dotTrace and dotCover (7 of 10)
+
 - [ ] `/resharper/DotTraceLegacy/ShowHideZeroPercent.svg`
-
-## D87: dotMemory, dotTrace and dotCover (7 of 10)
-
 - [ ] `/resharper/DpaCore/AspControllerActionDuration.svg`; also: `/resharper/expui/DpaCore/AspControllerActionDuration.svg`
 - [ ] `/resharper/DpaCore/AspHandlerDuration.svg`; also: `/resharper/expui/DpaCore/AspHandlerDuration.svg`
 - [ ] `/resharper/DpaCore/AspViewComponentDuration.svg`; also: `/resharper/expui/DpaCore/AspViewComponentDuration.svg`
@@ -3762,6 +3832,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DpaCore/SqlCommandDuration.svg`; also: `/resharper/expui/DpaCore/SqlCommandDuration.svg`
 - [ ] `/resharper/DpaCore/SqlConnectionCount.svg`; also: `/resharper/expui/DpaCore/SqlConnectionCount.svg`
 - [ ] `/resharper/DpaCore/SqlRecordCount.svg`; also: `/resharper/expui/DpaCore/SqlRecordCount.svg`
+- [ ] `/resharper/DpaCore/ToolWindowIcon.svg` (13×13); also: `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/resharper/DpaCore/ToolWindowIcon@20x20.svg`, `/resharper/expui/DpaCore/ToolWindowIcon@20x20.svg`
 - [ ] `/resharper/MessageBox/CloseNotification.svg`; also: `/resharper/DotProfiler/CloseNotification.svg`
 - [ ] `/resharper/RiderDotMemorySvg/AddToFavourite.svg`
 - [ ] `/resharper/RiderDotMemorySvg/AddToFavouriteDark.svg`
@@ -3787,10 +3858,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen2Dark.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen2RiderDark.svg`
 - [ ] `/resharper/RiderDotMemorySvg/ChartLOHandPoh.svg`; also: `/resharper/RiderDotMemorySvg/ChartLOHandPohRiderLight.svg`
 - [ ] `/resharper/RiderDotMemorySvg/ChartLOHandPohDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartLOHandPohRiderDark.svg`
+
+## D89: dotMemory, dotTrace and dotCover (8 of 10)
+
 - [ ] `/resharper/RiderDotMemorySvg/ChartSampledAllocations.svg`; also: `/resharper/RiderDotMemorySvg/ChartSampledAllocationsRiderLight.svg`
-
-## D88: dotMemory, dotTrace and dotCover (8 of 10)
-
 - [ ] `/resharper/RiderDotMemorySvg/ChartSampledAllocationsDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartSampledAllocationsRiderDark.svg`
 - [ ] `/resharper/RiderDotMemorySvg/ChartSplitRiderDark.svg`
 - [ ] `/resharper/RiderDotMemorySvg/ChartSplitRiderLight.svg`
@@ -3833,10 +3904,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/RiderDotMemorySvg/EnumDark.svg`
 - [ ] `/resharper/RiderDotMemorySvg/EnumLight.svg`
 - [ ] `/resharper/RiderDotMemorySvg/ExpandableDark.svg`
+
+## D90: dotMemory, dotTrace and dotCover (9 of 10)
+
 - [ ] `/resharper/RiderDotMemorySvg/ExpandableLight.svg`
-
-## D89: dotMemory, dotTrace and dotCover (9 of 10)
-
 - [ ] `/resharper/RiderDotMemorySvg/ExpandTree.svg`
 - [ ] `/resharper/RiderDotMemorySvg/Favourite.svg`; also: `/resharper/RiderDotMemorySvg/FavouriteDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderLight.svg`
 - [ ] `/resharper/RiderDotMemorySvg/FieldDark.svg`
@@ -3880,7 +3951,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderLight.svg`
 - [ ] `/resharper/RiderDotMemorySvg/OpenAnalysisIconRiderDark.svg`
 
-## D90: dotMemory, dotTrace and dotCover (10 of 10)
+## D91: dotMemory, dotTrace and dotCover (10 of 10)
 
 - [ ] `/resharper/RiderDotMemorySvg/OpenAnalysisIconRiderLight.svg`
 - [ ] `/resharper/RiderDotMemorySvg/OpenProcessDump.svg`
@@ -3926,7 +3997,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/RiderDotMemorySvg/ViewMemoryAllocationsRiderLight.svg`
 - [ ] `/resharper/RiderDotMemorySvg/WarningDark.svg`; also: `/resharper/RiderDotMemorySvg/WarningLight.svg`
 
-## D91: ReSharper: options, Visual Studio and product UI (1 of 5)
+## D92: ReSharper: options, Visual Studio and product UI (1 of 5)
 
 - [ ] `/icons/ContextAction(RiderDark).svg`; also: `/icons/themes/dark/ContextAction.svg`
 - [ ] `/icons/ContextAction(RiderNight).svg`
@@ -3967,7 +4038,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/DockPlacement/DockingLeftHalf.svg`
 - [ ] `/resharper/DockPlacement/DockingToLeft.svg`
 
-## D92: ReSharper: options, Visual Studio and product UI (2 of 5)
+## D93: ReSharper: options, Visual Studio and product UI (2 of 5)
 
 - [ ] `/resharper/DockPlacement/DockingTopHalf.svg`
 - [ ] `/resharper/DockPlacement/DockingToRight.svg`
@@ -4008,7 +4079,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Options/MountLayer.svg`
 - [ ] `/resharper/Options/Plugins.svg`
 
-## D93: ReSharper: options, Visual Studio and product UI (3 of 5)
+## D94: ReSharper: options, Visual Studio and product UI (3 of 5)
 
 - [ ] `/resharper/Options/ResetLayerLarge.svg`
 - [ ] `/resharper/Options/SettingsLayersLarge.svg`
@@ -4048,10 +4119,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/SolBuilderDuo/VsShortcutOptionsPage.svg`
 - [ ] `/resharper/Special/InvalidIcon.svg`
 - [ ] `/resharper/Special/Placeholder.svg`
+
+## D95: ReSharper: options, Visual Studio and product UI (4 of 5)
+
 - [ ] `/resharper/SubsystemsManagementCore/Subsystems.svg`
-
-## D94: ReSharper: options, Visual Studio and product UI (4 of 5)
-
 - [ ] `/resharper/SubsystemsManagementCore/SubsystemSettings.svg`
 - [ ] `/resharper/ToolWindowButtons/AutoHideOff.svg`
 - [ ] `/resharper/ToolWindowButtons/AutoHideOffHover.svg`
@@ -4059,9 +4130,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/ToolWindowButtons/AutoHideOn.svg`
 - [ ] `/resharper/ToolWindowButtons/AutoHideOnHover.svg`
 - [ ] `/resharper/ToolWindowButtons/AutoHideOnUnfocused.svg`
-- [ ] `/resharper/ToolWindowButtons/Close.svg`
-- [ ] `/resharper/ToolWindowButtons/CloseHover.svg`
 - [ ] `/resharper/ToolWindowButtons/CloseUnfocused.svg`
+- [ ] `/resharper/ToolWindowButtons/Options.svg`
 - [ ] `/resharper/ToolWindowButtons/OptionsHover.svg`
 - [ ] `/resharper/ToolWindowButtons/OptionsUnfocused.svg`
 - [ ] `/resharper/ToolWindowPattern/Pattern.svg`
@@ -4091,7 +4161,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/VisualStudio/Vs2013unavailable.svg`
 - [ ] `/resharper/VisualStudio/Vs2015.svg`
 
-## D95: ReSharper: options, Visual Studio and product UI (5 of 5)
+## D96: ReSharper: options, Visual Studio and product UI (5 of 5)
 
 - [ ] `/resharper/VisualStudio/Vs2015unavailable.svg`
 - [ ] `/resharper/VisualStudio/Vs2017.svg`
@@ -4133,7 +4203,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/resharper/Xamarin/XamarinArchiveIos.svg`; also: `/resharper/expui/Xamarin/XamarinArchiveIos.svg`
 - [ ] `/resharper/Xamarin/XibFile.svg`; also: `/resharper/expui/Xamarin/XibFile.svg`
 
-## D96: Other platform icons (1 of 2)
+## D97: Other platform icons (1 of 2)
 
 - [ ] `/icons/abstractBean.svg`; also: `/icons/expui/abstractBean.svg`
 - [ ] `/icons/backTrace.svg`; also: `/icons/arrowTopLeft.svg`, `/icons/expui/backTrace.svg`
@@ -4149,6 +4219,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/gutter/spring.svg` (12×12)
 - [ ] `/icons/gutter/springBeanMethod.svg` (12×12)
 - [ ] `/icons/gutter/springScan.svg` (12×12)
+- [ ] `/icons/ide/menuArrow.svg` (12×12)
+- [ ] `/icons/ide/menuArrowSelected.svg` (12×12)
 - [ ] `/icons/ide/nextStep.svg` (12×12)
 - [ ] `/icons/ide/nextStepInverted.svg` (12×12)
 - [ ] `/icons/implicitBean.svg`; also: `/icons/expui/implicitBean.svg`
@@ -4161,7 +4233,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/parallelStacks/parallelStacks.svg`
 - [ ] `/icons/prototypeBean.svg`; also: `/icons/expui/prototypeBean.svg`
 
-## D97: Other platform icons (2 of 2)
+## D98: Other platform icons (2 of 2)
 
 - [ ] `/icons/recent.svg`
 - [ ] `/icons/expui/recordSpringEvent.svg`
@@ -4185,309 +4257,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/expui/toolwindows/toolWindowClassLayout.svg`; also: `/icons/expui/toolwindows/toolWindowClassLayout@20x20.svg`
 - [ ] `/icons/transactionManager.svg`; also: `/icons/expui/transactionManager.svg`
 - [ ] `/linux/linux.svg`
+- [ ] `/expui/remoteServers/resumeScaled.svg` **[overlay]**
+- [ ] `/expui/remoteServers/suspendScaled.svg` **[overlay]**
 - [ ] `/resources/icons/hibConsoleToolWindow.svg` (13×13)
 - [ ] `/resources/icons/Thymeleaf.svg`
 - [ ] `/resources/testNG.svg`
-
-## A01: Known twins (1 of 1)
-
-- [x] `actions/code/branch` <- `/icons/new/vcs.svg`, `/expui/toolwindows/vcs.svg`, `/expui/toolwindows/vcs@20x20.svg` **[choose]** or: actions/code/git
-- [x] `actions/code/project` <- `/runConfigurations/applet.svg`, `/expui/runConfigurations/application.svg` **[choose]** or: apps/application
-- [x] `actions/code/threads` <- `/debugger/threadGroup.svg`, `/debugger/threadSuspended.svg`
-- [x] `actions/edit/edit` <- `/expui/general/edit.svg` **[choose]** or: actions/file/edit-scheme, actions/file/document-edit
-- [x] `actions/file/store-document` <- `/icons/Stash.svg`, `/icons/Shelve.svg`, `/ide/incomingChangesOn.svg`
-- [x] `actions/folder/folder-open` <- `/expui/general/open.svg`, `/expui/toolwindows/project.svg`, `/expui/toolwindows/project@20x20.svg` **[choose]** or: actions/code/project
-- [x] `actions/localization/character-set` <- `/toolbar/locale.svg` **[choose]** or: preferences/localization
-- [x] `actions/navigation/collapse` <- `/general/arrowUp.svg`, `/general/chevron-up.svg`, `/ide/notification/collapse.svg`, `/actions/findAndShowPrevMatches.svg`, `/ide/notification/collapseHover.svg`, `/actions/findAndShowPrevMatchesSmall.svg`
-- [x] `actions/navigation/expand` <- `/general/arrowDown.svg`, `/general/chevron-down.svg`, `/ide/notification/expand.svg`, `/general/linkDropTriangle.svg`, `/ide/notification/expandHover.svg`, `/actions/findAndShowNextMatches.svg`, `/actions/findAndShowNextMatchesSmall.svg`
-- [x] `actions/navigation/external-link` <- `/expui/ide/externalLink.svg`, `/ide/external_link_arrow.svg`, `/icons/expui/externalLink.svg`, `/icons/external_link_arrow.svg`
-- [x] `actions/player/pause` <- `/process/progressPause.svg`, `/process/progressPauseSmall.svg`
-- [x] `actions/run/run` <- `/expui/gutter/run.svg`
-- [x] `actions/symbols/add` <- `/expui/general/add.svg`, `/expui/general/add@20x20.svg` **[choose]** or: actions/edit/caret-add
-- [x] `actions/symbols/cancel` <- `/expui/general/close.svg`, `/ide/notification/close.svg`, `/codeWithMe/cwmTerminate.svg`, `/ide/notification/closeHover.svg`
-- [x] `actions/symbols/commit` <- `/icons/commit.svg`, `/vcs/commitNode.svg`, `/expui/vcs/commit.svg`, `/icons/expui/commit.svg`, `/icons/statusEnabled.svg`, `/expui/run/testPassed.svg`, `/expui/toolwindows/commit.svg`, `/icons/expui/statusEnabled.svg`, `/runConfigurations/toolbarPassed.svg`, `/expui/general/inspections/inspectionsOK.svg`, `/expui/toolwindows/commit@20x20.svg` **[choose]** or: emblems/checkmark
-- [x] `actions/symbols/create` <- `/rider/nuget/nugetInstall.svg`, `/resharper/expui/Common/Create.svg`, `/rider/expui/nuget/nugetInstall.svg`, `/resharper/UnitTesting/AppendSession.svg`, `/resharper/LiveTemplates/AddLiveTemplate.svg`, `/resharper/expui/UnitTesting/AppendSession.svg`, `/resharper/expui/LiveTemplates/AddLiveTemplate.svg`
-- [ ] `actions/symbols/eye` <- `/actions/groupBy.svg`, `/icons/newui/show.svg`, `/expui/general/show.svg`
-- [x] `actions/symbols/note` <- `/expui/status/infoOutline.svg` **[choose]** or: actions/symbols/information
-- [x] `actions/symbols/warning` <- `/unityIcons/ide/warning.svg`, `/expui/unityIcons/ide/warning.svg`, `/resharper/expui/Common/Warning.svg`, `/resharper/ProjectModel/MissingFile.svg`, `/resharper/expui/ProjectModel/MissingFile.svg`, `/unityIcons/Explorer/UnityPackageUnresolved.svg`, `/expui/unityIcons/Explorer/UnityPackageUnresolved.svg`
-- [x] `actions/tag/tag` <- `/expui/general/listFiles.svg` **[choose]** or: mime/list-file
-- [x] `actions/test/unit-test` <- `/resharper/UnitTesting/TestFixture.svg`, `/resharper/expui/UnitTesting/StatusAll.svg`, `/resharper/expui/UnitTesting/TestFixture.svg`
-- [x] `actions/tools/configure` <- `/expui/general/moreVertical.svg` **[choose]** or: actions/menu/menu-more
-- [x] `actions/virtual-machine/virtual-machines` <- `/icons/Docker.svg`, `/expui/fileTypes/docker.svg`, `/icons/DockerComposeService.svg`, `/icons/expui/dockerComposeServiceUp.svg` **[choose]** or: mime/virtual-machine-file
-- [x] `actions/window/view-list-tree` <- `/expui/general/showAsTree.svg`
-- [x] `actions/window/window-maximize` <- `/actions/MoveTo2.svg`
-- [x] `actions/zoom/zoom-original` <- `/general/actualZoom.svg`
-- [x] `apps/calculator` <- `/debugger/db_evaluateNode.svg`, `/debugger/evaluateExpression.svg`
-- [x] `apps/console` <- `/actions/runAnything.svg`, `/icons/expui/consoleRun.svg`, `/expui/general/runAnything.svg` **[choose]** or: actions/run/run
-- [x] `apps/console` <- `/nodes/ssh.svg`, `/expui/nodes/ssh.svg`, `/icons/CMakeTarget_Executable.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/console.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/console.svg` **[choose]** or: mime/script-file, apps/application
-- [x] `mime/archive` <- `/expui/fileTypes/archive.svg`
-- [x] `mime/config-file` <- `/icons/gear.svg`, `/icons/task.svg`, `/icons/newui/task.svg`, `/icons/otherActions.svg`, `/icons/configuration.svg`, `/expui/general/settings.svg`, `/icons/newui/otherActions.svg`, `/icons/newui/configuration.svg`, `/expui/fileTypes/properties.svg`, `/expui/general/settings@20x20.svg` **[choose]** or: actions/tools/configure
-- [x] `mime/core-dump` <- `/icons/register.svg`, `/icons/binaryData.svg`, `/fileTypes/binaryData.svg`, `/icons/expui/register.svg`, `/debugger/db_primitive.svg`, `/icons/expui/binaryData.svg`, `/expui/fileTypes/javaClass.svg`, `/expui/fileTypes/binaryData.svg` **[choose]** or: actions/code/class
-- [x] `mime/document` <- `/expui/toolwindows/documentation@20x20.svg`
-- [x] `mime/library` <- `/objectBrowser/showLibraryContents.svg`, `/expui/objectBrowser/showLibraryContents.svg`
-- [x] `mime/resource-file` <- `/resharper/expui/PsiResx/ResxFile.svg`
-- [x] `mime/signature-file` <- `/resharper/expui/ProjectModel/Certificate.svg` **[choose]** or: mime/certificate
-- [ ] `mime/text-file` <- `/icons/rule.svg`, `/actions/minimap.svg`, `/fileTypes/custom.svg`, `/expui/fileTypes/text.svg`, `/expui/actions/minimap.svg`
-- [ ] `objects/chart/line-chart` <- `/expui/stub.svg`, `/resharper/DpaCore/ToolWindowIcon.svg`, `/resharper/expui/DpaCore/Monitoring.svg`, `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/expui/stub@20x20.svg`, `/resharper/DpaCore/ToolWindowIcon@20x20.svg`, `/resharper/expui/DpaCore/Monitoring@20x20.svg`, `/resharper/expui/DpaCore/ToolWindowIcon@20x20.svg`
-- [x] `objects/database` <- `/icons/Volume.svg`, `/icons/expui/dbms.svg`, `/icons/newui/dbms.svg`, `/icons/newui/volume.svg`, `/icons/newui/dbmsAction.svg`, `/icons/persistentVolumes.svg`, `/icons/newui/persistentVolume.svg`, `/icons/newui/persistentVolumes.svg`, `/icons/welcome/welcomeDatabase.svg`, `/icons/expui/dbms@20x20.svg` **[choose]** or: devices/hard-disk
-- [ ] `objects/plugin` <- `/expui/nodes/plugin.svg`, `/nodes/pluginRestart.svg`, `/nodes/pluginobsolete.svg`, `/nodes/pluginnotinstalled.svg`
-- [x] `places/document-folder` <- `/icons/expui/objectGroup.svg` **[choose]** or: places/folder
-- [x] `places/folder` <- `/rider/nodes/FolderSolution.svg`, `/rider/expui/nodes/FolderSolution.svg`, `/resharper/expui/ProjectModel/SolutionFolder.svg`
-
-## A02: Same name, to be checked (1 of 5)
-
-- [x] `actions/build/build` <- `/expui/run/widget/build.svg` **[check]**
-- [ ] `actions/build/build` <- `/modifiers/build.svg` **[check]**
-- [x] `actions/build/build` <- `/rider/expui/actions/compile.svg`, `/rider/expui/actions/compile@20x20.svg` **[check]**
-- [x] `actions/clock/history` <- `/resharper/AIChat/History.svg`, `/resharper/expui/AIChat/History.svg` **[check]**
-- [x] `actions/code/abstract-class` <- `/icons/groovy/abstractClass.svg`, `/icons/groovy/newui/abstractClass.svg` **[check]**
-- [x] `actions/code/brackets` <- `/icons/namespace.svg`, `/icons/newui/namespace.svg` **[check]**
-- [ ] `actions/code/branch` <- `/icons/branch.svg` **[check]**
-- [x] `actions/code/class` <- `/hierarchy/class.svg`, `/general/inheritedMethod.svg`, `/expui/hierarchy/classHierarchy.svg` **[check]**
-- [x] `actions/code/class` <- `/icons/groovy/class.svg`, `/icons/codeAssistantClass.svg`, `/icons/groovy/newui/class.svg`, `/icons/expui/codeAssistantClass.svg` **[check]**
-- [x] `actions/code/constant` <- `/icons/constant.svg` **[check]**
-- [x] `actions/code/constant` <- `/icons/nodes/constant.svg`, `/icons/expui/nodes/constant.svg` **[check]**
-- [x] `actions/code/constant` <- `/nodes/constant.svg`, `/expui/nodes/constant.svg` **[check]**
-- [x] `actions/code/constructor` <- `/icons/constructor.svg`, `/nodes/constructor.svg`, `/expui/nodes/constructor.svg`, `/icons/expui/constructor.svg` **[check]**
-- [x] `actions/code/constructor` <- `/rider/Diagramming/constructor.svg`, `/rider/expui/Diagramming/constructor.svg` **[check]**
-- [x] `actions/code/enum` <- `/icons/groovy/enum.svg`, `/icons/groovy/newui/enum.svg` **[check]**
-- [x] `actions/code/enum` <- `/icons/nodes/enum.svg`, `/icons/expui/nodes/enum.svg`, `/icons/codeAssistantEnum.svg`, `/icons/expui/codeAssistantEnum.svg` **[check]**
-- [x] `actions/code/event` <- `/icons/cdi/event.svg`, `/icons/cdi/newui/event.svg` **[check]**
-- [x] `actions/code/event` <- `/icons/cdi/gutter/event.svg` **[check]**
-- [ ] `actions/code/function` <- `/icons/fileTypes/closure.svg` **[check]**
-- [x] `actions/code/function` <- `/icons/function.svg`, `/icons/expui/function.svg` **[check]**
-- [x] `actions/code/function` <- `/icons/groovy/method.svg`, `/icons/codeAssistantMember.svg`, `/icons/groovy/newui/method.svg`, `/icons/expui/codeAssistantMember.svg` **[check]**
-- [x] `actions/code/function` <- `/icons/nodes/function.svg`, `/icons/expui/nodes/function.svg` **[check]**
-- [x] `actions/code/function` <- `/icons/nodes/method.svg`, `/icons/expui/nodes/method.svg` **[check]**
-- [x] `actions/code/function` <- `/resharper/CallHierarchy/Closure.svg` **[check]**
-- [x] `actions/code/function` <- `/resharper/DotTraceLegacy/Method.svg` **[check]**
-- [x] `actions/code/function` <- `/resharper/PsiBuildScripts/Function.svg` **[check]**
-- [ ] `actions/code/git` <- `/modifiers/git.svg` **[check]**
-- [x] `actions/code/interface` <- `/icons/groovy/interface.svg`, `/icons/groovy/newui/interface.svg` **[check]**
-- [x] `actions/code/interface` <- `/resharper/PsiSymbols/Interface.svg`, `/resharper/expui/PsiSymbols/Interface.svg`, `/resharper/DotCover/CoverageTreeNodeInterface.svg`, `/resharper/expui/DotCover/CoverageTreeNodeInterface.svg` **[check]**
-- [x] `actions/code/keyword` <- `/actions/highlighting.svg`, `/expui/actions/highlighting.svg` **[check]**
-- [ ] `actions/code/module` <- `/expui/nodes/module8x8.svg` **[check]**
-- [x] `actions/code/module` <- `/icons/nodes/module.svg`, `/icons/expui/nodes/module.svg` **[check]**
-- [ ] `actions/code/module` <- `/modifiers/module.svg` **[check]**
-- [ ] `actions/code/module` <- `/nodes/Module.svg`, `/expui/nodes/module.svg`, `/actions/moduleDirectory.svg` **[check]**
-- [x] `actions/code/package` <- `/icons/com/jetbrains/python/packaging/package.svg` **[check]**
-- [x] `actions/code/package` <- `/icons/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonPackages@20x20.svg` **[check]**
-- [ ] `actions/code/package` <- `/modifiers/package.svg` **[check]**
-- [ ] `actions/code/package` <- `/nodes/models.svg`, `/icons/package.svg`, `/icons/STM32CubeMX.svg`, `/expui/nodes/models.svg`, `/icons/expui/package.svg`, `/icons/expui/STM32CubeMX.svg` **[check]**
-- [ ] `actions/code/package` <- `/rider/android/sdk_manager.svg` **[check]**
-- [x] `actions/code/solution` <- `/resharper/DotTraceCore/Solution.svg` **[check]**
-- [x] `actions/code/struct` <- `/icons/nodes/struct.svg`, `/icons/expui/nodes/struct.svg`, `/icons/codeAssistantStruct.svg`, `/icons/expui/codeAssistantStruct.svg` **[check]**
-- [x] `actions/code/threads` <- `/resharper/DotTraceCore/Threads.svg` **[check]**
-- [x] `actions/code/threads` <- `/resharper/DotTraceLegacy/Threads.svg` **[check]**
-- [x] `actions/code/variable` <- `/icons/argument.svg`, `/icons/expui/argument.svg` **[check]**
-- [x] `actions/code/variable` <- `/icons/groovy/field.svg`, `/icons/groovy/newui/field.svg` **[check]**
-- [x] `actions/code/variable` <- `/icons/groovy/variable.svg`, `/icons/groovy/newui/variable.svg`, `/org/jetbrains/kotlin/idea/icons/value.svg`, `/org/jetbrains/kotlin/idea/icons/expui/value.svg` **[check]** or: actions/code/constant
-- [x] `actions/code/variable` <- `/icons/nodes/field.svg`, `/icons/expui/nodes/field.svg`, `/icons/codeAssistantField.svg`, `/icons/expui/codeAssistantField.svg` **[check]**
-- [x] `actions/code/variable` <- `/icons/variables.svg`, `/icons/expui/variables.svg` **[check]**
-
-## A03: Same name, to be checked (2 of 5)
-
-- [x] `actions/code/variable` <- `/nodes/field.svg`, `/expui/nodes/field.svg` **[check]**
-- [x] `actions/code/variable` <- `/nodes/variable.svg`, `/expui/nodes/variable.svg` **[check]**
-- [ ] `actions/code/variable` <- `/resharper/ExternalSources/FieldValue.svg` **[check]**
-- [ ] `actions/code/watch` <- `/modifiers/watch.svg` **[check]**
-- [x] `actions/draw/color-picker` <- `/icons/colorPicker.svg` **[check]**
-- [x] `actions/edit/copy` <- `/icons/newui/copy.svg` **[check]**
-- [x] `actions/edit/copy` <- `/resharper/DotProfiler/Copy.svg` **[check]**
-- [x] `actions/edit/delete` <- `/actions/uninstall.svg`, `/expui/actions/uninstall.svg` **[check]**
-- [x] `actions/edit/delete` <- `/icons/delete.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/icons/spring_data/delete.svg`, `/icons/newui/spring_data/delete.svg` **[check]**
-- [x] `actions/edit/delete` <- `/icons/tools/delete.svg` **[check]**
-- [x] `actions/edit/delete` <- `/resharper/Common/Delete.svg`, `/resharper/expui/Common/Delete.svg` **[check]**
-- [x] `actions/edit/delete` <- `/resharper/DotProfiler/Delete.svg` **[check]**
-- [x] `actions/edit/delete` <- `/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc.svg`, `/expui/unityIcons/actions/gc@20x20.svg` **[check]**
-- [x] `actions/edit/edit` <- `/icons/tools/edit.svg` **[check]**
-- [x] `actions/edit/edit` <- `/images/intellij/python/pytools/frontend/expui/edit.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/modifiers/edit.svg` **[check]**
-- [x] `actions/edit/edit` <- `/resharper/DotProfiler/Edit.svg` **[check]**
-- [x] `actions/edit/filter` <- `/icons/filterHistory.svg`, `/icons/expui/filterHistory.svg` **[check]**
-- [x] `actions/edit/filter` <- `/resharper/Common/Filter.svg`, `/resharper/expui/Common/Filter.svg` **[check]**
-- [x] `actions/edit/filter` <- `/resharper/RiderDotMemorySvg/Filter.svg` **[check]**
-- [x] `actions/edit/paste` <- `/resharper/Common/Paste16x16.svg`, `/resharper/expui/Common/Paste16x16.svg` **[check]**
-- [x] `actions/edit/redo` <- `/resharper/Common/Redo.svg` **[check]**
-- [x] `actions/edit/reset` <- `/icons/rollbackDB.svg`, `/icons/expui/rollback.svg` **[check]**
-- [ ] `actions/edit/search` <- `/modifiers/search.svg` **[check]**
-- [x] `actions/edit/search` <- `/rider/gdScript/search.svg`, `/rider/expui/gdScript/search.svg` **[check]**
-- [x] `actions/edit/undo` <- `/resharper/Common/Undo.svg`, `/resharper/expui/Common/Undo.svg` **[check]**
-- [x] `actions/favourites/favourites` <- `/icons/star.svg` **[check]**
-- [x] `actions/favourites/favourites` <- `/ide/rating.svg` **[check]**
-- [ ] `actions/favourites/favourites` <- `/modifiers/star.svg` **[check]**
-- [x] `actions/favourites/favourites` <- `/resharper/DotProfiler/Favorite.svg` **[check]**
-- [x] `actions/favourites/favourites` <- `/resharper/FeaturesInspections/Bookmarks.svg` **[check]**
-- [x] `actions/file/add-file` <- `/resharper/FeaturesEnvironment/AddFile.svg`, `/resharper/expui/FeaturesEnvironment/AddFile.svg` **[check]**
-- [x] `actions/file/diff` <- `/resharper/LocalHistory/Diff.svg`, `/resharper/expui/LocalHistory/Diff.svg` **[check]**
-- [x] `actions/file/document-edit` <- `/resharper/Common/DocumentEdit.svg` **[check]**
-- [x] `actions/file/document-edit` <- `/scope/changedFiles.svg`, `/expui/fileTypes/changedFile.svg` **[check]**
-- [x] `actions/file/document-left` <- `/resharper/PsiFeaturesUnsorted/AutoScrollToSource.svg`, `/resharper/expui/PsiFeaturesUnsorted/AutoScrollToSource.svg` **[check]**
-- [ ] `actions/file/document-preview` <- `/icons/preview.svg` **[check]** or: actions/view/preview
-- [x] `actions/file/document-preview` <- `/rider/gdScript/preview.svg`, `/rider/expui/gdScript/preview.svg` **[check]** or: actions/view/preview
-- [x] `actions/file/export` <- `/resharper/Common/Export.svg`, `/resharper/expui/Common/Export.svg` **[check]**
-- [x] `actions/file/export` <- `/resharper/DotProfiler/Export.svg` **[check]**
-- [x] `actions/folder/folder-move` <- `/icons/tools/move.svg` **[check]**
-- [ ] `actions/folder/folder-share` <- `/modifiers/share.svg` **[check]**
-- [x] `actions/folder/import` <- `/resharper/DotProfiler/Import.svg` **[check]**
-- [x] `actions/folder/import` <- `/resharper/Options/ImportLayer4.svg`, `/resharper/StructuralSearch/Import.svg`, `/resharper/LiveTemplates/ImportLiveTemplate.svg` **[check]**
-- [x] `actions/folder/new-folder` <- `/resharper/LiveTemplates/NewFolderLiveTemplate.svg`, `/resharper/PsiFeaturesVisualStudioBackend/NewFolder.svg` **[check]**
-- [ ] `actions/im/chat` <- `/modifiers/chat.svg` **[check]**
-- [x] `actions/im/chat` <- `/resharper/Common/Chat.svg` **[check]**
-- [ ] `actions/layout/checkbox` <- `/resharper/PsiServices/Switch.svg` **[check]**
-
-## A04: Same name, to be checked (3 of 5)
-
-- [ ] `actions/menu/dropdown` <- `/general/dropdown.svg`, `/expui/general/dropdown.svg` **[check]**
-- [x] `actions/menu/dropdown` <- `/resharper/Common/DropDown.svg` **[check]**
-- [ ] `actions/menu/dropdown` <- `/resharper/DotProfiler/Spinner.svg` **[check]**
-- [x] `actions/menu/menu-more` <- `/expui/general/windowsMenu@20x20.svg` **[check]**
-- [x] `actions/menu/menu-more` <- `/resharper/Common/More.svg`, `/resharper/expui/Common/More.svg` **[check]**
-- [x] `actions/navigation/collapse` <- `/resharper/PsiServices/Collapse.svg` **[check]**
-- [x] `actions/navigation/expand` <- `/icons/pinChatTab.svg`, `/icons/expui/expand.svg` **[check]**
-- [x] `actions/navigation/expand` <- `/resharper/Common/Expand.svg` **[check]**
-- [x] `actions/navigation/external-link` <- `/resharper/DotProfiler/ExternalLink.svg` **[check]**
-- [x] `actions/navigation/move-back` <- `/resharper/Common/Left.svg`, `/resharper/expui/Common/Left.svg`, `/resharper/DotTraceCore/DotTraceBack.svg`, `/resharper/expui/DotTraceCore/DotTraceBack.svg` **[check]**
-- [ ] `actions/navigation/move-down` <- `/modifiers/down.svg` **[check]**
-- [ ] `actions/navigation/move-forward` <- `/ide/link.svg`, `/general/arrowRight.svg`, `/actions/arrowExpand.svg`, `/icons/ide/menuArrow.svg`, `/general/chevron-right.svg`, `/expui/general/chevronRight.svg`, `/icons/ide/menuArrowSelected.svg` **[check]**
-- [ ] `actions/navigation/move-forward` <- `/modifiers/arrowright.svg` **[check]**
-- [x] `actions/navigation/move-forward` <- `/resharper/Common/Forward.svg` **[check]**
-- [x] `actions/navigation/move-forward` <- `/vcs/arrow_right.svg`, `/expui/vcs/arrowRight.svg` **[check]**
-- [x] `actions/player/pause` <- `/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause.svg`, `/expui/unityIcons/actions/pause@20x20.svg` **[check]**
-- [x] `actions/player/start` <- `/actions/resume.svg`, `/expui/run/resume.svg` **[check]**
-- [ ] `actions/player/stop` <- `/modifiers/stop.svg`, `/icons/newui/modStop.svg`, `/expui/remoteServers/suspendScaled.svg` **[check]**
-- [ ] `actions/player/stop` <- `/modifiers/suspend.svg` **[check]**
-- [x] `actions/player/stop` <- `/resharper/AIChat/Stop.svg`, `/resharper/expui/AIChat/Stop.svg` **[check]**
-- [x] `actions/player/stop` <- `/resharper/Common/Stop.svg` **[check]**
-- [x] `actions/player/stop` <- `/rider/schemaComparison/stop.svg`, `/resharper/UnitTesting/StopTest.svg`, `/rider/expui/schemaComparison/stop.svg`, `/resharper/expui/UnitTesting/StopTest.svg` **[check]**
-- [ ] `actions/refresh/refresh` <- `/modifiers/refresh.svg` **[check]**
-- [x] `actions/refresh/refresh` <- `/plugins/refresh.svg` **[check]**
-- [x] `actions/refresh/refresh` <- `/resharper/Common/Refresh.svg`, `/resharper/expui/Common/Refresh.svg` **[check]**
-- [x] `actions/refresh/refresh` <- `/resharper/DotProfiler/Refresh.svg` **[check]**
-- [x] `actions/run/run` <- `/expui/run/run.svg`, `/actions/execute.svg`, `/debugger/executeCurrentStatement.svg`, `/expui/debugger/executeCurrentStatement.svg` **[check]**
-- [x] `actions/run/run` <- `/expui/toolwindows/run.svg`, `/toolwindows/toolWindowRun.svg`, `/expui/toolwindows/run@20x20.svg` **[check]**
-- [x] `actions/run/run` <- `/icons/run.svg` **[check]**
-- [ ] `actions/run/run` <- `/modifiers/run.svg`, `/expui/remoteServers/resumeScaled.svg` **[check]**
-- [x] `actions/run/run` <- `/resharper/PsiBuildScripts/Run.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoDebug.svg` **[check]**
-- [ ] `actions/save/save-all` <- `/icons/spring_data/save.svg`, `/icons/newui/spring_data/save.svg` **[check]**
-- [ ] `actions/save/save-all` <- `/modifiers/save.svg` **[check]**
-- [ ] `actions/save/save-all` <- `/resharper/Common/Save.svg`, `/resharper/expui/Common/Save.svg` **[check]**
-- [ ] `actions/save/save-all` <- `/resharper/DotProfiler/Save.svg` **[check]**
-- [ ] `actions/security/lock` <- `/icons/com/jetbrains/python/psi/nodes/lock.svg` **[check]**
-- [ ] `actions/security/lock` <- `/icons/locked.svg`, `/icons/expui/locked.svg` **[check]**
-- [ ] `actions/security/lock` <- `/nodes/locked.svg`, `/modifiers/locked.svg`, `/expui/nodes/locked.svg` **[check]**
-- [ ] `actions/security/unlock` <- `/resharper/CallHierarchy/ReadWrite.svg`, `/resharper/PsiSymbols/ModifiersReadWrite.svg`, `/resharper/expui/CallHierarchy/ReadWrite.svg`, `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg` **[check]**
-- [x] `actions/selection/select-none` <- `/resharper/RiderDotMemorySvg/Unselectall.svg`, `/resharper/RiderDotMemorySvg/UnselectallRiderLight.svg` **[check]**
-- [x] `actions/step/step-out` <- `/resharper/Debugger/StepOut.svg` **[check]**
-- [x] `actions/step/step-over` <- `/resharper/Debugger/TraceOver.svg` **[check]**
-- [x] `actions/step/trace-into` <- `/resharper/Debugger/TraceInto.svg` **[check]**
-- [x] `actions/symbols/add` <- `/icons/add.svg` **[check]**
-- [x] `actions/symbols/add` <- `/resharper/AIChat/Add.svg`, `/resharper/AIChat/Attach.svg`, `/resharper/expui/AIChat/Add.svg`, `/resharper/expui/AIChat/Attach.svg` **[check]**
-- [ ] `actions/symbols/add` <- `/resharper/CallHierarchy/Add.svg` **[check]**
-- [x] `actions/symbols/add` <- `/resharper/DotProfiler/Add.svg` **[check]**
-- [x] `actions/symbols/error` <- `/general/inspectionsErrorEmpty.svg`, `/expui/general/inspections/inspectionsErrorEmpty.svg` **[check]**
-
-## A05: Same name, to be checked (4 of 5)
-
-- [x] `actions/symbols/error` <- `/icons/failed.svg`, `/icons/newui/failed.svg`, `/icons/inspectionKts/error.svg` **[check]**
-- [x] `actions/symbols/error` <- `/resharper/AIChat/Error.svg` **[check]**
-- [x] `actions/symbols/error` <- `/resharper/Common/Error.svg`, `/resharper/expui/Common/Error.svg` **[check]**
-- [x] `actions/symbols/error` <- `/resharper/MessageBox/ErrorDialog.svg` **[check]**
-- [x] `actions/symbols/error` <- `/unityIcons/ide/error.svg`, `/expui/unityIcons/ide/error.svg` **[check]**
-- [ ] `actions/symbols/eye` <- `/resharper/CallHierarchy/Read.svg`, `/resharper/PsiSymbols/ModifiersRead.svg`, `/resharper/expui/CallHierarchy/Read.svg`, `/resharper/expui/PsiSymbols/ModifiersRead.svg` **[check]**
-- [x] `actions/symbols/help` <- `/icons/ContextHelp.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/expui/toolwindows/messages.svg`, `/toolwindows/toolWindowMessages.svg`, `/expui/toolwindows/messages@20x20.svg` **[check]**
-- [x] `actions/symbols/information` <- `/icons/info.svg`, `/icons/severityNone.svg` **[check]**
-- [x] `actions/symbols/information` <- `/resharper/AIChat/Information.svg` **[check]**
-- [x] `actions/symbols/information` <- `/resharper/Common/Info.svg`, `/resharper/expui/Common/Info.svg` **[check]**
-- [x] `actions/symbols/information` <- `/resharper/DesignSystem/Info.svg` **[check]**
-- [x] `actions/symbols/information` <- `/resharper/DotProfiler/Info.svg` **[check]**
-- [x] `actions/symbols/information` <- `/resharper/DotTraceCore/Info.svg` **[check]**
-- [x] `actions/symbols/information` <- `/resharper/MessageBox/InformationDialog.svg` **[check]**
-- [x] `actions/symbols/information` <- `/unityIcons/ide/info.svg`, `/expui/unityIcons/ide/info.svg` **[check]**
-- [x] `actions/symbols/question` <- `/icons/newui/unknown.svg` **[check]** or: mime/unknown-file
-- [x] `actions/symbols/question` <- `/resharper/DotCover/Unknown.svg` **[check]** or: mime/unknown-file
-- [x] `actions/symbols/question` <- `/resharper/MessageBox/QuestionDialog.svg` **[check]**
-- [x] `actions/symbols/remove` <- `/debugger/killProcess.svg`, `/expui/run/killProcess.svg` **[check]**
-- [x] `actions/symbols/remove` <- `/diff/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [x] `actions/symbols/remove` <- `/icons/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [x] `actions/symbols/remove` <- `/resharper/DotProfiler/Remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [x] `actions/symbols/remove` <- `/welcome/recentProjects/remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [x] `actions/symbols/warning` <- `/resharper/DotProfiler/Warning.svg` **[check]**
-- [x] `actions/symbols/warning` <- `/resharper/MessageBox/WarningDialog.svg` **[check]**
-- [ ] `actions/system/activities` <- `/icons/categories/Activities.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg` **[check]**
-- [x] `actions/system/shutdown` <- `/resharper/DpaCore/Power.svg`, `/resharper/expui/DpaCore/Power.svg` **[check]**
-- [x] `actions/table/table` <- `/icons/editor_actions/table.svg`, `/icons/expui/editorActions/table.svg` **[check]**
-- [ ] `actions/table/table` <- `/modifiers/table.svg` **[check]**
-- [x] `actions/tag/tag` <- `/nodes/tag.svg`, `/expui/nodes/tag.svg` **[check]**
-- [x] `actions/test/unit-test` <- `/resharper/DotProfilerAppKind/UnitTest.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/icons/categories/Flags.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg` **[check]**
-- [x] `actions/tools/configure` <- `/icons/settings.svg` **[check]**
-- [x] `actions/tools/configure` <- `/images/intellij/python/pytools/frontend/expui/settings.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/modifiers/gear.svg` **[check]**
-- [x] `actions/tools/configure` <- `/resharper/AlteringFeatu/Gear.svg`, `/resharper/PsiBuildScripts/Settings.svg` **[check]**
-- [x] `actions/tools/configure` <- `/resharper/Common/Settings.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/resharper/ToolWindowButtons/Options.svg` **[check]**
-- [x] `actions/tools/pin` <- `/resharper/Common/Pin.svg`, `/resharper/expui/Common/Pin.svg` **[check]**
-- [x] `actions/user/users` <- `/codeWithMe/users.svg`, `/icons/expui/userGroup.svg`, `/expui/codeWithMe/cwmUsers.svg`, `/expui/codeWithMe/cwmUsers@20x20.svg` **[check]**
-- [x] `actions/window/view-right` <- `/resharper/RiderDotMemorySvg/PreviewDetails.svg` **[check]**
-- [x] `actions/window/window-minimize` <- `/resharper/Common/Hide.svg` **[check]**
-- [x] `actions/zoom/zoom-in` <- `/resharper/Diagramming/ZoomIn.svg` **[check]**
-- [x] `actions/zoom/zoom-out` <- `/resharper/Diagramming/ZoomOut.svg` **[check]**
-- [x] `apps/application` <- `/rider/runConfigurations/application.svg`, `/rider/expui/runConfigurations/application.svg` **[check]**
-- [x] `apps/console` <- `/icons/terminal.svg` **[check]**
-- [ ] `apps/console` <- `/modifiers/console.svg` **[check]**
-- [x] `apps/console` <- `/rider/welcome/terminal.svg`, `/rider/expui/welcome/terminal.svg` **[check]**
-
-## A06: Same name, to be checked (5 of 5)
-
-- [x] `apps/learn` <- `/expui/general/learn.svg` **[check]**
-- [x] `apps/services` <- `/icons/services.svg`, `/icons/newui/services.svg` **[check]**
-- [x] `devices/cellphone` <- `/resharper/Xamarin/XamarinApplePhone.svg`, `/resharper/expui/Xamarin/XamarinApplePhone.svg` **[check]**
-- [x] `devices/dram` <- `/resharper/DotProfiler/ProfileMemory.svg`, `/resharper/expui/DotProfiler/ProfileMemory.svg` **[check]**
-- [x] `devices/hard-disk` <- `/icons/toolwindowFileSystem.svg` **[check]**
-- [x] `devices/hard-disk` <- `/rider/toolwindows/toolwindowFileSystem.svg` **[check]**
-- [x] `emblems/checkmark` <- `/resharper/AIChat/Success.svg` **[check]**
-- [x] `emblems/checkmark` <- `/resharper/Common/Success.svg` **[check]**
-- [x] `emblems/checkmark` <- `/resharper/DotTraceCore/Checked.svg`, `/resharper/expui/DotTraceCore/Checked.svg` **[check]**
-- [ ] `emblems/error-mark` <- `/nodes/errorMark.svg` **[check]**
-- [ ] `emblems/warning-mark` <- `/nodes/warningMark.svg` **[check]**
-- [ ] `mime/config-file` <- `/fileTypes/manifest.svg`, `/expui/fileTypes/manifest.svg` **[check]**
-- [ ] `mime/config-file` <- `/icons/config.svg`, `/icons/expui/config.svg` **[check]**
-- [x] `mime/config-file` <- `/icons/configFile.svg` **[check]**
-- [ ] `mime/config-file` <- `/modifiers/config.svg` **[check]**
-- [x] `mime/core-dump` <- `/rider/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer.svg`, `/rider/expui/toolwindows/toolWindowILViewer@20x20.svg` **[check]**
-- [x] `mime/html` <- `/resharper/Ide/Html.svg`, `/resharper/Ide/ExportHtml.svg`, `/resharper/expui/Ide/Html.svg`, `/resharper/expui/Ide/ExportHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/LiveTemplatesHtml/ScopeHtmlLike.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtml.svg`, `/resharper/expui/LiveTemplatesHtml/ScopeHtmlLike.svg` **[check]**
-- [x] `mime/html` <- `/resharper/PsiHtml/Html.svg` **[check]**
-- [x] `mime/image-file` <- `/icons/image.svg` **[check]**
-- [x] `mime/json` <- `/resharper/PsiJavaScript/Json.svg`, `/resharper/expui/PsiJavaScript/Json.svg` **[check]**
-- [ ] `mime/library` <- `/modifiers/library.svg` **[check]**
-- [x] `mime/library` <- `/resharper/Options/Library.svg`, `/resharper/expui/Options/Library.svg`, `/resharper/GrammarAndSpelling/Spelling.svg`, `/resharper/expui/GrammarAndSpelling/Spelling.svg` **[check]**
-- [ ] `mime/schema` <- `/modifiers/schema.svg` **[check]**
-- [ ] `mime/text-file` <- `/icons/text.svg` **[check]**
-- [x] `network/globe` <- `/gutter/web.svg`, `/expui/gutter/web.svg` **[check]**
-- [x] `network/globe` <- `/icons/embeds/web.svg` **[check]**
-- [ ] `network/globe` <- `/modifiers/web.svg`, `/icons/WebOverlay.svg`, `/icons/expui/webOverlay.svg` **[check]**
-- [x] `objects/clock` <- `/icons/clock.svg`, `/icons/expui/toolWindowTimer.svg`, `/icons/newui/toolWindowTimer.svg`, `/icons/expui/toolWindowTimer@20x20.svg` **[check]**
-- [ ] `objects/clock` <- `/modifiers/clock.svg` **[check]**
-- [x] `objects/database` <- `/icons/sql.svg`, `/icons/expui/sql.svg`, `/icons/newui/sql.svg`, `/expui/fileTypes/sql.svg` **[check]**
-- [ ] `objects/key` <- `/modifiers/key.svg` **[check]**
-- [x] `objects/plugin` <- `/icons/plugin.svg` **[check]**
-- [x] `objects/plugin` <- `/rider/welcome/plugin.svg`, `/rider/expui/welcome/plugin.svg` **[check]**
-- [x] `objects/script` <- `/rider/schemaComparison/script.svg`, `/rider/expui/schemaComparison/script.svg` **[check]**
-- [x] `objects/stopwatch` <- `/actions/stopWatch.svg`, `/expui/actions/stopWatch.svg` **[check]**
-- [x] `objects/stopwatch` <- `/debugger/overhead.svg`, `/expui/debugger/overhead.svg`, `/expui/toolwindows/profiler.svg`, `/toolwindows/toolWindowProfiler.svg`, `/expui/toolwindows/profiler@20x20.svg` **[check]**
-- [ ] `objects/tools` <- `/nodes/toolbox.svg` **[check]**
-- [x] `objects/tools` <- `/resharper/Ide/Tools.svg` **[check]**
-- [x] `objects/update` <- `/icons/ideUpdate.svg` **[check]**
-- [ ] `objects/update` <- `/icons/spring_data/update.svg`, `/icons/newui/spring_data/update.svg` **[check]**
-- [x] `objects/update` <- `/rider/schemaComparison/update.svg`, `/rider/expui/schemaComparison/update.svg` **[check]**
-- [x] `objects/update` <- `/vcs/clone.svg`, `/actions/checkOut.svg`, `/expui/vcs/update.svg`, `/expui/vcs/update@20x20.svg` **[check]**
-- [x] `objects/wand` <- `/rider/gdScript/aiAssistant.svg`, `/rider/expui/gdScript/aiAssistant.svg` **[check]** or: actions/im/chat
-- [x] `places/folder` <- `/icons/folder.svg`, `/icons/expui/folder.svg` **[check]**
-- [x] `places/folder` <- `/icons/folders/folder.svg` **[check]**
-- [x] `places/folder` <- `/resharper/DotProfiler/Folder.svg` **[check]**
-- [x] `places/home` <- `/expui/general/home.svg` **[check]**
-- [ ] `places/home` <- `/javaee/home.svg`, `/expui/javaee/home.svg`, `/icons/javaee/home.svg`, `/icons/javaee/newui/home.svg` **[check]**
-- [x] `preferences/preferences` <- `/resharper/Common/Properties.svg`, `/resharper/expui/Common/Properties.svg` **[check]** or: mime/config-file

@@ -27,6 +27,8 @@ option), and `<scratch>` a temporary directory outside the repository.
 3. **Concept.** At most 3 objects per icon, from existing Luna artwork where
    possible, and one consistent badge per meaning across the batch. Check that
    the **same name** paths really mean the same.
+   An **[overlay]** line is a small mark in a corner of another icon: draw only the mark,
+   in the IDE's corner and about its size, with `badge=` in `icon_port.py`.
 4. **Draw in the sister first**, as AGENTS.md says under "New designs": all new
    icons of the batch with 48 px master and `.16.svg`, by steps 3 to 5 of the
    sister's `instructions/batch-icons.md` and with its `icon_parts.py`, then
@@ -66,8 +68,11 @@ followed by the image it would get), view it, then `B map A01`.
 - Plain lines are mapped as listed. Leave one out with `--skip` if the picture
   is wrong.
 - **[choose]** and **[check]** lines are mapped only with
-  `--to <path>=<image>`. If no image fits, say so in the report; the icon then
-  needs a drawing.
+  `--to <path>=<image>`. A line can hold different pictures: decide for each path.
+- If no image fits, add the path to [needs-drawing.json](needs-drawing.json) with the reason
+  (`overlay`, `logo`, `small arrow` or `other picture`). After the batch, run
+  `B build --force`: it puts these paths into the D batches and **renumbers them**, so not
+  in the middle of a D batch.
 
 Then steps 7 to 9.
 
