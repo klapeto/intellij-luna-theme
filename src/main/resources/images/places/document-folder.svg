@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/places/my-documents.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back23-linearGradient12" x1="-819.20001" x2="819.20001" gradientTransform="matrix(0,0.011456,0.0096573,0,-11.256,16.014)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#999" offset="0" id="back23-stop11" style="stop-color:#7394c4;stop-opacity:1" />
+   <stop stop-color="#666" offset="1" id="back23-stop12" style="stop-color:#5e79a9;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back23-linearGradient1">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="back23-stop1" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" id="back23-stop2" />
+  </linearGradient>
+  <linearGradient id="back23-linearGradient99492">
+   <stop style="stop-color:#d3a03a;stop-opacity:1" offset="0" id="back23-stop99488" />
+   <stop style="stop-color:#f8c55f;stop-opacity:1" offset="1" id="back23-stop99490" />
+  </linearGradient>
+  <linearGradient id="back23-linearGradient70027">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back23-stop70023" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back23-stop70025" />
+  </linearGradient>
+  <linearGradient id="back23-linearGradient17863">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back23-stop17859" />
+   <stop style="stop-color:#ffd46e;stop-opacity:1" offset="0.5" id="back23-stop30484" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back23-stop17861" />
+  </linearGradient>
+  <linearGradient xlink:href="#back23-linearGradient17863" id="back23-linearGradient17865" x1="-3.932291" y1="12.5" x2="-3.932291" y2="4.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#back23-linearGradient70027" id="back23-linearGradient70029" x1="-1.432291" y1="15.5" x2="-1.432291" y2="11.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(22,-3)" />
+  <linearGradient xlink:href="#back23-linearGradient99492" id="back23-linearGradient99494" x1="7.067709" y1="12.5" x2="7.067709" y2="8.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#back23-linearGradient1" id="back23-linearGradient2" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back23-gradient6-0" x1="-819.20001" x2="819.20001" gradientTransform="matrix(0,0.010769,0.0091017,0,-11.23,16.014)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fff" offset="0" id="back23-stop24" />
+   <stop stop-color="#ddd" offset="1" id="back23-stop26" style="stop-color:#99ccff;stop-opacity:1;" />
+  </linearGradient>
+  <linearGradient xlink:href="#back23-gradient6-0" id="back23-linearGradient4" x1="20.567709" y1="3.5154371" x2="25.567707" y2="13.734625" gradientUnits="userSpaceOnUse" gradientTransform="translate(0,-1.0154372)" />
+  <linearGradient xlink:href="#back23-linearGradient12" id="back23-linearGradient6" x1="19.067709" y1="1.4920375" x2="19.067709" y2="7.5154371" gradientUnits="userSpaceOnUse" gradientTransform="translate(0,-1.0154372)" />
+  <linearGradient xlink:href="#back23-linearGradient1" id="back23-linearGradient11" gradientUnits="userSpaceOnUse" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <path d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+    <path d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+    <path d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" style="fill:#000000;stroke-width:0.1;stroke-dasharray:none" />
+    <path d="m 26.067707,3 v 8.5 h -8.999998 v -11 h 7.004189" style="fill:#000000;stroke:#000000;stroke-linecap:butt;fill-rule:evenodd" />
+    <path d="m 23.567709,0 h 1 v 1 h 1 v 1 h -2 z" style="fill:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:butt" />
+    <path d="m 26.067709,2.5 h -2" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:square" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-layer1" transform="translate(-12.567709)">
+   <path id="back23-path50157" style="fill:url(#back23-linearGradient17865);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" />
+   <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 19.567709,5.5 h 5.5" id="back23-path50009" />
+   <path id="back23-rect51881" style="fill:url(#back23-linearGradient70029);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" />
+   <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 16.067709,7.5 v 6" id="back23-path90149" />
+   <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,7.5 v 6" id="back23-path90149-3" />
+   <path style="fill:none;stroke:url(#back23-linearGradient99494);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.067709,6.5 v 7" id="back23-path99486" />
+   <rect style="fill:#ffe680;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back23-rect109807" width="1" height="1" x="24.567709" y="7" />
+   <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back23-rect1-3-6" width="1" height="1" x="18.567709" y="4" />
+   <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back23-rect1-3-6-6" width="1" height="1" x="13.567709" y="4" />
+   <path id="back23-rect1-3-0" style="fill:#ffffff" d="m 14.567709,3 h 4 v 1 h -4 z" />
+   <path id="back23-rect1" style="fill:url(#back23-linearGradient11);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
+   <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.067709,7.5 h 12" id="back23-path84301" />
+   <rect style="opacity:0.5;mix-blend-mode:normal;fill:#bf9d40;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1" id="back23-rect16" width="7.9999981" height="3.5" x="17.567709" y="9.5" />
+   <path id="back23-rect2" style="fill:url(#back23-linearGradient4);fill-rule:evenodd;stroke:url(#back23-linearGradient6);stroke-linecap:butt" d="m 26.067707,3 v 8.5 h -8.999998 v -11 h 7.004189" />
+   <path id="back23-rect15" style="opacity:0.6;mix-blend-mode:hard-light;fill:#ffffff;fill-rule:evenodd;stroke-linecap:round;fill-opacity:1" d="m 16.567709,6.5 h 10 V 12 h -10 z" />
+   <path style="opacity:0.8;fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.567709,7.5 h 11.5" id="back23-path2306" />
+   <path id="back23-path10" style="fill:url(#back23-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,13 V 7 h -1 v 6 l 1.499996,1 h 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 -1 -9 v 1" />
+   <path style="fill:none;stroke:#b4daff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 18.567709,2.5 h 4" id="back23-path1601" />
+   <path style="fill:none;stroke:#b4daff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 18.567709,4.5 h 6" id="back23-path1601-3" />
+   <path style="fill:none;stroke:#aedaff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 18.567709,8.5 h 6" id="back23-path1601-3-6" />
+   <path style="fill:#5cb7ff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 23.567709,0 h 1 v 1 h 1 v 1 h -2 z" id="back23-path7028" />
+   <path style="fill:none;stroke:#30a7fd;stroke-width:1px;stroke-linecap:square;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,2.5 h -2" id="back23-path7030" />
+   <path style="fill:none;stroke:#cbe8ff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.567709,3.5 h -2" id="back23-path7791" />
+  </g>
+ </g>
+</svg>

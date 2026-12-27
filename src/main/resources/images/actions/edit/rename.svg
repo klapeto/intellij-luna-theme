@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/edit/rename.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1225" y="-0.1837" width="1.2450" height="1.3675">
+   <feGaussianBlur stdDeviation="0.7656" />
+  </filter>
+  <filter id="front-blur" x="-0.2464" y="-0.1047" width="1.4929" height="1.2095">
+   <feGaussianBlur stdDeviation="0.6546" />
+  </filter>
+  <linearGradient id="front43-linearGradient924">
+   <stop id="front43-stop920" offset="0" style="stop-color:#9a9aff;stop-opacity:1" />
+   <stop style="stop-color:#cacaff;stop-opacity:1" offset="0.5" id="front43-stop928" />
+   <stop id="front43-stop922" offset="1" style="stop-color:#fcfcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(1.2324543,0,0,1.2324543,-21.42563,-20.359454)" gradientUnits="userSpaceOnUse" y2="89.033745" x2="99.478172" y1="100.01395" x1="103.44692" id="front43-linearGradient926" xlink:href="#front43-linearGradient924" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-91.93755,-88.636871)">
+    <g transform="matrix(1.2324544,0,0,1.2324544,-21.284335,-19.777938)" style="stroke-width:0.405695;stroke-dasharray:none">
+     <rect width="11.359454" height="7.302496" x="92.27269" y="90.80645" style="fill:#000000;stroke:#000000;stroke-width:0.811389;stroke-linecap:square;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back42-layer1" transform="translate(-91.93755,-88.636871)">
+   <g transform="matrix(1.2324544,0,0,1.2324544,-21.284335,-19.777938)" id="back42-g932" style="stroke-width:0.405695;stroke-dasharray:none">
+    <rect style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.811389;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back42-rect873" width="11.359454" height="7.302496" x="92.27269" y="90.80645" />
+    <rect style="fill:#003399;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.405695;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back42-rect875" width="5.6797299" height="4.8683395" x="93.489769" y="92.023537" />
+   </g>
+   <path id="back42-path1736" style="color:#000000;fill:#808080;fill-opacity:1;stroke-width:0.750002;-inkscape-stroke:none" d="m 102.99614,92.636871 c 0.0197,0.01185 0.0418,0.02311 0.0606,0.03516 v 7.953139 l 2.38086,0.0117 v -8.000005 z" />
+  </g>
+ </g>
+ <g id="front-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#front-blur)">
+  <g>
+   <g transform="translate(-91.93755,-88.636871)">
+    <path d="m 102.80711,91.001004 c -0.57074,-0.471212 -1.62879,-0.553874 -1.95652,-0.652175 v -1.304346 c 1.63044,0 2.09116,0.408114 2.77174,0.97826 0.72948,-0.647955 1.4674,-0.97826 2.77174,-0.97826 v 1.304346 c -0.32773,0.0983 -1.59789,0.190346 -1.95652,0.652175 v 10.271736 c 0.55497,0.46661 1.62879,0.55387 1.95652,0.65217 v 1.30435 c -1.46739,0 -2.11665,-0.415 -2.77174,-0.97826 -0.69214,0.52982 -1.30434,0.97826 -2.77174,0.97826 v -1.30435 c 0.32773,-0.0983 1.34683,-0.22744 1.95652,-0.65217 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front43-layer1" transform="translate(-91.93755,-88.636871)">
+   <path style="fill:url(#front43-linearGradient926);fill-opacity:1;stroke:#212121;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 102.80711,91.001004 c -0.57074,-0.471212 -1.62879,-0.553874 -1.95652,-0.652175 v -1.304346 c 1.63044,0 2.09116,0.408114 2.77174,0.97826 0.72948,-0.647955 1.4674,-0.97826 2.77174,-0.97826 v 1.304346 c -0.32773,0.0983 -1.59789,0.190346 -1.95652,0.652175 v 10.271736 c 0.55497,0.46661 1.62879,0.55387 1.95652,0.65217 v 1.30435 c -1.46739,0 -2.11665,-0.415 -2.77174,-0.97826 -0.69214,0.52982 -1.30434,0.97826 -2.77174,0.97826 v -1.30435 c 0.32773,-0.0983 1.34683,-0.22744 1.95652,-0.65217 z" id="front43-path877-6" />
+  </g>
+ </g>
+</svg>

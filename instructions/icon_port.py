@@ -80,6 +80,18 @@ def fit(name, box, id, keep=(), drop=(), **kw):
     return ip.part(name if name in ip._drawn else pick(name, keep, drop), box, id, **kw)
 
 
+def split(name, front, box=(0, 0, 15, 15), drop=()):
+    """A master as two objects: the elements `front` before the rest, both where the master has them."""
+    x, y, w, h = ip.bbox(pick(name, drop=drop))
+    k = min(box[2] / w, box[3] / h)
+    ox, oy = box[0] + (box[2] - k * w) / 2, box[1] + (box[3] - k * h) / 2
+    out = []
+    for id, f in (('back', pick(name, drop=[*drop, *front])), ('front', pick(name, keep=front, drop=drop))):
+        a, b, c, d = ip.bbox(f)
+        out.append(ip.part(f, (ox + k * (a - x), oy + k * (b - y), k * c, k * d), id, strokes=ip.STROKES_16))
+    return out
+
+
 def whole(name, id, keep=(), drop=()):
     """A 16 px sister icon, or some elements of it, exactly where they are."""
     r, vb = ip.load(pick(name, keep, drop))

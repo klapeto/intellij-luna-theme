@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/video/composite-track.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back8-linearGradient7108">
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="0" id="back8-stop7104" />
+   <stop style="stop-color:#f6f6ff;stop-opacity:1" offset="1" id="back8-stop7106" />
+  </linearGradient>
+  <linearGradient xlink:href="#back8-linearGradient7108" id="back8-linearGradient7110" x1="10.34436" y1="231.43539" x2="237.44356" y2="16.761375" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05694733,0,0,0.05694733,1.0145558,1.0145556)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5,7.5) scale(1.10728) translate(-7.9733,-8.0000)">
+    <g>
+     <rect y="1.5" x="1.4468426" height="13" width="13.053158" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(7.5,7.5) scale(1.10728) translate(-7.9733,-8.0000)">
+   <g>
+    <rect y="1.5" x="1.4468426" height="13" width="13.053158" id="back8-rect1102-3" style="fill:url(#back8-linearGradient7110);fill-opacity:1;fill-rule:evenodd;stroke:#003399;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#b0a6ff" />
+    <rect style="fill:#6666cc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.33264;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000" id="back8-rect4003" width="3" height="3" x="3" y="3" />
+    <rect style="fill:#6666cc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.33264;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000" id="back8-rect4003-36" width="3" height="3" x="10" y="3" />
+    <rect style="fill:#6666cc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.33264;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000" id="back8-rect4003-75" width="3" height="3" x="3" y="10" />
+    <rect style="fill:#6666cc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.33264;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000" id="back8-rect4003-75-6" width="4" height="4" x="6" y="6" />
+    <rect style="fill:#6666cc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.33264;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000" id="back8-rect4003-35" width="3" height="3" x="10" y="10" />
+    <rect style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.33264;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;stop-color:#000000" id="back8-rect3162" width="13.37375" height="13.37375" x="1.1625831" y="1.2681479" />
+   </g>
+  </g>
+ </g>
+</svg>

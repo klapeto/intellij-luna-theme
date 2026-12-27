@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R03: 35 object, folder and editing icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R03"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/edit/caret-add` <- `actions/text/add-multicaret`
+  - `actions/edit/clean` <- `actions/edit/clean`
+  - `actions/edit/copy` <- `actions/edit/copy.16`
+  - `actions/edit/cut` <- `actions/edit/cut.16`
+  - `actions/edit/delete` <- `places/trash-empty.16`
+  - `actions/edit/edit` <- `actions/draw/pencil.16`
+  - `actions/edit/filter` <- `actions/edit/filter.16`
+  - `actions/edit/paste` <- `actions/edit/paste.16`
+  - `actions/edit/redo` <- `actions/edit/edit-redo`
+  - `actions/edit/rename` <- `actions/edit/rename.16`
+  - `actions/edit/reset` <- `actions/edit/edit-reset`
+  - `actions/edit/search` <- `actions/edit/search`
+  - `objects/book` <- `objects/book.16`
+  - `objects/chessboard` <- `actions/video/composite-track.16`
+  - `objects/clock` <- `objects/clock.16`
+  - `objects/compass` <- `objects/compass.16`
+  - `objects/database` <- `objects/database.16`
+  - `objects/key` <- `objects/key`
+  - `objects/plugin` <- `objects/plugin.16`
+  - `objects/script` <- `objects/script.16`
+  - `objects/stopwatch` <- `actions/chronometer/chronometer`
+  - `objects/tools` <- `objects/tools.16`
+  - `objects/update` <- `apps/updates-2`
+  - `objects/wand` <- `objects/wand.16`
+  - `places/desktop` <- `places/desktop`
+  - `places/document-folder` <- `places/my-documents.16`
+  - `places/folder-android` <- `places/folder-android.16`
+  - `places/folder-globe` <- `places/downloads.16`
+  - `places/folder-opened` <- `places/folder-opened.16`
+  - `places/folder-windows` <- `places/folder-windows.16`
+  - `places/folder` <- `places/folder-closed.16`
+  - `places/home` <- `places/home`
+  - `places/library-folder` <- `places/library-folder`
+  - `places/package-folder` <- `places/folder-flatpak.16`
+  - `places/resources-folder` <- `places/my-pictures-2.16`
+  - The sister has no 16 px version of ten of them; these are the master, scaled: `key`, `stopwatch`, `update`, `home`, `desktop`, `caret-add`, `clean`, `redo`, `reset`, `search`.
+  - `chessboard` and `edit` are enlarged to the full 15 px.
+- **Shadow:** built in, one per object: 0.030625 × (width + height). A second object in front has its own in `update`, `desktop`, `folder-android`, `folder-windows`, `caret-add`, `copy`, `paste` and `rename`. The sister's internal shadows in `update`, `caret-add` and `paste` are left out.
+- **Mappings:** 257, all paths of R03. `web-folder` is merged into `folder-globe`.
+- **Verification:** `check-icon.py --ai` before the shadow: 0 errors for all 35. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** outlines thinner than 0.3 px in the sister are 0.3 px here.
+- **Tool:** `icon_port.py` has a new function `split`, for a master with an object in front.
+
 ### 2026-12-27 — R02: 35 code and symbol icons — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
