@@ -143,12 +143,12 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D87 | Other platform icons (1 of 2) | 23 | 40 |
 | D88 | Other platform icons (2 of 2) | 24 | 48 |
 | A01 | Known twins (1 of 10) | 0 | 82 |
-| A02 | Known twins (2 of 10) | 0 | 79 |
-| A03 | Known twins (3 of 10) | 0 | 81 |
+| A02 | Known twins (2 of 10) | 0 | 75 |
+| A03 | Known twins (3 of 10) | 0 | 85 |
 | A04 | Known twins (4 of 10) | 0 | 80 |
-| A05 | Known twins (5 of 10) | 0 | 100 |
-| A06 | Known twins (6 of 10) | 0 | 93 |
-| A07 | Known twins (7 of 10) | 0 | 111 |
+| A05 | Known twins (5 of 10) | 0 | 102 |
+| A06 | Known twins (6 of 10) | 0 | 92 |
+| A07 | Known twins (7 of 10) | 0 | 110 |
 | A08 | Known twins (8 of 10) | 0 | 93 |
 | A09 | Known twins (9 of 10) | 0 | 120 |
 | A10 | Known twins (10 of 10) | 0 | 83 |
@@ -3837,14 +3837,14 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/code/rect-brackets` <- `/resharper/expui/ExternalSources/Attrib.svg`
 - [ ] `actions/code/refactor` <- `/expui/actions/reformatCode.svg`
 - [ ] `actions/code/refactor` <- `/icons/RefactorThis(RiderDay).svg`, `/rider/actions/refactoringBulb.svg`, `/resharper/Refactorings/RefactorThis.svg`, `/rider/expui/actions/refactoringBulb.svg`, `/resharper/expui/Refactorings/RefactorThis.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`
-- [ ] `actions/code/regex` <- `/expui/inline/regex.svg`, `/actions/regexSelected.svg` **[choose]** or: actions/code/regex-hovered
+- [ ] `actions/code/regex` <- `/expui/inline/regex.svg`, `/actions/regexSelected.svg`
 - [ ] `actions/code/solution` <- `/rider/expui/fileTypes/solution.svg`
 - [ ] `actions/code/struct` <- `/expui/toolwindows/structure.svg`, `/expui/toolwindows/structure@20x20.svg`
 - [ ] `actions/code/struct` <- `/resharper/expui/PsiSymbols/Struct.svg`
 - [ ] `actions/code/text-box` <- `/expui/nodes/textArea.svg`, `/com/intellij/internal/inspector/icons/textArea.svg`
 - [ ] `actions/code/thread-active` <- `/expui/debugger/threadCurrent.svg`
 - [ ] `actions/code/threads` <- `/debugger/threadGroup.svg` **[choose]** or: actions/code/thread-suspended
-- [ ] `actions/code/variable` <- `/expui/inline/variables.svg` **[choose]** or: actions/code/variable-hover
+- [ ] `actions/code/variable` <- `/expui/inline/variables.svg`
 - [ ] `actions/code/variable` <- `/nodes/newParameter.svg`, `/expui/nodes/parameter.svg`
 - [ ] `actions/code/variable` <- `/org/jetbrains/kotlin/idea/icons/expui/fieldValue.svg`
 - [ ] `actions/code/variable` <- `/org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg`
@@ -3870,18 +3870,20 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/debug/set-next-statement` <- `/resharper/expui/Debugger/SetNextStatement.svg`
 - [ ] `actions/debug/show-current-frame` <- `/expui/run/showCurrentFrame.svg`
 - [ ] `actions/debug/stack-trace` <- `/rider/expui/toolwindows/toolWindowStacktrace@20x20.svg`
+- [ ] `actions/draw/color-picker` <- `/resharper/expui/DotProfiler/ProfileSampling.svg`
+- [ ] `actions/draw/color-picker` <- `/resharper/expui/DotTraceCore/UtrProfile.svg`
 - [ ] `actions/draw/palette` <- `/toolwindows/toolWindowPalette.svg`, `/expui/toolwindows/palette@20x20.svg`
 - [ ] `actions/edit/copy` <- `/general/copyHovered.svg`
 - [ ] `actions/edit/copy` <- `/resharper/expui/Common/Copy16x16.svg`
 - [ ] `actions/edit/cut` <- `/expui/general/cut.svg`
 - [ ] `actions/edit/delete` <- `/icons/com/jetbrains/python/packaging/uninstall.svg`
 - [ ] `actions/edit/delete` <- `/resharper/expui/Common/Remove.svg`
-- [ ] `actions/edit/delete` <- `/rider/expui/nuget/nugetRemove.svg`, `/resharper/UnitTesting/DeleteTest.svg`, `/resharper/expui/UnitTesting/DeleteTest.svg`, `/resharper/LiveTemplates/DeleteLiveTemplate.svg`, `/resharper/expui/LiveTemplates/DeleteLiveTemplate.svg`
-- [ ] `actions/edit/edit` <- `/expui/general/edit.svg` **[choose]** or: actions/file/edit-scheme, actions/file/document-edit
 
 ## A03: Known twins (3 of 10)
 
-- [ ] `actions/edit/edit` <- `/expui/inline/inlineEdit.svg` **[choose]** or: actions/edit/edit-hover
+- [ ] `actions/edit/delete` <- `/rider/expui/nuget/nugetRemove.svg`, `/resharper/UnitTesting/DeleteTest.svg`, `/resharper/expui/UnitTesting/DeleteTest.svg`, `/resharper/LiveTemplates/DeleteLiveTemplate.svg`, `/resharper/expui/LiveTemplates/DeleteLiveTemplate.svg`
+- [ ] `actions/edit/edit` <- `/expui/general/edit.svg` **[choose]** or: actions/file/edit-scheme, actions/file/document-edit
+- [ ] `actions/edit/edit` <- `/expui/inline/inlineEdit.svg`
 - [ ] `actions/edit/edit` <- `/resharper/expui/Common/Edit.svg`
 - [ ] `actions/edit/filter` <- `/expui/general/filter.svg`
 - [ ] `actions/edit/filter` <- `/toolbar/filterdups.svg`
@@ -3897,13 +3899,13 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/edit/search-add` <- `/resharper/expui/Common/AddMissing.svg`
 - [ ] `actions/edit/undo` <- `/expui/general/undo.svg`
 - [ ] `actions/favourites/favourites` <- `/expui/bookmarks/bookmark.svg`
+- [ ] `actions/favourites/favourites` <- `/expui/ide/feedbackRatingFocusedOn.svg`
+- [ ] `actions/favourites/favourites` <- `/expui/ide/feedbackRatingOn.svg`
 - [ ] `actions/favourites/favourites` <- `/expui/nodes/star.svg`
 - [ ] `actions/favourites/favourites` <- `/expui/toolwindows/bookmarks.svg`, `/expui/toolwindows/bookmarks@20x20.svg`
 - [ ] `actions/favourites/favourites` <- `/icons/review/branchCurrent.svg`, `/icons/currentBranchFavoriteLabel.svg`
 - [ ] `actions/favourites/rating-off` <- `/expui/ide/feedbackRating.svg`
 - [ ] `actions/favourites/rating-off` <- `/expui/ide/feedbackRatingFocused.svg`
-- [ ] `actions/favourites/rating-on` <- `/expui/ide/feedbackRatingFocusedOn.svg`
-- [ ] `actions/favourites/rating-on` <- `/expui/ide/feedbackRatingOn.svg`
 - [ ] `actions/file/add-file` <- `/expui/actions/addFile.svg`
 - [ ] `actions/file/add-list` <- `/expui/bookmarks/addBookmarksList.svg`
 - [ ] `actions/file/diff` <- `/expui/vcs/diff.svg`
@@ -3935,11 +3937,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/folder/new-folder` <- `/expui/nodes/generated.svg`, `/expui/actions/generated.svg`, `/modules/generatedFolder.svg`
 - [ ] `actions/folder/new-folder` <- `/resharper/expui/UnitTesting/NewSession.svg`, `/resharper/AssemblyExplorer/AddFromNugetCache.svg`, `/resharper/expui/AssemblyExplorer/AddFromNugetCache.svg`
 - [ ] `actions/group/group` <- `/expui/nodes/moduleGroup.svg`
-- [ ] `actions/group/group-by-class` <- `/expui/actions/groupByClass.svg`
-- [ ] `actions/group/group-by-file` <- `/expui/actions/groupByFile.svg`
 
 ## A04: Known twins (4 of 10)
 
+- [ ] `actions/group/group-by-class` <- `/expui/actions/groupByClass.svg`
+- [ ] `actions/group/group-by-file` <- `/expui/actions/groupByFile.svg`
 - [ ] `actions/group/group-by-method` <- `/expui/actions/groupByMethod.svg`
 - [ ] `actions/group/group-by-module` <- `/expui/actions/groupByModule.svg`
 - [ ] `actions/group/group-by-module` <- `/expui/actions/groupByModuleGroup.svg`
@@ -3954,7 +3956,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/localization/character-set` <- `/resharper/expui/Services118n/Localization.svg`
 - [ ] `actions/localization/character-set` <- `/toolbar/locale.svg` **[choose]** or: preferences/localization
 - [ ] `actions/menu/dropdown-arrow` <- `/expui/general/dropdown.svg`
-- [ ] `actions/menu/menu-more` <- `/expui/general/moreVertical.svg` **[choose]** or: actions/tools/gear, actions/tools/gear-hover
 - [ ] `actions/navigation/collapse` <- `/general/arrowUp.svg`, `/general/chevron-up.svg` **[choose]** or: actions/navigation/tree-collapse, actions/navigation/arrow-up
 - [ ] `actions/navigation/collapse` <- `/general/collapseComponent.svg`, `/general/collapseComponentHover.svg`
 - [ ] `actions/navigation/collapse` <- `/toolbar/collapse.svg`
@@ -3990,29 +3991,27 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/player/pause` <- `/expui/run/pause.svg`
 - [ ] `actions/player/play-back` <- `/icons/expui/playBack.svg`, `/expui/actions/playBack.svg`
 - [ ] `actions/player/play-first` <- `/icons/expui/playFirst.svg`, `/expui/actions/playFirst.svg`
-- [ ] `actions/player/play-forward` <- `/icons/expui/playForward.svg`, `/expui/actions/playForward.svg`
-- [ ] `actions/player/play-last` <- `/icons/expui/playLast.svg`, `/expui/actions/playLast.svg`
 - [ ] `actions/player/record` <- `/expui/nodes/record.svg`
 - [ ] `actions/player/restart` <- `/expui/run/restart.svg`, `/icons/restartResource.svg`
 - [ ] `actions/player/resume` <- `/expui/run/resume.svg`
+- [ ] `actions/player/skip-forward` <- `/icons/expui/playLast.svg`, `/expui/actions/playLast.svg`
+- [ ] `actions/player/start` <- `/icons/expui/playForward.svg`, `/expui/actions/playForward.svg`
 - [ ] `actions/player/start` <- `/process/progressResume.svg`, `/process/progressResumeSmall.svg`
-- [ ] `actions/player/stop` <- `/icons/stopGeneration.svg`
 
 ## A05: Known twins (5 of 10)
 
+- [ ] `actions/player/stop` <- `/icons/stopGeneration.svg`
 - [ ] `actions/player/stop` <- `/icons/stopResource.svg`
 - [ ] `actions/player/stop` <- `/process/stop.svg`, `/process/stopSmall.svg`
 - [ ] `actions/profile/profile-all` <- `/resharper/expui/DotTraceCore/UtrProfileAll.svg`
 - [ ] `actions/profile/profile-attach` <- `/resharper/expui/DotProfiler/ProfileAttach.svg`
 - [ ] `actions/profile/profile-memory` <- `/expui/actions/startMemoryProfile.svg`
 - [ ] `actions/profile/profile-run` <- `/expui/run/profile.svg`
-- [ ] `actions/profile/profile-sampling` <- `/resharper/expui/DotProfiler/ProfileSampling.svg`
-- [ ] `actions/profile/profile-sampling` <- `/resharper/expui/DotTraceCore/UtrProfile.svg`
 - [ ] `actions/refresh/refresh` <- `/expui/actions/buildLoadChanges.svg`
 - [ ] `actions/refresh/refresh` <- `/expui/actions/forceRefresh.svg`, `/unityIcons/actions/forceRefresh.svg`, `/expui/unityIcons/actions/forceRefresh.svg`, `/expui/unityIcons/actions/forceRefresh@20x20.svg`
+- [ ] `actions/refresh/refresh` <- `/expui/inline/refresh.svg`
 - [ ] `actions/refresh/refresh` <- `/expui/toolwindows/settingSync@20x20.svg`
 - [ ] `actions/refresh/refresh` <- `/resharper/expui/DpaCore/Refresh.svg`
-- [ ] `actions/refresh/refresh-inline` <- `/expui/inline/refresh.svg` **[choose]** or: actions/refresh/refresh-inline-hover
 - [ ] `actions/refresh/refresh-scheduled` <- `/expui/actions/buildAutoReloadChanges.svg`
 - [ ] `actions/run/execute` <- `/expui/run/run.svg`, `/debugger/executeCurrentStatement.svg`, `/expui/debugger/executeCurrentStatement.svg`
 - [ ] `actions/run/execute` <- `/expui/toolwindows/run.svg`, `/expui/toolwindows/run@20x20.svg`
@@ -4040,10 +4039,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/step/run-to-cursor` <- `/debugger/forceRunToCursor.svg`
 - [ ] `actions/step/smart-step-into` <- `/expui/run/smartStepInto.svg`
 - [ ] `actions/step/step-out` <- `/expui/run/stepOut.svg`
+- [ ] `actions/step/step-over` <- `/expui/run/stepOver.svg`
 - [ ] `actions/step/trace-into` <- `/expui/run/stepInto.svg`
-- [ ] `actions/step/trace-over` <- `/expui/run/stepOver.svg`
 - [ ] `actions/symbols/add` <- `/expui/general/add.svg`, `/expui/general/add@20x20.svg` **[choose]** or: actions/edit/caret-add
-- [ ] `actions/symbols/add-inline` <- `/expui/inline/inlineAdd.svg` **[choose]** or: actions/symbols/add-inline-hover
+- [ ] `actions/symbols/add` <- `/expui/inline/inlineAdd.svg`
 - [ ] `actions/symbols/cancel` <- `/expui/general/close.svg`, `/codeWithMe/cwmTerminate.svg` **[choose]** or: actions/symbols/close, actions/symbols/close-hover
 - [ ] `actions/symbols/cancel` <- `/icons/statusDisabled.svg`, `/expui/run/showIgnored.svg`, `/icons/expui/statusDisabled.svg`
 - [ ] `actions/symbols/checkout` <- `/vcs/clone.svg`, `/expui/vcs/update.svg`, `/expui/vcs/update@20x20.svg`
@@ -4056,10 +4055,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/symbols/error` <- `/expui/run/testError.svg`, `/runConfigurations/toolbarError.svg`
 - [ ] `actions/symbols/error` <- `/expui/status/errorOutline.svg`
 - [ ] `actions/symbols/error` <- `/icons/error.svg`, `/icons/newui/error.svg`, `/expui/status/error.svg`
+- [ ] `actions/symbols/error` <- `/resharper/expui/UnitTesting/StatusFailed.svg`, `/resharper/UnitTesting/StatusFailedPassive.svg`, `/resharper/expui/UnitTesting/StatusFailedPassive.svg`
 
 ## A06: Known twins (6 of 10)
 
-- [ ] `actions/symbols/error` <- `/resharper/expui/UnitTesting/StatusFailed.svg`, `/resharper/UnitTesting/StatusFailedPassive.svg`, `/resharper/expui/UnitTesting/StatusFailedPassive.svg`
 - [ ] `actions/symbols/error` <- `/toolwindows/problems.svg`, `/expui/toolwindows/problems.svg`, `/expui/toolwindows/problems@20x20.svg`
 - [ ] `actions/symbols/error-empty` <- `/expui/general/inspections/inspectionsErrorEmpty.svg`
 - [ ] `actions/symbols/error-warning` <- `/expui/general/inspections/inspectionsMixed.svg`
@@ -4102,11 +4101,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/test/coverage` <- `/toolwindows/toolWindowCoverage.svg`, `/runConfigurations/trackCoverage.svg`, `/expui/runConfigurations/coverage.svg`
 - [ ] `actions/test/unit-test` <- `/icons/expui/googleTest.svg`
 - [ ] `actions/test/unit-test` <- `/resharper/expui/PsiSymbols/SymbolUnitTest.svg`
+- [ ] `actions/test/unit-test` <- `/resharper/expui/UnitTesting/StatusAll.svg`, `/resharper/expui/UnitTesting/TestFixture.svg` **[choose]** or: actions/test/unit-test-fixture
 - [ ] `actions/test/unit-test` <- `/resharper/expui/UnitTesting/TestMethodToolWindow.svg`
+- [ ] `actions/test/unit-test` <- `/rider/expui/toolwindows/toolWindowUnitTesting.svg`
 - [ ] `actions/test/unit-test` <- `/runConfigurations/junit.svg`, `/expui/runConfigurations/junit.svg`
 - [ ] `actions/test/unit-test-fixture` <- `/resharper/expui/UnitTesting/TestFixtureToolWindow.svg`
-- [ ] `actions/test/unit-test-gem` <- `/resharper/expui/UnitTesting/StatusAll.svg`, `/resharper/expui/UnitTesting/TestFixture.svg` **[choose]** or: actions/test/unit-test-fixture
-- [ ] `actions/test/unit-test-gem` <- `/rider/expui/toolwindows/toolWindowUnitTesting.svg` **[choose]** or: actions/test/unit-test
 - [ ] `actions/test/unit-test-rerun` <- `/rider/expui/unitTesting/reRun.svg`, `/resharper/expui/UnitTesting/Rerun.svg` **[choose]** or: actions/run/rerun
 - [ ] `actions/test/unit-test-run` <- `/resharper/RunMarkers/RunThis.svg`, `/resharper/expui/RunMarkers/RunThis.svg`, `/resharper/expui/UnitTesting/RunTest.svg`
 - [ ] `actions/test/unit-test-run-all` <- `/resharper/expui/UnitTesting/RunAll.svg`
@@ -4116,15 +4115,16 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/text/add-to-dictionary` <- `/expui/actions/addToDictionary.svg`
 - [ ] `actions/text/add-to-dictionary` <- `/icons/spellcheck.svg`
 - [ ] `actions/text/data-comment` <- `/resharper/expui/PsiResx/ResxDataComment.svg`
+- [ ] `actions/text/data-comment` <- `/resharper/expui/PsiXml/XmlNode.svg`, `/resharper/expui/PsiXaml/XamlPredefinedObjectElement.svg`
 
 ## A07: Known twins (7 of 10)
 
-- [ ] `actions/text/data-comment` <- `/resharper/expui/PsiXml/XmlNode.svg`, `/resharper/expui/PsiXaml/XamlPredefinedObjectElement.svg`
 - [ ] `actions/text/grammar-inspection` <- `/icons/grammarError.svg`, `/general/inspectionsGrammar.svg`
 - [ ] `actions/text/string-value` <- `/resharper/expui/PsiResx/ResxStringValue.svg`
 - [ ] `actions/text/text` <- `/expui/inline/matchCase.svg`
 - [ ] `actions/text/text-highlight` <- `/expui/actions/highlighting.svg`
 - [ ] `actions/tools/configure` <- `/expui/codeInsight/inlaySettings.svg`
+- [ ] `actions/tools/configure` <- `/expui/general/moreVertical.svg` **[choose]** or: actions/menu/menu-more
 - [ ] `actions/tools/configure` <- `/expui/inline/inlineSettings.svg`
 - [ ] `actions/tools/configure` <- `/resharper/expui/DpaCore/Thresholds.svg`
 - [ ] `actions/tools/configure` <- `/resharper/expui/Options/Options.svg`, `/resharper/expui/Common/Behaivior.svg`
@@ -4149,10 +4149,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/virtual-machine/virtual-machines` <- `/icons/Docker.svg`, `/expui/fileTypes/docker.svg`, `/icons/DockerComposeService.svg`, `/icons/expui/dockerComposeServiceUp.svg` **[choose]** or: mime/virtual-machine-file
 - [ ] `actions/virtual-machine/virtual-machines-stopped` <- `/icons/ContainersList_2_grey.svg`
 - [ ] `actions/virtual-machine/virtual-machines-stopped` <- `/icons/DockerComposeServiceStopped.svg`
-- [ ] `actions/window/change-view` <- `/codeWithMe/cwmScreenOn.svg`, `/expui/actions/changeView.svg`, `/expui/codeWithMe/cwmScreenOn.svg`
 - [ ] `actions/window/restore-layout` <- `/graph/layout.svg`, `/general/layout.svg`, `/icons/erDiagram.svg`, `/expui/general/layout.svg`, `/expui/general/related.svg`, `/icons/newui/erDiagram.svg`, `/expui/graph/graphLayout.svg`, `/rider/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram.svg`, `/resharper/expui/Diagramming/DiagramProjectDependency.svg`, `/rider/expui/toolwindows/toolwindowProjectDiagram@20x20.svg`
 - [ ] `actions/window/split-horizontally` <- `/expui/general/splitHorizontally.svg`
 - [ ] `actions/window/split-vertically` <- `/expui/diff/sideBySide.svg`, `/expui/general/splitVertically.svg`
+- [ ] `actions/window/swap-panels` <- `/codeWithMe/cwmScreenOn.svg`, `/expui/actions/changeView.svg`, `/expui/codeWithMe/cwmScreenOn.svg`
 - [ ] `actions/window/swap-panels` <- `/expui/actions/swapPanels.svg`
 - [ ] `actions/window/view-list-tree` <- `/expui/general/showAsTree.svg` **[choose]** or: actions/window/view-tree
 - [ ] `actions/window/view-right-new` <- `/actions/previewDetailsVertically.svg`
@@ -4297,7 +4297,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## A10: Known twins (10 of 10)
 
-- [ ] `objects/plugin` <- `/expui/nodes/pluginLogo.svg` **[choose]** or: objects/plugin-logo
+- [ ] `objects/plugin` <- `/expui/nodes/pluginLogo.svg`
 - [ ] `objects/plugin-jetbrains` <- `/expui/nodes/pluginJB.svg`
 - [ ] `objects/plugin-module` <- `/expui/fileTypes/ideaModule.svg`
 - [ ] `objects/plugin-obsolete` <- `/expui/nodes/pluginLogoDisabled.svg`
@@ -4548,8 +4548,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/step/force-step-over` <- `/resharper/Debugger/ForceStepOver.svg` **[check]**
 - [ ] `actions/step/smart-step-into` <- `/resharper/Debugger/SmartStepInto.svg` **[check]**
 - [ ] `actions/step/step-out` <- `/resharper/Debugger/StepOut.svg` **[check]**
+- [ ] `actions/step/step-over` <- `/resharper/Debugger/TraceOver.svg` **[check]**
 - [ ] `actions/step/trace-into` <- `/resharper/Debugger/TraceInto.svg` **[check]**
-- [ ] `actions/step/trace-over` <- `/resharper/Debugger/TraceOver.svg` **[check]**
 - [ ] `actions/symbols/add` <- `/icons/add.svg` **[check]**
 - [ ] `actions/symbols/add` <- `/resharper/AIChat/Add.svg`, `/resharper/AIChat/Attach.svg`, `/resharper/expui/AIChat/Add.svg`, `/resharper/expui/AIChat/Attach.svg` **[check]**
 - [ ] `actions/symbols/add` <- `/resharper/CallHierarchy/Add.svg` **[check]**
@@ -4596,10 +4596,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `actions/tools/configure` <- `/icons/categories/Flags.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/icons/settings.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/images/intellij/python/pytools/frontend/expui/settings.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/resharper/AlteringFeatu/Gear.svg`, `/resharper/PsiBuildScripts/Settings.svg` **[check]** or: actions/tools/gear
+- [ ] `actions/tools/configure` <- `/modifiers/gear.svg` **[check]**
+- [ ] `actions/tools/configure` <- `/resharper/AlteringFeatu/Gear.svg`, `/resharper/PsiBuildScripts/Settings.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/resharper/Common/Settings.svg` **[check]**
 - [ ] `actions/tools/configure` <- `/resharper/ToolWindowButtons/Options.svg` **[check]**
-- [ ] `actions/tools/gear` <- `/modifiers/gear.svg` **[check]** or: actions/tools/configure
 - [ ] `actions/tools/gears` <- `/rider/inspections/TargetFramework.svg`, `/rider/expui/inspections/TargetFramework.svg` **[check]**
 - [ ] `actions/tools/pin` <- `/resharper/Common/Pin.svg`, `/resharper/expui/Common/Pin.svg` **[check]**
 - [ ] `actions/tools/tool` <- `/icons/ContextAction(RiderDark).svg`, `/icons/themes/dark/ContextAction.svg` **[check]**

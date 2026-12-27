@@ -31,6 +31,37 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — 24 duplicates — deleted, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "we still have duplicates, like add.svg, add-inline.svg, add-inline-hover.svg"
+- **Concept:** one file per picture. Lighter hover copies, inline copies and older versions use the main icon.
+- **Based on:** existing icons; no picture was changed.
+- **SVG:** deleted, as `kept` <- `removed`:
+  - `actions/symbols/add` <- `actions/symbols/add-inline`, `actions/symbols/add-inline-hover`
+  - `actions/refresh/refresh` <- `actions/refresh/refresh-inline`, `actions/refresh/refresh-inline-hover`
+  - `actions/edit/edit` <- `actions/edit/edit-hover`
+  - `actions/edit/copy` <- `actions/edit/copy-inline`, `actions/edit/copy-inline-hover`
+  - `actions/tools/configure` <- `actions/tools/gear`, `actions/tools/gear-hover`
+  - `actions/tag/tag-delete` <- `actions/tag/tag-delete-hover`
+  - `actions/code/variable` <- `actions/code/variable-hover`
+  - `actions/code/regex` <- `actions/code/regex-hovered`
+  - `actions/text/text` <- `actions/text/match-case`, `actions/text/match-case-hover`, `actions/text/match-case-selected`
+  - `actions/draw/color-picker` <- `actions/profile/profile-sampling`
+  - `actions/window/swap-panels` <- `actions/window/change-view`
+  - `actions/network/disconnect` <- `actions/network/not-connected`
+  - `actions/step/step-over` <- `actions/step/trace-over`
+  - `actions/player/start` <- `actions/player/play-forward`
+  - `actions/player/skip-forward` <- `actions/player/play-last`
+  - `actions/favourites/favourites` <- `actions/favourites/rating-on`
+  - `objects/plugin` <- `objects/plugin-logo`
+  - `actions/test/unit-test` <- `actions/test/unit-test-gem`
+- **Shadow:** unchanged
+- **Mappings:** the 30 lines of the removed files point to the kept ones.
+- **Verification:** all icons compared pairwise by shape and colour, similar pairs viewed; every other mapping is unchanged and all targets exist. Not tried in a running IDE.
+- **Deviations:** none
+- **Open issues:** these icons no longer change their picture on hover. `close-hover` stays, because its grey button is a different picture. `unit-test-gem`, redrawn earlier the same day, is among the removed files.
+
 ### 2026-12-27 — 27 old 256 px icons redrawn at 16 px (batch 1: test, run, profile, group, code, debug) — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -52,7 +52,8 @@ images that aren't icons.
 - Each file name exists only once in `images/`, whatever the folder.
 - No loose icons directly in `images/` or `actions/`, and no symlinks: a
   mapping line does the same job.
-- Before adding a file, look for one that already shows the same thing.
+- Before adding a file, look for one that already shows the same thing. Hover,
+  inline and focused versions are mapped to the main icon, not drawn separately.
 - When a file moves, update every mapping to it in the same change.
 
 ### Shadow
