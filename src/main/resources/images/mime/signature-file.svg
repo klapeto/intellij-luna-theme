@@ -40,9 +40,13 @@
    <stop style="stop-color:#6e7bae;stop-opacity:1" offset="0" id="back24-stop1916" />
    <stop style="stop-color:#87a9dc;stop-opacity:1" offset="1" id="back24-stop1918" />
   </linearGradient>
-  <filter id="front-blur" x="-0.2058" y="-0.1143" width="1.4116" height="1.2287">
-   <feGaussianBlur stdDeviation="0.5359" />
-  </filter>
+  <linearGradient id="front-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="front-on">
+   <path d="M 36.874 -0.195 C 30.206 -0.195 24.783 5.22 24.783 11.889 C 24.783 15.96 26.804 19.563 29.895 21.755 L 26.931 40 A 0.598 0.598 0 0 0 27.927 40.529 L 36.579 32.531 L 42.702 43.828 A 0.598 0.598 0 0 0 43.823 43.509 L 42.492 22.595 C 46.337 20.57 48.966 16.53 48.966 11.889 C 48.966 5.22 43.543 -0.195 36.874 -0.195 z " transform="translate(0.5,0.5) translate(-12.567709) matrix(0.25102277,0,0,0.25102277,11.307493,3.0117441)" />
+  </clipPath>
   <linearGradient id="front25-linearGradient28">
    <stop style="stop-color:#ff794b;stop-opacity:1" offset="0" id="front25-stop27" />
    <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="front25-stop28" />
@@ -93,17 +97,8 @@
    </g>
   </g>
  </g>
- <g id="front-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#front-blur)">
-  <g>
-   <g transform="translate(-12.567709)">
-    <g transform="matrix(0.25102277,0,0,0.25102277,11.307493,3.0117441)" style="stroke-width:0.890608;stroke-dasharray:none">
-     <path d="M 41.199761,11.714284 43.22838,43.544586 36.742222,31.566105 27.519588,40.094614 31.854505,13.433996" style="fill:#000000;stroke:#000000;stroke-width:1.1951;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
-     <g transform="matrix(1.6198252,0,0,1.6198252,-21.505613,-18.525076)" style="stroke-width:0.549817;stroke-dasharray:none">
-      <circle cx="36.040752" cy="18.775827" r="7.0933356" style="fill:#000000;stroke:#000000;stroke-width:0.7378;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-     </g>
-    </g>
-   </g>
-  </g>
+ <g id="front-inner">
+  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#front-on)" fill="url(#front-soft)" />
  </g>
  <g id="front">
   <g id="front25-layer1" transform="translate(-12.567709)">

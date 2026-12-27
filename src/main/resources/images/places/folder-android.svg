@@ -3,8 +3,8 @@
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="back-blur" x="-0.1324" y="-0.1652" width="1.2649" height="1.3303">
-   <feGaussianBlur stdDeviation="0.7312" />
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
   </filter>
   <linearGradient id="back27-folder3-linearGradient1">
    <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="back27-folder3-stop1" />
@@ -27,9 +27,6 @@
   <linearGradient xlink:href="#back27-folder3-linearGradient70027" id="back27-folder3-linearGradient70029" x1="-1.432291" y1="15.5" x2="-1.432291" y2="11.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(22,-3)" />
   <linearGradient xlink:href="#back27-folder3-linearGradient99492" id="back27-folder3-linearGradient99494" x1="7.067709" y1="12.5" x2="7.067709" y2="8.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
   <linearGradient xlink:href="#back27-folder3-linearGradient1" id="back27-folder3-linearGradient2" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" gradientUnits="userSpaceOnUse" />
-  <filter id="front-blur" x="-0.1505" y="-0.1436" width="1.3011" height="1.2872">
-   <feGaussianBlur stdDeviation="0.6508" />
-  </filter>
   <radialGradient id="front28-android2-g" cx="0.3" cy="0.2" r="1">
    <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
    <stop offset="0.35" style="stop-color:#99ff66;stop-opacity:1" />
@@ -54,6 +51,17 @@
     </g>
    </g>
   </g>
+  <g>
+   <g>
+    <g transform="translate(9.8000,9.6000) scale(0.10946) translate(-50.0000,-50.3333)">
+     <path d="M4 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M83 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M30 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M55 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M20 40 H80 V75 a7 7 0 0 1 -7 7 H27 a7 7 0 0 1 -7 -7 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
  </g>
  <g id="back">
   <g id="back27-folder">
@@ -71,21 +79,6 @@
      <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back27-folder3-rect1-3-6-6" width="1" height="1" x="13.567709" y="4" />
      <path id="back27-folder3-rect1-3-0" style="fill:#ffffff" d="m 14.567709,3 h 4 v 1 h -4 z" />
      <path id="back27-folder3-rect1" style="fill:url(#back27-folder3-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
-    </g>
-   </g>
-  </g>
- </g>
- <g id="front-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#front-blur)">
-  <g>
-   <g>
-    <g transform="translate(9.8000,9.6000) scale(0.10946) translate(-50.0000,-50.3333)">
-     <path d="M33 17 L25 4 M67 17 L75 4" style="fill:none;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M4 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M83 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M30 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M55 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M20 40 H80 V75 a7 7 0 0 1 -7 7 H27 a7 7 0 0 1 -7 -7 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
-     <path d="M20 36 C20 18 34 9 50 9 C66 9 80 18 80 36 z" style="fill:#000000;stroke:#000000;stroke-width:2.7407;stroke-linejoin:round;stroke-linecap:round" />
     </g>
    </g>
   </g>

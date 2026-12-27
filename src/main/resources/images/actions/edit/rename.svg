@@ -3,12 +3,15 @@
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="back-blur" x="-0.1225" y="-0.1837" width="1.2450" height="1.3675">
-   <feGaussianBlur stdDeviation="0.7656" />
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
   </filter>
-  <filter id="front-blur" x="-0.2464" y="-0.1047" width="1.4929" height="1.2095">
-   <feGaussianBlur stdDeviation="0.6546" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
   </filter>
+  <clipPath id="front-on">
+   <path d="M 91.867 90.401 L 91.867 98.513 L 104.038 98.513 L 104.038 90.401 L 91.867 90.401 z " transform="translate(-91.93755,-88.636871) matrix(1.2324544,0,0,1.2324544,-21.284335,-19.777938)" />
+  </clipPath>
   <linearGradient id="front43-linearGradient924">
    <stop id="front43-stop920" offset="0" style="stop-color:#9a9aff;stop-opacity:1" />
    <stop style="stop-color:#cacaff;stop-opacity:1" offset="0.5" id="front43-stop928" />
@@ -24,6 +27,11 @@
     </g>
    </g>
   </g>
+  <g data-inner="blur-left">
+   <g transform="translate(-91.93755,-88.636871)">
+    <path d="m 102.80711,91.001004 c -0.57074,-0.471212 -1.62879,-0.553874 -1.95652,-0.652175 v -1.304346 c 1.63044,0 2.09116,0.408114 2.77174,0.97826 0.72948,-0.647955 1.4674,-0.97826 2.77174,-0.97826 v 1.304346 c -0.32773,0.0983 -1.59789,0.190346 -1.95652,0.652175 v 10.271736 c 0.55497,0.46661 1.62879,0.55387 1.95652,0.65217 v 1.30435 c -1.46739,0 -2.11665,-0.415 -2.77174,-0.97826 -0.69214,0.52982 -1.30434,0.97826 -2.77174,0.97826 v -1.30435 c 0.32773,-0.0983 1.34683,-0.22744 1.95652,-0.65217 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+   </g>
+  </g>
  </g>
  <g id="back">
   <g id="back42-layer1" transform="translate(-91.93755,-88.636871)">
@@ -34,12 +42,8 @@
    <path id="back42-path1736" style="color:#000000;fill:#808080;fill-opacity:1;stroke-width:0.750002;-inkscape-stroke:none" d="m 102.99614,92.636871 c 0.0197,0.01185 0.0418,0.02311 0.0606,0.03516 v 7.953139 l 2.38086,0.0117 v -8.000005 z" />
   </g>
  </g>
- <g id="front-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#front-blur)">
-  <g>
-   <g transform="translate(-91.93755,-88.636871)">
-    <path d="m 102.80711,91.001004 c -0.57074,-0.471212 -1.62879,-0.553874 -1.95652,-0.652175 v -1.304346 c 1.63044,0 2.09116,0.408114 2.77174,0.97826 0.72948,-0.647955 1.4674,-0.97826 2.77174,-0.97826 v 1.304346 c -0.32773,0.0983 -1.59789,0.190346 -1.95652,0.652175 v 10.271736 c 0.55497,0.46661 1.62879,0.55387 1.95652,0.65217 v 1.30435 c -1.46739,0 -2.11665,-0.415 -2.77174,-0.97826 -0.69214,0.52982 -1.30434,0.97826 -2.77174,0.97826 v -1.30435 c 0.32773,-0.0983 1.34683,-0.22744 1.95652,-0.65217 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
-   </g>
-  </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 100.477 88.67 L 100.477 90.627 L 100.742 90.709 C 100.985 90.782 101.296 90.813 101.648 90.899 C 101.949 90.972 102.22 91.097 102.432 91.233 L 102.432 101.031 C 102.199 101.161 101.921 101.282 101.627 101.36 C 101.274 101.452 100.965 101.5 100.742 101.567 L 100.477 101.647 L 100.477 103.604 L 100.852 103.604 C 102.246 103.604 102.975 103.165 103.621 102.69 C 104.258 103.192 105.014 103.604 106.395 103.604 L 106.77 103.604 L 106.77 101.647 L 106.502 101.567 C 106.259 101.494 105.945 101.46 105.59 101.373 C 105.287 101.299 105.017 101.176 104.813 101.043 L 104.813 91.197 C 104.912 91.117 105.172 90.983 105.512 90.904 C 105.89 90.817 106.241 90.787 106.502 90.709 L 106.77 90.627 L 106.77 88.67 L 106.395 88.67 C 105.165 88.67 104.353 89.018 103.633 89.582 C 103.021 89.09 102.371 88.67 100.852 88.67 L 100.477 88.67 z " transform="translate(-0.5,0.4) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#front-lift)" />
  </g>
  <g id="front">
   <g id="front43-layer1" transform="translate(-91.93755,-88.636871)">

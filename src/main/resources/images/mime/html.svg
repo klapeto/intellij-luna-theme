@@ -40,9 +40,13 @@
    <stop style="stop-color:#6e7bae;stop-opacity:1" offset="0" id="back14-stop1916" />
    <stop style="stop-color:#87a9dc;stop-opacity:1" offset="1" id="back14-stop1918" />
   </linearGradient>
-  <filter id="front-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
-   <feGaussianBlur stdDeviation="0.4900" />
-  </filter>
+  <linearGradient id="front-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="front-on">
+   <path d="M -139.491 -60.078 C -161.024 -60.078 -179.45 -52.523 -194.726 -37.392 C -209.858 -22.261 -217.412 -3.918 -217.412 17.615 C -217.412 39.003 -209.858 57.346 -194.726 72.623 C -179.45 87.754 -161.024 95.309 -139.491 95.309 C -118.104 95.309 -99.798 87.754 -84.522 72.623 C -69.39 57.346 -61.798 39.003 -61.798 17.615 C -61.798 -3.918 -69.39 -22.261 -84.522 -37.392 C -99.798 -52.523 -118.104 -60.078 -139.491 -60.078 z " transform="translate(0.5,0.5) matrix(0.0514845,0,0,0.0514845,15.193354,7.343088)" />
+  </clipPath>
   <linearGradient x2="819.20001" x1="-819.20001" spreadMethod="pad" id="front15-gradient0-1-2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.06721779,-0.06721779,-0.06721779,0.06721779,-139.50058,17.615253)">
    <stop id="front15-stop4093" stop-color="#003399" offset="0.0" />
    <stop id="front15-stop4095" stop-color="#0099ff" offset="0.47058823529411764" />
@@ -92,12 +96,8 @@
    <path style="fill:none;stroke:#87a9dc;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -30.432291,8 2.5,3" id="back14-path1359" />
   </g>
  </g>
- <g id="front-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#front-blur)">
-  <g>
-   <g transform="matrix(0.0514845,0,0,0.0514845,15.193354,7.343088)">
-    <path d="m -217.41211,17.615253 q 0,32.08121 22.69691,54.996374 22.91517,22.696914 55.21462,22.696914 32.08124,0 54.996379,-22.696914 22.696933,-22.915164 22.696933,-54.996374 0,-32.29946 -22.696933,-54.996379 -22.915139,-22.696917 -54.996379,-22.696917 -32.29945,0 -55.21462,22.696917 -22.69691,22.696919 -22.69691,54.996379" style="fill:#000000;stroke-width:0.978261;fill-rule:evenodd" />
-   </g>
-  </g>
+ <g id="front-inner">
+  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#front-on)" fill="url(#front-soft)" />
  </g>
  <g id="front">
   <g id="front15-g1529" transform="matrix(0.0514845,0,0,0.0514845,15.193354,7.343088)">

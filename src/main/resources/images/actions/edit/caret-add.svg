@@ -3,8 +3,8 @@
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="back-blur" x="-0.1570" y="-0.1382" width="1.3140" height="1.2764">
-   <feGaussianBlur stdDeviation="0.6623" />
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
   </filter>
   <linearGradient id="back21-linearGradient924">
    <stop id="back21-stop920" offset="0" style="stop-color:#9a9aff;stop-opacity:1" />
@@ -13,9 +13,12 @@
   </linearGradient>
   <linearGradient gradientTransform="matrix(16.03252,0,0,16.03252,-1326.3153,-1332.4355)" gradientUnits="userSpaceOnUse" y2="89.033745" x2="99.478172" y1="100.01395" x1="103.44692" id="back21-linearGradient926" xlink:href="#back21-linearGradient924" />
   <linearGradient xlink:href="#back21-linearGradient924" id="back21-linearGradient1015" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.03252,0,0,16.03252,-1414.6723,-1332.4355)" x1="103.44692" y1="100.01395" x2="99.478172" y2="89.033745" />
-  <filter id="front-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
-   <feGaussianBlur stdDeviation="0.5130" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
   </filter>
+  <clipPath id="front-on">
+   <path d="M 173.477 88.282 L 173.477 109.585 L 175.252 110.102 C 177.904 110.897 182.192 111.398 186.937 112.555 C 191.285 113.615 195.76 115.243 198.944 117.525 L 198.944 248.347 C 195.487 250.491 190.988 252.122 186.678 253.253 C 181.967 254.49 177.775 255.176 175.252 255.932 L 173.477 256.481 L 173.477 277.752 L 175.962 277.752 C 194.457 277.752 203.44 272.092 211.984 265.648 C 220.274 272.492 229.643 277.752 248.071 277.752 L 250.556 277.752 L 250.556 256.481 L 248.813 255.932 C 246.161 255.137 241.835 254.611 237.064 253.447 C 232.693 252.38 228.211 250.781 225.121 248.541 L 225.121 117.299 C 226.974 115.497 231.37 113.702 236.063 112.619 C 241.141 111.448 246.041 110.933 248.813 110.102 L 250.556 109.585 L 250.556 88.282 L 248.071 88.282 C 231.649 88.282 221.396 92.56 212.049 100.354 C 203.871 93.575 196.306 88.282 175.962 88.282 L 173.477 88.282 z M 261.853 88.282 L 261.853 109.585 L 263.628 110.102 C 266.28 110.897 270.536 111.398 275.281 112.555 C 279.629 113.615 284.104 115.243 287.288 117.525 L 287.288 248.347 C 283.831 250.49 279.364 252.122 275.055 253.253 C 270.343 254.49 266.151 255.176 263.628 255.932 L 261.853 256.481 L 261.853 277.752 L 264.338 277.752 C 282.834 277.752 291.784 272.092 300.328 265.648 C 308.618 272.492 318.02 277.752 336.447 277.752 L 338.932 277.752 L 338.932 256.481 L 337.157 255.932 C 334.505 255.137 330.179 254.611 325.408 253.447 C 321.038 252.381 316.555 250.78 313.465 248.541 L 313.465 117.299 C 315.319 115.497 319.748 113.701 324.44 112.619 C 329.518 111.448 334.385 110.933 337.157 110.102 L 338.932 109.585 L 338.932 88.282 L 336.447 88.282 C 320.026 88.282 309.772 92.561 300.425 100.354 C 292.248 93.576 284.681 88.282 264.338 88.282 L 261.853 88.282 z " transform="translate(9.9785,5.7186) scale(0.06051,0.06051) translate(-164.2667,-94.5067) translate(-91.93755,-88.636871)" />
+  </clipPath>
   <linearGradient id="front22-linearGradient855">
    <stop style="stop-color:#80e54d;stop-opacity:1" offset="0" id="front22-stop853" />
    <stop id="front22-stop924" offset="0.36911553" style="stop-color:#80e54d;stop-opacity:1" />
@@ -36,6 +39,13 @@
     </g>
    </g>
   </g>
+  <g data-inner="blur">
+   <g transform="translate(4.1824,10.8434) scale(0.06051,0.06051) translate(-68.4800,-179.2000)">
+    <g transform="translate(-91.93755,-88.636871)">
+     <path d="m 142.6365,202.88239 v 47.28585 H 95.350615 v 35.46442 H 142.6365 v 47.28593 h 35.46441 v -47.28593 h 47.28593 v -35.46442 h -47.28593 v -47.28585 z" style="fill:#000000;stroke:#000000;stroke-width:6.82613;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
  </g>
  <g id="back">
   <g transform="translate(9.9785,5.7186) scale(0.06051,0.06051) translate(-164.2667,-94.5067)">
@@ -50,14 +60,8 @@
    </g>
   </g>
  </g>
- <g id="front-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#front-blur)">
-  <g>
-   <g transform="translate(4.1824,10.8434) scale(0.06051,0.06051) translate(-68.4800,-179.2000)">
-    <g transform="translate(-91.93755,-88.636871)">
-     <path d="m 142.6365,202.88239 v 47.28585 H 95.350615 v 35.46442 H 142.6365 v 47.28593 h 35.46441 v -47.28593 h 47.28593 v -35.46442 h -47.28593 v -47.28585 z" style="fill:#000000;stroke:#000000;stroke-width:6.82613;stroke-linecap:round;stroke-dasharray:none" />
-    </g>
-   </g>
-  </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 139.231 199.478 L 139.231 246.765 L 91.944 246.765 L 91.944 289.049 L 139.231 289.049 L 139.231 336.336 L 181.515 336.336 L 181.515 289.049 L 228.801 289.049 L 228.801 246.765 L 181.515 246.765 L 181.515 199.478 L 139.231 199.478 z " transform="translate(0.5,0.4) translate(4.1824,10.8434) scale(0.06051,0.06051) translate(-68.4800,-179.2000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#front-lift)" />
  </g>
  <g id="front">
   <g transform="translate(4.1824,10.8434) scale(0.06051,0.06051) translate(-68.4800,-179.2000)">

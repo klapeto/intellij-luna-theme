@@ -41,9 +41,13 @@
   <linearGradient xlink:href="#page30-linearGradient861" id="page30-linearGradient32816" x1="-28.683321" y1="21.127937" x2="-38.224697" y2="9.0368757" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#page30-linearGradient33218" id="page30-linearGradient33220" x1="-30.932291" y1="11" x2="-28.932291" y2="11" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#page30-linearGradient1601" id="page30-linearGradient57243" x1="-31.155609" y1="10.5" x2="-28.432291" y2="10.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(0,-0.25000002)" />
-  <filter id="breakpoint-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
-   <feGaussianBlur stdDeviation="0.4287" />
-  </filter>
+  <linearGradient id="breakpoint-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="breakpoint-on">
+   <path d="M -119.827 1.207 C -186.051 1.207 -239.821 54.977 -239.821 121.202 C -239.821 187.426 -186.051 241.196 -119.827 241.196 C -53.602 241.196 0.168 187.426 0.168 121.202 C 0.168 54.977 -53.602 1.207 -119.827 1.207 z " transform="translate(0.5,0.5) translate(7.5000,9.1000) scale(0.38717,0.38717) translate(-23.5200,-24.4800) translate(-12.567709) matrix(0.075,0,0,0.075,45.054526,15.409033)" />
+  </clipPath>
   <linearGradient id="breakpoint31-linearGradient1171">
    <stop id="breakpoint31-stop1167" offset="0" style="stop-color:#ff794b;stop-opacity:1" />
    <stop id="breakpoint31-stop1169" offset="1" style="stop-color:#990000;stop-opacity:1" />
@@ -82,17 +86,8 @@
    </g>
   </g>
  </g>
- <g id="breakpoint-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#breakpoint-blur)">
-  <g>
-   <g transform="translate(7.5000,9.1000) scale(0.38717,0.38717) translate(-23.5200,-24.4800)">
-    <g transform="translate(-12.567709)">
-     <g transform="matrix(0.075,0,0,0.075,45.054526,15.409033)">
-      <path d="m -4.0317993,121.21215 c 0,63.95036 -51.8420107,115.79237 -115.7923707,115.79237 -63.95036,10e-6 -115.79238,-51.84201 -115.79238,-115.79237 0,-63.950365 51.84201,-115.7923786 115.79238,-115.7923731 63.950362,-4e-7 115.7923724,51.8420111 115.7923707,115.7923731" style="fill:#000000;stroke-width:8.41526;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none;fill-rule:evenodd" />
-      <path d="m -119.82422,1.2128906 c -66.22434,-5.7e-6 -120,53.7756624 -120,119.9999994 0,66.22434 53.77567,120.00001 120,120 66.224334,0 120.00000125,-53.77567 120.00000125,-120 C 0.17578302,54.988557 -53.599885,1.2128902 -119.82422,1.2128906 Z m 0,8.4140625 c 61.676391,-3e-7 111.5839873,49.9095479 111.5839856,111.5859369 0,61.67639 -49.9075966,111.58399 -111.5839856,111.58399 -61.67639,0 -111.58398,-49.9076 -111.58398,-111.58399 0,-61.676392 49.90759,-111.5859422 111.58398,-111.5859369 z" style="fill:#000000;stroke-width:8.41526;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none;fill-rule:evenodd" />
-     </g>
-    </g>
-   </g>
-  </g>
+ <g id="breakpoint-inner">
+  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#breakpoint-on)" fill="url(#breakpoint-soft)" />
  </g>
  <g id="breakpoint">
   <g transform="translate(7.5000,9.1000) scale(0.38717,0.38717) translate(-23.5200,-24.4800)">

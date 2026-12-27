@@ -31,6 +31,19 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — Shadows of 39 layered icons of R01 to R04 — changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "is there a reason we did not follow the inner shadow rules for the mime icons?", then: "Yes, this repos rules are an extension to sisters. The Values.txt is about outside shadows that are required to exist for the jetbrain theme specifically"
+- **Reason:** the agent had written into AGENTS.md that the sister's internal shadows are left out and that every object gets the shadow of `Values.txt`. That was wrong: `Values.txt` is for the outer shadow of the whole icon only.
+- **Change:** one outer shadow per icon, and the sister's internal shadows inside it, where the sister's icon has one in any size. The pictures, sources and mappings are the same. The entries of R01 to R04 below describe the shadows before this change.
+  - On a file page (9, all in `mime/`): `html`, `image-file`, `iso-file`, `library`, `script-file`, `signature-file`, `symbol-file`, `unknown-file`, `virtual-machine-file`. `library` and `unknown-file` have none in soft light in the sister and match the others here, agreed with the maintainer.
+  - Blurred (14): `actions/code/constructor`, `actions/code/delegate`, `actions/code/extension-method`, `actions/code/solution`, `actions/edit/caret-add`, `actions/edit/paste`, `actions/edit/rename`, `actions/file/add-list`, `actions/file/document-left`, `actions/file/document-right`, `actions/file/edit-scheme`, `actions/file/store-document`, `mime/resource-file`, `objects/update`
+  - Only the outer shadow, as the sister has no internal one (16): `actions/code/enum`, `actions/code/enum-member`, `actions/edit/copy`, `actions/file/add-file`, `actions/file/document-analyze`, `actions/file/document-edit`, `actions/file/document-preview`, `actions/file/export`, `actions/file/patch`, `apps/remote-desktop`, `apps/services`, `mime/certificate`, `mime/config-file`, `places/desktop`, `places/folder-android`, `places/folder-windows`. In `certificate` the sister's is soft light on white, which can't be seen.
+- **Deviations:** jsvg, the SVG engine of the IDE, ignores `mix-blend-mode` and draws solid black. So soft light is imitated with the squared gradient of the page. Compared with the sister's `html` and `application-x-smb-workgroup`, the mean colour difference inside the page is below 1 of 255.
+- **Tool:** `icon_port.py` draws both kinds of shadow: `lift()` and `inner=`.
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors for all 139. The other 100 icons look the same as before. All 39 viewed in Inkscape and jsvg. Not tried in a running IDE.
+
 ### 2026-12-27 — R04: 35 editing, app, file, emblem and navigation icons — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

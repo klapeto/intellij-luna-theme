@@ -1,4 +1,4 @@
-"""Bring icons from KDE-plasma-luna into this theme: 16 px, one built-in shadow per object.
+"""Bring icons from KDE-plasma-luna into this theme: 16 px, with the outer shadow built in.
 
 Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
 
@@ -10,9 +10,10 @@ A library for throwaway scripts in a scratch directory (see instructions/batch-i
     out = Port('<scratch>', agent='<tool> (<model> / <model id>)')
 
     out.icon('mime/json', 'mime/json')                       # the sister's .16.svg as it is
-    out.icon('mime/html', 'mime/html', top=['g1529'], drop=['path42'])
-                                                             # g1529 is an object of its own; path42 is left out
-    out.compose('mime/x', ['mime/y'], fit('mime/file', PAGE, 'page'), fit('mime/y', (4, 6, 8, 8), 'ball', keep=['g3']))
+    out.icon('mime/html', 'mime/html', top=['g1529'], drop=['path42'], inner='soft')
+                                                             # g1529 lies on the page and gets an internal shadow;
+                                                             # path42, the sister's own one, is left out
+    out.compose('mime/x', ['mime/y'], fit('mime/file', PAGE, 'page'), lift(fit('mime/y', (4, 6, 8, 8), 'ball', keep=['g3']), 'soft'))
                                                              # drawn here from parts, back to front
     out.finish()                                             # checks, shadows, review sheet
 
@@ -35,6 +36,7 @@ from PIL import Image, ImageDraw                                           # noq
 
 BLUR, OPACITY, OFFSET = .030625, .75, .5     # images/Values.txt, see AGENTS.md "Shadow"
 PAGE = (1.5, 0, 12, 15)                      # where a file page sits
+SHEET = 'M2.5,1 h7.76 l2.24,2.8 V14 h-10 z'  # its surface, inside the border
 _picked = [0]
 
 
@@ -80,6 +82,18 @@ def fit(name, box, id, keep=(), drop=(), **kw):
     return ip.part(name if name in ip._drawn else pick(name, keep, drop), box, id, **kw)
 
 
+def named(name):
+    """Copy of a sister icon where elements without an id are called e0, e1, ... in document order."""
+    r, vb = ip.load(name)
+    for i, e in enumerate(e for e in r.iter() if isinstance(e.tag, str) and not e.get('id')):
+        e.set('id', f'e{i}')
+    _picked[0] += 1
+    f = os.path.join(ip._tmp, f'named{_picked[0]}')
+    r.set('viewBox', ' '.join(map(str, vb)))
+    ET.ElementTree(r).write(f + '.svg')
+    return f
+
+
 def split(name, front, box=(0, 0, 15, 15), drop=()):
     """A master as two objects: the elements `front` before the rest, both where the master has them."""
     x, y, w, h = ip.bbox(pick(name, drop=drop))
@@ -121,6 +135,18 @@ def grow(*objects):
     return out
 
 
+def lift(obj, style, left=False):
+    """Mark an object that lies on another one: it gets the sister's internal shadow.
+
+    style  'soft' on a file page (mime/), 'blur' on everything else; see rule 8 in section 5
+           of the sister's icon-generation.md. Only where the sister's icon has one too.
+    left   for an object that sticks out on the right of the one below
+    """
+    assert style in ('soft', 'blur')
+    obj.set('data-inner', style + ('-left' if left else ''))
+    return obj
+
+
 def _render(files, px):
     """Render many SVGs at once: [(svg, png)]"""
     def run(k):
@@ -129,7 +155,9 @@ def _render(files, px):
     with ThreadPoolExecutor(3) as ex:
         list(ex.map(run, range(3)))
     for s, p in files:
-        if not os.path.exists(p):            # Inkscape fails now and then under load
+        for _ in range(3):                   # Inkscape fails now and then under load
+            if os.path.exists(p):
+                break
             subprocess.run(['inkscape', s, '-w', str(px), '-h', str(px), '-o', p], capture_output=True)
 
 
@@ -141,16 +169,19 @@ class Port:
         self.date = date or datetime.date.today().isoformat()
         self.icons, self.badges = [], {}
 
-    def icon(self, name, sister, top=(), drop=(), then=(), full=False):
+    def icon(self, name, sister, top=(), drop=(), then=(), full=False, inner=None, left=False):
         """The sister's 16 px icon. top, then: ids that form a second and a third object in front.
-        full: enlarge it to 15 px."""
+        full: enlarge it to 15 px. inner, left: internal shadow of these objects, see lift()."""
         src = source(sister)
         ids = [e.get('id') for e in ip.load(src)[0].iter()]
         for i in [*top, *drop, *then]:
             assert i in ids, f'{src} has no {i}'
         objs = [whole(src, 'back', drop=[*drop, *top, *then])]
         objs += [whole(src, n, keep=k, drop=drop) for n, k in (('front', top), ('top', then)) if k]
-        self.compose(name, [sister], *(grow(*objs) if full else objs))
+        objs = grow(*objs) if full else objs
+        if inner:
+            objs = [objs[0]] + [lift(q, inner, left) for q in objs[1:]]
+        self.compose(name, [sister], *objs)
 
     def compose(self, name, sisters, *objects, badge=None):
         """An icon from <g> parts, back to front; sisters: where they come from.
@@ -212,26 +243,107 @@ class Port:
         paint(g, None, None)
         return g
 
+    def _outlines(self, groups):
+        """The silhouette of each group (made by _black) as the data of one path, strokes included."""
+        tmp, out = pathlib.Path(ip._tmp), []
+        for n, g in enumerate(groups):
+            flat = ET.Element(ip._q('svg'), dict(width='16', height='16', viewBox='0 0 16 16'))
+
+            def walk(e, tr, st):
+                tr = f'{tr} {e.get("transform") or ""}'.strip()
+                st = {**st, **{k: v for k, v in ip._style(e).items() if k not in ('display', 'opacity')}}
+                if e.tag.split('}')[-1] in ip.SHAPES:
+                    c = copy.deepcopy(e)
+                    c.set('transform', tr)
+                    ip._set_style(c, st)
+                    flat.append(c)
+                for c in e:
+                    if c.tag.split('}')[-1] not in ('defs', 'clipPath', 'mask'):
+                        walk(c, tr, st)
+            walk(g, '', {})
+            f = tmp / f'union{n}'
+            f.with_suffix('.svg').write_text(ET.tostring(flat, encoding='unicode'))
+            f.with_suffix('.out.svg').unlink(missing_ok=True)
+            out.append(f)
+
+        def run(f):
+            for _ in range(3):                                    # Inkscape fails now and then under load
+                subprocess.run(['inkscape', str(f) + '.svg', '--actions', 'select-all;object-stroke-to-path;select-all;selection-ungroup;'
+                                'select-all;path-union', '--export-plain-svg', '-o', str(f) + '.out.svg'], capture_output=True)
+                if os.path.exists(str(f) + '.out.svg'):
+                    break
+        with ThreadPoolExecutor(6) as ex:
+            list(ex.map(run, out))
+        res, pics = [], []
+        for f in out:
+            r = ET.parse(str(f) + '.out.svg').getroot()
+            up, p = {c: q for q in r.iter() for c in q}, [e for e in r.iter() if e.tag == ip._q('path')]
+            assert len(p) == 1, f'{f}: union gave {len(p)} paths'
+            e, tr = p[0], []
+            while e is not None:
+                tr.insert(0, e.get('transform') or '')
+                e = up.get(e)
+            d = re.sub(r'\d+\.\d+', lambda m: f'{float(m[0]):.3f}'.rstrip('0').rstrip('.'), p[0].get('d'))
+            res.append((d, ' '.join(x for x in tr if x)))
+            f.with_suffix('.one.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path d="{d}" transform="{res[-1][1]}"/></svg>')
+            pics += [(f'{f}.svg', f'{f}.a.png'), (f'{f}.one.svg', f'{f}.b.png')]
+        _render(pics, 128)
+        for f in out:                                             # the outline must cover what the object covers
+            a, b = (np.asarray(Image.open(f'{f}.{k}.png').convert('RGBA'), float)[..., 3] / 255 for k in 'ab')
+            if np.abs(a - b).sum() > .03 * a.sum():
+                print(f'{f.name}: outline differs from the object by {np.abs(a - b).sum() / a.sum():.1%}')
+        return res
+
+    def _inner(self, id, style, shape, below):
+        """Internal shadow: shape and below are (path data, transform); values from the sister."""
+        dx = -.5 if style.endswith('left') else .5
+        tr = lambda p, x=0, y=0: f'{f"translate({x},{y})" if x or y else ""} {p[1] or ""}'.strip()
+        at = lambda s: f' transform="{s}"' if s else ''
+        if style.startswith('soft'):
+            # The IDE can't draw mix-blend-mode. Black in soft light squares each colour
+            # channel of what lies below, so this is the page's own gradient, squared.
+            g = group(f'{id}-inner', '', f'<linearGradient id="{id}-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">'
+                      '<stop offset="0" stop-color="#5ca3ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>'
+                      f'<clipPath id="{id}-on"><path d="{shape[0]}"{at(tr(shape, dx, .5))}/></clipPath>')
+            g.append(ET.fromstring(f'<path xmlns="http://www.w3.org/2000/svg" d="{SHEET}" clip-path="url(#{id}-on)" fill="url(#{id}-soft)"/>'))
+            return g
+        g = group(f'{id}-inner', f'<path d="{shape[0]}"{at(tr(shape, dx, .4))} style="opacity:0.5;filter:url(#{id}-lift)"/>',
+                  f'<filter id="{id}-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25"/></filter>'
+                  f'<clipPath id="{id}-on"><path d="{below[0]}"{at(below[1])}/></clipPath>')
+        g.set('clip-path', f'url(#{id}-on)')
+        return g
+
     def finish(self, width=6):
         tmp = pathlib.Path(ip._tmp)
-        jobs, plan = [], []
+        jobs, plan, inner = [], [], []
         for name, _, objs in self.icons:
-            for o in objs:
-                b = self._black(o)
-                n = len(list(_shapes(b)))
-                k = len(plan)
-                plan.append((o, b, n))
-                for i in [None, *range(n)]:                       # all shapes, then each one alone
-                    c = copy.deepcopy(b)
-                    if i is not None:
-                        up = {x: p for p in c.iter() for x in p}
-                        for j, x in enumerate(list(_shapes(c))):
-                            if j != i:
-                                up[x].remove(x)
-                    f = tmp / f'sil{k}-{"all" if i is None else i}'
-                    f.with_suffix('.svg').write_text(self._svg([c]))
-                    jobs.append((f.with_suffix('.svg'), str(f) + '.png'))
+            black = [self._black(o) for o in objs]
+            b = black[0]
+            if len(objs) > 1:                                     # one outer shadow for the whole icon
+                b = ET.Element(ip._q('g'))
+                b.extend(copy.deepcopy(black))
+            for i, o in enumerate(objs):
+                if o.get('data-inner'):
+                    low = ET.Element(ip._q('g'))
+                    low.extend(copy.deepcopy(black[:i]))
+                    inner += [(o, black[i]), (None, low)]
+            n, k = len(list(_shapes(b))), len(plan)
+            plan.append((objs[0], b, n))
+            for i in [None, *range(n)]:                           # all shapes, then each one alone
+                c = copy.deepcopy(b)
+                if i is not None:
+                    up = {x: p for p in c.iter() for x in p}
+                    for j, x in enumerate(list(_shapes(c))):
+                        if j != i:
+                            up[x].remove(x)
+                f = tmp / f'sil{k}-{"all" if i is None else i}'
+                f.with_suffix('.svg').write_text(self._svg([c]))
+                jobs.append((f.with_suffix('.svg'), str(f) + '.png'))
         _render(jobs, 128)
+        lines = self._outlines([g for _, g in inner])
+        under = {}
+        for (o, _), shape, below in zip(inner[::2], lines[::2], lines[1::2]):
+            under[o] = self._inner(o.get('id'), o.attrib.pop('data-inner'), shape, below)
         shadows = {}
         for k, (o, b, n) in enumerate(plan):
             alpha = lambda i: np.asarray(Image.open(tmp / f'sil{k}-{i}.png').convert('RGBA'), float)[..., 3] / 255
@@ -259,21 +371,20 @@ class Port:
                       f'height="{1 + 2 * my:.4f}"><feGaussianBlur stdDeviation="{sd:.4f}"/></filter>')
             g.set('transform', f'translate({OFFSET},{OFFSET})')
             g.set('style', f'opacity:{OPACITY};filter:url(#{id}-blur)')
-            g.append(b)
+            g.extend(list(b) if b.tag == ip._q('g') and not b.attrib else [b])
             shadows[k] = (g, sd)
 
-        k, files, self.blur = 0, [], {}
-        for name, sisters, objs in self.icons:
+        files, self.blur = [], {}
+        for k, (name, sisters, objs) in enumerate(self.icons):
             srcs = [source(s) for s in sisters]
             marks = [m for s in srcs for m in re.findall(r'<!-- AI: .*?-->', (SISTER / f'icons-svg/{s}.svg').read_text(encoding='utf-8'))]
             head = [self.badges[name]] if name in self.badges else []
             head += [f'<!-- Source: KDE-plasma-luna icons-svg/{s}.svg -->' for s in srcs] + list(dict.fromkeys(marks))
             head.append(f'<!-- AI: modified by {self.agent} on {self.date}; see instructions/ai-icon-log.md -->')
-            layers = []
+            layers = [shadows[k][0]]
             for o in objs:
-                layers += [shadows[k][0], o]
-                self.blur.setdefault(name, []).append(round(shadows[k][1], 3))
-                k += 1
+                layers += [under[o], o] if o in under else [o]
+            self.blur[name] = round(shadows[k][1], 3)
             for sub, text in (('flat/' + name + '.16', self._svg(objs, head)), ('new/' + name, self._svg(layers, head))):
                 f = self.dir / (sub + '.svg')
                 f.parent.mkdir(parents=True, exist_ok=True)

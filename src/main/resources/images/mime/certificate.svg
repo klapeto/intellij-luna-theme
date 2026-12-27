@@ -9,9 +9,6 @@
    <stop offset="0" style="stop-color:#66cc66;stop-opacity:1" />
    <stop offset="1" style="stop-color:#009933;stop-opacity:1" />
   </linearGradient>
-  <filter id="seal-blur" x="-0.1948" y="-0.1180" width="1.3895" height="1.2361">
-   <feGaussianBlur stdDeviation="0.4058" />
-  </filter>
   <linearGradient id="seal38-linearGradient16">
    <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="seal38-stop16" />
    <stop style="stop-color:#990000;stop-opacity:1" offset="1" id="seal38-stop17" />
@@ -45,20 +42,6 @@
   <path d="M1.5,3.5 h12 v8 h-12 z" style="fill:#ffffff;stroke:#99ccff;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round" />
   <path d="M7,5.5 h5.5 M7,7.5 h4" style="fill:none;stroke:#0066cc;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
   <path d="M7,10 q1,-1.4 2,0 t2,0 t1.6,-.4" style="fill:none;stroke:#003399;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
- </g>
- <g id="seal-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#seal-blur)">
-  <g>
-   <g transform="translate(4.1000,8.5000) scale(0.59524,0.59524) translate(-10.9200,-19.0000)">
-    <g transform="translate(-12.567709)">
-     <g>
-      <path d="m 26.203467,16.047812 c -0.63339,3.967428 -0.659143,7.067932 0.833375,9.284154 -1.521401,-0.542242 -3.20013,-2.046057 -3.521361,-4.527499 -0.321231,2.456983 -1.99996,3.960798 -3.521361,4.50304 1.492518,-2.216222 1.466765,-5.316726 0.833375,-9.284154" style="fill:#000000;stroke:#000000;stroke-width:0.504;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
-      <g transform="matrix(0.55224428,0,0,0.55224428,3.6121815,5.994825)" style="stroke-width:0.90539643;stroke-dasharray:none">
-       <circle cx="36.040752" cy="18.775827" r="7.0933356" style="fill:#000000;stroke:#000000;stroke-width:0.91264;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-      </g>
-     </g>
-    </g>
-   </g>
-  </g>
  </g>
  <g id="seal">
   <g transform="translate(4.1000,8.5000) scale(0.59524,0.59524) translate(-10.9200,-19.0000)">

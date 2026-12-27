@@ -50,9 +50,13 @@
   <linearGradient xlink:href="#page32-linearGradient1343" id="page32-linearGradient1141" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.6145172,0,0,3.7271686,-38.826357,-5.904306)" x1="15.602102" y1="3.5963778" x2="17.262075" y2="3.5963778" />
   <linearGradient xlink:href="#page32-linearGradient1343" id="page32-linearGradient1195" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.6145172,0,0,3.7271686,-38.826357,-3.904306)" x1="15.602102" y1="3.5963778" x2="17.262075" y2="3.5963778" />
   <linearGradient xlink:href="#page32-linearGradient1343" id="page32-linearGradient1218" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.6145172,0,0,3.7271686,-38.826357,-1.904306)" x1="15.602102" y1="3.5963778" x2="17.262075" y2="3.5963778" />
-  <filter id="question-blur" x="-0.1999" y="-0.1162" width="1.3998" height="1.2325">
-   <feGaussianBlur stdDeviation="0.5206" />
-  </filter>
+  <linearGradient id="question-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="question-on">
+   <path d="M 143.17 66.124 C 124.211 66.124 105.829 78.095 100.288 97.952 A 2.5 2.5 0 0 0 102.036 101.037 L 121.935 106.59 A 2.5 2.5 0 0 0 124.994 104.842 C 127.384 96.277 134.446 91.782 143.17 91.782 C 147.689 91.782 151.406 93.124 153.403 94.789 C 155.632 96.65 156.899 98.333 156.899 104.199 L 156.899 104.225 C 156.841 104.702 155.876 107.618 153.943 110.806 C 151.947 114.098 149.076 118.023 145.716 121.81 C 142.299 125.66 138.63 129.507 135.406 133.507 C 132.42 137.214 128.053 141.618 128.053 150.116 L 128.053 163.896 A 2.5 2.5 0 0 0 130.547 166.39 L 151.217 166.39 A 2.5 2.5 0 0 0 153.711 163.896 L 153.711 152.404 C 154.062 151.681 154.464 150.742 155.382 149.601 C 157.546 146.916 161.111 143.119 164.895 138.855 C 172.36 130.442 182.557 119.752 182.557 104.199 C 182.557 92.2 177.682 81.647 169.831 75.096 C 162.062 68.615 152.4 66.124 143.17 66.124 z M 140.599 172.868 C 131.751 173.023 124.608 180.293 124.608 189.142 C 124.608 198.101 131.923 205.417 140.882 205.416 C 149.841 205.415 157.157 198.1 157.156 189.142 C 157.156 180.185 149.84 172.869 140.882 172.868 C 140.804 172.868 140.729 172.868 140.651 172.868 A 2.5 2.5 0 0 0 140.599 172.868 z " transform="translate(0.5,0.5) translate(7.5000,7.9000) scale(0.07597,0.07597) translate(-129.7067,-135.8933) translate(-12.567709) translate(0.92934894)" />
+  </clipPath>
   <linearGradient xlink:href="#question33-linearGradient2170" id="question33-linearGradient1356" x1="137.97777" y1="139.47803" x2="221.51736" y2="125.99201" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.87951199,0,0,0.87951199,-17.026874,-12.194437)" />
   <linearGradient id="question33-linearGradient2170">
    <stop style="stop-color:#ffaba7;stop-opacity:1" offset="0" id="question33-stop2166" />
@@ -91,16 +95,8 @@
    <path id="page32-path908-36-2-7-7-9" d="m 17.067709,11.5 h 7" style="fill:none;stroke:url(#page32-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
   </g>
  </g>
- <g id="question-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#question-blur)">
-  <g>
-   <g transform="translate(7.5000,7.9000) scale(0.07597,0.07597) translate(-129.7067,-135.8933)">
-    <g transform="translate(-12.567709)">
-     <g transform="translate(0.92934894)">
-      <path d="m 143.17522,68.622782 c -17.91129,0 -35.25397,11.2688 -40.47988,29.99616 l 19.89895,5.560508 c 2.6833,-9.615618 10.94382,-14.895018 20.58093,-14.895018 4.99291,0 9.21523,1.42192 11.82016,3.59535 2.60498,2.17344 4.40272,4.96978 4.40272,11.308258 0,3.20495 -4.9043,11.49536 -11.82017,19.28914 -3.45792,3.89685 -7.10105,7.71004 -10.2312,11.59512 -3.13008,3.88509 -6.79733,7.34341 -6.79733,15.04791 v 13.77501 h 20.66167 v -13.77501 c 0,3.11309 -0.0558,0.7395 2.22284,-2.08884 2.27871,-2.82829 5.8418,-6.61241 9.59561,-10.84273 7.50761,-8.4606 17.03023,-18.54573 17.03023,-33.0006 0,-11.321348 -4.60164,-21.142228 -11.82875,-27.172108 -7.22711,-6.02989 -16.27451,-8.39315 -25.05578,-8.39315 z m -2.53718,106.750758 c -7.51251,0.13166 -13.53349,6.25964 -13.53281,13.7733 -4.7e-4,7.60792 6.1671,13.77547 13.77502,13.77501 7.60725,-4.9e-4 13.77375,-6.16776 13.77328,-13.77501 -4.8e-4,-7.60659 -6.1667,-13.77282 -13.77328,-13.7733 -0.0779,-6.6e-4 -0.15576,-6.6e-4 -0.23363,0 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-     </g>
-    </g>
-   </g>
-  </g>
+ <g id="question-inner">
+  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#question-on)" fill="url(#question-soft)" />
  </g>
  <g id="question">
   <g transform="translate(7.5000,7.9000) scale(0.07597,0.07597) translate(-129.7067,-135.8933)">

@@ -16,16 +16,17 @@ ask. Write to it only to add a new design, see "New designs".
 - Rulebook: `../KDE-plasma-luna/instructions/icon-generation.md`
 - Procedure: `../KDE-plasma-luna/instructions/create-icon.md`
 
-**The exceptions below win over the sister rules.** Everything not listed
-applies unchanged: concept, Luna palette, outlines, light from the upper
-left, XP perspective, reuse of existing artwork, 16 px stroke widths, the
-review questions.
+This repository's rules **extend** the sister rules. Only where the table below
+differs does it win. Everything not listed applies unchanged: concept, Luna
+palette, outlines, internal shadows (section 5, rule 8), light from the upper
+left, XP perspective, reuse of existing artwork, 16 px stroke widths, the review
+questions.
 
 | Topic | Rule in this repository |
 |---|---|
 | Canvas | Here, one SVG per icon, `width="16" height="16" viewBox="0 0 16 16"`. Follow the sister rules for 16 px variants. The 48 px master and the `.16.svg` stay in the sister repository. |
 | Output | The SVG itself is what the IDE loads. No PNGs, no Krita, no `render-icon.sh`. |
-| Shadow | Built into the SVG, see below. |
+| Outer shadow | Built into the SVG, as JetBrains themes need it, see below. The internal shadows follow the sister rules. |
 | Size | Long side of the artwork 15 px, in the box 0..15, centred on (7.5, 7.5). The shadow is not counted and uses the rest of the canvas. |
 | Names | Descriptive kebab-case (`folder-opened.svg`) in a topic folder of `src/main/resources/images/`, see "Folders". |
 | Aliases | More lines in `luna.theme.json` pointing to the same SVG. No symlinks and no copies. |
@@ -70,9 +71,9 @@ when it combines existing parts.
    `icons-svg/`, rendered PNGs, its log, disclosure and README. If no
    application requests such an icon by name, use the SVG's name as the icon
    name, and say so in its log.
-4. **Bring it here** from the `.16.svg` with the exceptions above: leave out the
-   sister's internal shadows (`cast_shadow`), check it, add the shadow of this
-   theme to each object, save, map and log it. If an older sister icon has no
+4. **Bring it here** from the `.16.svg` with the exceptions above: keep the
+   internal shadows, drawn as described under "Shadows", check it, add the
+   outer shadow, save, map and log it. If an older sister icon has no
    `.16.svg`, draw the 16 px version here from its master. Same picture and, where the
    folders match, the same name. The log names the sister's file under "Based on".
 
@@ -103,15 +104,24 @@ images that aren't icons.
   inline and focused versions are mapped to the main icon, not drawn separately.
 - When a file moves, update every mapping to it in the same change.
 
-### Shadow
+### Shadows
 
-The maintainer's settings are in `src/main/resources/images/Values.txt`:
-blur 35, opacity 75, X +0.5, Y +0.5. Each object gets its own shadow
-directly below it, so an object in front casts one onto the object behind.
+There are two kinds. Don't mix them up:
 
-- The shadow is a copy of the object's **outer silhouette, including its
-  stroke**, filled `#000000`, at `opacity:0.75`, moved by (0.5, 0.5).
-- Inkscape's blur of 35 % depends on the size of the object. In the SVG it is
+- The **outer shadow** lies under the whole icon. The sister adds it to its PNGs;
+  here it must be in the SVG. The maintainer's settings for it are in
+  `src/main/resources/images/Values.txt`: blur 35, opacity 75, X +0.5, Y +0.5.
+- An **internal shadow** lies under an object that is on top of another one. The
+  sister rules decide where there is one and how it looks (section 5, rule 8, the
+  values for 16 px). If the sister's icon has none in any size, there is none here.
+
+`icon_port.py` draws both: `lift()` or `inner=` for the internal ones.
+
+**Outer shadow:** one per icon, below everything else.
+
+- It is a copy of the icon's **outer silhouette, including its
+  strokes**, filled `#000000`, at `opacity:0.75`, moved by (0.5, 0.5).
+- Inkscape's blur of 35 % depends on the size of the icon. In the SVG it is
   `stdDeviation = 0.030625 × (width + height)` of that silhouette in px,
   e.g. 0.8575 for 15 × 13.
 - Make the filter region large enough: `x`/`y` = −2.4 × stdDeviation ÷
@@ -119,10 +129,16 @@ directly below it, so an object in front casts one onto the object behind.
 - Only a Gaussian blur, no `feOffset` or `feDropShadow`.
 - The soft edge of the shadow may be cut off by the canvas; the artwork may not.
 
+**Internal shadow on a file page (`mime/`):** the sister uses black with
+`mix-blend-mode:soft-light`. **The IDE can't draw that and shows solid black**, so
+never use it here. Soft light with black squares each colour channel of what lies below,
+so draw the same sharp silhouette, moved by (0.5, 0.5) and clipped to the page,
+with the page's gradient squared: `#5ca3ff` to `#ffffff`.
+
 ### Checking
 
-The sister's `check-icon.py` counts the shadow as artwork and reports false
-size and clipping errors. So check the drawing **before adding the shadow**,
+The sister's `check-icon.py` counts the outer shadow as artwork and reports false
+size and clipping errors. So check the drawing **before adding it**,
 as `<scratch>/<name>.16.svg` in a scratch directory outside the repository
 (the `.16` makes it apply the 16 px rules):
 
@@ -134,7 +150,7 @@ python3 -B ../KDE-plasma-luna/instructions/preview-icon.py <scratch>/<name>.16.s
 `--sibling` needs a PNG: export one from an icon here with
 `inkscape <icon>.svg -w 48 -h 48 -o <scratch>/<sibling>.png`.
 
-Then add the shadow, save as `src/main/resources/images/<folder>/<name>.svg`, export
+Then add the outer shadow, save as `src/main/resources/images/<folder>/<name>.svg`, export
 the final SVG at 16 and 64 px and look at both next to existing icons.
 
 ### Mappings

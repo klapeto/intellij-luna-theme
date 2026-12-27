@@ -6,17 +6,20 @@
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="window-blur" x="-0.1371" y="-0.1585" width="1.2741" height="1.3170">
-   <feGaussianBlur stdDeviation="0.7924" />
+  <filter id="window-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
   </filter>
   <linearGradient id="window34-linearGradient853">
    <stop id="window34-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
    <stop id="window34-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
   </linearGradient>
   <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="window34-linearGradient855" xlink:href="#window34-linearGradient853" />
-  <filter id="picture-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
-   <feGaussianBlur stdDeviation="0.5513" />
+  <filter id="picture-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
   </filter>
+  <clipPath id="picture-on">
+   <path d="M 14.865 27.355 C 13.71 27.355 12.758 28.31 12.758 29.466 L 12.758 30.231 A 0.575 0.575 0 0 0 12.758 30.234 L 12.758 30.499 A 0.575 0.575 0 0 0 12.758 30.502 L 12.758 46.907 L 35.377 46.907 L 35.377 30.234 L 35.377 29.966 L 35.377 29.466 C 35.377 28.31 34.422 27.355 33.267 27.355 L 14.865 27.355 z " transform="translate(8.0605,6.0000) scale(0.93946,0.93946) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" />
+  </clipPath>
   <linearGradient id="picture35-linearGradient1153">
    <stop id="picture35-stop1149" offset="0" style="stop-color:#c3c3c2;stop-opacity:1" />
    <stop id="picture35-stop1151" offset="1" style="stop-color:#919191;stop-opacity:1" />
@@ -53,9 +56,12 @@
    <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="picture35-stop1207-9" />
   </linearGradient>
   <linearGradient gradientUnits="userSpaceOnUse" y2="24" x2="29.567709" y1="22.5" x1="29.567709" id="picture35-linearGradient1203-2" xlink:href="#picture35-linearGradient1209-8" gradientTransform="matrix(0.92857075,0,0,0.92857075,354.33001,80.535714)" />
-  <filter id="document-blur" x="-0.1641" y="-0.1331" width="1.3283" height="1.2662">
-   <feGaussianBlur stdDeviation="0.5130" />
+  <filter id="document-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
   </filter>
+  <clipPath id="document-on">
+   <path d="M 14.865 27.355 C 13.71 27.355 12.758 28.31 12.758 29.466 L 12.758 30.231 A 0.575 0.575 0 0 0 12.758 30.234 L 12.758 30.499 A 0.575 0.575 0 0 0 12.758 30.502 L 12.758 37.142 L 10.9 37.142 L 10.9 51.833 L 25.59 51.833 L 25.59 46.907 L 35.377 46.907 L 35.377 29.966 L 35.377 29.466 C 35.377 28.31 34.422 27.355 33.267 27.355 L 14.865 27.355 z " transform="translate(8.0605,6.0000) scale(0.93946,0.93946) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" />
+  </clipPath>
   <linearGradient id="document36-linearGradient33218">
    <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="document36-stop33214" />
    <stop style="stop-color:#aab3f5;stop-opacity:1" offset="1" id="document36-stop33216" />
@@ -113,6 +119,29 @@
     </g>
    </g>
   </g>
+  <g data-inner="blur">
+   <g transform="translate(4.5000,10.5000) scale(0.64286,0.64286) translate(-7.0000,-7.0000)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(0.28061136,0,0,0.28061136,9.3063952,0.26532743)" style="stroke-width:3.54624;stroke-dasharray:none">
+      <g transform="matrix(1.8563947,0,0,1.8563947,-690.13929,-148.52444)" style="stroke-width:1.91029;stroke-dasharray:none">
+       <path d="m 365.99999,80.999995 c 0,0 10e-6,0.892005 10e-6,2.000005 v 22 c 0,1.108 0.892,2 2,2 h 22 c 1.108,0 2.09201,-0.89583 2,-2 V 80.999995 Z" transform="matrix(0.9634058,0,0,0.9634058,26.465341,2.4683025)" style="fill:#000000;stroke-width:1.98285;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      </g>
+      <rect y="0.82758659" x="13.395295" height="46.344826" width="46.344826" style="fill:none;stroke:#000000;stroke-width:3.54624;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g data-inner="blur-left">
+   <g transform="translate(11.3000,10.3812) scale(0.61530,0.61530) translate(-8.0133,-7.5067)">
+    <g transform="translate(-12.567709)">
+     <g transform="translate(54.005865,-7.4946405)">
+      <path d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="M -27.932291,22 V 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+      <path d="m -38.932291,22 h 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
  </g>
  <g id="window">
   <g transform="translate(8.0605,6.0000) scale(0.93946,0.93946) translate(-7.4933,-7.5067)">
@@ -126,19 +155,8 @@
    </g>
   </g>
  </g>
- <g id="picture-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#picture-blur)">
-  <g>
-   <g transform="translate(4.5000,10.5000) scale(0.64286,0.64286) translate(-7.0000,-7.0000)">
-    <g transform="translate(-12.567709)">
-     <g transform="matrix(0.28061136,0,0,0.28061136,9.3063952,0.26532743)" style="stroke-width:3.54624;stroke-dasharray:none">
-      <g transform="matrix(1.8563947,0,0,1.8563947,-690.13929,-148.52444)" style="stroke-width:1.91029;stroke-dasharray:none">
-       <path d="m 365.99999,80.999995 c 0,0 10e-6,0.892005 10e-6,2.000005 v 22 c 0,1.108 0.892,2 2,2 h 22 c 1.108,0 2.09201,-0.89583 2,-2 V 80.999995 Z" transform="matrix(0.9634058,0,0,0.9634058,26.465341,2.4683025)" style="fill:#000000;stroke-width:1.98285;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-      </g>
-      <rect y="0.82758659" x="13.395295" height="46.344826" width="46.344826" style="fill:none;stroke:#000000;stroke-width:3.54624;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-     </g>
-    </g>
-   </g>
-  </g>
+ <g id="picture-inner" clip-path="url(#picture-on)">
+  <path d="M 364.912 79.955 L 364.912 107.851 L 392.808 107.851 L 392.808 79.955 L 364.912 79.955 z " transform="translate(0.5,0.4) translate(4.5000,10.5000) scale(0.64286,0.64286) translate(-7.0000,-7.0000) translate(-12.567709) matrix(0.28061136,0,0,0.28061136,9.3063952,0.26532743) matrix(1.8563947,0,0,1.8563947,-690.13929,-148.52444) matrix(0.9634058,0,0,0.9634058,26.465341,2.4683025)" style="opacity:0.5;filter:url(#picture-lift)" />
  </g>
  <g id="picture">
   <g transform="translate(4.5000,10.5000) scale(0.64286,0.64286) translate(-7.0000,-7.0000)">
@@ -159,20 +177,8 @@
    </g>
   </g>
  </g>
- <g id="document-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#document-blur)">
-  <g>
-   <g transform="translate(11.3000,10.3812) scale(0.61530,0.61530) translate(-8.0133,-7.5067)">
-    <g transform="translate(-12.567709)">
-     <g transform="translate(54.005865,-7.4946405)">
-      <path d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
-      <path d="M -27.932291,22 V 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
-      <path d="m -38.932291,22 h 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
-      <path d="m -30.432291,8 h -8.5 v 14" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
-      <path d="m -30.432291,8 2.5,3" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
-     </g>
-    </g>
-   </g>
-  </g>
+ <g id="document-inner" clip-path="url(#document-on)">
+  <path d="M -39.432 7.5 L -39.432 22 A 0.5 0.5 0 0 0 -38.931 22.502 L -27.932 22.502 A 0.5 0.5 0 0 0 -27.865 22.495 A 0.5 0.5 0 0 0 -27.431 22 L -27.431 11.001 A 0.5 0.5 0 0 0 -27.434 10.979 A 0.5 0.5 0 0 0 -27.437 10.938 A 0.5 0.5 0 0 0 -27.44 10.916 A 0.5 0.5 0 0 0 -27.478 10.789 A 0.5 0.5 0 0 0 -27.494 10.76 A 0.5 0.5 0 0 0 -27.51 10.731 A 0.5 0.5 0 0 0 -27.513 10.725 A 0.5 0.5 0 0 0 -27.548 10.681 L -27.554 10.674 A 0.5 0.5 0 0 0 -27.567 10.658 L -30.03 7.703 A 0.5 0.5 0 0 0 -30.094 7.633 A 0.5 0.5 0 0 0 -30.122 7.608 A 0.5 0.5 0 0 0 -30.145 7.592 A 0.5 0.5 0 0 0 -30.148 7.592 A 0.5 0.5 0 0 0 -30.259 7.532 A 0.5 0.5 0 0 0 -30.3 7.519 A 0.5 0.5 0 0 0 -30.322 7.513 A 0.5 0.5 0 0 0 -30.332 7.513 A 0.5 0.5 0 0 0 -30.386 7.503 A 0.5 0.5 0 0 0 -30.43 7.5 L -39.432 7.5 z " transform="translate(-0.5,0.4) translate(11.3000,10.3812) scale(0.61530,0.61530) translate(-8.0133,-7.5067) translate(-12.567709) translate(54.005865,-7.4946405)" style="opacity:0.5;filter:url(#document-lift)" />
  </g>
  <g id="document">
   <g transform="translate(11.3000,10.3812) scale(0.61530,0.61530) translate(-8.0133,-7.5067)">

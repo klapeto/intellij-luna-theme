@@ -5,8 +5,8 @@
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="value-blur" x="-0.1307" y="-0.1680" width="1.2613" height="1.3360">
-   <feGaussianBlur stdDeviation="0.4900" />
+  <filter id="value-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
   </filter>
   <linearGradient id="value36-linearGradient22749">
    <stop style="stop-color:#7a8ba7;stop-opacity:1" offset="0" id="value36-stop22745" />
@@ -24,9 +24,6 @@
   <linearGradient xlink:href="#value36-linearGradient1533" id="value36-linearGradient39356" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0308797,0,0,1.0308797,-50.926425,-75.818353)" x1="74.269089" y1="82.283997" x2="69.067711" y2="78" />
   <linearGradient xlink:href="#value36-linearGradient16226" id="value36-linearGradient39358" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0308797,0,0,1.0308797,-50.926425,-75.818353)" x1="74.760643" y1="81.792435" x2="68.567711" y2="77" />
   <linearGradient xlink:href="#value36-linearGradient22749" id="value36-linearGradient39360" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.05542843,0,0,0.05542843,15.335596,1.0639845)" x1="112.07079" y1="116.11398" x2="157.78154" y2="116.11398" />
-  <filter id="member-blur" x="-0.1279" y="-0.1729" width="1.2557" height="1.3458">
-   <feGaussianBlur stdDeviation="0.6393" />
-  </filter>
   <linearGradient xlink:href="#member37-linearGradient1533-0" id="member37-linearGradient1535-6" x1="73.080925" y1="80.633926" x2="69.067711" y2="78" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.4001154,0,0,2.4001154,-149.51724,-181.12817)" />
   <linearGradient id="member37-linearGradient1533-0">
    <stop style="stop-color:#6699ff;stop-opacity:1" offset="0" id="member37-stop1529-9" />
@@ -117,6 +114,13 @@
     </g>
    </g>
   </g>
+  <g>
+   <g transform="translate(6.0000,10.5986) scale(0.79929,0.79929) translate(-7.5067,-8.4933)">
+    <g transform="translate(-12.567709)">
+     <rect width="13.99999" height="9.999999" x="13.067719" y="3.500001" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
  </g>
  <g id="value">
   <g transform="translate(10.5000,3.5015) scale(0.99852,0.99852) translate(-10.5067,-5.5067)">
@@ -125,15 +129,6 @@
      <rect style="fill:url(#value36-linearGradient39356);fill-opacity:1;fill-rule:evenodd;stroke:url(#value36-linearGradient39358);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="value36-rect1447-0" width="8.0000029" height="6.0000005" x="19.067705" y="3.4999998" ry="0.75" rx="0.75" />
      <path style="fill:none;stroke:url(#value36-linearGradient42772-3-0);stroke-width:1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 22.054239,5.5 h 2.02694" id="value36-path1516-5-5-6" />
      <path style="fill:none;stroke:url(#value36-linearGradient39360);stroke-width:1;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 22.054239,7.5 h 2.02694" id="value36-path1516-5-5-2-2" />
-    </g>
-   </g>
-  </g>
- </g>
- <g id="member-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#member-blur)">
-  <g>
-   <g transform="translate(6.0000,10.5986) scale(0.79929,0.79929) translate(-7.5067,-8.4933)">
-    <g transform="translate(-12.567709)">
-     <rect width="13.99999" height="9.999999" x="13.067719" y="3.500001" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
     </g>
    </g>
   </g>
