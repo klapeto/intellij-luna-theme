@@ -31,6 +31,16 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — 21 line icons of R01 to R06 without outer shadow — changed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "It seems we also ignore rules about no shadows on icons with simple lines/black lines. for instance the step-out.svg has shadows when it should not. If the rule does not exist in the sister repo, add it there"
+- **Reason:** the rule exists in the sister (section 7.3, "Leave the shadow out where it makes the icon blurry"), so nothing was added there. The agent had overlooked it here.
+- **Change:** the outer shadow is removed, the drawings are the same: `actions/code/brackets`, `actions/code/branch`, `actions/code/git`, `actions/code/keyword`, `actions/code/regex`, `actions/code/thread`, `actions/code/watch`, `actions/favourites/rating-off`, `actions/step/run-to-caret`, `actions/step/step-out`, `actions/step/step-over`, `actions/step/trace-into`, `actions/symbols/commit`, `actions/symbols/remove`, `actions/text/grammar-inspection`, `actions/text/text-wrap`, `actions/vcs/cherry-pick`, `actions/vcs/merge`, `actions/vcs/pull-request`, `apps/dot-net`, `emblems/abstract-modifier`. The entries of R01 to R06 below describe them with a shadow.
+- **How they were chosen:** by the typical cases of section 7.3, a measurement of how much shadow lies in the gaps at 16 px, the sister's PNGs (`text-wrap` has no shadow there) and the old icons of this theme (`keyword`, `regex`, `step-out`, `step-over`, `trace-into`, `grammar-inspection` and `dot-net` had none).
+- **Tool:** `icon_port.py` has the function `no_shadow` for this.
+- **Verification:** all 21 viewed at 16 and 64 px in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+
 ### 2026-12-27 — R06: 36 window, refresh, network, tool, text, user, run and version control icons — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

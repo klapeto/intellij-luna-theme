@@ -61,7 +61,7 @@ option), and `<scratch>` a temporary directory outside the repository.
    `drop`, runs the checks, adds the shadows and makes a review sheet. In detail:
    Copy each `.16.svg` to `<scratch>/svg/<name>.16.svg`,
    keep the internal shadows as AGENTS.md describes ("Shadows"), and check it as described in
-   AGENTS.md ("Checking"). Add the outer shadow, look at the final SVGs at 16 and 64 px next to
+   AGENTS.md ("Checking"). Add the outer shadow, except to line icons ("Shadows"), look at the final SVGs at 16 and 64 px next to
    existing icons, and copy them to `src/main/resources/images/<folder>/<name>.svg`
    with `cp -n`, after making sure that no file has that name.
    Sizes: a line with a size, such as (12×12), is drawn smaller by the IDE. The

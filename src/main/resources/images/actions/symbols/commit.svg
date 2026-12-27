@@ -1,20 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
 <!-- Source: KDE-plasma-luna icons-svg/actions/symbols/approved.svg -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
- <defs>
-  <filter id="tick-blur" x="-0.1737" y="-0.1274" width="1.3475" height="1.2548">
-   <feGaussianBlur stdDeviation="0.7963" />
-  </filter>
- </defs>
- <g id="tick-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#tick-blur)">
-  <g>
-   <g transform="translate(7.5000,7.5000) scale(0.35178,0.35178) translate(-24.0000,-23.8000)">
-    <g transform="translate(-12.567709)">
-     <path d="M 48.986328,2.5761719 A 2.499995,2.499995 0 0 0 47.453125,3.7226563 C 43.204656,10.867844 39.411662,22.012645 35.820312,36.904297 32.952929,33.431308 29.426352,29.872421 25.208984,26.199219 a 2.499995,2.499995 0 0 0 -3.527343,0.24414 2.499995,2.499995 0 0 0 0.24414,3.527344 c 4.121047,3.58931 7.515893,7.022083 10.183594,10.275391 l 1.146484,1.435547 0.867188,1.25 a 2.500245,2.500245 0 0 0 0.0332,0.04687 l 0.8125,1.11914 a 2.500245,2.500245 0 0 0 4.462891,-0.923828 C 43.336315,25.737362 47.547537,13.345158 51.75,6.2773437 A 2.499995,2.499995 0 0 0 50.878906,2.8515625 2.499995,2.499995 0 0 0 48.986328,2.5761719 Z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round" />
-    </g>
-   </g>
-  </g>
- </g>
  <g id="tick">
   <g transform="translate(7.5000,7.5000) scale(0.35178,0.35178) translate(-24.0000,-23.8000)">
    <g id="tick33-layer1" transform="translate(-12.567709)">

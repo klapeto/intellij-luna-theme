@@ -2,9 +2,6 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/watch.16.svg -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="back-blur" x="-0.1082" y="-0.2294" width="1.2163" height="1.4587">
-   <feGaussianBlur stdDeviation="0.6929" />
-  </filter>
   <linearGradient id="back13-linearGradient2043">
    <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="back13-stop2039" />
    <stop style="stop-color:#ffffff;stop-opacity:1;" offset="1" id="back13-stop2041" />
@@ -12,19 +9,6 @@
   <linearGradient xlink:href="#back13-linearGradient2043" id="back13-linearGradient2035" x1="24.567709" y1="36.264584" x2="20.067709" y2="29.5" gradientUnits="userSpaceOnUse" />
   <linearGradient xlink:href="#back13-linearGradient2043" id="back13-linearGradient2037" x1="40.067711" y1="35.5" x2="35.067711" y2="29" gradientUnits="userSpaceOnUse" />
  </defs>
- <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
-  <g>
-   <g transform="translate(-12.567709)">
-    <g transform="matrix(0.39601462,0,0,0.39601462,6.1832015,-3.7030007)" style="stroke-width:1.89387;stroke-dasharray:none">
-     <path d="m 19.567709,28.5 9.5,-6.5 c 2.317992,-1.585995 5.530331,1.94285 3.739064,4.055782" style="fill:none;stroke:#000000;stroke-width:1.89387;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
-     <circle cx="22.567709" cy="32.5" r="5" style="fill:#000000;stroke:#000000;stroke-width:1.89387;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
-     <path d="m 41.769724,29.504333 8.148538,-5.575315 c 2.317992,-1.585995 5.530331,1.94285 3.739064,4.055782" style="fill:none;stroke:#000000;stroke-width:1.89387;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
-     <circle cx="37.567711" cy="32.5" r="5" style="fill:#000000;stroke:#000000;stroke-width:1.89387;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
-     <path d="M 27.509488,30.977782 C 28.567709,30 31.62593,30.022218 32.567709,31" style="fill:none;stroke:#000000;stroke-width:1.89387;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
-    </g>
-   </g>
-  </g>
- </g>
  <g id="back">
   <g transform="translate(-12.567709)" id="back13-layer1">
    <g id="back13-g2793" transform="matrix(0.39601462,0,0,0.39601462,6.1832015,-3.7030007)" style="stroke-width:1.89387;stroke-dasharray:none">

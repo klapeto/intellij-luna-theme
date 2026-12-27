@@ -2,9 +2,6 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/git.16.svg -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="back-blur" x="-0.1496" y="-0.1445" width="1.2992" height="1.2890">
-   <feGaussianBlur stdDeviation="0.8881" />
-  </filter>
   <linearGradient xlink:href="#back5-linearGradient1117-6" id="back5-linearGradient1218" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,10.130371,-2.1490354)" />
   <linearGradient xlink:href="#back5-linearGradient1125-6" id="back5-linearGradient1226" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,10.130371,-2.1490354)" />
   <linearGradient id="back5-linearGradient1125-6">
@@ -36,17 +33,6 @@
   <linearGradient xlink:href="#back5-linearGradient1172-2" id="back5-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,4.4735171,3.5078188)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
   <linearGradient xlink:href="#back5-linearGradient1166-3" id="back5-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,4.4735171,3.5078188)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
  </defs>
- <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
-  <g>
-   <g transform="translate(-12.567709)">
-    <path d="M 25.019217,9.8524882 13.567709,0.5" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
-    <path d="M 17.067709,12.889005 V 4.1109953" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
-    <rect ry="2.3333337" rx="2.3333337" transform="rotate(-45)" y="12.678795" x="7.2604852" height="4.6666675" width="4.6666675" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-    <rect ry="2.3333337" rx="2.3333337" transform="rotate(-45)" y="18.335649" x="1.6036309" height="4.6666675" width="4.6666675" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-    <rect ry="2.3333337" rx="2.3333337" transform="rotate(-45)" y="21.164076" x="8.6746988" height="4.6666675" width="4.6666675" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-   </g>
-  </g>
- </g>
  <g id="back">
   <g id="back5-layer1" transform="translate(-12.567709)">
    <path style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 25.019217,9.8524882 13.567709,0.5" id="back5-path1868" />

@@ -2,9 +2,6 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/branch.16.svg -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
  <defs>
-  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
-   <feGaussianBlur stdDeviation="0.8881" />
-  </filter>
   <linearGradient id="back41-linearGradient1211-6">
    <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="back41-stop1207-2" />
    <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="back41-stop1209-6" />
@@ -36,17 +33,6 @@
    <stop id="back41-stop1164-0" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
   </linearGradient>
  </defs>
- <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
-  <g>
-   <g transform="translate(-12.567709)">
-    <path d="M 15.067775,11.666717 C 15.067775,6.0000155 19.0678,3.5 24.734502,3.5" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
-    <rect ry="2.5" rx="2.5" transform="rotate(-45)" y="17.697792" x="12.043567" height="5" width="5" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-    <path d="M 25.082898,11.5 H 15.734502" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
-    <rect ry="2.5" rx="2.5" transform="rotate(-45)" y="23.354647" x="6.3867121" height="5" width="5" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-    <rect ry="2.5" rx="2.5" transform="rotate(-45)" y="16.990686" x="0.022751426" height="5" width="5" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
-   </g>
-  </g>
- </g>
  <g id="back">
   <g id="back41-layer1" transform="translate(-12.567709)">
    <path style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.067775,11.666717 C 15.067775,6.0000155 19.0678,3.5 24.734502,3.5" id="back41-path1868" />

@@ -26,7 +26,7 @@ questions.
 |---|---|
 | Canvas | Here, one SVG per icon, `width="16" height="16" viewBox="0 0 16 16"`. Follow the sister rules for 16 px variants. The 48 px master and the `.16.svg` stay in the sister repository. |
 | Output | The SVG itself is what the IDE loads. No PNGs, no Krita, no `render-icon.sh`. |
-| Outer shadow | Built into the SVG, as JetBrains themes need it, see below. The internal shadows follow the sister rules. |
+| Outer shadow | Built into the SVG, as JetBrains themes need it, except for line icons, see below. The internal shadows follow the sister rules. |
 | Size | Long side of the artwork 15 px, in the box 0..15, centred on (7.5, 7.5). The shadow is not counted and uses the rest of the canvas. |
 | Names | Descriptive kebab-case (`folder-opened.svg`) in a topic folder of `src/main/resources/images/`, see "Folders". |
 | Aliases | More lines in `luna.theme.json` pointing to the same SVG. No symlinks and no copies. |
@@ -117,7 +117,18 @@ There are two kinds. Don't mix them up:
 
 `icon_port.py` draws both: `lift()` or `inner=` for the internal ones.
 
-**Outer shadow:** one per icon, below everything else.
+**Outer shadow:** one per icon, below everything else, **but none where it blurs
+the icon** (sister rules, section 7.3). At 16 px that means icons made of:
+
+- thin lines, dashes or line arrows, and rows of text lines (`step-out`, `text-wrap`)
+- flat letters and signs (`regex`, `grammar-inspection`)
+- small nodes joined by black lines (`git`, `merge`)
+
+Treat a family alike: all icons in `actions/step/` have none. Solid objects (a
+page, box, disc, window, glossy tile) keep it. If in doubt, compare both versions
+at 16 px.
+
+How to draw it:
 
 - It is a copy of the icon's **outer silhouette, including its
   strokes**, filled `#000000`, at `opacity:0.75`, moved by (0.5, 0.5).

@@ -15,6 +15,7 @@ A library for throwaway scripts in a scratch directory (see instructions/batch-i
                                                              # path42, the sister's own one, is left out
     out.compose('mime/x', ['mime/y'], fit('mime/file', PAGE, 'page'), lift(fit('mime/y', (4, 6, 8, 8), 'ball', keep=['g3']), 'soft'))
                                                              # drawn here from parts, back to front
+    out.no_shadow('mime/x')                                  # only for icons made of thin lines or letters
     out.finish()                                             # checks, shadows, review sheet
 
 `finish` writes <scratch>/flat/<name>.16.svg (no shadow, checked with the sister's
@@ -168,7 +169,7 @@ class Port:
             raise ValueError('agent must be "<tool> (<model> / <model id>)"')
         self.dir, self.agent = pathlib.Path(scratch), agent
         self.date = date or datetime.date.today().isoformat()
-        self.icons, self.badges = [], {}
+        self.icons, self.badges, self.flat = [], {}, set()
 
     def icon(self, name, sister, top=(), drop=(), then=(), full=False, inner=None, left=False, glyph=None):
         """The sister's 16 px icon. top, then: ids that form a second and a third object in front.
@@ -196,6 +197,10 @@ class Port:
             self.badges[name] = f'<!-- luna: stroke-exception: {glyph} -->'
         if badge:
             self.badges[name] = f'<!-- luna: size-exception: overlay badge, {badge} -->'
+
+    def no_shadow(self, *names):
+        """Icons without the outer shadow: thin lines, letters, line arrows (AGENTS.md, "Shadows")."""
+        self.flat.update(names)
 
     def _svg(self, objects, head=()):
         r = ET.Element(ip._q('svg'), dict(width='16', height='16', viewBox='0 0 16 16', version='1.1'))
@@ -388,7 +393,7 @@ class Port:
             head = [self.badges[name]] if name in self.badges else []
             head += [f'<!-- Source: KDE-plasma-luna icons-svg/{s}.svg -->' for s in srcs] + list(dict.fromkeys(marks))
             head.append(f'<!-- AI: modified by {self.agent} on {self.date}; see instructions/ai-icon-log.md -->')
-            layers = [shadows[k][0]]
+            layers = [] if name in self.flat else [shadows[k][0]]
             for o in objs:
                 layers += [under[o], o] if o in under else [o]
             self.blur[name] = round(shadows[k][1], 3)
