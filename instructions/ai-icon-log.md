@@ -31,6 +31,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D11, corner marks, folders and code symbols: 32 icons, 58 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D11"
+- **Corner marks, 19:** `emblems/`: add-mark, archive-mark, camera-mark, chart-mark, globe-mark, hierarchy-mark, link-mark, pause-mark, plug-mark, redo-mark, refresh-mark, save-mark, search-mark, shared-mark, source-mark, star-mark, start-mark, stop-mark, watch-mark. Made as in D10: one sister picture, 7.5 px, bottom right; `source-mark` (the blue block of `package`) at the top left, as in the IDE.
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/method-abstract`, `actions/favourites/favourites-list`, `actions/uml/exception-abstract`, `places/folder-annotation`, `folder-edit`, `folder-globe-remove`, `folder-green-build`, `folder-orange-module`.
+- **Pictures the sister already had, 5:** `places/folder-green`, `places/folder-orange` from their `.16.svg`; `actions/code/code-typedef` from its `.16.svg`, enlarged from 12.75 to 15 px; `actions/code/anonymous-type` and `objects/software` have none and were scaled down from the master.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under lines and letters (`favourites-list`, the A of the abstract symbols, `watch-mark`). Blurred internal shadow on the folders, to the lower left as on their siblings.
+- **Choices:** excluded folder orange, test folder green, as in the IDE. Alias `code-typedef`, artifact `software`, aspect `class-add`, package-local access `internal`, controller `configure`, custom region `pan-vertical`, call suspended `pause-mark`, snapshot `camera-mark`, "replay" `redo-mark`.
+- **Left out:** the logos of CVS and Spring, 3 paths.
+- **Mapped:**
+  - `actions/code/annotation`: `/nodes/annotationtype.svg`, `/expui/nodes/annotation.svg`
+  - `actions/code/anonymous-type`: `/nodes/anonymousClass.svg`, `/expui/nodes/classAnonymous.svg`
+  - `actions/code/class-add`: `/nodes/aspect.svg`
+  - `actions/code/code-typedef`: `/nodes/alias.svg`, `/expui/nodes/alias.svg`
+  - `actions/code/internal`: `/nodes/c_plocal.svg`, `/nodes/packageLocal.svg`, `/expui/nodes/accessLocal.svg`
+  - `actions/code/method-abstract`: `/nodes/abstractMethod.svg`, `/expui/nodes/methodAbstract.svg`
+  - `actions/favourites/favourites-list`: `/nodes/bookmarkGroup.svg`, `/expui/bookmarks/bookmarksList.svg`
+  - `actions/navigation/pan-vertical`: `/nodes/customRegion.svg`
+  - `actions/tools/configure`: `/nodes/controller.svg`, `/expui/nodes/controller.svg`
+  - `actions/uml/exception-abstract`: `/nodes/abstractException.svg`, `/expui/nodes/abstractException.svg`
+  - `emblems/add-mark`: `/modifiers/plus.svg`
+  - `emblems/archive-mark`: `/modifiers/zip.svg`
+  - `emblems/camera-mark`: `/modifiers/snapshot.svg`
+  - `emblems/chart-mark`: `/modifiers/resources.svg`
+  - `emblems/globe-mark`: `/modifiers/web.svg`
+  - `emblems/hierarchy-mark`: `/modifiers/schema.svg`
+  - `emblems/link-mark`: `/modifiers/ref.svg`
+  - `emblems/pause-mark`: `/modifiers/suspend.svg`
+  - `emblems/plug-mark`: `/modifiers/plug.svg`
+  - `emblems/redo-mark`: `/modifiers/replay.svg`
+  - `emblems/refresh-mark`: `/modifiers/refresh.svg`
+  - `emblems/save-mark`: `/modifiers/save.svg`
+  - `emblems/search-mark`: `/modifiers/search.svg`
+  - `emblems/shared-mark`: `/modifiers/share.svg`
+  - `emblems/source-mark`: `/modules/sourceRootFileLayer.svg`, `/expui/nodes/sourceRootFileLayer.svg`
+  - `emblems/star-mark`: `/modifiers/star.svg`
+  - `emblems/start-mark`: `/modifiers/run.svg`
+  - `emblems/stop-mark`: `/modifiers/stop.svg`
+  - `emblems/table-mark`: `/modifiers/table.svg`
+  - `emblems/watch-mark`: `/modifiers/watch.svg`
+  - `objects/software`: `/nodes/artifact.svg`, `/expui/nodes/artifact.svg`
+  - `places/folder-annotation`: `/modules/annotation.svg`, `/expui/nodes/annotationFolder.svg`
+  - `places/folder-build`: `/nodes/compiledClassesFolder.svg`, `/expui/nodes/compiledClassesFolder.svg`
+  - `places/folder-edit`: `/modules/editFolder.svg`, `/expui/nodes/editFolder.svg`
+  - `places/folder-globe-remove`: `/modules/unmarkWebroot.svg`, `/expui/nodes/unmarkWebRoot.svg`
+  - `places/folder-green`: `/modules/testRoot.svg`, `/expui/nodes/testRoot.svg`
+  - `places/folder-green-build`: `/modules/generatedTestRoot.svg`, `/expui/nodes/generatedTestRoot.svg`
+  - `places/folder-orange`: `/modules/excludeRoot.svg`, `/expui/nodes/excludeRoot.svg`
+  - `places/folder-orange-module`: `/modules/unloadedModule.svg`, `/expui/nodes/unloadedModule.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-27 — D10, corner marks of code symbols: 35 icons, 42 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

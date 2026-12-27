@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 501 icons for 2466 IDE paths. The number of D designs is an upper limit: many
+Already done: 533 icons for 2524 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,7 +72,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
-| Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin | 5 |
+| Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring | 6 |
+| Logo of CVS | 2 |
 | Blank icons | 41 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
@@ -92,7 +93,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D08 (done) | Tool windows, notifications and status (3 of 3) | 31 | 61 |
 | D09 (done) | Gutter, hierarchy and code symbols (1 of 5) | 41 | 88 |
 | D10 (done) | Gutter, hierarchy and code symbols (2 of 5) | 38 | 42 |
-| D11 | Gutter, hierarchy and code symbols (3 of 5) | 42 | 61 |
+| D11 (done) | Gutter, hierarchy and code symbols (3 of 5) | 39 | 58 |
 | D12 | Gutter, hierarchy and code symbols (4 of 5) | 42 | 83 |
 | D13 | Gutter, hierarchy and code symbols (5 of 5) | 43 | 92 |
 | D14 | Run, debug, test and profile (1 of 3) | 37 | 68 |
@@ -576,48 +577,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D11: Gutter, hierarchy and code symbols (3 of 5)
 
-- [ ] `/modifiers/plug.svg`
-- [ ] `/modifiers/plus.svg`
-- [ ] `/modifiers/ref.svg`
-- [ ] `/modifiers/refresh.svg` **[overlay]**; sister: actions/refresh/refresh
-- [ ] `/modifiers/replay.svg`
-- [ ] `/modifiers/resources.svg`
-- [ ] `/modifiers/run.svg` **[overlay]**; sister: actions/code/run
-- [ ] `/modifiers/save.svg` **[overlay]**; sister: actions/save/save
-- [ ] `/modifiers/schema.svg` **[overlay]**; sister: mime/schema
-- [ ] `/modifiers/search.svg` **[overlay]**; sister: actions/edit/search
-- [ ] `/modifiers/share.svg` **[overlay]**
-- [ ] `/modifiers/snapshot.svg`
-- [ ] `/modifiers/spring.svg`
-- [ ] `/modifiers/star.svg` **[overlay]**
-- [ ] `/modifiers/stop.svg` **[overlay]**; sister: actions/player/stop
-- [ ] `/modifiers/suspend.svg` **[overlay]**
-- [ ] `/modifiers/table.svg` **[overlay]**; sister: actions/table/table
-- [ ] `/modifiers/watch.svg` **[overlay]**; sister: actions/code/watch
-- [ ] `/modifiers/web.svg` **[overlay]**
-- [ ] `/modifiers/zip.svg`
-- [ ] `/modules/annotation.svg`; also: `/expui/nodes/annotationFolder.svg`; sister: actions/code/annotation
-- [ ] `/modules/editFolder.svg`; also: `/expui/nodes/editFolder.svg`
-- [ ] `/modules/excludeRoot.svg`; also: `/expui/nodes/excludeRoot.svg`
-- [ ] `/modules/generatedTestRoot.svg`; also: `/expui/nodes/generatedTestRoot.svg`
-- [ ] `/modules/sourceRootFileLayer.svg`; also: `/expui/nodes/sourceRootFileLayer.svg`
-- [ ] `/modules/testRoot.svg`; also: `/expui/nodes/testRoot.svg`
-- [ ] `/modules/unloadedModule.svg`; also: `/expui/nodes/unloadedModule.svg`
-- [ ] `/modules/unmarkWebroot.svg`; also: `/expui/nodes/unmarkWebRoot.svg`
-- [ ] `/nodes/abstractException.svg`; also: `/expui/nodes/abstractException.svg`
-- [ ] `/nodes/abstractMethod.svg`; also: `/expui/nodes/methodAbstract.svg`
-- [ ] `/nodes/alias.svg`; also: `/expui/nodes/alias.svg`
-- [ ] `/nodes/annotationtype.svg`; also: `/expui/nodes/annotation.svg`; sister: actions/code/annotation
-- [ ] `/nodes/anonymousClass.svg`; also: `/expui/nodes/classAnonymous.svg`
-- [ ] `/nodes/artifact.svg`; also: `/expui/nodes/artifact.svg`
-- [ ] `/nodes/aspect.svg`
-- [ ] `/nodes/bookmarkGroup.svg`; also: `/expui/bookmarks/bookmarksList.svg`
-- [ ] `/nodes/c_plocal.svg`; also: `/nodes/packageLocal.svg`, `/expui/nodes/accessLocal.svg`
-- [ ] `/nodes/compiledClassesFolder.svg`; also: `/expui/nodes/compiledClassesFolder.svg`
-- [ ] `/nodes/controller.svg`; also: `/expui/nodes/controller.svg`
-- [ ] `/nodes/customRegion.svg`
-- [ ] `/nodes/cvs_global.svg`
-- [ ] `/nodes/cvs_roots.svg`
+- [x] `/modifiers/plug.svg`
+- [x] `/modifiers/plus.svg`
+- [x] `/modifiers/ref.svg`
+- [x] `/modifiers/refresh.svg` **[overlay]**; sister: actions/refresh/refresh
+- [x] `/modifiers/replay.svg`
+- [x] `/modifiers/resources.svg`
+- [x] `/modifiers/run.svg` **[overlay]**; sister: actions/code/run
+- [x] `/modifiers/save.svg` **[overlay]**; sister: actions/save/save
+- [x] `/modifiers/schema.svg` **[overlay]**; sister: mime/schema
+- [x] `/modifiers/search.svg` **[overlay]**; sister: actions/edit/search
+- [x] `/modifiers/share.svg` **[overlay]**
+- [x] `/modifiers/snapshot.svg`
+- [x] `/modifiers/star.svg` **[overlay]**
+- [x] `/modifiers/stop.svg` **[overlay]**; sister: actions/player/stop
+- [x] `/modifiers/suspend.svg` **[overlay]**
+- [x] `/modifiers/table.svg` **[overlay]**; sister: actions/table/table
+- [x] `/modifiers/watch.svg` **[overlay]**; sister: actions/code/watch
+- [x] `/modifiers/web.svg` **[overlay]**
+- [x] `/modifiers/zip.svg`
+- [x] `/modules/annotation.svg`; also: `/expui/nodes/annotationFolder.svg`; sister: actions/code/annotation
+- [x] `/modules/editFolder.svg`; also: `/expui/nodes/editFolder.svg`
+- [x] `/modules/excludeRoot.svg`; also: `/expui/nodes/excludeRoot.svg`
+- [x] `/modules/generatedTestRoot.svg`; also: `/expui/nodes/generatedTestRoot.svg`
+- [x] `/modules/sourceRootFileLayer.svg`; also: `/expui/nodes/sourceRootFileLayer.svg`
+- [x] `/modules/testRoot.svg`; also: `/expui/nodes/testRoot.svg`
+- [x] `/modules/unloadedModule.svg`; also: `/expui/nodes/unloadedModule.svg`
+- [x] `/modules/unmarkWebroot.svg`; also: `/expui/nodes/unmarkWebRoot.svg`
+- [x] `/nodes/abstractException.svg`; also: `/expui/nodes/abstractException.svg`
+- [x] `/nodes/abstractMethod.svg`; also: `/expui/nodes/methodAbstract.svg`
+- [x] `/nodes/alias.svg`; also: `/expui/nodes/alias.svg`
+- [x] `/nodes/annotationtype.svg`; also: `/expui/nodes/annotation.svg`; sister: actions/code/annotation
+- [x] `/nodes/anonymousClass.svg`; also: `/expui/nodes/classAnonymous.svg`
+- [x] `/nodes/artifact.svg`; also: `/expui/nodes/artifact.svg`
+- [x] `/nodes/aspect.svg`
+- [x] `/nodes/bookmarkGroup.svg`; also: `/expui/bookmarks/bookmarksList.svg`
+- [x] `/nodes/c_plocal.svg`; also: `/nodes/packageLocal.svg`, `/expui/nodes/accessLocal.svg`
+- [x] `/nodes/compiledClassesFolder.svg`; also: `/expui/nodes/compiledClassesFolder.svg`
+- [x] `/nodes/controller.svg`; also: `/expui/nodes/controller.svg`
+- [x] `/nodes/customRegion.svg`
 
 ## D12: Gutter, hierarchy and code symbols (4 of 5)
 

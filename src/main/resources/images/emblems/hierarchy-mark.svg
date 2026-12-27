@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-right -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/hierarchy.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4594" />
+  </filter>
+  <linearGradient id="mark29-topf" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce0ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="mark29-leftf" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce0ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="mark29-rightf" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce0ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(11.2500,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">
+   <g class="no-shadow">
+    <path d="M7.5 6 V9 M3.5 9 V7.5 H11.5 V9" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g>
+    <rect x="4.5" y="0.5" width="6" height="5" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   </g>
+   <g>
+    <rect x="0.5" y="9.5" width="6" height="5" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   </g>
+   <g>
+    <rect x="8.5" y="9.5" width="6" height="5" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(11.2500,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">
+   <g id="mark29-lines" class="no-shadow">
+    <path d="M7.5 6 V9 M3.5 9 V7.5 H11.5 V9" style="fill:none;stroke:#333366;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g id="mark29-top">
+    <rect x="4.5" y="0.5" width="6" height="5" style="fill:url(#mark29-topf);stroke:#0066cc;stroke-width:1" />
+    <rect x="5" y="1" width="5" height="1" style="fill:#3399ff;stroke:none" />
+   </g>
+   <g id="mark29-left">
+    <rect x="0.5" y="9.5" width="6" height="5" style="fill:url(#mark29-leftf);stroke:#0066cc;stroke-width:1" />
+    <rect x="1" y="10" width="5" height="1" style="fill:#3399ff;stroke:none" />
+   </g>
+   <g id="mark29-right">
+    <rect x="8.5" y="9.5" width="6" height="5" style="fill:url(#mark29-rightf);stroke:#0066cc;stroke-width:1" />
+    <rect x="9" y="10" width="5" height="1" style="fill:#3399ff;stroke:none" />
+   </g>
+  </g>
+ </g>
+</svg>
