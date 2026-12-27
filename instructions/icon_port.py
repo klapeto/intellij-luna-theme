@@ -127,7 +127,7 @@ class Port:
             raise ValueError('agent must be "<tool> (<model> / <model id>)"')
         self.dir, self.agent = pathlib.Path(scratch), agent
         self.date = date or datetime.date.today().isoformat()
-        self.icons = []
+        self.icons, self.badges = [], {}
 
     def icon(self, name, sister, top=(), drop=(), then=(), full=False):
         """The sister's 16 px icon. top, then: ids that form a second and a third object in front.
@@ -140,9 +140,12 @@ class Port:
         objs += [whole(src, n, keep=k, drop=drop) for n, k in (('front', top), ('top', then)) if k]
         self.compose(name, [sister], *(grow(*objs) if full else objs))
 
-    def compose(self, name, sisters, *objects):
-        """An icon from <g> parts, back to front; sisters: where they come from."""
+    def compose(self, name, sisters, *objects, badge=None):
+        """An icon from <g> parts, back to front; sisters: where they come from.
+        badge: corner of a small overlay mark, such as 'top-right'; it may be smaller than 15 px."""
         self.icons.append((name, sisters, objects))
+        if badge:
+            self.badges[name] = f'<!-- luna: size-exception: overlay badge, {badge} -->'
 
     def _svg(self, objects, head=()):
         r = ET.Element(ip._q('svg'), dict(width='16', height='16', viewBox='0 0 16 16', version='1.1'))
@@ -251,7 +254,8 @@ class Port:
         for name, sisters, objs in self.icons:
             srcs = [source(s) for s in sisters]
             marks = [m for s in srcs for m in re.findall(r'<!-- AI: .*?-->', (SISTER / f'icons-svg/{s}.svg').read_text(encoding='utf-8'))]
-            head = [f'<!-- Source: KDE-plasma-luna icons-svg/{s}.svg -->' for s in srcs] + list(dict.fromkeys(marks))
+            head = [self.badges[name]] if name in self.badges else []
+            head += [f'<!-- Source: KDE-plasma-luna icons-svg/{s}.svg -->' for s in srcs] + list(dict.fromkeys(marks))
             head.append(f'<!-- AI: modified by {self.agent} on {self.date}; see instructions/ai-icon-log.md -->')
             layers = []
             for o in objs:

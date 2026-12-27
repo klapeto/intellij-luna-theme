@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/event.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1559" y="-0.1390" width="1.3119" height="1.2781">
+   <feGaussianBlur stdDeviation="0.8690" />
+  </filter>
+  <linearGradient xlink:href="#back4-linearGradient996" id="back4-linearGradient988" gradientUnits="userSpaceOnUse" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" x1="90.466614" y1="89.24865" x2="91.577782" y2="89.817749" />
+  <linearGradient id="back4-linearGradient996">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="back4-stop990" />
+   <stop id="back4-stop992" offset="0.54039264" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="back4-stop994" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.923935" x2="91.340279" y1="90.819946" x1="91.198753" id="back4-linearGradient909-3" xlink:href="#back4-linearGradient978" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="back4-linearGradient978">
+   <stop id="back4-stop966" offset="0" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop id="back4-stop976" offset="1" style="stop-color:#ff3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.204994" x2="92.123573" y1="89.430618" x1="90.614632" id="back4-linearGradient901-2" xlink:href="#back4-linearGradient964" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="back4-linearGradient964">
+   <stop id="back4-stop960" offset="0" style="stop-color:#cc9900;stop-opacity:1" />
+   <stop id="back4-stop962" offset="1" style="stop-color:#996600;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="stroke-width:7.94576;stroke-dasharray:none">
+     <path d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:#000000;stroke-width:7.94576;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     <path d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" style="fill:#000000;stroke-width:7.94576;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     <path d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;stroke:#000000;stroke-width:7.94576;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back4-layer1">
+   <g id="back4-g1" transform="matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="stroke-width:7.94576;stroke-dasharray:none">
+    <path id="back4-path986" d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:url(#back4-linearGradient988);fill-opacity:1;stroke:none;stroke-width:7.94576;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path style="fill:url(#back4-linearGradient909-3);fill-opacity:1;stroke:none;stroke-width:7.94576;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" id="back4-path893-2" />
+    <path id="back4-path982" d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;fill-opacity:1;stroke:url(#back4-linearGradient901-2);stroke-width:7.94576;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>

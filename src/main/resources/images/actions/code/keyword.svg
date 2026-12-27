@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/keyword.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1158" y="-0.2013" width="1.2315" height="1.4027">
+   <feGaussianBlur stdDeviation="0.7235" />
+  </filter>
+  <linearGradient id="back1-linearGradient8884">
+   <stop style="stop-color:#6f8097;stop-opacity:1" offset="0" id="back1-stop8880" />
+   <stop style="stop-color:#485b75;stop-opacity:1" offset="1" id="back1-stop8882" />
+  </linearGradient>
+  <linearGradient xlink:href="#back1-linearGradient8884" id="back1-linearGradient1045" x1="1573.5859" y1="-10.545431" x2="1579.6951" y2="-10.545431" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.98214184,0,0,0.98214184,-1523.9169,15.857109)" />
+  <linearGradient xlink:href="#back1-linearGradient8884" id="back1-linearGradient8706" gradientUnits="userSpaceOnUse" x1="1573.4768" y1="-10.490883" x2="1584.6769" y2="-10.490883" gradientTransform="matrix(0.98214184,0,0,0.98214184,-1529.8097,18.803535)" />
+  <linearGradient xlink:href="#back1-linearGradient8884" id="back1-linearGradient20419" gradientUnits="userSpaceOnUse" x1="1573.5496" y1="-10.436334" x2="1579.6587" y2="-10.436334" gradientTransform="matrix(0.98214184,0,0,0.98214184,-1525.8812,21.74996)" />
+  <linearGradient xlink:href="#back1-linearGradient8884" id="back1-linearGradient20442" gradientUnits="userSpaceOnUse" x1="1574.4406" y1="-10.436334" x2="1579.5315" y2="-10.436334" gradientTransform="matrix(0.98214184,0,0,0.98214184,-1532.7562,21.74996)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5,7.5) scale(1.06939) translate(-8.0000,-8.0000)">
+    <g>
+     <g transform="translate(-12.567709)">
+      <rect width="7" height="3" x="13.567709" y="4" style="fill:#000000;stroke-width:11.7857;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="m 22.067709,5.5 h 5" style="fill:none;stroke:#000000;stroke-width:0.93511;stroke-linejoin:miter;stroke-linecap:square;stroke-dasharray:none" />
+      <path d="m 20.067709,11.5 h 5" style="fill:none;stroke:#000000;stroke-width:0.93511;stroke-linejoin:miter;stroke-linecap:square;stroke-dasharray:none" />
+      <path d="m 14.067709,11.5 h 4" style="fill:none;stroke:#000000;stroke-width:0.93511;stroke-linejoin:miter;stroke-linecap:square;stroke-dasharray:none" />
+      <path d="m 16.067709,8.5 h 10" style="fill:none;stroke:#000000;stroke-width:0.93511;stroke-linejoin:miter;stroke-linecap:square;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(7.5,7.5) scale(1.06939) translate(-8.0000,-8.0000)">
+   <g>
+    <g id="back1-layer1" transform="translate(-12.567709)">
+     <rect style="fill:#99ff66;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:11.7857;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" id="back1-rect20630" width="7" height="3" x="13.567709" y="4" />
+     <path style="fill:none;fill-opacity:1;stroke:url(#back1-linearGradient1045);stroke-width:0.93511;stroke-linecap:square;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none" d="m 22.067709,5.5 h 5" id="back1-path996" />
+     <path style="fill:none;fill-opacity:1;stroke:url(#back1-linearGradient20419);stroke-width:0.93511;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 20.067709,11.5 h 5" id="back1-path996-7" />
+     <path style="fill:none;fill-opacity:1;stroke:url(#back1-linearGradient20442);stroke-width:0.93511;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 14.067709,11.5 h 4" id="back1-path996-88" />
+     <path style="fill:none;fill-opacity:1;stroke:url(#back1-linearGradient8706);stroke-width:0.93511;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 16.067709,8.5 h 10" id="back1-path996-8" />
+     <path style="fill:none;stroke:#000000;stroke-width:0.93511;stroke-linecap:square;stroke-linejoin:miter;stroke-opacity:1;stroke-dasharray:none" d="m 15.067709,5.5 h 4" id="back1-path20573" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/project.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back9-linearGradient1069">
+   <stop stop-color="#343467" offset="0" id="back9-stop1065" style="stop-color:#333366;stop-opacity:1" />
+   <stop stop-color="#99cbfe" offset="1" id="back9-stop1067" />
+  </linearGradient>
+  <linearGradient id="back9-linearGradient1643">
+   <stop stop-color="#ccccf2" offset="0" id="back9-stop2" />
+   <stop stop-color="#ccf" offset="1" id="back9-stop4" />
+  </linearGradient>
+  <linearGradient id="back9-linearGradient1633">
+   <stop stop-color="#9fa0ff" offset="0" id="back9-stop7" />
+   <stop stop-color="#cbcaff" offset="1" id="back9-stop9" />
+  </linearGradient>
+  <linearGradient id="back9-linearGradient861">
+   <stop stop-color="#9cf" offset="0" id="back9-stop17" />
+   <stop stop-color="#fff" offset="1" id="back9-stop19" />
+  </linearGradient>
+  <linearGradient id="back9-linearGradient2219" x1="7.1350493" x2="-18.714693" y1="-3.594207" y2="-3.594207" gradientTransform="matrix(0.54159149,0,0,0.54159149,10.635718,3.946592)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#333367" offset="0" id="back9-stop36" />
+   <stop stop-color="#039" offset="1" id="back9-stop38" />
+  </linearGradient>
+  <linearGradient id="back9-linearGradient2227" x1="-14.492869" x2="9.5104618" y1="-2.3897865" y2="-2.3897865" gradientTransform="matrix(0.54159149,0,0,0.54159149,9.3492148,3.794288)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#0082d6" offset="0" id="back9-stop41" />
+   <stop stop-color="#00359a" offset="1" id="back9-stop43" />
+  </linearGradient>
+  <linearGradient id="back9-linearGradient2235" x1="7.578917" x2="-17.347172" y1="23.684523" y2="4.2975645" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.8952491,1.6724339)" gradientUnits="userSpaceOnUse" xlink:href="#back9-linearGradient1069" />
+  <linearGradient id="back9-linearGradient2243" x1="7.6646309" x2="-14.491892" y1="17.954004" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.3488265,3.7760896)" gradientUnits="userSpaceOnUse" xlink:href="#back9-linearGradient861" y2="1.3366114" />
+  <linearGradient id="back9-linearGradient1848-0-9-5" x1="8.6536722" x2="8.6536722" y1="1.1441739" y2="13.073792" gradientTransform="matrix(0.67059983,0,0,0.67059983,7.696849,3.7327172)" gradientUnits="userSpaceOnUse" xlink:href="#back9-linearGradient1633" />
+  <linearGradient id="back9-linearGradient1850-2-8-9" x1="0.13229001" x2="16.961781" y1="11.316" y2="11.315971" gradientTransform="matrix(0.67059983,0,0,0.67059983,1.1254325,5.9115117)" gradientUnits="userSpaceOnUse" xlink:href="#back9-linearGradient1643" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="m 14.5,3.5 v 11 h -14 v -11 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+   <path d="m 0.5,1.5 h 14 v 2 h -14 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+  </g>
+ </g>
+ <g id="back">
+  <path d="m 14.5,3.5 v 11 h -14 v -11 z" fill="url(#back9-linearGradient2243)" stroke="url(#back9-linearGradient2235)" stroke-linecap="round" stroke-linejoin="round" id="back9-path77" style="fill:url(#back9-linearGradient2243);stroke:url(#back9-linearGradient2235);stroke-width:1;stroke-dasharray:none" />
+  <path d="m 13.5,4 v 9" fill="none" stroke="url(#back9-linearGradient1848-0-9-5)" id="back9-path79" style="stroke:url(#back9-linearGradient1848-0-9-5);stroke-width:1;stroke-dasharray:none" />
+  <path d="M 13,13.5 H 1" fill="none" stroke="url(#back9-linearGradient1850-2-8-9)" id="back9-path81" style="stroke:url(#back9-linearGradient1850-2-8-9);stroke-width:1;stroke-dasharray:none" />
+  <path d="m 0.5,1.5 h 14 v 2 h -14 z" fill="url(#back9-linearGradient2227)" stroke="url(#back9-linearGradient2219)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.357139" id="back9-path85" style="fill:url(#back9-linearGradient2227);stroke:url(#back9-linearGradient2219);stroke-width:1;stroke-dasharray:none" />
+ </g>
+</svg>

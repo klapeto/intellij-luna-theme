@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/thread.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1027" y="-0.2588" width="1.2053" height="1.5176">
+   <feGaussianBlur stdDeviation="0.6470" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <g transform="translate(0,-0.025)">
+     <path d="m 13.356953,8.966667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 19.126042,7.466667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.567709)" id="back11-layer1">
+   <g id="back11-g352" transform="translate(0,-0.025)">
+    <path style="fill:none;stroke:#003399;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.356953,8.966667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="back11-path470" />
+    <path style="fill:none;stroke:#ff3300;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 19.126042,7.466667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="back11-path470-6" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/symbols/remove.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.0972" y="-0.3017" width="1.1943" height="1.6035">
+   <feGaussianBlur stdDeviation="0.5972" />
+  </filter>
+  <linearGradient id="back19-linearGradient855">
+   <stop id="back19-stop853" offset="0" style="stop-color:#ff794b;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="0.30000001" id="back19-stop924" />
+   <stop id="back19-stop851" offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient xlink:href="#back19-linearGradient855" id="back19-radialGradient920" cx="94.334854" cy="90.472618" fx="94.334854" fy="90.472618" r="1.5875" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-2.7178771e-7,12.342874,-12.304277,0,1211.1061,-1071.6511)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5,7.5) scale(1.25000) translate(-8.0000,-8.0000)">
+    <g>
+     <g transform="translate(-91.93755,-88.636871)">
+      <g transform="matrix(0.74497829,0,0,0.74497829,22.230598,22.560157)" style="stroke-width:2.68464;stroke-dasharray:none">
+       <path d="M 96.924908,97.421247 V 101.4482 H 111.69044 V 97.421247 Z" style="fill:#000000;stroke:#000000;stroke-width:1.0739;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(7.5,7.5) scale(1.25000) translate(-8.0000,-8.0000)">
+   <g>
+    <g id="back19-layer1" transform="translate(-91.93755,-88.636871)">
+     <g transform="matrix(0.74497829,0,0,0.74497829,22.230598,22.560157)" id="back19-g873" style="stroke-width:2.68464;stroke-dasharray:none">
+      <path d="M 96.924908,97.421247 V 101.4482 H 111.69044 V 97.421247 Z" style="fill:url(#back19-radialGradient920);fill-opacity:1;stroke:#990000;stroke-width:1.0739;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back19-rect849" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

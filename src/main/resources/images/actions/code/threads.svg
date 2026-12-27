@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/threads.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1452" y="-0.1489" width="1.2904" height="1.2977">
+   <feGaussianBlur stdDeviation="0.9149" />
+  </filter>
+  <linearGradient id="back12-linearGradient16226">
+   <stop style="stop-color:#003399;stop-opacity:1" offset="0" id="back12-stop16222" />
+   <stop style="stop-color:#0083d7;stop-opacity:1" offset="1" id="back12-stop16224" />
+  </linearGradient>
+  <linearGradient id="back12-linearGradient1533">
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="0" id="back12-stop1529" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back12-stop1531" />
+  </linearGradient>
+  <linearGradient xlink:href="#back12-linearGradient1533" id="back12-linearGradient1535" x1="76.005203" y1="87.935036" x2="68.789299" y2="77.832764" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.86614177,0,0,0.86614177,-43.076073,-63.664208)" />
+  <linearGradient xlink:href="#back12-linearGradient16226" id="back12-linearGradient16228" x1="76.726791" y1="87.935036" x2="68.567711" y2="77" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.86614177,0,0,0.86614177,-43.076073,-63.664208)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <rect width="11" height="14" x="15.067709" y="0.5" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <path d="m 13.356953,11.466667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+    <path d="m 19.126042,9.966667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.567709)" id="back12-layer1">
+   <rect style="fill:url(#back12-linearGradient1535);fill-opacity:1;fill-rule:evenodd;stroke:url(#back12-linearGradient16228);stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back12-rect1447" width="11" height="14" x="15.067709" y="0.5" />
+   <path style="fill:#ffffff;fill-opacity:1;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.567709,2.5 h 8" id="back12-path56402" />
+   <path style="fill:#ffffff;fill-opacity:1;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.567709,4.5 h 8" id="back12-path56402-3" />
+   <path style="fill:#ffffff;fill-opacity:1;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.567709,6.5 h 8" id="back12-path56402-6" />
+   <path style="fill:none;stroke:#003399;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.356953,11.466667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="back12-path470" />
+   <path style="fill:none;stroke:#ff3300;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 19.126042,9.966667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="back12-path470-6" />
+  </g>
+ </g>
+</svg>

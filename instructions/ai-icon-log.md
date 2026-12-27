@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R02: 35 code and symbol icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R02"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/code/enum-member` <- `actions/code/enum-member`, `actions/code/enum.16`, `actions/code/member.16`
+  - `actions/code/enum` <- `actions/code/enum.16`
+  - `actions/code/event` <- `actions/code/event.16`
+  - `actions/code/extension-method` <- `actions/code/extension-method`, `actions/code/code-function.16`
+  - `actions/code/function` <- `actions/code/code-function.16`
+  - `actions/code/git` <- `actions/code/git.16`
+  - `actions/code/interface` <- `actions/code/interface.16`
+  - `actions/code/internal` <- `actions/code/internal.16`
+  - `actions/code/keyword` <- `actions/code/keyword.16`
+  - `actions/code/member` <- `actions/code/member.16`
+  - `actions/code/module` <- `actions/code/module.16`
+  - `actions/code/package` <- `objects/software`
+  - `actions/code/project` <- `actions/code/project.16`
+  - `actions/code/regex` <- `actions/code/regex.16`
+  - `actions/code/solution` <- `actions/code/solution`, `actions/code/project.16`
+  - `actions/code/struct` <- `actions/code/package.16`
+  - `actions/code/text-box` <- `actions/code/text-box.16`
+  - `actions/code/thread` <- `actions/code/thread.16`
+  - `actions/code/threads` <- `actions/code/threads.16`
+  - `actions/code/variable` <- `actions/code/code-variable`
+  - `actions/code/watch` <- `actions/code/watch.16`
+  - `actions/symbols/add` <- `actions/symbols/add.16`
+  - `actions/symbols/cancel` <- `actions/symbols/cancel`
+  - `actions/symbols/commit` <- `actions/symbols/approved`
+  - `actions/symbols/create` <- `emblems/new`
+  - `actions/symbols/error` <- `actions/symbols/error`
+  - `actions/symbols/eye` <- `actions/view/view-visible`
+  - `actions/symbols/help` <- `actions/symbols/help`
+  - `actions/symbols/information` <- `actions/symbols/information`
+  - `actions/symbols/new-mark` <- `emblems/new`
+  - `actions/symbols/note` <- `emblems/info`
+  - `actions/symbols/question` <- `actions/symbols/question`
+  - `actions/symbols/remove-inline` <- `actions/symbols/remove.16`
+  - `actions/symbols/remove` <- `actions/edit/delete`
+  - `actions/symbols/warning` <- `actions/symbols/warning`
+  - The sister has no 16 px version of 17 of them. 14 are the master, scaled. `solution`, `enum-member` and `extension-method` combine parts of the sister's 16 px icons with parts of the master; `extension-method` has the 16 px cube of `code-function` in the master's violet.
+  - `keyword`, `module`, `regex`, `struct`, `function`, `add` and `remove-inline` are enlarged to the full 15 px.
+- **Shadow:** built in, one per object: 0.030625 × (width + height). The sister's internal shadows in `error`, `help`, `extension-method` and `solution` are left out.
+- **Mappings:** 259, all paths of R02.
+- **Verification:** `check-icon.py --ai` before the shadow: 0 errors for all 35. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** `new-mark` is an overlay badge, 8 px in the top right corner like the old mark, and carries the size-exception line. Outlines thinner than 0.3 px in the sister, such as the people in `member`, are 0.3 px here.
+- **Tool:** `icon_port.py` can now mark overlay badges (`badge=`).
+
 ### 2026-12-27 — R01: 34 file-type and code icons — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

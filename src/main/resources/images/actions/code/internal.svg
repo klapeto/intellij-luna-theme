@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/internal.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1277" y="-0.1732" width="1.2554" height="1.3464">
+   <feGaussianBlur stdDeviation="0.7848" />
+  </filter>
+  <linearGradient id="back7-linearGradient38996">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="back7-stop38992" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="back7-stop38994" />
+  </linearGradient>
+  <linearGradient id="back7-linearGradient1402">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="back7-stop1398" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" id="back7-stop1400" />
+  </linearGradient>
+  <linearGradient xlink:href="#back7-linearGradient1402" id="back7-linearGradient1404" x1="25.541439" y1="36.449917" x2="237.3013" y2="197.56921" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.09411765,0,0,0.09411765,11.414277,27.648801)" />
+  <linearGradient xlink:href="#back7-linearGradient38996" id="back7-linearGradient38998" x1="221.14384" y1="182.23236" x2="82.017151" y2="44.275158" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.09411765,0,0,0.09411765,11.414277,27.648801)" />
+  <linearGradient xlink:href="#back7-linearGradient1402" id="back7-linearGradient3688" x1="13.134376" y1="31.055" x2="34.741043" y2="46.433334" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back7-linearGradient1402" id="back7-linearGradient3696" x1="13.134376" y1="31.055" x2="34.741043" y2="46.433334" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back7-linearGradient1402" id="back7-linearGradient3704" x1="13.134376" y1="31" x2="34.741043" y2="46.433334" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(0.64794816,0,0,0.64794816,4.5573145,-16.586393)" style="stroke-width:1.15;stroke-dasharray:none">
+     <rect width="22" height="15" x="13.067709" y="31" style="fill:#000000;stroke-width:1.15;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     <rect width="21.606667" height="15.433333" x="13.134376" y="31.055" style="fill:none;stroke:#000000;stroke-width:1.15;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.567709)" id="back7-layer1">
+   <g id="back7-g148562" transform="matrix(0.64794816,0,0,0.64794816,4.5573145,-16.586393)" style="stroke-width:1.15;stroke-miterlimit:4;stroke-dasharray:none">
+    <rect style="fill:url(#back7-linearGradient38998);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="back7-rect1214" width="22" height="15" x="13.067709" y="31" />
+    <path style="fill:none;stroke:url(#back7-linearGradient3704);stroke-width:1.15;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 13.134376,46.488333 20.079376,38" id="back7-path135529" />
+    <path style="fill:none;stroke:url(#back7-linearGradient3696);stroke-width:1.14978;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 27.796042,38 6.945,8.488333" id="back7-path147012" />
+    <path style="fill:none;stroke:url(#back7-linearGradient3688);stroke-width:1.15;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 13.134376,31.055 7.5,8 c 2.271998,2.423465 4.29864,2.461895 6.606666,0 l 7.5,-8" id="back7-path135529-1" />
+    <rect style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#back7-linearGradient1404);stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="back7-rect148519" width="21.606667" height="15.433333" x="13.134376" y="31.055" />
+   </g>
+  </g>
+ </g>
+</svg>
