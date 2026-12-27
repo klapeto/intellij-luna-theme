@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/constructor.svg -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/code-function.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="cube-blur" x="-0.1837" y="-0.1225" width="1.3675" height="1.2450">
+   <feGaussianBlur stdDeviation="0.5934" />
+  </filter>
+  <filter id="star-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.5130" />
+  </filter>
+ </defs>
+ <g id="cube-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#cube-blur)">
+  <g>
+   <g transform="translate(11.1464,9.2000) scale(0.97973,0.97973) translate(-10.0667,-7.8400)">
+    <g transform="translate(-12.567709)">
+     <path d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="cube">
+  <g transform="translate(11.1464,9.2000) scale(0.97973,0.97973) translate(-10.0667,-7.8400)">
+   <g id="cube44-layer1" transform="translate(-12.567709)">
+    <path id="cube44-path1781" d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#ccccff;fill-opacity:1;stroke:#9999ff;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path id="cube44-path1779" d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#9999ff;fill-opacity:1;stroke:#6666cc;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path id="cube44-path1777" d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#6666cc;fill-opacity:1;stroke:#333399;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+ <g id="star-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#star-blur)">
+  <g>
+   <g transform="translate(4.2000,4.2000) scale(0.06392,0.06392) translate(-65.7067,-65.7067)">
+    <g transform="matrix(23.629966,0,0,23.629966,81.277231,-62.520955)">
+     <rect ry="0.39687499" rx="0.39687499" y="0.26458335" x="2.6458335" height="0.79374999" width="5.5562501" transform="rotate(90)" style="fill:#000000;stroke-width:0.229136;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <rect ry="0.39687499" rx="0.39687499" y="3.9061642" x="0.72176301" height="0.79374999" width="5.2916665" transform="rotate(45)" style="fill:#000000;stroke-width:0.229136;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <rect width="5.5562501" height="0.79374999" x="-3.4395831" y="5.0270834" rx="0.39687499" ry="0.39687499" style="fill:#000000;stroke-width:0.229136;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <rect transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" width="5.2916665" height="0.79374999" x="1.6572058" y="2.9707212" rx="0.39687499" ry="0.39687499" style="fill:#000000;stroke-width:0.229136;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <g transform="translate(-1.1906254)">
+      <circle r="1.190625" cy="5.4239583" cx="0.52916735" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="star">
+  <g transform="translate(4.2000,4.2000) scale(0.06392,0.06392) translate(-65.7067,-65.7067)">
+   <g transform="matrix(23.629966,0,0,23.629966,81.277231,-62.520955)" id="star45-g4993">
+    <rect ry="0.39687499" rx="0.39687499" y="0.26458335" x="2.6458335" height="0.79374999" width="5.5562501" id="star45-rect4900-2" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" transform="rotate(90)" />
+    <rect ry="0.39687499" rx="0.39687499" y="3.9061642" x="0.72176301" height="0.79374999" width="5.2916665" id="star45-rect4900-0" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" transform="rotate(45)" />
+    <rect style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="star45-rect4900" width="5.5562501" height="0.79374999" x="-3.4395831" y="5.0270834" rx="0.39687499" ry="0.39687499" />
+    <rect transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" style="fill:#ff3300;fill-opacity:1;stroke:none;stroke-width:0.229136;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="star45-rect4900-0-1" width="5.2916665" height="0.79374999" x="1.6572058" y="2.9707212" rx="0.39687499" ry="0.39687499" />
+    <g id="star45-g4898" transform="translate(-1.1906254)">
+     <circle r="1.190625" cy="5.4239583" cx="0.52916735" id="star45-path4879" style="fill:#ffcc00;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <circle style="fill:#ffff99;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="star45-path4879-9" cx="0.52916735" cy="5.4239583" r="0.39687493" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

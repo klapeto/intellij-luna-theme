@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R01: 34 file-type and code icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R01"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/code/abstract-class` <- `actions/code/code-abstract-class.16`
+  - `actions/code/anonymous-method` <- `actions/code/anonymous-method`, `actions/code/code-function.16`
+  - `actions/code/brackets` <- `actions/code/code-context`
+  - `actions/code/branch` <- `actions/code/branch.16`
+  - `actions/code/class` <- `actions/code/code-class.16`
+  - `actions/code/constant` <- `actions/code/constant.16`
+  - `actions/code/constructor` <- `actions/code/constructor`, `actions/code/code-function.16`
+  - `actions/code/delegate` <- `actions/code/delegate`, `actions/code/code-function.16`
+  - `mime/archive` <- `mime/archive`
+  - `mime/c` <- `mime/c-source-file.16`
+  - `mime/certificate` <- `mime/certificate`
+  - `mime/config-file` <- `mime/config-file.16`
+  - `mime/core-dump` <- `mime/binary.16`
+  - `mime/csharp` <- `mime/cs-source-file.16`
+  - `mime/document` <- `mime/document.16`
+  - `mime/file` <- `mime/file.16`
+  - `mime/h` <- `mime/header-file.16`
+  - `mime/html` <- `mime/html.16`
+  - `mime/image-file` <- `mime/image.16`
+  - `mime/iso-file` <- `mime/iso-file.16`
+  - `mime/json` <- `mime/json.16`
+  - `mime/library` <- `mime/library.16`
+  - `mime/list-file` <- `actions/file/list.16`
+  - `mime/makefile` <- `mime/application-x-m4.16`
+  - `mime/razor-file` <- `actions/code/annotation.16`
+  - `mime/resource-file` <- `mime/resource-file`, `actions/window/window.16`, `actions/view/preview.16`, `mime/document.16`
+  - `mime/schema` <- `mime/schema.16`
+  - `mime/script-file` <- `mime/script-file.16`
+  - `mime/signature-file` <- `mime/signature.16`
+  - `mime/symbol-file` <- `mime/symbol-file`, `mime/file.16`
+  - `mime/text-file` <- `mime/text-file.16`
+  - `mime/unknown-file` <- `network/cookie`, `mime/document.16`
+  - `mime/virtual-machine-file` <- `mime/application-x-smb-workgroup.16`
+  - `mime/xml` <- `mime/xml.16`
+  - The sister has no 16 px version of nine of them, so these were laid out here: `archive` and `brackets` are the master, scaled; `symbol-file`, `unknown-file` and `resource-file` put parts of the master on the sister's 16 px page or window; `anonymous-method`, `constructor` and `delegate` use the 16 px cube of `code-function` in the master's colours; `certificate` is redrawn with fewer lines, with the master's seal.
+  - `text-file`, `config-file` and `anonymous-method` are enlarged to the full 15 px.
+- **Shadow:** built in, one per object: 0.030625 × (width + height). The sister's internal shadows are left out.
+- **Mappings:** 251, all paths of R01 except `/progress/pause.svg`. `settings-file` is merged into `config-file`.
+- **Verification:** `check-icon.py --ai` before the shadow: 0 errors for all 34. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** strokes of 1 px in the sister's file page, and of 0.3 to 0.5 px in small parts.
+- **Open issues:** `/progress/pause.svg` was mapped to the class icon, which can't be meant; map it to the pause icon when that is brought over. Until then the `class` line of R01 stays open.
+
 ### 2026-12-27 — all 585 old icons — deleted, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

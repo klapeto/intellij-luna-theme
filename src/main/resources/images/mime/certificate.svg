@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/mime/certificate.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="paper-blur" x="-0.1274" y="-0.1737" width="1.2548" height="1.3475">
+   <feGaussianBlur stdDeviation="0.7963" />
+  </filter>
+  <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66cc66;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009933;stop-opacity:1" />
+  </linearGradient>
+  <filter id="seal-blur" x="-0.1948" y="-0.1180" width="1.3895" height="1.2361">
+   <feGaussianBlur stdDeviation="0.4058" />
+  </filter>
+  <linearGradient id="seal38-linearGradient16">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="seal38-stop16" />
+   <stop style="stop-color:#990000;stop-opacity:1" offset="1" id="seal38-stop17" />
+  </linearGradient>
+  <linearGradient id="seal38-linearGradient54290">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="seal38-stop54286" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="seal38-stop54288" />
+  </linearGradient>
+  <linearGradient id="seal38-linearGradient37821">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="seal38-stop37817" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="1" id="seal38-stop37819" />
+  </linearGradient>
+  <linearGradient id="seal38-linearGradient28">
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="0" id="seal38-stop27" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="seal38-stop28" />
+  </linearGradient>
+  <linearGradient xlink:href="#seal38-linearGradient28" id="seal38-linearGradient16425-9-3" x1="189.562" y1="62.904121" x2="196.07362" y2="71.12999" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.1822237,0,0,1.1822237,-192.20848,-60.43317)" />
+  <linearGradient xlink:href="#seal38-linearGradient16" id="seal38-linearGradient17-2" x1="188.47845" y1="63.134968" x2="197.1958" y2="71.1922" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.1822237,0,0,1.1822237,-192.20848,-60.43317)" />
+  <linearGradient xlink:href="#seal38-linearGradient37821" id="seal38-linearGradient37823-7-2" x1="194.5677" y1="68.5" x2="191.5677" y2="65.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0808046,0,0,1.0808046,-172.62771,-53.638088)" />
+  <linearGradient xlink:href="#seal38-linearGradient54290" id="seal38-linearGradient54292-5-9" x1="191.0677" y1="65" x2="195.0677" y2="69" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0808046,0,0,1.0808046,-172.62771,-53.638088)" />
+  <linearGradient xlink:href="#seal38-linearGradient28" id="seal38-linearGradient7" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.96004467,0,0,0.96004467,-20.395649,-15.547275)" x1="42.70414" y1="42.125904" x2="48.483345" y2="42.125904" />
+  <linearGradient xlink:href="#seal38-linearGradient16" id="seal38-linearGradient8" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.96004467,0,0,0.96004467,-20.395649,-15.547275)" x1="41.81797" y1="40.319279" x2="48.479061" y2="40.319279" />
+ </defs>
+ <g id="paper-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#paper-blur)">
+  <g>
+   <path d="M.5,2.5 h14 v10 h-14 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="paper">
+  <path d="M.5,2.5 h14 v10 h-14 z" style="fill:url(#pg);stroke:#009933;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M1.5,3.5 h12 v8 h-12 z" style="fill:#ffffff;stroke:#99ccff;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M7,5.5 h5.5 M7,7.5 h4" style="fill:none;stroke:#0066cc;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  <path d="M7,10 q1,-1.4 2,0 t2,0 t1.6,-.4" style="fill:none;stroke:#003399;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+ </g>
+ <g id="seal-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#seal-blur)">
+  <g>
+   <g transform="translate(4.1000,8.5000) scale(0.59524,0.59524) translate(-10.9200,-19.0000)">
+    <g transform="translate(-12.567709)">
+     <g>
+      <path d="m 26.203467,16.047812 c -0.63339,3.967428 -0.659143,7.067932 0.833375,9.284154 -1.521401,-0.542242 -3.20013,-2.046057 -3.521361,-4.527499 -0.321231,2.456983 -1.99996,3.960798 -3.521361,4.50304 1.492518,-2.216222 1.466765,-5.316726 0.833375,-9.284154" style="fill:#000000;stroke:#000000;stroke-width:0.504;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      <g transform="matrix(0.55224428,0,0,0.55224428,3.6121815,5.994825)" style="stroke-width:0.90539643;stroke-dasharray:none">
+       <circle cx="36.040752" cy="18.775827" r="7.0933356" style="fill:#000000;stroke:#000000;stroke-width:0.91264;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="seal">
+  <g transform="translate(4.1000,8.5000) scale(0.59524,0.59524) translate(-10.9200,-19.0000)">
+   <g transform="translate(-12.567709)" id="seal38-layer1">
+    <g id="seal38-g8">
+     <path style="fill:url(#seal38-linearGradient7);stroke:url(#seal38-linearGradient8);stroke-width:0.504;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 26.203467,16.047812 c -0.63339,3.967428 -0.659143,7.067932 0.833375,9.284154 -1.521401,-0.542242 -3.20013,-2.046057 -3.521361,-4.527499 -0.321231,2.456983 -1.99996,3.960798 -3.521361,4.50304 1.492518,-2.216222 1.466765,-5.316726 0.833375,-9.284154" id="seal38-path1-9-2" />
+     <g id="seal38-g28" style="stroke-width:0.90539643;stroke-dasharray:none" transform="matrix(0.55224428,0,0,0.55224428,3.6121815,5.994825)">
+      <circle style="fill:url(#seal38-linearGradient16425-9-3);fill-opacity:1;fill-rule:evenodd;stroke:url(#seal38-linearGradient17-2);stroke-width:0.91264;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="seal38-path1188-6-1" cx="36.040752" cy="18.775827" r="7.0933356" />
+      <circle style="fill:url(#seal38-linearGradient37823-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#seal38-linearGradient54292-5-9);stroke-width:0.91264;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="seal38-path1393-7-8" cx="36.040752" cy="18.775827" r="3.2424135" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

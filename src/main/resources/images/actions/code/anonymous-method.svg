@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/anonymous-method.svg -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/code-function.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="method-blur" x="-0.1360" y="-0.1600" width="1.2719" height="1.3199">
+   <feGaussianBlur stdDeviation="0.8498" />
+  </filter>
+  <linearGradient id="method43-linearGradient2">
+   <stop id="method43-stop1" offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop id="method43-stop2" offset="1" style="stop-color:#8a99ae;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="104.00002" x2="117.91624" y1="104.00002" x1="66.917679" id="method43-linearGradient1830" xlink:href="#method43-linearGradient2" gradientTransform="matrix(0.05882519,0,0,0.05882519,10.631264,-0.61782071)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="136.00003" x2="119.48465" y1="136.00003" x1="34.487045" id="method43-linearGradient1838" xlink:href="#method43-linearGradient2" gradientTransform="matrix(0.05882519,0,0,0.05882519,10.539002,-0.50022738)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="175.74673" x2="110.98045" y1="175.74673" x1="42.982368" id="method43-linearGradient1846" xlink:href="#method43-linearGradient2" gradientTransform="matrix(0.05882519,0,0,0.05882519,11.039263,-0.83833467)" />
+ </defs>
+ <g id="method-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#method-blur)">
+  <g>
+   <g transform="translate(7.5,7.5) scale(1.07143) translate(-7.0000,-7.8400)">
+    <g>
+     <g transform="translate(-12.567709)">
+      <path d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      <path d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      <path d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      <path d="m 14.567709,5.5 h 3" style="fill:none;stroke:#000000;stroke-width:0.93333;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      <path d="m 12.567709,7.5 h 5" style="fill:none;stroke:#000000;stroke-width:0.93333;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      <path d="m 13.567709,9.5 h 4" style="fill:none;stroke:#000000;stroke-width:0.93333;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="method">
+  <g transform="translate(7.5,7.5) scale(1.07143) translate(-7.0000,-7.8400)">
+   <g>
+    <g id="method43-layer1" transform="translate(-12.567709)">
+     <path id="method43-path1781" d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#ccc7cc;fill-opacity:1;stroke:#a1a1a1;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="method43-path1779" d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#a1a1a1;fill-opacity:1;stroke:#6d6c6d;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="method43-path1777" d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#6d6c6d;fill-opacity:1;stroke:#333399;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="method43-path1783" d="m 14.567709,5.5 h 3" style="fill:none;stroke:url(#method43-linearGradient1830);stroke-width:0.93333;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path style="fill:none;stroke:url(#method43-linearGradient1838);stroke-width:0.93333;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 12.567709,7.5 h 5" id="method43-path1783-7" />
+     <path id="method43-path1783-7-9" d="m 13.567709,9.5 h 4" style="fill:none;stroke:url(#method43-linearGradient1846);stroke-width:0.93333;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/code-class.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1495" y="-0.1446" width="1.2991" height="1.2891">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back40-linearGradient1217">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="back40-stop1213" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="back40-stop1215" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient1211">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="back40-stop1207" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="back40-stop1209" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient1172">
+   <stop id="back40-stop1168" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="back40-stop1170" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient1166">
+   <stop id="back40-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="back40-stop1164" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient1125">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="back40-stop1121" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="back40-stop1123" />
+  </linearGradient>
+  <linearGradient id="back40-linearGradient1117">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="back40-stop1113" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="back40-stop1115" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="123.19199" x2="20.958782" y1="123.1142" x1="-19.166828" id="back40-linearGradient1226-7-2" xlink:href="#back40-linearGradient1211" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="133.46864" x2="24.762819" y1="131.37627" x1="-22.381079" id="back40-linearGradient1218-3-8" xlink:href="#back40-linearGradient1217" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient xlink:href="#back40-linearGradient1125" id="back40-linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#back40-linearGradient1117" id="back40-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#back40-linearGradient1172" id="back40-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#back40-linearGradient1166" id="back40-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <path d="M 16.067709,3.7081613 V 12.5 h 6" style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;fill-rule:evenodd" />
+    <path d="m 16.721192,5.75 h 4.846517" style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;fill-rule:evenodd" />
+    <rect width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <rect width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <rect y="23.642557" x="5.7927289" height="3.3040991" width="5.4688535" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.567709)" id="back40-layer1">
+   <path style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="M 16.067709,3.7081613 V 12.5 h 6" id="back40-path1" />
+   <path style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="m 16.721192,5.75 h 4.846517" id="back40-path2" />
+   <rect style="fill:url(#back40-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#back40-linearGradient1218-3-8);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back40-rect1134-6-2" width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" />
+   <rect style="fill:url(#back40-linearGradient1);fill-opacity:1;fill-rule:evenodd;stroke:url(#back40-linearGradient2);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back40-rect1134-3" width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+   <rect y="23.642557" x="5.7927289" height="3.3040991" width="5.4688535" id="back40-rect1134-6-1" style="fill:url(#back40-linearGradient3);fill-opacity:1;fill-rule:evenodd;stroke:url(#back40-linearGradient4);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+  </g>
+ </g>
+</svg>

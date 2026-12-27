@@ -56,7 +56,10 @@ option), and `<scratch>` a temporary directory outside the repository.
    (`B render D03`, `B link`, `B done`) are for its own list: use
    `check-icon.py` and `render-icon.sh` from its `create-icon.md` instead. Run
    nothing else with Inkscape or Krita while it renders.
-5. **Bring them here.** Copy each `.16.svg` to `<scratch>/svg/<name>.16.svg`,
+5. **Bring them here.** Use the library [icon_port.py](icon_port.py) from a
+   throwaway script; its docstring has an example. It leaves out what you name in
+   `drop`, runs the checks, adds the shadows and makes a review sheet. In detail:
+   Copy each `.16.svg` to `<scratch>/svg/<name>.16.svg`,
    leave out the sister's internal shadows, and check it as described in
    AGENTS.md ("Checking"). Add the shadows, look at the final SVGs at 16 and 64 px next to
    existing icons, and copy them to `src/main/resources/images/<folder>/<name>.svg`

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/mime/header-file.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1654" y="-0.1323" width="1.3308" height="1.2646">
+   <feGaussianBlur stdDeviation="0.8269" />
+  </filter>
+  <linearGradient id="back5-linearGradient1922" x1="-38.932" x2="-38.932" y1="21.5" y2="8" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#6e7bae" offset="0" />
+   <stop stop-color="#87a9dc" offset="1" />
+  </linearGradient>
+  <linearGradient id="back5-linearGradient10737" x1="-37.932" x2="-28.932" y1="22" y2="22" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#9dadd9" offset="0" />
+   <stop stop-color="#8b8eb8" offset="1" />
+  </linearGradient>
+  <linearGradient id="back5-linearGradient19558" x1="-27.932" x2="-27.932" y1="21" y2="11.5" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#a5bdee" offset="0" />
+   <stop stop-color="#bac9f4" offset="1" />
+  </linearGradient>
+  <linearGradient id="back5-linearGradient26952" x1="8.0956" x2="7.2706" y1="1.4188" y2=".45848" gradientTransform="matrix(1.5872 0 0 1.5872 -42.561 7.9305)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#2da8ff" offset="0" />
+   <stop stop-color="#74c0ff" offset="1" />
+  </linearGradient>
+  <linearGradient id="back5-linearGradient32816" x1="-28.683" x2="-38.225" y1="21.128" y2="9.0369" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#9cf" offset="0" />
+   <stop stop-color="#fff" offset="1" />
+  </linearGradient>
+  <linearGradient id="back5-linearGradient33220" x1="-30.932" x2="-28.932" y1="11" y2="11" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#ccd5ff" offset="0" />
+   <stop stop-color="#aab3f5" offset="1" />
+  </linearGradient>
+  <linearGradient id="back5-linearGradient57243" x1="-31.156" x2="-28.432" y1="10.5" y2="10.5" gradientTransform="translate(0 -.25)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#0096fc" offset="0" />
+   <stop stop-color="#0068ce" offset="1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.568)">
+    <g transform="translate(54.006 -7.4946)">
+     <path d="m-38.932 8h8.5041l2.4959 3.1204v10.88h-11z" stop-color="#000000" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+     <g style="stroke-width:1px;stroke-linecap:round">
+      <path d="m-27.932 22v-11" style="fill:none;stroke:#000000" />
+      <path d="m-38.932 22h11" style="fill:none;stroke:#000000" />
+      <path d="m-30.432 8h-8.5v14" style="fill:none;stroke:#000000" />
+      <path d="m-30.432 8 2.5 3" style="fill:none;stroke:#000000" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.568)">
+   <g transform="translate(54.006 -7.4946)">
+    <path d="m-38.932 8h8.5041l2.4959 3.1204v10.88h-11z" fill="url(#back5-linearGradient32816)" fill-rule="evenodd" stop-color="#000000" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="m-31.432 8.1405v2.8595h3.5l-3.0801-2.8595z" fill="url(#back5-linearGradient26952)" />
+    <path d="m-31.432 10.25h3" fill="none" stroke="url(#back5-linearGradient57243)" stroke-width=".5" />
+    <path d="m-27.932 11h-3.5" fill="#aab3f5" stroke="url(#back5-linearGradient33220)" stroke-width="1px" />
+    <g fill="none" stroke-linecap="round" stroke-width="1px">
+     <path d="m-27.932 22v-11" stroke="url(#back5-linearGradient19558)" />
+     <path d="m-38.932 22h11" stroke="url(#back5-linearGradient10737)" />
+     <path d="m-30.432 8h-8.5v14" stroke="url(#back5-linearGradient1922)" />
+     <path d="m-30.432 8 2.5 3" stroke="#87a9dc" />
+    </g>
+   </g>
+   <path d="m19.484 6.4251c0.27245-0.30838 0.74251-0.46108 1.4162-0.46108 1.3802 0 2.0719 0.74551 2.0719 2.2365v3.7994h-1.4162v-3.7575c0-0.39521-0.05988-0.66766-0.18264-0.81437-0.11976-0.1497-0.32934-0.22455-0.62275-0.22455-0.42814 0-0.8503 0.24551-1.2665 0.73653v4.0599h-1.4162v-8h1.4162z" fill="#06c" fill-rule="evenodd" stroke-linejoin="round" stroke-width=".084498" />
+  </g>
+ </g>
+</svg>

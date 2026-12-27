@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/constant.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1321" y="-0.1658" width="1.2641" height="1.3315">
+   <feGaussianBlur stdDeviation="0.8116" />
+  </filter>
+  <linearGradient id="back42-linearGradient1842">
+   <stop style="stop-color:#015fcf;stop-opacity:1" offset="0" id="back42-stop1838" />
+   <stop style="stop-color:#014398;stop-opacity:1" offset="1" id="back42-stop1840" />
+  </linearGradient>
+  <linearGradient id="back42-linearGradient16226">
+   <stop style="stop-color:#01429d;stop-opacity:1" offset="0" id="back42-stop16222" />
+   <stop style="stop-color:#75a4fd;stop-opacity:1" offset="1" id="back42-stop16224" />
+  </linearGradient>
+  <linearGradient id="back42-linearGradient1533">
+   <stop style="stop-color:#6699ff;stop-opacity:1" offset="0" id="back42-stop1529" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back42-stop1531" />
+  </linearGradient>
+  <linearGradient xlink:href="#back42-linearGradient1533" id="back42-linearGradient1535" x1="75.717888" y1="83.794861" x2="68.388222" y2="78.297607" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.6371824,0,0,1.6371824,-97.896289,-124.68747)" />
+  <linearGradient xlink:href="#back42-linearGradient16226" id="back42-linearGradient16228" x1="76.328697" y1="84.100266" x2="68.082825" y2="77.99221" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.6371824,0,0,1.6371824,-97.896289,-124.68747)" />
+  <linearGradient xlink:href="#back42-linearGradient1842" id="back42-linearGradient42772" gradientUnits="userSpaceOnUse" x1="118.1537" y1="121.5492" x2="163.5937" y2="121.5492" gradientTransform="matrix(0.08802817,0,0,0.08802817,7.6668551,-1.199754)" />
+  <linearGradient xlink:href="#back42-linearGradient1842" id="back42-linearGradient2332" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.08802817,0,0,0.08802817,7.6668551,-4.199754)" x1="118.1537" y1="121.5492" x2="163.5937" y2="121.5492" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-12.567709)">
+    <rect width="14" height="11" x="13.067709" y="2.5" ry="1.25" rx="1.25" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.567709)" id="back42-layer1">
+   <rect style="fill:url(#back42-linearGradient1535);fill-opacity:1;fill-rule:evenodd;stroke:url(#back42-linearGradient16228);stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back42-rect1447" width="14" height="11" x="13.067709" y="2.5" ry="1.25" rx="1.25" />
+   <path style="fill:none;stroke:url(#back42-linearGradient42772);stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 17.567709,9.5 h 5" id="back42-path1516-5" />
+   <path style="fill:none;stroke:url(#back42-linearGradient2332);stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 17.567709,6.5 h 5" id="back42-path1516-5-7" />
+  </g>
+ </g>
+</svg>
