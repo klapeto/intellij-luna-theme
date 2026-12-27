@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — D02, editor actions and window layout: 37 icons, 71 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D02"
+- **New designs, 34:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/build/rebuild`, `actions/code/bulb-error`, `actions/code/bulb-error-off`, `actions/code/drop-frame`, `actions/code/radar`, `actions/code/radar-off`, `actions/code/refactor-code`, `actions/edit/find-and-replace`, `actions/player/play-backward`, `actions/run/profile`, `actions/run/profile-blue`, `actions/run/profile-red`, `actions/run/profile-yellow`, `actions/run/rerun`, `actions/text/preserve-case`, `actions/window/move-to-corner`, `actions/window/window-minimap`, `actions/window/window-pane-bottom-left`, `actions/window/window-pane-bottom-right`, `actions/window/window-pane-center`, `actions/window/window-pane-left`, `actions/window/window-pane-left-bottom`, `actions/window/window-pane-left-top`, `actions/window/window-pane-right`, `actions/window/window-pane-right-bottom`, `actions/window/window-pane-right-top`, `actions/window/window-pane-top-left`, `actions/window/window-pane-top-right`, `actions/window/window-popup-bottom-left`, `actions/window/window-popup-bottom-right`, `actions/window/window-popup-top-left`, `actions/window/window-popup-top-right`, `places/folder-module`, `places/folder-project`. `rebuild` is in the sister's `actions/code/`.
+- **Pictures the sister already had, 3:** `actions/window/view-split-top-bottom`, `actions/text/format-indent-more`, `actions/flag/flag-yellow`.
+- **Based on:** each SVG names its source.
+- **Outer shadow:** none for `refactor-code`, `preserve-case` and `format-indent-more` (lines and letters). Internal shadow, blurred: `profile*`, `bulb-error*`, `find-and-replace`, as in the sister's masters.
+- **Corrected, 4 mappings:** `/actions/moveToBottomLeft.svg` and `/actions/moveToLeftBottom.svg` with their New UI versions showed `window-minimize`; they now show `window-pane-bottom-left` and `window-pane-left-bottom`, like the other positions.
+- **Mapped:**
+  - `actions/build/rebuild`: `/actions/rebuild.svg`, `/expui/build/rebuild.svg`, `/icons/rebuildResource.svg`
+  - `actions/code/bulb-error`: `/actions/quickfixBulb.svg`, `/expui/codeInsight/quickfixBulb.svg`
+  - `actions/code/bulb-error-off`: `/actions/quickfixOffBulb.svg`, `/expui/codeInsight/quickfixOffBulb.svg`
+  - `actions/code/drop-frame`: `/actions/popFrame.svg`, `/expui/actions/popFrame.svg`
+  - `actions/code/radar`: `/actions/projectWideAnalysisOn.svg`, `/expui/general/projectWideAnalysisOn.svg`
+  - `actions/code/radar-off`: `/actions/projectWideAnalysisOff.svg`, `/expui/general/projectWideAnalysisOff.svg`
+  - `actions/code/refactor-code`: `/actions/refactoringBulb.svg`, `/expui/actions/refactoringBulb.svg`
+  - `actions/edit/find-and-replace`: `/actions/replace.svg`, `/expui/actions/replace.svg`
+  - `actions/file/document-edit`: `/actions/realIntentionBulb.svg`, `/expui/actions/realIntentionBulb.svg`
+  - `actions/flag/flag-yellow`: `/actions/report.svg`, `/expui/actions/report.svg`
+  - `actions/player/play-backward`: `/actions/play_back.svg`, `/icons/expui/playBack.svg`, `/expui/actions/playBack.svg`
+  - `actions/run/profile`: `/actions/profile.svg`, `/expui/run/profile.svg`
+  - `actions/run/profile-blue`: `/actions/profileBlue.svg`, `/expui/actions/profileBlue.svg`
+  - `actions/run/profile-red`: `/actions/profileRed.svg`, `/expui/actions/profileRed.svg`
+  - `actions/run/profile-yellow`: `/actions/profileYellow.svg`, `/expui/actions/profileYellow.svg`
+  - `actions/run/rerun`: `/actions/rerun.svg`, `/expui/run/rerun.svg`, `/icons/restartResourceWithoutDebugger.svg`
+  - `actions/text/format-indent-more`: `/actions/reformatCode.svg`, `/expui/actions/reformatCode.svg`
+  - `actions/text/preserve-case`: `/actions/preserveCase.svg`, `/actions/preserveCaseHover.svg`, `/expui/inline/preserveCase.svg`, `/actions/preserveCaseSelected.svg`
+  - `actions/window/move-to-corner`: `/actions/move-to-button.svg`, `/expui/actions/moveToButton.svg`
+  - `actions/window/view-split-top-bottom`: `/actions/previewDetailsVertically.svg`, `/expui/general/previewHorizontally.svg`
+  - `actions/window/window-minimap`: `/actions/minimap.svg`, `/expui/actions/minimap.svg`
+  - `actions/window/window-pane-bottom-right`: `/actions/moveToBottomRight.svg`, `/expui/actions/moveToBottomRight.svg`
+  - `actions/window/window-pane-center`: `/expui/actions/moveToLeftSideBySide.svg`, `/expui/actions/moveToRightSideBySide.svg`
+  - `actions/window/window-pane-left`: `/expui/actions/moveToLeft.svg`
+  - `actions/window/window-pane-left-top`: `/actions/moveToLeftTop.svg`, `/expui/actions/moveToLeftTop.svg`
+  - `actions/window/window-pane-right`: `/expui/actions/moveToRight.svg`
+  - `actions/window/window-pane-right-bottom`: `/actions/moveToRightBottom.svg`, `/expui/actions/moveToRightBottom.svg`
+  - `actions/window/window-pane-right-top`: `/actions/moveToRightTop.svg`, `/expui/actions/moveToRightTop.svg`
+  - `actions/window/window-pane-top-left`: `/actions/moveToTopLeft.svg`
+  - `actions/window/window-pane-top-right`: `/actions/moveToTopRight.svg`
+  - `actions/window/window-popup-bottom-left`: `/expui/actions/notificationsBottomLeft.svg`
+  - `actions/window/window-popup-bottom-right`: `/expui/actions/notificationsBottomRight.svg`
+  - `actions/window/window-popup-top-left`: `/expui/actions/notificationsTopLeft.svg`
+  - `actions/window/window-popup-top-right`: `/expui/actions/notificationsTopRight.svg`
+  - `devices/cpu`: `/actions/profileCPU.svg`, `/expui/actions/profileCPU.svg`
+  - `places/folder-module`: `/actions/moduleDirectory.svg`
+  - `places/folder-project`: `/actions/projectDirectory.svg`, `/expui/actions/projectDirectory.svg`
+  - `status/audio/sound-medium`: `/expui/actions/playSound.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; drawn with the SVG engine of the installed Rider; all 1,955 targets exist and no other mapping changed. Not tried in a running IDE.
+- **Correction the same day:** the maintainer (klapeto) edited the sister's `actions/window/view-split-top-bottom.16.svg`, because the grey lines looked blurry at 16 px: the lines and the bar now lie inside whole pixel rows. The icon here was built again from it.
+- **Open issues:** none.
+
 ### 2026-12-27 — D01, editor actions: 29 icons, 67 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

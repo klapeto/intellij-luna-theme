@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/text/preserve-case.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back39-arrow97-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back39-first">
+   <g transform="translate(3.7000,11.5327) scale(0.27925,0.27925) translate(-13.2500,-33.2500)">
+    <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.037458,0,0,0.037458,-0.366,45.634)" style="fill:#000000;stroke:none" />
+   </g>
+  </g>
+  <g id="back39-second">
+   <g transform="translate(11.3000,11.5327) scale(0.27925,0.27925) translate(-13.2500,-33.2500)">
+    <path d="M 208.98437,-35.644531 V 0 H 9.765625 V -35.644531 L 58.59375,-48.828125 291.50391,-660.15625 h 141.60156 l 231.93359,611.328125 49.80469,13.183594 V 0 H 423.33984 v -35.644531 l 75.6836,-13.183594 -62.5,-169.433595 H 185.05859 L 125,-48.828125 Z M 312.98828,-561.52344 205.07812,-271.97266 h 212.89063 z" transform="matrix(0.037458,0,0,0.037458,-0.366,45.634)" style="fill:#000000;stroke:none" />
+   </g>
+  </g>
+  <g id="back39-arrow">
+   <g transform="translate(7.5000,3.0000) scale(0.05556,0.05556) translate(-50.5000,-50.0000)">
+    <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:url(#back39-arrow97-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

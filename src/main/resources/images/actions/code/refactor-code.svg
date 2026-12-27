@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/refactor-code.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back37-class79-linearGradient1217">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="back37-class79-stop1213" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="back37-class79-stop1215" />
+  </linearGradient>
+  <linearGradient id="back37-class79-linearGradient1211">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="back37-class79-stop1207" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="back37-class79-stop1209" />
+  </linearGradient>
+  <linearGradient id="back37-class79-linearGradient1172">
+   <stop id="back37-class79-stop1168" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="back37-class79-stop1170" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back37-class79-linearGradient1166">
+   <stop id="back37-class79-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="back37-class79-stop1164" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back37-class79-linearGradient1125">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="back37-class79-stop1121" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="back37-class79-stop1123" />
+  </linearGradient>
+  <linearGradient id="back37-class79-linearGradient1117">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="back37-class79-stop1113" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="back37-class79-stop1115" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="123.19199" x2="20.958782" y1="123.1142" x1="-19.166828" id="back37-class79-linearGradient1226-7-2" xlink:href="#back37-class79-linearGradient1211" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="133.46864" x2="24.762819" y1="131.37627" x1="-22.381079" id="back37-class79-linearGradient1218-3-8" xlink:href="#back37-class79-linearGradient1217" gradientTransform="matrix(0.13590484,0,0,0.13590484,8.7417145,-3.8839915)" />
+  <linearGradient xlink:href="#back37-class79-linearGradient1125" id="back37-class79-linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#back37-class79-linearGradient1117" id="back37-class79-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,13.104106,5.4441549)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#back37-class79-linearGradient1172" id="back37-class79-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#back37-class79-linearGradient1166" id="back37-class79-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.11393444,0,0,0.11393444,8.4055986,10.14266)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#back37-pencil80-linearGradient981" id="back37-pencil80-linearGradient922" gradientUnits="userSpaceOnUse" x1="-14.022917" y1="8.4666662" x2="-17.727083" y2="3.8364584" />
+  <linearGradient id="back37-pencil80-linearGradient981">
+   <stop id="back37-pencil80-stop977" offset="0" style="stop-color:#4f9cfc;stop-opacity:1" />
+   <stop id="back37-pencil80-stop979" offset="1" style="stop-color:#dce7ea;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-pencil80-linearGradient989" id="back37-pencil80-linearGradient924" gradientUnits="userSpaceOnUse" x1="1.974402" y1="2.1748035" x2="2.1071296" y2="7.9850941" />
+  <linearGradient id="back37-pencil80-linearGradient989">
+   <stop id="back37-pencil80-stop985" offset="0" style="stop-color:#c7c0c2;stop-opacity:1" />
+   <stop style="stop-color:#f4f4f4;stop-opacity:1" offset="0.5" id="back37-pencil80-stop993" />
+   <stop id="back37-pencil80-stop987" offset="1" style="stop-color:#f4f4f4;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient xlink:href="#back37-pencil80-linearGradient971" id="back37-pencil80-radialGradient973-5" cx="-1.2989341" cy="7.316196" fx="-1.2989341" fy="7.316196" r="3.8953962" gradientTransform="matrix(0.99619469,-0.08715581,0.08371865,0.95690779,-0.61157366,-0.4278903)" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back37-pencil80-linearGradient971">
+   <stop id="back37-pencil80-stop967" offset="0" style="stop-color:#f98329;stop-opacity:1" />
+   <stop style="stop-color:#de6a17;stop-opacity:1" offset="0.52589661" id="back37-pencil80-stop975" />
+   <stop id="back37-pencil80-stop969" offset="1" style="stop-color:#b11d01;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back37-class">
+   <g transform="translate(5.7500,5.9516) scale(0.79566,0.79566) translate(-7.2800,-7.5333)">
+    <g transform="translate(-12.567709)" id="back37-class79-layer1">
+     <path style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="M 16.067709,3.7081613 V 12.5 h 6" id="back37-class79-path1" />
+     <path style="fill:none;fill-rule:evenodd;stroke:#070707;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1" d="m 16.721192,5.75 h 4.846517" id="back37-class79-path2" />
+     <rect style="fill:url(#back37-class79-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#back37-class79-linearGradient1218-3-8);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back37-class79-rect1134-6-2" width="6.5234318" height="3.9412405" x="5.6249962" y="12.219135" rx="0.60555822" ry="0.60555822" transform="rotate(-45)" />
+     <rect style="fill:url(#back37-class79-linearGradient1);fill-opacity:1;fill-rule:evenodd;stroke:url(#back37-class79-linearGradient2);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back37-class79-rect1134-3" width="5.4688535" height="3.3040991" x="10.491236" y="18.94405" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+     <rect y="23.642557" x="5.7927289" height="3.3040991" width="5.4688535" id="back37-class79-rect1134-6-1" style="fill:url(#back37-class79-linearGradient3);fill-opacity:1;fill-rule:evenodd;stroke:url(#back37-class79-linearGradient4);stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="0.50766361" ry="0.50766361" transform="rotate(-45)" />
+    </g>
+   </g>
+  </g>
+  <g id="back37-pencil">
+   <g transform="translate(10.5000,10.9412) scale(0.06893,0.06893) translate(-173.6533,-158.2933)">
+    <g id="back37-pencil80-layer1" transform="translate(-12.567709)">
+     <g transform="matrix(3.8940513,-0.29496687,0.29496687,3.8940513,243.73134,134.25258)" id="back37-pencil80-g1022-1">
+      <path style="fill:#f7e97f;fill-opacity:1;stroke:#9b6900;stroke-width:1.5875;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -28.446101,17.346279 5.824226,-1.60357 -3.836459,-6.0854171 -3.96875,5.1593751" id="back37-pencil80-path963-2" />
+      <g id="back37-pencil80-g995-7" style="opacity:1">
+       <path style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.5875;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1" d="m -30.427084,14.816667 -1.5875,2.116667 0.926043,1.058333 2.513541,-0.79375 c -0.919363,-0.70312 -1.436937,-1.526816 -1.852084,-2.38125 z" id="back37-pencil80-path997-0" />
+       <path style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.5875;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1" d="m -31.0625,14.339844 -1.587891,2.117187 c -0.224128,0.300217 -0.207845,0.716264 0.03906,0.998047 l 1.0166,1.202507 c 0.207457,0.237073 0.535471,0.329039 0.835938,0.234375 l 2.513671,-0.792969 c 0.653136,-0.165898 0.951567,-0.227995 0.951567,-0.227995 -1.116229,-0.490469 -3.149366,-3.418942 -3.112902,-4.377739 0,0 -0.301066,0.391806 -0.656043,0.846587 z" id="back37-pencil80-path999-9" />
+      </g>
+      <path d="M -2.9899677,0.71149517 -21.416521,15.166324 c -1.312228,1.10109 -3.453927,0.709075 -4.783618,-0.875589 -1.329692,-1.584665 -1.343849,-3.761899 -0.03162,-4.8629894 L -7.8052067,-5.0270833" style="fill:url(#back37-pencil80-linearGradient922);fill-opacity:1;stroke:#0066d4;stroke-width:1.58732;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back37-pencil80-path930-5-3" />
+      <path id="back37-pencil80-path930-6" style="fill:url(#back37-pencil80-linearGradient924);fill-opacity:1;stroke:#676767;stroke-width:1.58756;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" transform="rotate(140)" d="m -1.7014885,1.1753426 4.3411591,0.209978 c 1.7129919,0 3.1016462,1.6769582 3.1016462,3.7455911 0,2.0686329 -1.3886543,3.7455912 -3.1016462,3.7455912 l -4.3411591,-0.209978" />
+      <ellipse transform="rotate(140)" cx="-1.6912161" cy="4.9061232" rx="3.1016462" ry="3.7455912" id="back37-pencil80-path930-7-0" style="fill:url(#back37-pencil80-radialGradient973-5);fill-opacity:1;stroke:#950000;stroke-width:1.58756;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

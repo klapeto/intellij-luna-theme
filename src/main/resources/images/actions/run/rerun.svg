@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/run/rerun.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back35-first57-linearGradient13090">
+   <stop style="stop-color:#0d6c00;stop-opacity:1" offset="0" id="back35-first57-stop13086" />
+   <stop style="stop-color:#1acc00;stop-opacity:1" offset="1" id="back35-first57-stop13088" />
+  </linearGradient>
+  <linearGradient id="back35-first57-linearGradient1698">
+   <stop style="stop-color:#129900;stop-opacity:1" offset="0" id="back35-first57-stop1694" />
+   <stop style="stop-color:#9dff7e;stop-opacity:1" offset="1" id="back35-first57-stop1696" />
+  </linearGradient>
+  <linearGradient xlink:href="#back35-first57-linearGradient1698" id="back35-first57-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="translate(-162.49525,-122)" />
+  <linearGradient xlink:href="#back35-first57-linearGradient13090" id="back35-first57-linearGradient13092" x1="147.63657" y1="169.41605" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="translate(-10.520651,6.0706721)" />
+  <linearGradient id="back35-second58-linearGradient13090">
+   <stop style="stop-color:#0d6c00;stop-opacity:1" offset="0" id="back35-second58-stop13086" />
+   <stop style="stop-color:#1acc00;stop-opacity:1" offset="1" id="back35-second58-stop13088" />
+  </linearGradient>
+  <linearGradient id="back35-second58-linearGradient1698">
+   <stop style="stop-color:#129900;stop-opacity:1" offset="0" id="back35-second58-stop1694" />
+   <stop style="stop-color:#9dff7e;stop-opacity:1" offset="1" id="back35-second58-stop1696" />
+  </linearGradient>
+  <linearGradient xlink:href="#back35-second58-linearGradient1698" id="back35-second58-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="translate(-162.49525,-122)" />
+  <linearGradient xlink:href="#back35-second58-linearGradient13090" id="back35-second58-linearGradient13092" x1="147.63657" y1="169.41605" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="translate(-10.520651,6.0706721)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(3.6574,7.5000) scale(0.07234,0.07234) translate(-127.7867,-128.0000)">
+    <g transform="translate(-12.567709)">
+     <path d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g transform="translate(11.3426,7.5000) scale(0.07234,0.07234) translate(-127.7867,-128.0000)">
+    <g transform="translate(-12.567709)">
+     <path d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back35-first">
+   <g transform="translate(3.6574,7.5000) scale(0.07234,0.07234) translate(-127.7867,-128.0000)">
+    <g transform="translate(-12.567709)" id="back35-first57-layer1">
+     <path style="opacity:1;fill:url(#back35-first57-linearGradient1700);fill-opacity:1;stroke:url(#back35-first57-linearGradient13092);stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" id="back35-first57-path969" />
+    </g>
+   </g>
+  </g>
+  <g id="back35-second">
+   <g transform="translate(11.3426,7.5000) scale(0.07234,0.07234) translate(-127.7867,-128.0000)">
+    <g transform="translate(-12.567709)" id="back35-second58-layer1">
+     <path style="opacity:1;fill:url(#back35-second58-linearGradient1700);fill-opacity:1;stroke:url(#back35-second58-linearGradient13092);stroke-width:5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" id="back35-second58-path969" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

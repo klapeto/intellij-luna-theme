@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3792 | 3792 | 6299 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 292 icons for 1884 IDE paths. The number of D designs is an upper limit: many
+Already done: 330 icons for 1955 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -79,7 +79,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | Batch | Contents | Icons | IDE paths |
 |---|---|---|---|
 | D01 (done) | Editor, actions and general controls (1 of 5) | 39 | 67 |
-| D02 | Editor, actions and general controls (2 of 5) | 39 | 71 |
+| D02 (done) | Editor, actions and general controls (2 of 5) | 39 | 71 |
 | D03 | Editor, actions and general controls (3 of 5) | 40 | 72 |
 | D04 | Editor, actions and general controls (4 of 5) | 39 | 61 |
 | D05 | Editor, actions and general controls (5 of 5) | 40 | 92 |
@@ -221,45 +221,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D02: Editor, actions and general controls (2 of 5)
 
-- [ ] `/actions/minimap.svg`; also: `/expui/actions/minimap.svg`
-- [ ] `/actions/moduleDirectory.svg`
-- [ ] `/actions/move-to-button.svg` (12×12); also: `/expui/actions/moveToButton.svg`
-- [ ] `/actions/moveToBottomRight.svg`; also: `/expui/actions/moveToBottomRight.svg`
-- [ ] `/expui/actions/moveToLeft.svg`
-- [ ] `/expui/actions/moveToLeftSideBySide.svg`
-- [ ] `/actions/moveToLeftTop.svg`; also: `/expui/actions/moveToLeftTop.svg`
-- [ ] `/expui/actions/moveToRight.svg`
-- [ ] `/actions/moveToRightBottom.svg`; also: `/expui/actions/moveToRightBottom.svg`
-- [ ] `/expui/actions/moveToRightSideBySide.svg`
-- [ ] `/actions/moveToRightTop.svg`; also: `/expui/actions/moveToRightTop.svg`
-- [ ] `/actions/moveToTopLeft.svg`
-- [ ] `/actions/moveToTopRight.svg`
-- [ ] `/expui/actions/notificationsBottomLeft.svg`
-- [ ] `/expui/actions/notificationsBottomRight.svg`
-- [ ] `/expui/actions/notificationsTopLeft.svg`
-- [ ] `/expui/actions/notificationsTopRight.svg`
-- [ ] `/actions/play_back.svg`; also: `/icons/expui/playBack.svg`, `/expui/actions/playBack.svg`
-- [ ] `/expui/actions/playSound.svg`
-- [ ] `/actions/popFrame.svg`; also: `/expui/actions/popFrame.svg`
-- [ ] `/actions/preserveCase.svg`; also: `/actions/preserveCaseHover.svg`, `/expui/inline/preserveCase.svg`, `/actions/preserveCaseSelected.svg`
-- [ ] `/actions/previewDetailsVertically.svg`; also: `/expui/general/previewHorizontally.svg`
-- [ ] `/actions/profile.svg`; also: `/expui/run/profile.svg`
-- [ ] `/actions/profileBlue.svg`; also: `/expui/actions/profileBlue.svg`
-- [ ] `/actions/profileCPU.svg`; also: `/expui/actions/profileCPU.svg`
-- [ ] `/actions/profileRed.svg`; also: `/expui/actions/profileRed.svg`
-- [ ] `/actions/profileYellow.svg`; also: `/expui/actions/profileYellow.svg`
-- [ ] `/actions/projectDirectory.svg`; also: `/expui/actions/projectDirectory.svg`
-- [ ] `/actions/projectWideAnalysisOff.svg`; also: `/expui/general/projectWideAnalysisOff.svg`
-- [ ] `/actions/projectWideAnalysisOn.svg`; also: `/expui/general/projectWideAnalysisOn.svg`
-- [ ] `/actions/quickfixBulb.svg`; also: `/expui/codeInsight/quickfixBulb.svg`
-- [ ] `/actions/quickfixOffBulb.svg`; also: `/expui/codeInsight/quickfixOffBulb.svg`
-- [ ] `/actions/realIntentionBulb.svg`; also: `/expui/actions/realIntentionBulb.svg`
-- [ ] `/actions/rebuild.svg`; also: `/expui/build/rebuild.svg`, `/icons/rebuildResource.svg`
-- [ ] `/actions/refactoringBulb.svg`; also: `/expui/actions/refactoringBulb.svg`
-- [ ] `/actions/reformatCode.svg`; also: `/expui/actions/reformatCode.svg`
-- [ ] `/actions/replace.svg`; also: `/expui/actions/replace.svg`
-- [ ] `/actions/report.svg` (14×14); also: `/expui/actions/report.svg`; sister: actions/file/report
-- [ ] `/actions/rerun.svg`; also: `/expui/run/rerun.svg`, `/icons/restartResourceWithoutDebugger.svg`
+- [x] `/actions/minimap.svg`; also: `/expui/actions/minimap.svg`
+- [x] `/actions/moduleDirectory.svg`
+- [x] `/actions/move-to-button.svg` (12×12); also: `/expui/actions/moveToButton.svg`
+- [x] `/actions/moveToBottomRight.svg`; also: `/expui/actions/moveToBottomRight.svg`
+- [x] `/expui/actions/moveToLeft.svg`
+- [x] `/expui/actions/moveToLeftSideBySide.svg`
+- [x] `/actions/moveToLeftTop.svg`; also: `/expui/actions/moveToLeftTop.svg`
+- [x] `/expui/actions/moveToRight.svg`
+- [x] `/actions/moveToRightBottom.svg`; also: `/expui/actions/moveToRightBottom.svg`
+- [x] `/expui/actions/moveToRightSideBySide.svg`
+- [x] `/actions/moveToRightTop.svg`; also: `/expui/actions/moveToRightTop.svg`
+- [x] `/actions/moveToTopLeft.svg`
+- [x] `/actions/moveToTopRight.svg`
+- [x] `/expui/actions/notificationsBottomLeft.svg`
+- [x] `/expui/actions/notificationsBottomRight.svg`
+- [x] `/expui/actions/notificationsTopLeft.svg`
+- [x] `/expui/actions/notificationsTopRight.svg`
+- [x] `/actions/play_back.svg`; also: `/icons/expui/playBack.svg`, `/expui/actions/playBack.svg`
+- [x] `/expui/actions/playSound.svg`
+- [x] `/actions/popFrame.svg`; also: `/expui/actions/popFrame.svg`
+- [x] `/actions/preserveCase.svg`; also: `/actions/preserveCaseHover.svg`, `/expui/inline/preserveCase.svg`, `/actions/preserveCaseSelected.svg`
+- [x] `/actions/previewDetailsVertically.svg`; also: `/expui/general/previewHorizontally.svg`
+- [x] `/actions/profile.svg`; also: `/expui/run/profile.svg`
+- [x] `/actions/profileBlue.svg`; also: `/expui/actions/profileBlue.svg`
+- [x] `/actions/profileCPU.svg`; also: `/expui/actions/profileCPU.svg`
+- [x] `/actions/profileRed.svg`; also: `/expui/actions/profileRed.svg`
+- [x] `/actions/profileYellow.svg`; also: `/expui/actions/profileYellow.svg`
+- [x] `/actions/projectDirectory.svg`; also: `/expui/actions/projectDirectory.svg`
+- [x] `/actions/projectWideAnalysisOff.svg`; also: `/expui/general/projectWideAnalysisOff.svg`
+- [x] `/actions/projectWideAnalysisOn.svg`; also: `/expui/general/projectWideAnalysisOn.svg`
+- [x] `/actions/quickfixBulb.svg`; also: `/expui/codeInsight/quickfixBulb.svg`
+- [x] `/actions/quickfixOffBulb.svg`; also: `/expui/codeInsight/quickfixOffBulb.svg`
+- [x] `/actions/realIntentionBulb.svg`; also: `/expui/actions/realIntentionBulb.svg`
+- [x] `/actions/rebuild.svg`; also: `/expui/build/rebuild.svg`, `/icons/rebuildResource.svg`
+- [x] `/actions/refactoringBulb.svg`; also: `/expui/actions/refactoringBulb.svg`
+- [x] `/actions/reformatCode.svg`; also: `/expui/actions/reformatCode.svg`
+- [x] `/actions/replace.svg`; also: `/expui/actions/replace.svg`
+- [x] `/actions/report.svg` (14×14); also: `/expui/actions/report.svg`; sister: actions/file/report
+- [x] `/actions/rerun.svg`; also: `/expui/run/rerun.svg`, `/icons/restartResourceWithoutDebugger.svg`
 
 ## D03: Editor, actions and general controls (3 of 5)
 
