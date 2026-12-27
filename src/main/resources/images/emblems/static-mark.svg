@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-left -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/static.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="static-mark-blur" x="-0.1404" y="-0.1542" width="1.2809" height="1.3084">
+   <feGaussianBlur stdDeviation="0.4096" />
+  </filter>
+  <linearGradient id="static-mark46-linearGradient16226">
+   <stop style="stop-color:#01429d;stop-opacity:1" offset="0" id="static-mark46-stop16222" />
+   <stop style="stop-color:#75a4fd;stop-opacity:1" offset="1" id="static-mark46-stop16224" />
+  </linearGradient>
+  <linearGradient id="static-mark46-linearGradient1533">
+   <stop style="stop-color:#6699ff;stop-opacity:1" offset="0" id="static-mark46-stop1529" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="static-mark46-stop1531" />
+  </linearGradient>
+  <linearGradient xlink:href="#static-mark46-linearGradient1533" id="static-mark46-linearGradient1535" x1="72.796852" y1="84.379326" x2="68.481064" y2="80.680077" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.4597574,0,0,1.4597574,-86.048034,-108.52334)" />
+  <linearGradient xlink:href="#static-mark46-linearGradient16226" id="static-mark46-linearGradient16228" x1="73.413391" y1="84.687592" x2="68.481064" y2="80.063538" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.4597574,0,0,1.4597574,-86.048034,-108.52334)" />
+ </defs>
+ <g id="static-mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#static-mark-blur)">
+  <g>
+   <g transform="translate(3.5000,11.8521) scale(0.77663,0.77663) translate(-4.5067,-11.9467)">
+    <g transform="translate(-12.567709)">
+     <rect width="8.1000004" height="7.1999998" x="13.017709" y="8.3500004" ry="1.35" rx="1.35" style="fill:#000000;stroke:#000000;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="static-mark">
+  <g transform="translate(3.5000,11.8521) scale(0.77663,0.77663) translate(-4.5067,-11.9467)">
+   <g transform="translate(-12.567709)" id="static-mark46-layer1">
+    <rect style="fill:url(#static-mark46-linearGradient1535);fill-opacity:1;fill-rule:evenodd;stroke:url(#static-mark46-linearGradient16228);stroke-width:0.9;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="static-mark46-rect1447" width="8.1000004" height="7.1999998" x="13.017709" y="8.3500004" ry="1.35" rx="1.35" />
+    <g aria-label="1" id="static-mark46-text299" style="font-size:7.71666px;line-height:1.25;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman, ';stroke-width:0.964587" transform="matrix(0.9,0,0,0.9,1.2567709,1.6)">
+     <path d="M 18.140054,8.9999962 V 13.22758 h 0.779956 q 0.278824,0 0.395629,0.10927 0.120573,0.105501 0.120573,0.278824 0,0.169556 -0.120573,0.278825 Q 19.198834,14 18.92001,14 h -2.332331 q -0.278824,0 -0.399397,-0.105501 -0.116805,-0.109269 -0.116805,-0.282593 0,-0.169555 0.116805,-0.275056 0.120573,-0.10927 0.399397,-0.10927 h 0.779956 v -3.221554 l -0.689526,0.180859 q -0.165788,0.04522 -0.248681,0.04522 -0.146949,0 -0.256218,-0.116805 -0.105501,-0.1168052 -0.105501,-0.2863607 0,-0.154484 0.07913,-0.2411457 0.07913,-0.09043 0.331575,-0.1582518 z" style="font-weight:bold;font-family:'Courier New';-inkscape-font-specification:'Courier New Bold'" id="static-mark46-path294" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

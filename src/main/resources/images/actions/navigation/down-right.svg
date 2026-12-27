@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/down-right.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="down-right-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="down-right49-linearGradient893">
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" id="down-right49-stop889" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="down-right49-stop891" />
+  </linearGradient>
+  <linearGradient xlink:href="#down-right49-linearGradient893" id="down-right49-linearGradient2524" x1="103" y1="121.19001" x2="73.063965" y2="72.675407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.1339554,0.1339554,-0.1339554,-0.1339554,58.730995,22.522217)" />
+ </defs>
+ <g id="down-right-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#down-right-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.43103,0.43103) translate(-24.2000,-22.2800)">
+    <path d="m 39.459934,37.543217 c 0.856039,-0.856039 1.384031,-2.039618 1.384031,-3.351501 l 2e-6,-20.83896 c -10e-7,-2.623767 -2.11229,-4.7360554 -4.736056,-4.7360556 -2.623765,1e-7 -4.736056,2.1122906 -4.736056,4.7360556 l 2.61e-4,9.405397 L 15.677191,7.0632274 c -1.855282,-1.8552819 -4.842487,-1.8552819 -6.6977689,2e-7 -1.8552829,1.8552825 -1.8552829,4.8424874 -1e-6,6.6977694 l 15.6944009,15.694401 -9.404611,3e-6 c -2.623765,1e-6 -4.736053,2.112289 -4.736053,4.736054 -1e-6,2.623766 2.112287,4.736055 4.736054,4.736055 l 20.838698,2.61e-4 c 1.311883,-10e-7 2.495985,-0.528515 3.352024,-1.384554 z" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="down-right">
+  <g transform="translate(7.5000,7.5000) scale(0.43103,0.43103) translate(-24.2000,-22.2800)">
+   <path id="down-right49-rect1475" style="fill:url(#down-right49-linearGradient2524);fill-opacity:1;fill-rule:evenodd;stroke:#003399;stroke-width:1.5;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 39.459934,37.543217 c 0.856039,-0.856039 1.384031,-2.039618 1.384031,-3.351501 l 2e-6,-20.83896 c -10e-7,-2.623767 -2.11229,-4.7360554 -4.736056,-4.7360556 -2.623765,1e-7 -4.736056,2.1122906 -4.736056,4.7360556 l 2.61e-4,9.405397 L 15.677191,7.0632274 c -1.855282,-1.8552819 -4.842487,-1.8552819 -6.6977689,2e-7 -1.8552829,1.8552825 -1.8552829,4.8424874 -1e-6,6.6977694 l 15.6944009,15.694401 -9.404611,3e-6 c -2.623765,1e-6 -4.736053,2.112289 -4.736053,4.736054 -1e-6,2.623766 2.112287,4.736055 4.736054,4.736055 l 20.838698,2.61e-4 c 1.311883,-10e-7 2.495985,-0.528515 3.352024,-1.384554 z" />
+  </g>
+ </g>
+</svg>

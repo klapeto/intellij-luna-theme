@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-27 — R04: 35 editing, app, file, emblem and navigation icons — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do R04"
+- **Concept:** the pictures of KDE-plasma-luna, unchanged in meaning.
+- **Based on:** the sister's files listed under SVG; nothing from the old icons.
+- **SVG:** in `src/main/resources/images/`, made with `instructions/icon_port.py`:
+  - `actions/edit/undo` <- `actions/edit/edit-undo`
+  - `actions/file/add-file` <- `actions/file/filenew.16`
+  - `actions/file/add-list` <- `actions/file/list-new`, `actions/file/list.16`
+  - `actions/file/diff` <- `actions/vcs/vcs-diff.16`
+  - `actions/file/document-analyze` <- `actions/file/file-search.16`
+  - `actions/file/document-edit` <- `actions/file/document-edit`, `mime/document.16`
+  - `actions/file/document-left` <- `actions/code/scroll-to-source`, `mime/document.16`
+  - `actions/file/document-preview` <- `actions/file/document-preview.16`
+  - `actions/file/document-right` <- `actions/code/scroll-from-source`, `mime/document.16`
+  - `actions/file/edit-scheme` <- `actions/window/dialog-xml-editor.16`
+  - `actions/file/export` <- `actions/file/export-document.16`
+  - `actions/file/patch` <- `actions/file/diff.16`
+  - `actions/file/print` <- `devices/printer.16`
+  - `actions/file/store-document` <- `actions/archive/archive-insert-directory.16`
+  - `actions/navigation/collapse` <- `actions/navigation/collapse`
+  - `actions/navigation/down-right` <- `actions/navigation/down-right`
+  - `apps/application` <- `objects/window-xp.16`
+  - `apps/calculator` <- `apps/calculator`
+  - `apps/console` <- `apps/console.16`
+  - `apps/dot-net` <- `logos/dotnet-wordmark`
+  - `apps/execute-program` <- `actions/tools/run-dialog.16`
+  - `apps/learn` <- `objects/wizard`
+  - `apps/remote-desktop` <- `apps/remote-desktop`
+  - `apps/services` <- `apps/services`
+  - `apps/visual-studio` <- `apps/visual-studio`
+  - `emblems/abstract-modifier` <- `actions/code/abstract`
+  - `emblems/base-class` <- `actions/code/base`
+  - `emblems/checkmark` <- `emblems/checkmark.16`
+  - `emblems/error-mark` <- `actions/symbols/error`
+  - `emblems/internal-mark` <- `actions/code/internal.16`
+  - `emblems/pin-mark` <- `actions/tools/pin`
+  - `emblems/private-modifier` <- `actions/security/lock.16`
+  - `emblems/shortcut` <- `emblems/shortcut.16`
+  - `emblems/static-mark` <- `actions/code/static.16`
+  - `emblems/warning-mark` <- `actions/symbols/warning`
+  - The sister has no 16 px version of 18 of them. Most are the master, scaled. `add-list`, `document-edit`, `document-left` and `document-right` put the master's star, pencil or arrow on the sister's 16 px page. `dot-net` leaves out the word "Microsoft" and the trademark sign, which can't be read at this size.
+- **Shadow:** built in, one per object: 0.030625 × (width + height). Objects in front have their own. The sister's internal shadows in `error-mark`, `add-list`, `document-left`, `document-right` and `store-document` are left out.
+- **Mappings:** 164, all paths of R04.
+- **Verification:** `check-icon.py --ai` before the shadow: 0 errors for all 35. Viewed at 16 and 64 px in Inkscape and in jsvg, the SVG engine of the IDE. All targets exist. Not tried in a running IDE.
+- **Deviations:** eight overlay badges carry the size-exception line and have about the place and size of the old marks: `abstract-modifier`, `error-mark`, `internal-mark`, `pin-mark`, `private-modifier`, `shortcut`, `static-mark`, `warning-mark`. `base-class` isn't a badge, so it is 15 px, larger than in the sister. Outlines thinner than 0.3 px in the sister are 0.3 px here.
+- **Tool:** `icon_port.py` has a new function `named`, for sister files whose elements have no ids.
+
 ### 2026-12-27 — R03: 35 object, folder and editing icons — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

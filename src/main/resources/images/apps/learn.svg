@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/wizard.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="learn-blur" x="-0.1360" y="-0.1600" width="1.2719" height="1.3199">
+   <feGaussianBlur stdDeviation="0.8498" />
+  </filter>
+  <linearGradient gradientTransform="matrix(0.0251,0.0251,0.0275,-0.0275,-45.616756,27.329322)" gradientUnits="userSpaceOnUse" id="learn7-gradient0-6" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#996600" id="learn7-stop1009" />
+   <stop offset="1.0" stop-color="#ffcc66" id="learn7-stop1011" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.0228,0.0228,0.027,-0.027,-47.666756,24.479322)" gradientUnits="userSpaceOnUse" id="learn7-gradient1-7" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#996600" id="learn7-stop1014" />
+   <stop offset="1.0" stop-color="#ffcc66" id="learn7-stop1016" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0,0.023,0.0235,0,-45.066756,23.929322)" gradientUnits="userSpaceOnUse" id="learn7-gradient2-5" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#333333" id="learn7-stop1019" />
+   <stop offset="1.0" stop-color="#6666cc" id="learn7-stop1021" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(-0.0183,0.0183,0.0127,0.0127,-43.466756,43.929322)" gradientUnits="userSpaceOnUse" id="learn7-gradient3-3" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#cc9900" id="learn7-stop1024" />
+   <stop offset="1.0" stop-color="#ffcc66" id="learn7-stop1026" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(-0.0177,0.0177,0.0121,0.0121,-43.166756,42.629322)" gradientUnits="userSpaceOnUse" id="learn7-gradient4-5" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#ffcc66" id="learn7-stop1029" />
+   <stop offset="1.0" stop-color="#ffff99" id="learn7-stop1031" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(-0.0013,-0.0045,-0.0102,0.0029,-18.566756,18.129322)" gradientUnits="userSpaceOnUse" id="learn7-gradient5-62" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#ffff99" id="learn7-stop1034" />
+   <stop offset="1.0" stop-color="#ffffff" id="learn7-stop1036" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(-0.0013,-0.0045,-0.0102,0.0029,-18.566756,18.129322)" gradientUnits="userSpaceOnUse" id="learn7-gradient6-9" spreadMethod="pad" x1="-819.20001" x2="819.20001">
+   <stop offset="0.0" stop-color="#ffff99" id="learn7-stop1039" />
+   <stop offset="1.0" stop-color="#ffffff" id="learn7-stop1041" />
+  </linearGradient>
+ </defs>
+ <g id="learn-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#learn-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.06114,0.06114) translate(-122.6667,-128.0000)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(4.1494338,0,0,4.1494338,296.45851,18.540742)">
+      <path d="m -67.416756,48.179322 v -42.2 l 44.15,-3.6 -0.1,34.1 5,0.85 v 1.8 l -43.25,11.25 -5.8,-2.2" style="fill:#000000;fill-rule:evenodd" />
+      <path d="m -67.416756,48.179322 v -42.2 l 44.15,-3.6 -0.1,34.1 5,0.85 v 1.8 l -43.25,11.25 z" style="fill:none;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="m -22.166756,23.179322 q -3.15,0.55 -4.15,-0.9 -1.05,-1.55 0.5,-3.45 l 11.7,-6.05 q 2.35,-0.05 3.35,1.15 0.9,1.2 -0.25,3.35 l -11.15,5.9" style="fill:#000000;fill-rule:evenodd" />
+      <path d="m -22.166756,23.179322 11.15,-5.9 q 1.15,-2.15 0.25,-3.35 -1,-1.2 -3.35,-1.15 l -11.7,6.05 q -1.55,1.9 -0.5,3.45 1,1.45 4.15,0.9 z" style="fill:none;stroke:#000000;stroke-width:1.99997;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="learn">
+  <g transform="translate(7.5000,7.5000) scale(0.06114,0.06114) translate(-122.6667,-128.0000)">
+   <g transform="translate(-12.567709)" id="learn7-layer1">
+    <g style="opacity:1" transform="translate(12.567709)" id="learn7-g1292" />
+    <g transform="matrix(4.1494338,0,0,4.1494338,296.45851,18.540742)" id="learn7-g1207">
+     <path d="m -67.416756,48.179322 v -42.2 l 44.15,-3.6 -0.1,34.1 5,0.85 v 1.8 l -43.25,11.25 -5.8,-2.2" fill="url(#learn7-gradient0)" fill-rule="evenodd" stroke="none" id="learn7-path965" style="fill:url(#learn7-gradient0-6)" />
+     <path d="m -67.416756,48.179322 v -42.2 l 44.15,-3.6 -0.1,34.1 5,0.85 v 1.8 l -43.25,11.25 z" fill="none" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" id="learn7-path967" />
+     <path d="m -23.266756,2.379322 -44.15,3.6 v 40.6 l 44.05,-10 0.1,-34.2" fill="url(#learn7-gradient1)" fill-rule="evenodd" stroke="none" id="learn7-path969" style="fill:url(#learn7-gradient1-7)" />
+     <path d="m -25.816756,5.029322 -38.55,3.95 v 33.75 l 38.55,-8.25 v -29.45" fill="url(#learn7-gradient2)" fill-rule="evenodd" stroke="none" id="learn7-path971" style="fill:url(#learn7-gradient2-5)" />
+     <path d="m -61.616756,50.379322 43.25,-11.25 v -1.8 l -5,-0.75 -44.05,10 v 1.6 l 5.8,2.2" fill="url(#learn7-gradient3)" fill-rule="evenodd" stroke="none" id="learn7-path973" style="fill:url(#learn7-gradient3-3)" />
+     <path d="m -61.716756,48.179322 43.25,-10.85 -5,-0.85 -43.75,10 5.5,1.7" fill="url(#learn7-gradient4)" fill-rule="evenodd" stroke="none" id="learn7-path975" style="fill:url(#learn7-gradient4-5)" />
+     <path d="m -22.166756,23.179322 q -3.15,0.55 -4.15,-0.9 -1.05,-1.55 0.5,-3.45 l 11.7,-6.05 q 2.35,-0.05 3.35,1.15 0.9,1.2 -0.25,3.35 l -11.15,5.9" fill="url(#learn7-gradient5)" fill-rule="evenodd" stroke="none" id="learn7-path977" style="fill:url(#learn7-gradient5-62)" />
+     <path style="stroke-width:1.99997;stroke-miterlimit:4;stroke-dasharray:none" d="m -22.166756,23.179322 11.15,-5.9 q 1.15,-2.15 0.25,-3.35 -1,-1.2 -3.35,-1.15 l -11.7,6.05 q -1.55,1.9 -0.5,3.45 1,1.45 4.15,0.9 z" fill="none" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" id="learn7-path979" />
+     <path d="m -14.116756,12.779322 q 2.35,-0.05 3.35,1.15 0.9,1.2 -0.25,3.35 l -11.15,5.9 q -3.15,0.55 -4.15,-0.9 -1.05,-1.55 0.5,-3.45 l 11.7,-6.05" fill="url(#learn7-gradient6)" fill-rule="evenodd" stroke="none" id="learn7-path981" style="fill:url(#learn7-gradient6-9)" />
+     <path d="m -14.116756,12.779322 -11.7,6.05 q -1.55,1.9 -0.5,3.45 1,1.45 4.15,0.9 l 11.15,-5.9 q 1.15,-2.15 0.25,-3.35 -1,-1.2 -3.35,-1.15 z" fill="none" stroke="#333333" stroke-linecap="round" stroke-linejoin="round" id="learn7-path983-3" style="stroke-width:1.1825" />
+     <path d="m -33.466756,26.179322 -24,5 24,-22 z" fill="none" stroke="#ffff99" stroke-linecap="round" stroke-linejoin="round" id="learn7-path985" style="stroke-width:1.1825" />
+     <path d="m -37.616756,11.429322 q 0.85,3.5 5,2.95" fill="none" stroke="#ffff99" stroke-linecap="round" stroke-linejoin="round" id="learn7-path987" style="stroke-width:1.1825" />
+     <path d="m -55.316756,27.029322 q 2.55,1.8 1.7,4.65" fill="none" stroke="#ffff99" stroke-linecap="round" stroke-linejoin="round" id="learn7-path989" style="stroke-width:1.1825" />
+     <path d="m -37.916756,22.679322 v 4.45 l 4.45,-0.85 0.1,-4.35 z" fill="none" stroke="#ffff99" stroke-linecap="round" stroke-linejoin="round" id="learn7-path991" style="stroke-width:1.1825" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, top-left -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/tools/pin.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="pin-mark-blur" x="-0.1395" y="-0.1553" width="1.2791" height="1.3106">
+   <feGaussianBlur stdDeviation="0.4287" />
+  </filter>
+  <linearGradient id="pin-mark43-linearGradient6">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="pin-mark43-stop5" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="pin-mark43-stop6" />
+  </linearGradient>
+  <linearGradient id="pin-mark43-linearGradient4">
+   <stop style="stop-color:#fff7f4;stop-opacity:1" offset="0" id="pin-mark43-stop3" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="pin-mark43-stop4" />
+  </linearGradient>
+  <linearGradient id="pin-mark43-linearGradient2">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="pin-mark43-stop1" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="pin-mark43-stop2" />
+  </linearGradient>
+  <linearGradient id="pin-mark43-linearGradient53317">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="pin-mark43-stop53313" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="pin-mark43-stop53315" />
+  </linearGradient>
+  <linearGradient id="pin-mark43-linearGradient28208">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="pin-mark43-stop28204" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="pin-mark43-stop28206" />
+  </linearGradient>
+  <linearGradient id="pin-mark43-linearGradient6651">
+   <stop style="stop-color:#fff7f4;stop-opacity:1" offset="0" id="pin-mark43-stop6647" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="pin-mark43-stop6649" />
+  </linearGradient>
+  <radialGradient xlink:href="#pin-mark43-linearGradient4" id="pin-mark43-radialGradient6653" cx="-8.7650843" cy="12.030964" fx="-8.7650843" fy="12.030964" r="2.63975" gradientTransform="matrix(1,0,0,1.7029413,5.5885224,-7.2304302)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#pin-mark43-linearGradient6651" id="pin-mark43-radialGradient6653-3" cx="-8.7650843" cy="12.030964" fx="-8.7650843" fy="12.030964" r="2.63975" gradientTransform="matrix(1,0,0,1.7029413,-1.0225216,-6.9275218)" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#pin-mark43-linearGradient28208" id="pin-mark43-linearGradient28210" x1="3.4408588" y1="18.534468" x2="1.921617" y2="16.871439" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#pin-mark43-linearGradient53317" id="pin-mark43-linearGradient43526" x1="-10.374001" y1="20.144661" x2="-11.243612" y2="12.800811" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#pin-mark43-linearGradient2" id="pin-mark43-linearGradient53305" x1="-3.4257863" y1="19.856194" x2="-4.5697961" y2="12.329282" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#pin-mark43-linearGradient6" id="pin-mark43-linearGradient58482" x1="4.5215883" y1="18.458147" x2="2.4280074" y2="15.507524" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="pin-mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#pin-mark-blur)">
+  <g>
+   <g transform="translate(3.7000,3.3165) scale(0.16818,0.16818) translate(-22.9600,-22.6800)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(3.4238821,0,0,3.4238821,25.206836,-35.283629)" style="stroke-width:0.584132;stroke-dasharray:none">
+      <path d="M -0.54544598,20.235454 -2.9612957,22.24594" style="fill:none;stroke:#000000;stroke-width:0.876198;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+      <ellipse cx="-10.036831" cy="16.163761" rx="2.13975" ry="3.6523438" transform="rotate(-34.849896)" style="fill:#000000;stroke:#000000;stroke-width:0.584132;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <path d="m 3.8093496,14.44498 -3.1755575,2.396799 c -1.55847834,1.176284 1.1922036,4.336596 2.2966599,3.301445 L 5.8093496,17.44498" style="fill:#000000;stroke:#000000;stroke-width:0.584132;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      <ellipse cx="-3.4257863" cy="15.860853" rx="2.13975" ry="3.9953394" transform="rotate(-34.849896)" style="fill:#000000;stroke:#000000;stroke-width:0.584132;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="pin-mark">
+  <g transform="translate(3.7000,3.3165) scale(0.16818,0.16818) translate(-22.9600,-22.6800)">
+   <g id="pin-mark43-layer1" transform="translate(-12.567709)">
+    <g id="pin-mark43-g60386" transform="matrix(3.4238821,0,0,3.4238821,25.206836,-35.283629)" style="stroke-width:0.584132;stroke-miterlimit:4;stroke-dasharray:none">
+     <path style="fill:none;stroke:#000000;stroke-width:0.876198;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -0.54544598,20.235454 -2.9612957,22.24594" id="pin-mark43-path58711" />
+     <ellipse style="opacity:1;fill:url(#pin-mark43-radialGradient6653-3);fill-opacity:1;fill-rule:evenodd;stroke:url(#pin-mark43-linearGradient43526);stroke-width:0.584132;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="pin-mark43-path1154-5" cx="-10.036831" cy="16.163761" rx="2.13975" ry="3.6523438" transform="rotate(-34.849896)" />
+     <path style="opacity:1;fill:url(#pin-mark43-linearGradient28210);fill-opacity:1;stroke:url(#pin-mark43-linearGradient58482);stroke-width:0.584132;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.8093496,14.44498 -3.1755575,2.396799 c -1.55847834,1.176284 1.1922036,4.336596 2.2966599,3.301445 L 5.8093496,17.44498" id="pin-mark43-path1637" />
+     <ellipse style="opacity:1;fill:url(#pin-mark43-radialGradient6653);fill-opacity:1;fill-rule:evenodd;stroke:url(#pin-mark43-linearGradient53305);stroke-width:0.584132;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="pin-mark43-path1154" cx="-3.4257863" cy="15.860853" rx="2.13975" ry="3.9953394" transform="rotate(-34.849896)" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

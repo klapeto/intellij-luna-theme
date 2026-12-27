@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, top-left -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/abstract.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="abstract-modifier-blur" x="-0.1440" y="-0.1501" width="1.2880" height="1.3003">
+   <feGaussianBlur stdDeviation="0.3675" />
+  </filter>
+ </defs>
+ <g id="abstract-modifier-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#abstract-modifier-blur)">
+  <g>
+   <g transform="translate(3.0000,2.8907) scale(0.04656,0.04656) translate(-64.4267,-62.0800)">
+    <path d="M 64.464572,2.4695001 22.762133,95.504552 c -3.955316,8.885118 -7.279409,14.761828 -9.973609,17.627998 -2.694201,2.80884 -6.1344144,4.52895 -10.3190239,5.1595 v 3.1798 H 41.248741 v -3.1798 c -6.076282,-0.45857 -9.888463,-1.14741 -11.436196,-2.06458 -2.636877,-1.54774 -3.955494,-3.95471 -3.955494,-7.22214 0,-2.46491 0.802979,-5.59022 2.408036,-9.373567 l 4.900944,-11.349351 h 41.187277 l 6.189836,14.531108 c 1.605054,3.78334 2.465109,5.93249 2.579755,6.4484 0.343941,1.08915 0.517135,2.14995 0.517135,3.18176 0,1.71971 -0.631758,3.03833 -1.892873,3.95551 -1.834349,1.2611 -5.014772,1.89286 -9.543321,1.89286 h -2.321188 v 3.1798 h 56.405268 v -3.1798 c -3.55405,-0.28661 -6.30543,-1.31986 -8.25443,-3.09689 -2.57956,-2.35025 -5.87609,-8.05377 -9.88874,-17.110858 L 66.098878,2.4695001 Z M 54.060674,41.763902 71.43011,81.918882 H 36.176076 Z" style="fill:#000000;stroke:#000000;stroke-width:6.4433;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="abstract-modifier">
+  <g transform="translate(3.0000,2.8907) scale(0.04656,0.04656) translate(-64.4267,-62.0800)">
+   <path id="abstract-modifier40-path16285" style="font-weight:bold;font-size:174.253px;font-family:'Times New Roman';-inkscape-font-specification:'Times New Roman,  Bold';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#379dff;fill-opacity:1;stroke:#0072f9;stroke-width:6.4433;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 64.464572,2.4695001 22.762133,95.504552 c -3.955316,8.885118 -7.279409,14.761828 -9.973609,17.627998 -2.694201,2.80884 -6.1344144,4.52895 -10.3190239,5.1595 v 3.1798 H 41.248741 v -3.1798 c -6.076282,-0.45857 -9.888463,-1.14741 -11.436196,-2.06458 -2.636877,-1.54774 -3.955494,-3.95471 -3.955494,-7.22214 0,-2.46491 0.802979,-5.59022 2.408036,-9.373567 l 4.900944,-11.349351 h 41.187277 l 6.189836,14.531108 c 1.605054,3.78334 2.465109,5.93249 2.579755,6.4484 0.343941,1.08915 0.517135,2.14995 0.517135,3.18176 0,1.71971 -0.631758,3.03833 -1.892873,3.95551 -1.834349,1.2611 -5.014772,1.89286 -9.543321,1.89286 h -2.321188 v 3.1798 h 56.405268 v -3.1798 c -3.55405,-0.28661 -6.30543,-1.31986 -8.25443,-3.09689 -2.57956,-2.35025 -5.87609,-8.05377 -9.88874,-17.110858 L 66.098878,2.4695001 Z M 54.060674,41.763902 71.43011,81.918882 H 36.176076 Z" />
+   <g transform="matrix(0.50130796,0,0,0.50130796,64.877807,55.042396)" id="abstract-modifier40-g885" style="fill:none;stroke:#f7f7f7" />
+  </g>
+ </g>
+</svg>

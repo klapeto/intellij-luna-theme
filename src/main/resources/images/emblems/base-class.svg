@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/base.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="base-class-blur" x="-0.1654" y="-0.1323" width="1.3308" height="1.2646">
+   <feGaussianBlur stdDeviation="0.8269" />
+  </filter>
+  <linearGradient id="base-class38-linearGradient1192">
+   <stop style="stop-color:#1d701d;stop-opacity:1;" offset="0" id="base-class38-stop1188" />
+   <stop style="stop-color:#33cc33;stop-opacity:1" offset="1" id="base-class38-stop1190" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0,38.917166,-31.555561,0,360.81147,164.61948)" gradientUnits="userSpaceOnUse" y2="5.9578447" x2="-0.60962754" y1="8.9617472" x1="-2.4043405" id="base-class38-linearGradient1618" xlink:href="#base-class38-linearGradient1616" />
+  <linearGradient id="base-class38-linearGradient1616">
+   <stop id="base-class38-stop1612" offset="0" style="stop-color:#2fb119;stop-opacity:1" />
+   <stop id="base-class38-stop1614" offset="1" style="stop-color:#8df35b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient xlink:href="#base-class38-linearGradient1192" id="base-class38-linearGradient1194" x1="84.303299" y1="63.063557" x2="178.04256" y2="167.78973" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0513644,0,0,1.0513644,-13.164901,-13.505784)" />
+ </defs>
+ <g id="base-class-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#base-class-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.09350,0.09350) translate(-122.0267,-121.1733)">
+    <g transform="translate(-12.567709)">
+     <path d="m 145.36921,198.26733 c 12.78833,-41.49364 -4.98896,-67.35067 -29.93366,-72.33961 L 74.248031,167.92899 V 43.870638 H 194.99817 L 157.84155,81.02728 c 44.90044,37.41704 17.46128,94.78983 -12.47234,117.24005 z" style="fill:#000000;stroke:#000000;stroke-width:5.60377;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="base-class">
+  <g transform="translate(7.5000,7.5000) scale(0.09350,0.09350) translate(-122.0267,-121.1733)">
+   <g id="base-class38-layer1" transform="translate(-12.567709)">
+    <path style="opacity:1;fill:url(#base-class38-linearGradient1618);fill-opacity:1;stroke:url(#base-class38-linearGradient1194);stroke-width:5.60377;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1" d="m 145.36921,198.26733 c 12.78833,-41.49364 -4.98896,-67.35067 -29.93366,-72.33961 L 74.248031,167.92899 V 43.870638 H 194.99817 L 157.84155,81.02728 c 44.90044,37.41704 17.46128,94.78983 -12.47234,117.24005 z" id="base-class38-path1610" />
+   </g>
+  </g>
+ </g>
+</svg>

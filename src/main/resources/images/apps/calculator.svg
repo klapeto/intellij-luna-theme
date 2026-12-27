@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/calculator.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="calculator-blur" x="-0.1866" y="-0.1213" width="1.3732" height="1.2426">
+   <feGaussianBlur stdDeviation="0.7580" />
+  </filter>
+  <linearGradient id="calculator3-linearGradient277834">
+   <stop style="stop-color:#ffcb9a;stop-opacity:1" offset="0" id="calculator3-stop277830" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="calculator3-stop277832" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient269668">
+   <stop style="stop-color:#ffffff;stop-opacity:1;" offset="0" id="calculator3-stop269664" />
+   <stop style="stop-color:#ffffff;stop-opacity:0;" offset="1" id="calculator3-stop269666" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient193426">
+   <stop style="stop-color:#d8fcff;stop-opacity:1" offset="0" id="calculator3-stop193422" />
+   <stop style="stop-color:#7a98ee;stop-opacity:1" offset="1" id="calculator3-stop193424" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient155835">
+   <stop style="stop-color:#fdfaf5;stop-opacity:1" offset="0" id="calculator3-stop155831" />
+   <stop style="stop-color:#fdfaf5;stop-opacity:0" offset="1" id="calculator3-stop155833" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient103582">
+   <stop style="stop-color:#6f7ec3;stop-opacity:1" offset="0" id="calculator3-stop103578" />
+   <stop style="stop-color:#6f7ec3;stop-opacity:0.01026801" offset="0.84654397" id="calculator3-stop129586" />
+   <stop style="stop-color:#6f7ec3;stop-opacity:0.02424615" offset="1" id="calculator3-stop103580" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient80614">
+   <stop style="stop-color:#deffff;stop-opacity:1" offset="0" id="calculator3-stop80610" />
+   <stop style="stop-color:#deffff;stop-opacity:1" offset="0.50905335" id="calculator3-stop103178" />
+   <stop style="stop-color:#d3fbfd;stop-opacity:0" offset="1" id="calculator3-stop80612" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient52325">
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="calculator3-stop52321" />
+   <stop style="stop-color:#b1cfff;stop-opacity:1" offset="1" id="calculator3-stop52323" />
+  </linearGradient>
+  <linearGradient id="calculator3-linearGradient3779">
+   <stop style="stop-color:#6278b2;stop-opacity:1" offset="0" id="calculator3-stop3775" />
+   <stop style="stop-color:#a2c2ff;stop-opacity:1" offset="0.03252354" id="calculator3-stop4112" />
+   <stop style="stop-color:#bcddfe;stop-opacity:1" offset="1" id="calculator3-stop3777" />
+  </linearGradient>
+  <linearGradient xlink:href="#calculator3-linearGradient3779" id="calculator3-linearGradient3781" x1="-124.43229" y1="162" x2="-142.35677" y2="88.062149" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#calculator3-linearGradient52325" id="calculator3-linearGradient52327" x1="-126.88027" y1="91.042122" x2="-124.9149" y2="104.96143" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#calculator3-linearGradient80614" id="calculator3-linearGradient80616" x1="-123.44769" y1="78.102341" x2="-122.78561" y2="84.569809" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#calculator3-linearGradient103582" id="calculator3-linearGradient103584" x1="-157.14024" y1="128.54736" x2="-151.0071" y2="128.52426" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#calculator3-linearGradient155835" id="calculator3-linearGradient155837" x1="-151.75908" y1="99.12603" x2="-151.75908" y2="167.75038" gradientUnits="userSpaceOnUse" />
+  <filter style="color-interpolation-filters:sRGB" id="calculator3-filter175042" x="-0.16719907" y="-0.022255292" width="1.3343981" height="1.0445106">
+   <feGaussianBlur stdDeviation="0.81263347" id="calculator3-feGaussianBlur175044" />
+  </filter>
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.419012,-210.53376)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.431396,-210.51976)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3-5" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-37" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.428751,-210.49861)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3-5-7" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-37-3" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.449527,-210.48591)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3-5-8" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-37-1" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.465245,-210.44721)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3-5-89" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-37-6" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.428751,-210.49861)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3-5-7-1" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-37-3-7" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.470869,-210.46631)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient193426" id="calculator3-radialGradient193428-3-5-7-1-6" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-37-3-7-9" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.506754,-210.43002)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient277834" id="calculator3-radialGradient193428-3-7" cx="-119.61676" cy="137.16646" fx="-119.61676" fy="137.16646" r="5.9498043" gradientTransform="matrix(0.23259317,1.5929382,-1.9959202,0.29143466,181.97859,286.97911)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#calculator3-linearGradient269668" id="calculator3-radialGradient269670-5-1" cx="-141.53894" cy="118.28761" fx="-141.53894" fy="118.28761" r="2.5981817" gradientTransform="matrix(1.5968669,0,0,2.7764425,85.454935,-210.49096)" gradientUnits="userSpaceOnUse" />
+  <clipPath clipPathUnits="userSpaceOnUse" id="calculator3-clipPath2">
+   <path style="fill:none;stroke:#000000;stroke-width:2.08531px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -149.79331,80.220078 -155.93229,82 l -2.20007,3.551709 0.70007,79.448291 2.75,3.25 4.25,1.75 5.37783,-1.74656 7.9042,-82.145646 -5.43469,-6.395092 z" id="calculator3-path3" />
+  </clipPath>
+ </defs>
+ <g id="calculator-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#calculator-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.33186,0.33186) translate(-24.5200,-22.6000)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(0.47954418,0,0,0.47954418,124.21922,-35.341808)" style="stroke-width:1.56399;stroke-dasharray:none">
+      <g transform="translate(-52.500001,-2.5)" style="stroke-width:1.56399;stroke-dasharray:none">
+       <path d="m -157.45439,164.37146 -0.9779,-77.596001 c -0.0315,-2.500002 2.5,-6.047198 5.5,-6.275459 l 46,-3.5 c 3.12128,-0.237489 7.054694,1.822155 7.030016,5.024587 l -0.549716,71.334683 c -0.0163,2.1167 -2.9803,4.2574 -4.4803,4.64073 l -45,11.5 c -2,0.51111 -7.47267,-1.20672 -7.5221,-5.12854 z" style="fill:#000000;stroke-width:1.56399;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="m -157.45439,164.37146 -0.9779,-77.596001 c -0.0315,-2.500002 2.5,-6.047198 5.5,-6.275459 l 46,-3.5 c 3.12128,-0.237489 7.054828,1.822156 7.030016,5.024587 l -0.549716,70.949843 c -0.0237,3.0612 -2.15736,4.43193 -4.4803,5.02557 l -45,11.5 c -2,0.51111 -7.47267,-1.20672 -7.5221,-5.12854 z" style="fill:none;stroke:#000000;stroke-width:1.8851;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="calculator">
+  <g transform="translate(7.5000,7.5000) scale(0.33186,0.33186) translate(-24.5200,-22.6000)">
+   <g id="calculator3-layer1" transform="translate(-12.567709)">
+    <g id="calculator3-g293820" transform="matrix(0.47954418,0,0,0.47954418,124.21922,-35.341808)" style="stroke-width:1.56399;stroke-miterlimit:4;stroke-dasharray:none">
+     <g id="calculator3-g270365" transform="translate(-52.500001,-2.5)" style="opacity:1;stroke-width:1.56399;stroke-miterlimit:4;stroke-dasharray:none">
+      <path style="fill:url(#calculator3-linearGradient3781);fill-opacity:1;stroke:none;stroke-width:1.56399;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -157.45439,164.37146 -0.9779,-77.596001 c -0.0315,-2.500002 2.5,-6.047198 5.5,-6.275459 l 46,-3.5 c 3.12128,-0.237489 7.054694,1.822155 7.030016,5.024587 l -0.549716,71.334683 c -0.0163,2.1167 -2.9803,4.2574 -4.4803,4.64073 l -45,11.5 c -2,0.51111 -7.47267,-1.20672 -7.5221,-5.12854 z" id="calculator3-path80618" />
+      <path style="fill:url(#calculator3-linearGradient103584);fill-opacity:1;stroke:none;stroke-width:1.56399;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -150.43229,87.5 V 170 l -3,-1 -2.5,-1.5 -1.5,-2.5 -1,-78.5 1.44505,0.180631 z" id="calculator3-path3014" />
+      <path style="fill:url(#calculator3-linearGradient80616);fill-opacity:1;stroke:none;stroke-width:1.56399;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -150.43229,87.5 -99.928965,82.206303 -100.93229,79 l -2,-1 -2.5,-1 h -2.5 l -45.5,3.5 -2.5,1.5 -2,2 -0.40015,3.103417 z" id="calculator3-path2922" />
+      <path style="mix-blend-mode:normal;fill:url(#calculator3-linearGradient155837);fill-opacity:1;stroke:none;stroke-width:1.56399;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#calculator3-filter175042)" d="M -150.43229,87.5 V 170 l -3,-1 -0.25677,-81.753141 -4.74323,-0.503681 c 0,-3.462668 1.57113,-3.995968 5.67881,-4.326998 3.61577,-0.291387 4.58736,0.719289 5.98585,2.173283 -0.51396,1.214066 -2.26253,2.002599 -3.66466,2.910537 z" id="calculator3-path155791" clip-path="url(#calculator3-clipPath2)" />
+      <path style="fill:none;fill-opacity:1;stroke:#4d5ca1;stroke-width:1.8851;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -157.45439,164.37146 -0.9779,-77.596001 c -0.0315,-2.500002 2.5,-6.047198 5.5,-6.275459 l 46,-3.5 c 3.12128,-0.237489 7.054828,1.822156 7.030016,5.024587 l -0.549716,70.949843 c -0.0237,3.0612 -2.15736,4.43193 -4.4803,5.02557 l -45,11.5 c -2,0.51111 -7.47267,-1.20672 -7.5221,-5.12854 z" id="calculator3-path1027" />
+      <path style="fill:url(#calculator3-linearGradient52327);fill-opacity:1;stroke:#4a6aa7;stroke-width:1.8851;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -136.4016,91.239107 24.49272,-2.563999 c 10.97659,-1.149075 8.97659,14.011332 2.97659,14.824892 l -29.5,4 c -8,1.08475 -8.99864,-15.106298 2.03069,-16.260893 z" id="calculator3-path2335" />
+     </g>
+     <g id="calculator3-g270357" transform="translate(-52.500001,-2.5)" style="opacity:1;stroke-width:1.56399;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:1.8851;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670);stroke-width:1.8851;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.09669,124.12896 c -0.52474,-4.85725 2.10733,-7.43476 4.19746,-7.84245" id="calculator3-path269179" />
+     </g>
+     <g id="calculator3-g270357-6" transform="matrix(0.98290949,0,0,0.9814438,-40.494682,-2.738774)" style="opacity:1;stroke-width:1.59237;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:1.9193;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5);stroke-width:1.9193;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.0843,124.14296 c -0.52474,-4.85725 2.22741,-7.46863 4.18859,-7.83728" id="calculator3-path269179-9" />
+     </g>
+     <g id="calculator3-g270357-6-7" transform="matrix(0.95198542,0,0,0.94535213,-31.143207,-0.50955976)" style="opacity:1;stroke-width:1.64862;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-7);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:1.9871;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-7" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-1);stroke-width:1.9871;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.06076,124.17176 c -0.52474,-4.85725 2.16702,-7.4938 4.22383,-7.90722" id="calculator3-path269179-9-6" />
+     </g>
+     <g id="calculator3-g270357-6-2" transform="matrix(0.98651133,0,0,0.9546764,-54.28836,19.502998)" style="opacity:1;stroke-width:1.61159;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-5);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:1.9425;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-5" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-37);stroke-width:1.9425;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.08695,124.16411 c -0.52474,-4.85725 2.14504,-7.49699 4.20507,-7.86231" id="calculator3-path269179-9-4" />
+     </g>
+     <g id="calculator3-g270357-6-2-5" transform="matrix(0.98651133,0,0,0.9546764,-54.258758,35.745774)" style="opacity:1;stroke-width:1.61159;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-5-89);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:1.9425;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-5-04" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-37-6);stroke-width:1.9425;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.08695,124.16411 c -0.52474,-4.85725 2.17808,-7.47813 4.18985,-7.83563" id="calculator3-path269179-9-4-87" />
+     </g>
+     <g id="calculator3-g270357-6-2-8" transform="matrix(0.95891631,0,0,0.93929724,-43.812719,18.509638)" style="opacity:1;stroke-width:1.64794;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-5-7);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:1.9863;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-5-6" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-37-3);stroke-width:1.9863;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.06617,124.17681 c -0.52474,-4.85725 2.19916,-7.50363 4.2707,-7.86096" id="calculator3-path269179-9-4-8" />
+     </g>
+     <g id="calculator3-g270357-6-2-8-6" transform="matrix(0.93213389,0,0,0.91650598,-47.372126,36.957957)" style="opacity:1;stroke-width:1.6921;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-5-7-1);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:2.0395;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-5-6-1" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-37-3-7);stroke-width:2.0395;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.04483,124.19641 c -0.52474,-4.85725 2.18266,-7.49608 4.23647,-7.86083" id="calculator3-path269179-9-4-8-0" />
+     </g>
+     <g id="calculator3-g270357-6-2-8-6-0" transform="matrix(0.89032038,0,0,0.87711437,-40.159815,38.907174)" style="opacity:1;stroke-width:1.76983;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-5-7-1-6);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:2.1332;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-5-6-1-9" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-37-3-7-9);stroke-width:2.1332;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.00894,124.2327 c -0.52474,-4.85725 2.14326,-7.45101 4.20121,-7.83213" id="calculator3-path269179-9-4-8-0-1" />
+     </g>
+     <g id="calculator3-g270357-6-2-2" transform="matrix(0.93904563,0,0,0.89534108,-32.964339,21.299353)" style="opacity:1;stroke-width:1.70567;stroke-miterlimit:4;stroke-dasharray:none">
+      <ellipse style="fill:url(#calculator3-radialGradient193428-3-5-8);fill-opacity:1;fill-rule:evenodd;stroke:#5a6899;stroke-width:2.0559;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="calculator3-path3118-2-5-0" cx="-119.39595" cy="140.14851" rx="5.4498043" ry="6.9549875" transform="rotate(8.3073472)" />
+      <path style="fill:none;stroke:url(#calculator3-radialGradient269670-5-37-1);stroke-width:2.0559;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -142.05045,124.21551 c -0.52474,-4.85725 2.22001,-7.517 4.29005,-7.86124" id="calculator3-path269179-9-4-6" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
