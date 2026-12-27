@@ -36,6 +36,12 @@ To keep everything working, do not remove `<!-- ... -->` sections.
   Download the [latest release](https://github.com/klapeto/intellij-luna-theme/releases/latest) and install it manually using
   <kbd>Settings/Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
+## AI usage
+
+The agent instructions (`AGENTS.md`, `CLAUDE.md`), the disclosure files and 21 icon mapping corrections were made with AI tools (Claude Code, Claude Opus 5.6). No AI-made icon images are recorded.
+
+Every recorded use of AI is listed in [AI-DISCLOSURE.md](AI-DISCLOSURE.md), and AI work on icons is logged in [instructions/ai-icon-log.md](instructions/ai-icon-log.md).
+
 
 ---
 Plugin based on the [IntelliJ Platform Plugin Template][template].

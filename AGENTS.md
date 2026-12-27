@@ -1,0 +1,102 @@
+# Agent instructions
+
+> Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
+
+IntelliJ Platform theme recreating the Windows XP "Luna" look. Icons are
+replaced through the `icons` section of
+`src/main/resources/theme/luna.theme.json`.
+
+## Icons: sister rules plus exceptions
+
+Icon work follows the rules of the sister repository **KDE-plasma-luna**,
+expected next to this one at `../KDE-plasma-luna`
+(<https://github.com/klapeto/KDE-plasma-luna>). If it isn't there, stop and
+ask. Read it, but never write to it from a task in this repository.
+
+- Rulebook: `../KDE-plasma-luna/instructions/icon-generation.md`
+- Procedure: `../KDE-plasma-luna/instructions/create-icon.md`
+
+**The exceptions below win over the sister rules.** Everything not listed
+applies unchanged: concept, Luna palette, outlines, light from the upper
+left, XP perspective, reuse of existing artwork, 16 px stroke widths, the
+review questions.
+
+| Topic | Rule in this repository |
+|---|---|
+| Canvas | One SVG per icon, `width="16" height="16" viewBox="0 0 16 16"`. Follow the sister rules for 16 px variants. No 48 px master and no `.16.svg` files. |
+| Output | The SVG itself is what the IDE loads. No PNGs, no Krita, no `render-icon.sh`. |
+| Shadow | Built into the SVG, see below. |
+| Size | Long side of the artwork 15 px, in the box 0..15, centred on (7.5, 7.5). The shadow is not counted and uses the rest of the canvas. |
+| Names | Descriptive kebab-case (`folder-opened.svg`) directly in `src/main/resources/images/`. The older files in its subfolders stay where they are. |
+| Aliases | More lines in `luna.theme.json` pointing to the same SVG. No symlinks and no copies. |
+| Dark variants | None. No `_dark.svg` files. |
+| Records | This repository's own log and disclosure files, see "Disclosing AI usage". |
+
+The sister's batch lists, `index.theme` and removal script don't apply here.
+
+### Shadow
+
+The maintainer's settings are in `src/main/resources/images/Values.txt`:
+blur 35, opacity 75, X +0.5, Y +0.5. Each object gets its own shadow
+directly below it, so an object in front casts one onto the object behind.
+
+- The shadow is a copy of the object's **outer silhouette, including its
+  stroke**, filled `#000000`, at `opacity:0.75`, moved by (0.5, 0.5).
+- Inkscape's blur of 35 % depends on the size of the object. In the SVG it is
+  `stdDeviation = 0.030625 × (width + height)` of that silhouette in px,
+  e.g. 0.8575 for 15 × 13.
+- Make the filter region large enough: `x`/`y` = −2.4 × stdDeviation ÷
+  width/height, and `width`/`height` = 1 + twice that margin.
+- Only a Gaussian blur, no `feOffset` or `feDropShadow`.
+- The soft edge of the shadow may be cut off by the canvas; the artwork may not.
+
+### Checking
+
+The sister's `check-icon.py` counts the shadow as artwork and reports false
+size and clipping errors. So check the drawing **before adding the shadow**,
+as `<scratch>/<name>.16.svg` in a scratch directory outside the repository
+(the `.16` makes it apply the 16 px rules):
+
+```bash
+python3 -B ../KDE-plasma-luna/instructions/check-icon.py --ai <scratch>/<name>.16.svg
+python3 -B ../KDE-plasma-luna/instructions/preview-icon.py <scratch>/<name>.16.svg --sibling <scratch>/<sibling>.png -o <scratch>/review.png
+```
+
+`--sibling` needs a PNG: export one from an icon here with
+`inkscape <icon>.svg -w 48 -h 48 -o <scratch>/<sibling>.png`.
+
+Then add the shadow, save as `src/main/resources/images/<name>.svg`, export
+the final SVG at 16 and 64 px and look at both next to existing icons.
+
+### Mappings
+
+- Map the classic path and its New UI twin (`/general/x.svg` and
+  `/expui/general/x.svg`), and `@20x20` where the IDE has one.
+- Look at the picture before mapping it; names can mislead.
+- Edit only the lines you need. Every target must exist, with exact case:
+
+```bash
+python3 - <<'PY'
+import json, pathlib
+r = pathlib.Path('src/main/resources')
+have = {'/' + p.relative_to(r).as_posix() for p in r.rglob('*.svg')}
+icons = json.load(open(r / 'theme/luna.theme.json'))['icons']
+print([(k, v) for k, v in icons.items() if v not in have] or 'all targets exist')
+PY
+```
+
+## Disclosing AI usage
+
+All AI usage must be disclosed, **always naming the tool and the exact
+model**. Follow [AI-DISCLOSURE.md](AI-DISCLOSURE.md). In short:
+
+- **SVGs** created or edited by AI carry the `<!-- AI: … -->` marker.
+- **Icon log:** every AI icon creation, change, mapping, rename or deletion
+  gets an entry in [instructions/ai-icon-log.md](instructions/ai-icon-log.md).
+  A task isn't done until its entry exists.
+- **Other files** get a "Written with AI assistance" line and a row in
+  `AI-DISCLOSURE.md`.
+- **Commits** end with a trailer naming the model; **pull requests** say so
+  in the description.
+
+Do not commit unless asked.
