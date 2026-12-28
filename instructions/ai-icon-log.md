@@ -31,6 +31,19 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — document-new-from-template — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "continue on 421", the sister's icons that had an internal shadow in the master but none at 16 px. This is the only one of its third round that is used here and had none.
+- **Concept:** unchanged.
+- **Based on:** KDE-plasma-luna `icons-svg/actions/file/document-new-from-template.16.svg`, which now has the shadows too.
+- **SVG:** `images/actions/file/document-new-from-template.svg`
+- **Shadow:** internal: the front page blurred, on the template behind it; the "new" sign in soft light, because it lies on a file page. Outer shadow unchanged.
+- **Mappings:** none changed.
+- **Verification:** `check-icon.py --ai` before the outer shadow: 0 errors. Compared at 16 px with the old icon and the sister's drawing, and drawn by Rider's SVG engine at 16 and 64 px.
+- **Deviations:** none.
+- **Open issues:** none.
+
 ### 2026-12-28 — js-source-file, ts-source-file: 2 icons, 27 mappings changed — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
