@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/mail.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mail-blur" x="-0.1567" y="-0.1384" width="1.3134" height="1.2769">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+  <linearGradient id="mail4-linearGradient2">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="mail4-stop1" />
+   <stop style="stop-color:#ff9933;stop-opacity:1" offset="1" id="mail4-stop2" />
+  </linearGradient>
+  <linearGradient id="mail4-linearGradient903">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="mail4-stop899" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="1" id="mail4-stop901" />
+  </linearGradient>
+  <linearGradient id="mail4-linearGradient893">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="mail4-stop889" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="mail4-stop891" />
+  </linearGradient>
+  <linearGradient id="mail4-linearGradient887">
+   <stop style="stop-color:#ad700b;stop-opacity:1" offset="0" id="mail4-stop883" />
+   <stop style="stop-color:#fd9932;stop-opacity:1" offset="1" id="mail4-stop885" />
+  </linearGradient>
+  <linearGradient id="mail4-linearGradient1016">
+   <stop id="mail4-stop1012" offset="0" style="stop-color:#ffb079;stop-opacity:1" />
+   <stop id="mail4-stop1014" offset="1" style="stop-color:#ffff99;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="mail4-linearGradient998">
+   <stop style="stop-color:#999dd0;stop-opacity:1" offset="0" id="mail4-stop990" />
+   <stop id="mail4-stop992" offset="0.27500004" style="stop-color:#b4e2ff;stop-opacity:1" />
+   <stop id="mail4-stop994" offset="0.55000001" style="stop-color:#deffff;stop-opacity:1" />
+   <stop style="stop-color:#faffff;stop-opacity:1" offset="1" id="mail4-stop996" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(2.3812443)" gradientUnits="userSpaceOnUse" y2="6.0854168" x2="-8.7312498" y1="10.715625" x1="-7.9375" id="mail4-linearGradient964" xlink:href="#mail4-linearGradient998" />
+  <linearGradient gradientTransform="translate(-12.170834)" gradientUnits="userSpaceOnUse" y2="4.630208" x2="1.455209" y1="11.641666" x1="1.455209" id="mail4-linearGradient978" xlink:href="#mail4-linearGradient998" />
+  <linearGradient gradientTransform="translate(-12.170834)" gradientUnits="userSpaceOnUse" y2="3.3072917" x2="10.980209" y1="9.260417" x1="10.980209" id="mail4-linearGradient988" xlink:href="#mail4-linearGradient998" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="1.838526" x2="-8.4631977" y1="3.2712526" x1="-1.7917532" id="mail4-linearGradient1018" xlink:href="#mail4-linearGradient1016" />
+  <linearGradient xlink:href="#mail4-linearGradient2" id="mail4-linearGradient881" x1="10.054167" y1="3.96875" x2="2.5135424" y2="3.8364584" gradientUnits="userSpaceOnUse" gradientTransform="translate(-11.978212)" />
+  <linearGradient xlink:href="#mail4-linearGradient893" id="mail4-linearGradient895" x1="11.184463" y1="9.3927088" x2="3.8126483" y2="3.9500313" gradientUnits="userSpaceOnUse" gradientTransform="translate(-11.978212)" />
+  <linearGradient xlink:href="#mail4-linearGradient903" id="mail4-linearGradient905" x1="-9.6302586" y1="5.2906394" x2="-2.1225913" y2="5.2906394" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#mail4-linearGradient887" id="mail4-linearGradient936" gradientUnits="userSpaceOnUse" gradientTransform="translate(-11.978212)" x1="10.054167" y1="3.96875" x2="2.5135424" y2="3.8364584" />
+ </defs>
+ <g id="mail-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mail-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.33304,0.33304) translate(-24.0000,-22.5200)">
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(3.7346539,0,0,3.7346539,58.800583,0.04615761)" style="stroke-width:0.267762;stroke-dasharray:none">
+     <path d="M -4.101041,7.5406252 -0.79374967,2.9104167 -4.7116076,0.3963499 C -5.3806766,-0.03298781 -6.60461,0.07843525 -7.0308187,0.47222063 l -4.0816863,3.89340447 3.042708,3.3072917 z" style="fill:#000000;stroke:#000000;stroke-width:0.267762;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m -1.7917532,3.96875 -7.5406251,-1.190625 -0.5291666,4.4979168 5.2916668,1.190625 z" style="fill:#000000;stroke-width:0.267762;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     <path d="m -11.112507,11.90625 7e-6,-7.5406249 4.1010418,2.6458334 -4.1010488,4.8947915" style="fill:#000000;stroke:#000000;stroke-width:0.267762;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="M -0.79374967,9.3927086 V 2.9104167 L -4.3656247,6.3500002" style="fill:#000000;stroke:#000000;stroke-width:0.267762;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m -11.112507,11.90625 c 0,0 2.6458345,-3.571875 4.1416994,-5.4012358 0.5321627,-0.6508057 2.5256672,-0.9699944 3.1871258,-0.3085359 1.0806069,1.0806068 2.98993213,3.1962303 2.98993213,3.1962303 L -11.112507,11.90625" style="fill:#000000;stroke:#000000;stroke-width:0.267762;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="mail">
+  <g transform="translate(7.5000,7.5000) scale(0.33304,0.33304) translate(-24.0000,-22.5200)">
+   <g transform="translate(-12.567709)" id="mail4-layer1">
+    <g id="mail4-g920" transform="matrix(3.7346539,0,0,3.7346539,58.800583,0.04615761)" style="stroke-width:0.267762;stroke-dasharray:none">
+     <path style="fill:none;fill-opacity:1;stroke:url(#mail4-linearGradient936);stroke-width:0.267762;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m -1.7917532,3.96875 -7.5406251,-1.190625 -0.5291666,4.4979168 5.2916668,1.190625 z" id="mail4-path907" />
+     <path style="fill:url(#mail4-linearGradient1018);fill-opacity:1;stroke:#9999cc;stroke-width:0.267762;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -4.101041,7.5406252 -0.79374967,2.9104167 -4.7116076,0.3963499 C -5.3806766,-0.03298781 -6.60461,0.07843525 -7.0308187,0.47222063 l -4.0816863,3.89340447 3.042708,3.3072917 z" id="mail4-path1010" />
+     <path style="fill:none;stroke:#9999cc;stroke-width:0.267762;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="M -0.79374943,2.9104166 -11.1125,4.3656249" id="mail4-path1022" />
+     <path id="mail4-path873" d="m -1.7917532,3.96875 -7.5406251,-1.190625 -0.5291666,4.4979168 5.2916668,1.190625 z" style="fill:url(#mail4-linearGradient895);fill-opacity:1;stroke:none;stroke-width:0.267762;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="mail4-path897" d="m -9.5584278,5.0702262 2.2865549,1.4784691 c 0.4785004,-0.8173921 1.9974773,-1.2069236 3.1736162,-0.8021476 l 1.8841599,-1.8046063" style="fill:none;stroke:url(#mail4-linearGradient905);stroke-width:0.267762;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" />
+     <path style="fill:none;fill-opacity:1;stroke:url(#mail4-linearGradient881);stroke-width:0.267762;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m -1.7917532,3.96875 -7.5406251,-1.190625 -0.5291666,4.4979168 5.2916668,1.190625 z" id="mail4-path909" />
+     <path style="fill:url(#mail4-linearGradient978);fill-opacity:1;stroke:#9999cc;stroke-width:0.267762;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -11.112507,11.90625 7e-6,-7.5406249 4.1010418,2.6458334 -4.1010488,4.8947915" id="mail4-path970" />
+     <path style="fill:url(#mail4-linearGradient988);fill-opacity:1;stroke:#9999cc;stroke-width:0.267762;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -0.79374967,9.3927086 V 2.9104167 L -4.3656247,6.3500002" id="mail4-path980" />
+     <path style="fill:url(#mail4-linearGradient964);fill-opacity:1;stroke:#9999cc;stroke-width:0.267762;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" d="m -11.112507,11.90625 c 0,0 2.6458345,-3.571875 4.1416994,-5.4012358 0.5321627,-0.6508057 2.5256672,-0.9699944 3.1871258,-0.3085359 1.0806069,1.0806068 2.98993213,3.1962303 2.98993213,3.1962303 L -11.112507,11.90625" id="mail4-path956" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

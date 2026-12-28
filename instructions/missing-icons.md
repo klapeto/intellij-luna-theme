@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1506 icons for 7491 IDE paths. The number of D designs is an upper limit: many
+Already done: 1510 icons for 7529 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -94,6 +94,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of dotTrace | 1 |
 | Colours of dotTrace's charts, for their legends | 6 |
 | Legend samples of ReSharper's live charts | 3 |
+| Dot pattern that ReSharper repeats in the title of its tool windows | 2 |
 | Logo of Mono | 5 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
@@ -230,7 +231,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D92 (done) | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
 | D93 (done) | ReSharper: options, Visual Studio and product UI (2 of 5) | 33 | 48 |
 | D94 (done) | ReSharper: options, Visual Studio and product UI (3 of 5) | 33 | 36 |
-| D95 | ReSharper: options, Visual Studio and product UI (4 of 5) | 38 | 40 |
+| D95 (done) | ReSharper: options, Visual Studio and product UI (4 of 5) | 36 | 38 |
 | D96 | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
 | D97 | Other platform icons (1 of 2) | 27 | 44 |
 | D98 | Other platform icons (2 of 2) | 27 | 51 |
@@ -3887,44 +3888,42 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D95: ReSharper: options, Visual Studio and product UI (4 of 5)
 
-- [ ] `/resharper/SubsystemsManagementCore/Subsystems.svg`
-- [ ] `/resharper/SubsystemsManagementCore/SubsystemSettings.svg`
-- [ ] `/resharper/ToolWindowButtons/AutoHideOff.svg`
-- [ ] `/resharper/ToolWindowButtons/AutoHideOffHover.svg`
-- [ ] `/resharper/ToolWindowButtons/AutoHideOffUnfocused.svg`
-- [ ] `/resharper/ToolWindowButtons/AutoHideOn.svg`
-- [ ] `/resharper/ToolWindowButtons/AutoHideOnHover.svg`
-- [ ] `/resharper/ToolWindowButtons/AutoHideOnUnfocused.svg`
-- [ ] `/resharper/ToolWindowButtons/CloseUnfocused.svg`
-- [ ] `/resharper/ToolWindowButtons/Options.svg`
-- [ ] `/resharper/ToolWindowButtons/OptionsHover.svg`
-- [ ] `/resharper/ToolWindowButtons/OptionsUnfocused.svg`
-- [ ] `/resharper/ToolWindowPattern/Pattern.svg`
-- [ ] `/resharper/ToolWindowPattern/PatternUnfocused.svg`
-- [ ] `/resharper/ToolWindowSizeButton/Maximize.svg`
-- [ ] `/resharper/ToolWindowSizeButton/MaximizeHover.svg`
-- [ ] `/resharper/ToolWindowSizeButton/MaximizeUnfocused.svg`
-- [ ] `/resharper/ToolWindowSizeButton/Minimize.svg`
-- [ ] `/resharper/ToolWindowSizeButton/MinimizeHover.svg`
-- [ ] `/resharper/ToolWindowSizeButton/MinimizeUnfocused.svg`
-- [ ] `/resharper/UsageStatistics/ProductUsagePage.svg`; also: `/resharper/expui/UsageStatistics/ProductUsagePage.svg`
-- [ ] `/resharper/VisualStudio/IncompleteOverlay.svg`
-- [ ] `/resharper/VisualStudio/Vs0x10.svg`
-- [ ] `/resharper/VisualStudio/Vs0x10Preview.svg`
-- [ ] `/resharper/VisualStudio/Vs0x10Previewunavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs0x10unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs15.svg`
-- [ ] `/resharper/VisualStudio/Vs15unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2005.svg`
-- [ ] `/resharper/VisualStudio/Vs2005unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2008.svg`
-- [ ] `/resharper/VisualStudio/Vs2008unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2010.svg`
-- [ ] `/resharper/VisualStudio/Vs2010unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2012.svg`; same name: `/resharper/VisualStudio/Vs2013.svg`
-- [ ] `/resharper/VisualStudio/Vs2012unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2013unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2015.svg`
+- [x] `/resharper/SubsystemsManagementCore/Subsystems.svg`
+- [x] `/resharper/SubsystemsManagementCore/SubsystemSettings.svg`
+- [x] `/resharper/ToolWindowButtons/AutoHideOff.svg`
+- [x] `/resharper/ToolWindowButtons/AutoHideOffHover.svg`
+- [x] `/resharper/ToolWindowButtons/AutoHideOffUnfocused.svg`
+- [x] `/resharper/ToolWindowButtons/AutoHideOn.svg`
+- [x] `/resharper/ToolWindowButtons/AutoHideOnHover.svg`
+- [x] `/resharper/ToolWindowButtons/AutoHideOnUnfocused.svg`
+- [x] `/resharper/ToolWindowButtons/CloseUnfocused.svg`
+- [x] `/resharper/ToolWindowButtons/Options.svg`
+- [x] `/resharper/ToolWindowButtons/OptionsHover.svg`
+- [x] `/resharper/ToolWindowButtons/OptionsUnfocused.svg`
+- [x] `/resharper/ToolWindowSizeButton/Maximize.svg`
+- [x] `/resharper/ToolWindowSizeButton/MaximizeHover.svg`
+- [x] `/resharper/ToolWindowSizeButton/MaximizeUnfocused.svg`
+- [x] `/resharper/ToolWindowSizeButton/Minimize.svg`
+- [x] `/resharper/ToolWindowSizeButton/MinimizeHover.svg`
+- [x] `/resharper/ToolWindowSizeButton/MinimizeUnfocused.svg`
+- [x] `/resharper/UsageStatistics/ProductUsagePage.svg`; also: `/resharper/expui/UsageStatistics/ProductUsagePage.svg`
+- [x] `/resharper/VisualStudio/IncompleteOverlay.svg`
+- [x] `/resharper/VisualStudio/Vs0x10.svg`
+- [x] `/resharper/VisualStudio/Vs0x10Preview.svg`
+- [x] `/resharper/VisualStudio/Vs0x10Previewunavailable.svg`
+- [x] `/resharper/VisualStudio/Vs0x10unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs15.svg`
+- [x] `/resharper/VisualStudio/Vs15unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2005.svg`
+- [x] `/resharper/VisualStudio/Vs2005unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2008.svg`
+- [x] `/resharper/VisualStudio/Vs2008unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2010.svg`
+- [x] `/resharper/VisualStudio/Vs2010unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2012.svg`; same name: `/resharper/VisualStudio/Vs2013.svg`
+- [x] `/resharper/VisualStudio/Vs2012unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2013unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2015.svg`
 
 ## D96: ReSharper: options, Visual Studio and product UI (5 of 5)
 

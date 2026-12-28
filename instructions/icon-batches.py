@@ -108,6 +108,7 @@ LEFT_OUT = [
     ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
     ('Empty frame that ReSharper draws around its bulb', r'^/resharper/Bulb/BulbFrame\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
+    ('Dot pattern that ReSharper repeats in the title of its tool windows', r'^/resharper/ToolWindowPattern/Pattern(Unfocused)?\.svg$'),
     ('Legend samples of ReSharper\'s live charts', r'^/resharper/RealtimeChart/ConfiguratorLegend(Cpu|Memory|SS)\.svg$'),
     ('Logos of JetBrains and ReSharper in Rider', r'^/resharper/(AIChat/(JBLogo16|ReSharper16x16)|Common/ReSharperLogo|FeaturesInternal/(QuickStart|TypeBrowser)ToolWindow|Services/ReSharperServices16x16|Options/EnvironmentGeneral|ReSharperAiui/AILogo16)\.svg$'),
     ('Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper', r'^/resharper/(UnitTesting)?JavaScript/(Jasmine|Mocha|NodeJS|PhantomJS|Qunit)\.svg$'),

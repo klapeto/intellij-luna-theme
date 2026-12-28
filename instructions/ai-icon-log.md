@@ -31,6 +31,32 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D95, ReSharper: options, Visual Studio and product UI 4 of 5: 4 icons, 38 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D95"
+- **New designs, 2:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apps/visual-studio-off` and `objects/chart/pie-chart-tools` (there `objects/pie-chart-tools`).
+- **From the sister as it is, 2:** `objects/mail`, which has no 16 px drawing there and was fitted to 16 px here from the large one; `emblems/warning-mark-left`, a corner mark made from `actions/symbols/warning`, for the upper left corner.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the tools, to the lower left.
+- **Choices:** all versions of Visual Studio share its icon, in grey if unavailable. The years in the IDE's icons can't be read at 16 px either. A pinned tool window (auto-hide off) is the red pin, one that hides itself the grey pin, as in the profilers. ReSharper's "Minimize" shows two windows, so it is the restore icon. Unfocused and hover versions are the main icon.
+- **Left out:** the dot pattern that ReSharper repeats in the title of its tool windows (2 paths): it is a texture, not an icon.
+- **Mapped:**
+  - `actions/navigation/exit`: `/resharper/ToolWindowButtons/CloseUnfocused.svg`
+  - `actions/navigation/pan-down`: `/resharper/ToolWindowButtons/Options.svg`, `/resharper/ToolWindowButtons/OptionsHover.svg`, `/resharper/ToolWindowButtons/OptionsUnfocused.svg`
+  - `actions/tools/pin`: `/resharper/ToolWindowButtons/AutoHideOff.svg`, `/resharper/ToolWindowButtons/AutoHideOffHover.svg`, `/resharper/ToolWindowButtons/AutoHideOffUnfocused.svg`
+  - `actions/tools/pin-off`: `/resharper/ToolWindowButtons/AutoHideOn.svg`, `/resharper/ToolWindowButtons/AutoHideOnHover.svg`, `/resharper/ToolWindowButtons/AutoHideOnUnfocused.svg`
+  - `actions/window/view-restore`: `/resharper/ToolWindowSizeButton/Minimize.svg`, `/resharper/ToolWindowSizeButton/MinimizeHover.svg`, `/resharper/ToolWindowSizeButton/MinimizeUnfocused.svg`
+  - `actions/window/window-maximize`: `/resharper/ToolWindowSizeButton/Maximize.svg`, `/resharper/ToolWindowSizeButton/MaximizeHover.svg`, `/resharper/ToolWindowSizeButton/MaximizeUnfocused.svg`
+  - `apps/visual-studio`: `/resharper/VisualStudio/Vs0x10.svg`, `/resharper/VisualStudio/Vs0x10Preview.svg`, `/resharper/VisualStudio/Vs15.svg`, `/resharper/VisualStudio/Vs2005.svg`, `/resharper/VisualStudio/Vs2008.svg`, `/resharper/VisualStudio/Vs2010.svg`, `/resharper/VisualStudio/Vs2012.svg`, `/resharper/VisualStudio/Vs2013.svg`, `/resharper/VisualStudio/Vs2015.svg`
+  - `apps/visual-studio-off`: `/resharper/VisualStudio/Vs0x10Previewunavailable.svg`, `/resharper/VisualStudio/Vs0x10unavailable.svg`, `/resharper/VisualStudio/Vs15unavailable.svg`, `/resharper/VisualStudio/Vs2005unavailable.svg`, `/resharper/VisualStudio/Vs2008unavailable.svg`, `/resharper/VisualStudio/Vs2010unavailable.svg`, `/resharper/VisualStudio/Vs2012unavailable.svg`, `/resharper/VisualStudio/Vs2013unavailable.svg`
+  - `emblems/warning-mark-left`: `/resharper/VisualStudio/IncompleteOverlay.svg`
+  - `objects/chart/pie`: `/resharper/SubsystemsManagementCore/Subsystems.svg`
+  - `objects/chart/pie-chart-tools`: `/resharper/SubsystemsManagementCore/SubsystemSettings.svg`
+  - `objects/mail`: `/resharper/UsageStatistics/ProductUsagePage.svg`, `/resharper/expui/UsageStatistics/ProductUsagePage.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D94, ReSharper: options, Visual Studio and product UI 3 of 5: 6 icons, 36 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
