@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/system/system-log-out.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="whole-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="whole17-linearGradient230522">
+   <stop id="whole17-stop230518" offset="0" style="stop-color:#c47e18;stop-opacity:0" />
+   <stop id="whole17-stop230520" offset="1" style="stop-color:#a76b13;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="whole17-Top-Highlight">
+   <stop id="whole17-stop1124" offset="0" style="stop-color:#efcfa1;stop-opacity:1" />
+   <stop id="whole17-stop1126" offset="1" style="stop-color:#efcfa1;stop-opacity:0" />
+  </linearGradient>
+  <linearGradient id="whole17-Top">
+   <stop style="stop-color:#dfa44e;stop-opacity:0.03399437" offset="0" id="whole17-stop1045" />
+   <stop style="stop-color:#d9952f;stop-opacity:1" offset="1" id="whole17-stop1047" />
+  </linearGradient>
+  <linearGradient id="whole17-Top-Left">
+   <stop style="stop-color:#dfa44e;stop-opacity:0" offset="0" id="whole17-stop1009" />
+   <stop id="whole17-stop1019" offset="0.61518312" style="stop-color:#dfa44e;stop-opacity:0.03922942" />
+   <stop style="stop-color:#d9952f;stop-opacity:1" offset="0.9230361" id="whole17-stop995" />
+   <stop style="stop-color:#d9952f;stop-opacity:1" offset="1" id="whole17-stop1011" />
+  </linearGradient>
+  <linearGradient id="whole17-Bottom-Right">
+   <stop id="whole17-stop971" offset="0" style="stop-color:#c47e18;stop-opacity:0" />
+   <stop id="whole17-stop973" offset="1" style="stop-color:#a76b13;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="whole17-linearGradient2979">
+   <stop style="stop-color:#dea249;stop-opacity:1" offset="0" id="whole17-stop2975" />
+   <stop style="stop-color:#8c5300;stop-opacity:1" offset="1" id="whole17-stop2977" />
+  </linearGradient>
+  <linearGradient xlink:href="#whole17-linearGradient2979" id="whole17-linearGradient2981" x1="16.70018" y1="3.952199" x2="57.280743" y2="42.968861" gradientUnits="userSpaceOnUse" gradientTransform="translate(-0.20927986,0.40021338)" />
+  <linearGradient xlink:href="#whole17-linearGradient230522" id="whole17-linearGradient3159" x1="49.567711" y1="3.7499981" x2="56.067711" y2="3.7499981" gradientUnits="userSpaceOnUse" gradientTransform="translate(2.0000117,2.0000136)" />
+  <linearGradient xlink:href="#whole17-linearGradient230522" id="whole17-linearGradient3182" x1="49.567711" y1="22.00091" x2="56.067711" y2="22.00091" gradientUnits="userSpaceOnUse" gradientTransform="translate(2.0000117,2.0000136)" />
+  <radialGradient xlink:href="#whole17-Bottom-Right" id="whole17-radialGradient3208" cx="49.567711" cy="37.001842" fx="49.567711" fy="37.001842" r="3.25" gradientTransform="matrix(1.490565,1.5373288,-1.4431919,1.3992915,31.084594,-88.976398)" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="22.00091" x2="56.067711" y1="22.00091" x1="49.567711" id="whole17-linearGradient3182-2" xlink:href="#whole17-linearGradient230522" gradientTransform="rotate(90,34.566797,24.000926)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="0.50181597" x2="52.565891" y1="7.0018158" x1="52.565891" id="whole17-linearGradient3159-4" xlink:href="#whole17-linearGradient230522" gradientTransform="rotate(180,35.566808,23.000916)" />
+  <radialGradient xlink:href="#whole17-Top-Highlight" id="whole17-radialGradient3266" cx="14.504719" cy="-19.350109" fx="14.504719" fy="-19.350109" r="21.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,1.4265767,-1.6776098,0,-11.841325,-13.135589)" />
+  <linearGradient gradientTransform="rotate(-90,36.566814,22.000906)" gradientUnits="userSpaceOnUse" y2="22.001816" x2="55.567703" y1="22.001816" x1="53.567703" id="whole17-linearGradient3182-3" xlink:href="#whole17-Top" />
+  <radialGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.281558e-7,-1.9989553,2.0000003,2.2210255e-7,7.5745075,48.111594)" r="3.25" fy="6.996604" fx="19.567709" cy="6.996604" cx="19.567709" id="whole17-radialGradient1015" xlink:href="#whole17-Top-Left" />
+  <linearGradient xlink:href="#whole17-Top" id="whole17-linearGradient3182-3-9" x1="53.567711" y1="22.00182" x2="55.567703" y2="22.001816" gradientUnits="userSpaceOnUse" gradientTransform="rotate(180,35.567717,23.000918)" />
+  <radialGradient r="21.5" fy="-19.850513" fx="14.514803" cy="-19.850513" cx="14.514803" gradientTransform="matrix(0,0.30705283,-0.36108456,0,13.633581,3.1027883)" gradientUnits="userSpaceOnUse" id="whole17-radialGradient1122" xlink:href="#whole17-Top-Highlight" />
+ </defs>
+ <g id="whole-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#whole-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.31250,0.31250) translate(-24.0000,-24.0000)">
+   <g transform="translate(-12.567709)">
+    <rect width="44.000008" height="44.000008" x="14.567722" y="2.0000134" rx="5.0000005" ry="5.0000005" style="fill:none;stroke:#000000;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <rect width="43.000004" height="43.000004" x="15.067722" y="2.5000138" rx="5.0000005" ry="5.0000005" style="fill:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.31250,0.31250) translate(-24.0000,-24.0000)">
+   <g transform="translate(-12.567709)" id="whole17-layer1">
+    <rect style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="whole17-rect1174" width="44.000008" height="44.000008" x="14.567722" y="2.0000134" rx="5.0000005" ry="5.0000005" />
+    <rect style="fill:#dd9d36;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="whole17-rect3031" width="43.000004" height="43.000004" x="15.067722" y="2.5000138" rx="5.0000005" ry="5.0000005" />
+    <rect ry="5.0000005" rx="5.0000005" y="2.5000138" x="15.067722" height="43.000004" width="43.000004" id="whole17-rect3258" style="fill:url(#whole17-radialGradient3266);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+    <path d="M 15.067723,41.46922 V 9.0000183 h 6.500001 V 45.094445 l -3.82554,0.0011 z" style="fill:url(#whole17-linearGradient3182-3-9);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="whole17-rect3088-5-9-5-7" />
+    <path id="whole17-rect3088-5-9-5" style="fill:url(#whole17-linearGradient3182-3);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 21.565907,2.5000096 h 31.603344 l 3.557336,1.4535763 1.387935,3.1230311 V 9.0000108 H 21.567724 Z" />
+    <path d="m 53.067727,2.5000096 h -1.5 v 6.4966048 l 6.499999,0.0034 V 7.5000103 c 0,-2.7700003 -2.229999,-5.0000007 -4.999999,-5.0000007 z" style="fill:url(#whole17-linearGradient3159);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="whole17-rect3088-6-6" />
+    <path id="whole17-rect3088-6-6-5" style="fill:url(#whole17-radialGradient3208);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 53.067727,45.50184 h -1.5 v -6.496606 l 6.499999,-0.0034 v 1.500004 c 0,2.770002 -2.229999,5.000001 -4.999999,5.000001 z" />
+    <path d="M 58.067726,9.0000144 V 39.001834 H 51.567727 V 9.0018314 Z" style="fill:url(#whole17-linearGradient3182);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="whole17-rect3088-5-9" />
+    <path id="whole17-rect3088-5-9-7" style="fill:url(#whole17-linearGradient3182-2);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="M 51.567727,45.50184 H 21.565906 V 39.001838 H 51.56591 Z" />
+    <path id="whole17-rect3088-6-6-0" style="fill:url(#whole17-linearGradient3159-4);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 20.065906,45.50184 h 1.5 v -6.496606 l -6.500001,-0.0034 v 1.500004 c 0,2.770002 2.230001,5.000001 5.000001,5.000001 z" />
+    <path id="whole17-rect3088-6-6-2" style="fill:url(#whole17-radialGradient1015);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 20.067723,2.5000138 h 1.5 v 6.4966046 l -6.5,0.0034 V 7.5000136 c 0,-2.7700002 2.23,-5.0000004 5,-4.9999998 z" />
+    <rect style="fill:url(#whole17-radialGradient1122);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="whole17-rect1114" width="43.000004" height="43.000004" x="15.067722" y="2.5000138" rx="5.0000005" ry="5.0000005" />
+    <rect ry="5.0000005" rx="5.0000005" y="2.5000138" x="15.067722" height="43.000004" width="43.000004" id="whole17-rect996-6-3" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#whole17-linearGradient2981);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+    <path style="opacity:1;fill:none;fill-opacity:0;stroke:#f5f5f5;stroke-width:2.8125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 33.661475,22.031266 22.880223,32.812517 v 4.6875 h 4.880814 l 4.494188,-4.21875 1.875,1.875 3.75,-3.75 -1.875,-1.875001 2.8125,-2.8125 c 3.538894,0.948244 7.992667,0.02373 10.312501,-2.8125 2.319835,-2.836232 2.558746,-8.690077 -1.40625,-12.187502 -3.964995,-3.4974245 -10.084722,-2.2840248 -12.476379,0.558315 -2.391656,2.84234 -2.152205,6.790829 -1.586122,9.754187 z" id="whole17-path230823" />
+    <circle style="opacity:1;fill:#f5f5f5;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:2.8125;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="whole17-path233121" cx="43.036476" cy="16.687515" r="2.0340247" />
+   </g>
+  </g>
+ </g>
+</svg>

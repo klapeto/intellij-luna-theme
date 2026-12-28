@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/sidebar-expand-left.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1372" y="-0.1583" width="1.2744" height="1.3166">
+   <feGaussianBlur stdDeviation="0.8575" />
+  </filter>
+  <linearGradient id="back9-window36-linearGradient853">
+   <stop id="back9-window36-stop849" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="back9-window36-stop851" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(3.7798866,0,0,3.7798866,-84.443646,17.997292)" gradientUnits="userSpaceOnUse" y2="5.0270834" x2="28.442709" y1="7.4083333" x1="31.485418" id="back9-window36-linearGradient855" xlink:href="#back9-window36-linearGradient853" />
+  <linearGradient id="back9-s" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#74c0ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 14.865 27.355 C 13.71 27.355 12.759 28.309 12.759 29.464 L 12.759 30.499 L 12.759 46.909 L 35.378 46.909 L 35.378 29.966 L 35.378 29.464 C 35.378 28.309 34.424 27.355 33.269 27.355 L 14.865 27.355 z " transform="translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" />
+  </clipPath>
+  <linearGradient id="front10-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="stroke-width:1.15010329;stroke-dasharray:none">
+       <path d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" style="fill:#000000;stroke-width:1.15010329;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="M 34.801156,29.964867 V 46.333 H 13.332561 V 30.231554" style="fill:none;stroke:#000000;stroke-width:1.15010329;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m 34.801156,30.998289 -21.468595,0 v -1.533471 l 1.533471,-1.533471 H 34.03442 l 0.766736,1.533471 z" style="fill:#000000;stroke-width:1.15010329;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="m 13.332561,30.498241 v -1.033423 c 0,-0.831079 0.702392,-1.533471 1.533471,-1.533471 h 18.401653 c 0.831079,0 1.533471,0.702392 1.533471,1.533471 v 0.766736" style="fill:none;stroke:#000000;stroke-width:1.15010329;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-window">
+   <g transform="translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067)">
+    <g transform="translate(-12.567709)" id="back9-window36-layer1">
+     <g id="back9-window36-g1027" transform="matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" style="stroke-width:1.15010329;stroke-dasharray:none">
+      <path id="back9-window36-path1012" style="fill:url(#back9-window36-linearGradient855);fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 35.067709,30.49848 V 46.5 H 13.065643 V 30.49848" />
+      <path d="M 34.801156,29.964867 V 46.333 H 13.332561 V 30.231554" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back9-window36-rect2869" />
+      <path style="fill:#016cd1;fill-opacity:1;stroke:none;stroke-width:1.15010329;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 34.801156,30.998289 -21.468595,0 v -1.533471 l 1.533471,-1.533471 H 34.03442 l 0.766736,1.533471 z" id="back9-window36-path839" />
+      <path d="m 13.332561,30.498241 v -1.033423 c 0,-0.831079 0.702392,-1.533471 1.533471,-1.533471 h 18.401653 c 0.831079,0 1.533471,0.702392 1.533471,1.533471 v 0.766736" style="fill:none;fill-opacity:1;stroke:#016cd1;stroke-width:1.15010329;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back9-window36-rect2865" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="back9-sidebar">
+   <rect x="1.2" y="4.4" width="3.6" height="8.4" style="fill:url(#back9-s)" />
+   <path d="M5.2 4.2 V13" style="fill:none;stroke:#006acf;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 6.1 9.021 A 0.3 0.3 0 0 0 6.401 9.3 L 8.302 9.3 L 8.302 11.8 A 0.3 0.3 0 0 0 8.6 12.099 L 11.001 12.099 A 0.3 0.3 0 0 0 11.302 11.8 L 11.302 9.3 L 13.2 9.3 A 0.3 0.3 0 0 0 13.419 8.795 L 10.018 5.193 A 0.3 0.3 0 0 0 9.583 5.193 L 6.182 8.795 A 0.3 0.3 0 0 0 6.1 9.021 z " transform="translate(0.5,0.4) rotate(90 9.8 8.6)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front10-arrow">
+   <g transform="rotate(90 9.8 8.6)">
+    <path d="M9.8 5.3999999999999995 L13.200000000000001 9.0 H11.0 V11.8 H8.600000000000001 V9.0 H6.4 z" style="fill:url(#front10-b);stroke:#006600;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

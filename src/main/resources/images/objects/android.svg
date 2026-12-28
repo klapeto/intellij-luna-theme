@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/android.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1495" y="-0.1446" width="1.2991" height="1.2891">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <radialGradient id="back11-android2-android12-android16-android2-g" cx="0.3" cy="0.2" r="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop offset="0.75" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="back11-android2-android12-android16-android2-l" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.66420,1.66420) translate(-10.6667,-10.5067)">
+    <g>
+     <g transform="translate(10.6617,10.5000) scale(1.01048,1.01048) translate(-10.7467,-10.5600)">
+      <g>
+       <g transform="translate(10.7500,10.5533) scale(0.81941,0.81941) translate(-9.8000,-9.6133)">
+        <g>
+         <g transform="translate(9.8000,9.6000) scale(0.10946) translate(-50.0000,-50.3333)">
+          <path d="M33 17 L25 4 M67 17 L75 4" style="fill:none;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M4 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:#000000;stroke:#000000;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M83 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:#000000;stroke:#000000;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M30 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:#000000;stroke:#000000;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M55 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:#000000;stroke:#000000;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M20 40 H80 V75 a7 7 0 0 1 -7 7 H27 a7 7 0 0 1 -7 -7 z" style="fill:#000000;stroke:#000000;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M20 36 C20 18 34 9 50 9 C66 9 80 18 80 36 z" style="fill:#000000;stroke:#000000;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-android">
+   <g transform="translate(7.5000,7.5000) scale(1.66420,1.66420) translate(-10.6667,-10.5067)">
+    <g id="back11-android2-android">
+     <g transform="translate(10.6617,10.5000) scale(1.01048,1.01048) translate(-10.7467,-10.5600)">
+      <g id="back11-android2-android12-android">
+       <g transform="translate(10.7500,10.5533) scale(0.81941,0.81941) translate(-9.8000,-9.6133)">
+        <g id="back11-android2-android12-android16-android">
+         <g transform="translate(9.8000,9.6000) scale(0.10946) translate(-50.0000,-50.3333)">
+          <path d="M33 17 L25 4 M67 17 L75 4" style="fill:none;stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M33 17 L25 4 M67 17 L75 4" style="fill:none;stroke:#66cc33;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M4 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:url(#back11-android2-android12-android16-android2-l);stroke:#006600;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M83 42 a6.5 6.5 0 0 1 13 0 v26 a6.5 6.5 0 0 1 -13 0 z" style="fill:url(#back11-android2-android12-android16-android2-l);stroke:#006600;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M30 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:url(#back11-android2-android12-android16-android2-l);stroke:#006600;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M55 76 h15 v15 a7.5 7.5 0 0 1 -15 0 z" style="fill:url(#back11-android2-android12-android16-android2-l);stroke:#006600;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M20 40 H80 V75 a7 7 0 0 1 -7 7 H27 a7 7 0 0 1 -7 -7 z" style="fill:url(#back11-android2-android12-android16-android2-g);stroke:#006600;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <path d="M20 36 C20 18 34 9 50 9 C66 9 80 18 80 36 z" style="fill:url(#back11-android2-android12-android16-android2-g);stroke:#006600;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+          <circle cx="37" cy="24" r="4" style="fill:#ffffff" />
+          <circle cx="63" cy="24" r="4" style="fill:#ffffff" />
+          <path d="M24 44 V72" style="fill:none;stroke:#ccffcc;stroke-width:3.3448;stroke-linejoin:round;stroke-linecap:round" />
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

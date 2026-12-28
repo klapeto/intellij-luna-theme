@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/enter.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="button-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="button18-linearGradient1128">
+   <stop style="stop-color:#a0d0a0;stop-opacity:1" offset="0" id="button18-stop1124" />
+   <stop style="stop-color:#6eb76e;stop-opacity:0.11852066" offset="1" id="button18-stop1126" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient1049">
+   <stop id="button18-stop1045" offset="0" style="stop-color:#269826;stop-opacity:0" />
+   <stop id="button18-stop1047" offset="1" style="stop-color:#269826;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient1013">
+   <stop id="button18-stop1009" offset="0" style="stop-color:#269826;stop-opacity:0" />
+   <stop style="stop-color:#269826;stop-opacity:0.00481" offset="0.61518312" id="button18-stop1019" />
+   <stop id="button18-stop995" offset="0.9230361" style="stop-color:#269826;stop-opacity:1" />
+   <stop id="button18-stop1011" offset="1" style="stop-color:#269826;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient981">
+   <stop style="stop-color:#197b19;stop-opacity:0" offset="0" id="button18-stop977" />
+   <stop style="stop-color:#197b19;stop-opacity:1" offset="1" id="button18-stop979" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient975">
+   <stop style="stop-color:#197b19;stop-opacity:0" offset="0" id="button18-stop971" />
+   <stop style="stop-color:#197b19;stop-opacity:1" offset="1" id="button18-stop973" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient969">
+   <stop style="stop-color:#197b19;stop-opacity:0" offset="0" id="button18-stop965" />
+   <stop style="stop-color:#197b19;stop-opacity:1" offset="1" id="button18-stop967" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient963">
+   <stop style="stop-color:#197b19;stop-opacity:0" offset="0" id="button18-stop959" />
+   <stop style="stop-color:#197b19;stop-opacity:1" offset="1" id="button18-stop961" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient909">
+   <stop style="stop-color:#269826;stop-opacity:0" offset="0" id="button18-stop905" />
+   <stop style="stop-color:#269826;stop-opacity:1" offset="1" id="button18-stop907" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient3264">
+   <stop id="button18-stop3260" offset="0" style="stop-color:#a4d9a4;stop-opacity:1" />
+   <stop id="button18-stop3262" offset="1" style="stop-color:#319b31;stop-opacity:0" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient3157">
+   <stop id="button18-stop3153" offset="0" style="stop-color:#197b19;stop-opacity:0" />
+   <stop id="button18-stop3155" offset="1" style="stop-color:#197b19;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="button18-linearGradient2979">
+   <stop id="button18-stop2975" offset="0" style="stop-color:#339833;stop-opacity:1" />
+   <stop id="button18-stop2977" offset="1" style="stop-color:#026202;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(5.3333333,0,0,5.3333333,-55.576293,2.134401)" gradientUnits="userSpaceOnUse" y2="42.968861" x2="57.280743" y1="3.952199" x1="16.70018" id="button18-linearGradient2981" xlink:href="#button18-linearGradient2979" />
+  <linearGradient gradientTransform="matrix(5.3333333,0,0,5.3333333,-43.793405,10.666668)" gradientUnits="userSpaceOnUse" y2="3.7499981" x2="56.067711" y1="3.7499981" x1="49.567711" id="button18-linearGradient3159" xlink:href="#button18-linearGradient963" />
+  <linearGradient gradientTransform="matrix(5.3333333,0,0,5.3333333,-43.793405,10.666668)" gradientUnits="userSpaceOnUse" y2="22.00091" x2="56.067711" y1="22.00091" x1="49.567711" id="button18-linearGradient3182" xlink:href="#button18-linearGradient969" />
+  <radialGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(7.9496789,8.1990858,-7.6970229,7.4628874,111.32435,-474.54081)" r="3.25" fy="37.001842" fx="49.567711" cy="37.001842" cx="49.567711" id="button18-radialGradient3208" xlink:href="#button18-linearGradient975" />
+  <linearGradient gradientTransform="matrix(0,5.3333333,-5.3333333,0,257.90104,-56.351395)" xlink:href="#button18-linearGradient981" id="button18-linearGradient3182-2" x1="49.567711" y1="22.00091" x2="56.067711" y2="22.00091" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(-5.3333333,0,0,-5.3333333,324.91913,245.34302)" xlink:href="#button18-linearGradient3157" id="button18-linearGradient3159-4" x1="52.565891" y1="7.0018158" x2="52.565891" y2="0.50181597" gradientUnits="userSpaceOnUse" />
+  <radialGradient gradientTransform="matrix(0,7.6084085,-8.9472511,0,-117.61386,-70.056542)" gradientUnits="userSpaceOnUse" r="21.5" fy="-19.350109" fx="14.504719" cy="-19.350109" cx="14.504719" id="button18-radialGradient3266" xlink:href="#button18-linearGradient3264" />
+  <linearGradient xlink:href="#button18-linearGradient1049" id="button18-linearGradient3182-3" x1="53.567703" y1="22.001816" x2="55.567703" y2="22.001816" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-5.3333333,5.3333333,0,23.22469,312.36109)" />
+  <radialGradient xlink:href="#button18-linearGradient1013" id="button18-radialGradient1015" cx="19.567709" cy="6.996604" fx="19.567709" fy="6.996604" r="3.25" gradientTransform="matrix(1.2168308e-6,-10.661094,10.666667,1.1845468e-6,-14.062765,256.59507)" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(-5.3333333,0,0,-5.3333333,324.92883,245.34304)" gradientUnits="userSpaceOnUse" y2="22.001816" x2="55.567703" y1="22.00182" x1="53.567711" id="button18-linearGradient3182-3-9" xlink:href="#button18-linearGradient909" />
+  <radialGradient xlink:href="#button18-linearGradient1128" id="button18-radialGradient1122" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,1.6376149,-1.9257841,0,20.918946,16.54814)" cx="14.514803" cy="-19.850513" fx="14.514803" fy="-19.850513" r="21.5" />
+ </defs>
+ <g id="button-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#button-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.05859,0.05859) translate(-128.0000,-128.0000)">
+    <g transform="translate(-12.567709)">
+     <rect width="234.66667" height="234.66667" x="23.234375" y="10.666666" rx="26.666666" ry="26.666666" style="fill:none;stroke:#000000;stroke-width:17.068;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     <rect width="229.33333" height="229.33333" x="25.901043" y="13.333335" rx="26.666666" ry="26.666666" style="fill:#000000;stroke-width:5.33333;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+     <rect width="229.33333" height="229.33333" x="28.567709" y="13.333335" rx="26.666666" ry="26.666666" style="fill:#000000;stroke-width:5.33333;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd;opacity:0.5" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="button">
+  <g transform="translate(7.5000,7.5000) scale(0.05859,0.05859) translate(-128.0000,-128.0000)">
+   <g id="button18-layer1" transform="translate(-12.567709)">
+    <rect style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:17.068;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="button18-rect1174" width="234.66667" height="234.66667" x="23.234375" y="10.666666" rx="26.666666" ry="26.666666" />
+    <rect style="fill:#1e981e;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="button18-rect3031" width="229.33333" height="229.33333" x="25.901043" y="13.333335" rx="26.666666" ry="26.666666" />
+    <rect ry="26.666666" rx="26.666666" y="13.333335" x="25.901043" height="229.33333" width="229.33333" id="button18-rect3258" style="fill:url(#button18-radialGradient3266);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+    <path d="M 25.901042,221.16908 V 48.000023 H 60.567714 V 240.50361 l -20.40288,0.006 z" style="fill:url(#button18-linearGradient3182-3-9);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="button18-rect3088-5-9-5-7" />
+    <path id="button18-rect3088-5-9-5" style="fill:url(#button18-linearGradient3182-3);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="M 60.558023,13.333313 H 229.10917 l 18.97246,7.752406 7.40232,16.656164 v 10.2581 H 60.567714 Z" />
+    <path d="m 228.56771,13.333313 h -8 v 34.648555 l 34.66666,0.01813 V 39.99998 c 0,-14.773333 -11.89333,-26.666667 -26.66666,-26.666667 z" style="fill:url(#button18-linearGradient3159);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="button18-rect3088-6-6" />
+    <path id="button18-rect3088-6-6-5" style="fill:url(#button18-radialGradient3208);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 228.56771,242.67638 h -8 v -34.64856 l 34.66666,-0.0181 v 8.00002 c 0,14.77334 -11.89333,26.66667 -26.66666,26.66667 z" />
+    <path d="M 255.23437,48.000001 V 208.00969 H 220.56771 V 48.009692 Z" style="fill:url(#button18-linearGradient3182);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="button18-rect3088-5-9" />
+    <path id="button18-rect3088-5-9-7" style="fill:url(#button18-linearGradient3182-2);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="M 220.56771,242.67638 H 60.558018 V 208.00971 H 220.55802 Z" />
+    <path id="button18-rect3088-6-6-0" style="fill:url(#button18-linearGradient3159-4);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 52.558018,242.67638 h 8 v -34.64856 l -34.666667,-0.0181 v 8.00002 c 0,14.77334 11.893334,26.66667 26.666667,26.66667 z" />
+    <path id="button18-rect3088-6-6-2" style="fill:url(#button18-radialGradient1015);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" d="m 52.567709,13.333335 h 8 v 34.648554 l -34.666667,0.01813 v -8.000022 c 0,-14.773333 11.893333,-26.666666 26.666667,-26.666666 z" />
+    <rect style="fill:url(#button18-radialGradient1122);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="button18-rect1114" width="229.33333" height="229.33333" x="28.567709" y="13.333335" rx="26.666666" ry="26.666666" />
+    <rect ry="26.666666" rx="26.666666" y="13.333335" x="25.901043" height="229.33333" width="229.33333" id="button18-rect996-6-3" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#button18-linearGradient2981);stroke-width:5.33333;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+ <g id="arrow">
+  <path d="M2.6 6.75 H9.45 L7 4.3 L8.1 3.2 L12.4 7.5 L8.1 11.8 L7 10.7 L9.45 8.25 H2.6 z" style="fill:#f9f9f9" />
+ </g>
+</svg>

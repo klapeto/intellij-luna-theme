@@ -31,6 +31,49 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D99, Android Studio main window 1 of 3: 14 icons, 59 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D99"
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/android`, `devices/smartwatch`, `actions/symbols/error-multiple`, `actions/code/completion-pause` and `completion-refresh`, `actions/layout/pill-full`, `pill-full-focus` and `pill-empty-focus`.
+- **From the sister, 6:** `devices/car` (there in `applets/`, a folder this theme doesn't have), `devices/video-television`, `actions/navigation/sidebar-collapse-left` and `sidebar-expand-left`, and the XP buttons `actions/system/system-log-out` and `actions/navigation/enter`. The two buttons have no `.16.svg`, so they were scaled from the master; the arrow of `enter` is a filled shape here, as a line it would have become too thin.
+- **Based on:** each SVG names its source.
+- **Shadows:** sharp on the pages of the completion icons, to the lower left; blurred under the front error and the arrows of the side panels.
+- **Choices:** next edit prediction uses the code completion pages. Logging out is the key button of Windows XP, logging in the green arrow button. The pills beside the properties are blue if bound and white if not, with an orange border for the focus.
+- **Mapped:**
+  - `actions/code/completion`: `/icons/status-bar-nep-default.svg`, `/studio/icons/shell/status-bar/nep-default.svg`
+  - `actions/code/completion-error`: `/icons/status-bar-nep-unavailable.svg`, `/studio/icons/shell/status-bar/nep-unavailable.svg`
+  - `actions/code/completion-pause`: `/icons/status-bar-nep-pause.svg`, `/studio/icons/shell/status-bar/nep-pause.svg`
+  - `actions/code/completion-refresh`: `/icons/status-bar-nep-request.svg`, `/studio/icons/shell/status-bar/nep-request.svg`
+  - `actions/comment/comment-important`: `/icons/send-feedback.svg`, `/intui/icons/send-feedback.svg`, `/studio/icons/shell/telemetry/send-feedback.svg`
+  - `actions/folder/import`: `/studio/icons/common/import-data.svg`
+  - `actions/layout/pill-empty-focus`: `/studio/icons/common/property-unbound-focus-large.svg`
+  - `actions/layout/pill-full`: `/studio/icons/common/property-bound-large.svg`, `/studio/icons/common/property-bound.svg`
+  - `actions/layout/pill-full-focus`: `/studio/icons/common/property-bound-focus-large.svg`, `/studio/icons/common/property-bound-focus.svg`
+  - `actions/menu/menu-more`: `/studio/icons/common/overflow.svg`
+  - `actions/navigation/down-right`: `/studio/icons/common/down-right-arrow.svg`
+  - `actions/navigation/enter`: `/studio/icons/common/login.svg`
+  - `actions/navigation/move-back`: `/studio/icons/common/back-arrow.svg`
+  - `actions/navigation/sidebar-collapse-left`: `/icons/left-panel-close.svg`, `/studio/icons/common/left-panel-close.svg`
+  - `actions/navigation/sidebar-expand-left`: `/icons/left-panel-open.svg`, `/studio/icons/common/left-panel-open.svg`
+  - `actions/security/lock`: `/studio/icons/common/locked-inline.svg`
+  - `actions/symbols/cancel`: `/studio/icons/common/clear.svg`
+  - `actions/symbols/error-multiple`: `/studio/icons/common/error-stack.svg`
+  - `actions/symbols/information`: `/studio/icons/common/info-inline.svg`
+  - `actions/system/system-log-out`: `/icons/logout.svg`, `/studio/icons/common/logout.svg`
+  - `actions/table/table-column`: `/studio/icons/common/configure-columns.svg`
+  - `actions/transform/transform-crop`: `/studio/icons/common/crop.svg`
+  - `actions/window/view-list-icons`: `/studio/icons/common/grid-view.svg`
+  - `actions/window/view-list-text`: `/studio/icons/common/list-view.svg`
+  - `devices/car`: `/icons/car-data.svg`, `/studio/icons/avd/device-car.svg`, `/studio/icons/avd/device-automotive.svg`, `/studio/icons/wizards/modules/automotive.svg`, `/studio/icons/device-explorer/physical-device-car.svg`, `/studio/icons/layout-editor/toolbar/device-automotive.svg`
+  - `devices/smartwatch`: `/studio/icons/avd/device-wear.svg`, `/studio/icons/wizards/modules/wear-os.svg`, `/studio/icons/layout-editor/toolbar/device-wear.svg`, `/studio/icons/device-explorer/physical-device-wear.svg`
+  - `devices/video-television`: `/studio/icons/avd/device-tv.svg`, `/studio/icons/wizards/modules/android-tv.svg`, `/studio/icons/layout-editor/toolbar/device-tv.svg`, `/studio/icons/device-explorer/physical-device-tv.svg`
+  - `mime/library`: `/icons/bom-library.svg`, `/studio/icons/shell/filetree/library-unknown.svg`
+  - `objects/android`: `/icons/android-head.svg`, `/studio/icons/common/android-head.svg`, `/studio/icons/shell/filetree/android-project.svg`, `/studio/icons/layout-editor/toolbar/android-api.svg`, `/icons/tool-calls/adb.svg`, `/icons/agents-core/tool-calls/adb.svg`, `/studio/icons/shell/status-bar/adb-managed.svg`
+  - `status/image-missing`: `/studio/icons/common/missing.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** the IDE's pills are 14 px wide and 20 or 24 px high, these are 16 × 16.
+
 ### 2026-12-29 — A10 to A12: 182 Android Studio paths for existing icons — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

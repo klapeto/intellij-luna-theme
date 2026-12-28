@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/layout/pill-empty-focus.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.2310" y="-0.1078" width="1.4620" height="1.2156">
+   <feGaussianBlur stdDeviation="0.6737" />
+  </filter>
+  <linearGradient id="back16-fill" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce5ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="4.5" y="0.5" width="6" height="14" rx="3.0" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back16-pill">
+   <rect x="4.5" y="0.5" width="6" height="14" rx="3.0" style="fill:url(#back16-fill);stroke:#ff9900;stroke-width:1" />
+   <rect x="5.25" y="1.25" width="4.5" height="12.5" rx="2.25" style="fill:none;stroke:#003399;stroke-width:0.5" />
+  </g>
+ </g>
+</svg>

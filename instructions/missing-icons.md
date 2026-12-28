@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1526 icons for 7844 IDE paths. The number of D designs is an upper limit: many
+Already done: 1540 icons for 7903 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -236,7 +236,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D96 (done) | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
 | D97 (done) | Other platform icons (1 of 2) | 23 | 40 |
 | D98 (done) | Other platform icons (2 of 2) | 23 | 45 |
-| D99 | Android Studio: main window, common icons and wizards (1 of 3) | 33 | 59 |
+| D99 (done) | Android Studio: main window, common icons and wizards (1 of 3) | 33 | 59 |
 | D100 | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
 | D101 | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
 | D102 | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
@@ -4045,39 +4045,39 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D99: Android Studio: main window, common icons and wizards (1 of 3)
 
-- [ ] `/icons/android-head.svg`; also: `/studio/icons/common/android-head.svg`, `/studio/icons/shell/filetree/android-project.svg`, `/studio/icons/layout-editor/toolbar/android-api.svg`
-- [ ] `/icons/bom-library.svg`; also: `/studio/icons/shell/filetree/library-unknown.svg`
-- [ ] `/icons/car-data.svg`; also: `/studio/icons/avd/device-car.svg`, `/studio/icons/avd/device-automotive.svg`, `/studio/icons/wizards/modules/automotive.svg`, `/studio/icons/device-explorer/physical-device-car.svg`, `/studio/icons/layout-editor/toolbar/device-automotive.svg`
-- [ ] `/icons/left-panel-close.svg`; also: `/studio/icons/common/left-panel-close.svg`
-- [ ] `/icons/left-panel-open.svg`; also: `/studio/icons/common/left-panel-open.svg`
-- [ ] `/icons/logout.svg`; also: `/studio/icons/common/logout.svg`
-- [ ] `/icons/send-feedback.svg`; also: `/intui/icons/send-feedback.svg`, `/studio/icons/shell/telemetry/send-feedback.svg`
-- [ ] `/icons/status-bar-nep-default.svg`; also: `/studio/icons/shell/status-bar/nep-default.svg`
-- [ ] `/icons/status-bar-nep-pause.svg`; also: `/studio/icons/shell/status-bar/nep-pause.svg`
-- [ ] `/icons/status-bar-nep-request.svg`; also: `/studio/icons/shell/status-bar/nep-request.svg`
-- [ ] `/icons/status-bar-nep-unavailable.svg`; also: `/studio/icons/shell/status-bar/nep-unavailable.svg`
-- [ ] `/icons/tool-calls/adb.svg`; also: `/icons/agents-core/tool-calls/adb.svg`, `/studio/icons/shell/status-bar/adb-managed.svg`
-- [ ] `/studio/icons/avd/device-tv.svg`; also: `/studio/icons/wizards/modules/android-tv.svg`, `/studio/icons/layout-editor/toolbar/device-tv.svg`, `/studio/icons/device-explorer/physical-device-tv.svg`
-- [ ] `/studio/icons/avd/device-wear.svg`; also: `/studio/icons/wizards/modules/wear-os.svg`, `/studio/icons/layout-editor/toolbar/device-wear.svg`, `/studio/icons/device-explorer/physical-device-wear.svg`
-- [ ] `/studio/icons/common/back-arrow.svg`
-- [ ] `/studio/icons/common/clear.svg`
-- [ ] `/studio/icons/common/configure-columns.svg`
-- [ ] `/studio/icons/common/crop.svg`
-- [ ] `/studio/icons/common/down-right-arrow.svg`
-- [ ] `/studio/icons/common/error-stack.svg`
-- [ ] `/studio/icons/common/grid-view.svg`
-- [ ] `/studio/icons/common/import-data.svg`
-- [ ] `/studio/icons/common/info-inline.svg`
-- [ ] `/studio/icons/common/list-view.svg`
-- [ ] `/studio/icons/common/locked-inline.svg`
-- [ ] `/studio/icons/common/login.svg`
-- [ ] `/studio/icons/common/missing.svg`
-- [ ] `/studio/icons/common/overflow.svg`
-- [ ] `/studio/icons/common/property-bound-focus-large.svg` (14×24)
-- [ ] `/studio/icons/common/property-bound-focus.svg` (14×20)
-- [ ] `/studio/icons/common/property-bound-large.svg` (14×24)
-- [ ] `/studio/icons/common/property-bound.svg` (14×20)
-- [ ] `/studio/icons/common/property-unbound-focus-large.svg` (14×24)
+- [x] `/icons/android-head.svg`; also: `/studio/icons/common/android-head.svg`, `/studio/icons/shell/filetree/android-project.svg`, `/studio/icons/layout-editor/toolbar/android-api.svg`
+- [x] `/icons/bom-library.svg`; also: `/studio/icons/shell/filetree/library-unknown.svg`
+- [x] `/icons/car-data.svg`; also: `/studio/icons/avd/device-car.svg`, `/studio/icons/avd/device-automotive.svg`, `/studio/icons/wizards/modules/automotive.svg`, `/studio/icons/device-explorer/physical-device-car.svg`, `/studio/icons/layout-editor/toolbar/device-automotive.svg`
+- [x] `/icons/left-panel-close.svg`; also: `/studio/icons/common/left-panel-close.svg`
+- [x] `/icons/left-panel-open.svg`; also: `/studio/icons/common/left-panel-open.svg`
+- [x] `/icons/logout.svg`; also: `/studio/icons/common/logout.svg`
+- [x] `/icons/send-feedback.svg`; also: `/intui/icons/send-feedback.svg`, `/studio/icons/shell/telemetry/send-feedback.svg`
+- [x] `/icons/status-bar-nep-default.svg`; also: `/studio/icons/shell/status-bar/nep-default.svg`
+- [x] `/icons/status-bar-nep-pause.svg`; also: `/studio/icons/shell/status-bar/nep-pause.svg`
+- [x] `/icons/status-bar-nep-request.svg`; also: `/studio/icons/shell/status-bar/nep-request.svg`
+- [x] `/icons/status-bar-nep-unavailable.svg`; also: `/studio/icons/shell/status-bar/nep-unavailable.svg`
+- [x] `/icons/tool-calls/adb.svg`; also: `/icons/agents-core/tool-calls/adb.svg`, `/studio/icons/shell/status-bar/adb-managed.svg`
+- [x] `/studio/icons/avd/device-tv.svg`; also: `/studio/icons/wizards/modules/android-tv.svg`, `/studio/icons/layout-editor/toolbar/device-tv.svg`, `/studio/icons/device-explorer/physical-device-tv.svg`
+- [x] `/studio/icons/avd/device-wear.svg`; also: `/studio/icons/wizards/modules/wear-os.svg`, `/studio/icons/layout-editor/toolbar/device-wear.svg`, `/studio/icons/device-explorer/physical-device-wear.svg`
+- [x] `/studio/icons/common/back-arrow.svg`
+- [x] `/studio/icons/common/clear.svg`
+- [x] `/studio/icons/common/configure-columns.svg`
+- [x] `/studio/icons/common/crop.svg`
+- [x] `/studio/icons/common/down-right-arrow.svg`
+- [x] `/studio/icons/common/error-stack.svg`
+- [x] `/studio/icons/common/grid-view.svg`
+- [x] `/studio/icons/common/import-data.svg`
+- [x] `/studio/icons/common/info-inline.svg`
+- [x] `/studio/icons/common/list-view.svg`
+- [x] `/studio/icons/common/locked-inline.svg`
+- [x] `/studio/icons/common/login.svg`
+- [x] `/studio/icons/common/missing.svg`
+- [x] `/studio/icons/common/overflow.svg`
+- [x] `/studio/icons/common/property-bound-focus-large.svg` (14×24)
+- [x] `/studio/icons/common/property-bound-focus.svg` (14×20)
+- [x] `/studio/icons/common/property-bound-large.svg` (14×24)
+- [x] `/studio/icons/common/property-bound.svg` (14×20)
+- [x] `/studio/icons/common/property-unbound-focus-large.svg` (14×24)
 
 ## D100: Android Studio: main window, common icons and wizards (2 of 3)
 
