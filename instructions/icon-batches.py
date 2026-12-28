@@ -72,6 +72,7 @@ LEFT_OUT = [
     ('Logo of dotUltimate', r'^/rider/(expui/)?general/dotUltimate(@20x20)?\.svg$'),
     ('Logos of Angular, Apple and Blazor in Rider', r'^/rider/(expui/)?(runConfigurations/xamarinApple|templates/Template(Angular|AppleApp|Blazor))\.svg$'),
     ('Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider', r'^/(rider/(expui/)?(templates/Template(GRPC|ReactJS|Redux)|toolwindows/toolWindowUnreal|unreal/(newClass|connectionStatus)|wizard/resharper)|transferSettings/resharper|resharper/Cpp/Unreal)\.svg$'),
+    ('Blank icon of ReSharper, empty on purpose', r'^/resharper/PsiServices/Empty\.svg$'),
     ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
     ('Logos of JetBrains and ReSharper in Rider', r'^/resharper/(AIChat/(JBLogo16|ReSharper16x16)|Common/ReSharperLogo|Services/ReSharperServices16x16)\.svg$'),

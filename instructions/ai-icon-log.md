@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D48, ReSharper symbols, projects and files 6 of 8: 6 icons, 62 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D48"
+- **New designs, 3:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/xml-node-variable`, `function-annotation`, `mime/document-shortcut`.
+- **Pictures the sister already had, 3:** `mime/binary`, `devices/keyboard-spacebar`, `actions/text/text-line-spacing` (there `text_line_spacing`).
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front is on the lower left, crisp on the page, blurred elsewhere. `text-line-spacing` has no outer shadow, because it is made of lines.
+- **Choices:** an HTML attribute and its value share one icon, because a quotation mark on the tag can't be read at 16 px. JavaScript, ECMAScript and TypeScript show the script page, and an npm package the package, as for the IDE's own icons of them. IL, which is compiled code, has the page with ones and zeros. MVC has the class with a page, as its controllers do.
+- **Left out:** `/resharper/PsiServices/Empty.svg`, which is blank on purpose.
+- **Mapped:**
+  - `actions/code/array`: `/resharper/PsiJavaScript/Array.svg`
+  - `actions/code/brackets`: `/resharper/PsiJavaScript/JsMsAjaxNs.svg`, `/resharper/DotTraceCore/PlainListGroupByNamespace.svg`
+  - `actions/code/class-document`: `/resharper/PsiFeaturesUnsortedOptions/MvcOptionsPage.svg`
+  - `actions/code/code-typedef-frame`: `/resharper/PsiMicroservices/RouteParameterConstraint.svg`, `/resharper/expui/PsiMicroservices/RouteParameterConstraint.svg`
+  - `actions/code/function`: `/resharper/PsiJavaScript/JsFunction.svg`
+  - `actions/code/function-annotation`: `/resharper/PsiRazor/RazorHelperMethod.svg`, `/resharper/PsiRazor/RazorHelperMethodVs.svg`
+  - `actions/code/method-implemented`: `/resharper/PsiServices/HasImplementations.svg`, `/resharper/expui/PsiServices/HasImplementations.svg`
+  - `actions/code/method-overridden`: `/resharper/PsiServices/HasOverrides.svg`, `/resharper/expui/PsiServices/HasOverrides.svg`
+  - `actions/code/mustache`: `/resharper/PsiResx/ResxStringFormatValue.svg`
+  - `actions/code/package`: `/resharper/PsiJavaScript/NPMpackage.svg`
+  - `actions/code/property`: `/resharper/PsiJavaScript/JsProperty.svg`
+  - `actions/code/property-array`: `/resharper/PsiJavaScript/TsIndexer.svg`, `/resharper/DotCover/CoverageTreeNodeIndexer.svg`
+  - `actions/code/regex`: `/resharper/PsiRegExp/RegExp.svg`
+  - `actions/code/variable`: `/resharper/PsiJavaScript/JsParameter.svg`, `/resharper/PsiJavaScript/JsVariable.svg`
+  - `actions/code/xml-node`: `/resharper/PsiHtml/HtmlTag.svg`
+  - `actions/code/xml-node-variable`: `/resharper/PsiHtml/HtmlTagAttribute.svg`, `/resharper/PsiHtml/HtmlTagAttributeValue.svg`
+  - `actions/edit/delete`: `/resharper/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`, `/resharper/expui/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`
+  - `actions/symbols/asterisk`: `/resharper/PsiFeaturesUnsortedOptions/Others.svg`, `/resharper/expui/PsiFeaturesUnsortedOptions/Others.svg`
+  - `actions/tag/tag`: `/resharper/PsiMicroservices/RouteToken.svg`, `/resharper/expui/PsiMicroservices/RouteToken.svg`
+  - `actions/text/format-indent-more`: `/resharper/PsiFeaturesUnsortedOptions/Indent.svg`, `/resharper/expui/PsiFeaturesUnsortedOptions/Indent.svg`
+  - `actions/text/format-text-blockquote`: `/resharper/PsiResx/ResxStringValue.svg`, `/resharper/expui/PsiResx/ResxStringValue.svg`
+  - `actions/text/hash-sign`: `/resharper/PsiHtml/HtmlTagId.svg`
+  - `actions/text/text-line-spacing`: `/resharper/PsiFeaturesUnsortedOptions/BlankLines.svg`, `/resharper/expui/PsiFeaturesUnsortedOptions/BlankLines.svg`
+  - `actions/text/text-wrap`: `/resharper/PsiFeaturesUnsortedOptions/LineBreaks.svg`, `/resharper/expui/PsiFeaturesUnsortedOptions/LineBreaks.svg`
+  - `devices/keyboard-spacebar`: `/resharper/PsiFeaturesUnsortedOptions/Spaces.svg`, `/resharper/expui/PsiFeaturesUnsortedOptions/Spaces.svg`
+  - `emblems/error-mark`: `/resharper/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`, `/resharper/expui/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`
+  - `mime/assembly-file`: `/resharper/PsiResx/ResxAssembly.svg`
+  - `mime/binary`: `/resharper/PsiIL/Il.svg`, `/resharper/expui/PsiIL/Il.svg`, `/resharper/PsiResx/ResxData.svg`
+  - `mime/document-shortcut`: `/resharper/PsiResx/ResxFileRefValue.svg`
+  - `mime/document-tag`: `/resharper/PsiResx/ResxHeader.svg`
+  - `mime/razor-file`: `/resharper/PsiRazor/Razor.svg`, `/resharper/expui/PsiRazor/Razor.svg`, `/resharper/PsiRazor/RazorSection.svg`
+  - `mime/resource-file`: `/resharper/PsiResx/ResxRoot.svg`
+  - `mime/schema`: `/resharper/PsiProtobuf/ProtobufOptionPage.svg`, `/resharper/expui/PsiProtobuf/ProtobufOptionPage.svg`
+  - `mime/script-file`: `/resharper/PsiJavaScript/EcmaScript.svg`, `/resharper/PsiJavaScript/Js.svg`, `/resharper/expui/PsiJavaScript/Js.svg`, `/resharper/PsiJavaScript/TypeScript.svg`
+  - `mime/text-x-hex`: `/resharper/PsiResx/ResxBlobValue.svg`
+  - `network/web-server`: `/resharper/PsiMicroservices/EndpointAspnet.svg`, `/resharper/expui/PsiMicroservices/EndpointAspnet.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D47, ReSharper symbols, projects and files 5 of 8: 12 icons, 77 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

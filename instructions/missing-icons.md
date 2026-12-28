@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1140 icons for 4812 IDE paths. The number of D designs is an upper limit: many
+Already done: 1146 icons for 4874 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -78,6 +78,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
+| Blank icon of ReSharper, empty on purpose | 1 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -156,7 +157,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D45 (done) | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
 | D46 (done) | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
 | D47 (done) | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
-| D48 | ReSharper: symbols, projects and files (6 of 8) | 44 | 63 |
+| D48 (done) | ReSharper: symbols, projects and files (6 of 8) | 43 | 62 |
 | D49 | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
 | D50 | ReSharper: symbols, projects and files (8 of 8) | 44 | 82 |
 | D51 | ReSharper: common, inspections and services (1 of 11) | 42 | 64 |
@@ -2090,50 +2091,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D48: ReSharper: symbols, projects and files (6 of 8)
 
-- [ ] `/resharper/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`
-- [ ] `/resharper/PsiFeaturesUnsortedOptions/BlankLines.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/BlankLines.svg`
-- [ ] `/resharper/PsiFeaturesUnsortedOptions/Indent.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/Indent.svg`
-- [ ] `/resharper/PsiFeaturesUnsortedOptions/LineBreaks.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/LineBreaks.svg`
-- [ ] `/resharper/PsiFeaturesUnsortedOptions/MvcOptionsPage.svg`
-- [ ] `/resharper/PsiFeaturesUnsortedOptions/Others.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/Others.svg`
-- [ ] `/resharper/PsiFeaturesUnsortedOptions/Spaces.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/Spaces.svg`
-- [ ] `/resharper/PsiHtml/HtmlTag.svg`
-- [ ] `/resharper/PsiHtml/HtmlTagAttribute.svg`
-- [ ] `/resharper/PsiHtml/HtmlTagAttributeValue.svg`
-- [ ] `/resharper/PsiHtml/HtmlTagId.svg`
-- [ ] `/resharper/PsiIL/Il.svg`; also: `/resharper/expui/PsiIL/Il.svg`
-- [ ] `/resharper/PsiJavaScript/Array.svg`
-- [ ] `/resharper/PsiJavaScript/EcmaScript.svg`
-- [ ] `/resharper/PsiJavaScript/Js.svg`; also: `/resharper/expui/PsiJavaScript/Js.svg`
-- [ ] `/resharper/PsiJavaScript/JsFunction.svg`
-- [ ] `/resharper/PsiJavaScript/JsMsAjaxNs.svg`; also: `/resharper/DotTraceCore/PlainListGroupByNamespace.svg`
-- [ ] `/resharper/PsiJavaScript/JsParameter.svg`
-- [ ] `/resharper/PsiJavaScript/JsProperty.svg`
-- [ ] `/resharper/PsiJavaScript/JsVariable.svg`
-- [ ] `/resharper/PsiJavaScript/NPMpackage.svg`
-- [ ] `/resharper/PsiJavaScript/TsIndexer.svg`; also: `/resharper/DotCover/CoverageTreeNodeIndexer.svg`
-- [ ] `/resharper/PsiJavaScript/TypeScript.svg`
-- [ ] `/resharper/PsiMicroservices/EndpointAspnet.svg`; also: `/resharper/expui/PsiMicroservices/EndpointAspnet.svg`
-- [ ] `/resharper/PsiMicroservices/RouteParameterConstraint.svg`; also: `/resharper/expui/PsiMicroservices/RouteParameterConstraint.svg`
-- [ ] `/resharper/PsiMicroservices/RouteToken.svg`; also: `/resharper/expui/PsiMicroservices/RouteToken.svg`
-- [ ] `/resharper/PsiProtobuf/ProtobufOptionPage.svg`; also: `/resharper/expui/PsiProtobuf/ProtobufOptionPage.svg`
-- [ ] `/resharper/PsiRazor/Razor.svg`; also: `/resharper/expui/PsiRazor/Razor.svg`
-- [ ] `/resharper/PsiRazor/RazorHelperMethod.svg`
-- [ ] `/resharper/PsiRazor/RazorHelperMethodVs.svg`
-- [ ] `/resharper/PsiRazor/RazorSection.svg`
-- [ ] `/resharper/PsiRegExp/RegExp.svg`
-- [ ] `/resharper/PsiResx/ResxAssembly.svg`
-- [ ] `/resharper/PsiResx/ResxBlobValue.svg`
-- [ ] `/resharper/PsiResx/ResxData.svg`
-- [ ] `/resharper/PsiResx/ResxFileRefValue.svg`
-- [ ] `/resharper/PsiResx/ResxHeader.svg`
-- [ ] `/resharper/PsiResx/ResxRoot.svg`
-- [ ] `/resharper/PsiResx/ResxStringFormatValue.svg`
-- [ ] `/resharper/PsiResx/ResxStringValue.svg`; also: `/resharper/expui/PsiResx/ResxStringValue.svg`
-- [ ] `/resharper/PsiServices/Empty.svg`
-- [ ] `/resharper/PsiServices/HasImplementations.svg`; also: `/resharper/expui/PsiServices/HasImplementations.svg`
-- [ ] `/resharper/PsiServices/HasOverrides.svg`; also: `/resharper/expui/PsiServices/HasOverrides.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/RemoveOverlayIcon.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/RemoveUnusedRefactoring.svg`
+- [x] `/resharper/PsiFeaturesUnsortedOptions/BlankLines.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/BlankLines.svg`
+- [x] `/resharper/PsiFeaturesUnsortedOptions/Indent.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/Indent.svg`
+- [x] `/resharper/PsiFeaturesUnsortedOptions/LineBreaks.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/LineBreaks.svg`
+- [x] `/resharper/PsiFeaturesUnsortedOptions/MvcOptionsPage.svg`
+- [x] `/resharper/PsiFeaturesUnsortedOptions/Others.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/Others.svg`
+- [x] `/resharper/PsiFeaturesUnsortedOptions/Spaces.svg`; also: `/resharper/expui/PsiFeaturesUnsortedOptions/Spaces.svg`
+- [x] `/resharper/PsiHtml/HtmlTag.svg`
+- [x] `/resharper/PsiHtml/HtmlTagAttribute.svg`
+- [x] `/resharper/PsiHtml/HtmlTagAttributeValue.svg`
+- [x] `/resharper/PsiHtml/HtmlTagId.svg`
+- [x] `/resharper/PsiIL/Il.svg`; also: `/resharper/expui/PsiIL/Il.svg`
+- [x] `/resharper/PsiJavaScript/Array.svg`
+- [x] `/resharper/PsiJavaScript/EcmaScript.svg`
+- [x] `/resharper/PsiJavaScript/Js.svg`; also: `/resharper/expui/PsiJavaScript/Js.svg`
+- [x] `/resharper/PsiJavaScript/JsFunction.svg`
+- [x] `/resharper/PsiJavaScript/JsMsAjaxNs.svg`; also: `/resharper/DotTraceCore/PlainListGroupByNamespace.svg`
+- [x] `/resharper/PsiJavaScript/JsParameter.svg`
+- [x] `/resharper/PsiJavaScript/JsProperty.svg`
+- [x] `/resharper/PsiJavaScript/JsVariable.svg`
+- [x] `/resharper/PsiJavaScript/NPMpackage.svg`
+- [x] `/resharper/PsiJavaScript/TsIndexer.svg`; also: `/resharper/DotCover/CoverageTreeNodeIndexer.svg`
+- [x] `/resharper/PsiJavaScript/TypeScript.svg`
+- [x] `/resharper/PsiMicroservices/EndpointAspnet.svg`; also: `/resharper/expui/PsiMicroservices/EndpointAspnet.svg`
+- [x] `/resharper/PsiMicroservices/RouteParameterConstraint.svg`; also: `/resharper/expui/PsiMicroservices/RouteParameterConstraint.svg`
+- [x] `/resharper/PsiMicroservices/RouteToken.svg`; also: `/resharper/expui/PsiMicroservices/RouteToken.svg`
+- [x] `/resharper/PsiProtobuf/ProtobufOptionPage.svg`; also: `/resharper/expui/PsiProtobuf/ProtobufOptionPage.svg`
+- [x] `/resharper/PsiRazor/Razor.svg`; also: `/resharper/expui/PsiRazor/Razor.svg`
+- [x] `/resharper/PsiRazor/RazorHelperMethod.svg`
+- [x] `/resharper/PsiRazor/RazorHelperMethodVs.svg`
+- [x] `/resharper/PsiRazor/RazorSection.svg`
+- [x] `/resharper/PsiRegExp/RegExp.svg`
+- [x] `/resharper/PsiResx/ResxAssembly.svg`
+- [x] `/resharper/PsiResx/ResxBlobValue.svg`
+- [x] `/resharper/PsiResx/ResxData.svg`
+- [x] `/resharper/PsiResx/ResxFileRefValue.svg`
+- [x] `/resharper/PsiResx/ResxHeader.svg`
+- [x] `/resharper/PsiResx/ResxRoot.svg`
+- [x] `/resharper/PsiResx/ResxStringFormatValue.svg`
+- [x] `/resharper/PsiResx/ResxStringValue.svg`; also: `/resharper/expui/PsiResx/ResxStringValue.svg`
+- [x] `/resharper/PsiServices/HasImplementations.svg`; also: `/resharper/expui/PsiServices/HasImplementations.svg`
+- [x] `/resharper/PsiServices/HasOverrides.svg`; also: `/resharper/expui/PsiServices/HasOverrides.svg`
 
 ## D49: ReSharper: symbols, projects and files (7 of 8)
 
