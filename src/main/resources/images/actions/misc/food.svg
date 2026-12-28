@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/misc/food.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1715" y="-0.1286" width="1.3430" height="1.2572">
+   <feGaussianBlur stdDeviation="0.8039" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M12 22 L23 45 L34 22 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="14.8" cy="17.4" r="7.8" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <circle cx="31.2" cy="17.4" r="7.8" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <circle cx="23" cy="9.6" r="8.4" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-ice-cream">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M12 22 L23 45 L34 22 z" style="fill:#ffcc80;stroke:#804d00;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="14.8" cy="17.4" r="7.8" style="fill:#ff99bb;stroke:#99003d;stroke-width:3.036" />
+    <circle cx="31.2" cy="17.4" r="7.8" style="fill:#b3e6ff;stroke:#003399;stroke-width:3.036" />
+    <circle cx="23" cy="9.6" r="8.4" style="fill:#ffffe6;stroke:#806600;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+</svg>

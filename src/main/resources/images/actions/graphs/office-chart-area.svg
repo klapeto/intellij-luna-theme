@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/graphs/office-chart-area.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back13-chart-ar" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ff8080;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e02020;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back13-chart-ab" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66b3ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <linearGradient x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" />
+    <stop offset="1" />
+   </linearGradient>
+   <rect x="0" y="0" width="15" height="15" rx="0" style="fill:#000000;stroke-width:0" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-graph-paper">
+   <linearGradient id="back13-pg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+    <stop offset="1" style="stop-color:#a8c4ff;stop-opacity:1" />
+   </linearGradient>
+   <rect x="0" y="0" width="15" height="15" rx="0" style="fill:url(#back13-pg);stroke:none;stroke-width:0" />
+   <rect x="3" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="1" y="3" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="6" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="1" y="6" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="8" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="1" y="8" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="11" y="1" width="1" height="13" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <rect x="1" y="11" width="13" height="1" rx="0" style="fill:#b3c8ff;stroke:none;stroke-width:0" />
+   <path d="M0 0 h15 v15 h-15 z M1 1 v13 h13 v-13 z" style="fill-rule:evenodd;fill:#0066cc;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back13-chart">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M4 42 L4 20 L14 12 L23 22 L32 7 L42 15 L42 42 z" style="fill:url(#back13-chart-ar);stroke:#a00000;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M4 42 L4 34 L14 24 L23 32 L33 22 L42 33 L42 42 z" style="fill:url(#back13-chart-ab);stroke:#003d80;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/draw-number.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back21-number-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="23" cy="23" r="22" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-number">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="23" cy="23" r="22" style="fill:url(#back21-number-h);stroke:#003399;stroke-width:3.036" />
+    <path d="m 117.1875,-129.88281 h 166.01562 v -471.19141 l -170.41015,35.15625 v -127.92969 l 169.43359,-35.15625 H 460.9375 v 599.1211 H 626.95312 V 0 H 117.1875 Z" transform="matrix(0.024331,0,0,0.024331,5.756,32.029)" style="fill:#ffffff;stroke:none" />
+    <path d="M 288.08594,-138.18359 H 608.88672 V 0 H 79.101562 V -138.18359 L 345.21484,-373.04687 q 35.64453,-32.22657 52.73438,-62.98829 17.08984,-30.76171 17.08984,-63.96484 0,-51.26953 -34.66797,-82.51953 -34.17968,-31.25 -91.30859,-31.25 -43.94531,0 -96.19141,19.04297 -52.24609,18.55469 -111.816403,55.66406 v -160.15625 q 63.476563,-20.99609 125.488283,-31.73828 62.01172,-11.23047 121.58203,-11.23047 130.85937,0 203.125,57.61719 72.75391,57.61719 72.75391,160.64453 0,59.57031 -30.76172,111.32812 -30.76172,51.26954 -129.39453,137.69532 z" transform="matrix(0.024331,0,0,0.024331,22.685,32.029)" style="fill:#ffffff;stroke:none" />
+   </g>
+  </g>
+ </g>
+</svg>

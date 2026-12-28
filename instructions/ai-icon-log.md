@@ -31,6 +31,51 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D27, web, charts and emoji categories: 18 icons, 51 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D27"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/pseudo-class`, `pseudo-element`, `actions/graphs/office-chart-bubble`, `office-chart-stock`, `network/globe-check`, `globe-new`, `globe-warning`, `objects/ball`, `paw`.
+- **Pictures the sister already had, 9:** `actions/graphs/office-chart-area`, `office-chart-area-stacked`, `office-chart-bar`, `office-chart-scatter`, `view-object-histogram-linear`, `actions/misc/food`, `actions/player/smiley`, `actions/system/transport-mode-flight`, `actions/draw/draw-number`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred internal shadow under the sign on the globes. No other internal ones, as in the sister.
+- **Choices:** web baseline (how many browsers support a feature): globe with a check mark, a new sign or a warning. Pseudo-classes and pseudo-elements: orange tile with two or four dots, as in the IDE. The range chart shows the stacked areas, chart and line chart share one picture, REST requests and the symbols category show the up and down arrows.
+- **Left out:** the logos of AsyncAPI, Claude Code, Codex and Junie, 7 paths.
+- **Mapped:**
+  - `actions/code/property`: `/icons.css/custom_property.svg`, `/icons/css/custom_property.svg`
+  - `actions/code/pseudo-class`: `/icons.css/pseudo-class.svg`, `/icons/css/pseudo-class.svg`
+  - `actions/code/pseudo-element`: `/icons.css/pseudo-element.svg`, `/icons/css/pseudo-element.svg`
+  - `actions/debug/bug`: `/icons/bug.svg`
+  - `actions/draw/draw-number`: `/icons/columns/numeric.svg`
+  - `actions/file/document-edit`: `/icons/addNote.svg`, `/icons/expui/addNote.svg`
+  - `actions/flag/flag-yellow`: `/icons/categories/Flags.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg`
+  - `actions/graphs/office-chart-area`: `/icons/chart/chartArea.svg`
+  - `actions/graphs/office-chart-area-stacked`: `/icons/chart/chartAreaRange.svg`
+  - `actions/graphs/office-chart-bar`: `/icons/chart/chartBar.svg`
+  - `actions/graphs/office-chart-bubble`: `/icons/chart/chartBubble.svg`
+  - `actions/graphs/office-chart-scatter`: `/icons/chart/chartScatter.svg`
+  - `actions/graphs/office-chart-stock`: `/icons/chart/chartStock.svg`
+  - `actions/graphs/view-object-histogram-linear`: `/icons/chart/chartHistogram.svg`
+  - `actions/misc/food`: `/icons/categories/FoodAndDrink.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/FoodAndDrink.svg`
+  - `actions/network/connected`: `/icons/connectActive.svg`
+  - `actions/network/transfer`: `/com/intellij/ws/rest/client/icons/request.svg`, `/icons/categories/Symbols.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Symbols.svg`
+  - `actions/player/smiley`: `/icons/categories/SmileysAndPeople.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/SmileysAndPeople.svg`
+  - `actions/system/transport-mode-flight`: `/icons/categories/TravelAndPlaces.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/TravelAndPlaces.svg`
+  - `actions/video/camera`: `/icons/categories/Objects.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Objects.svg`
+  - `apps/console`: `/icons/command.svg`
+  - `emblems/link-mark`: `/icons/association_small.svg`
+  - `mime/http-file`: `/com/intellij/ws/rest/client/icons/http_requests_filetype.svg`, `/com/intellij/ws/rest/client/icons/expui/httpRequestsFiletype.svg`, `/com/intellij/ws/rest/client/icons/http_requests_run_configuration.svg`, `/com/intellij/ws/rest/client/icons/expui/httpRequestsRunConfiguration.svg`
+  - `network/globe-check`: `/icons/baseline-high.svg`
+  - `network/globe-new`: `/icons/baseline-low.svg`
+  - `network/globe-warning`: `/icons/baseline-none.svg`
+  - `objects/ball`: `/icons/categories/Activities.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg`
+  - `objects/chart/line-chart`: `/icons/chart/chart.svg`, `/icons/statisticsEventLog.svg`, `/icons/statisticsEventLog@20x20.svg`, `/icons/chart/chartLine.svg`
+  - `objects/chart/pie`: `/icons/chart/chartPie.svg`
+  - `objects/clock`: `/icons/categories/RecentlyUsed.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/RecentlyUsed.svg`
+  - `objects/paw`: `/icons/categories/AnimalsAndNature.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/AnimalsAndNature.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D26, databases: 21 icons, 80 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

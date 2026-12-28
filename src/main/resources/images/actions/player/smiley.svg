@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/player/smiley.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back19-face89-f" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffcc;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffdd33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.15203,0.15203) translate(-50.0000,-50.0000)">
+    <circle cx="50" cy="50" r="47" style="fill:#000000;stroke:#000000;stroke-width:4.4" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back19-face">
+   <g transform="translate(7.5000,7.5000) scale(0.15203,0.15203) translate(-50.0000,-50.0000)">
+    <circle cx="50" cy="50" r="47" style="fill:url(#back19-face89-f);stroke:#996600;stroke-width:4.4" />
+    <path d="M20 27 C26 14 40 9 52 10" style="fill:none;stroke:#fffff0;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+    <ellipse cx="34" cy="38" rx="6.5" ry="10" style="fill:#4d2a00" />
+    <circle cx="32" cy="34" r="2.4" style="fill:#ffffff" />
+    <ellipse cx="66" cy="38" rx="6.5" ry="10" style="fill:#4d2a00" />
+    <circle cx="64" cy="34" r="2.4" style="fill:#ffffff" />
+    <path d="M22 58 C30 64 70 64 78 58 C76 78 64 86 50 86 C36 86 24 78 22 58 z" style="fill:#990000;stroke:#4d2a00;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M27 62.5 C38 66 62 66 73 62.5 L71 69 C60 72 40 72 29 69 z" style="fill:#ffffff;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 866 icons for 3505 IDE paths. The number of D designs is an upper limit: many
+Already done: 884 icons for 3556 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
 | Logos of tSQLt and utPLSQL | 2 |
 | Logo of DataGrip | 1 |
 | Logo of Code With Me | 2 |
@@ -122,7 +123,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D24 (done) | Databases (2 of 4) | 43 | 69 |
 | D25 (done) | Databases (3 of 4) | 42 | 79 |
 | D26 (done) | Databases (4 of 4) | 41 | 80 |
-| D27 | Terminal, web, markup and built-in tools (1 of 5) | 38 | 58 |
+| D27 (done) | Terminal, web, markup and built-in tools (1 of 5) | 34 | 51 |
 | D28 | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
 | D29 | Terminal, web, markup and built-in tools (3 of 5) | 39 | 51 |
 | D30 | Terminal, web, markup and built-in tools (4 of 5) | 39 | 58 |
@@ -1206,44 +1207,40 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D27: Terminal, web, markup and built-in tools (1 of 5)
 
-- [ ] `/com/intellij/ws/rest/client/icons/http_requests_filetype.svg`; also: `/com/intellij/ws/rest/client/icons/expui/httpRequestsFiletype.svg`
-- [ ] `/com/intellij/ws/rest/client/icons/http_requests_run_configuration.svg`; also: `/com/intellij/ws/rest/client/icons/expui/httpRequestsRunConfiguration.svg`
-- [ ] `/com/intellij/ws/rest/client/icons/request.svg`
-- [ ] `/icons.css/custom_property.svg`; also: `/icons/css/custom_property.svg`
-- [ ] `/icons.css/pseudo-class.svg`; also: `/icons/css/pseudo-class.svg`
-- [ ] `/icons.css/pseudo-element.svg`; also: `/icons/css/pseudo-element.svg`
-- [ ] `/icons/addNote.svg`; also: `/icons/expui/addNote.svg`
-- [ ] `/icons/agents/claude-code.svg`; also: `/icons/agentSetup/clients/claude.svg`
-- [ ] `/icons/agents/codex.svg`; also: `/icons/agentSetup/clients/codex.svg`
-- [ ] `/icons/agents/junie.svg`; also: `/icons/agentSetup/clients/junie.svg`
-- [ ] `/icons/association_small.svg`
-- [ ] `/icons/asyncAPI.svg`
-- [ ] `/icons/baseline-high.svg` (20×16)
-- [ ] `/icons/baseline-low.svg` (20×16)
-- [ ] `/icons/baseline-none.svg` (20×16)
-- [ ] `/icons/bug.svg`
-- [ ] `/icons/categories/Activities.svg` (20×22); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg`; sister: actions/system/activities
-- [ ] `/icons/categories/AnimalsAndNature.svg` (22×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/AnimalsAndNature.svg`
-- [ ] `/icons/categories/Flags.svg` (18×19); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg`
-- [ ] `/icons/categories/FoodAndDrink.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/FoodAndDrink.svg`
-- [ ] `/icons/categories/Objects.svg` (20×18); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Objects.svg`
-- [ ] `/icons/categories/RecentlyUsed.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/RecentlyUsed.svg`
-- [ ] `/icons/categories/SmileysAndPeople.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/SmileysAndPeople.svg`
-- [ ] `/icons/categories/Symbols.svg` (20×18); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Symbols.svg`
-- [ ] `/icons/categories/TravelAndPlaces.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/TravelAndPlaces.svg`
-- [ ] `/icons/chart/chart.svg`; also: `/icons/statisticsEventLog.svg`, `/icons/statisticsEventLog@20x20.svg`
-- [ ] `/icons/chart/chartArea.svg`
-- [ ] `/icons/chart/chartAreaRange.svg`
-- [ ] `/icons/chart/chartBar.svg`
-- [ ] `/icons/chart/chartBubble.svg`
-- [ ] `/icons/chart/chartHistogram.svg`
-- [ ] `/icons/chart/chartLine.svg`
-- [ ] `/icons/chart/chartPie.svg`
-- [ ] `/icons/chart/chartScatter.svg`
-- [ ] `/icons/chart/chartStock.svg`
-- [ ] `/icons/columns/numeric.svg`
-- [ ] `/icons/command.svg`
-- [ ] `/icons/connectActive.svg`
+- [x] `/com/intellij/ws/rest/client/icons/http_requests_filetype.svg`; also: `/com/intellij/ws/rest/client/icons/expui/httpRequestsFiletype.svg`
+- [x] `/com/intellij/ws/rest/client/icons/http_requests_run_configuration.svg`; also: `/com/intellij/ws/rest/client/icons/expui/httpRequestsRunConfiguration.svg`
+- [x] `/com/intellij/ws/rest/client/icons/request.svg`
+- [x] `/icons.css/custom_property.svg`; also: `/icons/css/custom_property.svg`
+- [x] `/icons.css/pseudo-class.svg`; also: `/icons/css/pseudo-class.svg`
+- [x] `/icons.css/pseudo-element.svg`; also: `/icons/css/pseudo-element.svg`
+- [x] `/icons/addNote.svg`; also: `/icons/expui/addNote.svg`
+- [x] `/icons/association_small.svg`
+- [x] `/icons/baseline-high.svg` (20×16)
+- [x] `/icons/baseline-low.svg` (20×16)
+- [x] `/icons/baseline-none.svg` (20×16)
+- [x] `/icons/bug.svg`
+- [x] `/icons/categories/Activities.svg` (20×22); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Activities.svg`; sister: actions/system/activities
+- [x] `/icons/categories/AnimalsAndNature.svg` (22×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/AnimalsAndNature.svg`
+- [x] `/icons/categories/Flags.svg` (18×19); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Flags.svg`
+- [x] `/icons/categories/FoodAndDrink.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/FoodAndDrink.svg`
+- [x] `/icons/categories/Objects.svg` (20×18); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Objects.svg`
+- [x] `/icons/categories/RecentlyUsed.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/RecentlyUsed.svg`
+- [x] `/icons/categories/SmileysAndPeople.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/SmileysAndPeople.svg`
+- [x] `/icons/categories/Symbols.svg` (20×18); also: `/org/jetbrains/plugins/emojipicker/icons/categories/Symbols.svg`
+- [x] `/icons/categories/TravelAndPlaces.svg` (20×20); also: `/org/jetbrains/plugins/emojipicker/icons/categories/TravelAndPlaces.svg`
+- [x] `/icons/chart/chart.svg`; also: `/icons/statisticsEventLog.svg`, `/icons/statisticsEventLog@20x20.svg`
+- [x] `/icons/chart/chartArea.svg`
+- [x] `/icons/chart/chartAreaRange.svg`
+- [x] `/icons/chart/chartBar.svg`
+- [x] `/icons/chart/chartBubble.svg`
+- [x] `/icons/chart/chartHistogram.svg`
+- [x] `/icons/chart/chartLine.svg`
+- [x] `/icons/chart/chartPie.svg`
+- [x] `/icons/chart/chartScatter.svg`
+- [x] `/icons/chart/chartStock.svg`
+- [x] `/icons/columns/numeric.svg`
+- [x] `/icons/command.svg`
+- [x] `/icons/connectActive.svg`
 
 ## D28: Terminal, web, markup and built-in tools (2 of 5)
 
