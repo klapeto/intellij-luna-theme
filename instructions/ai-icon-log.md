@@ -31,6 +31,47 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D84, dotMemory, dotTrace and dotCover 3 of 10: 7 icons, 53 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D84"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/run/profile-attach`, `profile-function`, `profile-lines` and `profile-warning`; `apps/dotnet-monitor`; `devices/monitor-server`.
+- **From the sister as it is, 1:** `places/folder-temp`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the object in front, to the lower left.
+- **Choices:** the profiling types are the stopwatch with a sign: a function for tracing, lines for line by line, a warning for outdated kinds. Mono and Unity timelines are the plain stopwatch, like the other timeline. The kinds of application show what they are: the .NET window, a server for IIS, a monitor with a server for IIS Express, the Windows flag for Windows apps, a monitor with a phone for MAUI and the cloud for Azure, as elsewhere in the theme; remote ones are the .NET window with a monitor.
+- **Left out:** the Mono logo (3 paths) and `InactiveProcess`, which is blank on purpose (1 path).
+- **Mapped:**
+  - `actions/edit/delete`: `/resharper/DotProfiler/RemoveRed.svg`
+  - `actions/edit/search`: `/resharper/DotProfiler/Magnifier.svg`
+  - `actions/favourites/rating-off`: `/resharper/DotProfiler/NonFavorite.svg`
+  - `actions/navigation/pan-end`: `/resharper/DotProfiler/Next.svg`
+  - `actions/navigation/pan-start`: `/resharper/DotProfiler/Prev.svg`
+  - `actions/player/media-record`: `/resharper/DotProfiler/StartRecording.svg`, `/resharper/expui/DotProfiler/StartRecording.svg`
+  - `actions/run/profile`: `/resharper/DotProfiler/ProfileAll.svg`
+  - `actions/run/profile-attach`: `/resharper/DotProfiler/ProfileAttach.svg`, `/resharper/expui/DotProfiler/ProfileAttach.svg`
+  - `actions/run/profile-function`: `/resharper/DotProfiler/ProfileTracing.svg`, `/resharper/expui/DotProfiler/ProfileTracing.svg`
+  - `actions/run/profile-lines`: `/resharper/DotProfiler/ProfileLineByLine.svg`, `/resharper/expui/DotProfiler/ProfileLineByLine.svg`
+  - `actions/run/profile-warning`: `/resharper/DotProfiler/ProfileSamplingNet3.svg`, `/resharper/expui/DotProfiler/ProfileSamplingNet3.svg`, `/resharper/DotProfilerAppKind/Obsolete.svg`, `/resharper/DotProfilerAppKind/ObsoleteMin.svg`
+  - `actions/run/stop-and-restart`: `/resharper/DotProfiler/Restart.svg`, `/resharper/expui/DotProfiler/Restart.svg`
+  - `actions/save/save`: `/resharper/DotProfiler/Save.svg`
+  - `actions/symbols/error`: `/resharper/DotProfiler/ProfilingNotAvailable.svg`, `/resharper/expui/DotProfiler/ProfilingNotAvailable.svg`
+  - `actions/symbols/information`: `/resharper/DotProfiler/InfoNotification.svg`
+  - `actions/symbols/remove`: `/resharper/DotProfiler/Kill.svg`, `/resharper/expui/DotProfiler/Kill.svg`, `/resharper/RiderDotMemorySvg/Kill.svg`
+  - `apps/dotnet`: `/resharper/DotProfilerAppKind/AnyDotNet.svg`, `/resharper/DotProfilerAppKind/AnyDotNetMin.svg`, `/resharper/DotProfilerAppKind/Coreclr.svg`, `/resharper/DotProfilerAppKind/CoreclrMin.svg`, `/resharper/expui/DotProfilerAppKind/CoreclrMin.svg`
+  - `apps/dotnet-monitor`: `/resharper/DotProfilerAppKind/RemoteAnyDotNet.svg`, `/resharper/DotProfilerAppKind/RemoteAnyDotNetMin.svg`, `/resharper/DotProfilerAppKind/RemoteCoreclr.svg`
+  - `apps/windows`: `/resharper/DotProfilerAppKind/MetroApp.svg`, `/resharper/DotProfilerAppKind/MetroMin.svg`
+  - `devices/monitor-cellphone`: `/resharper/DotProfilerAppKind/Maui.svg`, `/resharper/DotProfilerAppKind/MauiMin.svg`
+  - `devices/monitor-server`: `/resharper/DotProfilerAppKind/IisExpress.svg`, `/resharper/DotProfilerAppKind/IisExpressMin.svg`
+  - `devices/server`: `/resharper/DotProfilerAppKind/Iis.svg`, `/resharper/DotProfilerAppKind/IisMin.svg`
+  - `network/cloud`: `/resharper/DotProfilerAppKind/Azure.svg`
+  - `objects/stopwatch`: `/resharper/DotProfiler/MonoTimeline.svg`, `/resharper/expui/DotProfiler/MonoTimeline.svg`, `/resharper/DotProfiler/Profile.svg`, `/resharper/DotProfiler/UnityTimeline.svg`, `/resharper/expui/DotProfiler/UnityTimeline.svg`
+  - `places/folder-temp`: `/resharper/DotProfiler/TempStorage.svg`, `/resharper/expui/DotProfiler/TempStorage.svg`
+  - `status/process/process-working-1`: `/resharper/DotProfiler/Spinner.svg`
+  - `status/security/shield`: `/resharper/DotProfiler/Shield.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D83, dotMemory, dotTrace and dotCover 2 of 10: 4 icons, 57 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

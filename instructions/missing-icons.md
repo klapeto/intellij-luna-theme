@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1448 icons for 6988 IDE paths. The number of D designs is an upper limit: many
+Already done: 1455 icons for 7041 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -90,9 +90,10 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of dotCover and dotMemory | 4 |
+| Logo of Mono | 3 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
-| Blank icons of ReSharper, empty on purpose | 4 |
+| Blank icons of ReSharper, empty on purpose | 5 |
 | Empty frame that ReSharper draws around its bulb | 1 |
 | Moving ring segments that ReSharper draws over its analysis icon | 32 |
 | Logos of OpenRouter and Pi | 2 |
@@ -213,7 +214,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D81 (done) | Unity, Godot and game development | 35 | 67 |
 | D82 (done) | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
 | D83 (done) | dotMemory, dotTrace and dotCover (2 of 10) | 40 | 57 |
-| D84 | dotMemory, dotTrace and dotCover (3 of 10) | 43 | 57 |
+| D84 (done) | dotMemory, dotTrace and dotCover (3 of 10) | 40 | 53 |
 | D85 | dotMemory, dotTrace and dotCover (4 of 10) | 43 | 44 |
 | D86 | dotMemory, dotTrace and dotCover (5 of 10) | 43 | 51 |
 | D87 | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
@@ -3442,49 +3443,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D84: dotMemory, dotTrace and dotCover (3 of 10)
 
-- [ ] `/resharper/DotProfiler/InactiveProcess.svg`
-- [ ] `/resharper/DotProfiler/InfoNotification.svg`
-- [ ] `/resharper/DotProfiler/Kill.svg`; also: `/resharper/expui/DotProfiler/Kill.svg`; same name: `/resharper/RiderDotMemorySvg/Kill.svg`
-- [ ] `/resharper/DotProfiler/Magnifier.svg`
-- [ ] `/resharper/DotProfiler/MonoTimeline.svg`; also: `/resharper/expui/DotProfiler/MonoTimeline.svg`
-- [ ] `/resharper/DotProfiler/Next.svg`
-- [ ] `/resharper/DotProfiler/NonFavorite.svg`
-- [ ] `/resharper/DotProfiler/Prev.svg`
-- [ ] `/resharper/DotProfiler/Profile.svg`
-- [ ] `/resharper/DotProfiler/ProfileAll.svg`
-- [ ] `/resharper/DotProfiler/ProfileAttach.svg`; also: `/resharper/expui/DotProfiler/ProfileAttach.svg`
-- [ ] `/resharper/DotProfiler/ProfileLineByLine.svg`; also: `/resharper/expui/DotProfiler/ProfileLineByLine.svg`
-- [ ] `/resharper/DotProfiler/ProfileSamplingNet3.svg`; also: `/resharper/expui/DotProfiler/ProfileSamplingNet3.svg`
-- [ ] `/resharper/DotProfiler/ProfileTracing.svg`; also: `/resharper/expui/DotProfiler/ProfileTracing.svg`
-- [ ] `/resharper/DotProfiler/ProfilingNotAvailable.svg`; also: `/resharper/expui/DotProfiler/ProfilingNotAvailable.svg`
-- [ ] `/resharper/DotProfiler/RemoveRed.svg`
-- [ ] `/resharper/DotProfiler/Restart.svg`; also: `/resharper/expui/DotProfiler/Restart.svg`
-- [ ] `/resharper/DotProfiler/Save.svg`; sister: actions/save/save
-- [ ] `/resharper/DotProfiler/Shield.svg`
-- [ ] `/resharper/DotProfiler/Spinner.svg`
-- [ ] `/resharper/DotProfiler/StartRecording.svg`; also: `/resharper/expui/DotProfiler/StartRecording.svg`
-- [ ] `/resharper/DotProfiler/TempStorage.svg`; also: `/resharper/expui/DotProfiler/TempStorage.svg`
-- [ ] `/resharper/DotProfiler/UnityTimeline.svg`; also: `/resharper/expui/DotProfiler/UnityTimeline.svg`
-- [ ] `/resharper/DotProfilerAppKind/AnyDotNet.svg`
-- [ ] `/resharper/DotProfilerAppKind/AnyDotNetMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/Azure.svg`
-- [ ] `/resharper/DotProfilerAppKind/Coreclr.svg`
-- [ ] `/resharper/DotProfilerAppKind/CoreclrMin.svg`; also: `/resharper/expui/DotProfilerAppKind/CoreclrMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/Iis.svg`
-- [ ] `/resharper/DotProfilerAppKind/IisExpress.svg`
-- [ ] `/resharper/DotProfilerAppKind/IisExpressMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/IisMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/Maui.svg`
-- [ ] `/resharper/DotProfilerAppKind/MauiMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/MetroApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/MetroMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/MonoApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/MonoAppMin.svg`; also: `/resharper/expui/DotProfilerAppKind/MonoAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/Obsolete.svg`
-- [ ] `/resharper/DotProfilerAppKind/ObsoleteMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteAnyDotNet.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteAnyDotNetMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteCoreclr.svg`
+- [x] `/resharper/DotProfiler/InfoNotification.svg`
+- [x] `/resharper/DotProfiler/Kill.svg`; also: `/resharper/expui/DotProfiler/Kill.svg`; same name: `/resharper/RiderDotMemorySvg/Kill.svg`
+- [x] `/resharper/DotProfiler/Magnifier.svg`
+- [x] `/resharper/DotProfiler/MonoTimeline.svg`; also: `/resharper/expui/DotProfiler/MonoTimeline.svg`
+- [x] `/resharper/DotProfiler/Next.svg`
+- [x] `/resharper/DotProfiler/NonFavorite.svg`
+- [x] `/resharper/DotProfiler/Prev.svg`
+- [x] `/resharper/DotProfiler/Profile.svg`
+- [x] `/resharper/DotProfiler/ProfileAll.svg`
+- [x] `/resharper/DotProfiler/ProfileAttach.svg`; also: `/resharper/expui/DotProfiler/ProfileAttach.svg`
+- [x] `/resharper/DotProfiler/ProfileLineByLine.svg`; also: `/resharper/expui/DotProfiler/ProfileLineByLine.svg`
+- [x] `/resharper/DotProfiler/ProfileSamplingNet3.svg`; also: `/resharper/expui/DotProfiler/ProfileSamplingNet3.svg`
+- [x] `/resharper/DotProfiler/ProfileTracing.svg`; also: `/resharper/expui/DotProfiler/ProfileTracing.svg`
+- [x] `/resharper/DotProfiler/ProfilingNotAvailable.svg`; also: `/resharper/expui/DotProfiler/ProfilingNotAvailable.svg`
+- [x] `/resharper/DotProfiler/RemoveRed.svg`
+- [x] `/resharper/DotProfiler/Restart.svg`; also: `/resharper/expui/DotProfiler/Restart.svg`
+- [x] `/resharper/DotProfiler/Save.svg`; sister: actions/save/save
+- [x] `/resharper/DotProfiler/Shield.svg`
+- [x] `/resharper/DotProfiler/Spinner.svg`
+- [x] `/resharper/DotProfiler/StartRecording.svg`; also: `/resharper/expui/DotProfiler/StartRecording.svg`
+- [x] `/resharper/DotProfiler/TempStorage.svg`; also: `/resharper/expui/DotProfiler/TempStorage.svg`
+- [x] `/resharper/DotProfiler/UnityTimeline.svg`; also: `/resharper/expui/DotProfiler/UnityTimeline.svg`
+- [x] `/resharper/DotProfilerAppKind/AnyDotNet.svg`
+- [x] `/resharper/DotProfilerAppKind/AnyDotNetMin.svg`
+- [x] `/resharper/DotProfilerAppKind/Azure.svg`
+- [x] `/resharper/DotProfilerAppKind/Coreclr.svg`
+- [x] `/resharper/DotProfilerAppKind/CoreclrMin.svg`; also: `/resharper/expui/DotProfilerAppKind/CoreclrMin.svg`
+- [x] `/resharper/DotProfilerAppKind/Iis.svg`
+- [x] `/resharper/DotProfilerAppKind/IisExpress.svg`
+- [x] `/resharper/DotProfilerAppKind/IisExpressMin.svg`
+- [x] `/resharper/DotProfilerAppKind/IisMin.svg`
+- [x] `/resharper/DotProfilerAppKind/Maui.svg`
+- [x] `/resharper/DotProfilerAppKind/MauiMin.svg`
+- [x] `/resharper/DotProfilerAppKind/MetroApp.svg`
+- [x] `/resharper/DotProfilerAppKind/MetroMin.svg`
+- [x] `/resharper/DotProfilerAppKind/Obsolete.svg`
+- [x] `/resharper/DotProfilerAppKind/ObsoleteMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteAnyDotNet.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteAnyDotNetMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteCoreclr.svg`
 
 ## D85: dotMemory, dotTrace and dotCover (4 of 10)
 
