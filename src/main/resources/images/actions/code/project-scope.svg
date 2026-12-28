@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/project-scope.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back3-project33-linearGradient1069">
+   <stop stop-color="#343467" offset="0" id="back3-project33-stop1065" style="stop-color:#333366;stop-opacity:1" />
+   <stop stop-color="#99cbfe" offset="1" id="back3-project33-stop1067" />
+  </linearGradient>
+  <linearGradient id="back3-project33-linearGradient1643">
+   <stop stop-color="#ccccf2" offset="0" id="back3-project33-stop2" />
+   <stop stop-color="#ccf" offset="1" id="back3-project33-stop4" />
+  </linearGradient>
+  <linearGradient id="back3-project33-linearGradient1633">
+   <stop stop-color="#9fa0ff" offset="0" id="back3-project33-stop7" />
+   <stop stop-color="#cbcaff" offset="1" id="back3-project33-stop9" />
+  </linearGradient>
+  <linearGradient id="back3-project33-linearGradient861">
+   <stop stop-color="#9cf" offset="0" id="back3-project33-stop17" />
+   <stop stop-color="#fff" offset="1" id="back3-project33-stop19" />
+  </linearGradient>
+  <linearGradient id="back3-project33-linearGradient2219" x1="7.1350493" x2="-18.714693" y1="-3.594207" y2="-3.594207" gradientTransform="matrix(0.54159149,0,0,0.54159149,10.635718,3.946592)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#333367" offset="0" id="back3-project33-stop36" />
+   <stop stop-color="#039" offset="1" id="back3-project33-stop38" />
+  </linearGradient>
+  <linearGradient id="back3-project33-linearGradient2227" x1="-14.492869" x2="9.5104618" y1="-2.3897865" y2="-2.3897865" gradientTransform="matrix(0.54159149,0,0,0.54159149,9.3492148,3.794288)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#0082d6" offset="0" id="back3-project33-stop41" />
+   <stop stop-color="#00359a" offset="1" id="back3-project33-stop43" />
+  </linearGradient>
+  <linearGradient id="back3-project33-linearGradient2235" x1="7.578917" x2="-17.347172" y1="23.684523" y2="4.2975645" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.8952491,1.6724339)" gradientUnits="userSpaceOnUse" xlink:href="#back3-project33-linearGradient1069" />
+  <linearGradient id="back3-project33-linearGradient2243" x1="7.6646309" x2="-14.491892" y1="17.954004" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.3488265,3.7760896)" gradientUnits="userSpaceOnUse" xlink:href="#back3-project33-linearGradient861" y2="1.3366114" />
+  <linearGradient id="back3-project33-linearGradient1848-0-9-5" x1="8.6536722" x2="8.6536722" y1="1.1441739" y2="13.073792" gradientTransform="matrix(0.67059983,0,0,0.67059983,7.696849,3.7327172)" gradientUnits="userSpaceOnUse" xlink:href="#back3-project33-linearGradient1633" />
+  <linearGradient id="back3-project33-linearGradient1850-2-8-9" x1="0.13229001" x2="16.961781" y1="11.316" y2="11.315971" gradientTransform="matrix(0.67059983,0,0,0.67059983,1.1254325,5.9115117)" gradientUnits="userSpaceOnUse" xlink:href="#back3-project33-linearGradient1643" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 0.501 0.999 A 0.5 0.5 0 0 0 -2.413e-06 1.5 L -2.413e-06 3.5 L -2.413e-06 14.5 A 0.5 0.5 0 0 0 0.501 15.001 L 14.5 15.001 A 0.5 0.5 0 0 0 15.001 14.5 L 15.001 3.5 L 15.001 1.5 A 0.5 0.5 0 0 0 14.5 0.999 L 0.501 0.999 z " transform="translate(7.0000,6.5400) scale(0.93250,0.93250) translate(-7.5067,-8.0000)" />
+  </clipPath>
+  <linearGradient id="front4-scope30-scope22-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="front4-scope30-scope22-c" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.0000,6.5400) scale(0.93250,0.93250) translate(-7.5067,-8.0000)">
+     <path d="m 14.5,3.5 v 11 h -14 v -11 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 0.5,1.5 h 14 v 2 h -14 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15306,0.15306) translate(-50.0000,-50.0000)">
+       <circle cx="50" cy="50" r="46" style="fill:#000000;stroke:#000000;stroke-width:6" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-project">
+   <g transform="translate(7.0000,6.5400) scale(0.93250,0.93250) translate(-7.5067,-8.0000)">
+    <path d="m 14.5,3.5 v 11 h -14 v -11 z" fill="url(#back3-project33-linearGradient2243)" stroke="url(#back3-project33-linearGradient2235)" stroke-linecap="round" stroke-linejoin="round" id="back3-project33-path77" style="fill:url(#back3-project33-linearGradient2243);stroke:url(#back3-project33-linearGradient2235);stroke-width:1;stroke-dasharray:none" />
+    <path d="m 13.5,4 v 9" fill="none" stroke="url(#back3-project33-linearGradient1848-0-9-5)" id="back3-project33-path79" style="stroke:url(#back3-project33-linearGradient1848-0-9-5);stroke-width:1;stroke-dasharray:none" />
+    <path d="M 13,13.5 H 1" fill="none" stroke="url(#back3-project33-linearGradient1850-2-8-9)" id="back3-project33-path81" style="stroke:url(#back3-project33-linearGradient1850-2-8-9);stroke-width:1;stroke-dasharray:none" />
+    <path d="m 0.5,1.5 h 14 v 2 h -14 z" fill="url(#back3-project33-linearGradient2227)" stroke="url(#back3-project33-linearGradient2219)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.357139" id="back3-project33-path85" style="fill:url(#back3-project33-linearGradient2227);stroke:url(#back3-project33-linearGradient2219);stroke-width:1;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 49.996 1 C 22.969 1 1 22.969 1 49.996 C 1 77.022 22.969 98.992 49.996 98.992 C 77.022 98.992 98.992 77.022 98.992 49.996 C 98.992 22.969 77.022 1 49.996 1 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(0.15306,0.15306) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front4-scope">
+   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+    <g id="front4-scope30-scope">
+     <g transform="translate(7.5000,7.5000) scale(0.15306,0.15306) translate(-50.0000,-50.0000)">
+      <circle cx="50" cy="50" r="46" style="fill:url(#front4-scope30-scope22-a);stroke:#003399;stroke-width:6" />
+      <circle cx="50" cy="50" r="30" style="fill:#ffffff;stroke:#003399;stroke-width:3.6783" />
+      <circle cx="50" cy="50" r="15" style="fill:url(#front4-scope30-scope22-c);stroke:#003399;stroke-width:4" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

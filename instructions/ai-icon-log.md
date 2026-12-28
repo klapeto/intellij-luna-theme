@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D46, ReSharper symbols, projects and files 4 of 8: 24 icons, 88 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D46"
+- **New designs, 19:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/project/fs-project`, `vb-project`, `cs-project-clock`, `fs-project-clock`, `vb-project-clock` (there `mime/…-project-file…`), `actions/code/project-gear`, `project-scope`, `project-off`, `project-off-hourglass`, `projects-off`, `apps/dotnet-clock`, `mime/library-warning`, `library-lock`, `document-scope`, `objects/database-variable`, `devices/monitor-cellphone`, `places/folder-tools`, `folder-wand`, `folder-variable`.
+- **Pictures the sister already had, 4:** `objects/project/cs-project` and `actions/file/document-recent`, both drawn at 16 px here from their 48 px masters, `apps/dotnet`, `places/folder-mac`.
+- **Corner mark, 1:** `emblems/shortcut-mark-left`, from `emblems/shortcut`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, where it shows: to the lower left, but to the lower right under the clock of the C#, F# and Visual Basic projects, which lies at the lower left. Crisp on the pages, blurred elsewhere.
+- **Choices:** a project for .NET Core looks like the plain one, because that is the normal case today; a legacy one has a clock, as in the IDE. A project that isn't loaded is grey, one that is loading has an hourglass, so that it differs from the legacy one. A framework is the library, an SDK the tools. The folders for iOS and Mac Catalyst show the sister's Mac folder, the one for Tizen the plain folder, as the maintainer chose for the Claude and VS Code folders.
+- **Mapped:**
+  - `actions/code/project-gear`: `/resharper/ProjectModel/ProjectProperties.svg`, `/resharper/expui/ProjectModel/ProjectProperties.svg`
+  - `actions/code/project-off`: `/resharper/ProjectModel/UnloadedProject.svg`, `/resharper/expui/ProjectModel/UnloadedProject.svg`
+  - `actions/code/project-off-hourglass`: `/resharper/ProjectModel/ProjectInProgress.svg`, `/resharper/expui/ProjectModel/ProjectInProgress.svg`
+  - `actions/code/project-scope`: `/resharper/ProjectModel/ProjectTarget.svg`, `/resharper/expui/ProjectModel/ProjectTarget.svg`
+  - `actions/code/projects`: `/resharper/ProjectModel/DependentProject.svg`, `/resharper/expui/ProjectModel/DependentProject.svg`
+  - `actions/code/projects-off`: `/resharper/ProjectModel/DependentProjectInactive.svg`, `/resharper/expui/ProjectModel/DependentProjectInactive.svg`
+  - `actions/file/document-recent`: `/resharper/ProjectModel/DotNetLegacy.svg`, `/resharper/expui/ProjectModel/DotNetLegacy.svg`
+  - `actions/file/export`: `/resharper/Options/ExportLayer2.svg`, `/resharper/LiveTemplates/ExportLiveTemplate.svg`
+  - `apps/dotnet`: `/resharper/ProjectModel/DotNetCoreProject.svg`, `/resharper/expui/ProjectModel/DotNetCoreProject.svg`
+  - `apps/dotnet-clock`: `/resharper/ProjectModel/DotNetLegacyProject.svg`, `/resharper/expui/ProjectModel/DotNetLegacyProject.svg`
+  - `devices/monitor-cellphone`: `/resharper/ProjectModel/MauiProject.svg`, `/resharper/expui/ProjectModel/MauiProject.svg`
+  - `emblems/shortcut-mark-left`: `/resharper/ProjectModel/ShortcutOverlay.svg`, `/resharper/expui/ProjectModel/ShortcutOverlay.svg`
+  - `mime/assembly-file`: `/resharper/ProjectModel/Assembly.svg`, `/resharper/expui/ProjectModel/Assembly.svg`
+  - `mime/assembly-file-link`: `/resharper/ProjectModel/AssemblyReference.svg`, `/resharper/expui/ProjectModel/AssemblyReference.svg`
+  - `mime/config-file`: `/resharper/ProjectModel/ProjectPropertiesFile.svg`, `/resharper/expui/ProjectModel/ProjectPropertiesFile.svg`
+  - `mime/document-scope`: `/resharper/ProjectModel/ProjectTargetFile.svg`, `/resharper/expui/ProjectModel/ProjectTargetFile.svg`
+  - `mime/library`: `/resharper/ProjectModel/FrameworkRef.svg`, `/resharper/expui/ProjectModel/FrameworkRef.svg`
+  - `mime/library-lock`: `/resharper/ProjectModel/FrameworkRefLock.svg`, `/resharper/expui/ProjectModel/FrameworkRefLock.svg`
+  - `mime/library-warning`: `/resharper/ProjectModel/FrameworkRefIssue.svg`, `/resharper/expui/ProjectModel/FrameworkRefIssue.svg`
+  - `objects/database-link`: `/resharper/ProjectModel/DatabaseReference.svg`, `/resharper/expui/ProjectModel/DatabaseReference.svg`
+  - `objects/database-variable`: `/resharper/ProjectModel/SQLVariable.svg`, `/resharper/expui/ProjectModel/SQLVariable.svg`
+  - `objects/gears`: `/resharper/ProjectModel/TargetFramework.svg`, `/resharper/expui/ProjectModel/TargetFramework.svg`
+  - `objects/project/cs-project`: `/resharper/ProjectModel/CsharpCoreProject.svg`, `/resharper/expui/ProjectModel/CsharpCoreProject.svg`, `/resharper/ProjectModel/CsharpProj.svg`, `/resharper/expui/ProjectModel/CsharpProj.svg`, `/resharper/ProjectModel/CsharpProject.svg`, `/resharper/expui/ProjectModel/CsharpProject.svg`
+  - `objects/project/cs-project-clock`: `/resharper/ProjectModel/CsharpLegacyProject.svg`, `/resharper/expui/ProjectModel/CsharpLegacyProject.svg`
+  - `objects/project/fs-project`: `/resharper/ProjectModel/FsharpCoreProject.svg`, `/resharper/expui/ProjectModel/FsharpCoreProject.svg`, `/resharper/ProjectModel/FsharpProject.svg`, `/resharper/expui/ProjectModel/FsharpProject.svg`
+  - `objects/project/fs-project-clock`: `/resharper/ProjectModel/FsharpLegacyProject.svg`, `/resharper/expui/ProjectModel/FsharpLegacyProject.svg`
+  - `objects/project/vb-project`: `/resharper/ProjectModel/VbasicCoreProject.svg`, `/resharper/expui/ProjectModel/VbasicCoreProject.svg`, `/resharper/ProjectModel/VbasicProj.svg`, `/resharper/expui/ProjectModel/VbasicProj.svg`, `/resharper/ProjectModel/VbasicProject.svg`, `/resharper/expui/ProjectModel/VbasicProject.svg`
+  - `objects/project/vb-project-clock`: `/resharper/ProjectModel/VbasicLegacyProject.svg`, `/resharper/expui/ProjectModel/VbasicLegacyProject.svg`
+  - `places/folder`: `/resharper/ProjectModel/FolderTizen.svg`, `/resharper/expui/ProjectModel/FolderTizen.svg`
+  - `places/folder-assembly`: `/resharper/ProjectModel/Assemblies.svg`, `/resharper/expui/ProjectModel/Assemblies.svg`
+  - `places/folder-database`: `/resharper/ProjectModel/DatabaseProjectFolder.svg`, `/resharper/expui/ProjectModel/DatabaseProjectFolder.svg`
+  - `places/folder-important`: `/resharper/ProjectModel/MissingFolder.svg`, `/resharper/expui/ProjectModel/MissingFolder.svg`
+  - `places/folder-mac`: `/resharper/ProjectModel/FolderIos.svg`, `/resharper/expui/ProjectModel/FolderIos.svg`, `/resharper/ProjectModel/FolderMacCatalyst.svg`, `/resharper/expui/ProjectModel/FolderMacCatalyst.svg`
+  - `places/folder-project`: `/resharper/ProjectModel/Projects.svg`, `/resharper/expui/ProjectModel/Projects.svg`
+  - `places/folder-tools`: `/resharper/ProjectModel/SDKs.svg`, `/resharper/expui/ProjectModel/SDKs.svg`
+  - `places/folder-variable`: `/resharper/ProjectModel/SQLVariablesFolder.svg`, `/resharper/expui/ProjectModel/SQLVariablesFolder.svg`
+  - `places/folder-wand`: `/resharper/ProjectModel/SourceGenerator.svg`, `/resharper/expui/ProjectModel/SourceGenerator.svg`
+  - `places/library-folder`: `/resharper/ProjectModel/FrameworkFolder.svg`, `/resharper/expui/ProjectModel/FrameworkFolder.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — fs-source-file, fs-script-file, fs-signature-file, folder — modified, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

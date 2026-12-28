@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1104 icons for 4647 IDE paths. The number of D designs is an upper limit: many
+Already done: 1128 icons for 4735 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -154,7 +154,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D43 (done) | ReSharper: symbols, projects and files (1 of 8) | 40 | 72 |
 | D44 (done) | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
 | D45 (done) | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
-| D46 | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
+| D46 (done) | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
 | D47 | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
 | D48 | ReSharper: symbols, projects and files (6 of 8) | 44 | 63 |
 | D49 | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
@@ -1997,50 +1997,50 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D46: ReSharper: symbols, projects and files (4 of 8)
 
-- [ ] `/resharper/Options/ExportLayer2.svg`; also: `/resharper/LiveTemplates/ExportLiveTemplate.svg`
-- [ ] `/resharper/ProjectModel/Assemblies.svg`; also: `/resharper/expui/ProjectModel/Assemblies.svg`
-- [ ] `/resharper/ProjectModel/Assembly.svg`; also: `/resharper/expui/ProjectModel/Assembly.svg`
-- [ ] `/resharper/ProjectModel/AssemblyReference.svg`; also: `/resharper/expui/ProjectModel/AssemblyReference.svg`
-- [ ] `/resharper/ProjectModel/CsharpCoreProject.svg`; also: `/resharper/expui/ProjectModel/CsharpCoreProject.svg`
-- [ ] `/resharper/ProjectModel/CsharpLegacyProject.svg`; also: `/resharper/expui/ProjectModel/CsharpLegacyProject.svg`
-- [ ] `/resharper/ProjectModel/CsharpProj.svg`; also: `/resharper/expui/ProjectModel/CsharpProj.svg`
-- [ ] `/resharper/ProjectModel/CsharpProject.svg`; also: `/resharper/expui/ProjectModel/CsharpProject.svg`
-- [ ] `/resharper/ProjectModel/DatabaseProjectFolder.svg`; also: `/resharper/expui/ProjectModel/DatabaseProjectFolder.svg`
-- [ ] `/resharper/ProjectModel/DatabaseReference.svg`; also: `/resharper/expui/ProjectModel/DatabaseReference.svg`
-- [ ] `/resharper/ProjectModel/DependentProject.svg`; also: `/resharper/expui/ProjectModel/DependentProject.svg`
-- [ ] `/resharper/ProjectModel/DependentProjectInactive.svg`; also: `/resharper/expui/ProjectModel/DependentProjectInactive.svg`
-- [ ] `/resharper/ProjectModel/DotNetCoreProject.svg`; also: `/resharper/expui/ProjectModel/DotNetCoreProject.svg`
-- [ ] `/resharper/ProjectModel/DotNetLegacy.svg`; also: `/resharper/expui/ProjectModel/DotNetLegacy.svg`
-- [ ] `/resharper/ProjectModel/DotNetLegacyProject.svg`; also: `/resharper/expui/ProjectModel/DotNetLegacyProject.svg`
-- [ ] `/resharper/ProjectModel/FolderIos.svg`; also: `/resharper/expui/ProjectModel/FolderIos.svg`
-- [ ] `/resharper/ProjectModel/FolderMacCatalyst.svg`; also: `/resharper/expui/ProjectModel/FolderMacCatalyst.svg`
-- [ ] `/resharper/ProjectModel/FolderTizen.svg`; also: `/resharper/expui/ProjectModel/FolderTizen.svg`
-- [ ] `/resharper/ProjectModel/FrameworkFolder.svg`; also: `/resharper/expui/ProjectModel/FrameworkFolder.svg`
-- [ ] `/resharper/ProjectModel/FrameworkRef.svg`; also: `/resharper/expui/ProjectModel/FrameworkRef.svg`
-- [ ] `/resharper/ProjectModel/FrameworkRefIssue.svg`; also: `/resharper/expui/ProjectModel/FrameworkRefIssue.svg`
-- [ ] `/resharper/ProjectModel/FrameworkRefLock.svg`; also: `/resharper/expui/ProjectModel/FrameworkRefLock.svg`
-- [ ] `/resharper/ProjectModel/FsharpCoreProject.svg`; also: `/resharper/expui/ProjectModel/FsharpCoreProject.svg`
-- [ ] `/resharper/ProjectModel/FsharpLegacyProject.svg`; also: `/resharper/expui/ProjectModel/FsharpLegacyProject.svg`
-- [ ] `/resharper/ProjectModel/FsharpProject.svg`; also: `/resharper/expui/ProjectModel/FsharpProject.svg`
-- [ ] `/resharper/ProjectModel/MauiProject.svg`; also: `/resharper/expui/ProjectModel/MauiProject.svg`
-- [ ] `/resharper/ProjectModel/MissingFolder.svg`; also: `/resharper/expui/ProjectModel/MissingFolder.svg`
-- [ ] `/resharper/ProjectModel/ProjectInProgress.svg`; also: `/resharper/expui/ProjectModel/ProjectInProgress.svg`
-- [ ] `/resharper/ProjectModel/ProjectProperties.svg`; also: `/resharper/expui/ProjectModel/ProjectProperties.svg`
-- [ ] `/resharper/ProjectModel/ProjectPropertiesFile.svg`; also: `/resharper/expui/ProjectModel/ProjectPropertiesFile.svg`
-- [ ] `/resharper/ProjectModel/Projects.svg`; also: `/resharper/expui/ProjectModel/Projects.svg`
-- [ ] `/resharper/ProjectModel/ProjectTarget.svg`; also: `/resharper/expui/ProjectModel/ProjectTarget.svg`
-- [ ] `/resharper/ProjectModel/ProjectTargetFile.svg`; also: `/resharper/expui/ProjectModel/ProjectTargetFile.svg`
-- [ ] `/resharper/ProjectModel/SDKs.svg`; also: `/resharper/expui/ProjectModel/SDKs.svg`
-- [ ] `/resharper/ProjectModel/ShortcutOverlay.svg`; also: `/resharper/expui/ProjectModel/ShortcutOverlay.svg`
-- [ ] `/resharper/ProjectModel/SourceGenerator.svg`; also: `/resharper/expui/ProjectModel/SourceGenerator.svg`
-- [ ] `/resharper/ProjectModel/SQLVariable.svg`; also: `/resharper/expui/ProjectModel/SQLVariable.svg`
-- [ ] `/resharper/ProjectModel/SQLVariablesFolder.svg`; also: `/resharper/expui/ProjectModel/SQLVariablesFolder.svg`
-- [ ] `/resharper/ProjectModel/TargetFramework.svg`; also: `/resharper/expui/ProjectModel/TargetFramework.svg`
-- [ ] `/resharper/ProjectModel/UnloadedProject.svg`; also: `/resharper/expui/ProjectModel/UnloadedProject.svg`
-- [ ] `/resharper/ProjectModel/VbasicCoreProject.svg`; also: `/resharper/expui/ProjectModel/VbasicCoreProject.svg`
-- [ ] `/resharper/ProjectModel/VbasicLegacyProject.svg`; also: `/resharper/expui/ProjectModel/VbasicLegacyProject.svg`
-- [ ] `/resharper/ProjectModel/VbasicProj.svg`; also: `/resharper/expui/ProjectModel/VbasicProj.svg`
-- [ ] `/resharper/ProjectModel/VbasicProject.svg`; also: `/resharper/expui/ProjectModel/VbasicProject.svg`
+- [x] `/resharper/Options/ExportLayer2.svg`; also: `/resharper/LiveTemplates/ExportLiveTemplate.svg`
+- [x] `/resharper/ProjectModel/Assemblies.svg`; also: `/resharper/expui/ProjectModel/Assemblies.svg`
+- [x] `/resharper/ProjectModel/Assembly.svg`; also: `/resharper/expui/ProjectModel/Assembly.svg`
+- [x] `/resharper/ProjectModel/AssemblyReference.svg`; also: `/resharper/expui/ProjectModel/AssemblyReference.svg`
+- [x] `/resharper/ProjectModel/CsharpCoreProject.svg`; also: `/resharper/expui/ProjectModel/CsharpCoreProject.svg`
+- [x] `/resharper/ProjectModel/CsharpLegacyProject.svg`; also: `/resharper/expui/ProjectModel/CsharpLegacyProject.svg`
+- [x] `/resharper/ProjectModel/CsharpProj.svg`; also: `/resharper/expui/ProjectModel/CsharpProj.svg`
+- [x] `/resharper/ProjectModel/CsharpProject.svg`; also: `/resharper/expui/ProjectModel/CsharpProject.svg`
+- [x] `/resharper/ProjectModel/DatabaseProjectFolder.svg`; also: `/resharper/expui/ProjectModel/DatabaseProjectFolder.svg`
+- [x] `/resharper/ProjectModel/DatabaseReference.svg`; also: `/resharper/expui/ProjectModel/DatabaseReference.svg`
+- [x] `/resharper/ProjectModel/DependentProject.svg`; also: `/resharper/expui/ProjectModel/DependentProject.svg`
+- [x] `/resharper/ProjectModel/DependentProjectInactive.svg`; also: `/resharper/expui/ProjectModel/DependentProjectInactive.svg`
+- [x] `/resharper/ProjectModel/DotNetCoreProject.svg`; also: `/resharper/expui/ProjectModel/DotNetCoreProject.svg`
+- [x] `/resharper/ProjectModel/DotNetLegacy.svg`; also: `/resharper/expui/ProjectModel/DotNetLegacy.svg`
+- [x] `/resharper/ProjectModel/DotNetLegacyProject.svg`; also: `/resharper/expui/ProjectModel/DotNetLegacyProject.svg`
+- [x] `/resharper/ProjectModel/FolderIos.svg`; also: `/resharper/expui/ProjectModel/FolderIos.svg`
+- [x] `/resharper/ProjectModel/FolderMacCatalyst.svg`; also: `/resharper/expui/ProjectModel/FolderMacCatalyst.svg`
+- [x] `/resharper/ProjectModel/FolderTizen.svg`; also: `/resharper/expui/ProjectModel/FolderTizen.svg`
+- [x] `/resharper/ProjectModel/FrameworkFolder.svg`; also: `/resharper/expui/ProjectModel/FrameworkFolder.svg`
+- [x] `/resharper/ProjectModel/FrameworkRef.svg`; also: `/resharper/expui/ProjectModel/FrameworkRef.svg`
+- [x] `/resharper/ProjectModel/FrameworkRefIssue.svg`; also: `/resharper/expui/ProjectModel/FrameworkRefIssue.svg`
+- [x] `/resharper/ProjectModel/FrameworkRefLock.svg`; also: `/resharper/expui/ProjectModel/FrameworkRefLock.svg`
+- [x] `/resharper/ProjectModel/FsharpCoreProject.svg`; also: `/resharper/expui/ProjectModel/FsharpCoreProject.svg`
+- [x] `/resharper/ProjectModel/FsharpLegacyProject.svg`; also: `/resharper/expui/ProjectModel/FsharpLegacyProject.svg`
+- [x] `/resharper/ProjectModel/FsharpProject.svg`; also: `/resharper/expui/ProjectModel/FsharpProject.svg`
+- [x] `/resharper/ProjectModel/MauiProject.svg`; also: `/resharper/expui/ProjectModel/MauiProject.svg`
+- [x] `/resharper/ProjectModel/MissingFolder.svg`; also: `/resharper/expui/ProjectModel/MissingFolder.svg`
+- [x] `/resharper/ProjectModel/ProjectInProgress.svg`; also: `/resharper/expui/ProjectModel/ProjectInProgress.svg`
+- [x] `/resharper/ProjectModel/ProjectProperties.svg`; also: `/resharper/expui/ProjectModel/ProjectProperties.svg`
+- [x] `/resharper/ProjectModel/ProjectPropertiesFile.svg`; also: `/resharper/expui/ProjectModel/ProjectPropertiesFile.svg`
+- [x] `/resharper/ProjectModel/Projects.svg`; also: `/resharper/expui/ProjectModel/Projects.svg`
+- [x] `/resharper/ProjectModel/ProjectTarget.svg`; also: `/resharper/expui/ProjectModel/ProjectTarget.svg`
+- [x] `/resharper/ProjectModel/ProjectTargetFile.svg`; also: `/resharper/expui/ProjectModel/ProjectTargetFile.svg`
+- [x] `/resharper/ProjectModel/SDKs.svg`; also: `/resharper/expui/ProjectModel/SDKs.svg`
+- [x] `/resharper/ProjectModel/ShortcutOverlay.svg`; also: `/resharper/expui/ProjectModel/ShortcutOverlay.svg`
+- [x] `/resharper/ProjectModel/SourceGenerator.svg`; also: `/resharper/expui/ProjectModel/SourceGenerator.svg`
+- [x] `/resharper/ProjectModel/SQLVariable.svg`; also: `/resharper/expui/ProjectModel/SQLVariable.svg`
+- [x] `/resharper/ProjectModel/SQLVariablesFolder.svg`; also: `/resharper/expui/ProjectModel/SQLVariablesFolder.svg`
+- [x] `/resharper/ProjectModel/TargetFramework.svg`; also: `/resharper/expui/ProjectModel/TargetFramework.svg`
+- [x] `/resharper/ProjectModel/UnloadedProject.svg`; also: `/resharper/expui/ProjectModel/UnloadedProject.svg`
+- [x] `/resharper/ProjectModel/VbasicCoreProject.svg`; also: `/resharper/expui/ProjectModel/VbasicCoreProject.svg`
+- [x] `/resharper/ProjectModel/VbasicLegacyProject.svg`; also: `/resharper/expui/ProjectModel/VbasicLegacyProject.svg`
+- [x] `/resharper/ProjectModel/VbasicProj.svg`; also: `/resharper/expui/ProjectModel/VbasicProj.svg`
+- [x] `/resharper/ProjectModel/VbasicProject.svg`; also: `/resharper/expui/ProjectModel/VbasicProject.svg`
 
 ## D47: ReSharper: symbols, projects and files (5 of 8)
 

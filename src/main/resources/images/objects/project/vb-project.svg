@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/mime/vb-project-file.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1409" y="-0.1537" width="1.2817" height="1.3074">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+  <linearGradient id="back32-project4-linearGradient2225">
+   <stop id="back32-project4-stop2221" offset="0" style="stop-color:#0082d6;stop-opacity:1" />
+   <stop id="back32-project4-stop2223" offset="1" style="stop-color:#00359a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient2217">
+   <stop id="back32-project4-stop2213" offset="0" style="stop-color:#333367;stop-opacity:1" />
+   <stop id="back32-project4-stop2215" offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient2146">
+   <stop id="back32-project4-stop2142" offset="0" style="stop-color:#ffc41d;stop-opacity:1" />
+   <stop id="back32-project4-stop2144" offset="1" style="stop-color:#ffef92;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient1663">
+   <stop id="back32-project4-stop1659" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop id="back32-project4-stop1661" offset="1" style="stop-color:#dddddd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient1653">
+   <stop id="back32-project4-stop1649" offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop id="back32-project4-stop1651" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient1643">
+   <stop id="back32-project4-stop1639" offset="0" style="stop-color:#ccccf2;stop-opacity:1" />
+   <stop id="back32-project4-stop1641" offset="1" style="stop-color:#ccccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient1633">
+   <stop id="back32-project4-stop1629" offset="0" style="stop-color:#9fa0ff;stop-opacity:1" />
+   <stop id="back32-project4-stop1631" offset="1" style="stop-color:#cbcaff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient869">
+   <stop id="back32-project4-stop865" offset="0" style="stop-color:#343467;stop-opacity:1" />
+   <stop id="back32-project4-stop867" offset="1" style="stop-color:#99cbfe;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-project4-linearGradient861">
+   <stop id="back32-project4-stop857" offset="0" style="stop-color:#99ccff;stop-opacity:1;" />
+   <stop id="back32-project4-stop859" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient y2="83.838333" x2="102.62605" y1="95.321548" x1="111.4612" gradientTransform="matrix(1.8777394,0,0,1.8777394,-154.33554,-186.62901)" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient1832-9-2" xlink:href="#back32-project4-linearGradient861" />
+  <linearGradient gradientTransform="matrix(1.8777394,0,0,1.8777394,37.8193,-29.748409)" y2="11.049675" x2="8.6531763" y1="0.39856938" x1="8.6531763" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient1848-0-9" xlink:href="#back32-project4-linearGradient1633" />
+  <linearGradient gradientTransform="matrix(1.8777394,0,0,1.8777394,37.8193,-29.748409)" y2="11.315952" x2="8.386899" y1="11.315952" x1="0.39856958" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient1850-2-8" xlink:href="#back32-project4-linearGradient1643" />
+  <linearGradient gradientTransform="matrix(1.8777394,0,0,1.8777394,37.8193,-29.748409)" y2="0.39856938" x2="0.6648472" y1="11.049675" x1="0.6648472" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient1852-3-8" xlink:href="#back32-project4-linearGradient1653" />
+  <linearGradient gradientTransform="matrix(1.8777394,0,0,1.8777394,37.8193,-29.748409)" y2="0.66484702" x2="8.386899" y1="0.66484702" x1="0.93112487" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient1854-7-3" xlink:href="#back32-project4-linearGradient1663" />
+  <linearGradient y2="83.838333" x2="102.62605" y1="95.189255" x1="111.3289" gradientTransform="matrix(1.8777394,0,0,1.8777394,-154.33554,-186.62901)" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient1834-1-8" xlink:href="#back32-project4-linearGradient869" />
+  <linearGradient gradientTransform="matrix(8.0827718,0,0,8.0827718,187.23885,63.832809)" gradientUnits="userSpaceOnUse" y2="-2.8028955" x2="-19.307901" y1="-2.8028955" x1="7.7286162" id="back32-project4-linearGradient2219" xlink:href="#back32-project4-linearGradient2217" />
+  <linearGradient gradientTransform="matrix(8.0827718,0,0,8.0827718,168.03733,61.560124)" gradientUnits="userSpaceOnUse" y2="-3.1811464" x2="9.4447994" y1="-3.1811464" x1="-16.272863" id="back32-project4-linearGradient2227" xlink:href="#back32-project4-linearGradient2225" />
+  <linearGradient gradientTransform="matrix(1.5164675,0,0,1.5164675,44.775213,4.4336512)" gradientUnits="userSpaceOnUse" y2="4.0003157" x2="-17.94137" y1="23.453421" x1="9.0951481" id="back32-project4-linearGradient2235" xlink:href="#back32-project4-linearGradient869" />
+  <linearGradient gradientTransform="matrix(1.5164675,0,0,1.5164675,43.244978,10.324105)" gradientUnits="userSpaceOnUse" y2="0" x2="-16.432291" y1="18.909666" x1="9.4447994" id="back32-project4-linearGradient2243" xlink:href="#back32-project4-linearGradient861" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="8.7829494" x2="22.009552" y1="8.7829494" x1="15.618875" id="back32-project4-linearGradient1409" xlink:href="#back32-project4-linearGradient1343" gradientTransform="matrix(1.8777352,0,0,1.8777352,11.239599,-29.492053)" />
+  <linearGradient id="back32-project4-linearGradient1343">
+   <stop id="back32-project4-stop1339" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="back32-project4-stop1341" offset="1" style="stop-color:#80bdfb;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(1.8777352,0,0,1.8777352,11.239599,-29.748395)" gradientUnits="userSpaceOnUse" y2="4.6590142" x2="22.009552" y1="4.6590142" x1="15.618875" id="back32-project4-linearGradient1377" xlink:href="#back32-project4-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(1.8777352,0,0,1.8777352,11.239599,-29.748395)" gradientUnits="userSpaceOnUse" y2="3.5939012" x2="22.009552" y1="3.5939012" x1="15.618875" id="back32-project4-linearGradient1393" xlink:href="#back32-project4-linearGradient1343" />
+  <linearGradient xlink:href="#back32-project4-linearGradient1343" id="back32-project4-linearGradient1377-1" x1="15.618875" y1="4.6590142" x2="22.009552" y2="4.6590142" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.8777352,0,0,1.8777352,11.239599,-27.748395)" />
+  <linearGradient gradientTransform="matrix(1.8777352,0,0,1.8777352,11.239599,-25.748395)" gradientUnits="userSpaceOnUse" y2="4.6590142" x2="22.009552" y1="4.6590142" x1="15.618875" id="back32-project4-linearGradient1377-1-5" xlink:href="#back32-project4-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(1.8777352,0,0,1.8777352,11.239599,-23.748395)" gradientUnits="userSpaceOnUse" y2="4.6590142" x2="22.009552" y1="4.6590142" x1="15.618875" id="back32-project4-linearGradient1377-1-4" xlink:href="#back32-project4-linearGradient1343" />
+  <linearGradient y2="83.838333" x2="102.62605" y1="95.321548" x1="111.4612" gradientTransform="matrix(1.8777394,0,0,1.8777394,-212.20972,-138.62351)" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient3286" xlink:href="#back32-project4-linearGradient2146" />
+  <linearGradient y2="83.838333" x2="102.62605" y1="95.189255" x1="111.3289" gradientTransform="matrix(1.8777394,0,0,1.8777394,-212.20972,-138.62351)" gradientUnits="userSpaceOnUse" id="back32-project4-linearGradient3296" xlink:href="#back32-project4-linearGradient869" />
+  <linearGradient xlink:href="#back32-project4-linearGradient1633" id="back32-project4-linearGradient1848-0-9-5" gradientUnits="userSpaceOnUse" x1="8.6531754" y1="0.93112391" x2="8.6531754" y2="15.576394" gradientTransform="matrix(1.8777394,0,0,1.8777394,41.3193,9.2515919)" />
+  <linearGradient xlink:href="#back32-project4-linearGradient1643" id="back32-project4-linearGradient1850-2-8-9" gradientUnits="userSpaceOnUse" x1="0.13229205" y1="11.315951" x2="20.63567" y2="11.315951" gradientTransform="matrix(1.8777394,0,0,1.8777394,18.319299,17.751592)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.06256,0.06256) translate(-119.8933,-131.6267)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(5.33,0,0,5.33,-62.458402,6.532644)">
+      <path d="M 58.567709,9.5 V 40 h -41 V 9.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+     <path d="M 31.177487,25.187644 H 249.70749 v 31.98 H 31.177487 Z" style="fill:#000000;stroke:#000000;stroke-width:5.33;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <g transform="matrix(5.33,0,0,5.33,120.80118,6.503313)">
+      <path d="m -19.806468,18.505503 h 16.891946 l -1.16e-4,21.860016 h -16.89183 z" style="fill:#000000;stroke-width:0.999999;stroke-linejoin:round;stroke-dasharray:none" />
+      <path d="M -19.806468,18.505503 H -2.806469 V 40.505504 L -19.806468,40.365519 Z" style="fill:none;stroke:#000000;stroke-width:0.999999;stroke-linejoin:round;stroke-dasharray:none" />
+     </g>
+     <g transform="matrix(5.33,0,0,5.33,-171.72341,278.36264)">
+      <path d="M 38.06771,-29.5 H 54.959656 L 54.95954,-7.6399842 H 38.06771 Z" style="fill:#000000;stroke-width:0.999999;stroke-linejoin:round;stroke-dasharray:none" />
+      <path d="M 38.06771,-29.5 H 55.067709 V -7.4999987 L 38.06771,-7.6399842 Z" style="fill:none;stroke:#000000;stroke-width:0.999999;stroke-linejoin:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back32-project">
+   <g transform="translate(7.5000,7.5000) scale(0.06256,0.06256) translate(-119.8933,-131.6267)">
+    <g transform="translate(-12.567709)" id="back32-project4-layer1">
+     <g id="back32-project4-g3417" transform="matrix(5.33,0,0,5.33,-62.458402,6.532644)">
+      <path style="fill:url(#back32-project4-linearGradient2243);fill-opacity:1;stroke:url(#back32-project4-linearGradient2235);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 58.567709,9.5 V 40 h -41 V 9.5 Z" id="back32-project4-path1769" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1848-0-9-5);stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 57.567709,10 V 38.5" id="back32-project4-path1627-5-2-8-2" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1850-2-8-9);stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 57.067709,39 h -39" id="back32-project4-path1637-0-2-9-9" />
+     </g>
+     <path id="back32-project4-path1767" d="M 31.177487,25.187644 H 249.70749 v 31.98 H 31.177487 Z" style="fill:url(#back32-project4-linearGradient2227);fill-opacity:1;stroke:url(#back32-project4-linearGradient2219);stroke-width:5.33;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <g transform="matrix(5.33,0,0,5.33,120.80118,6.503313)" id="back32-project4-g3330">
+      <path d="m -19.806468,18.505503 h 16.891946 l -1.16e-4,21.860016 h -16.89183 z" style="fill:url(#back32-project4-linearGradient3286);fill-opacity:1;stroke:none;stroke-width:0.999999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" id="back32-project4-rect1498-0-4-6-6" />
+      <path id="back32-project4-path1566-2-1-8-0" style="fill:none;fill-opacity:1;stroke:url(#back32-project4-linearGradient3296);stroke-width:0.999999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" d="M -19.806468,18.505503 H -2.806469 V 40.505504 L -19.806468,40.365519 Z" />
+     </g>
+     <g transform="matrix(5.33,0,0,5.33,-171.72341,278.36264)" id="back32-project4-g3122">
+      <path id="back32-project4-rect1498-0-4-6" style="fill:url(#back32-project4-linearGradient1832-9-2);fill-opacity:1;stroke:none;stroke-width:0.999999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" d="M 38.06771,-29.5 H 54.959656 L 54.95954,-7.6399842 H 38.06771 Z" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1848-0-9);stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 54.067709,-29 V -8.9999989" id="back32-project4-path1627-5-2-8" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1850-2-8);stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.56771,-8.5000001 h -15" id="back32-project4-path1637-0-2-9" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1852-3-8);stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 39.067709,-8.9999989 V -29" id="back32-project4-path1647-6-6-0" />
+      <path style="fill:#e8ebee;fill-opacity:1;stroke:url(#back32-project4-linearGradient1854-7-3);stroke-width:0.999999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 53.56771,-28.5 h -14" id="back32-project4-path1657-4-4-6" />
+      <path d="M 38.06771,-29.5 H 55.067709 V -7.4999987 L 38.06771,-7.6399842 Z" style="fill:none;fill-opacity:1;stroke:url(#back32-project4-linearGradient1834-1-8);stroke-width:0.999999;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" id="back32-project4-path1566-2-1-8" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1393);stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 41.067709,-23 h 11" id="back32-project4-path908" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1377);stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 41.067709,-21 h 11" id="back32-project4-path908-3-6" />
+      <path id="back32-project4-path908-3-6-0-6-2-6-1" d="m 41.067709,-13 h 8" style="fill:none;stroke:url(#back32-project4-linearGradient1409);stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back32-project4-path908-3-6-0" d="m 41.067709,-19 h 11" style="fill:none;stroke:url(#back32-project4-linearGradient1377-1);stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1377-1-5);stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 41.067709,-17 h 11" id="back32-project4-path908-3-6-0-7" />
+      <path style="fill:none;stroke:url(#back32-project4-linearGradient1377-1-4);stroke-width:0.999998;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 41.067709,-15 h 11" id="back32-project4-path908-3-6-0-4" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="back32-vb">
+   <g transform="translate(2 1)">
+    <path d="M1.5 4 H3 L4.25 8.5 L5.5 4 H7 L5 11 H3.5 z M8 4 H11 L12 5 V7 L11.5 7.5 L12 8 V10 L11 11 H8 z M9.5 5.2 V6.9 H10.5 V5.2 z M9.5 8.2 V9.8 H10.5 V8.2 z" style="fill:#0066cc;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+</svg>

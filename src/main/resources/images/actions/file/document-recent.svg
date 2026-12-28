@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/file/document-recent.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="id-blur" x="-0.1489" y="-0.1452" width="1.2977" height="1.2904">
+   <feGaussianBlur stdDeviation="0.9149" />
+  </filter>
+  <linearGradient id="id29-linearGradient1343">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="id29-stop1339" />
+   <stop style="stop-color:#80bdfb;stop-opacity:1" offset="1" id="id29-stop1341" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1663">
+   <stop id="id29-stop1659" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop id="id29-stop1661" offset="1" style="stop-color:#dddddd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1653">
+   <stop id="id29-stop1649" offset="0" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop id="id29-stop1651" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1643">
+   <stop id="id29-stop1639" offset="0" style="stop-color:#ccccf2;stop-opacity:1" />
+   <stop id="id29-stop1641" offset="1" style="stop-color:#ccccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1633">
+   <stop id="id29-stop1629" offset="0" style="stop-color:#9fa0ff;stop-opacity:1" />
+   <stop id="id29-stop1631" offset="1" style="stop-color:#cbcaff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1623">
+   <stop id="id29-stop1619" offset="0" style="stop-color:#dddddd;stop-opacity:1" />
+   <stop id="id29-stop1621" offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1613">
+   <stop style="stop-color:#6983b6;stop-opacity:1" offset="0" id="id29-stop1609" />
+   <stop style="stop-color:#7ca0d3;stop-opacity:1" offset="1" id="id29-stop1611" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1601">
+   <stop id="id29-stop1597" offset="0" style="stop-color:#0096fc;stop-opacity:1" />
+   <stop id="id29-stop1599" offset="1" style="stop-color:#0068ce;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1576">
+   <stop id="id29-stop1572" offset="0" style="stop-color:#9bceff;stop-opacity:1" />
+   <stop id="id29-stop1574" offset="1" style="stop-color:#c9fcff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient1562">
+   <stop id="id29-stop1558" offset="0" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop id="id29-stop1560" offset="1" style="stop-color:#74c0ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient869">
+   <stop id="id29-stop865" offset="0" style="stop-color:#343467;stop-opacity:1" />
+   <stop id="id29-stop867" offset="1" style="stop-color:#99cbfe;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="id29-linearGradient861">
+   <stop id="id29-stop857" offset="0" style="stop-color:#99ccff;stop-opacity:1;" />
+   <stop id="id29-stop859" offset="1" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient y2="83.838333" x2="102.62605" y1="95.321548" x1="111.4612" gradientTransform="translate(-88.177861,-83.54759)" gradientUnits="userSpaceOnUse" id="id29-linearGradient1832" xlink:href="#id29-linearGradient861" />
+  <linearGradient y2="83.838333" x2="102.62605" y1="95.189255" x1="111.3289" gradientTransform="translate(-88.177861,-83.54759)" gradientUnits="userSpaceOnUse" id="id29-linearGradient1834" xlink:href="#id29-linearGradient869" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="0.69042891" x2="7.5419135" y1="1.984375" x1="8.7312498" gradientUnits="userSpaceOnUse" id="id29-linearGradient1836" xlink:href="#id29-linearGradient1562" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="0.26458335" x2="7.276042" y1="1.8520833" x1="7.276042" gradientUnits="userSpaceOnUse" id="id29-linearGradient1838" xlink:href="#id29-linearGradient1576" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="1.984375" x2="8.9958334" y1="1.984375" x1="7.4083338" gradientUnits="userSpaceOnUse" id="id29-linearGradient1840" xlink:href="#id29-linearGradient1601" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="0" x2="7.0114584" y1="2.1166666" x1="7.0114584" gradientUnits="userSpaceOnUse" id="id29-linearGradient1842" xlink:href="#id29-linearGradient1613" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="2.5135417" x2="8.7312498" y1="2.5135417" x1="7.1437502" gradientUnits="userSpaceOnUse" id="id29-linearGradient1846" xlink:href="#id29-linearGradient1623" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="11.377084" x2="8.8635416" y1="2.6458335" x1="8.8635416" gradientUnits="userSpaceOnUse" id="id29-linearGradient1848" xlink:href="#id29-linearGradient1633" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="11.509375" x2="8.7312498" y1="11.509375" x1="0.26458332" gradientUnits="userSpaceOnUse" id="id29-linearGradient1850" xlink:href="#id29-linearGradient1643" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="0.26458335" x2="0.39687502" y1="11.377084" x1="0.39687502" gradientUnits="userSpaceOnUse" id="id29-linearGradient1852" xlink:href="#id29-linearGradient1653" />
+  <linearGradient gradientTransform="translate(14.155209)" y2="0.39687499" x2="6.8791666" y1="0.39687499" x1="0.52916664" gradientUnits="userSpaceOnUse" id="id29-linearGradient1854" xlink:href="#id29-linearGradient1663" />
+  <filter style="color-interpolation-filters:sRGB" id="id29-filter1189" x="-0.054857107" width="1.1097142" y="-0.042666688" height="1.0853334">
+   <feGaussianBlur stdDeviation="4.2639258" id="id29-feGaussianBlur1191" />
+  </filter>
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" gradientUnits="userSpaceOnUse" y2="3.5718751" x2="22.225" y1="3.5718751" x1="15.345834" id="id29-linearGradient1393-2" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" gradientUnits="userSpaceOnUse" y2="4.3656249" x2="22.225" y1="4.3656249" x1="15.345834" id="id29-linearGradient1385-2" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" gradientUnits="userSpaceOnUse" y2="5.1593752" x2="22.225" y1="5.1593752" x1="15.345834" id="id29-linearGradient1377-7" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" gradientUnits="userSpaceOnUse" y2="5.953125" x2="22.225" y1="5.953125" x1="15.345834" id="id29-linearGradient1369-0" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" y2="3.5718751" x2="22.225" y1="3.5718751" x1="15.345834" gradientUnits="userSpaceOnUse" id="id29-linearGradient1289" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" y2="4.3656249" x2="22.225" y1="4.3656249" x1="15.345834" gradientUnits="userSpaceOnUse" id="id29-linearGradient1291" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" y2="5.1593752" x2="22.225" y1="5.1593752" x1="15.345834" gradientUnits="userSpaceOnUse" id="id29-linearGradient1293" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,15.814367)" y2="3.5718751" x2="22.225" y1="3.5718751" x1="15.345834" gradientUnits="userSpaceOnUse" id="id29-linearGradient1369" xlink:href="#id29-linearGradient1343" />
+  <linearGradient gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,15.814367)" y2="4.3656249" x2="22.225" y1="4.3656249" x1="15.345834" gradientUnits="userSpaceOnUse" id="id29-linearGradient1371" xlink:href="#id29-linearGradient1343" />
+  <linearGradient y2="-0.22511943" x2="-53.541794" y1="4.4842973" x1="-48.914181" gradientUnits="userSpaceOnUse" id="id29-linearGradient1500" xlink:href="#id29-linearGradient910" gradientTransform="matrix(0.88888894,0,0,0.88888894,61.383336,1.190625)" />
+  <linearGradient id="id29-linearGradient910">
+   <stop style="stop-color:#c7c7f6;stop-opacity:1" offset="0" id="id29-stop904" />
+   <stop id="id29-stop906" offset="0.5" style="stop-color:#adadad;stop-opacity:1" />
+   <stop style="stop-color:#fdfdfd;stop-opacity:1" offset="1" id="id29-stop908" />
+  </linearGradient>
+  <linearGradient y2="-0.39687502" x2="-53.313541" y1="4.8947916" x1="-49.344791" gradientUnits="userSpaceOnUse" id="id29-linearGradient1502" xlink:href="#id29-linearGradient894" gradientTransform="matrix(0.88888894,0,0,0.88888894,61.383336,1.190625)" />
+  <linearGradient id="id29-linearGradient894">
+   <stop style="stop-color:#353535;stop-opacity:1" offset="0" id="id29-stop890" />
+   <stop style="stop-color:#a5a5a5;stop-opacity:1" offset="1" id="id29-stop892" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(0.62683241,0.68752562,-0.67165687,0.61236452,48.726656,37.626386)" gradientUnits="userSpaceOnUse" r="2.9104166" fy="1.4548606" fx="-52.313507" cy="1.4548606" cx="-52.313507" id="id29-radialGradient936" xlink:href="#id29-linearGradient934" />
+  <linearGradient id="id29-linearGradient934">
+   <stop id="id29-stop930" offset="0" style="stop-color:#e9ffff;stop-opacity:1" />
+   <stop style="stop-color:#c1f4ff;stop-opacity:1" offset="0.64871162" id="id29-stop1358" />
+   <stop id="id29-stop932" offset="1" style="stop-color:#a2d5ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient spreadMethod="reflect" gradientUnits="userSpaceOnUse" y2="0.26458332" x2="-52.916668" y1="4.3656249" x1="-49.741669" id="id29-linearGradient928" xlink:href="#id29-linearGradient888" gradientTransform="matrix(0.88888894,0,0,0.88888894,61.383336,1.190625)" />
+  <linearGradient id="id29-linearGradient888">
+   <stop style="stop-color:#4e5256;stop-opacity:1" offset="0" id="id29-stop884" />
+   <stop style="stop-color:#9fa5ab;stop-opacity:1" offset="1" id="id29-stop886" />
+  </linearGradient>
+ </defs>
+ <g id="id-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#id-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.06179,0.06179) translate(-121.8133,-121.3867)">
+   <g transform="translate(-12.567709)">
+    <g transform="translate(-28.432275,0.00800706)">
+     <g transform="matrix(20.144742,0,0,20.144742,-240.5845,8.3591683e-4)">
+      <path d="m 14.287501,0.1322915 h 7.011458 l 1.984375,2.1166669 v 9.5249996 h -8.995833 z" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none" />
+      <path d="m 14.287501,0.1322915 h 7.011458 l 1.984375,1.9843752 v 9.6572913 h -8.995833 z" style="fill:none;stroke:#000000;stroke-width:0.264666;stroke-linejoin:round;stroke-dasharray:none" />
+     </g>
+    </g>
+    <g transform="matrix(27.756286,0,0,27.756286,-271.37793,67.537977)">
+     <circle cx="15.757408" cy="3.1896992" r="3.0574076" style="fill:#000000;stroke:#000000;stroke-width:0.17492;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="id">
+  <g transform="translate(7.5000,7.5000) scale(0.06179,0.06179) translate(-121.8133,-121.3867)">
+   <g transform="translate(-12.567709)" id="id29-layer1">
+    <g id="id29-g1347" transform="translate(-28.432275,0.00800706)">
+     <g style="opacity:1;mix-blend-mode:normal;filter:url(#id29-filter1189)" transform="translate(14.844146,3.8164063)" id="id29-g1164" />
+     <g transform="matrix(20.144742,0,0,20.144742,-240.5845,8.3591683e-4)" id="id29-g943">
+      <path id="id29-rect1498-0" style="fill:url(#id29-linearGradient1832);fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" d="m 14.287501,0.1322915 h 7.011458 l 1.984375,2.1166669 v 9.5249996 h -8.995833 z" />
+      <path style="fill:url(#id29-linearGradient1836);fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 21.166667,0.13229167 V 2.2489584 L 23.283334,2.1166667 21.431251,0.13229167 Z" id="id29-path1548-1" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1838);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 21.431251,2.1166666 V 0.26458333" id="id29-path1570-0" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1840);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 23.151042,1.9843751 H 21.166667" id="id29-path1595-5" />
+      <path style="fill:#000000;fill-opacity:0;stroke:#667eb1;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 21.034376,2.2489584 h 2.38125" id="id29-path1605-0" />
+      <path id="id29-path1593-1" d="M 21.166667,0 V 2.1166667" style="fill:#7494c7;fill-opacity:1;stroke:url(#id29-linearGradient1842);stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1846);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 21.298959,2.5135417 h 1.852083" id="id29-path1617-8" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1848);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 23.018751,2.3812501 V 11.377083" id="id29-path1627-5" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1850);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 22.886459,11.509375 H 14.419792" id="id29-path1637-0" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1852);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 14.552084,11.377083 V 0.26458333" id="id29-path1647-6" />
+      <path style="fill:#e8ebee;fill-opacity:1;stroke:url(#id29-linearGradient1854);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 21.034376,0.396875 h -6.35" id="id29-path1657-4" />
+      <path d="m 14.287501,0.1322915 h 7.011458 l 1.984375,1.9843752 v 9.6572913 h -8.995833 z" style="fill:none;fill-opacity:1;stroke:url(#id29-linearGradient1834);stroke-width:0.264666;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" id="id29-path1566-2" />
+      <rect y="1.8520833" x="21.29896" height="0.26458329" width="0.26458311" id="id29-rect928" style="fill:#4db3ff;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+     <g id="id29-g1394">
+      <path id="id29-path908-36" d="M 70.501101,151.9376 H 205.18468" style="fill:none;stroke:url(#id29-linearGradient1393-2);stroke-width:7.89042;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1385-2);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.501101,167.96235 H 205.18468" id="id29-path908-3-0" />
+      <path id="id29-path908-3-6-6" d="M 70.501101,183.9871 H 205.18468" style="fill:none;stroke:url(#id29-linearGradient1377-7);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1369-0);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.501101,200.01185 H 135.18468" id="id29-path908-3-6-0-2" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1289);stroke-width:7.89042;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.567711,103.92575 H 205.25129" id="id29-path908-36-5" />
+      <path id="id29-path908-3-0-3" d="M 70.567711,119.9505 H 205.25129" style="fill:none;stroke:url(#id29-linearGradient1291);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1293);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.567711,135.97525 H 205.25129" id="id29-path908-3-6-6-5" />
+      <path style="fill:none;stroke:url(#id29-linearGradient1369);stroke-width:7.89042;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.567711,87.925746 H 205.25129" id="id29-path908-36-2" />
+      <path id="id29-path908-3-0-7" d="M 70.567711,103.9505 H 205.25129" style="fill:none;stroke:url(#id29-linearGradient1371);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+    <path id="id29-path1406" style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#93c9fe;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:3.60649;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000" d="m 158.00041,69.380859 c -47.84268,9e-6 -87.507833,38.840911 -87.507833,86.683591 0,47.84268 29.623293,80.15447 74.183013,80.15447 47.35225,0 98.62801,-31.7403 99.41271,-78.90642 0.33707,-0.32912 0.53196,-0.77708 0.54297,-1.24805 -0.0106,-0.44369 -0.18446,-0.86789 -0.48829,-1.1914 -0.74428,-47.20142 -38.76476,-85.492197 -86.14257,-85.492191 z" />
+    <g transform="matrix(27.756286,0,0,27.756286,-271.37793,67.537977)" id="id29-g951">
+     <circle style="fill:url(#id29-linearGradient1500);fill-opacity:1;stroke:url(#id29-linearGradient1502);stroke-width:0.17492;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="id29-path878" cx="15.757408" cy="3.1896992" r="3.0574076" />
+     <circle style="fill:url(#id29-radialGradient936);fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-linejoin:round" id="id29-circle1360" cx="15.757408" cy="3.1896992" r="2.4694445" />
+     <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.235185px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 14.311619,3.3586892 C 14.310319,2.0827431 14.974222,1.557403 16.296512,1.4548246 16.636066,0.73597838 14.90275,0.46439758 14.144365,1.2809594 12.55595,2.9912243 13.516362,3.9287769 14.311619,3.3586892 Z" id="id29-path1362" />
+     <circle r="2.4694445" cy="3.1896992" cx="15.757408" id="id29-circle912" style="fill:none;fill-opacity:1;stroke:url(#id29-linearGradient928);stroke-width:0.17492;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <path id="id29-path1362-6" d="m 17.54783,2.0524854 c 0.399047,0.8605215 0.253227,1.6552123 -0.610238,2.4277972 -0.863466,0.7725848 -2.14697,0.7564089 -2.582522,0.2694183 0.593201,0.7164527 1.877725,0.9105729 2.859852,-0.00299 C 18.197049,3.833148 18.01868,2.8708517 17.54783,2.0524798 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.235185px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+     <circle r="0.23518519" cy="3.1896992" cx="13.758333" id="id29-path912" style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <path style="fill:none;stroke:#9fd2ff;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.890312,3.4555075 h 1.175314" id="id29-path1463" />
+     <circle cy="3.3072915" cx="15.874999" id="id29-circle1461" style="fill:#9fd2ff;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" r="0.42074165" />
+     <path style="fill:none;stroke:#333333;stroke-width:0.398712;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.742709,3.1750001 1.322917,10e-8" id="id29-path1407" />
+     <path style="fill:none;stroke:#333333;stroke-width:0.398712;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.742709,3.1750001 17.065626,1.8520834" id="id29-path1405" />
+     <circle style="fill:#b2b2b2;fill-opacity:1;stroke:#333333;stroke-width:0.264583;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="id29-path1385" cx="15.742709" cy="3.175" r="0.27928242" />
+     <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="id29-path912-3" cx="15.757406" cy="1.1906248" r="0.23518519" />
+     <circle r="0.23518519" cy="5.1887732" cx="15.757406" id="id29-path912-3-6" style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <circle style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:0.235185;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="id29-path912-3-6-7" cx="17.756479" cy="3.1896992" r="0.23518519" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
