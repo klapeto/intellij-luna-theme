@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/detective.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1403" y="-0.1544" width="1.2805" height="1.3088">
+   <feGaussianBlur stdDeviation="0.8766" />
+  </filter>
+  <linearGradient id="back18-hat" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#cc9966;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#996633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back18-lens" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#66aaff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3.75 6.5 L4.3 2.6 C4.6 .8 6.4 .8 7.5 1.8 C8.6 .8 10.4 .8 10.7 2.6 L11.25 6.5 z" style="fill:#000000;stroke:#000000;stroke-width:.5;stroke-linejoin:round" />
+   <rect x="4" y="5" width="7" height="2" style="fill:#000000" />
+   <rect x=".25" y="7.25" width="14.5" height="1.5" rx=".75" style="fill:#000000;stroke:#000000;stroke-width:.5" />
+   <rect x="6" y="11" width="3" height="1" style="fill:#000000" />
+   <circle cx="4" cy="12" r="2" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   <circle cx="11" cy="12" r="2" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-detective">
+   <path d="M3.75 6.5 L4.3 2.6 C4.6 .8 6.4 .8 7.5 1.8 C8.6 .8 10.4 .8 10.7 2.6 L11.25 6.5 z" style="fill:url(#back18-hat);stroke:#331a00;stroke-width:.5;stroke-linejoin:round" />
+   <rect x="4" y="5" width="7" height="2" style="fill:#333333" />
+   <rect x=".25" y="7.25" width="14.5" height="1.5" rx=".75" style="fill:url(#back18-hat);stroke:#331a00;stroke-width:.5" />
+   <rect x="6" y="11" width="3" height="1" style="fill:#000000" />
+   <circle cx="4" cy="12" r="2" style="fill:url(#back18-lens);stroke:#000000;stroke-width:1" />
+   <circle cx="11" cy="12" r="2" style="fill:url(#back18-lens);stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+</svg>

@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1549 icons for 7940 IDE paths. The number of D designs is an upper limit: many
+Already done: 1562 icons for 7989 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -238,7 +238,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D98 (done) | Other platform icons (2 of 2) | 23 | 45 |
 | D99 (done) | Android Studio: main window, common icons and wizards (1 of 3) | 33 | 59 |
 | D100 (done) | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
-| D101 | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
+| D101 (done) | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
 | D102 | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
 | D103 | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
 | D104 | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
@@ -4117,40 +4117,40 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D101: Android Studio: main window, common icons and wizards (3 of 3)
 
-- [ ] `/studio/icons/shell/filetree/render-script.svg`
-- [ ] `/studio/icons/shell/filetree/sceneform-asset-description-file.svg`
-- [ ] `/studio/icons/shell/filetree/sceneform-binary.svg`
-- [ ] `/studio/icons/shell/menu/database-inspector.svg`; also: `/studio/icons/shell/tool-windows/database-inspector.svg`, `/studio/icons/shell/tool-windows/database-inspector@20x20.svg`
-- [ ] `/studio/icons/shell/menu/layout-inspector.svg`
-- [ ] `/studio/icons/shell/menu/network-inspector.svg`
-- [ ] `/studio/icons/shell/menu/studio-labs.svg`
-- [ ] `/studio/icons/shell/menu/theme-editor.svg`
-- [ ] `/studio/icons/shell/status-bar/adb-unmanaged.svg`
-- [ ] `/studio/icons/shell/status-bar/essentials-mode.svg`
-- [ ] `/studio/icons/shell/tool-windows/agp-upgrade-assistant.svg`; also: `/studio/icons/shell/tool-windows/agp-upgrade-assistant@20x20.svg`
-- [ ] `/studio/icons/shell/tool-windows/app-links-assistant.svg`; also: `/studio/icons/shell/tool-windows/app-links-assistant@20x20.svg`
-- [ ] `/studio/icons/shell/tool-windows/captures.svg`; also: `/studio/icons/shell/tool-windows/captures@20x20.svg`
-- [ ] `/studio/icons/shell/tool-windows/device-explorer.svg`; also: `/studio/icons/shell/tool-windows/device-explorer@20x20.svg`
-- [ ] `/studio/icons/shell/tool-windows/inspection.svg`; also: `/studio/icons/shell/tool-windows/inspection@20x20.svg`
-- [ ] `/studio/icons/shell/tool-windows/lint.svg`; also: `/studio/icons/shell/tool-windows/lint@20x20.svg`
-- [ ] `/studio/icons/shell/tool-windows/multi-preview.svg`; also: `/studio/icons/shell/tool-windows/multi-preview@20x20.svg`
-- [ ] `/studio/icons/shell/toolbar/apply-code-swap.svg`; also: `/studio/icons/shell/toolbar/apply-code-swap@20x20.svg`
-- [ ] `/studio/icons/shell/toolbar/attach-debugger.svg`; also: `/studio/icons/shell/toolbar/attach-debugger@20x20.svg`
-- [ ] `/studio/icons/shell/toolbar/build-module.svg`; also: `/studio/icons/shell/toolbar/build-module@20x20.svg`
-- [ ] `/studio/icons/shell/toolbar/build-run-configuration.svg`; also: `/studio/icons/shell/toolbar/build-run-configuration@20x20.svg`
-- [ ] `/studio/icons/shell/toolbar/gradle-sync.svg`; also: `/studio/icons/shell/toolbar/gradle-sync@20x20.svg`
-- [ ] `/studio/icons/shell/toolbar/user-profile-active.svg`; also: `/studio/icons/shell/toolbar/user-profile-active@20x20.svg`
-- [ ] `/studio/icons/wear/complications-run-config.svg`
-- [ ] `/studio/icons/wear/tiles-run-config.svg`
-- [ ] `/studio/icons/wear/watch-face-run-config.svg`
-- [ ] `/studio/icons/wizards/modules/android-library.svg`
-- [ ] `/studio/icons/wizards/modules/android-things.svg`
-- [ ] `/studio/icons/wizards/modules/baseline-profile-generate.svg` (15×14)
-- [ ] `/studio/icons/wizards/modules/baseline-profile.svg`
-- [ ] `/studio/icons/wizards/modules/benchmark.svg`
-- [ ] `/studio/icons/wizards/modules/dynamic-feature.svg`
-- [ ] `/studio/icons/wizards/modules/instant-dynamic-feature.svg`
-- [ ] `/studio/icons/wizards/modules/phone-tablet.svg`
+- [x] `/studio/icons/shell/filetree/render-script.svg`
+- [x] `/studio/icons/shell/filetree/sceneform-asset-description-file.svg`
+- [x] `/studio/icons/shell/filetree/sceneform-binary.svg`
+- [x] `/studio/icons/shell/menu/database-inspector.svg`; also: `/studio/icons/shell/tool-windows/database-inspector.svg`, `/studio/icons/shell/tool-windows/database-inspector@20x20.svg`
+- [x] `/studio/icons/shell/menu/layout-inspector.svg`
+- [x] `/studio/icons/shell/menu/network-inspector.svg`
+- [x] `/studio/icons/shell/menu/studio-labs.svg`
+- [x] `/studio/icons/shell/menu/theme-editor.svg`
+- [x] `/studio/icons/shell/status-bar/adb-unmanaged.svg`
+- [x] `/studio/icons/shell/status-bar/essentials-mode.svg`
+- [x] `/studio/icons/shell/tool-windows/agp-upgrade-assistant.svg`; also: `/studio/icons/shell/tool-windows/agp-upgrade-assistant@20x20.svg`
+- [x] `/studio/icons/shell/tool-windows/app-links-assistant.svg`; also: `/studio/icons/shell/tool-windows/app-links-assistant@20x20.svg`
+- [x] `/studio/icons/shell/tool-windows/captures.svg`; also: `/studio/icons/shell/tool-windows/captures@20x20.svg`
+- [x] `/studio/icons/shell/tool-windows/device-explorer.svg`; also: `/studio/icons/shell/tool-windows/device-explorer@20x20.svg`
+- [x] `/studio/icons/shell/tool-windows/inspection.svg`; also: `/studio/icons/shell/tool-windows/inspection@20x20.svg`
+- [x] `/studio/icons/shell/tool-windows/lint.svg`; also: `/studio/icons/shell/tool-windows/lint@20x20.svg`
+- [x] `/studio/icons/shell/tool-windows/multi-preview.svg`; also: `/studio/icons/shell/tool-windows/multi-preview@20x20.svg`
+- [x] `/studio/icons/shell/toolbar/apply-code-swap.svg`; also: `/studio/icons/shell/toolbar/apply-code-swap@20x20.svg`
+- [x] `/studio/icons/shell/toolbar/attach-debugger.svg`; also: `/studio/icons/shell/toolbar/attach-debugger@20x20.svg`
+- [x] `/studio/icons/shell/toolbar/build-module.svg`; also: `/studio/icons/shell/toolbar/build-module@20x20.svg`
+- [x] `/studio/icons/shell/toolbar/build-run-configuration.svg`; also: `/studio/icons/shell/toolbar/build-run-configuration@20x20.svg`
+- [x] `/studio/icons/shell/toolbar/gradle-sync.svg`; also: `/studio/icons/shell/toolbar/gradle-sync@20x20.svg`
+- [x] `/studio/icons/shell/toolbar/user-profile-active.svg`; also: `/studio/icons/shell/toolbar/user-profile-active@20x20.svg`
+- [x] `/studio/icons/wear/complications-run-config.svg`
+- [x] `/studio/icons/wear/tiles-run-config.svg`
+- [x] `/studio/icons/wear/watch-face-run-config.svg`
+- [x] `/studio/icons/wizards/modules/android-library.svg`
+- [x] `/studio/icons/wizards/modules/android-things.svg`
+- [x] `/studio/icons/wizards/modules/baseline-profile-generate.svg` (15×14)
+- [x] `/studio/icons/wizards/modules/baseline-profile.svg`
+- [x] `/studio/icons/wizards/modules/benchmark.svg`
+- [x] `/studio/icons/wizards/modules/dynamic-feature.svg`
+- [x] `/studio/icons/wizards/modules/instant-dynamic-feature.svg`
+- [x] `/studio/icons/wizards/modules/phone-tablet.svg`
 
 ## D102: Android Studio: layout, navigation and Compose editors (1 of 5)
 

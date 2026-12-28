@@ -31,6 +31,51 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D101, Android Studio main window 3 of 3: 13 icons, 49 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D101"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/document-cube`, `objects/database-search`, `android-off` and `detective`, `actions/window/window-search`, `actions/build/build-module`, `actions/graphs/office-chart-area-run`, `devices/cellphone-search`, `cellphone-link`, `tablet-cellphone`, `smartwatch-list` and `smartwatch-dots`.
+- **From the sister, 1:** `preferences/application-theme`; it has no `.16.svg`, so it was scaled from the master.
+- **Based on:** each SVG names its source.
+- **Shadows:** sharp on the page of `document-cube`, blurred under the other objects in front, all to the lower left.
+- **Choices:** applying code changes to the running app is the flame, like hot reload in Rider. Gradle's elephant is a logo: syncing is the blue refresh arrows, the upgrade assistant the green arrow. Android Things, for small boards, is the processor.
+- **Mapped:**
+  - `actions/build/build-module`: `/studio/icons/shell/toolbar/build-module.svg`, `/studio/icons/shell/toolbar/build-module@20x20.svg`
+  - `actions/build/build-start`: `/studio/icons/shell/toolbar/build-run-configuration.svg`, `/studio/icons/shell/toolbar/build-run-configuration@20x20.svg`
+  - `actions/debug/bug-attach`: `/studio/icons/shell/toolbar/attach-debugger.svg`, `/studio/icons/shell/toolbar/attach-debugger@20x20.svg`
+  - `actions/graphs/office-chart-area`: `/studio/icons/wizards/modules/baseline-profile.svg`
+  - `actions/graphs/office-chart-area-run`: `/studio/icons/wizards/modules/baseline-profile-generate.svg`
+  - `actions/refresh/refresh`: `/studio/icons/shell/toolbar/gradle-sync.svg`, `/studio/icons/shell/toolbar/gradle-sync@20x20.svg`
+  - `actions/symbols/warning`: `/studio/icons/shell/tool-windows/lint.svg`, `/studio/icons/shell/tool-windows/lint@20x20.svg`
+  - `actions/tools/configure`: `/studio/icons/shell/status-bar/essentials-mode.svg`
+  - `actions/user/user`: `/studio/icons/shell/toolbar/user-profile-active.svg`, `/studio/icons/shell/toolbar/user-profile-active@20x20.svg`
+  - `actions/window/window-search`: `/studio/icons/shell/menu/layout-inspector.svg`, `/studio/icons/shell/tool-windows/captures.svg`, `/studio/icons/shell/tool-windows/captures@20x20.svg`
+  - `devices/cellphone-link`: `/studio/icons/shell/tool-windows/app-links-assistant.svg`, `/studio/icons/shell/tool-windows/app-links-assistant@20x20.svg`
+  - `devices/cellphone-search`: `/studio/icons/shell/tool-windows/device-explorer.svg`, `/studio/icons/shell/tool-windows/device-explorer@20x20.svg`
+  - `devices/cpu`: `/studio/icons/wizards/modules/android-things.svg`
+  - `devices/smartwatch`: `/studio/icons/wear/watch-face-run-config.svg`
+  - `devices/smartwatch-dots`: `/studio/icons/wear/complications-run-config.svg`
+  - `devices/smartwatch-list`: `/studio/icons/wear/tiles-run-config.svg`
+  - `devices/tablet-cellphone`: `/studio/icons/shell/tool-windows/multi-preview.svg`, `/studio/icons/shell/tool-windows/multi-preview@20x20.svg`, `/studio/icons/wizards/modules/phone-tablet.svg`
+  - `emblems/upgrade`: `/studio/icons/shell/tool-windows/agp-upgrade-assistant.svg`, `/studio/icons/shell/tool-windows/agp-upgrade-assistant@20x20.svg`
+  - `mime/document-cube`: `/studio/icons/shell/filetree/sceneform-asset-description-file.svg`
+  - `mime/library`: `/studio/icons/wizards/modules/android-library.svg`
+  - `mime/script-file`: `/studio/icons/shell/filetree/render-script.svg`
+  - `network/globe`: `/studio/icons/shell/menu/network-inspector.svg`
+  - `objects/android-off`: `/studio/icons/shell/status-bar/adb-unmanaged.svg`
+  - `objects/cube`: `/studio/icons/shell/filetree/sceneform-binary.svg`
+  - `objects/database-search`: `/studio/icons/shell/menu/database-inspector.svg`, `/studio/icons/shell/tool-windows/database-inspector.svg`, `/studio/icons/shell/tool-windows/database-inspector@20x20.svg`
+  - `objects/detective`: `/studio/icons/shell/tool-windows/inspection.svg`, `/studio/icons/shell/tool-windows/inspection@20x20.svg`
+  - `objects/flame`: `/studio/icons/shell/toolbar/apply-code-swap.svg`, `/studio/icons/shell/toolbar/apply-code-swap@20x20.svg`
+  - `objects/flask`: `/studio/icons/shell/menu/studio-labs.svg`
+  - `objects/speedometer`: `/studio/icons/wizards/modules/benchmark.svg`
+  - `places/folder-event`: `/studio/icons/wizards/modules/instant-dynamic-feature.svg`
+  - `places/folder-plugin`: `/studio/icons/wizards/modules/dynamic-feature.svg`
+  - `preferences/application-theme`: `/studio/icons/shell/menu/theme-editor.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D100, Android Studio main window 2 of 3: 9 icons, 37 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
