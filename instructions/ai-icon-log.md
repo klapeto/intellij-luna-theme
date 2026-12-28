@@ -31,6 +31,37 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D90, dotMemory, dotTrace and dotCover 9 of 10: 5 icons, 48 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D90"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/camera-photo-gear`, `camera-photo-run`, `camera-photo-pause`, `objects/ball-blue`, `objects/ball-blue-search`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the object in front, to the lower left.
+- **Choices:** the same picture as for the same symbol elsewhere. A snapshot by condition is the camera with a gear; when that is switched on or paused, the run arrow or the pause bars take the place of the gear, because three objects would not be readable at 16 px. An object in memory is a blue ball, a set of objects the three balls. "Open allocated objects" is the ball with a magnifier, where the IDE has a round pointer with four squares.
+- **Mapped:**
+  - `actions/code/brackets`: `/resharper/RiderDotMemorySvg/NamespaceDark.svg`, `/resharper/RiderDotMemorySvg/NamespaceLight.svg`
+  - `actions/code/function`: `/resharper/RiderDotMemorySvg/MethodDark.svg`, `/resharper/RiderDotMemorySvg/MethodLight.svg`
+  - `actions/code/interface`: `/resharper/RiderDotMemorySvg/InterfaceDark.svg`, `/resharper/RiderDotMemorySvg/InterfaceLight.svg`
+  - `actions/code/variable`: `/resharper/RiderDotMemorySvg/FieldDark.svg`, `/resharper/RiderDotMemorySvg/FieldLight.svg`
+  - `actions/edit/delete`: `/resharper/RiderDotMemorySvg/ForceGC.svg`, `/resharper/RiderDotMemorySvg/ForceGCDark.svg`, `/resharper/RiderDotMemorySvg/ForceGCRiderDark.svg`, `/resharper/RiderDotMemorySvg/ForceGCRiderLight.svg`
+  - `actions/edit/filter`: `/resharper/RiderDotMemorySvg/FilterDark.svg`, `/resharper/RiderDotMemorySvg/FilterRiderDark.svg`, `/resharper/RiderDotMemorySvg/FilterRiderLight.svg`
+  - `actions/favourites/favourites`: `/resharper/RiderDotMemorySvg/Favourite.svg`, `/resharper/RiderDotMemorySvg/FavouriteDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderLight.svg`
+  - `actions/navigation/expand-all`: `/resharper/RiderDotMemorySvg/ExpandTree.svg`
+  - `actions/symbols/remove`: `/resharper/RiderDotMemorySvg/KillDark.svg`, `/resharper/RiderDotMemorySvg/KillRiderDark.svg`, `/resharper/RiderDotMemorySvg/KillRiderLight.svg`
+  - `actions/window/tree-node-expand`: `/resharper/RiderDotMemorySvg/ExpandableLight.svg`
+  - `actions/window/view-groups`: `/resharper/RiderDotMemorySvg/GroupByDarcula.svg`, `/resharper/RiderDotMemorySvg/GroupByIdeaLight.svg`, `/resharper/RiderDotMemorySvg/GroupByRiderDark.svg`, `/resharper/RiderDotMemorySvg/GroupByRiderLight.svg`
+  - `actions/window/view-list-text`: `/resharper/RiderDotMemorySvg/OpenAnalysisIconRiderDark.svg`
+  - `devices/camera-photo`: `/resharper/RiderDotMemorySvg/GetSnapshot.svg`, `/resharper/RiderDotMemorySvg/GetSnapshotRiderDark.svg`, `/resharper/RiderDotMemorySvg/GetSnapshotRiderLight.svg`
+  - `devices/camera-photo-gear`: `/resharper/RiderDotMemorySvg/GetSnapshotByConditionRiderDark.svg`, `/resharper/RiderDotMemorySvg/GetSnapshotByConditionRiderLight.svg`
+  - `devices/camera-photo-pause`: `/resharper/RiderDotMemorySvg/GetSnapshotByConditionPauseRiderDark.svg`, `/resharper/RiderDotMemorySvg/GetSnapshotByConditionPauseRiderLight.svg`
+  - `devices/camera-photo-run`: `/resharper/RiderDotMemorySvg/GetSnapshotByConditionOnRiderDark.svg`, `/resharper/RiderDotMemorySvg/GetSnapshotByConditionOnRiderLight.svg`
+  - `objects/ball-blue`: `/resharper/RiderDotMemorySvg/ObjectDarkula.svg`, `/resharper/RiderDotMemorySvg/ObjectIdeaLight.svg`, `/resharper/RiderDotMemorySvg/ObjectRiderDark.svg`, `/resharper/RiderDotMemorySvg/ObjectRiderLight.svg`
+  - `objects/ball-blue-search`: `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderDark.svg`, `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderLight.svg`
+  - `objects/balls`: `/resharper/RiderDotMemorySvg/ObjectSetDarkula.svg`, `/resharper/RiderDotMemorySvg/ObjectSetIdeaLight.svg`, `/resharper/RiderDotMemorySvg/ObjectSetRiderDark.svg`, `/resharper/RiderDotMemorySvg/ObjectSetRiderLight.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** `actions/video/camera` and `devices/camera-photo` come from the same drawing of the sister and are duplicates.
+
 ### 2026-12-28 — D89, dotMemory, dotTrace and dotCover 8 of 10: 38 mappings — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

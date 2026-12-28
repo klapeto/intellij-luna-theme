@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1477 icons for 7261 IDE paths. The number of D designs is an upper limit: many
+Already done: 1482 icons for 7309 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -224,7 +224,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D87 (done) | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
 | D88 (done) | dotMemory, dotTrace and dotCover (7 of 10) | 29 | 58 |
 | D89 (done) | dotMemory, dotTrace and dotCover (8 of 10) | 37 | 38 |
-| D90 | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
+| D90 (done) | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
 | D91 | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
 | D92 | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
 | D93 | ReSharper: options, Visual Studio and product UI (2 of 5) | 38 | 55 |
@@ -3681,49 +3681,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D90: dotMemory, dotTrace and dotCover (9 of 10)
 
-- [ ] `/resharper/RiderDotMemorySvg/ExpandableLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ExpandTree.svg`
-- [ ] `/resharper/RiderDotMemorySvg/Favourite.svg`; also: `/resharper/RiderDotMemorySvg/FavouriteDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/FieldDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/FieldLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/FilterDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/FilterRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/FilterRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ForceGC.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ForceGCDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ForceGCRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ForceGCRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshot.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionOnRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionOnRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionPauseRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionPauseRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GetSnapshotRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GroupByDarcula.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GroupByIdeaLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GroupByRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/GroupByRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/InterfaceDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/InterfaceLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/KillDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/KillRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/KillRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/MethodDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/MethodLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/NamespaceDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/NamespaceLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ObjectDarkula.svg`; also: `/resharper/RiderDotMemorySvg/ObjectIdeaLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ObjectRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ObjectRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ObjectSetDarkula.svg`; also: `/resharper/RiderDotMemorySvg/ObjectSetIdeaLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ObjectSetRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ObjectSetRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/OpenAnalysisIconRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ExpandableLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ExpandTree.svg`
+- [x] `/resharper/RiderDotMemorySvg/Favourite.svg`; also: `/resharper/RiderDotMemorySvg/FavouriteDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderDark.svg`, `/resharper/RiderDotMemorySvg/FavouriteRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/FieldDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/FieldLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/FilterDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/FilterRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/FilterRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ForceGC.svg`
+- [x] `/resharper/RiderDotMemorySvg/ForceGCDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ForceGCRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ForceGCRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshot.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionOnRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionOnRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionPauseRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionPauseRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotByConditionRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/GetSnapshotRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/GroupByDarcula.svg`
+- [x] `/resharper/RiderDotMemorySvg/GroupByIdeaLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/GroupByRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/GroupByRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/InterfaceDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/InterfaceLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/KillDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/KillRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/KillRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/MethodDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/MethodLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/NamespaceDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/NamespaceLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ObjectDarkula.svg`; also: `/resharper/RiderDotMemorySvg/ObjectIdeaLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ObjectRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ObjectRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ObjectSetDarkula.svg`; also: `/resharper/RiderDotMemorySvg/ObjectSetIdeaLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ObjectSetRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ObjectSetRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/OpenAllocatedObjectsBtnRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/OpenAnalysisIconRiderDark.svg`
 
 ## D91: dotMemory, dotTrace and dotCover (10 of 10)
 
