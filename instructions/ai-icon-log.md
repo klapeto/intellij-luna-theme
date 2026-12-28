@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D50, ReSharper symbols, projects and files 8 of 8: 13 icons, 80 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D50"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/variable-question`, `function-question`, `event-attachment`, `variable-attachment`, `xml-node-extension`, `code-context-shortcut`, `module-gear`, `module-game`, `objects/plugin-gear`, `plugin-game`, `places/folder-shader`, `folder-game`.
+- **Already in the sister, 1:** `places/folder-extension`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left. None in `code-context-shortcut`, whose braces are lines and have no outer shadow either, and none in `folder-extension`, as in the sister.
+- **Choices:** Visual Basic's Function and Sub differ in ReSharper only by a small sign for the return value; both show the normal function, delegate or extension method. Unreal's engine is a gear and a game the controller, as in ReSharper's module and plugin icons; the engine's folder is the one with the gears. An attached member has the paper clip, "unresolved" the question mark. A XAML resource is the resource file, a template field the tag in a dashed frame, a style class the class, a pseudo-class the same picture as in CSS. An Unreal asset is the design page, a map the shapes.
+- **Left out:** the logo of Odin, 2 paths.
+- **Mapped:**
+  - `actions/code/annotation`: `/resharper/PsiWeb/AspDirective.svg`, `/resharper/PsiWeb/AspDirectiveAttribute.svg`
+  - `actions/code/anonymous-method`: `/resharper/PsiVB/VbAnonymousMethod.svg`, `/resharper/expui/PsiVB/VbAnonymousMethod.svg`, `/resharper/DotCover/CoverageTreeNodeAnonymousMethod.svg`, `/resharper/expui/DotCover/CoverageTreeNodeAnonymousMethod.svg`
+  - `actions/code/class`: `/resharper/PsiXaml/StyleClass.svg`, `/resharper/expui/PsiXaml/StyleClass.svg`
+  - `actions/code/code-context-shortcut`: `/resharper/PsiXaml/XamlNamespaceAlias.svg`, `/resharper/expui/PsiXaml/XamlNamespaceAlias.svg`
+  - `actions/code/code-typedef`: `/resharper/PsiSymbols/TypeDef.svg`, `/resharper/expui/PsiSymbols/TypeDef.svg`
+  - `actions/code/code-typedef-frame`: `/resharper/PsiSymbols/Typeparameter.svg`, `/resharper/expui/PsiSymbols/Typeparameter.svg`
+  - `actions/code/delegate`: `/resharper/PsiVB/VbDelegateFunction.svg`, `/resharper/expui/PsiVB/VbDelegateFunction.svg`, `/resharper/PsiVB/VbDelegateSub.svg`, `/resharper/expui/PsiVB/VbDelegateSub.svg`
+  - `actions/code/event-attachment`: `/resharper/PsiXaml/XamlAttachedEvent.svg`, `/resharper/expui/PsiXaml/XamlAttachedEvent.svg`
+  - `actions/code/extension-method`: `/resharper/PsiVB/VbExtensionFunction.svg`, `/resharper/expui/PsiVB/VbExtensionFunction.svg`, `/resharper/PsiVB/VbExtensionSub.svg`, `/resharper/expui/PsiVB/VbExtensionSub.svg`
+  - `actions/code/function`: `/resharper/PsiVB/VbFunction.svg`, `/resharper/expui/PsiVB/VbFunction.svg`, `/resharper/PsiVB/VbSub.svg`, `/resharper/expui/PsiVB/VbSub.svg`
+  - `actions/code/function-question`: `/resharper/PsiSymbols/UnresolvedMethod.svg`, `/resharper/expui/PsiSymbols/UnresolvedMethod.svg`
+  - `actions/code/module-game`: `/resharper/UnrealBinaryFileTypes/ModuleGame.svg`, `/resharper/expui/UnrealBinaryFileTypes/ModuleGame.svg`
+  - `actions/code/module-gear`: `/resharper/UnrealBinaryFileTypes/ModuleEngine.svg`, `/resharper/expui/UnrealBinaryFileTypes/ModuleEngine.svg`
+  - `actions/code/property-array`: `/resharper/PsiVB/VbPropertyWithParams.svg`, `/resharper/expui/PsiVB/VbPropertyWithParams.svg`
+  - `actions/code/pseudo-class`: `/resharper/PsiXaml/PseudoClass.svg`, `/resharper/expui/PsiXaml/PseudoClass.svg`
+  - `actions/code/variable-attachment`: `/resharper/PsiXaml/XamlAttachedProperty.svg`, `/resharper/expui/PsiXaml/XamlAttachedProperty.svg`
+  - `actions/code/variable-question`: `/resharper/PsiSymbols/UnresolvedField.svg`, `/resharper/expui/PsiSymbols/UnresolvedField.svg`
+  - `actions/code/xml-node-extension`: `/resharper/PsiXaml/XamlMarkupExtension.svg`, `/resharper/expui/PsiXaml/XamlMarkupExtension.svg`
+  - `actions/code/xml-node-frame`: `/resharper/PsiXaml/XamlTemplateField.svg`, `/resharper/expui/PsiXaml/XamlTemplateField.svg`
+  - `actions/code/xml-node-variable`: `/resharper/PsiWeb/AspHtmlTagAttributeValue.svg`, `/resharper/PsiXaml/XamlPredefinedAttributeElement.svg`, `/resharper/expui/PsiXaml/XamlPredefinedAttributeElement.svg`
+  - `actions/draw/shapes`: `/resharper/UnrealBinaryFileTypes/Umap.svg`, `/resharper/expui/UnrealBinaryFileTypes/Umap.svg`
+  - `actions/edit/search`: `/resharper/Templates/FindNavigatorSearch.svg`
+  - `actions/navigation/arrow-double-right`: `/resharper/Templates/FindNavigatorNextnext.svg`
+  - `actions/navigation/move-back`: `/resharper/Templates/FindNavigatorPrevious.svg`
+  - `actions/navigation/move-forward`: `/resharper/Templates/FindNavigatorNext.svg`
+  - `actions/path/path-union`: `/resharper/PsiSymbols/Union.svg`, `/resharper/expui/PsiSymbols/Union.svg`
+  - `mime/application-x-designer`: `/resharper/UnrealBinaryFileTypes/Uasset.svg`, `/resharper/expui/UnrealBinaryFileTypes/Uasset.svg`
+  - `mime/font-file`: `/resharper/UnrealBinaryFileTypes/Ufont.svg`, `/resharper/expui/UnrealBinaryFileTypes/Ufont.svg`
+  - `mime/resource-file`: `/resharper/PsiXaml/XamlResource.svg`, `/resharper/expui/PsiXaml/XamlResource.svg`
+  - `mime/vb-source-file`: `/resharper/PsiVB/Vbasic.svg`, `/resharper/expui/PsiVB/Vbasic.svg`
+  - `objects/flame`: `/resharper/UnityGutter/HotMethod.svg`
+  - `objects/plugin-game`: `/resharper/UnrealBinaryFileTypes/PluginGame.svg`, `/resharper/expui/UnrealBinaryFileTypes/PluginGame.svg`
+  - `objects/plugin-gear`: `/resharper/UnrealBinaryFileTypes/PluginEngine.svg`, `/resharper/expui/UnrealBinaryFileTypes/PluginEngine.svg`
+  - `places/folder-build`: `/resharper/UnrealProject/FolderUnrealEngine.svg`, `/resharper/expui/UnrealProject/FolderUnrealEngine.svg`
+  - `places/folder-extension`: `/resharper/UnrealProject/FolderPlugins.svg`, `/resharper/expui/UnrealProject/FolderPlugins.svg`
+  - `places/folder-game`: `/resharper/UnrealProject/FolderUnrealProject.svg`, `/resharper/expui/UnrealProject/FolderUnrealProject.svg`
+  - `places/folder-shader`: `/resharper/UnrealProject/FolderShaders.svg`, `/resharper/expui/UnrealProject/FolderShaders.svg`
+  - `places/folder-tools`: `/resharper/UnrealProject/FolderSettings.svg`, `/resharper/expui/UnrealProject/FolderSettings.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D49, ReSharper symbols, projects and files 7 of 8: 16 icons, 90 mappings — new, mapping, deleted
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

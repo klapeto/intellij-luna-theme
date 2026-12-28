@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1163 icons for 4964 IDE paths. The number of D designs is an upper limit: many
+Already done: 1176 icons for 5044 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,7 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 12 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
-| Logos of Noesis, .NET Aspire and Unity | 28 |
+| Logos of Noesis, .NET Aspire, Odin and Unity | 30 |
 | Logos of JetBrains and ReSharper in Rider | 4 |
 | Logo of dotUltimate | 3 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
@@ -159,7 +159,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D47 (done) | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
 | D48 (done) | ReSharper: symbols, projects and files (6 of 8) | 43 | 62 |
 | D49 (done) | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
-| D50 | ReSharper: symbols, projects and files (8 of 8) | 44 | 82 |
+| D50 (done) | ReSharper: symbols, projects and files (8 of 8) | 43 | 80 |
 | D51 | ReSharper: common, inspections and services (1 of 11) | 42 | 64 |
 | D52 | ReSharper: common, inspections and services (2 of 11) | 42 | 64 |
 | D53 | ReSharper: common, inspections and services (3 of 11) | 43 | 55 |
@@ -2183,50 +2183,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D50: ReSharper: symbols, projects and files (8 of 8)
 
-- [ ] `/resharper/PsiSymbols/TypeDef.svg`; also: `/resharper/expui/PsiSymbols/TypeDef.svg`
-- [ ] `/resharper/PsiSymbols/Typeparameter.svg`; also: `/resharper/expui/PsiSymbols/Typeparameter.svg`
-- [ ] `/resharper/PsiSymbols/Union.svg`; also: `/resharper/expui/PsiSymbols/Union.svg`
-- [ ] `/resharper/PsiSymbols/UnresolvedField.svg`; also: `/resharper/expui/PsiSymbols/UnresolvedField.svg`
-- [ ] `/resharper/PsiSymbols/UnresolvedMethod.svg`; also: `/resharper/expui/PsiSymbols/UnresolvedMethod.svg`
-- [ ] `/resharper/PsiVB/VbAnonymousMethod.svg`; also: `/resharper/expui/PsiVB/VbAnonymousMethod.svg`, `/resharper/DotCover/CoverageTreeNodeAnonymousMethod.svg`, `/resharper/expui/DotCover/CoverageTreeNodeAnonymousMethod.svg`
-- [ ] `/resharper/PsiVB/Vbasic.svg`; also: `/resharper/expui/PsiVB/Vbasic.svg`
-- [ ] `/resharper/PsiVB/VbDelegateFunction.svg`; also: `/resharper/expui/PsiVB/VbDelegateFunction.svg`
-- [ ] `/resharper/PsiVB/VbDelegateSub.svg`; also: `/resharper/expui/PsiVB/VbDelegateSub.svg`
-- [ ] `/resharper/PsiVB/VbExtensionFunction.svg`; also: `/resharper/expui/PsiVB/VbExtensionFunction.svg`
-- [ ] `/resharper/PsiVB/VbExtensionSub.svg`; also: `/resharper/expui/PsiVB/VbExtensionSub.svg`
-- [ ] `/resharper/PsiVB/VbFunction.svg`; also: `/resharper/expui/PsiVB/VbFunction.svg`
-- [ ] `/resharper/PsiVB/VbPropertyWithParams.svg`; also: `/resharper/expui/PsiVB/VbPropertyWithParams.svg`
-- [ ] `/resharper/PsiVB/VbSub.svg`; also: `/resharper/expui/PsiVB/VbSub.svg`
-- [ ] `/resharper/PsiWeb/AspDirective.svg`
-- [ ] `/resharper/PsiWeb/AspDirectiveAttribute.svg`
-- [ ] `/resharper/PsiWeb/AspHtmlTagAttributeValue.svg`
-- [ ] `/resharper/PsiXaml/PseudoClass.svg`; also: `/resharper/expui/PsiXaml/PseudoClass.svg`
-- [ ] `/resharper/PsiXaml/StyleClass.svg`; also: `/resharper/expui/PsiXaml/StyleClass.svg`
-- [ ] `/resharper/PsiXaml/XamlAttachedEvent.svg`; also: `/resharper/expui/PsiXaml/XamlAttachedEvent.svg`
-- [ ] `/resharper/PsiXaml/XamlAttachedProperty.svg`; also: `/resharper/expui/PsiXaml/XamlAttachedProperty.svg`
-- [ ] `/resharper/PsiXaml/XamlMarkupExtension.svg`; also: `/resharper/expui/PsiXaml/XamlMarkupExtension.svg`
-- [ ] `/resharper/PsiXaml/XamlNamespaceAlias.svg`; also: `/resharper/expui/PsiXaml/XamlNamespaceAlias.svg`
-- [ ] `/resharper/PsiXaml/XamlPredefinedAttributeElement.svg`; also: `/resharper/expui/PsiXaml/XamlPredefinedAttributeElement.svg`
-- [ ] `/resharper/PsiXaml/XamlResource.svg`; also: `/resharper/expui/PsiXaml/XamlResource.svg`
-- [ ] `/resharper/PsiXaml/XamlTemplateField.svg`; also: `/resharper/expui/PsiXaml/XamlTemplateField.svg`
-- [ ] `/resharper/Templates/FindNavigatorNext.svg`
-- [ ] `/resharper/Templates/FindNavigatorNextnext.svg`
-- [ ] `/resharper/Templates/FindNavigatorPrevious.svg`
-- [ ] `/resharper/Templates/FindNavigatorSearch.svg`
-- [ ] `/resharper/UnityGutter/HotMethod.svg`
-- [ ] `/resharper/UnityGutter/Odin.svg`; also: `/resharper/expui/UnityGutter/Odin.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/ModuleEngine.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/ModuleEngine.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/ModuleGame.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/ModuleGame.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/PluginEngine.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/PluginEngine.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/PluginGame.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/PluginGame.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/Uasset.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/Uasset.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/Ufont.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/Ufont.svg`
-- [ ] `/resharper/UnrealBinaryFileTypes/Umap.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/Umap.svg`
-- [ ] `/resharper/UnrealProject/FolderPlugins.svg`; also: `/resharper/expui/UnrealProject/FolderPlugins.svg`
-- [ ] `/resharper/UnrealProject/FolderSettings.svg`; also: `/resharper/expui/UnrealProject/FolderSettings.svg`
-- [ ] `/resharper/UnrealProject/FolderShaders.svg`; also: `/resharper/expui/UnrealProject/FolderShaders.svg`
-- [ ] `/resharper/UnrealProject/FolderUnrealEngine.svg`; also: `/resharper/expui/UnrealProject/FolderUnrealEngine.svg`
-- [ ] `/resharper/UnrealProject/FolderUnrealProject.svg`; also: `/resharper/expui/UnrealProject/FolderUnrealProject.svg`
+- [x] `/resharper/PsiSymbols/TypeDef.svg`; also: `/resharper/expui/PsiSymbols/TypeDef.svg`
+- [x] `/resharper/PsiSymbols/Typeparameter.svg`; also: `/resharper/expui/PsiSymbols/Typeparameter.svg`
+- [x] `/resharper/PsiSymbols/Union.svg`; also: `/resharper/expui/PsiSymbols/Union.svg`
+- [x] `/resharper/PsiSymbols/UnresolvedField.svg`; also: `/resharper/expui/PsiSymbols/UnresolvedField.svg`
+- [x] `/resharper/PsiSymbols/UnresolvedMethod.svg`; also: `/resharper/expui/PsiSymbols/UnresolvedMethod.svg`
+- [x] `/resharper/PsiVB/VbAnonymousMethod.svg`; also: `/resharper/expui/PsiVB/VbAnonymousMethod.svg`, `/resharper/DotCover/CoverageTreeNodeAnonymousMethod.svg`, `/resharper/expui/DotCover/CoverageTreeNodeAnonymousMethod.svg`
+- [x] `/resharper/PsiVB/Vbasic.svg`; also: `/resharper/expui/PsiVB/Vbasic.svg`
+- [x] `/resharper/PsiVB/VbDelegateFunction.svg`; also: `/resharper/expui/PsiVB/VbDelegateFunction.svg`
+- [x] `/resharper/PsiVB/VbDelegateSub.svg`; also: `/resharper/expui/PsiVB/VbDelegateSub.svg`
+- [x] `/resharper/PsiVB/VbExtensionFunction.svg`; also: `/resharper/expui/PsiVB/VbExtensionFunction.svg`
+- [x] `/resharper/PsiVB/VbExtensionSub.svg`; also: `/resharper/expui/PsiVB/VbExtensionSub.svg`
+- [x] `/resharper/PsiVB/VbFunction.svg`; also: `/resharper/expui/PsiVB/VbFunction.svg`
+- [x] `/resharper/PsiVB/VbPropertyWithParams.svg`; also: `/resharper/expui/PsiVB/VbPropertyWithParams.svg`
+- [x] `/resharper/PsiVB/VbSub.svg`; also: `/resharper/expui/PsiVB/VbSub.svg`
+- [x] `/resharper/PsiWeb/AspDirective.svg`
+- [x] `/resharper/PsiWeb/AspDirectiveAttribute.svg`
+- [x] `/resharper/PsiWeb/AspHtmlTagAttributeValue.svg`
+- [x] `/resharper/PsiXaml/PseudoClass.svg`; also: `/resharper/expui/PsiXaml/PseudoClass.svg`
+- [x] `/resharper/PsiXaml/StyleClass.svg`; also: `/resharper/expui/PsiXaml/StyleClass.svg`
+- [x] `/resharper/PsiXaml/XamlAttachedEvent.svg`; also: `/resharper/expui/PsiXaml/XamlAttachedEvent.svg`
+- [x] `/resharper/PsiXaml/XamlAttachedProperty.svg`; also: `/resharper/expui/PsiXaml/XamlAttachedProperty.svg`
+- [x] `/resharper/PsiXaml/XamlMarkupExtension.svg`; also: `/resharper/expui/PsiXaml/XamlMarkupExtension.svg`
+- [x] `/resharper/PsiXaml/XamlNamespaceAlias.svg`; also: `/resharper/expui/PsiXaml/XamlNamespaceAlias.svg`
+- [x] `/resharper/PsiXaml/XamlPredefinedAttributeElement.svg`; also: `/resharper/expui/PsiXaml/XamlPredefinedAttributeElement.svg`
+- [x] `/resharper/PsiXaml/XamlResource.svg`; also: `/resharper/expui/PsiXaml/XamlResource.svg`
+- [x] `/resharper/PsiXaml/XamlTemplateField.svg`; also: `/resharper/expui/PsiXaml/XamlTemplateField.svg`
+- [x] `/resharper/Templates/FindNavigatorNext.svg`
+- [x] `/resharper/Templates/FindNavigatorNextnext.svg`
+- [x] `/resharper/Templates/FindNavigatorPrevious.svg`
+- [x] `/resharper/Templates/FindNavigatorSearch.svg`
+- [x] `/resharper/UnityGutter/HotMethod.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/ModuleEngine.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/ModuleEngine.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/ModuleGame.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/ModuleGame.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/PluginEngine.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/PluginEngine.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/PluginGame.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/PluginGame.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/Uasset.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/Uasset.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/Ufont.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/Ufont.svg`
+- [x] `/resharper/UnrealBinaryFileTypes/Umap.svg`; also: `/resharper/expui/UnrealBinaryFileTypes/Umap.svg`
+- [x] `/resharper/UnrealProject/FolderPlugins.svg`; also: `/resharper/expui/UnrealProject/FolderPlugins.svg`
+- [x] `/resharper/UnrealProject/FolderSettings.svg`; also: `/resharper/expui/UnrealProject/FolderSettings.svg`
+- [x] `/resharper/UnrealProject/FolderShaders.svg`; also: `/resharper/expui/UnrealProject/FolderShaders.svg`
+- [x] `/resharper/UnrealProject/FolderUnrealEngine.svg`; also: `/resharper/expui/UnrealProject/FolderUnrealEngine.svg`
+- [x] `/resharper/UnrealProject/FolderUnrealProject.svg`; also: `/resharper/expui/UnrealProject/FolderUnrealProject.svg`
 
 ## D51: ReSharper: common, inspections and services (1 of 11)
 

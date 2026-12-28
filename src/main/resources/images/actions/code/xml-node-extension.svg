@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/xml-node-extension.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back9-code29-linearGradient19433">
+   <stop style="stop-color:#c4b27f;stop-opacity:1" offset="0" id="back9-code29-stop19429" />
+   <stop style="stop-color:#745737;stop-opacity:1" offset="1" id="back9-code29-stop19431" />
+  </linearGradient>
+  <linearGradient id="back9-code29-linearGradient1135">
+   <stop style="stop-color:#e1d464;stop-opacity:1" offset="0" id="back9-code29-stop1131" />
+   <stop style="stop-color:#f6f3b5;stop-opacity:1" offset="1" id="back9-code29-stop1133" />
+  </linearGradient>
+  <linearGradient xlink:href="#back9-code29-linearGradient1135" id="back9-code29-linearGradient1137" x1="3" y1="11" x2="2" y2="6.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back9-code29-linearGradient19433" id="back9-code29-linearGradient19435" x1="1" y1="4" x2="8" y2="12" gradientUnits="userSpaceOnUse" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 1.999 3 C 0.9 3 -9.931e-06 3.9 -9.931e-06 4.999 L -9.931e-06 10.001 C -9.931e-06 11.1 0.9 12 1.999 12 L 13 12 C 14.099 12 15.001 11.1 15.001 10.001 L 15.001 4.999 C 15.001 3.9 14.099 3 13 3 L 1.999 3 z " transform="translate(7.4956,4.5000) scale(0.99852,0.99852) translate(-7.5067,-7.4933)" />
+  </clipPath>
+  <linearGradient id="front10-arrow26-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.4956,4.5000) scale(0.99852,0.99852) translate(-7.5067,-7.4933)">
+     <g>
+      <rect width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0000,10.6000) scale(0.08889,0.08889) translate(-50.0000,-50.5000)">
+     <path d="M32 4 V52 H8 L50 97 L92 52 H68 V4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-code">
+   <g transform="translate(7.4956,4.5000) scale(0.99852,0.99852) translate(-7.5067,-7.4933)">
+    <g id="back9-code29-g29720">
+     <rect style="fill:url(#back9-code29-linearGradient1137);fill-rule:evenodd;stroke:url(#back9-code29-linearGradient19435);stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;fill-opacity:1" id="back9-code29-rect1027" width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" />
+     <g transform="matrix(1.0155827,0,0,1.0155827,-0.70344484,-0.62059927)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" id="back9-code29-g6">
+      <path d="M 6.4683,5.8496 3.8595,7.9957 6.4683,10.1024" id="back9-code29-path2" style="stroke-width:0.98612" />
+      <path d="m 9.3747,5.823 2.6415,2.173 -2.6415,2.1331" id="back9-code29-path4" style="stroke-width:0.98612" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 32.005 0.992 A 3 3 0 0 0 28.994 4.002 L 28.994 49.001 L 8.011 49.001 A 3 3 0 0 0 5.814 54.055 L 47.803 99.055 A 3 3 0 0 0 52.197 99.055 L 94.186 54.055 A 3 3 0 0 0 91.989 49.001 L 71.006 49.001 L 71.006 4.002 A 3 3 0 0 0 67.995 0.992 L 32.005 0.992 z " transform="translate(-0.5,0.4) translate(11.0000,10.6000) scale(0.08889,0.08889) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front10-arrow">
+   <g transform="translate(11.0000,10.6000) scale(0.08889,0.08889) translate(-50.0000,-50.5000)">
+    <path d="M32 4 V52 H8 L50 97 L92 52 H68 V4 z" style="fill:url(#front10-arrow26-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

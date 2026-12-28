@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/event-attachment.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient xlink:href="#back5-event17-linearGradient996" id="back5-event17-linearGradient988" gradientUnits="userSpaceOnUse" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" x1="90.466614" y1="89.24865" x2="91.577782" y2="89.817749" />
+  <linearGradient id="back5-event17-linearGradient996">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="back5-event17-stop990" />
+   <stop id="back5-event17-stop992" offset="0.54039264" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="back5-event17-stop994" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.923935" x2="91.340279" y1="90.819946" x1="91.198753" id="back5-event17-linearGradient909-3" xlink:href="#back5-event17-linearGradient978" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="back5-event17-linearGradient978">
+   <stop id="back5-event17-stop966" offset="0" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop id="back5-event17-stop976" offset="1" style="stop-color:#ff3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.204994" x2="92.123573" y1="89.430618" x1="90.614632" id="back5-event17-linearGradient901-2" xlink:href="#back5-event17-linearGradient964" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="back5-event17-linearGradient964">
+   <stop id="back5-event17-stop960" offset="0" style="stop-color:#cc9900;stop-opacity:1" />
+   <stop id="back5-event17-stop962" offset="1" style="stop-color:#996600;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 83.256 3.521 A 3.973 3.973 0 0 0 79.59 5.965 L 21.914 144.184 A 3.973 3.973 0 0 0 26.069 149.631 L 111.535 138.529 L 58.538 239.008 A 3.973 3.973 0 0 0 64.857 243.686 L 212.119 95.865 A 3.973 3.973 0 0 0 208.872 89.127 L 137.65 97.541 L 234.429 10.433 A 3.973 3.973 0 0 0 231.775 3.521 L 83.256 3.521 z M 198.433 98.344 L 77.914 219.317 L 122.149 135.456 A 3.973 3.973 0 0 0 118.134 129.661 L 117.296 129.765 L 127.77 106.723 L 198.433 98.344 z " transform="translate(6.0000,6.7560) scale(0.90000,0.90000) translate(-7.9200,-7.5067) matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" />
+  </clipPath>
+  <linearGradient id="front6-clip14-c" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="46" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#ccccff" />
+   <stop offset="1" stop-color="#9999cc" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.0000,6.7560) scale(0.90000,0.90000) translate(-7.9200,-7.5067)">
+     <g>
+      <g transform="matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="stroke-width:7.94576;stroke-dasharray:none">
+       <path d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:#000000;stroke-width:7.94576;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" style="fill:#000000;stroke-width:7.94576;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;stroke:#000000;stroke-width:7.94576;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.6487,9.7500) scale(0.71203,0.71203) translate(-7.3733,-7.5067)">
+     <g transform="matrix(0.32609,0,0,0.32609,0,0)">
+      <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" style="fill:none;stroke:#000000;stroke-width:4.3069;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-event">
+   <g transform="translate(6.0000,6.7560) scale(0.90000,0.90000) translate(-7.9200,-7.5067)">
+    <g id="back5-event17-layer1">
+     <g id="back5-event17-g1" transform="matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="stroke-width:7.94576;stroke-dasharray:none">
+      <path id="back5-event17-path986" d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:url(#back5-event17-linearGradient988);fill-opacity:1;stroke:none;stroke-width:7.94576;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:url(#back5-event17-linearGradient909-3);fill-opacity:1;stroke:none;stroke-width:7.94576;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" id="back5-event17-path893-2" />
+      <path id="back5-event17-path982" d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;fill-opacity:1;stroke:url(#back5-event17-linearGradient901-2);stroke-width:7.94576;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 26.202 1.048 C 20.649 1.048 16.049 5.498 16.049 11 L 16.049 31.003 C 16.049 32.929 16.939 34.638 18.219 35.672 C 19.499 36.706 21.067 37.152 22.602 37.152 C 24.137 37.152 25.696 36.706 26.976 35.672 C 28.256 34.638 29.155 32.929 29.155 31.003 L 29.155 15.004 A 2.153 2.153 0 0 0 27.001 12.842 A 2.153 2.153 0 0 0 24.848 15.004 L 24.848 31.003 C 24.848 31.744 24.646 32.025 24.276 32.324 C 23.906 32.623 23.267 32.845 22.602 32.845 C 21.937 32.845 21.298 32.623 20.928 32.324 C 20.558 32.025 20.356 31.744 20.356 31.003 L 20.356 11 C 20.356 7.886 22.918 5.355 26.202 5.355 C 29.486 5.355 32.048 7.886 32.048 11 L 32.048 33.502 C 32.048 37.186 28.075 40.643 22.602 40.643 C 17.128 40.643 13.155 37.186 13.155 33.502 L 13.155 16.997 A 2.153 2.153 0 0 0 11.002 14.844 A 2.153 2.153 0 0 0 8.848 16.997 L 8.848 33.502 C 8.848 40.089 15.262 44.95 22.602 44.95 C 29.941 44.95 36.355 40.089 36.355 33.502 L 36.355 11 C 36.355 5.498 31.755 1.048 26.202 1.048 z " transform="translate(-0.5,0.4) translate(11.6487,9.7500) scale(0.71203,0.71203) translate(-7.3733,-7.5067) matrix(0.32609,0,0,0.32609,0,0)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front6-clip">
+   <g transform="translate(11.6487,9.7500) scale(0.71203,0.71203) translate(-7.3733,-7.5067)">
+    <g id="front6-clip14-clip" transform="matrix(0.32609,0,0,0.32609,0,0)">
+     <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="#50508c" stroke-linecap="round" style="stroke-width:4.3069" />
+     <path d="M11,17 V33.5 A11.6,9.3 0 0 0 34.2,33.5 V11 A8,7.8 0 0 0 18.2,11 V31 A4.4,4 0 0 0 27,31 V15" fill="none" stroke="url(#front6-clip14-c)" stroke-width="2.4" stroke-linecap="round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
