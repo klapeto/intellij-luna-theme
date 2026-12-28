@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1621 icons for 8140 IDE paths. The number of D designs is an upper limit: many
+Already done: 1642 icons for 8184 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -242,7 +242,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D102 (done) | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
 | D103 (done) | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
 | D104 (done) | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
-| D105 | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
+| D105 (done) | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
 | D106 | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
 | D107 | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
 | D108 | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
@@ -4296,50 +4296,50 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D105: Android Studio: layout, navigation and Compose editors (4 of 5)
 
-- [ ] `/studio/icons/layout-editor/properties/text-align-right.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-style-bold.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-style-italic.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-style-uppercase.svg`
-- [ ] `/studio/icons/layout-editor/properties/toggle-properties.svg`
-- [ ] `/studio/icons/layout-editor/properties/visible-tools-attribute.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/accessibility.svg`; sister: objects/accessibility
-- [ ] `/studio/icons/layout-editor/toolbar/add-component.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/add-locale.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/auto-correct-off.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/baseline-aligned-off.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/baseline-aligned.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/bottom-aligned-constraint.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/bottom-aligned.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/center-horizontal-parent.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/center-vertical-parent.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/center-vertical.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/clear-constraints.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/clear-weight.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-bottom-to-bottom.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-bottom-to-top.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-end-to-end.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-end-to-start.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-start-to-end.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-start-to-start.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-top-to-bottom.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/constrain-top-to-top.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/create-constraints.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/create-horiz-chain.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/create-vert-chain.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/cycle-chain-packed.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/cycle-chain-spread-inline.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/cycle-chain-spread.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/device-desktop.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/device-phone.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/device-screen.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/device-tablet.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/distribute-horizontal-constraint.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/distribute-horizontal.svg`; sister: actions/alignment/distribute-horizontal
-- [ ] `/studio/icons/layout-editor/toolbar/distribute-vertical-constraint.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/distribute-vertical.svg`; sister: actions/alignment/distribute-vertical
-- [ ] `/studio/icons/layout-editor/toolbar/distribute-weight.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/empty-flag.svg`
-- [ ] `/studio/icons/layout-editor/toolbar/expand-horizontal.svg`
+- [x] `/studio/icons/layout-editor/properties/text-align-right.svg`
+- [x] `/studio/icons/layout-editor/properties/text-style-bold.svg`
+- [x] `/studio/icons/layout-editor/properties/text-style-italic.svg`
+- [x] `/studio/icons/layout-editor/properties/text-style-uppercase.svg`
+- [x] `/studio/icons/layout-editor/properties/toggle-properties.svg`
+- [x] `/studio/icons/layout-editor/properties/visible-tools-attribute.svg`
+- [x] `/studio/icons/layout-editor/toolbar/accessibility.svg`; sister: objects/accessibility
+- [x] `/studio/icons/layout-editor/toolbar/add-component.svg`
+- [x] `/studio/icons/layout-editor/toolbar/add-locale.svg`
+- [x] `/studio/icons/layout-editor/toolbar/auto-correct-off.svg`
+- [x] `/studio/icons/layout-editor/toolbar/baseline-aligned-off.svg`
+- [x] `/studio/icons/layout-editor/toolbar/baseline-aligned.svg`
+- [x] `/studio/icons/layout-editor/toolbar/bottom-aligned-constraint.svg`
+- [x] `/studio/icons/layout-editor/toolbar/bottom-aligned.svg`
+- [x] `/studio/icons/layout-editor/toolbar/center-horizontal-parent.svg`
+- [x] `/studio/icons/layout-editor/toolbar/center-vertical-parent.svg`
+- [x] `/studio/icons/layout-editor/toolbar/center-vertical.svg`
+- [x] `/studio/icons/layout-editor/toolbar/clear-constraints.svg`
+- [x] `/studio/icons/layout-editor/toolbar/clear-weight.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-bottom-to-bottom.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-bottom-to-top.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-end-to-end.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-end-to-start.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-start-to-end.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-start-to-start.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-top-to-bottom.svg`
+- [x] `/studio/icons/layout-editor/toolbar/constrain-top-to-top.svg`
+- [x] `/studio/icons/layout-editor/toolbar/create-constraints.svg`
+- [x] `/studio/icons/layout-editor/toolbar/create-horiz-chain.svg`
+- [x] `/studio/icons/layout-editor/toolbar/create-vert-chain.svg`
+- [x] `/studio/icons/layout-editor/toolbar/cycle-chain-packed.svg`
+- [x] `/studio/icons/layout-editor/toolbar/cycle-chain-spread-inline.svg`
+- [x] `/studio/icons/layout-editor/toolbar/cycle-chain-spread.svg`
+- [x] `/studio/icons/layout-editor/toolbar/device-desktop.svg`
+- [x] `/studio/icons/layout-editor/toolbar/device-phone.svg`
+- [x] `/studio/icons/layout-editor/toolbar/device-screen.svg`
+- [x] `/studio/icons/layout-editor/toolbar/device-tablet.svg`
+- [x] `/studio/icons/layout-editor/toolbar/distribute-horizontal-constraint.svg`
+- [x] `/studio/icons/layout-editor/toolbar/distribute-horizontal.svg`; sister: actions/alignment/distribute-horizontal
+- [x] `/studio/icons/layout-editor/toolbar/distribute-vertical-constraint.svg`
+- [x] `/studio/icons/layout-editor/toolbar/distribute-vertical.svg`; sister: actions/alignment/distribute-vertical
+- [x] `/studio/icons/layout-editor/toolbar/distribute-weight.svg`
+- [x] `/studio/icons/layout-editor/toolbar/empty-flag.svg`
+- [x] `/studio/icons/layout-editor/toolbar/expand-horizontal.svg`
 
 ## D106: Android Studio: layout, navigation and Compose editors (5 of 5)
 

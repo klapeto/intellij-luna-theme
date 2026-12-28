@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/curve-connector-remove.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="lines-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4287" />
+  </filter>
+ </defs>
+ <g id="lines-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#lines-blur)">
+  <g>
+   <g>
+    <g transform="translate(11.5254,11.5000) scale(0.02972,0.02972) translate(-122.8800,-125.0133)">
+     <g transform="translate(-91.93755,-88.636871)">
+      <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)">
+       <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)">
+        <path d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" style="fill:#000000;stroke-width:0.264583px;stroke-linejoin:miter;stroke-linecap:butt" />
+        <path d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" style="fill:#000000;stroke-width:0.264583px;stroke-linejoin:miter;stroke-linecap:butt" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="lines">
+  <g id="lines9-base" class="no-shadow">
+   <g transform="translate(7.5000,6.4946) scale(1.01902,1.01902) translate(-7.4933,-7.4933)">
+    <g id="lines9-base4-connector">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M4.6 7.667 H32.2 C48.147 7.667 48.147 23.0 32.2 23.0 H13.8 C-2.147 23.0 -2.147 38.333 13.8 38.333 H41.4" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="1.533" y="4.6" width="6.13" height="6.13" style="fill:#66b3ff;stroke:#003399;stroke-width:3.036" />
+      <rect x="38.333" y="35.267" width="6.13" height="6.13" style="fill:#66b3ff;stroke:#003399;stroke-width:3.036" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front10-cross">
+   <g transform="translate(11.5254,11.5000) scale(0.02972,0.02972) translate(-122.8800,-125.0133)">
+    <g id="front10-cross2-layer1" transform="translate(-91.93755,-88.636871)">
+     <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="front10-cross2-g903">
+      <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="front10-cross2-g887">
+       <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="front10-cross2-path883" />
+       <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="front10-cross2-path885" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

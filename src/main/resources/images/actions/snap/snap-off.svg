@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/snap/snap-off.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1567" y="-0.1384" width="1.3134" height="1.2769">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+  <linearGradient id="back21-magnet36-magnet-mr" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#d1d1df;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#40404e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#282836;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back21-magnet36-magnet-ms" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c6c6d4;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+    <g>
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M4 33 V20 A19 19 0 0 1 42 20 V33 H30.6 V20 A7.6 7.6 0 0 0 15.4 20 V33 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M4 33 H15.4 V45 H4 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M30.6 33 H42 V45 H30.6 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-magnet">
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+    <g id="back21-magnet36-magnet">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M4 33 V20 A19 19 0 0 1 42 20 V33 H30.6 V20 A7.6 7.6 0 0 0 15.4 20 V33 z" style="fill:url(#back21-magnet36-magnet-mr);stroke:#20202e;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M4 33 H15.4 V45 H4 z" style="fill:url(#back21-magnet36-magnet-ms);stroke:#3d3d4b;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M30.6 33 H42 V45 H30.6 z" style="fill:url(#back21-magnet36-magnet-ms);stroke:#3d3d4b;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

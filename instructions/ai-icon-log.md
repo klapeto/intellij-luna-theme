@@ -31,6 +31,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D105, Android Studio editors 4 of 5: 21 icons, 44 mappings, 4 icons corrected — new, mapping, edit
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D105"
+- **New designs, 16:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/alignment/constrain-*` (8: which edge of one object is tied to which edge of another) and `align-vertical-baseline-off`, `actions/draw/curve-connector-remove`, `actions/object/object-width-remove`, `actions/network/chain-add` and `chain-vertical-add`, `actions/localization/character-set-add`, `actions/view/view-visible-tools`, `actions/snap/snap-off`.
+- **From the sister, 5:** `objects/accessibility`, `actions/object/object-width`, `actions/navigation/panel-fit-width`, `actions/window/window-new`, `actions/text/format-text-uppercase`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the sister leaves the shadow out at 16 px for objects between thin lines, because it fills the gaps. So there is none here under `constrain-*`, `object-width`, `object-width-remove` and `panel-fit-width`; also none under the flat sign `accessibility`, the letters and the curve. Blurred internal shadow to the lower left under the objects in front.
+- **Corrected:** `actions/alignment/distribute-horizontal`, `distribute-vertical`, `distribute-horizontal-equal` and `distribute-vertical-equal`, added in D104, belong to the same family in the sister and had a shadow by mistake; it is removed.
+- **Choices:** constrained edges show the selected object in blue and the other one in yellow. The three chain styles are the distribute icons, as for the properties in D104.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-center`: `/studio/icons/layout-editor/toolbar/center-horizontal-parent.svg`
+  - `actions/alignment/align-horizontal-right`: `/studio/icons/layout-editor/properties/text-align-right.svg`
+  - `actions/alignment/align-vertical-baseline`: `/studio/icons/layout-editor/toolbar/baseline-aligned.svg`
+  - `actions/alignment/align-vertical-baseline-off`: `/studio/icons/layout-editor/toolbar/baseline-aligned-off.svg`
+  - `actions/alignment/align-vertical-bottom`: `/studio/icons/layout-editor/toolbar/bottom-aligned-constraint.svg`, `/studio/icons/layout-editor/toolbar/bottom-aligned.svg`
+  - `actions/alignment/align-vertical-center`: `/studio/icons/layout-editor/toolbar/center-vertical-parent.svg`
+  - `actions/alignment/align-vertical-node`: `/studio/icons/layout-editor/toolbar/center-vertical.svg`
+  - `actions/alignment/constrain-bottom-to-bottom`: `/studio/icons/layout-editor/toolbar/constrain-bottom-to-bottom.svg`
+  - `actions/alignment/constrain-bottom-to-top`: `/studio/icons/layout-editor/toolbar/constrain-bottom-to-top.svg`
+  - `actions/alignment/constrain-end-to-end`: `/studio/icons/layout-editor/toolbar/constrain-end-to-end.svg`
+  - `actions/alignment/constrain-end-to-start`: `/studio/icons/layout-editor/toolbar/constrain-end-to-start.svg`
+  - `actions/alignment/constrain-start-to-end`: `/studio/icons/layout-editor/toolbar/constrain-start-to-end.svg`
+  - `actions/alignment/constrain-start-to-start`: `/studio/icons/layout-editor/toolbar/constrain-start-to-start.svg`
+  - `actions/alignment/constrain-top-to-bottom`: `/studio/icons/layout-editor/toolbar/constrain-top-to-bottom.svg`
+  - `actions/alignment/constrain-top-to-top`: `/studio/icons/layout-editor/toolbar/constrain-top-to-top.svg`
+  - `actions/alignment/distribute-horizontal`: `/studio/icons/layout-editor/toolbar/cycle-chain-spread.svg`, `/studio/icons/layout-editor/toolbar/distribute-horizontal-constraint.svg`, `/studio/icons/layout-editor/toolbar/distribute-horizontal.svg`
+  - `actions/alignment/distribute-horizontal-equal`: `/studio/icons/layout-editor/toolbar/cycle-chain-packed.svg`
+  - `actions/alignment/distribute-horizontal-margin`: `/studio/icons/layout-editor/toolbar/cycle-chain-spread-inline.svg`
+  - `actions/alignment/distribute-vertical`: `/studio/icons/layout-editor/toolbar/distribute-vertical-constraint.svg`, `/studio/icons/layout-editor/toolbar/distribute-vertical.svg`
+  - `actions/draw/curve-connector-add`: `/studio/icons/layout-editor/toolbar/create-constraints.svg`
+  - `actions/draw/curve-connector-remove`: `/studio/icons/layout-editor/toolbar/clear-constraints.svg`
+  - `actions/flag/flag-grey`: `/studio/icons/layout-editor/toolbar/empty-flag.svg`
+  - `actions/localization/character-set-add`: `/studio/icons/layout-editor/toolbar/add-locale.svg`
+  - `actions/navigation/panel-fit-width`: `/studio/icons/layout-editor/toolbar/expand-horizontal.svg`
+  - `actions/network/chain-add`: `/studio/icons/layout-editor/toolbar/create-horiz-chain.svg`
+  - `actions/network/chain-vertical-add`: `/studio/icons/layout-editor/toolbar/create-vert-chain.svg`
+  - `actions/object/object-width`: `/studio/icons/layout-editor/toolbar/distribute-weight.svg`
+  - `actions/object/object-width-remove`: `/studio/icons/layout-editor/toolbar/clear-weight.svg`
+  - `actions/snap/snap-off`: `/studio/icons/layout-editor/toolbar/auto-correct-off.svg`
+  - `actions/text/bold`: `/studio/icons/layout-editor/properties/text-style-bold.svg`
+  - `actions/text/format-text-uppercase`: `/studio/icons/layout-editor/properties/text-style-uppercase.svg`
+  - `actions/text/italic`: `/studio/icons/layout-editor/properties/text-style-italic.svg`
+  - `actions/view/view-visible-tools`: `/studio/icons/layout-editor/properties/visible-tools-attribute.svg`
+  - `actions/window/swap-panels`: `/studio/icons/layout-editor/properties/toggle-properties.svg`
+  - `actions/window/window-new`: `/studio/icons/layout-editor/toolbar/add-component.svg`
+  - `devices/cellphone`: `/studio/icons/layout-editor/toolbar/device-phone.svg`
+  - `devices/laptop`: `/studio/icons/layout-editor/toolbar/device-desktop.svg`
+  - `devices/monitor`: `/studio/icons/layout-editor/toolbar/device-screen.svg`
+  - `devices/tablet`: `/studio/icons/layout-editor/toolbar/device-tablet.svg`
+  - `objects/accessibility`: `/studio/icons/layout-editor/toolbar/accessibility.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D104, Android Studio editors 3 of 5: 25 icons, 47 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

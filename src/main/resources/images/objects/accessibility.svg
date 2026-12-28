@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/accessibility.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="whole31-linearGradient2815">
+   <stop style="stop-color:#006800;stop-opacity:1" offset="0" id="whole31-stop2811" />
+   <stop style="stop-color:#92fa61;stop-opacity:1" offset="1" id="whole31-stop2813" />
+  </linearGradient>
+  <linearGradient xlink:href="#whole31-linearGradient2815" id="whole31-linearGradient2817" x1="-92.5" y1="7.5" x2="-92.5" y2="50" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.2521724,0,0,5.2521724,588.95601,-29.030563)" />
+ </defs>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.06189,0.06189) translate(-122.0267,-121.1733)">
+   <g id="whole31-layer1" transform="translate(-12.567709)">
+    <path id="whole31-path1134" style="opacity:1;fill:url(#whole31-linearGradient2817);fill-opacity:1;stroke:none;stroke-width:5.25217px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 109.98251,1.0091303e-6 C 96.329601,0.00180361 85.262179,11.069225 85.260373,24.722139 c 0.0018,13.652912 11.069228,24.720337 24.722137,24.722138 13.65692,0.0039 24.73059,-11.065219 24.7324,-24.722138 C 134.7131,11.065221 123.63943,-0.00385879 109.98251,1.0091303e-6 Z M 108.38224,55.004195 c -40.171392,0 -91.913016,31.513035 -91.913016,91.913025 0,52.52172 44.641681,95.08278 96.631766,95.08278 39.92291,0 74.06383,-37.30889 79.316,-45.18715 l -18.3826,-18.3826 c -7.87826,7.87826 -26.26086,36.76521 -63.02607,36.76521 -34.139112,0 -68.278233,-26.26086 -68.278233,-65.65216 0,-49.895644 42.964109,-68.278243 55.147814,-68.278243 v 73.530423 h 68.278229 l 49.89564,49.89563 36.7652,-36.7652 -18.3826,-18.38261 -18.3826,18.38261 -36.76521,-36.76521 H 121.51267 V 81.265057 h 39.39129 V 55.004195 Z" />
+   </g>
+  </g>
+ </g>
+</svg>
