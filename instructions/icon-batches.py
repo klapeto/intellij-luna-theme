@@ -5,6 +5,8 @@ Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see
 
 Usage (from the repository root; BATCH is an ID such as D03 or A01):
     icon-batches.py build [--force]          write instructions/missing-icons.md from the installed IDEs
+    icon-batches.py build --append           keep the list and its batches, and add new batches for the icons
+                                             that are neither mapped nor listed yet
     icon-batches.py show  BATCH              lines of the batch that are still open
     icon-batches.py refs  BATCH -o SHEET.png picture of the IDE's own icons (reference only), each followed by
                                              the theme's image it would get
@@ -19,7 +21,8 @@ Usage (from the repository root; BATCH is an ID such as D03 or A01):
     icon-batches.py done  BATCH              tick the lines whose paths are all mapped to images with a
                                              "Source: KDE-plasma-luna" line
 
-IDEs are read from the JetBrains Toolbox folder, or from $JETBRAINS_APPS.
+IDEs are read from the JetBrains Toolbox folder, or from $JETBRAINS_APPS, and Android Studio from its snap
+or from $ANDROID_STUDIO.
 Needs: inkscape and Pillow for refs and parts. See instructions/batch-icons.md.
 """
 import argparse, collections, hashlib, json, os, pathlib, re, subprocess, sys, tempfile, zipfile
@@ -31,13 +34,22 @@ LIST = ROOT / 'instructions/missing-icons.md'
 SISTER = ROOT.parent / 'KDE-plasma-luna/icons-svg'
 DRAW = ROOT / 'instructions/needs-drawing.json'  # {IDE path: why}: looked at, no existing icon fits, so it goes to D
 APPS = pathlib.Path(os.environ.get('JETBRAINS_APPS', pathlib.Path.home() / '.local/share/JetBrains/Toolbox/apps'))
+STUDIO = pathlib.Path(os.environ.get('ANDROID_STUDIO', '/snap/android-studio/current'))
 MAX_SIZE = 24          # px; larger pictures are illustrations
 D_SIZE, A_SIZE = 45, 60  # most lines per batch
+LAST_A = 9              # A01 to A09 are finished and no longer in the list; --append goes on after them
 
 # Not listed: (title, pattern on the path)
 LEFT_OUT = [
+    ('Logos of Gemini and Gemma in Android Studio',
+     r'^/(icons/(gemini/gemini-logo|gemini-logo|gemini_spark|gemma|bot-avatar-small|bot-toolwindow)|studio/icons/studio-bot/gemini-logo-monochrome)(@20x20)?\.svg$'),
+    ('Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio',
+     r'^/(firebase/firebase-icon|icons/(google-assistant|tool-calls/gradle|agents-core/tool-calls/gradle)|studio/icons/(common/google-cloud|avd/device-play-store|shell/filetree/(maven|tflite-file))|studio/illustrations/common/(firebase-icon|google-logo|play-console-icon|play-store))(@20x20)?\.svg$'),
+    ('Logo of PyCharm in the Python plugin', r'^/icons/com/(jetbrains/pythonCore/python/pycharm|intellij/python/pyproject/expui/logo)\.svg$'),
+    ('Pictures of Gemini\'s first steps in Android Studio', r'^/icons/onboarding/'),
+    ('Checkerboard texture behind transparent pictures', r'^/studio/icons/profiler/overlays/transparent-tile\.svg$'),
     ('Window buttons, check boxes, shadows and other parts of the look and feel',
-     r'^/(themes/|linux/theme/|windows/|expui/windows/|mac/|ide/(shadow|roundShadow)/|com/intellij/ide/ui/laf/)'),
+     r'^/(themes/|linux/theme/|windows/|expui/windows/|mac/|ide/(shadow|roundShadow)/|com/intellij/ide/ui/laf/|icons/expUI/(light|dark)/)'),
     ('Promotion, "what\'s new", surveys and onboarding',
      r'^/(DULPromo|trial|com/intellij/platform/whatsNew|expui/(survey|meetNewUi)|ai-onboarding)/|/promo/|Promo\.svg$|/bundledSkills/'),
     ('Logos of IDEs and editors',
@@ -122,6 +134,12 @@ LEFT_OUT = [
 ]
 # Batches of drawings in order of priority: (title, pattern on path or "jar:" + plugin folder)
 TOPICS = [
+    ('Android Studio: main window, common icons and wizards', r'^/studio/icons/(shell|common|misc|wizards|templates|wear|cursors|gutter-icons|ide|menu|actions)/'),
+    ('Android Studio: layout, navigation and Compose editors', r'^/studio/icons/(layout-editor|nav-editor|compose|translations-editor|motion-editor)/'),
+    ('Android Studio: devices and emulator', r'^/studio/icons/(avd|emulator|device-\w+|devices?)/|jar:directaccess'),
+    ('Android Studio: profiler, inspectors, logs and tests', r'^/studio/icons/(profiler|layout-inspector|database-inspector|app-quality-insights|app-inspection|logcat|test\w*|network-inspector|background-task-inspector)/|android-profilers'),
+    ('Android Studio: Gemini', r'^/studio/icons/(studio-bot|assistant)/|jar:gemini'),
+    ('Android Studio: other icons', r'^/studio/|jar:android'),
     ('Editor, actions and general controls', r'^/(expui/)?(actions|general|icons/tools|inline|codeInsight|codeStyle|duplicates|toolbar|toolbarDecorator|graph|image|table|cursor)/|^/expui/[^/]+\.svg$'),
     ('Tool windows, notifications and status', r'^/(expui/)?(toolwindows?|ide|status|process|welcome|plugins|scope|ultimate|build)/'),
     ('Gutter, hierarchy and code symbols', r'^/(expui/)?(gutter|nodes|hierarchy|objectBrowser|modifiers|modules|webreferences|json|javaee|xml)/'),
@@ -178,9 +196,13 @@ def jars():
         die(f'no IDEs in {APPS}; set JETBRAINS_APPS')
     # newest build first, so that its version of an icon is the reference
     apps = []
-    for info in APPS.glob('*/product-info.json'):
+    studio = [f for d in (STUDIO, STUDIO / 'android-studio') if (f := d / 'product-info.json').is_file()]
+    for info in [*APPS.glob('*/product-info.json'), *studio]:
         d = json.loads(info.read_text(encoding='utf-8'))
-        apps.append(([int(x) for x in re.findall(r'\d+', d['buildNumber'])], d['name'], d['version'], info.parent))
+        version = d['version']
+        if version.startswith('AI-'):              # Android Studio gives its build number there
+            version = re.sub(r'^\D+', '', d.get('dataDirectoryName', version))
+        apps.append(([int(x) for x in re.findall(r'\d+', d['buildNumber'])], d['name'], version, info.parent))
     for build, name, version, path in sorted(apps, reverse=True):
         for jar in sorted(path.rglob('*.jar')):
             try:
@@ -261,7 +283,10 @@ def sheet(items, out, width=6):
 
 def build(a):
     if LIST.exists() and not a.force:
-        die(f'{LIST.name} exists. Building again renumbers the batches; use --force')
+        if not a.append:
+            die(f'{LIST.name} exists. Building again renumbers the batches; use --append, or --force to start over')
+    old = LIST.read_text(encoding='utf-8') if a.append else ''
+    listed = set(re.findall(r'`(/[^`]+\.svg)`', old[old.find('\n## D01:'):])) if old else set()
     icons, pairs, ides, blank = scan()
     mapped = {k: v for k, v in theme().items() if not v.startswith('/images/theme/')}
     parent = {p: p for p in set(icons) | set(mapped)}
@@ -310,7 +335,15 @@ def build(a):
         draw[topic].append((new, sorted(set().union(*(sister[n] for n in names if n in sister)))))
 
     for g in groups.values():
-        new = [p for p in g if p in icons and p not in mapped]
+        new = [p for p in g if p in icons and p not in mapped and p not in listed]
+        if a.append:                                     # left out on purpose, also if looked at before
+            why = {p: next((t for t, r in LEFT_OUT if re.search(r, p)), None) for p in new}
+            if any(why.values()):
+                twin = any(p in mapped for p in g)       # then only the paths themselves, else the whole group
+                for p in new:
+                    left[why[p] or ('' if twin else next(filter(None, why.values())))] += 1
+                new = [p for p in new if twin and not why[p]]
+                del left['']
         no = [p for p in new if p in checked]
         parts = collections.defaultdict(list)            # twins by table can still show different pictures
         for p in no:
@@ -359,7 +392,8 @@ def build(a):
     used = {v[8:-4] for v in mapped.values()}
     spare = sorted(n for f in (RES / 'images').rglob('*.svg')
                    if not (n := f.relative_to(RES / 'images').as_posix()[:-4]).startswith('theme/') and n not in used)
-    no = 0
+    first = lambda kind: max([int(x) for x in re.findall(rf'^## {kind}(\d+):', old, re.M)] or [0])
+    no = first('D')
     for i, (title, _) in enumerate(TOPICS):
         parts = chunks(draw[i], D_SIZE) if draw[i] else []
         for j, rows in enumerate(parts):
@@ -384,7 +418,8 @@ def build(a):
             body.append(f'## D{no:02}: {t}\n\n' + '\n'.join(lines) + '\n')
             dl += len(rows)
             dn += names
-    an = cn = no = 0
+    an = cn = 0
+    no = max(first('A'), LAST_A) if a.append else 0
     for rows, tag, title in ((sure, 'choose', 'Known twins'), (check, 'check', 'Same name, to be checked')):
         rows.sort(key=lambda r: (r[0][0][0], r[1][0]))
         parts = chunks(rows, A_SIZE) if rows else []
@@ -407,6 +442,9 @@ def build(a):
     left['Pictures larger than 24 px (illustrations and large logos)'] = big
     left['Blank icons'] = len(blank - set(mapped))
     import datetime
+    if a.append:
+        append(old, table, body, left, ides, mapped, used, spare)
+        return
     LIST.write_text(f'''# Icon work list
 
 > Written with AI assistance (Claude Code, Claude Opus 5.6 / claude-opus-5-6); see AI-DISCLOSURE.md.
@@ -458,7 +496,7 @@ No IDE path uses these {len(spare)} images now. Look here first when a D line ne
 {chr(10).join(f'| {t} | {n} |' for t, n in left.items())}
 
 Dark versions (`_dark.svg`) are not counted. {len(set(mapped) - set(icons))} paths in the theme are in none of these
-IDEs, for example those of Android Studio or older versions; they do no harm.
+IDEs, for example those of older versions; they do no harm.
 
 ## Batches
 
@@ -469,6 +507,24 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 {chr(10).join(body)}''', encoding='utf-8')
     print(f'{LIST.relative_to(ROOT)}: {len(table)} batches; {dl} new icons; {dn} + {an + cn} paths; '
           f'{len(spare)} spare images; left out {sum(left.values())}')
+
+
+def append(old, table, body, left, ides, mapped, used, spare):
+    """Add new batches to the list; the batches in it stay as they are."""
+    def sub(pattern, new, s):
+        s, n = re.subn(pattern, lambda _: new, s, count=1, flags=re.M | re.S)
+        return s if n else die(f'{LIST.name}: not found: {pattern}')
+
+    head, rest = old.split('\n## Batches\n', 1)
+    rows, sections = rest.split('\n\n## D01:', 1)
+    head = sub(r'^IDEs compared: .*?$', f'IDEs compared: {", ".join(ides)}.', head)
+    head = sub(r'^Already done: \d+ icons for \d+ IDE paths', f'Already done: {len(used)} icons for {len(mapped)} IDE paths', head)
+    head = sub(r'^No IDE path uses these .*?(?=\n## Left out)', f'No IDE path uses these {len(spare)} images now. Look here first when a D line needs a picture:\n\n'
+               + ''.join(f'- {n}\n' for n in spare), head)
+    head = sub(r'^\| What \| IDE paths \|\n.*?(?=\n\n)', '| What | IDE paths |\n|---|---|\n' + '\n'.join(f'| {t} | {n} |' for t, n in left.items() if n), head)
+    LIST.write_text(f'{head}\n## Batches\n{rows}\n' + '\n'.join(table) + f'\n\n## D01:{sections.rstrip()}\n\n' + '\n'.join(body), encoding='utf-8')
+    print(f'{LIST.name}: {len(table)} batches added; {len(spare)} spare images; left out {sum(left.values())}')
+    print('\n'.join(table))
 
 
 # ---------------------------------------------------------------- batches
@@ -578,6 +634,7 @@ def main():
         q.set_defaults(fn=fn)
         if name == 'build':
             q.add_argument('--force', action='store_true')
+            q.add_argument('--append', action='store_true')
         elif name == 'parts':
             q.add_argument('words', nargs='+')
         else:

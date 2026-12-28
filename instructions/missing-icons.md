@@ -5,14 +5,16 @@
 Work list for the clean slate. The icons inside the installed IDEs, their pictures
 and their names, are the only basis; every icon is made in or brought from KDE-plasma-luna. Made by
 `python3 instructions/icon-batches.py build` on 2026-12-27, which compares
-those icons with `luna.theme.json`. It does not update itself.
+those icons with `luna.theme.json`. It does not update itself. D01 to D98 are done. Android Studio was
+added on 2026-12-29 with `build --append`: D99 to D115 and A10 to A12.
 
-IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, IntelliJ IDEA 2025.2, GoLand 2024.3.5.
+IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3, WebStorm 2026.2.0.1, IntelliJ IDEA 2025.2, GoLand 2024.3.5.
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
-| **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
-| **A**: only mappings, to be checked | 0 | 0 | 0 |
+| **D01 to D98**, done: new picture for missing IDE icons | 3784 | 3784 | 6286 |
+| **D99 to D115**: the same, for Android Studio | 576 | 576 | 681 |
+| **A10 to A12**: only mappings for Android Studio, to be checked | 0 | 0 | 195 |
 
 Already done: 1526 icons for 7662 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
@@ -38,99 +40,95 @@ lines can share a picture with another line, with an existing icon or with one o
 
 ## Spare images
 
-No IDE path uses these 16 images now. Look here first when a D line needs a picture:
+No IDE path uses these 7 images now. Look here first when a D line needs a picture:
 
 - actions/alignment/align-horizontal-baseline
 - actions/clock/recent
-- actions/favourites/favourites-add
 - actions/favourites/favourites-remove
 - actions/layout/service-layout
 - actions/map/coordinate
-- actions/refresh/refresh-arrows
-- actions/selection/cursor
 - actions/shop/cart
-- actions/window/window
 - actions/window/window-disabled
-- apps/visual-studio
-- devices/cpu
-- devices/keyboard
-- mime/symbol-file
-- objects/book
 
 ## Left out
 
 | What | IDE paths |
 |---|---|
-| Logos of IDEs and editors | 77 |
-| Logos of databases, browsers, CI services, issue trackers and AI providers | 129 |
-| Window buttons, check boxes, shadows and other parts of the look and feel | 151 |
-| Godot engine node types | 927 |
-| Icon set for the branding of GitHub Actions | 287 |
-| Promotion, "what's new", surveys and onboarding | 73 |
-| Internal tools of the IDE developers | 28 |
-| Pictures larger than 24 px (illustrations and large logos) | 321 |
-| Logos of Godot and Xcode | 12 |
-| Narrow separators, 2 to 5 px wide | 3 |
-| Logo of OpenAPI | 4 |
-| Logos of Noesis, .NET Aspire, Odin and Unity | 34 |
-| Logos of JetBrains and ReSharper in Rider | 8 |
-| Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper | 7 |
-| Logo of dotUltimate | 3 |
-| Logos of Angular, Apple and Blazor in Rider | 8 |
-| Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React | 13 |
-| Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
-| Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
-| Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
+| Logos of IDEs and editors | 111 |
+| Logos of OpenRouter and Pi | 2 |
+| White arrows of menus, for selected rows | 2 |
+| Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
+| Logos of Angular, Bun, Grunt, gulp, Mocha and V8 | 9 |
 | Logos of Actix, Axum, dep and Google App Engine | 5 |
-| Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
-| Logos of Hibernate and Ktor in the Java plugins | 4 |
+| Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
+| Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west | 24 |
+| Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
+| Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React | 13 |
+| Logos of databases, browsers, CI services, issue trackers and AI providers | 129 |
 | Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
-| Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
-| Logo of Spring for Spring Boot and inlay hints | 6 |
+| Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
+| Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
+| Logos of Podman and werf | 3 |
+| Logos of Godot and Xcode | 12 |
+| Logos of Gemini and Gemma in Android Studio | 11 |
+| Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
+| Logos of Qodana, Redoc and Swagger | 4 |
+| Logos of tSQLt and utPLSQL | 2 |
 | Logo of Flyway | 1 |
+| Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
+| Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring | 6 |
+| Window buttons, check boxes, shadows and other parts of the look and feel | 157 |
+| Logos of Tomcat and Vagrant | 2 |
+| Logo of JetBrains Toolbox | 1 |
+| Godot engine node types | 985 |
+| Icon set for the branding of GitHub Actions | 287 |
+| Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
+| Logo of DataGrip | 1 |
+| Narrow separators, 2 to 5 px wide | 3 |
+| Logos of Hibernate and Ktor in the Java plugins | 4 |
+| Logo of CVS | 2 |
+| Promotion, "what's new", surveys and onboarding | 96 |
+| Logo of Spring for Spring Boot and inlay hints | 6 |
+| Logo of Perforce | 1 |
+| Logos of Spring, Hibernate, TestNG and Thymeleaf as tool windows and files | 6 |
+| Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types | 8 |
+| Logo of Azure DevOps | 4 |
+| Logos of Noesis, .NET Aspire, Odin and Unity | 34 |
+| Logo of OpenAPI | 4 |
+| Logo of OpenRewrite | 1 |
+| Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
+| Logo of Colima | 1 |
+| Logo of Google | 1 |
+| Logo of Code With Me | 2 |
+| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
+| Empty placeholder, a 4 px dot | 1 |
+| Logo of PyCharm in the Python plugin | 2 |
+| Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio | 12 |
+| Question mark on a breakpoint, 7 px wide | 2 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
+| Folder with the GitHub logo | 1 |
+| Empty frame that ReSharper draws around its bulb | 1 |
+| Logos of JetBrains and ReSharper in Rider | 8 |
+| Blank icons of ReSharper, empty on purpose | 6 |
+| Logo of dotUltimate | 3 |
+| Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper | 7 |
+| Logos of Angular, Apple and Blazor in Rider | 8 |
+| Pictures of Gemini's first steps in Android Studio | 5 |
 | Logos of dotCover and dotMemory | 4 |
-| Colours of dotMemory's charts, for their legends | 40 |
 | Logo of dotTrace | 1 |
 | Colours of dotTrace's charts, for their legends | 6 |
-| Legend samples of ReSharper's live charts | 3 |
 | Dot pattern that ReSharper repeats in the title of its tool windows | 2 |
-| Logo of Google | 1 |
-| Logos of Spring, Hibernate, TestNG and Thymeleaf as tool windows and files | 6 |
-| White arrows of menus, for selected rows | 2 |
 | Logo of Mono | 5 |
+| Colours of dotMemory's charts, for their legends | 40 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
-| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
-| Colour swatches that ReSharper tints itself | 2 |
-| Blank icons of ReSharper, empty on purpose | 6 |
-| Empty frame that ReSharper draws around its bulb | 1 |
-| Moving ring segments that ReSharper draws over its analysis icon | 32 |
-| Logos of OpenRouter and Pi | 2 |
-| Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
-| Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
-| Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
-| Logos of Qodana, Redoc and Swagger | 4 |
-| Logo of OpenRewrite | 1 |
-| Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
-| Logos of tSQLt and utPLSQL | 2 |
-| Logo of DataGrip | 1 |
-| Logo of Code With Me | 2 |
-| Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
-| Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types | 8 |
+| Internal tools of the IDE developers | 28 |
 | Logos of GitHub and GitLab with a warning, or for a tool window | 5 |
-| Logo of Perforce | 1 |
-| Logo of Azure DevOps | 4 |
-| Logo of Colima | 1 |
-| Logos of Podman and werf | 3 |
-| Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west | 24 |
-| Logos of Angular, Bun, Grunt, gulp, Mocha and V8 | 9 |
-| Logos of Tomcat and Vagrant | 2 |
-| Question mark on a breakpoint, 7 px wide | 2 |
-| Logo of JetBrains Toolbox | 1 |
-| Folder with the GitHub logo | 1 |
-| Empty placeholder, a 4 px dot | 1 |
-| Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring | 6 |
-| Logo of CVS | 2 |
+| Moving ring segments that ReSharper draws over its analysis icon | 32 |
+| Legend samples of ReSharper's live charts | 3 |
+| Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
+| Checkerboard texture behind transparent pictures | 1 |
+| Colour swatches that ReSharper tints itself | 2 |
+| Pictures larger than 24 px (illustrations and large logos) | 283 |
 | Blank icons | 41 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
@@ -238,6 +236,27 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D96 (done) | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
 | D97 (done) | Other platform icons (1 of 2) | 23 | 40 |
 | D98 (done) | Other platform icons (2 of 2) | 23 | 45 |
+| D99 | Android Studio: main window, common icons and wizards (1 of 3) | 33 | 59 |
+| D100 | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
+| D101 | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
+| D102 | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
+| D103 | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
+| D104 | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
+| D105 | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
+| D106 | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
+| D107 | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
+| D108 | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
+| D109 | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
+| D110 | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
+| D111 | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
+| D112 | Android Studio: Gemini (1 of 2) | 28 | 31 |
+| D113 | Android Studio: Gemini (2 of 2) | 28 | 30 |
+| D114 | Android Studio: other icons | 18 | 20 |
+| D115 | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
+| A10 | Known twins (1 of 1) | 0 | 58 |
+| A11 | Same name, to be checked (1 of 2) | 0 | 70 |
+| A12 | Same name, to be checked (2 of 2) | 0 | 67 |
+
 
 ## D01: Editor, actions and general controls (1 of 5)
 
@@ -4021,3 +4040,794 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [x] `/linux/linux.svg`
 - [x] `/expui/remoteServers/resumeScaled.svg` **[overlay]**
 - [x] `/expui/remoteServers/suspendScaled.svg` **[overlay]**
+
+## D99: Android Studio: main window, common icons and wizards (1 of 3)
+
+- [ ] `/icons/android-head.svg`; also: `/studio/icons/common/android-head.svg`, `/studio/icons/shell/filetree/android-project.svg`, `/studio/icons/layout-editor/toolbar/android-api.svg`
+- [ ] `/icons/bom-library.svg`; also: `/studio/icons/shell/filetree/library-unknown.svg`
+- [ ] `/icons/car-data.svg`; also: `/studio/icons/avd/device-car.svg`, `/studio/icons/avd/device-automotive.svg`, `/studio/icons/wizards/modules/automotive.svg`, `/studio/icons/device-explorer/physical-device-car.svg`, `/studio/icons/layout-editor/toolbar/device-automotive.svg`
+- [ ] `/icons/left-panel-close.svg`; also: `/studio/icons/common/left-panel-close.svg`
+- [ ] `/icons/left-panel-open.svg`; also: `/studio/icons/common/left-panel-open.svg`
+- [ ] `/icons/logout.svg`; also: `/studio/icons/common/logout.svg`
+- [ ] `/icons/send-feedback.svg`; also: `/intui/icons/send-feedback.svg`, `/studio/icons/shell/telemetry/send-feedback.svg`
+- [ ] `/icons/status-bar-nep-default.svg`; also: `/studio/icons/shell/status-bar/nep-default.svg`
+- [ ] `/icons/status-bar-nep-pause.svg`; also: `/studio/icons/shell/status-bar/nep-pause.svg`
+- [ ] `/icons/status-bar-nep-request.svg`; also: `/studio/icons/shell/status-bar/nep-request.svg`
+- [ ] `/icons/status-bar-nep-unavailable.svg`; also: `/studio/icons/shell/status-bar/nep-unavailable.svg`
+- [ ] `/icons/tool-calls/adb.svg`; also: `/icons/agents-core/tool-calls/adb.svg`, `/studio/icons/shell/status-bar/adb-managed.svg`
+- [ ] `/studio/icons/avd/device-tv.svg`; also: `/studio/icons/wizards/modules/android-tv.svg`, `/studio/icons/layout-editor/toolbar/device-tv.svg`, `/studio/icons/device-explorer/physical-device-tv.svg`
+- [ ] `/studio/icons/avd/device-wear.svg`; also: `/studio/icons/wizards/modules/wear-os.svg`, `/studio/icons/layout-editor/toolbar/device-wear.svg`, `/studio/icons/device-explorer/physical-device-wear.svg`
+- [ ] `/studio/icons/common/back-arrow.svg`
+- [ ] `/studio/icons/common/clear.svg`
+- [ ] `/studio/icons/common/configure-columns.svg`
+- [ ] `/studio/icons/common/crop.svg`
+- [ ] `/studio/icons/common/down-right-arrow.svg`
+- [ ] `/studio/icons/common/error-stack.svg`
+- [ ] `/studio/icons/common/grid-view.svg`
+- [ ] `/studio/icons/common/import-data.svg`
+- [ ] `/studio/icons/common/info-inline.svg`
+- [ ] `/studio/icons/common/list-view.svg`
+- [ ] `/studio/icons/common/locked-inline.svg`
+- [ ] `/studio/icons/common/login.svg`
+- [ ] `/studio/icons/common/missing.svg`
+- [ ] `/studio/icons/common/overflow.svg`
+- [ ] `/studio/icons/common/property-bound-focus-large.svg` (14×24)
+- [ ] `/studio/icons/common/property-bound-focus.svg` (14×20)
+- [ ] `/studio/icons/common/property-bound-large.svg` (14×24)
+- [ ] `/studio/icons/common/property-bound.svg` (14×20)
+- [ ] `/studio/icons/common/property-unbound-focus-large.svg` (14×24)
+
+## D100: Android Studio: main window, common icons and wizards (2 of 3)
+
+- [ ] `/studio/icons/common/property-unbound-focus.svg` (14×20)
+- [ ] `/studio/icons/common/property-unbound-large.svg` (14×24)
+- [ ] `/studio/icons/common/property-unbound.svg` (14×20)
+- [ ] `/studio/icons/common/reorder.svg`
+- [ ] `/studio/icons/common/success-inline.svg`
+- [ ] `/studio/icons/common/typo-stack.svg`
+- [ ] `/studio/icons/common/warning-stack.svg`
+- [ ] `/studio/icons/common/weak-warning-stack.svg`
+- [ ] `/studio/icons/common/zoom-actual.svg`
+- [ ] `/studio/icons/common/zoom-fit-view.svg`
+- [ ] `/studio/icons/common/zoom-select.svg`
+- [ ] `/studio/icons/gutter-icons/app-quality-insights.svg` (14×14); same name: `/studio/icons/shell/tool-windows/app-quality-insights.svg`, `/studio/icons/shell/tool-windows/app-quality-insights@20x20.svg`
+- [ ] `/studio/icons/gutter-icons/composable-function.svg` (14×14)
+- [ ] `/studio/icons/gutter-icons/issue.svg` (14×14)
+- [ ] `/studio/icons/gutter-icons/resource-picker.svg` (14×14)
+- [ ] `/studio/icons/gutter-icons/run-on-device.svg` (14×14)
+- [ ] `/studio/icons/misc/build-type.svg`
+- [ ] `/studio/icons/misc/dependency-consumer.svg`; same name: `/studio/icons/gutter-icons/dependency-consumer.svg`
+- [ ] `/studio/icons/misc/dependency-provider.svg`; same name: `/studio/icons/gutter-icons/dependency-provider.svg`
+- [ ] `/studio/icons/misc/gradle-variable.svg`
+- [ ] `/studio/icons/misc/product-flavor-dimension.svg`
+- [ ] `/studio/icons/misc/product-flavor.svg`
+- [ ] `/studio/icons/misc/project-system-variant.svg`
+- [ ] `/studio/icons/misc/signing-config.svg`
+- [ ] `/studio/icons/misc/tutorial-indicator.svg` (18×18)
+- [ ] `/studio/icons/shell/filetree/activity.svg`
+- [ ] `/studio/icons/shell/filetree/android-file.svg`
+- [ ] `/studio/icons/shell/filetree/android-module.svg`
+- [ ] `/studio/icons/shell/filetree/android-test-root.svg`
+- [ ] `/studio/icons/shell/filetree/feature-module.svg`
+- [ ] `/studio/icons/shell/filetree/instant-apps.svg`
+- [ ] `/studio/icons/shell/filetree/library-module.svg`
+- [ ] `/studio/icons/shell/filetree/manifest-file.svg`
+
+## D101: Android Studio: main window, common icons and wizards (3 of 3)
+
+- [ ] `/studio/icons/shell/filetree/render-script.svg`
+- [ ] `/studio/icons/shell/filetree/sceneform-asset-description-file.svg`
+- [ ] `/studio/icons/shell/filetree/sceneform-binary.svg`
+- [ ] `/studio/icons/shell/menu/database-inspector.svg`; also: `/studio/icons/shell/tool-windows/database-inspector.svg`, `/studio/icons/shell/tool-windows/database-inspector@20x20.svg`
+- [ ] `/studio/icons/shell/menu/layout-inspector.svg`
+- [ ] `/studio/icons/shell/menu/network-inspector.svg`
+- [ ] `/studio/icons/shell/menu/studio-labs.svg`
+- [ ] `/studio/icons/shell/menu/theme-editor.svg`
+- [ ] `/studio/icons/shell/status-bar/adb-unmanaged.svg`
+- [ ] `/studio/icons/shell/status-bar/essentials-mode.svg`
+- [ ] `/studio/icons/shell/tool-windows/agp-upgrade-assistant.svg`; also: `/studio/icons/shell/tool-windows/agp-upgrade-assistant@20x20.svg`
+- [ ] `/studio/icons/shell/tool-windows/app-links-assistant.svg`; also: `/studio/icons/shell/tool-windows/app-links-assistant@20x20.svg`
+- [ ] `/studio/icons/shell/tool-windows/captures.svg`; also: `/studio/icons/shell/tool-windows/captures@20x20.svg`
+- [ ] `/studio/icons/shell/tool-windows/device-explorer.svg`; also: `/studio/icons/shell/tool-windows/device-explorer@20x20.svg`
+- [ ] `/studio/icons/shell/tool-windows/inspection.svg`; also: `/studio/icons/shell/tool-windows/inspection@20x20.svg`
+- [ ] `/studio/icons/shell/tool-windows/lint.svg`; also: `/studio/icons/shell/tool-windows/lint@20x20.svg`
+- [ ] `/studio/icons/shell/tool-windows/multi-preview.svg`; also: `/studio/icons/shell/tool-windows/multi-preview@20x20.svg`
+- [ ] `/studio/icons/shell/toolbar/apply-code-swap.svg`; also: `/studio/icons/shell/toolbar/apply-code-swap@20x20.svg`
+- [ ] `/studio/icons/shell/toolbar/attach-debugger.svg`; also: `/studio/icons/shell/toolbar/attach-debugger@20x20.svg`
+- [ ] `/studio/icons/shell/toolbar/build-module.svg`; also: `/studio/icons/shell/toolbar/build-module@20x20.svg`
+- [ ] `/studio/icons/shell/toolbar/build-run-configuration.svg`; also: `/studio/icons/shell/toolbar/build-run-configuration@20x20.svg`
+- [ ] `/studio/icons/shell/toolbar/gradle-sync.svg`; also: `/studio/icons/shell/toolbar/gradle-sync@20x20.svg`
+- [ ] `/studio/icons/shell/toolbar/user-profile-active.svg`; also: `/studio/icons/shell/toolbar/user-profile-active@20x20.svg`
+- [ ] `/studio/icons/wear/complications-run-config.svg`
+- [ ] `/studio/icons/wear/tiles-run-config.svg`
+- [ ] `/studio/icons/wear/watch-face-run-config.svg`
+- [ ] `/studio/icons/wizards/modules/android-library.svg`
+- [ ] `/studio/icons/wizards/modules/android-things.svg`
+- [ ] `/studio/icons/wizards/modules/baseline-profile-generate.svg` (15×14)
+- [ ] `/studio/icons/wizards/modules/baseline-profile.svg`
+- [ ] `/studio/icons/wizards/modules/benchmark.svg`
+- [ ] `/studio/icons/wizards/modules/dynamic-feature.svg`
+- [ ] `/studio/icons/wizards/modules/instant-dynamic-feature.svg`
+- [ ] `/studio/icons/wizards/modules/phone-tablet.svg`
+
+## D102: Android Studio: layout, navigation and Compose editors (1 of 5)
+
+- [ ] `/icons/composable-function.svg`; also: `/studio/icons/compose/editor/composable-function.svg`; same name: `/studio/icons/layout-editor/palette/composable-function.svg`
+- [ ] `/icons/show-password.svg`; also: `/studio/icons/layout-editor/properties/visible.svg`, `/studio/icons/layout-editor/toolbar/hide-constraints.svg`
+- [ ] `/icons/tool-calls/deploy-to-device.svg`; also: `/studio/icons/compose/toolbar/run-on-device.svg`, `/icons/agents-core/tool-calls/deploy-to-device.svg`
+- [ ] `/icons/tool-calls/ui-check.svg`; also: `/icons/agents-core/tool-calls/ui-check.svg`, `/studio/icons/compose/toolbar/ui-check.svg`
+- [ ] `/studio/icons/compose/toolbar/freeze-animation.svg`
+- [ ] `/studio/icons/compose/toolbar/inspect-preview.svg`
+- [ ] `/studio/icons/compose/toolbar/interactive-preview.svg`
+- [ ] `/studio/icons/compose/toolbar/resize-toolbar.svg`
+- [ ] `/studio/icons/compose/toolbar/stop-interactive-mode.svg`
+- [ ] `/studio/icons/layout-editor/extras/download-overlay-legacy-large.svg` (24×24)
+- [ ] `/studio/icons/layout-editor/extras/download-overlay-legacy.svg`
+- [ ] `/studio/icons/layout-editor/extras/pipette-large.svg` (24×24)
+- [ ] `/studio/icons/layout-editor/extras/root-inline.svg`
+- [ ] `/studio/icons/layout-editor/menu/cast.svg`
+- [ ] `/studio/icons/layout-editor/menu/item.svg`; also: `/studio/icons/layout-editor/palette/list-view.svg`, `/studio/icons/layout-editor/palette/recycler-view.svg`; sister: actions/misc/item
+- [ ] `/studio/icons/layout-editor/motion/add-constraint-set.svg`
+- [ ] `/studio/icons/layout-editor/motion/add-gesture.svg`
+- [ ] `/studio/icons/layout-editor/motion/add-keyframe.svg`
+- [ ] `/studio/icons/layout-editor/motion/add-transition.svg`
+- [ ] `/studio/icons/layout-editor/motion/base-layout.svg`
+- [ ] `/studio/icons/layout-editor/motion/constraint-set.svg`; also: `/studio/icons/layout-editor/palette/constraint-set.svg`, `/studio/icons/layout-editor/toolbar/constraint-set.svg`
+- [ ] `/studio/icons/layout-editor/motion/end-constraint.svg`
+- [ ] `/studio/icons/layout-editor/motion/gesture.svg`
+- [ ] `/studio/icons/layout-editor/motion/go-to-end.svg`
+- [ ] `/studio/icons/layout-editor/motion/go-to-start.svg`
+- [ ] `/studio/icons/layout-editor/motion/keyframe.svg`
+- [ ] `/studio/icons/layout-editor/motion/loop.svg`
+- [ ] `/studio/icons/layout-editor/motion/max-scale.svg`
+- [ ] `/studio/icons/layout-editor/motion/min-scale.svg`
+- [ ] `/studio/icons/layout-editor/motion/motion-layout.svg`; also: `/studio/icons/compose/toolbar/animation-inspector.svg`
+- [ ] `/studio/icons/layout-editor/motion/next-tick.svg`
+- [ ] `/studio/icons/layout-editor/motion/play-yoyo.svg`
+- [ ] `/studio/icons/layout-editor/motion/play.svg`
+- [ ] `/studio/icons/layout-editor/motion/previous-tick.svg`
+- [ ] `/studio/icons/layout-editor/motion/slow-motion.svg`
+- [ ] `/studio/icons/layout-editor/motion/start-constraint.svg`
+- [ ] `/studio/icons/layout-editor/motion/timeline-add.svg`
+- [ ] `/studio/icons/layout-editor/motion/timeline-end-constraint.svg`
+- [ ] `/studio/icons/layout-editor/motion/timeline-keyframe-header.svg`
+- [ ] `/studio/icons/layout-editor/motion/timeline-keyframe.svg`
+- [ ] `/studio/icons/layout-editor/motion/timeline-start-constraint.svg`
+- [ ] `/studio/icons/layout-editor/motion/transition.svg`
+- [ ] `/studio/icons/layout-editor/palette/ad-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/adapter-view-flipper.svg`
+
+## D103: Android Studio: layout, navigation and Compose editors (2 of 5)
+
+- [ ] `/studio/icons/layout-editor/palette/app-bar-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/auto-complete-text-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/barrier-horizontal.svg`; same name: `/studio/icons/layout-editor/toolbar/barrier-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/palette/barrier-vertical.svg`; same name: `/studio/icons/layout-editor/toolbar/barrier-vertical.svg`
+- [ ] `/studio/icons/layout-editor/palette/bottom-app-bar.svg`
+- [ ] `/studio/icons/layout-editor/palette/bottom-navigation-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/button.svg`
+- [ ] `/studio/icons/layout-editor/palette/card-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/checked-text-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/chip-group.svg`
+- [ ] `/studio/icons/layout-editor/palette/chip.svg`
+- [ ] `/studio/icons/layout-editor/palette/collapsing-toolbar-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/constraint-helper.svg`
+- [ ] `/studio/icons/layout-editor/palette/constraint-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/coordinator-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/custom-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/date-picker.svg`
+- [ ] `/studio/icons/layout-editor/palette/dialog-popup.svg`
+- [ ] `/studio/icons/layout-editor/palette/edit-text.svg`
+- [ ] `/studio/icons/layout-editor/palette/expandable-list-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/floating-action-button.svg`
+- [ ] `/studio/icons/layout-editor/palette/frame-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/grid-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/grid-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/horizontal-divider.svg`
+- [ ] `/studio/icons/layout-editor/palette/horizontal-scroll-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/image-button.svg`
+- [ ] `/studio/icons/layout-editor/palette/image-switcher.svg`
+- [ ] `/studio/icons/layout-editor/palette/layer.svg`; same name: `/studio/icons/layout-editor/toolbar/layer.svg`
+- [ ] `/studio/icons/layout-editor/palette/linear-layout-horz.svg`
+- [ ] `/studio/icons/layout-editor/palette/linear-layout-vert.svg`
+- [ ] `/studio/icons/layout-editor/palette/multi-auto-complete-text-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/nav-host-fragment.svg`
+- [ ] `/studio/icons/layout-editor/palette/nested-scroll-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/number-decimal-textfield.svg`
+- [ ] `/studio/icons/layout-editor/palette/number-picker.svg`
+- [ ] `/studio/icons/layout-editor/palette/number-signed-textfield.svg`
+- [ ] `/studio/icons/layout-editor/palette/number-textfield.svg`
+- [ ] `/studio/icons/layout-editor/palette/password-numeric-textfield.svg`
+- [ ] `/studio/icons/layout-editor/palette/password-textfield.svg`
+- [ ] `/studio/icons/layout-editor/palette/progress-bar-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/palette/progress-bar.svg`
+- [ ] `/studio/icons/layout-editor/palette/quick-contact-badge.svg`
+- [ ] `/studio/icons/layout-editor/palette/radio-group.svg`
+
+## D104: Android Studio: layout, navigation and Compose editors (3 of 5)
+
+- [ ] `/studio/icons/layout-editor/palette/relative-layout.svg`
+- [ ] `/studio/icons/layout-editor/palette/request-focus.svg`
+- [ ] `/studio/icons/layout-editor/palette/scroll-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/seek-bar-discrete.svg`
+- [ ] `/studio/icons/layout-editor/palette/seek-bar.svg`
+- [ ] `/studio/icons/layout-editor/palette/space.svg`
+- [ ] `/studio/icons/layout-editor/palette/stack-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/surface-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/tab-host.svg`
+- [ ] `/studio/icons/layout-editor/palette/tab-item.svg`; also: `/studio/icons/layout-editor/palette/tab-widget.svg`
+- [ ] `/studio/icons/layout-editor/palette/table-row.svg`
+- [ ] `/studio/icons/layout-editor/palette/text-switcher.svg`
+- [ ] `/studio/icons/layout-editor/palette/text-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/time-picker.svg`
+- [ ] `/studio/icons/layout-editor/palette/toggle-button.svg`
+- [ ] `/studio/icons/layout-editor/palette/unknown-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/vertical-divider.svg`
+- [ ] `/studio/icons/layout-editor/palette/video-view.svg`
+- [ ] `/studio/icons/layout-editor/palette/view-animator.svg`
+- [ ] `/studio/icons/layout-editor/palette/view-flipper.svg`
+- [ ] `/studio/icons/layout-editor/palette/view-pager.svg`
+- [ ] `/studio/icons/layout-editor/palette/view-stub.svg`
+- [ ] `/studio/icons/layout-editor/palette/view-switcher.svg`
+- [ ] `/studio/icons/layout-editor/palette/web-view.svg`
+- [ ] `/studio/icons/layout-editor/properties/add-connection.svg`
+- [ ] `/studio/icons/layout-editor/properties/design-property-enabled.svg` (12×12)
+- [ ] `/studio/icons/layout-editor/properties/design-property.svg` (12×12)
+- [ ] `/studio/icons/layout-editor/properties/favorites.svg`
+- [ ] `/studio/icons/layout-editor/properties/flag.svg` (14×14)
+- [ ] `/studio/icons/layout-editor/properties/gone-tools-attribute.svg`
+- [ ] `/studio/icons/layout-editor/properties/gone.svg`; also: `/studio/icons/layout-editor/extras/visibility-gone-inline.svg`
+- [ ] `/studio/icons/layout-editor/properties/invisible-tools-attribute.svg`
+- [ ] `/studio/icons/layout-editor/properties/modify-nav.svg`
+- [ ] `/studio/icons/layout-editor/properties/modify-text.svg`
+- [ ] `/studio/icons/layout-editor/properties/modify-theme.svg`
+- [ ] `/studio/icons/layout-editor/properties/packed-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/properties/packed-vertical.svg`
+- [ ] `/studio/icons/layout-editor/properties/spread-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/properties/spread-inside-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/properties/spread-inside-vertical.svg`
+- [ ] `/studio/icons/layout-editor/properties/spread-vertical.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-align-center.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-align-layout-left.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-align-layout-right.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-align-left.svg`
+
+## D105: Android Studio: layout, navigation and Compose editors (4 of 5)
+
+- [ ] `/studio/icons/layout-editor/properties/text-align-right.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-style-bold.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-style-italic.svg`
+- [ ] `/studio/icons/layout-editor/properties/text-style-uppercase.svg`
+- [ ] `/studio/icons/layout-editor/properties/toggle-properties.svg`
+- [ ] `/studio/icons/layout-editor/properties/visible-tools-attribute.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/accessibility.svg`; sister: objects/accessibility
+- [ ] `/studio/icons/layout-editor/toolbar/add-component.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/add-locale.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/auto-correct-off.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/baseline-aligned-off.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/baseline-aligned.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/bottom-aligned-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/bottom-aligned.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/center-horizontal-parent.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/center-vertical-parent.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/center-vertical.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/clear-constraints.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/clear-weight.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-bottom-to-bottom.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-bottom-to-top.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-end-to-end.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-end-to-start.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-start-to-end.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-start-to-start.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-top-to-bottom.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/constrain-top-to-top.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/create-constraints.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/create-horiz-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/create-vert-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/cycle-chain-packed.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/cycle-chain-spread-inline.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/cycle-chain-spread.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/device-desktop.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/device-phone.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/device-screen.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/device-tablet.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/distribute-horizontal-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/distribute-horizontal.svg`; sister: actions/alignment/distribute-horizontal
+- [ ] `/studio/icons/layout-editor/toolbar/distribute-vertical-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/distribute-vertical.svg`; sister: actions/alignment/distribute-vertical
+- [ ] `/studio/icons/layout-editor/toolbar/distribute-weight.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/empty-flag.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/expand-horizontal.svg`
+
+## D106: Android Studio: layout, navigation and Compose editors (5 of 5)
+
+- [ ] `/studio/icons/layout-editor/toolbar/expand-to-fit.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/expand-vertical.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/horizontal-center-aligned-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/horizontal-center-aligned.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/infer-constraints.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/insert-horiz-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/insert-vert-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/margin.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/match-parent-height.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/match-parent-width.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/move-down-vert-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/move-left-horiz-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/move-right-horiz-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/move-up-vert-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/normal-render.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/orient-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/orient-vertical.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/pan-tool-selected.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/pan-tool.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/remove-from-horiz-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/remove-from-vert-chain.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/right-aligned-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/theme-button.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/tools-attribute-off.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/tools-attribute-on.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/top-aligned-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/top-aligned.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/variants.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/vertical-center-aligned-constraint.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/vertical-center-aligned.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/view-mode.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/viewport-render.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/wrap-height.svg`
+- [ ] `/studio/icons/layout-editor/toolbar/wrap-width.svg`
+- [ ] `/studio/icons/nav-editor/properties/pop-action.svg`
+- [ ] `/studio/icons/nav-editor/properties/source.svg`
+- [ ] `/studio/icons/nav-editor/toolbar/action.svg`; also: `/studio/icons/nav-editor/properties/action.svg`
+- [ ] `/studio/icons/nav-editor/toolbar/add-destination.svg`
+- [ ] `/studio/icons/nav-editor/toolbar/assign-start.svg`
+- [ ] `/studio/icons/nav-editor/toolbar/auto-arrange.svg`
+- [ ] `/studio/icons/nav-editor/toolbar/deeplink.svg`; also: `/studio/icons/nav-editor/properties/deeplink.svg`
+- [ ] `/studio/icons/nav-editor/tree/activity.svg`
+- [ ] `/studio/icons/nav-editor/tree/fragment.svg`; same name: `/studio/icons/layout-editor/palette/fragment.svg`
+- [ ] `/studio/icons/nav-editor/tree/include-graph.svg`
+- [ ] `/studio/icons/nav-editor/tree/nested-graph.svg`; also: `/studio/icons/nav-editor/toolbar/nested-graph.svg`
+
+## D107: Android Studio: devices and emulator (1 of 3)
+
+- [ ] `/icons/device-pose.svg`; also: `/studio/icons/emulator/menu/virtual_sensors.svg`
+- [ ] `/icons/tool-calls/connection.svg`; also: `/studio/icons/avd/connection-generic.svg`, `/icons/agents-core/tool-calls/connection.svg`
+- [ ] `/oem-labs-assets-offline/google/car.svg`; also: `/studio/icons/device-explorer/firebase-device-car.svg`; same name: `/oem-labs-assets-offline/unknown/car.svg`, `/studio/icons/device-explorer/oem-lab-device-car.svg`, `/oem-labs-assets-offline/google_cloud/car.svg`, `/studio/icons/device-explorer/gc-device-car.svg`; sister: applets/car
+- [ ] `/oem-labs-assets-offline/google/phone.svg`; also: `/studio/icons/device-explorer/firebase-device-phone.svg`; same name: `/oem-labs-assets-offline/unknown/phone.svg`, `/oem-labs-assets-offline/google/ai_glasses.svg`, `/oem-labs-assets-offline/google/xr_headset.svg`, `/oem-labs-assets-offline/unknown/ai_glasses.svg`, `/oem-labs-assets-offline/unknown/xr_headset.svg`, `/oem-labs-assets-offline/google_cloud/ai_glasses.svg`, `/oem-labs-assets-offline/google_cloud/xr_headset.svg`, `/studio/icons/device-explorer/oem-lab-device-phone.svg`, `/oem-labs-assets-offline/google_cloud/phone.svg`, `/studio/icons/device-explorer/gc-device-phone.svg`
+- [ ] `/oem-labs-assets-offline/google/tv.svg`; also: `/studio/icons/device-explorer/firebase-device-tv.svg`; same name: `/oem-labs-assets-offline/unknown/tv.svg`, `/studio/icons/device-explorer/oem-lab-device-tv.svg`, `/oem-labs-assets-offline/google_cloud/tv.svg`, `/studio/icons/device-explorer/gc-device-tv.svg`
+- [ ] `/oem-labs-assets-offline/google/wear.svg`; also: `/studio/icons/device-explorer/firebase-device-wear.svg`; same name: `/oem-labs-assets-offline/unknown/wear.svg`, `/studio/icons/device-explorer/oem-lab-device-wear.svg`, `/oem-labs-assets-offline/google_cloud/wear.svg`, `/studio/icons/device-explorer/gc-device-wear.svg`
+- [ ] `/studio/icons/avd/connection-usb.svg`
+- [ ] `/studio/icons/avd/connection-wifi.svg`
+- [ ] `/studio/icons/avd/device-desktop.svg`
+- [ ] `/studio/icons/avd/device-glass.svg`; also: `/studio/icons/device-explorer/physical-device-glass.svg`
+- [ ] `/studio/icons/avd/device-mobile.svg`
+- [ ] `/studio/icons/avd/device-tablet.svg`
+- [ ] `/studio/icons/avd/start-mirror.svg`
+- [ ] `/studio/icons/avd/start-reservation.svg`
+- [ ] `/studio/icons/avd/status-available-low.svg`
+- [ ] `/studio/icons/avd/status-available-moderate.svg`
+- [ ] `/studio/icons/avd/status-decorator-offline.svg`
+- [ ] `/studio/icons/avd/status-decorator-online.svg`
+- [ ] `/studio/icons/avd/stop-mirror.svg`
+- [ ] `/studio/icons/device-configuration/country-code.svg`
+- [ ] `/studio/icons/device-configuration/density.svg`
+- [ ] `/studio/icons/device-configuration/dimension.svg`
+- [ ] `/studio/icons/device-configuration/layout-direction.svg`
+- [ ] `/studio/icons/device-configuration/navigation-method.svg`
+- [ ] `/studio/icons/device-configuration/navigation-state.svg`
+- [ ] `/studio/icons/device-configuration/network-code.svg`
+- [ ] `/studio/icons/device-configuration/orientation.svg`
+- [ ] `/studio/icons/device-configuration/screen-height.svg`
+- [ ] `/studio/icons/device-configuration/screen-ratio.svg`
+- [ ] `/studio/icons/device-configuration/screen-roundness.svg`
+- [ ] `/studio/icons/device-configuration/screen-size.svg`
+
+## D108: Android Studio: devices and emulator (2 of 3)
+
+- [ ] `/studio/icons/device-configuration/screen-width.svg`
+- [ ] `/studio/icons/device-configuration/smallest-screen-size.svg`
+- [ ] `/studio/icons/device-configuration/text-input.svg`
+- [ ] `/studio/icons/device-configuration/touch-screen.svg`
+- [ ] `/studio/icons/device-configuration/ui-mode.svg`
+- [ ] `/studio/icons/device-configuration/version.svg`
+- [ ] `/studio/icons/device-explorer/database-folder.svg`
+- [ ] `/studio/icons/device-explorer/device-lab-settings.svg`
+- [ ] `/studio/icons/device-explorer/device-paired.svg`
+- [ ] `/studio/icons/device-explorer/firebase-device-desktop.svg`
+- [ ] `/studio/icons/device-explorer/gc-device-desktop.svg`
+- [ ] `/studio/icons/device-explorer/multiple-devices.svg`
+- [ ] `/studio/icons/device-explorer/oem-lab-device-desktop.svg`
+- [ ] `/studio/icons/device-explorer/physical-device-headset.svg`
+- [ ] `/studio/icons/device-explorer/physical-device-things.svg`
+- [ ] `/studio/icons/device-explorer/sd-card-folder.svg`
+- [ ] `/studio/icons/device-explorer/shared-prefs.svg`
+- [ ] `/studio/icons/device-explorer/virtual-device-car.svg`
+- [ ] `/studio/icons/device-explorer/virtual-device-desktop.svg`
+- [ ] `/studio/icons/device-explorer/virtual-device-glass.svg`
+- [ ] `/studio/icons/device-explorer/virtual-device-headset.svg`
+- [ ] `/studio/icons/device-explorer/virtual-device-tv.svg`
+- [ ] `/studio/icons/device-explorer/virtual-device-wear.svg`
+- [ ] `/studio/icons/emulator/menu/mode-desktop.svg`
+- [ ] `/studio/icons/emulator/menu/mode-tablet.svg`
+- [ ] `/studio/icons/emulator/menu/posture-closed.svg`
+- [ ] `/studio/icons/emulator/menu/posture-dual-display.svg`
+- [ ] `/studio/icons/emulator/menu/posture-flipped.svg`
+- [ ] `/studio/icons/emulator/menu/posture-half-folded.svg`
+- [ ] `/studio/icons/emulator/menu/posture-rear-display.svg`
+- [ ] `/studio/icons/emulator/menu/posture-tent.svg`
+- [ ] `/studio/icons/emulator/snapshots/invalid-snapshot-decorator.svg`
+
+## D109: Android Studio: devices and emulator (3 of 3)
+
+- [ ] `/studio/icons/emulator/snapshots/load-snapshot.svg`
+- [ ] `/studio/icons/emulator/toolbar/device-settings.svg`
+- [ ] `/studio/icons/emulator/toolbar/overview.svg`
+- [ ] `/studio/icons/emulator/toolbar/power-menu.svg`
+- [ ] `/studio/icons/emulator/toolbar/resize-desktop.svg`
+- [ ] `/studio/icons/emulator/toolbar/resize-foldable.svg`
+- [ ] `/studio/icons/emulator/toolbar/resize-phone.svg`
+- [ ] `/studio/icons/emulator/toolbar/resize-tablet.svg`
+- [ ] `/studio/icons/emulator/toolbar/screen-record.svg`
+- [ ] `/studio/icons/emulator/toolbar/snapshots.svg`
+- [ ] `/studio/icons/emulator/tv/dashboard.svg`
+- [ ] `/studio/icons/emulator/tv/live-channels.svg`
+- [ ] `/studio/icons/emulator/tv/watchlist.svg`
+- [ ] `/studio/icons/emulator/wear/button-1.svg`
+- [ ] `/studio/icons/emulator/wear/button-2.svg`
+- [ ] `/studio/icons/emulator/wear/health-services.svg`
+- [ ] `/studio/icons/emulator/wear/palm.svg`
+- [ ] `/studio/icons/emulator/wear/tilt.svg`
+- [ ] `/studio/icons/emulator/xr/dolly.svg`
+- [ ] `/studio/icons/emulator/xr/environment-day.svg`
+- [ ] `/studio/icons/emulator/xr/environment.svg`
+- [ ] `/studio/icons/emulator/xr/eye-gaze.svg`
+- [ ] `/studio/icons/emulator/xr/glasses-camera.svg`
+- [ ] `/studio/icons/emulator/xr/glasses-display.svg`
+- [ ] `/studio/icons/emulator/xr/glasses-touchbar.svg`
+- [ ] `/studio/icons/emulator/xr/hand-tracking.svg`
+- [ ] `/studio/icons/emulator/xr/interact.svg`
+- [ ] `/studio/icons/emulator/xr/mouse-keyboard-mode.svg`
+- [ ] `/studio/icons/emulator/xr/pan.svg`
+- [ ] `/studio/icons/emulator/xr/passthrough-off.svg`
+- [ ] `/studio/icons/emulator/xr/reset-position.svg`
+- [ ] `/studio/icons/emulator/xr/taskbar.svg`
+
+## D110: Android Studio: profiler, inspectors, logs and tests (1 of 2)
+
+- [ ] `/studio/icons/app-quality-insights/anr-inline.svg`
+- [ ] `/studio/icons/app-quality-insights/anr-with-note.svg`
+- [ ] `/studio/icons/app-quality-insights/anr.svg`
+- [ ] `/studio/icons/app-quality-insights/early-signal.svg`
+- [ ] `/studio/icons/app-quality-insights/fatal-inline.svg`
+- [ ] `/studio/icons/app-quality-insights/fatal-with-note.svg`
+- [ ] `/studio/icons/app-quality-insights/fresh-signal.svg`
+- [ ] `/studio/icons/app-quality-insights/issue.svg`
+- [ ] `/studio/icons/app-quality-insights/non-fatal-inline.svg`
+- [ ] `/studio/icons/app-quality-insights/non-fatal-with-note.svg`
+- [ ] `/studio/icons/app-quality-insights/non-fatal.svg`
+- [ ] `/studio/icons/app-quality-insights/regressed-signal.svg`
+- [ ] `/studio/icons/app-quality-insights/repetitive-signal.svg`
+- [ ] `/studio/icons/database-inspector/allow-databases-to-close.svg`
+- [ ] `/studio/icons/database-inspector/database-forced-connection.svg`
+- [ ] `/studio/icons/database-inspector/database-offline.svg`
+- [ ] `/studio/icons/database-inspector/database-unavailable.svg`
+- [ ] `/studio/icons/database-inspector/keep-databases-open.svg`
+- [ ] `/studio/icons/database-inspector/new-query.svg`
+- [ ] `/studio/icons/database-inspector/primary-key.svg`
+- [ ] `/studio/icons/layout-inspector/panel/bottom-swap.svg`
+- [ ] `/studio/icons/layout-inspector/panel/left-vertical-swap.svg`
+- [ ] `/studio/icons/layout-inspector/panel/left-vertical.svg`
+- [ ] `/studio/icons/layout-inspector/panel/right-vertical-swap.svg`
+- [ ] `/studio/icons/layout-inspector/panel/right-vertical.svg`
+- [ ] `/studio/icons/layout-inspector/panel/vertical-split-swap.svg`
+- [ ] `/studio/icons/layout-inspector/panel/vertical-split.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/clear-overlay.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/degree.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/live-updates.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/load-overlay.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/mode-2d.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/mode-3d.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/recomposition-children-count.svg`
+- [ ] `/studio/icons/layout-inspector/toolbar/recomposition-count.svg`
+- [ ] `/studio/icons/logcat/input/favorite-filled-hover.svg`
+- [ ] `/studio/icons/logcat/input/favorite-filled.svg`
+- [ ] `/studio/icons/logcat/input/favorite-outline-hover.svg`
+- [ ] `/studio/icons/logcat/toolbar/crash-app.svg`
+- [ ] `/studio/icons/logcat/toolbar/wrap-text.svg`
+
+## D111: Android Studio: profiler, inspectors, logs and tests (2 of 2)
+
+- [ ] `/studio/icons/profiler/events/allocation-tracking-full.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/allocation-tracking-none.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/allocation-tracking-sampled.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/back-button.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/garbage-event.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/gps.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/keyboard-event.svg` (22×22)
+- [ ] `/studio/icons/profiler/events/rotate-event.svg` (22×22)
+- [ ] `/studio/icons/profiler/memoryleakstask/leak-maybe.svg`
+- [ ] `/studio/icons/profiler/memoryleakstask/leak-no.svg`
+- [ ] `/studio/icons/profiler/memoryleakstask/leak-yes.svg`
+- [ ] `/studio/icons/profiler/overlays/array-stack.svg`
+- [ ] `/studio/icons/profiler/overlays/class-stack.svg`
+- [ ] `/studio/icons/profiler/overlays/field-stack.svg`
+- [ ] `/studio/icons/profiler/overlays/interface-stack.svg`
+- [ ] `/studio/icons/profiler/overlays/method-stack.svg`
+- [ ] `/studio/icons/profiler/overlays/package-stack.svg`
+- [ ] `/studio/icons/profiler/overlays/thread-suspended-stack.svg`
+- [ ] `/studio/icons/profiler/sessions/allocations.svg`
+- [ ] `/studio/icons/profiler/sessions/heap.svg`; also: `/studio/icons/profiler/toolbar/heap-dump.svg`
+- [ ] `/studio/icons/profiler/tasks/app-startup-insights.svg`
+- [ ] `/studio/icons/profiler/tasks/callstack-sample.svg`
+- [ ] `/studio/icons/profiler/tasks/find-memory-leaks.svg`
+- [ ] `/studio/icons/profiler/tasks/heap-dump.svg`
+- [ ] `/studio/icons/profiler/tasks/improve-energy-use.svg`
+- [ ] `/studio/icons/profiler/tasks/java-kotlin-allocations.svg`
+- [ ] `/studio/icons/profiler/tasks/java-kotlin-method-trace.svg`
+- [ ] `/studio/icons/profiler/tasks/live-view.svg`
+- [ ] `/studio/icons/profiler/tasks/native-allocations.svg`
+- [ ] `/studio/icons/profiler/tasks/reduce-jank.svg`
+- [ ] `/studio/icons/profiler/tasks/system-trace.svg`
+- [ ] `/studio/icons/profiler/tasks/view-power-consumption.svg`
+- [ ] `/studio/icons/profiler/toolbar/capture-clock.svg`
+- [ ] `/studio/icons/profiler/toolbar/expand-session.svg`
+- [ ] `/studio/icons/profiler/toolbar/force-garbage-collection.svg`
+- [ ] `/studio/icons/profiler/toolbar/pause-live.svg`
+- [ ] `/studio/icons/profiler/toolbar/select-entire-range.svg`
+- [ ] `/studio/icons/test/record-espresso-test.svg`
+- [ ] `/studio/icons/test/rich-test-result-error.svg`
+- [ ] `/studio/icons/test/rich-test-result-failed.svg`
+- [ ] `/studio/icons/test/rich-test-result-passed.svg`
+
+## D112: Android Studio: Gemini (1 of 2)
+
+- [ ] `/icons/action_item_bullet.svg`
+- [ ] `/icons/agent-context.svg`
+- [ ] `/icons/agent-mode-query.svg`
+- [ ] `/icons/ai-action-toolbar.svg`
+- [ ] `/icons/ai-action.svg`; also: `/studio/icons/studio-bot/generic-ai-action.svg`
+- [ ] `/icons/ai-studio-provider.svg`
+- [ ] `/icons/ask-studio-bot.svg`
+- [ ] `/icons/blue_arrow.svg` (24×24)
+- [ ] `/icons/change-review.svg`; also: `/studio/icons/studio-bot/change-review.svg`
+- [ ] `/icons/cloud_alert.svg` (24×24)
+- [ ] `/icons/current-file-context.svg`
+- [ ] `/icons/diff-editor.svg`
+- [ ] `/icons/double-arrow-down.svg`
+- [ ] `/icons/down-right-arrow.svg`
+- [ ] `/icons/feature-chat.svg` (24×24)
+- [ ] `/icons/feature-completion.svg` (24×24)
+- [ ] `/icons/feature-quickfixes.svg` (23×22)
+- [ ] `/icons/generate-commit-message-gca.svg`
+- [ ] `/icons/generic-bot-toolwindow.svg`
+- [ ] `/icons/outlines_icon.svg` (20×20)
+- [ ] `/icons/pen_spark.svg` (12×12)
+- [ ] `/icons/permissions/strict.svg`; also: `/icons/tool-calls/security.svg`; sister: preferences/security
+- [ ] `/icons/permissions/supervised.svg`
+- [ ] `/icons/permissions/unrestricted.svg`
+- [ ] `/icons/planning/editor/add-comment.svg` (24×24)
+- [ ] `/icons/planning/editor/loupe.svg` (24×24)
+- [ ] `/icons/planning/editor/task-list-item-checked.svg`
+- [ ] `/icons/planning/editor/task-list-item-in-progress.svg`
+
+## D113: Android Studio: Gemini (2 of 2)
+
+- [ ] `/icons/planning/editor/task-list-item-unchecked.svg`
+- [ ] `/icons/project-context-disabled.svg`
+- [ ] `/icons/quota_exhausted.svg` (24×24)
+- [ ] `/icons/quota_info.svg` (24×24)
+- [ ] `/icons/quota_warn.svg` (24×24)
+- [ ] `/icons/recent-files-context.svg`
+- [ ] `/icons/resolve-conflicts.svg`
+- [ ] `/icons/rules-context.svg`
+- [ ] `/icons/security-large.svg` (24×24)
+- [ ] `/icons/send-prompt.svg`
+- [ ] `/icons/show-recent-chats.svg`
+- [ ] `/icons/slash-action.svg`
+- [ ] `/icons/status-bar-active.svg`
+- [ ] `/icons/status-bar-gca-active.svg`
+- [ ] `/icons/status-bar-gca-ignored.svg`
+- [ ] `/icons/status-bar-gca-inactive.svg`
+- [ ] `/icons/status-bar-gca-offline.svg`
+- [ ] `/icons/status-bar-inactive.svg`
+- [ ] `/icons/status-bar-offline.svg`
+- [ ] `/icons/stop-query.svg`
+- [ ] `/icons/transform-doc.svg`
+- [ ] `/icons/transform-fix.svg`
+- [ ] `/icons/transform-simplify.svg`
+- [ ] `/icons/visibility.svg` (20×20); same name: `/icons/sml/visibility.svg`
+- [ ] `/icons/visibility_off.svg` (20×20); same name: `/icons/sml/visibility_off.svg`
+- [ ] `/icons/whitespace.svg`
+- [ ] `/studio/icons/assistant/app-links/missing-links.svg`
+- [ ] `/studio/icons/studio-bot/ask.svg`
+
+## D114: Android Studio: other icons
+
+- [ ] `/icons/battery.svg`; sister: devices/battery
+- [ ] `/icons/camera.svg`
+- [ ] `/icons/car-rotary.svg`
+- [ ] `/icons/cellular.svg`
+- [ ] `/icons/displays.svg`
+- [ ] `/icons/filter/filterSelected.svg`
+- [ ] `/icons/fingerprint.svg`; sister: actions/system/fingerprint
+- [ ] `/icons/flag/flag.svg` (24×24)
+- [ ] `/icons/flag/flag_filled.svg` (24×24)
+- [ ] `/icons/flag/flag_greyed.svg` (24×24)
+- [ ] `/icons/landscape.svg`
+- [ ] `/icons/location.svg`
+- [ ] `/icons/phone.svg`
+- [ ] `/icons/reverse-landscape.svg`
+- [ ] `/icons/reverse-portrait.svg`
+- [ ] `/icons/sensor-replay.svg`
+- [ ] `/icons/sensors.svg`
+- [ ] `/icons/user-profile-active.svg`; also: `/intui/icons/user-profile-active.svg`, `/intui/icons/user-profile-active@20x20.svg`
+
+## D115: Go, Rust, Kotlin, Groovy and other languages
+
+- [ ] `/org/jetbrains/kotlin/idea/icons/expui/convertJavaToKotlin.svg`
+- [ ] `/org/jetbrains/kotlin/idea/icons/expui/fieldValueKotlin.svg`
+- [ ] `/org/jetbrains/kotlin/idea/icons/expui/fieldVariableKotlin.svg`
+- [ ] `/org/jetbrains/kotlin/idea/icons/expui/functionKotlin.svg`
+
+## A10: Known twins (1 of 1)
+
+- [ ] `actions/alignment/align-horizontal-right-out` <- `/studio/icons/layout-editor/palette/guideline-vertical.svg`
+- [ ] `actions/alignment/align-horizontal-top-out` <- `/studio/icons/layout-editor/palette/guideline-horizontal.svg`
+- [ ] `actions/build/build` <- `/studio/icons/shell/tool-windows/build-variants@20x20.svg`
+- [ ] `actions/code/annotation` <- `/org/jetbrains/kotlin/idea/icons/expui/dslMarkerAnnotation.svg`
+- [ ] `actions/code/brackets` <- `/icons/codebase-references.svg`
+- [ ] `actions/code/package` <- `/studio/icons/shell/toolbar/sdk-manager@20x20.svg`
+- [ ] `actions/code/stack-frame` <- `/icons/frame/frame.svg`
+- [ ] `actions/code/struct` <- `/icons/tool-calls/task.svg`
+- [ ] `actions/code/xml-node` <- `/icons/transform-generate.svg`
+- [ ] `actions/edit/insert-link` <- `/icons/citations.svg`
+- [ ] `actions/edit/search` <- `/studio/icons/layout-editor/menu/search.svg`
+- [ ] `actions/favourites/favourites` <- `/studio/icons/layout-editor/properties/favorites-hover.svg`
+- [ ] `actions/layout/checkbox` <- `/studio/icons/layout-editor/menu/switch.svg`
+- [ ] `actions/navigation/exit` <- `/studio/icons/common/close.svg`
+- [ ] `actions/navigation/go-bottom` <- `/icons/scrollDown.svg`
+- [ ] `actions/symbols/error` <- `/icons/error-inline.svg`
+- [ ] `actions/symbols/eye` <- `/studio/icons/emulator/xr/passthrough-on.svg` **[choose]** or: actions/window/view-groups
+- [ ] `actions/symbols/warning` <- `/icons/warning-inline.svg`
+- [ ] `actions/table/table` <- `/studio/icons/app-quality-insights/details.svg`
+- [ ] `actions/user/user` <- `/icons/user-profile.svg`, `/intui/icons/user-profile@20x20.svg`
+- [ ] `actions/view/preview` <- `/icons/attach-image.svg`, `/icons/tool-calls/image.svg`, `/icons/agents-core/tool-calls/image.svg`
+- [ ] `actions/view/preview` <- `/studio/icons/layout-editor/properties/image-picker.svg`
+- [ ] `actions/view/view-hidden` <- `/icons/hide-password.svg`, `/studio/icons/layout-editor/properties/invisible.svg`, `/studio/icons/layout-editor/toolbar/show-constraints.svg`
+- [ ] `actions/window/view-list-tree` <- `/studio/icons/shell/tool-windows/component-tree@20x20.svg`
+- [ ] `devices/cellphone` <- `/icons/portrait.svg`, `/studio/icons/avd/device-phone.svg`, `/studio/icons/emulator/menu/mode-phone.svg`
+- [ ] `devices/cpu` <- `/icons/kernel/kernel.svg`
+- [ ] `devices/hardware` <- `/icons/tool-calls/device-manager.svg`, `/icons/agents-core/tool-calls/device-manager.svg`, `/studio/icons/shell/toolbar/device-manager@20x20.svg`
+- [ ] `emblems/checkmark` <- `/icons/success.svg`, `/studio/icons/common/success.svg`
+- [ ] `emblems/checkmark` <- `/studio/icons/shell/toolbar/apply-all-changes@20x20.svg`
+- [ ] `mime/application-x-designer` <- `/com/intellij/designer/toolWindowUIDesigner.svg`
+- [ ] `mime/document` <- `/icons/tool-calls/logcat.svg`, `/icons/agents-core/tool-calls/logcat.svg`
+- [ ] `network/globe` <- `/icons/tool-calls/web.svg`, `/icons/agents-core/tool-calls/web.svg`
+- [ ] `network/globe` <- `/studio/icons/layout-editor/palette/map-fragment.svg`
+- [ ] `objects/book` <- `/icons/tool-calls/knowledge.svg`, `/icons/agents-core/tool-calls/knowledge.svg`
+- [ ] `objects/clock` <- `/icons/tool-calls/timer.svg`, `/icons/agents-core/tool-calls/timer.svg`
+- [ ] `objects/clock` <- `/studio/icons/profiler/toolbar/clock.svg`, `/studio/icons/layout-editor/palette/analog-clock.svg`
+- [ ] `objects/compass` <- `/icons/add-dependency.svg`
+- [ ] `objects/key-grey` <- `/icons/api-key.svg`
+- [ ] `objects/stopwatch` <- `/studio/icons/shell/tool-windows/android-profiler@20x20.svg`
+- [ ] `objects/tools` <- `/studio/icons/shell/tool-windows/palette.svg`, `/studio/icons/shell/tool-windows/palette@20x20.svg`
+- [ ] `places/resources-folder` <- `/studio/icons/shell/tool-windows/visual-assets@20x20.svg`
+- [ ] `preferences/preferences` <- `/studio/icons/shell/tool-windows/attributes@20x20.svg` **[choose]** or: actions/tools/configure
+
+## A11: Same name, to be checked (1 of 2)
+
+- [ ] `actions/code/bulb` <- `/icons/thinking.svg` **[check]**
+- [ ] `actions/code/hierarchy` <- `/icons/hierarchy/hierarchy.svg` **[check]**
+- [ ] `actions/code/interface-home` <- `/studio/icons/emulator/tv/home.svg` **[check]** or: places/home
+- [ ] `actions/code/struct` <- `/studio/icons/profiler/toolbar/record.svg` **[check]** or: emblems/record-mark
+- [ ] `actions/code/struct` <- `/studio/icons/shell/tool-windows/structure.svg`, `/studio/icons/shell/tool-windows/structure@20x20.svg` **[check]**
+- [ ] `actions/code/variable` <- `/studio/icons/nav-editor/properties/argument.svg` **[check]**
+- [ ] `actions/code/xml-node` <- `/icons/tool-calls/generic.svg`, `/icons/agents-core/tool-calls/generic.svg` **[check]**
+- [ ] `actions/draw/color-picker` <- `/studio/icons/layout-editor/extras/pipette.svg`, `/studio/icons/layout-inspector/toolbar/color-picker.svg` **[check]**
+- [ ] `actions/edit/edit` <- `/studio/icons/avd/edit.svg` **[check]** or: emblems/pencil-mark
+- [ ] `actions/edit/edit` <- `/studio/icons/common/edit.svg` **[check]** or: emblems/pencil-mark
+- [ ] `actions/edit/filter` <- `/icons/filter/filter.svg` **[check]**
+- [ ] `actions/edit/filter` <- `/studio/icons/common/filter.svg` **[check]**
+- [ ] `actions/edit/insert-link` <- `/studio/icons/common/link.svg`, `/studio/icons/assistant/app-links/all-links.svg` **[check]** or: actions/navigation/pan-end
+- [ ] `actions/edit/reset` <- `/studio/icons/layout-inspector/toolbar/reset-view.svg` **[check]**
+- [ ] `actions/edit/search` <- `/icons/search.svg`, `/studio/icons/common/search.svg` **[check]** or: emblems/search-mark
+- [ ] `actions/edit/search` <- `/studio/icons/layout-editor/toolbar/search.svg` **[check]** or: emblems/search-mark
+- [ ] `actions/favourites/dislike-off` <- `/icons/dislike.svg` **[check]** or: actions/favourites/dislike
+- [ ] `actions/favourites/dislike-off` <- `/studio/icons/common/dislike.svg` **[check]** or: actions/favourites/dislike
+- [ ] `actions/favourites/favourites` <- `/studio/icons/profiler/sessions/bookmark.svg` **[check]** or: emblems/book-mark
+- [ ] `actions/favourites/like-off` <- `/icons/like.svg` **[check]**
+- [ ] `actions/favourites/like-off` <- `/studio/icons/common/like.svg` **[check]**
+- [ ] `actions/file/add-file` <- `/studio/icons/layout-editor/palette/include.svg` **[check]** or: actions/folder/import
+- [ ] `actions/file/export` <- `/studio/icons/common/export.svg` **[check]**
+- [ ] `actions/finance/percent` <- `/studio/icons/layout-editor/toolbar/percent.svg` **[check]**
+- [ ] `actions/im/chat` <- `/icons/agents-core/logo.svg` **[check]**
+- [ ] `actions/im/chat` <- `/icons/planning/editor/comment.svg` **[check]**
+- [ ] `actions/im/chat` <- `/icons/toolwindow_chat.svg`, `/icons/toolwindow_chat@20x20.svg` **[check]**
+- [ ] `actions/layout/radio-button` <- `/studio/icons/layout-editor/palette/radio-button.svg` **[check]**
+- [ ] `actions/localization/character-set` <- `/studio/icons/device-configuration/locale.svg`, `/studio/icons/nav-editor/properties/global-action.svg` **[check]**
+- [ ] `actions/mail/mail-send` <- `/studio/icons/app-quality-insights/send.svg` **[check]**
+- [ ] `actions/menu/menu-more` <- `/studio/icons/layout-editor/menu/menu.svg` **[check]**
+- [ ] `actions/menu/menu-more` <- `/studio/icons/layout-editor/palette/menu.svg` **[check]**
+- [ ] `actions/navigation/collapse` <- `/icons/expand/collapse.svg` **[check]**
+- [ ] `actions/navigation/collapse` <- `/studio/icons/emulator/tv/chevron-up.svg` **[check]**
+- [ ] `actions/navigation/collapse` <- `/studio/icons/layout-editor/toolbar/arrow-up.svg` **[check]**
+- [ ] `actions/navigation/expand` <- `/icons/expand/expand.svg` **[check]**
+- [ ] `actions/navigation/expand` <- `/studio/icons/emulator/tv/chevron-down.svg` **[check]**
+- [ ] `actions/navigation/expand` <- `/studio/icons/layout-editor/toolbar/arrow-down.svg` **[check]**
+- [ ] `actions/navigation/move-back` <- `/studio/icons/emulator/tv/back.svg` **[check]**
+- [ ] `actions/navigation/move-back` <- `/studio/icons/layout-editor/toolbar/arrow-left.svg` **[check]** or: actions/navigation/pan-start
+- [ ] `actions/navigation/move-down` <- `/studio/icons/layout-inspector/panel/bottom.svg` **[check]**
+- [ ] `actions/navigation/move-forward` <- `/icons/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
+- [ ] `actions/navigation/move-forward` <- `/studio/icons/layout-editor/toolbar/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
+- [ ] `actions/navigation/pan-down` <- `/icons/fold/fold.svg` **[check]**
+- [ ] `actions/navigation/pan-down` <- `/studio/icons/emulator/toolbar/fold.svg`, `/studio/icons/emulator/menu/posture-open.svg`, `/studio/icons/emulator/menu/mode-foldable.svg` **[check]**
+- [ ] `actions/navigation/pan-end` <- `/icons/fold/unfold.svg` **[check]**
+- [ ] `actions/navigation/pan-end` <- `/studio/icons/emulator/tv/chevron-right.svg` **[check]**
+- [ ] `actions/navigation/pan-start` <- `/studio/icons/emulator/tv/chevron-left.svg` **[check]**
+- [ ] `actions/network/upload` <- `/studio/icons/profiler/toolbar/upload.svg` **[check]**
+- [ ] `actions/object/object-group` <- `/studio/icons/common/group.svg`, `/studio/icons/layout-editor/menu/group.svg` **[check]** or: emblems/group-mark
+- [ ] `actions/object/object-group` <- `/studio/icons/layout-editor/palette/group.svg`, `/studio/icons/layout-editor/toolbar/group.svg` **[check]** or: emblems/group-mark
+- [ ] `actions/pim/view-task` <- `/icons/tool-calls/plan.svg`, `/icons/agents-core/tool-calls/plan.svg`, `/studio/icons/shell/tool-windows/assistant.svg`, `/studio/icons/shell/tool-windows/assistant@20x20.svg` **[check]**
+- [ ] `actions/player/pause` <- `/studio/icons/layout-editor/motion/pause.svg` **[check]**
+- [ ] `actions/player/play-backward` <- `/studio/icons/layout-editor/motion/play-backward.svg` **[check]**
+- [ ] `actions/player/start` <- `/studio/icons/layout-editor/motion/play-forward.svg` **[check]**
+- [ ] `actions/player/stop` <- `/studio/icons/profiler/toolbar/stop-recording.svg` **[check]**
+
+## A12: Same name, to be checked (2 of 2)
+
+- [ ] `actions/run/run` <- `/studio/icons/avd/run.svg` **[check]** or: emblems/start-mark
+- [ ] `actions/save/save` <- `/studio/icons/profiler/sessions/save.svg` **[check]** or: actions/save/save-all, emblems/save-mark
+- [ ] `actions/security/lock` <- `/studio/icons/layout-editor/toolbar/lock.svg` **[check]** or: emblems/private-modifier
+- [ ] `actions/security/unlock` <- `/studio/icons/layout-editor/toolbar/unlock.svg` **[check]**
+- [ ] `actions/symbols/add` <- `/icons/attach.svg` **[check]** or: status/mail/mail-attachment, actions/debug/bug-attach
+- [ ] `actions/symbols/error` <- `/icons/errorOutline.svg` **[check]**
+- [ ] `actions/symbols/error` <- `/studio/icons/common/error.svg` **[check]**
+- [ ] `actions/symbols/eye` <- `/studio/icons/compose/toolbar/run-configuration.svg` **[check]**
+- [ ] `actions/symbols/eye` <- `/studio/icons/database-inspector/view.svg` **[check]**
+- [ ] `actions/symbols/eye` <- `/studio/icons/layout-editor/palette/view.svg` **[check]**
+- [ ] `actions/symbols/information` <- `/studio/icons/common/info.svg` **[check]** or: actions/symbols/help
+- [ ] `actions/symbols/note` <- `/studio/icons/app-quality-insights/note.svg` **[check]**
+- [ ] `actions/symbols/question` <- `/icons/tool-calls/question.svg` **[check]**
+- [ ] `actions/symbols/question` <- `/studio/icons/layout-editor/toolbar/question.svg` **[check]**
+- [ ] `actions/symbols/remove` <- `/studio/icons/common/remove.svg` **[check]** or: actions/edit/delete, actions/symbols/remove-inline
+- [ ] `actions/symbols/skipped` <- `/icons/skipped.svg`, `/studio/icons/layout-inspector/toolbar/recomposition-skipped.svg` **[check]**
+- [ ] `actions/symbols/warning` <- `/icons/warning.svg`, `/studio/icons/common/warning.svg` **[check]**
+- [ ] `actions/table/table` <- `/studio/icons/database-inspector/table.svg` **[check]** or: emblems/table-mark
+- [ ] `actions/table/table-column` <- `/studio/icons/database-inspector/column.svg` **[check]**
+- [ ] `actions/test/unit-tests` <- `/studio/icons/emulator/toolbar/session.svg`, `/studio/icons/layout-editor/palette/chronometer.svg` **[check]**
+- [ ] `actions/tools/configure` <- `/studio/icons/common/settings.svg` **[check]**
+- [ ] `actions/tools/configure` <- `/studio/icons/emulator/tv/settings.svg` **[check]**
+- [ ] `actions/tools/pin` <- `/icons/pin/pin.svg` **[check]**
+- [ ] `actions/tools/pin` <- `/icons/pin/pinSelected.svg` **[check]**
+- [ ] `actions/transform/rotate-right` <- `/studio/icons/emulator/xr/rotate.svg` **[check]**
+- [ ] `actions/user/user` <- `/studio/icons/shell/toolbar/user-profile.svg`, `/studio/icons/shell/toolbar/user-profile@20x20.svg` **[check]**
+- [ ] `actions/vcs/merge` <- `/studio/icons/layout-editor/palette/merge.svg` **[check]**
+- [ ] `actions/view/preview` <- `/icons/tool-calls/preview.svg`, `/icons/agents-core/tool-calls/preview.svg`, `/studio/icons/compose/editor/preview-usage.svg` **[check]** or: actions/file/document-preview
+- [ ] `actions/zoom/zoom-in` <- `/studio/icons/common/zoom-in.svg` **[check]**
+- [ ] `actions/zoom/zoom-out` <- `/studio/icons/common/zoom-out.svg` **[check]**
+- [ ] `devices/camera-photo` <- `/icons/tool-calls/screenshot.svg`, `/icons/agents-core/tool-calls/screenshot.svg` **[check]** or: apps/screenshot
+- [ ] `devices/cpu` <- `/studio/icons/profiler/sessions/cpu.svg` **[check]**
+- [ ] `devices/cpu` <- `/studio/icons/wizards/modules/native.svg` **[check]**
+- [ ] `devices/keyboard` <- `/studio/icons/device-configuration/keyboard.svg` **[check]**
+- [ ] `devices/microphone` <- `/icons/microphone.svg` **[check]**
+- [ ] `devices/virtual-cellphone` <- `/studio/icons/shell/menu/avd-manager.svg` **[check]**
+- [ ] `emblems/camera-mark` <- `/studio/icons/layout-inspector/toolbar/snapshot.svg` **[check]**
+- [ ] `emblems/checkmark` <- `/studio/icons/common/checked.svg` **[check]**
+- [ ] `emblems/critical` <- `/studio/icons/app-quality-insights/fatal.svg`, `/studio/icons/device-process-monitor/force-stop.svg` **[check]**
+- [ ] `emblems/transfer-mark` <- `/studio/icons/layout-editor/palette/flow.svg`, `/studio/icons/layout-editor/palette/grid-layout-compat.svg` **[check]**
+- [ ] `mime/config-file` <- `/studio/icons/shell/filetree/config-file.svg` **[check]**
+- [ ] `mime/database-file` <- `/studio/icons/shell/filetree/database-file.svg` **[check]**
+- [ ] `mime/document-compass` <- `/studio/icons/common/navigate-to-source.svg` **[check]**
+- [ ] `mime/document-placeholder` <- `/studio/icons/layout-editor/palette/placeholder.svg` **[check]**
+- [ ] `mime/document-placeholder` <- `/studio/icons/nav-editor/tree/placeholder.svg` **[check]**
+- [ ] `mime/file-ignored` <- `/icons/tool-calls/gitignore.svg`, `/icons/agents-core/tool-calls/gitignore.svg` **[check]**
+- [ ] `mime/library-warning` <- `/studio/icons/shell/filetree/library-warning.svg` **[check]**
+- [ ] `mime/schema` <- `/studio/icons/common/layout.svg` **[check]**
+- [ ] `mime/schema` <- `/studio/icons/database-inspector/schema.svg` **[check]** or: emblems/hierarchy-mark
+- [ ] `mime/script-file` <- `/icons/tool-calls/shell.svg`, `/icons/agents-core/tool-calls/shell.svg` **[check]**
+- [ ] `mime/text-refresh` <- `/icons/generate-commit-message.svg` **[check]**
+- [ ] `objects/database` <- `/studio/icons/database-inspector/database.svg` **[check]**
+- [ ] `objects/stopwatch` <- `/studio/icons/shell/menu/profiler.svg` **[check]**
+- [ ] `objects/wand` <- `/studio/icons/layout-editor/palette/toolbar.svg` **[check]**
+- [ ] `preferences/sound` <- `/studio/icons/profiler/events/volume-up.svg` **[check]**
+- [ ] `status/audio/sound-medium` <- `/studio/icons/profiler/events/volume-down.svg` **[check]**
+
