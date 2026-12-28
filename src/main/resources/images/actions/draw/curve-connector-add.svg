@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/curve-connector-add.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="lines-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4287" />
+  </filter>
+  <linearGradient id="front6-add8-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="front6-add8-stop853" />
+   <stop id="front6-add8-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="front6-add8-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="front6-add8-radialGradient920" xlink:href="#front6-add8-linearGradient855" />
+ </defs>
+ <g id="lines-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#lines-blur)">
+  <g>
+   <g>
+    <g transform="translate(11.5000,11.5000) scale(0.58333,0.58333) translate(-8.0000,-8.0000)">
+     <g transform="translate(-91.93755,-88.636871)">
+      <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="lines">
+  <g id="lines5-base">
+   <g transform="translate(7.5000,6.4946) scale(1.01902,1.01902) translate(-7.4933,-7.4933)">
+    <g id="lines5-base10-connector">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M4.6 7.667 H32.2 C48.147 7.667 48.147 23.0 32.2 23.0 H13.8 C-2.147 23.0 -2.147 38.333 13.8 38.333 H41.4" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="1.533" y="4.6" width="6.13" height="6.13" style="fill:#66b3ff;stroke:#003399;stroke-width:3.036" />
+      <rect x="38.333" y="35.267" width="6.13" height="6.13" style="fill:#66b3ff;stroke:#003399;stroke-width:3.036" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front6-add">
+   <g transform="translate(11.5000,11.5000) scale(0.58333,0.58333) translate(-8.0000,-8.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="front6-add8-layer1">
+     <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#front6-add8-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front6-add8-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

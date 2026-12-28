@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/advertisement.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1372" y="-0.1583" width="1.2744" height="1.3166">
+   <feGaussianBlur stdDeviation="0.8575" />
+  </filter>
+  <linearGradient id="back10-t" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x=".5" y="1.5" width="14" height="12" rx="1.5" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back10-ad">
+   <rect x=".5" y="1.5" width="14" height="12" rx="1.5" style="fill:url(#back10-t);stroke:#996600;stroke-width:1" />
+   <path d="M3.5 4 h1 v1 h-1 z M4.5 4 h1 v1 h-1 z M11.5 4 h1 v1 h-1 z M3.5 5 h1 v1 h-1 z M4.5 5 h1 v1 h-1 z M11.5 5 h1 v1 h-1 z M2.5 6 h1 v1 h-1 z M5.5 6 h1 v1 h-1 z M11.5 6 h1 v1 h-1 z M2.5 7 h1 v1 h-1 z M5.5 7 h1 v1 h-1 z M8.5 7 h1 v1 h-1 z M9.5 7 h1 v1 h-1 z M10.5 7 h1 v1 h-1 z M11.5 7 h1 v1 h-1 z M2.5 8 h1 v1 h-1 z M3.5 8 h1 v1 h-1 z M4.5 8 h1 v1 h-1 z M5.5 8 h1 v1 h-1 z M7.5 8 h1 v1 h-1 z M11.5 8 h1 v1 h-1 z M2.5 9 h1 v1 h-1 z M5.5 9 h1 v1 h-1 z M7.5 9 h1 v1 h-1 z M11.5 9 h1 v1 h-1 z M2.5 10 h1 v1 h-1 z M5.5 10 h1 v1 h-1 z M8.5 10 h1 v1 h-1 z M9.5 10 h1 v1 h-1 z M10.5 10 h1 v1 h-1 z M11.5 10 h1 v1 h-1 z " style="fill:#003399" />
+  </g>
+ </g>
+</svg>

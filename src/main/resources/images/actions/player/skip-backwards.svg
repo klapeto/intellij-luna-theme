@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: stroke-exception: the bar of the sign is as thick as in the .16.svg -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/player/skip-backwards.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back17-linearGradient1024">
+   <stop id="back17-stop1020" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="back17-stop1022" offset="1" style="stop-color:#096dd0;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-linearGradient1018">
+   <stop id="back17-stop1012" offset="0" style="stop-color:#0066cc;stop-opacity:1" />
+   <stop style="stop-color:#0076dc;stop-opacity:1" offset="0.69999999" id="back17-stop1014" />
+   <stop id="back17-stop1016" offset="1" style="stop-color:#5eb8ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.5071635,0,0,2.5071635,26.535408,-7.2596157)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="back17-linearGradient1492-3" xlink:href="#back17-linearGradient1018" />
+  <linearGradient gradientTransform="matrix(0.91081534,0,0,0.91081534,-0.18737227,-0.08645755)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="back17-linearGradient903-3" xlink:href="#back17-linearGradient1024" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="translate(-12.567709)">
+   <circle r="7.1310492" cy="7.4999995" cx="20.067711" style="fill:#000000;stroke:#000000;stroke-width:0.737901;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+  </g>
+ </g>
+ <g id="back">
+  <g transform="translate(-12.567709)" id="back17-layer1">
+   <circle r="7.1310492" cy="7.4999995" cx="20.067711" id="back17-path1464-9" style="fill:url(#back17-linearGradient1492-3);fill-opacity:1;stroke:url(#back17-linearGradient903-3);stroke-width:0.737901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   <g transform="matrix(0.06157902,0,0,0.06157902,12.277319,0.1212324)" id="back17-g905">
+    <g transform="matrix(15.099857,0,0,15.099857,-199.84832,-7.5455517)" id="back17-g1032">
+     <path style="fill:none;stroke:#ffffff;stroke-width:2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.409028,12 V 5" id="back17-path1028" />
+    </g>
+    <path id="back17-path905-3" d="M 174.89554,175.34084 V 64.31115 l -66.57224,59.21584 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>

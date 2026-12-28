@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/video/kdenlive-slide.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1360" y="-0.1600" width="1.2719" height="1.3199">
+   <feGaussianBlur stdDeviation="0.8498" />
+  </filter>
+  <linearGradient id="back13-clips-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M16.867 4.6 H29.133 V41.4 H16.867 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <g transform="rotate(-90 8 23)">
+     <path d="M8 16.0 L16 24.4 H11.2 V30.0 H4.8 V24.4 H0 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="rotate(90 38 23)">
+     <path d="M38 16.0 L46 24.4 H41.2 V30.0 H34.8 V24.4 H30 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-clips">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M16.867 4.6 H29.133 V41.4 H16.867 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <g transform="rotate(-90 8 23)">
+     <path d="M8 16.0 L16 24.4 H11.2 V30.0 H4.8 V24.4 H0 z" style="fill:url(#back13-clips-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="rotate(90 38 23)">
+     <path d="M38 16.0 L46 24.4 H41.2 V30.0 H34.8 V24.4 H30 z" style="fill:url(#back13-clips-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

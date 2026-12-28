@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1562 icons for 7989 IDE paths. The number of D designs is an upper limit: many
+Already done: 1576 icons for 8046 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -239,7 +239,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D99 (done) | Android Studio: main window, common icons and wizards (1 of 3) | 33 | 59 |
 | D100 (done) | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
 | D101 (done) | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
-| D102 | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
+| D102 (done) | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
 | D103 | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
 | D104 | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
 | D105 | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
@@ -4154,50 +4154,50 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D102: Android Studio: layout, navigation and Compose editors (1 of 5)
 
-- [ ] `/icons/composable-function.svg`; also: `/studio/icons/compose/editor/composable-function.svg`; same name: `/studio/icons/layout-editor/palette/composable-function.svg`
-- [ ] `/icons/show-password.svg`; also: `/studio/icons/layout-editor/properties/visible.svg`, `/studio/icons/layout-editor/toolbar/hide-constraints.svg`
-- [ ] `/icons/tool-calls/deploy-to-device.svg`; also: `/studio/icons/compose/toolbar/run-on-device.svg`, `/icons/agents-core/tool-calls/deploy-to-device.svg`
-- [ ] `/icons/tool-calls/ui-check.svg`; also: `/icons/agents-core/tool-calls/ui-check.svg`, `/studio/icons/compose/toolbar/ui-check.svg`
-- [ ] `/studio/icons/compose/toolbar/freeze-animation.svg`
-- [ ] `/studio/icons/compose/toolbar/inspect-preview.svg`
-- [ ] `/studio/icons/compose/toolbar/interactive-preview.svg`
-- [ ] `/studio/icons/compose/toolbar/resize-toolbar.svg`
-- [ ] `/studio/icons/compose/toolbar/stop-interactive-mode.svg`
-- [ ] `/studio/icons/layout-editor/extras/download-overlay-legacy-large.svg` (24×24)
-- [ ] `/studio/icons/layout-editor/extras/download-overlay-legacy.svg`
-- [ ] `/studio/icons/layout-editor/extras/pipette-large.svg` (24×24)
-- [ ] `/studio/icons/layout-editor/extras/root-inline.svg`
-- [ ] `/studio/icons/layout-editor/menu/cast.svg`
-- [ ] `/studio/icons/layout-editor/menu/item.svg`; also: `/studio/icons/layout-editor/palette/list-view.svg`, `/studio/icons/layout-editor/palette/recycler-view.svg`; sister: actions/misc/item
-- [ ] `/studio/icons/layout-editor/motion/add-constraint-set.svg`
-- [ ] `/studio/icons/layout-editor/motion/add-gesture.svg`
-- [ ] `/studio/icons/layout-editor/motion/add-keyframe.svg`
-- [ ] `/studio/icons/layout-editor/motion/add-transition.svg`
-- [ ] `/studio/icons/layout-editor/motion/base-layout.svg`
-- [ ] `/studio/icons/layout-editor/motion/constraint-set.svg`; also: `/studio/icons/layout-editor/palette/constraint-set.svg`, `/studio/icons/layout-editor/toolbar/constraint-set.svg`
-- [ ] `/studio/icons/layout-editor/motion/end-constraint.svg`
-- [ ] `/studio/icons/layout-editor/motion/gesture.svg`
-- [ ] `/studio/icons/layout-editor/motion/go-to-end.svg`
-- [ ] `/studio/icons/layout-editor/motion/go-to-start.svg`
-- [ ] `/studio/icons/layout-editor/motion/keyframe.svg`
-- [ ] `/studio/icons/layout-editor/motion/loop.svg`
-- [ ] `/studio/icons/layout-editor/motion/max-scale.svg`
-- [ ] `/studio/icons/layout-editor/motion/min-scale.svg`
-- [ ] `/studio/icons/layout-editor/motion/motion-layout.svg`; also: `/studio/icons/compose/toolbar/animation-inspector.svg`
-- [ ] `/studio/icons/layout-editor/motion/next-tick.svg`
-- [ ] `/studio/icons/layout-editor/motion/play-yoyo.svg`
-- [ ] `/studio/icons/layout-editor/motion/play.svg`
-- [ ] `/studio/icons/layout-editor/motion/previous-tick.svg`
-- [ ] `/studio/icons/layout-editor/motion/slow-motion.svg`
-- [ ] `/studio/icons/layout-editor/motion/start-constraint.svg`
-- [ ] `/studio/icons/layout-editor/motion/timeline-add.svg`
-- [ ] `/studio/icons/layout-editor/motion/timeline-end-constraint.svg`
-- [ ] `/studio/icons/layout-editor/motion/timeline-keyframe-header.svg`
-- [ ] `/studio/icons/layout-editor/motion/timeline-keyframe.svg`
-- [ ] `/studio/icons/layout-editor/motion/timeline-start-constraint.svg`
-- [ ] `/studio/icons/layout-editor/motion/transition.svg`
-- [ ] `/studio/icons/layout-editor/palette/ad-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/adapter-view-flipper.svg`
+- [x] `/icons/composable-function.svg`; also: `/studio/icons/compose/editor/composable-function.svg`; same name: `/studio/icons/layout-editor/palette/composable-function.svg`
+- [x] `/icons/show-password.svg`; also: `/studio/icons/layout-editor/properties/visible.svg`, `/studio/icons/layout-editor/toolbar/hide-constraints.svg`
+- [x] `/icons/tool-calls/deploy-to-device.svg`; also: `/studio/icons/compose/toolbar/run-on-device.svg`, `/icons/agents-core/tool-calls/deploy-to-device.svg`
+- [x] `/icons/tool-calls/ui-check.svg`; also: `/icons/agents-core/tool-calls/ui-check.svg`, `/studio/icons/compose/toolbar/ui-check.svg`
+- [x] `/studio/icons/compose/toolbar/freeze-animation.svg`
+- [x] `/studio/icons/compose/toolbar/inspect-preview.svg`
+- [x] `/studio/icons/compose/toolbar/interactive-preview.svg`
+- [x] `/studio/icons/compose/toolbar/resize-toolbar.svg`
+- [x] `/studio/icons/compose/toolbar/stop-interactive-mode.svg`
+- [x] `/studio/icons/layout-editor/extras/download-overlay-legacy-large.svg` (24×24)
+- [x] `/studio/icons/layout-editor/extras/download-overlay-legacy.svg`
+- [x] `/studio/icons/layout-editor/extras/pipette-large.svg` (24×24)
+- [x] `/studio/icons/layout-editor/extras/root-inline.svg`
+- [x] `/studio/icons/layout-editor/menu/cast.svg`
+- [x] `/studio/icons/layout-editor/menu/item.svg`; also: `/studio/icons/layout-editor/palette/list-view.svg`, `/studio/icons/layout-editor/palette/recycler-view.svg`; sister: actions/misc/item
+- [x] `/studio/icons/layout-editor/motion/add-constraint-set.svg`
+- [x] `/studio/icons/layout-editor/motion/add-gesture.svg`
+- [x] `/studio/icons/layout-editor/motion/add-keyframe.svg`
+- [x] `/studio/icons/layout-editor/motion/add-transition.svg`
+- [x] `/studio/icons/layout-editor/motion/base-layout.svg`
+- [x] `/studio/icons/layout-editor/motion/constraint-set.svg`; also: `/studio/icons/layout-editor/palette/constraint-set.svg`, `/studio/icons/layout-editor/toolbar/constraint-set.svg`
+- [x] `/studio/icons/layout-editor/motion/end-constraint.svg`
+- [x] `/studio/icons/layout-editor/motion/gesture.svg`
+- [x] `/studio/icons/layout-editor/motion/go-to-end.svg`
+- [x] `/studio/icons/layout-editor/motion/go-to-start.svg`
+- [x] `/studio/icons/layout-editor/motion/keyframe.svg`
+- [x] `/studio/icons/layout-editor/motion/loop.svg`
+- [x] `/studio/icons/layout-editor/motion/max-scale.svg`
+- [x] `/studio/icons/layout-editor/motion/min-scale.svg`
+- [x] `/studio/icons/layout-editor/motion/motion-layout.svg`; also: `/studio/icons/compose/toolbar/animation-inspector.svg`
+- [x] `/studio/icons/layout-editor/motion/next-tick.svg`
+- [x] `/studio/icons/layout-editor/motion/play-yoyo.svg`
+- [x] `/studio/icons/layout-editor/motion/play.svg`
+- [x] `/studio/icons/layout-editor/motion/previous-tick.svg`
+- [x] `/studio/icons/layout-editor/motion/slow-motion.svg`
+- [x] `/studio/icons/layout-editor/motion/start-constraint.svg`
+- [x] `/studio/icons/layout-editor/motion/timeline-add.svg`
+- [x] `/studio/icons/layout-editor/motion/timeline-end-constraint.svg`
+- [x] `/studio/icons/layout-editor/motion/timeline-keyframe-header.svg`
+- [x] `/studio/icons/layout-editor/motion/timeline-keyframe.svg`
+- [x] `/studio/icons/layout-editor/motion/timeline-start-constraint.svg`
+- [x] `/studio/icons/layout-editor/motion/transition.svg`
+- [x] `/studio/icons/layout-editor/palette/ad-view.svg`
+- [x] `/studio/icons/layout-editor/palette/adapter-view-flipper.svg`
 
 ## D103: Android Studio: layout, navigation and Compose editors (2 of 5)
 

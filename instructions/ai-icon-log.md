@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D102, Android Studio editors 1 of 5: 14 icons, 57 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D102"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/input-touchscreen-add`, `actions/draw/curve-connector-add`, `actions/video/auto-transition-add`, `objects/diamond`, `objects/advertisement`.
+- **From the sister, 9:** `devices/input-touchscreen`, `actions/video/keyframe-add`, `auto-transition` and `kdenlive-slide`, `actions/player/repeat` and `skip-backwards`, `actions/transform/transform-crop-and-resize`, `actions/misc/item`; and `emblems/download-mark`, the arrow of `emblems/upgrade` turned down and reduced to a corner mark.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under `item`, `repeat`, `transform-crop-and-resize` and the line of `curve-connector-add`; blurred internal shadow to the lower left under the plus signs in front.
+- **Left out of the drawing:** `input-touchscreen` has a faint soft-light shade beside the finger, which the IDE can't draw; that one path is removed in both touch screen icons.
+- **Strokes:** the bar of `skip-backwards` keeps the 1.86 px of the `.16.svg`.
+- **Choices:** the motion editor's start and end states are the start and stop buttons; the larger and smaller time scale are the magnifiers for zooming; playing back and forth is the pair of blue arrows, looping the green ones.
+- **Mapped:**
+  - `actions/draw/color-picker`: `/studio/icons/layout-editor/extras/pipette-large.svg`
+  - `actions/draw/curve-connector`: `/studio/icons/layout-editor/motion/constraint-set.svg`, `/studio/icons/layout-editor/palette/constraint-set.svg`, `/studio/icons/layout-editor/toolbar/constraint-set.svg`
+  - `actions/draw/curve-connector-add`: `/studio/icons/layout-editor/motion/add-constraint-set.svg`
+  - `actions/misc/item`: `/studio/icons/layout-editor/menu/item.svg`, `/studio/icons/layout-editor/palette/list-view.svg`, `/studio/icons/layout-editor/palette/recycler-view.svg`
+  - `actions/navigation/pan-end`: `/studio/icons/layout-editor/motion/next-tick.svg`
+  - `actions/navigation/pan-start`: `/studio/icons/layout-editor/motion/previous-tick.svg`
+  - `actions/player/repeat`: `/studio/icons/layout-editor/motion/loop.svg`
+  - `actions/player/skip-backwards`: `/studio/icons/layout-editor/motion/go-to-start.svg`
+  - `actions/player/skip-forward`: `/studio/icons/layout-editor/motion/go-to-end.svg`
+  - `actions/player/start`: `/studio/icons/layout-editor/motion/play.svg`, `/studio/icons/layout-editor/motion/start-constraint.svg`, `/studio/icons/layout-editor/motion/timeline-start-constraint.svg`
+  - `actions/player/stop`: `/studio/icons/compose/toolbar/stop-interactive-mode.svg`, `/studio/icons/layout-editor/motion/end-constraint.svg`, `/studio/icons/layout-editor/motion/timeline-end-constraint.svg`
+  - `actions/selection/select-all`: `/studio/icons/compose/toolbar/inspect-preview.svg`
+  - `actions/symbols/add`: `/studio/icons/layout-editor/motion/timeline-add.svg`
+  - `actions/symbols/eye`: `/icons/show-password.svg`, `/studio/icons/layout-editor/properties/visible.svg`, `/studio/icons/layout-editor/toolbar/hide-constraints.svg`
+  - `actions/transform/transform-crop-and-resize`: `/studio/icons/compose/toolbar/resize-toolbar.svg`
+  - `actions/video/auto-transition`: `/studio/icons/layout-editor/motion/transition.svg`
+  - `actions/video/auto-transition-add`: `/studio/icons/layout-editor/motion/add-transition.svg`
+  - `actions/video/kdenlive-slide`: `/studio/icons/layout-editor/palette/adapter-view-flipper.svg`
+  - `actions/video/keyframe-add`: `/studio/icons/layout-editor/motion/add-keyframe.svg`
+  - `actions/window/window-check`: `/icons/tool-calls/ui-check.svg`, `/icons/agents-core/tool-calls/ui-check.svg`, `/studio/icons/compose/toolbar/ui-check.svg`
+  - `actions/zoom/zoom-in`: `/studio/icons/layout-editor/motion/max-scale.svg`
+  - `actions/zoom/zoom-out`: `/studio/icons/layout-editor/motion/min-scale.svg`
+  - `devices/cellphone`: `/studio/icons/layout-editor/extras/root-inline.svg`, `/studio/icons/layout-editor/motion/base-layout.svg`
+  - `devices/cellphone-run`: `/icons/tool-calls/deploy-to-device.svg`, `/studio/icons/compose/toolbar/run-on-device.svg`, `/icons/agents-core/tool-calls/deploy-to-device.svg`
+  - `devices/input-touchscreen`: `/studio/icons/compose/toolbar/interactive-preview.svg`, `/studio/icons/layout-editor/motion/gesture.svg`
+  - `devices/input-touchscreen-add`: `/studio/icons/layout-editor/motion/add-gesture.svg`
+  - `emblems/download-mark`: `/studio/icons/layout-editor/extras/download-overlay-legacy-large.svg`, `/studio/icons/layout-editor/extras/download-overlay-legacy.svg`
+  - `network/pair-wireless`: `/studio/icons/layout-editor/menu/cast.svg`
+  - `objects/advertisement`: `/studio/icons/layout-editor/palette/ad-view.svg`
+  - `objects/ball-blue`: `/studio/icons/layout-editor/motion/timeline-keyframe-header.svg`
+  - `objects/cube`: `/icons/composable-function.svg`, `/studio/icons/compose/editor/composable-function.svg`, `/studio/icons/layout-editor/palette/composable-function.svg`
+  - `objects/diamond`: `/studio/icons/layout-editor/motion/keyframe.svg`, `/studio/icons/layout-editor/motion/timeline-keyframe.svg`
+  - `objects/snowflake`: `/studio/icons/compose/toolbar/freeze-animation.svg`
+  - `objects/speedometer`: `/studio/icons/layout-editor/motion/slow-motion.svg`
+  - `preferences/preferences-desktop-animations`: `/studio/icons/layout-editor/motion/motion-layout.svg`, `/studio/icons/compose/toolbar/animation-inspector.svg`
+  - `status/media/media-playlist-repeat`: `/studio/icons/layout-editor/motion/play-yoyo.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** the download mark is also used for a 24×24 path, where it is drawn at 16×16.
+
 ### 2026-12-29 — D101, Android Studio main window 3 of 3: 13 icons, 49 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
