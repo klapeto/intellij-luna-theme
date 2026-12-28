@@ -31,6 +31,63 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D24, databases: 35 icons, 69 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D24"
+- **New designs, 33:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: 16 `objects/database-<colour>-<mark>`, `plugin-plug`, `key-grey`, `actions/table/table-plug`, `table-link`, `table-go`, `tables-index`, `tables-hash`, `actions/code/function-plug`, `function-run`, `actions/database/database-index-function`, `-unique`, `-function-unique`, `actions/text/hash-sign-key`, `mime/json-key`, `schema-link`, `document-table`, `status/level/level-low`.
+- **Pictures the sister already had, 2:** `actions/gnumeric/gnumeric-formulaguru`, `actions/database/database-index`. The last one has no 16 px drawing there and was laid out here.
+- **Based on:** each SVG names its source.
+- **Drivers:** the IDE's 16 pictures are arbitrary pixel figures that only have to differ. Here a database in blue, green, violet (the IDE: pink) or red, with a gear (1), plugin box (2), chip (3) or star (4).
+- **Shadows:** none for the letters of `gnumeric-formulaguru`. Blurred internal shadow under an object in front, crisp blue on the file pages.
+- **Choices:** a default constraint is the check mark, an extension the plugin box, a file format the custom file type, the hovered and selected funnel the normal one.
+- **Mapped:**
+  - `actions/code/function-plug`: `/icons/functionExternal.svg`, `/icons/expui/functionExternal.svg`
+  - `actions/code/function-run`: `/icons/functionRun.svg`, `/icons/expui/functionRun.svg`
+  - `actions/database/database-index`: `/icons/index.svg`, `/icons/expui/index.svg`
+  - `actions/database/database-index-function`: `/icons/indexFun.svg`, `/icons/expui/indexFun.svg`
+  - `actions/database/database-index-function-unique`: `/icons/indexUniqueFun.svg`, `/icons/expui/indexFunUnique.svg`
+  - `actions/database/database-index-unique`: `/icons/indexUnique.svg`, `/icons/expui/indexUnique.svg`
+  - `actions/edit/filter`: `/icons/funnel-gray.svg`, `/icons/funnel-hover.svg`, `/icons/funnel-selected.svg`, `/icons/expui/funnelRegular.svg`
+  - `actions/gnumeric/gnumeric-formulaguru`: `/icons/fx.svg`
+  - `actions/table/table`: `/icons/editData.svg`, `/icons/expui/editData.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/importDataCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/importDataCell.svg`
+  - `actions/table/table-go`: `/icons/expui/goToTable.svg`
+  - `actions/table/table-link`: `/icons/expui/foreignPartionTable.svg`
+  - `actions/table/table-plug`: `/icons/foreign_table.svg`, `/icons/expui/foreignTable.svg`
+  - `actions/table/tables-hash`: `/icons/hashCluster.svg`, `/icons/expui/hashCluster.svg`
+  - `actions/table/tables-index`: `/icons/indexCluster.svg`, `/icons/expui/indexCluster.svg`
+  - `actions/text/hash-sign`: `/icons/hashTable.svg`, `/icons/expui/hashTable.svg`
+  - `actions/text/hash-sign-key`: `/icons/hashTableKey.svg`, `/icons/expui/hashTableKey.svg`
+  - `emblems/checkmark`: `/icons/defaultConstraint.svg`, `/icons/expui/defaultConstraint.svg`
+  - `mime/document-table`: `/icons/editorOutput.svg`, `/icons/expui/editorOutput.svg`
+  - `mime/file-user`: `/icons/fileFormat.svg`, `/icons/expui/fileFormat.svg`
+  - `mime/json`: `/icons/jsonDocument.svg`, `/icons/expui/jsonDocument.svg`
+  - `mime/json-key`: `/icons/jsonDocumentKey.svg`, `/icons/expui/jsonDocumentKey.svg`
+  - `mime/schema-link`: `/icons/expui/externalSchema.svg`, `/icons/external_schema_object.svg`
+  - `objects/database-blue-chip`: `/icons/driverBlue3.svg`
+  - `objects/database-blue-gear`: `/icons/driverBlue1.svg`
+  - `objects/database-blue-plugin`: `/icons/driverBlue2.svg`
+  - `objects/database-blue-star`: `/icons/driverBlue4.svg`
+  - `objects/database-green-chip`: `/icons/driverGreen3.svg`
+  - `objects/database-green-gear`: `/icons/driverGreen1.svg`
+  - `objects/database-green-plugin`: `/icons/driverGreen2.svg`
+  - `objects/database-green-star`: `/icons/driverGreen4.svg`
+  - `objects/database-red-chip`: `/icons/driverRed3.svg`
+  - `objects/database-red-gear`: `/icons/driverRed1.svg`
+  - `objects/database-red-plugin`: `/icons/driverRed2.svg`
+  - `objects/database-red-star`: `/icons/driverRed4.svg`
+  - `objects/database-violet-chip`: `/icons/driverPink3.svg`
+  - `objects/database-violet-gear`: `/icons/driverPink1.svg`
+  - `objects/database-violet-plugin`: `/icons/driverPink2.svg`
+  - `objects/database-violet-star`: `/icons/driverPink4.svg`
+  - `objects/key-grey`: `/icons/goldKeyAlt.svg`, `/icons/expui/greyKey.svg`
+  - `objects/plugin`: `/icons/extension.svg`, `/icons/expui/extension.svg`
+  - `objects/plugin-plug`: `/icons/foreign_datawrapper.svg`, `/icons/expui/foreignDatawrapper.svg`
+  - `places/folder-templates`: `/icons/expui/folderTemplate.svg`
+  - `status/level/level-low`: `/icons/level1.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D23, databases: 32 icons, 79 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

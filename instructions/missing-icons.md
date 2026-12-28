@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 781 icons for 3277 IDE paths. The number of D designs is an upper limit: many
+Already done: 816 icons for 3346 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -118,7 +118,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D21 (done) | File types and languages (2 of 2) | 25 | 61 |
 | D22 (done) | Code With Me | 35 | 62 |
 | D23 (done) | Databases (1 of 4) | 41 | 79 |
-| D24 | Databases (2 of 4) | 43 | 69 |
+| D24 (done) | Databases (2 of 4) | 43 | 69 |
 | D25 | Databases (3 of 4) | 42 | 79 |
 | D26 | Databases (4 of 4) | 43 | 82 |
 | D27 | Terminal, web, markup and built-in tools (1 of 5) | 38 | 58 |
@@ -1070,49 +1070,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D24: Databases (2 of 4)
 
-- [ ] `/icons/defaultConstraint.svg`; also: `/icons/expui/defaultConstraint.svg`
-- [ ] `/icons/driverBlue1.svg`
-- [ ] `/icons/driverBlue2.svg`
-- [ ] `/icons/driverBlue3.svg`
-- [ ] `/icons/driverBlue4.svg`
-- [ ] `/icons/driverGreen1.svg`
-- [ ] `/icons/driverGreen2.svg`
-- [ ] `/icons/driverGreen3.svg`
-- [ ] `/icons/driverGreen4.svg`
-- [ ] `/icons/driverPink1.svg`
-- [ ] `/icons/driverPink2.svg`
-- [ ] `/icons/driverPink3.svg`
-- [ ] `/icons/driverPink4.svg`
-- [ ] `/icons/driverRed1.svg`
-- [ ] `/icons/driverRed2.svg`
-- [ ] `/icons/driverRed3.svg`
-- [ ] `/icons/driverRed4.svg`
-- [ ] `/icons/editData.svg`; also: `/icons/expui/editData.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/importDataCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/importDataCell.svg`
-- [ ] `/icons/editorOutput.svg`; also: `/icons/expui/editorOutput.svg`
-- [ ] `/icons/extension.svg`; also: `/icons/expui/extension.svg`
-- [ ] `/icons/expui/externalSchema.svg`; also: `/icons/external_schema_object.svg`
-- [ ] `/icons/fileFormat.svg`; also: `/icons/expui/fileFormat.svg`
-- [ ] `/icons/expui/folderTemplate.svg`
-- [ ] `/icons/foreign_datawrapper.svg`; also: `/icons/expui/foreignDatawrapper.svg`
-- [ ] `/icons/foreign_table.svg`; also: `/icons/expui/foreignTable.svg`
-- [ ] `/icons/expui/foreignPartionTable.svg`
-- [ ] `/icons/functionExternal.svg`; also: `/icons/expui/functionExternal.svg`
-- [ ] `/icons/functionRun.svg`; also: `/icons/expui/functionRun.svg`
-- [ ] `/icons/funnel-gray.svg`; also: `/icons/funnel-hover.svg`, `/icons/funnel-selected.svg`, `/icons/expui/funnelRegular.svg`
-- [ ] `/icons/fx.svg`
-- [ ] `/icons/goldKeyAlt.svg`; also: `/icons/expui/greyKey.svg`
-- [ ] `/icons/expui/goToTable.svg`
-- [ ] `/icons/hashCluster.svg`; also: `/icons/expui/hashCluster.svg`
-- [ ] `/icons/hashTable.svg`; also: `/icons/expui/hashTable.svg`
-- [ ] `/icons/hashTableKey.svg`; also: `/icons/expui/hashTableKey.svg`
-- [ ] `/icons/index.svg`; also: `/icons/expui/index.svg`
-- [ ] `/icons/indexCluster.svg`; also: `/icons/expui/indexCluster.svg`
-- [ ] `/icons/indexFun.svg`; also: `/icons/expui/indexFun.svg`
-- [ ] `/icons/indexUnique.svg`; also: `/icons/expui/indexUnique.svg`
-- [ ] `/icons/indexUniqueFun.svg`; also: `/icons/expui/indexFunUnique.svg`
-- [ ] `/icons/jsonDocument.svg`; also: `/icons/expui/jsonDocument.svg`
-- [ ] `/icons/jsonDocumentKey.svg`; also: `/icons/expui/jsonDocumentKey.svg`
-- [ ] `/icons/level1.svg` (12×16)
+- [x] `/icons/defaultConstraint.svg`; also: `/icons/expui/defaultConstraint.svg`
+- [x] `/icons/driverBlue1.svg`
+- [x] `/icons/driverBlue2.svg`
+- [x] `/icons/driverBlue3.svg`
+- [x] `/icons/driverBlue4.svg`
+- [x] `/icons/driverGreen1.svg`
+- [x] `/icons/driverGreen2.svg`
+- [x] `/icons/driverGreen3.svg`
+- [x] `/icons/driverGreen4.svg`
+- [x] `/icons/driverPink1.svg`
+- [x] `/icons/driverPink2.svg`
+- [x] `/icons/driverPink3.svg`
+- [x] `/icons/driverPink4.svg`
+- [x] `/icons/driverRed1.svg`
+- [x] `/icons/driverRed2.svg`
+- [x] `/icons/driverRed3.svg`
+- [x] `/icons/driverRed4.svg`
+- [x] `/icons/editData.svg`; also: `/icons/expui/editData.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/importDataCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/importDataCell.svg`
+- [x] `/icons/editorOutput.svg`; also: `/icons/expui/editorOutput.svg`
+- [x] `/icons/extension.svg`; also: `/icons/expui/extension.svg`
+- [x] `/icons/expui/externalSchema.svg`; also: `/icons/external_schema_object.svg`
+- [x] `/icons/fileFormat.svg`; also: `/icons/expui/fileFormat.svg`
+- [x] `/icons/expui/folderTemplate.svg`
+- [x] `/icons/foreign_datawrapper.svg`; also: `/icons/expui/foreignDatawrapper.svg`
+- [x] `/icons/foreign_table.svg`; also: `/icons/expui/foreignTable.svg`
+- [x] `/icons/expui/foreignPartionTable.svg`
+- [x] `/icons/functionExternal.svg`; also: `/icons/expui/functionExternal.svg`
+- [x] `/icons/functionRun.svg`; also: `/icons/expui/functionRun.svg`
+- [x] `/icons/funnel-gray.svg`; also: `/icons/funnel-hover.svg`, `/icons/funnel-selected.svg`, `/icons/expui/funnelRegular.svg`
+- [x] `/icons/fx.svg`
+- [x] `/icons/goldKeyAlt.svg`; also: `/icons/expui/greyKey.svg`
+- [x] `/icons/expui/goToTable.svg`
+- [x] `/icons/hashCluster.svg`; also: `/icons/expui/hashCluster.svg`
+- [x] `/icons/hashTable.svg`; also: `/icons/expui/hashTable.svg`
+- [x] `/icons/hashTableKey.svg`; also: `/icons/expui/hashTableKey.svg`
+- [x] `/icons/index.svg`; also: `/icons/expui/index.svg`
+- [x] `/icons/indexCluster.svg`; also: `/icons/expui/indexCluster.svg`
+- [x] `/icons/indexFun.svg`; also: `/icons/expui/indexFun.svg`
+- [x] `/icons/indexUnique.svg`; also: `/icons/expui/indexUnique.svg`
+- [x] `/icons/indexUniqueFun.svg`; also: `/icons/expui/indexFunUnique.svg`
+- [x] `/icons/jsonDocument.svg`; also: `/icons/expui/jsonDocument.svg`
+- [x] `/icons/jsonDocumentKey.svg`; also: `/icons/expui/jsonDocumentKey.svg`
+- [x] `/icons/level1.svg` (12×16)
 
 ## D25: Databases (3 of 4)
 
