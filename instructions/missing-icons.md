@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 969 icons for 3949 IDE paths. The number of D designs is an upper limit: many
+Already done: 969 icons for 3997 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of JetBrains and ReSharper in Rider | 4 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -138,7 +139,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D33 (done) | AI Assistant and Air (2 of 5) | 34 | 41 |
 | D34 (done) | AI Assistant and Air (3 of 5) | 38 | 49 |
 | D35 (done) | AI Assistant and Air (4 of 5) | 41 | 50 |
-| D36 | AI Assistant and Air (5 of 5) | 41 | 52 |
+| D36 (done) | AI Assistant and Air (5 of 5) | 39 | 48 |
 | D37 | Rider (1 of 6) | 40 | 113 |
 | D38 | Rider (2 of 6) | 41 | 71 |
 | D39 | Rider (3 of 6) | 42 | 69 |
@@ -1568,47 +1569,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D36: AI Assistant and Air (5 of 5)
 
-- [ ] `/resharper/AIChat/GitIcons16.svg`
-- [ ] `/resharper/AIChat/HelpOther16.svg`
-- [ ] `/resharper/AIChat/IconPrompts16.svg`
-- [ ] `/resharper/AIChat/IconPrompts24.svg` (24×24)
-- [ ] `/resharper/AIChat/InsertSnippet12.svg`
-- [ ] `/resharper/AIChat/JBLogo16.svg`
-- [ ] `/resharper/AIChat/LikeAIMessages16.svg`
-- [ ] `/resharper/AIChat/ListHeader20.svg`
-- [ ] `/resharper/AIChat/ListOther16.svg`
-- [ ] `/resharper/AIChat/LoaderProcessing16.svg`; also: `/resharper/Common/LoaderProcessing16.svg`, `/resharper/DesignSystem/LoaderProcessing16.svg`
-- [ ] `/resharper/AIChat/LockHeaderDropdown16.svg`
-- [ ] `/resharper/AIChat/MicInput24.svg`
-- [ ] `/resharper/AIChat/MoreHeader20.svg`
-- [ ] `/resharper/AIChat/MoreMenu16.svg`
-- [ ] `/resharper/AIChat/NewChatMenu20.svg`
-- [ ] `/resharper/AIChat/Regenerate.svg`; also: `/resharper/expui/AIChat/Regenerate.svg`
-- [ ] `/resharper/AIChat/RegenerateDisabledIcons12.svg` (12×12)
-- [ ] `/resharper/AIChat/RegenerateHoverIcons12.svg` (12×12)
-- [ ] `/resharper/AIChat/RegeneratePressedIcons12.svg` (12×12)
-- [ ] `/resharper/AIChat/RegenerateRestIcons12.svg` (12×12)
-- [ ] `/resharper/AIChat/RenameAIAccentCode.svg` (12×12)
-- [ ] `/resharper/AIChat/RenameAIRestCode.svg` (12×12); also: `/resharper/AIChat/RenameAIRestModal.svg`, `/resharper/AIChat/RenameAIAccentModal.svg`
-- [ ] `/resharper/AIChat/RepromptInput20.svg`
-- [ ] `/resharper/AIChat/RepromptUserInputMessages20.svg`
-- [ ] `/resharper/AIChat/RepromptUserMessages16.svg`
-- [ ] `/resharper/AIChat/ResetActivePrompts20.svg` (20×20)
-- [ ] `/resharper/AIChat/ResetDisabledPrompts20.svg` (20×20)
-- [ ] `/resharper/AIChat/ResetMenuDisabledPrompts16.svg`
-- [ ] `/resharper/AIChat/ResetMenuPrompts16.svg`
-- [ ] `/resharper/AIChat/ResetRestPrompts20.svg` (20×20)
-- [ ] `/resharper/AIChat/SaveInput24.svg`
-- [ ] `/resharper/AIChat/SaveRestPrompts20.svg` (20×20)
-- [ ] `/resharper/AIChat/SearchHeaderDropdown16.svg`
-- [ ] `/resharper/AIChat/Send.svg`; also: `/resharper/expui/AIChat/Send.svg`
-- [ ] `/resharper/AIChat/SendInput24.svg`
-- [ ] `/resharper/AIChat/SettingsMenu20.svg`
-- [ ] `/resharper/AIChat/UndoPrompts16.svg`
-- [ ] `/resharper/AIChat/UpSnippet12.svg`
-- [ ] `/resharper/AIChat/WarningIcons16.svg`
-- [ ] `/resharper/Common/Bulb.svg`; also: `/resharper/AIChat/SmartMode.svg`, `/resharper/expui/Common/Bulb.svg`, `/resharper/expui/AIChat/SmartMode.svg`
-- [ ] `/resharper/Common/ReSharperLogo.svg`; also: `/resharper/AIChat/ReSharper16x16.svg`, `/resharper/Services/ReSharperServices16x16.svg`
+- [x] `/resharper/AIChat/GitIcons16.svg`
+- [x] `/resharper/AIChat/HelpOther16.svg`
+- [x] `/resharper/AIChat/IconPrompts16.svg`
+- [x] `/resharper/AIChat/IconPrompts24.svg` (24×24)
+- [x] `/resharper/AIChat/InsertSnippet12.svg`
+- [x] `/resharper/AIChat/LikeAIMessages16.svg`
+- [x] `/resharper/AIChat/ListHeader20.svg`
+- [x] `/resharper/AIChat/ListOther16.svg`
+- [x] `/resharper/AIChat/LoaderProcessing16.svg`; also: `/resharper/Common/LoaderProcessing16.svg`, `/resharper/DesignSystem/LoaderProcessing16.svg`
+- [x] `/resharper/AIChat/LockHeaderDropdown16.svg`
+- [x] `/resharper/AIChat/MicInput24.svg`
+- [x] `/resharper/AIChat/MoreHeader20.svg`
+- [x] `/resharper/AIChat/MoreMenu16.svg`
+- [x] `/resharper/AIChat/NewChatMenu20.svg`
+- [x] `/resharper/AIChat/Regenerate.svg`; also: `/resharper/expui/AIChat/Regenerate.svg`
+- [x] `/resharper/AIChat/RegenerateDisabledIcons12.svg` (12×12)
+- [x] `/resharper/AIChat/RegenerateHoverIcons12.svg` (12×12)
+- [x] `/resharper/AIChat/RegeneratePressedIcons12.svg` (12×12)
+- [x] `/resharper/AIChat/RegenerateRestIcons12.svg` (12×12)
+- [x] `/resharper/AIChat/RenameAIAccentCode.svg` (12×12)
+- [x] `/resharper/AIChat/RenameAIRestCode.svg` (12×12); also: `/resharper/AIChat/RenameAIRestModal.svg`, `/resharper/AIChat/RenameAIAccentModal.svg`
+- [x] `/resharper/AIChat/RepromptInput20.svg`
+- [x] `/resharper/AIChat/RepromptUserInputMessages20.svg`
+- [x] `/resharper/AIChat/RepromptUserMessages16.svg`
+- [x] `/resharper/AIChat/ResetActivePrompts20.svg` (20×20)
+- [x] `/resharper/AIChat/ResetDisabledPrompts20.svg` (20×20)
+- [x] `/resharper/AIChat/ResetMenuDisabledPrompts16.svg`
+- [x] `/resharper/AIChat/ResetMenuPrompts16.svg`
+- [x] `/resharper/AIChat/ResetRestPrompts20.svg` (20×20)
+- [x] `/resharper/AIChat/SaveInput24.svg`
+- [x] `/resharper/AIChat/SaveRestPrompts20.svg` (20×20)
+- [x] `/resharper/AIChat/SearchHeaderDropdown16.svg`
+- [x] `/resharper/AIChat/Send.svg`; also: `/resharper/expui/AIChat/Send.svg`
+- [x] `/resharper/AIChat/SendInput24.svg`
+- [x] `/resharper/AIChat/SettingsMenu20.svg`
+- [x] `/resharper/AIChat/UndoPrompts16.svg`
+- [x] `/resharper/AIChat/UpSnippet12.svg`
+- [x] `/resharper/AIChat/WarningIcons16.svg`
+- [x] `/resharper/Common/Bulb.svg`; also: `/resharper/AIChat/SmartMode.svg`, `/resharper/expui/Common/Bulb.svg`, `/resharper/expui/AIChat/SmartMode.svg`
 
 ## D37: Rider (1 of 6)
 

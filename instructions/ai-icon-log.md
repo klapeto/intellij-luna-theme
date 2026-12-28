@@ -31,6 +31,39 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D36, AI Assistant 5 of 5: 48 mappings — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D36"
+- **New icons:** none; every picture was already here, so nothing changed in KDE-plasma-luna.
+- **Choices:** the rest of the chat window of Rider. Normal, hovered, pressed and disabled versions share one picture. "Rename with AI" shows the chat balloon of the assistant, saved prompts the bookmark list, smart mode the bulb, "regenerate" and "ask again" both the refresh arrows.
+- **Left out:** the logos of JetBrains and ReSharper, 4 paths.
+- **Mapped:**
+  - `actions/code/bulb`: `/resharper/Common/Bulb.svg`, `/resharper/AIChat/SmartMode.svg`, `/resharper/expui/Common/Bulb.svg`, `/resharper/expui/AIChat/SmartMode.svg`
+  - `actions/code/git`: `/resharper/AIChat/GitIcons16.svg`
+  - `actions/comment/comment-add`: `/resharper/AIChat/NewChatMenu20.svg`
+  - `actions/edit/reset`: `/resharper/AIChat/ResetActivePrompts20.svg`, `/resharper/AIChat/ResetDisabledPrompts20.svg`, `/resharper/AIChat/ResetMenuDisabledPrompts16.svg`, `/resharper/AIChat/ResetMenuPrompts16.svg`, `/resharper/AIChat/ResetRestPrompts20.svg`
+  - `actions/edit/search`: `/resharper/AIChat/SearchHeaderDropdown16.svg`
+  - `actions/edit/undo`: `/resharper/AIChat/UndoPrompts16.svg`
+  - `actions/favourites/favourites-list`: `/resharper/AIChat/IconPrompts16.svg`, `/resharper/AIChat/IconPrompts24.svg`
+  - `actions/favourites/like-off`: `/resharper/AIChat/LikeAIMessages16.svg`
+  - `actions/im/chat`: `/resharper/AIChat/RenameAIAccentCode.svg`, `/resharper/AIChat/RenameAIRestCode.svg`, `/resharper/AIChat/RenameAIRestModal.svg`, `/resharper/AIChat/RenameAIAccentModal.svg`
+  - `actions/mail/mail-send`: `/resharper/AIChat/Send.svg`, `/resharper/expui/AIChat/Send.svg`, `/resharper/AIChat/SendInput24.svg`
+  - `actions/menu/menu-more`: `/resharper/AIChat/MoreHeader20.svg`, `/resharper/AIChat/MoreMenu16.svg`
+  - `actions/navigation/collapse`: `/resharper/AIChat/UpSnippet12.svg`
+  - `actions/refresh/refresh`: `/resharper/AIChat/Regenerate.svg`, `/resharper/expui/AIChat/Regenerate.svg`, `/resharper/AIChat/RegenerateDisabledIcons12.svg`, `/resharper/AIChat/RegenerateHoverIcons12.svg`, `/resharper/AIChat/RegeneratePressedIcons12.svg`, `/resharper/AIChat/RegenerateRestIcons12.svg`, `/resharper/AIChat/RepromptInput20.svg`, `/resharper/AIChat/RepromptUserInputMessages20.svg`, `/resharper/AIChat/RepromptUserMessages16.svg`
+  - `actions/save/save-all`: `/resharper/AIChat/SaveInput24.svg`, `/resharper/AIChat/SaveRestPrompts20.svg`
+  - `actions/security/lock`: `/resharper/AIChat/LockHeaderDropdown16.svg`
+  - `actions/symbols/help`: `/resharper/AIChat/HelpOther16.svg`
+  - `actions/symbols/warning`: `/resharper/AIChat/WarningIcons16.svg`
+  - `actions/text/format-indent-less`: `/resharper/AIChat/InsertSnippet12.svg`
+  - `actions/text/format-list-unordered`: `/resharper/AIChat/ListHeader20.svg`, `/resharper/AIChat/ListOther16.svg`
+  - `actions/tools/configure`: `/resharper/AIChat/SettingsMenu20.svg`
+  - `devices/microphone`: `/resharper/AIChat/MicInput24.svg`
+  - `status/process/process-working-1`: `/resharper/AIChat/LoaderProcessing16.svg`, `/resharper/Common/LoaderProcessing16.svg`, `/resharper/DesignSystem/LoaderProcessing16.svg`
+- **Verification:** each IDE picture looked at beside its icon; all targets exist; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D35, AI Assistant 4 of 5: 50 mappings — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
