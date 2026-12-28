@@ -56,6 +56,7 @@ LEFT_OUT = [
     ('Question mark on a breakpoint, 7 px wide', r'^/(debugger/question_badge|expui/breakpoints/questionBadge)\.svg$'),
     ('Logo of Colima', r'^/icons/expui/colima\.svg$'),
     ('Logos of Podman and werf', r'^/icons/(expui/podman|(newui/)?werf)\.svg$'),
+    ('Logos of Meson, PlatformIO, Cygwin, MinGW and Lauterbach', r'^/icons/(cygwin|lauterbach|logoPlatformIO|minGW|(expui/)?meson(RC)?)\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/computer-bug.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back5-computer17-gradient5-6" x1="-819.20001" x2="819.20001" gradientTransform="matrix(0,0.00987562,0.01736754,0,14.647843,37.91225)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#99c" offset="0" id="back5-computer17-stop27" />
+   <stop stop-color="#669" offset="1" id="back5-computer17-stop29" />
+  </linearGradient>
+  <radialGradient id="back5-computer17-gradient6-2" cx="0" cy="0" r="819.20001" gradientTransform="matrix(0.02647761,0,0,0.02647761,6.9004936,35.783978)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#fff" offset="0" id="back5-computer17-stop32" />
+   <stop stop-color="#ddd" offset=".28235" id="back5-computer17-stop34" />
+   <stop stop-color="#99c" offset="1" id="back5-computer17-stop36" />
+  </radialGradient>
+  <linearGradient id="back5-computer17-gradient7-7" x1="-819.20001" x2="819.20001" gradientTransform="matrix(-0.00502302,-0.00485279,-0.00595953,0.00612975,18.989407,35.783978)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#669" offset="0" id="back5-computer17-stop39" />
+   <stop stop-color="#99c" offset="1" id="back5-computer17-stop41" />
+  </linearGradient>
+  <linearGradient id="back5-computer17-gradient8-0" x1="-819.20001" x2="819.20001" gradientTransform="matrix(-0.00229868,0.00919454,0.00689604,0.00170271,18.394446,34.166198)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#339" offset="0" id="back5-computer17-stop44" />
+   <stop stop-color="#66c" offset=".27451" id="back5-computer17-stop46" />
+   <stop stop-color="#999" offset="1" id="back5-computer17-stop48" />
+  </linearGradient>
+  <linearGradient id="back5-computer17-gradient9-5" x1="-819.20001" x2="819.20001" gradientTransform="matrix(-0.01506905,-0.01455819,-0.0162608,0.01677166,16.392879,18.161558)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#66c" offset="0" id="back5-computer17-stop51" />
+   <stop stop-color="#999" offset="1" id="back5-computer17-stop53" />
+  </linearGradient>
+  <radialGradient id="back5-computer17-gradient10-2" cx="0" cy="0" r="819.20001" gradientTransform="matrix(0.0343939,0,0,0.0343939,16.179868,4.7528953)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#cff" offset="0" id="back5-computer17-stop56" />
+   <stop stop-color="#cff" offset=".094118" id="back5-computer17-stop58" />
+   <stop stop-color="#09f" offset="1" id="back5-computer17-stop60" />
+  </radialGradient>
+  <linearGradient id="back5-computer17-gradient11-3" x1="-819.20001" x2="819.20001" gradientTransform="matrix(-0.01030146,-0.00996083,-0.0154947,0.01609058,18.30814,19.055285)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#99c" offset="0" id="back5-computer17-stop63" />
+   <stop stop-color="#fff" offset="1" id="back5-computer17-stop65" />
+  </linearGradient>
+  <linearGradient id="back5-computer17-gradient12-2" x1="-819.20001" x2="819.20001" gradientTransform="matrix(-0.01200408,0.00638518,7.6621454e-4,0.00153243,18.265905,27.823618)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#66c" offset="0" id="back5-computer17-stop68" />
+   <stop stop-color="#99c" offset=".078431" id="back5-computer17-stop70" />
+   <stop stop-color="#fff" offset="1" id="back5-computer17-stop72" />
+  </linearGradient>
+  <linearGradient id="back5-computer17-gradient13-9" x1="-819.20001" x2="819.20001" gradientTransform="matrix(-0.00178784,0.00510822,0.00434193,0.0014473,16.308409,36.296306)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#99c" offset="0" id="back5-computer17-stop75" />
+   <stop stop-color="#eee" offset="1" id="back5-computer17-stop77" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 25.945 0.002 C 25.81 0.001 25.662 0.024 25.502 0.072 L 1.622 4.286 C 0.231 4.57 -0.266 5.32 0.132 6.54 C 0.377 7.223 2.187 15.605 5.559 31.68 C 5.248 31.833 4.944 31.996 4.647 32.168 C 1.866 33.729 0.472 35.63 0.472 37.871 C 0.472 40.113 1.866 42.024 4.647 43.614 C 7.4 45.203 10.748 46.003 14.692 46.003 C 18.609 46.003 21.957 45.203 24.738 43.614 C 27.491 42.024 28.868 40.113 28.868 37.871 C 28.868 35.63 27.491 33.729 24.738 32.168 C 24.328 31.934 23.901 31.713 23.466 31.513 C 23.342 30.008 23.182 28.58 22.978 27.222 L 28.695 24.762 C 29.319 24.478 29.589 23.922 29.504 23.099 L 27.037 1.389 C 26.899 0.467 26.533 0.006 25.945 0.002 z " transform="translate(4.5009,7.0000) scale(0.93250,0.93250) translate(-7.8133,-7.5067) matrix(0.32609559,0,0,0.32609559,3.0002531,-5.3317338e-4)" />
+  </clipPath>
+  <radialGradient id="front6-bug14-bug2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(4.5009,7.0000) scale(0.93250,0.93250) translate(-7.8133,-7.5067)">
+     <g transform="matrix(0.32609559,0,0,0.32609559,3.0002531,-5.3317338e-4)">
+      <path d="m 0.47270909,37.870015 q 0,3.362816 4.17170631,5.746701 4.1291042,2.383701 10.0460296,2.383701 5.874324,0 10.046031,-2.383701 4.129104,-2.383701 4.129104,-5.746701 0,-3.362816 -4.129104,-5.704099 -4.171707,-2.383701 -10.046031,-2.383701 -5.9169254,0 -10.0460296,2.383701 -4.17170631,2.341283 -4.17170631,5.704099" style="fill:#000000;stroke-width:0.851345;fill-rule:evenodd" />
+      <path d="m 22.693224,26.718165 -10.088632,3.320214 c 0.936495,1.844563 1.688515,3.674987 2.256078,5.491272 l 1.489864,6.044548 2.085853,1.277037 c 2.695872,-0.822975 4.469554,-1.688515 5.321047,-2.596712 0.01964,-0.373246 0.01208,-0.727983 0,-1.191906" style="fill:#000000;stroke-width:0.851345;fill-rule:evenodd" />
+      <path d="M 7.3261479,33.955023 28.695171,24.760486 q 0.936495,-0.425673 0.80878,-1.660144 L 27.035046,1.3916032 Q 26.779635,-0.31110595 25.502617,0.07200132 L 1.6215351,4.2861262 Q -0.46431807,4.7117989 0.13167145,6.5422044 0.51477872,7.6063953 5.963393,33.614775 q 0.3831073,0.681084 1.3621673,0.340542" style="fill:#000000;stroke-width:0.851345;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.7500,10.9004) scale(0.56416,0.56416) translate(-7.5333,-7.4800)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-48.2500)">
+       <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:6.6667;stroke-linecap:round" />
+       <circle cx="50" cy="22" r="14" style="fill:#000000;stroke:#000000;stroke-width:3.5451" />
+       <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:#000000;stroke:#000000;stroke-width:5" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-computer">
+   <g transform="translate(4.5009,7.0000) scale(0.93250,0.93250) translate(-7.8133,-7.5067)">
+    <g id="back5-computer17-g1" transform="matrix(0.32609559,0,0,0.32609559,3.0002531,-5.3317338e-4)">
+     <path d="m 0.47270909,37.870015 q 0,3.362816 4.17170631,5.746701 4.1291042,2.383701 10.0460296,2.383701 5.874324,0 10.046031,-2.383701 4.129104,-2.383701 4.129104,-5.746701 0,-3.362816 -4.129104,-5.704099 -4.171707,-2.383701 -10.046031,-2.383701 -5.9169254,0 -10.0460296,2.383701 -4.17170631,2.341283 -4.17170631,5.704099" fill="url(#back5-computer17-gradient5-6)" id="back5-computer17-path106" style="fill:url(#back5-computer17-gradient5-6);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="m 1.4092221,37.74331 q 0,3.107387 3.8310727,5.278445 3.8736748,2.213476 9.3223442,2.213476 5.448669,0 9.322344,-2.213476 3.873675,-2.170874 3.873675,-5.278445 0,-3.064785 -3.873675,-5.278444 -3.873675,-2.170874 -9.322344,-2.170874 -5.4486694,0 -9.3223442,2.170874 -3.8310727,2.213476 -3.8310727,5.278444" fill="url(#back5-computer17-gradient6-2)" id="back5-computer17-path108" style="fill:url(#back5-computer17-gradient6-2);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="m 22.693224,26.718165 -10.088632,3.320214 c 0.936495,1.844563 1.688515,3.674987 2.256078,5.491272 l 1.489864,6.044548 2.085853,1.277037 c 2.695872,-0.822975 4.469554,-1.688515 5.321047,-2.596712 0.01964,-0.373246 0.01208,-0.727983 0,-1.191906" fill="url(#back5-computer17-gradient7-7)" id="back5-computer17-path110" style="fill:url(#back5-computer17-gradient7-7);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="m 22.906235,26.7604 -8.939292,3.490623 c 1.78784,3.291935 3.022366,6.853438 3.70345,10.684511 l 0.766215,0.681084 c 2.554109,-0.908106 4.384533,-1.702709 5.321046,-2.55411 0,-4.62564 -0.283782,-8.726465 -0.851345,-12.302108" fill="url(#back5-computer17-gradient8-0)" id="back5-computer17-path112" style="fill:url(#back5-computer17-gradient8-0);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="m 16.052613,35.828049 1.149322,5.023015 1.234471,0.766215 q -0.383108,-4.597361 -1.873026,-9.662794 -1.149322,-0.553388 -2.341283,-1.064191 1.404733,3.320214 1.830406,4.93781" fill="url(#back5-computer17-gradient13-9)" id="back5-computer17-path114" style="fill:url(#back5-computer17-gradient13-9);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="M 7.3261479,33.955023 28.695171,24.760486 q 0.936495,-0.425673 0.80878,-1.660144 L 27.035046,1.3916032 Q 26.779635,-0.31110595 25.502617,0.07200132 L 1.6215351,4.2861262 Q -0.46431807,4.7117989 0.13167145,6.5422044 0.51477872,7.6063953 5.963393,33.614775 q 0.3831073,0.681084 1.3621673,0.340542" fill="url(#back5-computer17-gradient9-5)" id="back5-computer17-path116" style="fill:url(#back5-computer17-gradient9-5);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="M 7.8370066,31.613741 28.140976,23.483339 25.586866,3.902872 3.9203623,8.4150284 7.8366393,31.614843" fill="url(#back5-computer17-gradient10-2)" id="back5-computer17-path118" style="fill:url(#back5-computer17-gradient10-2);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="M 6.9856979,32.889969 2.1755101,6.7961463 Q 2.430921,5.9448009 2.7714629,5.8170862 L 25.37448,1.6453799 Q 26.055563,0.62375438 24.906241,0.87916535 L 1.919438,5.1358924 Q 1.1532235,5.3913033 1.0680926,6.5406252 L 6.3891391,33.315715 q 0.042565,0.340542 0.4256728,0.212846 0.3405418,-0.08513 0.170269,-0.638518" fill="url(#back5-computer17-gradient11-3)" id="back5-computer17-path120" style="fill:url(#back5-computer17-gradient11-3);fill-rule:evenodd;stroke-width:0.851345" />
+     <path d="m 7.8370066,31.613741 q 0,0.553387 0.5533874,0.340542 L 28.780669,23.611054 28.142151,23.440783 7.8381818,31.613787" fill="url(#back5-computer17-gradient12-2)" id="back5-computer17-path122" style="fill:url(#back5-computer17-gradient12-2);fill-rule:evenodd;stroke-width:0.851345" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 32.889 -0.328 A 3.333 3.333 0 0 0 30.881 0.41 A 3.333 3.333 0 0 0 30.419 5.118 L 36.974 13.127 C 35.242 15.659 34.228 18.701 34.228 21.99 C 34.228 22.648 34.264 23.314 34.343 23.952 C 32.115 25.308 30.048 26.948 28.157 28.822 L 11.678 19.128 A 3.333 3.333 0 0 0 7.132 20.305 A 3.333 3.333 0 0 0 8.309 24.875 L 23.818 33.992 C 20.682 38.512 18.407 43.851 17.287 49.663 L 3 49.663 A 3.333 3.333 0 0 0 -0.323 53.01 A 3.333 3.333 0 0 0 3 56.333 L 16.525 56.333 C 16.505 56.886 16.502 57.437 16.502 57.995 C 16.502 63.634 17.563 69.017 19.479 73.874 L 7.87 83.429 A 3.333 3.333 0 0 0 7.432 88.114 A 3.333 3.333 0 0 0 12.117 88.576 L 22.526 80.013 C 28.549 89.941 38.532 96.492 49.991 96.492 C 61.451 96.492 71.457 89.941 77.48 80.013 L 87.889 88.576 A 3.333 3.333 0 0 0 92.574 88.114 A 3.333 3.333 0 0 0 92.112 83.429 L 80.526 73.874 C 82.442 69.017 83.503 63.634 83.503 57.995 C 83.503 57.437 83.501 56.886 83.48 56.333 L 97.005 56.333 A 3.333 3.333 0 0 0 100.329 53.01 A 3.333 3.333 0 0 0 97.005 49.663 L 82.719 49.663 C 81.599 43.851 79.324 38.512 76.187 33.992 L 91.697 24.875 A 3.333 3.333 0 0 0 92.874 20.305 A 3.333 3.333 0 0 0 88.304 19.128 L 71.848 28.822 C 69.958 26.948 67.891 25.308 65.663 23.952 C 65.741 23.314 65.778 22.648 65.778 21.99 C 65.778 18.701 64.764 15.659 63.031 13.127 L 69.586 5.118 A 3.333 3.333 0 0 0 69.101 0.41 A 3.333 3.333 0 0 0 66.678 -0.305 A 3.333 3.333 0 0 0 64.416 0.895 L 58.185 8.511 C 55.798 7.057 52.981 6.226 49.991 6.226 C 47.001 6.226 44.207 7.057 41.821 8.511 L 35.589 0.895 A 3.333 3.333 0 0 0 33.327 -0.305 A 3.333 3.333 0 0 0 32.889 -0.328 z " transform="translate(-0.5,0.4) translate(10.7500,10.9004) scale(0.56416,0.56416) translate(-7.5333,-7.4800) translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-48.2500)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front6-bug">
+   <g transform="translate(10.7500,10.9004) scale(0.56416,0.56416) translate(-7.5333,-7.4800)">
+    <g id="front6-bug14-bug">
+     <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-48.2500)">
+      <path d="M27 32 L10 22 M22 53 H3 M27 72 L10 86 M73 32 L90 22 M78 53 H97 M73 72 L90 86 M42 14 L33 3 M58 14 L67 3" style="fill:none;stroke:#000000;stroke-width:6.6667;stroke-linecap:round" />
+      <circle cx="50" cy="22" r="14" style="fill:#333333;stroke:#000000;stroke-width:3.5451" />
+      <ellipse cx="50" cy="58" rx="31" ry="36" style="fill:url(#front6-bug14-bug2-a);stroke:#700000;stroke-width:5" />
+      <path d="M50 24 V93" style="fill:none;stroke:#700000;stroke-width:5" />
+      <circle cx="35" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+      <circle cx="65" cy="45" r="7.5" style="fill:#000000;stroke:none" />
+      <circle cx="35" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+      <circle cx="65" cy="70" r="7.5" style="fill:#000000;stroke:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

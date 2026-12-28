@@ -31,6 +31,43 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D66, C, C++ and embedded 2 of 3: 4 icons, 39 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D66"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/makefile-refresh`, `objects/database-refresh`, `devices/computer-bug`, `actions/code/interface-extension`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, to the lower left: crisp on the page, blurred elsewhere.
+- **Corrected after feedback:** the maintainer found that `makefile-refresh` "does not look well": the build symbol was blurred and ran under the green arrows. It is now smaller and clear of them; at 16 px it is two arrows over a dotted bar, on whole pixels.
+- **Choices:** a protocol is the interface. CTest and doctest show the test cube, like Google Test. Meson's targets show what they are: program, library, gear for a custom one, dependency graph; its "reload" is the plain refresh page. The linker script is the script page, the chip configuration (`.ioc`) the page with a chip. "Import clang-format" is the usual import folder. The framework is the tools, where the IDE has a toolbox. The gutter icon for several places has the arrows in and out.
+- **Left out:** the logos of Meson (also its run configuration), PlatformIO, Cygwin, MinGW and Lauterbach (8 paths).
+- **Mapped:**
+  - `actions/code/dependency-analyzer`: `/icons/dependency.svg`
+  - `actions/code/group-by-prefix`: `/icons/groupQualifiedName.svg`, `/icons/expui/groupQualifiedName.svg`
+  - `actions/code/interface`: `/icons/codeAssistantProtocol.svg`, `/icons/expui/codeAssistantProtocol.svg`
+  - `actions/code/interface-extension`: `/icons/codeAssistantProtocolExtension.svg`, `/icons/expui/codeAssistantProtocolExtension.svg`
+  - `actions/code/operator`: `/icons/codeAssistantOperator.svg`, `/icons/expui/codeAssistantOperator.svg`
+  - `actions/code/property`: `/icons/codeAssistantProperty.svg`, `/icons/expui/codeAssistantProperty.svg`
+  - `actions/code/variable`: `/icons/codeAssistantParameter.svg`, `/icons/expui/codeAssistantParameter.svg`
+  - `actions/folder/import`: `/icons/expui/importClangFormat.svg`
+  - `actions/navigation/arrows-in-out`: `/icons/gutterMultiArrows.svg`
+  - `actions/refresh/refresh`: `/icons/mesonReload.svg`, `/icons/expui/mesonReload.svg`
+  - `actions/test/unit-test`: `/icons/CTest.svg`, `/icons/expui/cTest.svg`, `/icons/DoctestTest.svg`, `/icons/expui/docTest.svg`
+  - `actions/tools/configure`: `/icons/customTarget.svg`
+  - `apps/application`: `/icons/executableTarget.svg`, `/icons/makefileApp.svg`, `/icons/expui/makefileApp.svg`
+  - `devices/computer-bug`: `/icons/debugTargetComputer.svg`
+  - `devices/cpu`: `/icons/electronicBoard.svg`
+  - `devices/cpu-bug`: `/icons/debugTargetController.svg`
+  - `mime/assembly-file`: `/icons/IOCFileType.svg`, `/icons/expui/IOCFileType.svg`
+  - `mime/library`: `/icons/libraryTarget.svg`
+  - `mime/makefile-refresh`: `/icons/makefileLoadChanges.svg`, `/icons/expui/makefileLoadChanges.svg`
+  - `mime/script-file`: `/icons/ld.svg`, `/icons/expui/ld.svg`
+  - `objects/database-refresh`: `/icons/compDBLoadChanges.svg`
+  - `objects/factory`: `/icons/componentVendor.svg`
+  - `objects/tools`: `/icons/framework.svg`, `/icons/expui/framework.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — inner shadow on 64 file pages — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

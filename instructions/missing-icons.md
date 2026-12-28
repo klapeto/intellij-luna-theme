@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1298 icons for 5987 IDE paths. The number of D designs is an upper limit: many
+Already done: 1302 icons for 6026 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -99,6 +99,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Azure DevOps | 4 |
 | Logo of Colima | 1 |
 | Logos of Podman and werf | 3 |
+| Logos of Meson, PlatformIO, Cygwin, MinGW and Lauterbach | 8 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
@@ -180,7 +181,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D63 (done) | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
 | D64 (done) | Docker, Kubernetes and cloud (3 of 3) | 29 | 46 |
 | D65 (done) | C, C++ and embedded (1 of 3) | 31 | 58 |
-| D66 | C, C++ and embedded (2 of 3) | 31 | 47 |
+| D66 (done) | C, C++ and embedded (2 of 3) | 25 | 39 |
 | D67 | C, C++ and embedded (3 of 3) | 31 | 75 |
 | D68 | JavaScript, TypeScript and Node.js (1 of 3) | 31 | 40 |
 | D69 | JavaScript, TypeScript and Node.js (2 of 3) | 31 | 45 |
@@ -2823,37 +2824,31 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D66: C, C++ and embedded (2 of 3)
 
-- [ ] `/icons/codeAssistantOperator.svg`; also: `/icons/expui/codeAssistantOperator.svg`
-- [ ] `/icons/codeAssistantParameter.svg`; also: `/icons/expui/codeAssistantParameter.svg`
-- [ ] `/icons/codeAssistantProperty.svg`; also: `/icons/expui/codeAssistantProperty.svg`
-- [ ] `/icons/codeAssistantProtocol.svg`; also: `/icons/expui/codeAssistantProtocol.svg`
-- [ ] `/icons/codeAssistantProtocolExtension.svg`; also: `/icons/expui/codeAssistantProtocolExtension.svg`
-- [ ] `/icons/compDBLoadChanges.svg`
-- [ ] `/icons/componentVendor.svg`
-- [ ] `/icons/CTest.svg`; also: `/icons/expui/cTest.svg`
-- [ ] `/icons/customTarget.svg`
-- [ ] `/icons/cygwin.svg`
-- [ ] `/icons/debugTargetComputer.svg`
-- [ ] `/icons/debugTargetController.svg`
-- [ ] `/icons/dependency.svg`; sister: actions/uml/dependency
-- [ ] `/icons/DoctestTest.svg`; also: `/icons/expui/docTest.svg`
-- [ ] `/icons/electronicBoard.svg`
-- [ ] `/icons/executableTarget.svg`
-- [ ] `/icons/framework.svg`; also: `/icons/expui/framework.svg`
-- [ ] `/icons/groupQualifiedName.svg`; also: `/icons/expui/groupQualifiedName.svg`
-- [ ] `/icons/gutterMultiArrows.svg` (12×12)
-- [ ] `/icons/expui/importClangFormat.svg`
-- [ ] `/icons/IOCFileType.svg`; also: `/icons/expui/IOCFileType.svg`
-- [ ] `/icons/lauterbach.svg`
-- [ ] `/icons/ld.svg` (15×15); also: `/icons/expui/ld.svg`
-- [ ] `/icons/libraryTarget.svg`
-- [ ] `/icons/logoPlatformIO.svg`
-- [ ] `/icons/makefileApp.svg`; also: `/icons/expui/makefileApp.svg`
-- [ ] `/icons/makefileLoadChanges.svg`; also: `/icons/expui/makefileLoadChanges.svg`
-- [ ] `/icons/meson.svg`; also: `/icons/expui/meson.svg`
-- [ ] `/icons/mesonRC.svg`; also: `/icons/expui/mesonRC.svg`
-- [ ] `/icons/mesonReload.svg`; also: `/icons/expui/mesonReload.svg`
-- [ ] `/icons/minGW.svg`
+- [x] `/icons/codeAssistantOperator.svg`; also: `/icons/expui/codeAssistantOperator.svg`
+- [x] `/icons/codeAssistantParameter.svg`; also: `/icons/expui/codeAssistantParameter.svg`
+- [x] `/icons/codeAssistantProperty.svg`; also: `/icons/expui/codeAssistantProperty.svg`
+- [x] `/icons/codeAssistantProtocol.svg`; also: `/icons/expui/codeAssistantProtocol.svg`
+- [x] `/icons/codeAssistantProtocolExtension.svg`; also: `/icons/expui/codeAssistantProtocolExtension.svg`
+- [x] `/icons/compDBLoadChanges.svg`
+- [x] `/icons/componentVendor.svg`
+- [x] `/icons/CTest.svg`; also: `/icons/expui/cTest.svg`
+- [x] `/icons/customTarget.svg`
+- [x] `/icons/debugTargetComputer.svg`
+- [x] `/icons/debugTargetController.svg`
+- [x] `/icons/dependency.svg`; sister: actions/uml/dependency
+- [x] `/icons/DoctestTest.svg`; also: `/icons/expui/docTest.svg`
+- [x] `/icons/electronicBoard.svg`
+- [x] `/icons/executableTarget.svg`
+- [x] `/icons/framework.svg`; also: `/icons/expui/framework.svg`
+- [x] `/icons/groupQualifiedName.svg`; also: `/icons/expui/groupQualifiedName.svg`
+- [x] `/icons/gutterMultiArrows.svg` (12×12)
+- [x] `/icons/expui/importClangFormat.svg`
+- [x] `/icons/IOCFileType.svg`; also: `/icons/expui/IOCFileType.svg`
+- [x] `/icons/ld.svg` (15×15); also: `/icons/expui/ld.svg`
+- [x] `/icons/libraryTarget.svg`
+- [x] `/icons/makefileApp.svg`; also: `/icons/expui/makefileApp.svg`
+- [x] `/icons/makefileLoadChanges.svg`; also: `/icons/expui/makefileLoadChanges.svg`
+- [x] `/icons/mesonReload.svg`; also: `/icons/expui/mesonReload.svg`
 
 ## D67: C, C++ and embedded (3 of 3)
 
