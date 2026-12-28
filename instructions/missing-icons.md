@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1287 icons for 5929 IDE paths. The number of D designs is an upper limit: many
+Already done: 1298 icons for 5987 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -179,7 +179,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D62 (done) | Docker, Kubernetes and cloud (1 of 3) | 29 | 61 |
 | D63 (done) | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
 | D64 (done) | Docker, Kubernetes and cloud (3 of 3) | 29 | 46 |
-| D65 | C, C++ and embedded (1 of 3) | 31 | 58 |
+| D65 (done) | C, C++ and embedded (1 of 3) | 31 | 58 |
 | D66 | C, C++ and embedded (2 of 3) | 31 | 47 |
 | D67 | C, C++ and embedded (3 of 3) | 31 | 75 |
 | D68 | JavaScript, TypeScript and Node.js (1 of 3) | 31 | 40 |
@@ -2789,37 +2789,37 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D65: C, C++ and embedded (1 of 3)
 
-- [ ] `/icons/actionQualifiedNames.svg`; also: `/icons/expui/actionQualifiedNames.svg`
-- [ ] `/icons/addExecutable.svg`; also: `/icons/expui/addExecutable.svg`
-- [ ] `/icons/addLibrary.svg`; also: `/icons/expui/addLibrary.svg`
-- [ ] `/icons/addTest.svg`; also: `/icons/expui/addTest.svg`
-- [ ] `/icons/assocFile.svg` (12×12)
-- [ ] `/icons/BoostTest.svg`; also: `/icons/expui/boostTest.svg`
-- [ ] `/icons/CatchTest.svg`; also: `/icons/expui/catchTest.svg`
-- [ ] `/icons/clangdIndexerInProgress.svg` (8×8)
-- [ ] `/icons/clangdIndexerOff.svg` (8×8)
-- [ ] `/icons/clangdIndexerReady.svg` (8×8)
-- [ ] `/icons/expui/clangFormat.svg`
-- [ ] `/icons/cleanPlatformIO.svg`
-- [ ] `/icons/CMake.svg`; also: `/icons/expui/CMake.svg`
-- [ ] `/icons/CMake_Function.svg`; also: `/icons/expui/CMakeFunction.svg`
-- [ ] `/icons/CMake_Macro.svg`; also: `/icons/expui/CMakeMacro.svg`
-- [ ] `/icons/CMakeDebug.svg`; also: `/icons/expui/CMakeDebug.svg`
-- [ ] `/icons/CMakeLoadChanges.svg`
-- [ ] `/icons/CMakeToolWindow.svg` (13×13); also: `/icons/expui/CMakeToolWindow.svg`, `/icons/cmake/rider/templates/TemplateCMake.svg`, `/icons/expui/CMakeToolWindow@20x20.svg`
-- [ ] `/icons/codeAssistantActor.svg`; also: `/icons/expui/codeAssistantActor.svg`
-- [ ] `/icons/codeAssistantActorExtension.svg`; also: `/icons/expui/codeAssistantActorExtension.svg`
-- [ ] `/icons/codeAssistantClassExtension.svg`; also: `/icons/expui/codeAssistantClassExtension.svg`
-- [ ] `/icons/codeAssistantEnumExtension.svg`; also: `/icons/codeAssistantStructExtension.svg`, `/icons/expui/codeAssistantEnumExtension.svg`, `/icons/expui/codeAssistantStructExtension.svg`
-- [ ] `/icons/codeAssistantFieldOptional.svg`; also: `/icons/expui/codeAssistantFieldOptional.svg`
-- [ ] `/icons/codeAssistantFunction.svg`; also: `/icons/expui/codeAssistantFunction.svg`
-- [ ] `/icons/codeAssistantFunctionAbstract.svg`; also: `/icons/expui/codeAssistantFunctionAbstract.svg`
-- [ ] `/icons/expui/codeAssistantFunctionInvocation.svg`
-- [ ] `/icons/codeAssistantGlobal.svg`; also: `/icons/expui/codeAssistantGlobal.svg`
-- [ ] `/icons/codeAssistantLocal.svg`; also: `/icons/expui/codeAssistantLocal.svg`
-- [ ] `/icons/codeAssistantMacro.svg`; also: `/icons/expui/codeAssistantMacro.svg`
-- [ ] `/icons/codeAssistantMemberOptional.svg`; also: `/icons/expui/codeAssistantMemberOptional.svg`
-- [ ] `/icons/codeAssistantNamespace.svg`; also: `/icons/expui/codeAssistantNamespace.svg`
+- [x] `/icons/actionQualifiedNames.svg`; also: `/icons/expui/actionQualifiedNames.svg`
+- [x] `/icons/addExecutable.svg`; also: `/icons/expui/addExecutable.svg`
+- [x] `/icons/addLibrary.svg`; also: `/icons/expui/addLibrary.svg`
+- [x] `/icons/addTest.svg`; also: `/icons/expui/addTest.svg`
+- [x] `/icons/assocFile.svg` (12×12)
+- [x] `/icons/BoostTest.svg`; also: `/icons/expui/boostTest.svg`
+- [x] `/icons/CatchTest.svg`; also: `/icons/expui/catchTest.svg`
+- [x] `/icons/clangdIndexerInProgress.svg` (8×8)
+- [x] `/icons/clangdIndexerOff.svg` (8×8)
+- [x] `/icons/clangdIndexerReady.svg` (8×8)
+- [x] `/icons/expui/clangFormat.svg`
+- [x] `/icons/cleanPlatformIO.svg`
+- [x] `/icons/CMake.svg`; also: `/icons/expui/CMake.svg`
+- [x] `/icons/CMake_Function.svg`; also: `/icons/expui/CMakeFunction.svg`
+- [x] `/icons/CMake_Macro.svg`; also: `/icons/expui/CMakeMacro.svg`
+- [x] `/icons/CMakeDebug.svg`; also: `/icons/expui/CMakeDebug.svg`
+- [x] `/icons/CMakeLoadChanges.svg`
+- [x] `/icons/CMakeToolWindow.svg` (13×13); also: `/icons/expui/CMakeToolWindow.svg`, `/icons/cmake/rider/templates/TemplateCMake.svg`, `/icons/expui/CMakeToolWindow@20x20.svg`
+- [x] `/icons/codeAssistantActor.svg`; also: `/icons/expui/codeAssistantActor.svg`
+- [x] `/icons/codeAssistantActorExtension.svg`; also: `/icons/expui/codeAssistantActorExtension.svg`
+- [x] `/icons/codeAssistantClassExtension.svg`; also: `/icons/expui/codeAssistantClassExtension.svg`
+- [x] `/icons/codeAssistantEnumExtension.svg`; also: `/icons/codeAssistantStructExtension.svg`, `/icons/expui/codeAssistantEnumExtension.svg`, `/icons/expui/codeAssistantStructExtension.svg`
+- [x] `/icons/codeAssistantFieldOptional.svg`; also: `/icons/expui/codeAssistantFieldOptional.svg`
+- [x] `/icons/codeAssistantFunction.svg`; also: `/icons/expui/codeAssistantFunction.svg`
+- [x] `/icons/codeAssistantFunctionAbstract.svg`; also: `/icons/expui/codeAssistantFunctionAbstract.svg`
+- [x] `/icons/expui/codeAssistantFunctionInvocation.svg`
+- [x] `/icons/codeAssistantGlobal.svg`; also: `/icons/expui/codeAssistantGlobal.svg`
+- [x] `/icons/codeAssistantLocal.svg`; also: `/icons/expui/codeAssistantLocal.svg`
+- [x] `/icons/codeAssistantMacro.svg`; also: `/icons/expui/codeAssistantMacro.svg`
+- [x] `/icons/codeAssistantMemberOptional.svg`; also: `/icons/expui/codeAssistantMemberOptional.svg`
+- [x] `/icons/codeAssistantNamespace.svg`; also: `/icons/expui/codeAssistantNamespace.svg`
 
 ## D66: C, C++ and embedded (2 of 3)
 

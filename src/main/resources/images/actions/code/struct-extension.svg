@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/struct-extension.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back9-struct40-linearGradient1166">
+   <stop id="back9-struct40-stop1162" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="back9-struct40-stop1164" offset="1" style="stop-color:#5b9bd8;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.21594779,0,0,0.21594779,26.020059,-24.087285)" gradientUnits="userSpaceOnUse" y2="118.4883" x2="-18.242704" y1="147.55653" x1="0.66918129" id="back9-struct40-linearGradient1218" xlink:href="#back9-struct40-linearGradient1217-7" />
+  <linearGradient gradientTransform="matrix(0.21594779,0,0,0.21594779,26.020059,-24.087285)" gradientUnits="userSpaceOnUse" y2="121.15299" x2="-14.541113" y1="142.66319" x1="0.54427993" id="back9-struct40-linearGradient1226" xlink:href="#back9-struct40-linearGradient1211-2" />
+  <linearGradient gradientTransform="matrix(0.21594779,0,0,0.21594779,-15.115356,-17.087283)" xlink:href="#back9-struct40-linearGradient1172-2" id="back9-struct40-linearGradient1226-7" x1="-22.933096" y1="143.24196" x2="-0.80739146" y2="118.48828" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(0.21594779,0,0,0.21594779,-15.115356,-17.087283)" xlink:href="#back9-struct40-linearGradient1166" id="back9-struct40-linearGradient1218-3" x1="-19.296753" y1="144.8309" x2="4.8194823" y2="119.47348" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="122.0439" x2="1.3838633" y1="145.43066" x1="-21.004885" id="back9-struct40-linearGradient1226-7-2" xlink:href="#back9-struct40-linearGradient1125-6" gradientTransform="matrix(0.21594779,0,0,0.21594779,-22.115359,-17.087278)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="118.48826" x2="-2.2863066" y1="142.28151" x1="-22.933086" id="back9-struct40-linearGradient1218-3-8" xlink:href="#back9-struct40-linearGradient1117-6" gradientTransform="matrix(0.21594779,0,0,0.21594779,-22.115359,-17.087278)" />
+  <linearGradient id="back9-struct40-linearGradient1125-6">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="back9-struct40-stop1121-7" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="back9-struct40-stop1123-5" />
+  </linearGradient>
+  <linearGradient id="back9-struct40-linearGradient1117-6">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="back9-struct40-stop1113-2" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="back9-struct40-stop1115-9" />
+  </linearGradient>
+  <linearGradient id="back9-struct40-linearGradient1172-2">
+   <stop id="back9-struct40-stop1168-7" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="back9-struct40-stop1170-0" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back9-struct40-linearGradient1211-2">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="back9-struct40-stop1207-6" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="back9-struct40-stop1209-1" />
+  </linearGradient>
+  <linearGradient id="back9-struct40-linearGradient1217-7">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="back9-struct40-stop1213-9" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="back9-struct40-stop1215-2" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 21.569 0.999 C 21.023 0.999 20.568 1.455 20.568 2 L 20.568 6.999 C 20.568 7.544 21.023 8 21.569 8 C 21.023 8 20.568 8.456 20.568 9.001 C 20.568 8.456 20.114 8 19.569 8 L 14.568 8 C 14.023 8 13.569 8.456 13.569 9.001 L 13.569 14 C 13.569 14.545 14.023 15.001 14.568 15.001 L 19.569 15.001 C 20.114 15.001 20.568 14.545 20.568 14 C 20.568 14.545 21.023 15.001 21.569 15.001 L 26.567 15.001 C 27.113 15.001 27.568 14.545 27.568 14 L 27.568 9.001 C 27.568 8.456 27.113 8 26.567 8 C 27.113 8 27.568 7.544 27.568 6.999 L 27.568 2 C 27.568 1.455 27.113 0.999 26.567 0.999 L 21.569 0.999 z " transform="translate(6.5000,6.5000) scale(0.92681,0.92681) translate(-8.0000,-8.0000) translate(-12.567709)" />
+  </clipPath>
+  <linearGradient id="front10-arrow37-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,6.5000) scale(0.92681,0.92681) translate(-8.0000,-8.0000)">
+     <g transform="translate(-12.567709)">
+      <rect width="6" height="6" x="21.067709" y="1.5" rx="0.5" ry="0.5" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <rect y="8.5" x="-20.067709" height="6" width="6" rx="0.5" ry="0.5" transform="scale(-1,1)" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      <rect width="6" height="6" x="-27.067709" y="8.5" rx="0.5" ry="0.5" transform="scale(-1,1)" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.2500,10.8750) scale(0.08333,0.08333) translate(-50.0000,-50.5000)">
+     <path d="M32 4 V52 H8 L50 97 L92 52 H68 V4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-struct">
+   <g transform="translate(6.5000,6.5000) scale(0.92681,0.92681) translate(-8.0000,-8.0000)">
+    <g transform="translate(-12.567709)" id="back9-struct40-layer1">
+     <rect style="fill:url(#back9-struct40-linearGradient1226);fill-opacity:1;fill-rule:evenodd;stroke:url(#back9-struct40-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back9-struct40-rect1134" width="6" height="6" x="21.067709" y="1.5" rx="0.5" ry="0.5" />
+     <rect y="8.5" x="-20.067709" height="6" width="6" id="back9-struct40-rect1134-6" style="fill:url(#back9-struct40-linearGradient1226-7);fill-opacity:1;fill-rule:evenodd;stroke:url(#back9-struct40-linearGradient1218-3);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="0.5" ry="0.5" transform="scale(-1,1)" />
+     <rect style="fill:url(#back9-struct40-linearGradient1226-7-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#back9-struct40-linearGradient1218-3-8);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back9-struct40-rect1134-6-2" width="6" height="6" x="-27.067709" y="8.5" rx="0.5" ry="0.5" transform="scale(-1,1)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 31.999 0.998 A 3 3 0 0 0 28.999 3.998 L 28.999 49 L 7.998 49 A 3 3 0 0 0 5.795 54.039 L 47.797 99.041 A 3 3 0 0 0 52.203 99.041 L 94.205 54.039 A 3 3 0 0 0 92.002 49 L 71.001 49 L 71.001 3.998 A 3 3 0 0 0 68.001 0.998 L 31.999 0.998 z " transform="translate(-0.5,0.4) translate(11.2500,10.8750) scale(0.08333,0.08333) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front10-arrow">
+   <g transform="translate(11.2500,10.8750) scale(0.08333,0.08333) translate(-50.0000,-50.5000)">
+    <path d="M32 4 V52 H8 L50 97 L92 52 H68 V4 z" style="fill:url(#front10-arrow37-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

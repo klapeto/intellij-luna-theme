@@ -31,6 +31,48 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D65, C, C++ and embedded 1 of 3: 11 icons, 58 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D65"
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/cmake-bug`, `mime/cmake-refresh`, `apps/application-add`, `actions/code/class-thread`, `actions/code/class-extension`, `actions/code/enum-extension`, `actions/code/struct-extension`, `objects/ball-green`.
+- **Already in the sister, 3:** `mime/text-x-cmake`, `actions/file/document-swap`, `actions/build/run-build-clean` (in the sister in `actions/system/`).
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left, also on the two CMake pages: there it falls on the coloured triangle too, where the crisp page-coloured one would be too pale. The triangle's own shadow on the page is soft light in the sister, which the IDE draws solid black; here it is the crisp page-coloured one. The lines of the two class icons and the thread have none.
+- **Choices:** CMake is the sister's page with its triangle. Extensions have the blue arrow down, as `extension-method` has. An actor is a class with a thread, because it guards its data between threads; its extension shows the class extension, a third object would be too much. An optional field or method has the question mark. The macro has the hash sign, as in ReSharper; CMake's own macro is a script. The indexer's three states are a yellow, grey and green ball: at 8 px nothing else can be told apart. Boost.Test and Catch show the test cube, like Google Test.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/build/run-build-clean`: `/icons/cleanPlatformIO.svg`
+  - `actions/code/brackets`: `/icons/actionQualifiedNames.svg`, `/icons/expui/actionQualifiedNames.svg`, `/icons/codeAssistantNamespace.svg`, `/icons/expui/codeAssistantNamespace.svg`
+  - `actions/code/class-extension`: `/icons/codeAssistantActorExtension.svg`, `/icons/expui/codeAssistantActorExtension.svg`, `/icons/codeAssistantClassExtension.svg`, `/icons/expui/codeAssistantClassExtension.svg`
+  - `actions/code/class-thread`: `/icons/codeAssistantActor.svg`, `/icons/expui/codeAssistantActor.svg`
+  - `actions/code/enum-extension`: `/icons/codeAssistantEnumExtension.svg`, `/icons/expui/codeAssistantEnumExtension.svg`
+  - `actions/code/function`: `/icons/codeAssistantFunction.svg`, `/icons/expui/codeAssistantFunction.svg`
+  - `actions/code/function-question`: `/icons/codeAssistantMemberOptional.svg`, `/icons/expui/codeAssistantMemberOptional.svg`
+  - `actions/code/function-run`: `/icons/expui/codeAssistantFunctionInvocation.svg`
+  - `actions/code/method-abstract`: `/icons/codeAssistantFunctionAbstract.svg`, `/icons/expui/codeAssistantFunctionAbstract.svg`
+  - `actions/code/struct-extension`: `/icons/codeAssistantStructExtension.svg`, `/icons/expui/codeAssistantStructExtension.svg`
+  - `actions/code/variable-globe`: `/icons/codeAssistantGlobal.svg`, `/icons/expui/codeAssistantGlobal.svg`
+  - `actions/code/variable-question`: `/icons/codeAssistantFieldOptional.svg`, `/icons/expui/codeAssistantFieldOptional.svg`
+  - `actions/debug/breakpoint-yellow`: `/icons/clangdIndexerInProgress.svg`
+  - `actions/file/document-swap`: `/icons/assocFile.svg`
+  - `actions/system/notification-progress-inactive`: `/icons/clangdIndexerOff.svg`
+  - `actions/test/unit-test`: `/icons/BoostTest.svg`, `/icons/expui/boostTest.svg`, `/icons/CatchTest.svg`, `/icons/expui/catchTest.svg`
+  - `actions/test/unit-test-add`: `/icons/addTest.svg`, `/icons/expui/addTest.svg`
+  - `actions/text/hash-sign`: `/icons/codeAssistantMacro.svg`, `/icons/expui/codeAssistantMacro.svg`
+  - `apps/application-add`: `/icons/addExecutable.svg`, `/icons/expui/addExecutable.svg`
+  - `mime/cmake-bug`: `/icons/CMakeDebug.svg`, `/icons/expui/CMakeDebug.svg`
+  - `mime/cmake-refresh`: `/icons/CMakeLoadChanges.svg`
+  - `mime/config-file`: `/icons/expui/clangFormat.svg`
+  - `mime/library-add`: `/icons/addLibrary.svg`, `/icons/expui/addLibrary.svg`
+  - `mime/script-function`: `/icons/CMake_Function.svg`, `/icons/expui/CMakeFunction.svg`
+  - `mime/text-x-cmake`: `/icons/CMake.svg`, `/icons/expui/CMake.svg`, `/icons/CMakeToolWindow.svg`, `/icons/expui/CMakeToolWindow.svg`, `/icons/cmake/rider/templates/TemplateCMake.svg`, `/icons/expui/CMakeToolWindow@20x20.svg`
+  - `objects/ball-green`: `/icons/clangdIndexerReady.svg`
+  - `objects/scope`: `/icons/codeAssistantLocal.svg`, `/icons/expui/codeAssistantLocal.svg`
+  - `objects/script`: `/icons/CMake_Macro.svg`, `/icons/expui/CMakeMacro.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D64, Docker, Kubernetes and cloud 3 of 3: 12 icons, 46 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
