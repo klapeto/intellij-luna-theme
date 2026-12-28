@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1077 icons for 4520 IDE paths. The number of D designs is an upper limit: many
+Already done: 1091 icons for 4582 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -152,7 +152,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D41 (done) | Rider (5 of 6) | 37 | 75 |
 | D42 (done) | Rider (6 of 6) | 35 | 76 |
 | D43 (done) | ReSharper: symbols, projects and files (1 of 8) | 40 | 72 |
-| D44 | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
+| D44 (done) | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
 | D45 | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
 | D46 | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
 | D47 | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
@@ -1904,50 +1904,50 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D44: ReSharper: symbols, projects and files (2 of 8)
 
-- [ ] `/resharper/Databases/SqlFile.svg`; also: `/resharper/expui/Databases/SqlFile.svg`
-- [ ] `/resharper/Databases/SqlForeignKey.svg`; also: `/resharper/expui/Databases/SqlForeignKey.svg`
-- [ ] `/resharper/Databases/SqlFunction.svg`; also: `/resharper/expui/Databases/SqlFunction.svg`
-- [ ] `/resharper/Databases/SqlKey.svg`; also: `/resharper/expui/Databases/SqlKey.svg`
-- [ ] `/resharper/Databases/SqlKeyword.svg`; also: `/resharper/expui/Databases/SqlKeyword.svg`
-- [ ] `/resharper/Databases/SqlSchema.svg`; also: `/resharper/expui/Databases/SqlSchema.svg`
-- [ ] `/resharper/Databases/SqlTable.svg`; also: `/resharper/expui/Databases/SqlTable.svg`
-- [ ] `/resharper/Databases/SqlView.svg`; also: `/resharper/expui/Databases/SqlView.svg`
-- [ ] `/resharper/DotCover/FilterEditorEdit.svg`; also: `/resharper/LiveTemplates/EditTemplate.svg`
-- [ ] `/resharper/DotTraceCore/Filters.svg`; also: `/resharper/LiveTemplates/FilterLiveTemplate.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilter.svg`
-- [ ] `/resharper/ExternalSources/Attrib.svg`; also: `/resharper/expui/ExternalSources/Attrib.svg`
-- [ ] `/resharper/ExternalSources/AttribSecurity.svg`
-- [ ] `/resharper/ExternalSources/ClassInfo.svg`
-- [ ] `/resharper/ExternalSources/ClassNested.svg`
-- [ ] `/resharper/ExternalSources/ClassReference.svg`
-- [ ] `/resharper/ExternalSources/DecompiledSources.svg`
-- [ ] `/resharper/ExternalSources/EventMap.svg`
-- [ ] `/resharper/ExternalSources/ExternalSources.svg`; also: `/resharper/expui/ExternalSources/ExternalSources.svg`, `/resharper/FeaturesFinding/SourceBrowserOptionsPage.svg`, `/resharper/expui/FeaturesFinding/SourceBrowserOptionsPage.svg`
-- [ ] `/resharper/ExternalSources/FieldInfo.svg`
-- [ ] `/resharper/ExternalSources/FieldValue.svg`
-- [ ] `/resharper/ExternalSources/FlagChecked.svg`
-- [ ] `/resharper/ExternalSources/FlagUnchecked.svg`
-- [ ] `/resharper/ExternalSources/GenerationLog.svg`; also: `/resharper/UnitTestingFeature/SessionLog.svg`, `/resharper/expui/ExternalSources/GenerationLog.svg`, `/resharper/expui/UnitTestingFeature/SessionLog.svg`
-- [ ] `/resharper/ExternalSources/Generic.svg`
-- [ ] `/resharper/ExternalSources/GenericConstraint.svg`
-- [ ] `/resharper/ExternalSources/GenericMethod.svg`
-- [ ] `/resharper/ExternalSources/Guid.svg`
-- [ ] `/resharper/ExternalSources/Header.svg`
-- [ ] `/resharper/ExternalSources/HeaderField.svg`
-- [ ] `/resharper/ExternalSources/HeadersRoot.svg`
-- [ ] `/resharper/ExternalSources/Integer.svg`
-- [ ] `/resharper/ExternalSources/Marshalling.svg`
-- [ ] `/resharper/ExternalSources/Mask.svg`
-- [ ] `/resharper/ExternalSources/MetadataView.svg`
-- [ ] `/resharper/ExternalSources/MethodImpl.svg`
-- [ ] `/resharper/ExternalSources/MethodInfo.svg`
-- [ ] `/resharper/ExternalSources/MethodNative.svg`
-- [ ] `/resharper/ExternalSources/MethodReference.svg`
-- [ ] `/resharper/ExternalSources/MethodSpecial.svg`
-- [ ] `/resharper/ExternalSources/NativeModuleReference.svg`
-- [ ] `/resharper/ExternalSources/OptionSelected.svg`
-- [ ] `/resharper/ExternalSources/OptionUnselected.svg`
-- [ ] `/resharper/ExternalSources/PropertyMap.svg`
-- [ ] `/resharper/ExternalSources/Resource.svg`
+- [x] `/resharper/Databases/SqlFile.svg`; also: `/resharper/expui/Databases/SqlFile.svg`
+- [x] `/resharper/Databases/SqlForeignKey.svg`; also: `/resharper/expui/Databases/SqlForeignKey.svg`
+- [x] `/resharper/Databases/SqlFunction.svg`; also: `/resharper/expui/Databases/SqlFunction.svg`
+- [x] `/resharper/Databases/SqlKey.svg`; also: `/resharper/expui/Databases/SqlKey.svg`
+- [x] `/resharper/Databases/SqlKeyword.svg`; also: `/resharper/expui/Databases/SqlKeyword.svg`
+- [x] `/resharper/Databases/SqlSchema.svg`; also: `/resharper/expui/Databases/SqlSchema.svg`
+- [x] `/resharper/Databases/SqlTable.svg`; also: `/resharper/expui/Databases/SqlTable.svg`
+- [x] `/resharper/Databases/SqlView.svg`; also: `/resharper/expui/Databases/SqlView.svg`
+- [x] `/resharper/DotCover/FilterEditorEdit.svg`; also: `/resharper/LiveTemplates/EditTemplate.svg`
+- [x] `/resharper/DotTraceCore/Filters.svg`; also: `/resharper/LiveTemplates/FilterLiveTemplate.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilter.svg`
+- [x] `/resharper/ExternalSources/Attrib.svg`; also: `/resharper/expui/ExternalSources/Attrib.svg`
+- [x] `/resharper/ExternalSources/AttribSecurity.svg`
+- [x] `/resharper/ExternalSources/ClassInfo.svg`
+- [x] `/resharper/ExternalSources/ClassNested.svg`
+- [x] `/resharper/ExternalSources/ClassReference.svg`
+- [x] `/resharper/ExternalSources/DecompiledSources.svg`
+- [x] `/resharper/ExternalSources/EventMap.svg`
+- [x] `/resharper/ExternalSources/ExternalSources.svg`; also: `/resharper/expui/ExternalSources/ExternalSources.svg`, `/resharper/FeaturesFinding/SourceBrowserOptionsPage.svg`, `/resharper/expui/FeaturesFinding/SourceBrowserOptionsPage.svg`
+- [x] `/resharper/ExternalSources/FieldInfo.svg`
+- [x] `/resharper/ExternalSources/FieldValue.svg`
+- [x] `/resharper/ExternalSources/FlagChecked.svg`
+- [x] `/resharper/ExternalSources/FlagUnchecked.svg`
+- [x] `/resharper/ExternalSources/GenerationLog.svg`; also: `/resharper/UnitTestingFeature/SessionLog.svg`, `/resharper/expui/ExternalSources/GenerationLog.svg`, `/resharper/expui/UnitTestingFeature/SessionLog.svg`
+- [x] `/resharper/ExternalSources/Generic.svg`
+- [x] `/resharper/ExternalSources/GenericConstraint.svg`
+- [x] `/resharper/ExternalSources/GenericMethod.svg`
+- [x] `/resharper/ExternalSources/Guid.svg`
+- [x] `/resharper/ExternalSources/Header.svg`
+- [x] `/resharper/ExternalSources/HeaderField.svg`
+- [x] `/resharper/ExternalSources/HeadersRoot.svg`
+- [x] `/resharper/ExternalSources/Integer.svg`
+- [x] `/resharper/ExternalSources/Marshalling.svg`
+- [x] `/resharper/ExternalSources/Mask.svg`
+- [x] `/resharper/ExternalSources/MetadataView.svg`
+- [x] `/resharper/ExternalSources/MethodImpl.svg`
+- [x] `/resharper/ExternalSources/MethodInfo.svg`
+- [x] `/resharper/ExternalSources/MethodNative.svg`
+- [x] `/resharper/ExternalSources/MethodReference.svg`
+- [x] `/resharper/ExternalSources/MethodSpecial.svg`
+- [x] `/resharper/ExternalSources/NativeModuleReference.svg`
+- [x] `/resharper/ExternalSources/OptionSelected.svg`
+- [x] `/resharper/ExternalSources/OptionUnselected.svg`
+- [x] `/resharper/ExternalSources/PropertyMap.svg`
+- [x] `/resharper/ExternalSources/Resource.svg`
 
 ## D45: ReSharper: symbols, projects and files (3 of 8)
 

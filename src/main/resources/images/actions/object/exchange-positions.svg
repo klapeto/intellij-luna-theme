@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/object/exchange-positions.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back22-objects-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back22-objects-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M1.533 1.533 H19.933 V19.933 H1.533 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M26.067 26.067 H44.467 V44.467 H26.067 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M26.07 4.60 L40.17 4.60 L40.17 13.80 L44.47 13.80 L37.11 22.69 L29.75 13.80 L34.04 13.80 L34.04 10.73 L26.07 10.73 z" style="fill:#000000;stroke:#000000;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M19.93 41.40 L5.83 41.40 L5.83 32.20 L1.53 32.20 L8.89 23.31 L16.25 32.20 L11.96 32.20 L11.96 35.27 L19.93 35.27 z" style="fill:#000000;stroke:#000000;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-objects">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M1.533 1.533 H19.933 V19.933 H1.533 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M26.067 26.067 H44.467 V44.467 H26.067 z" style="fill:url(#back22-objects-yl);stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M26.07 4.60 L40.17 4.60 L40.17 13.80 L44.47 13.80 L37.11 22.69 L29.75 13.80 L34.04 13.80 L34.04 10.73 L26.07 10.73 z" style="fill:url(#back22-objects-g);stroke:#006600;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M19.93 41.40 L5.83 41.40 L5.83 32.20 L1.53 32.20 L8.89 23.31 L16.25 32.20 L11.96 32.20 L11.96 35.27 L19.93 35.27 z" style="fill:url(#back22-objects-g);stroke:#006600;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

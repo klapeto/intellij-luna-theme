@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/barcode/view-barcode.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1274" y="-0.1737" width="1.2548" height="1.3475">
+   <feGaussianBlur stdDeviation="0.7963" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <linearGradient x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" />
+    <stop offset="0.5" />
+    <stop offset="1" />
+   </linearGradient>
+   <rect x="0.4" y="2.4" width="14.2" height="10.2" rx="0.4" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-barcode">
+   <linearGradient id="back21-lb" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+    <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+    <stop offset="1" style="stop-color:#cce0f5;stop-opacity:1" />
+   </linearGradient>
+   <rect x="0.4" y="2.4" width="14.2" height="10.2" rx="0.4" style="fill:url(#back21-lb);stroke:#4d6680;stroke-width:0.8" />
+   <rect x="2" y="4.0" width="1" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+   <rect x="4" y="4.0" width="1" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+   <rect x="6" y="4.0" width="2" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+   <rect x="9" y="4.0" width="1" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+   <rect x="11" y="4.0" width="2" height="6.999999999999999" rx="0" style="fill:#1a1a1a;stroke:none;stroke-width:0" />
+  </g>
+ </g>
+</svg>

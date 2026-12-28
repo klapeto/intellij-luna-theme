@@ -31,6 +31,61 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D44, ReSharper symbols, projects and files 2 of 8: 14 icons, 62 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D44"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/array-lock`, `class-nested`, `class-reference`, `event-list`, `variable-info`, `function-chip`, `function-code`, `xml-node-frame`, `actions/layout/radio-button`, `radio-button-empty`, `mime/document-tag`, `document-window`.
+- **Pictures the sister already had, 2:** `actions/barcode/view-barcode`, `actions/object/exchange-positions`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front falls to the lower left, crisp on the pages, blurred elsewhere. `array-lock` and `xml-node-frame` have no outer shadow: thin brackets and a dashed frame.
+- **Choices:** an attribute shows the square brackets, as in the IDE. A metadata header is the page with a tag, its field the tag, all headers the folder with text; the metadata view shows the page with a tag too. A GUID is the bar code, an integer the ball with a number, marshalling the exchanged shapes, a property map the page with a gear, a resource the drawer. The IDE's theatre mask stands for a bit mask, so it is the hex page, also because the sister allows no faces. A foreign key shows the same key as in the database tool window.
+- **Mapped:**
+  - `actions/barcode/view-barcode`: `/resharper/ExternalSources/Guid.svg`
+  - `actions/code/array`: `/resharper/ExternalSources/Attrib.svg`, `/resharper/expui/ExternalSources/Attrib.svg`
+  - `actions/code/array-lock`: `/resharper/ExternalSources/AttribSecurity.svg`
+  - `actions/code/class-info`: `/resharper/ExternalSources/ClassInfo.svg`
+  - `actions/code/class-nested`: `/resharper/ExternalSources/ClassNested.svg`
+  - `actions/code/class-reference`: `/resharper/ExternalSources/ClassReference.svg`
+  - `actions/code/event-list`: `/resharper/ExternalSources/EventMap.svg`
+  - `actions/code/function`: `/resharper/Databases/SqlFunction.svg`, `/resharper/expui/Databases/SqlFunction.svg`
+  - `actions/code/function-chip`: `/resharper/ExternalSources/MethodNative.svg`
+  - `actions/code/function-code`: `/resharper/ExternalSources/GenericMethod.svg`
+  - `actions/code/function-info`: `/resharper/ExternalSources/MethodInfo.svg`
+  - `actions/code/keyword`: `/resharper/Databases/SqlKeyword.svg`, `/resharper/expui/Databases/SqlKeyword.svg`
+  - `actions/code/method-implementing`: `/resharper/ExternalSources/MethodImpl.svg`
+  - `actions/code/method-reference`: `/resharper/ExternalSources/MethodReference.svg`
+  - `actions/code/procedure`: `/resharper/ExternalSources/MethodSpecial.svg`
+  - `actions/code/variable-info`: `/resharper/ExternalSources/FieldInfo.svg`
+  - `actions/code/variable-write`: `/resharper/ExternalSources/FieldValue.svg`
+  - `actions/code/xml-node`: `/resharper/ExternalSources/Generic.svg`
+  - `actions/code/xml-node-frame`: `/resharper/ExternalSources/GenericConstraint.svg`
+  - `actions/draw/draw-number`: `/resharper/ExternalSources/Integer.svg`
+  - `actions/edit/edit`: `/resharper/DotCover/FilterEditorEdit.svg`, `/resharper/LiveTemplates/EditTemplate.svg`
+  - `actions/edit/filter`: `/resharper/DotTraceCore/Filters.svg`, `/resharper/LiveTemplates/FilterLiveTemplate.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilter.svg`
+  - `actions/file/store-document`: `/resharper/ExternalSources/Resource.svg`
+  - `actions/layout/checkbox`: `/resharper/ExternalSources/FlagChecked.svg`
+  - `actions/layout/checkbox-empty`: `/resharper/ExternalSources/FlagUnchecked.svg`
+  - `actions/layout/radio-button`: `/resharper/ExternalSources/OptionSelected.svg`
+  - `actions/layout/radio-button-empty`: `/resharper/ExternalSources/OptionUnselected.svg`
+  - `actions/object/exchange-positions`: `/resharper/ExternalSources/Marshalling.svg`
+  - `actions/table/table`: `/resharper/Databases/SqlTable.svg`, `/resharper/expui/Databases/SqlTable.svg`
+  - `actions/table/table-view`: `/resharper/Databases/SqlView.svg`, `/resharper/expui/Databases/SqlView.svg`
+  - `actions/tag/tag`: `/resharper/ExternalSources/HeaderField.svg`
+  - `mime/assembly-file-link`: `/resharper/ExternalSources/NativeModuleReference.svg`
+  - `mime/config-file`: `/resharper/ExternalSources/PropertyMap.svg`
+  - `mime/document-tag`: `/resharper/ExternalSources/Header.svg`, `/resharper/ExternalSources/MetadataView.svg`
+  - `mime/document-window`: `/resharper/ExternalSources/DecompiledSources.svg`
+  - `mime/list-file`: `/resharper/ExternalSources/GenerationLog.svg`, `/resharper/UnitTestingFeature/SessionLog.svg`, `/resharper/expui/ExternalSources/GenerationLog.svg`, `/resharper/expui/UnitTestingFeature/SessionLog.svg`
+  - `mime/schema`: `/resharper/Databases/SqlSchema.svg`, `/resharper/expui/Databases/SqlSchema.svg`
+  - `mime/text-x-hex`: `/resharper/ExternalSources/Mask.svg`
+  - `network/globe`: `/resharper/ExternalSources/ExternalSources.svg`, `/resharper/expui/ExternalSources/ExternalSources.svg`, `/resharper/FeaturesFinding/SourceBrowserOptionsPage.svg`, `/resharper/expui/FeaturesFinding/SourceBrowserOptionsPage.svg`
+  - `objects/database`: `/resharper/Databases/SqlFile.svg`, `/resharper/expui/Databases/SqlFile.svg`
+  - `objects/key`: `/resharper/Databases/SqlForeignKey.svg`, `/resharper/expui/Databases/SqlForeignKey.svg`, `/resharper/Databases/SqlKey.svg`, `/resharper/expui/Databases/SqlKey.svg`
+  - `places/folder-text`: `/resharper/ExternalSources/HeadersRoot.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D43, ReSharper symbols, projects and files 1 of 8: 14 icons, 72 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

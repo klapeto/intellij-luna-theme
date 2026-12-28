@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/array-lock.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back17-lock52-linearGradient4">
+   <stop id="back17-lock52-stop3" offset="0" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop id="back17-lock52-stop4" offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient2">
+   <stop id="back17-lock52-stop1" offset="0" style="stop-color:#e4bc4d;stop-opacity:1" />
+   <stop id="back17-lock52-stop2" offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1206">
+   <stop id="back17-lock52-stop1202" offset="0" style="stop-color:#e4bc4d;stop-opacity:1" />
+   <stop id="back17-lock52-stop1204" offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1365">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="back17-lock52-stop1361" />
+   <stop style="stop-color:#817a69;stop-opacity:1" offset="1" id="back17-lock52-stop1363" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1339">
+   <stop style="stop-color:#fffff0;stop-opacity:1" offset="0" id="back17-lock52-stop1335" />
+   <stop id="back17-lock52-stop1343" offset="0.5" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop style="stop-color:#fefbec;stop-opacity:1" offset="1" id="back17-lock52-stop1337" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1325">
+   <stop style="stop-color:#d8a518;stop-opacity:1" offset="0" id="back17-lock52-stop1321" />
+   <stop style="stop-color:#ffec86;stop-opacity:1" offset="1" id="back17-lock52-stop1323" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1317">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back17-lock52-stop1313" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back17-lock52-stop1315" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1308">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="back17-lock52-stop1306" />
+   <stop id="back17-lock52-stop1304" offset="0.5" style="stop-color:#ffcd67;stop-opacity:1" />
+   <stop style="stop-color:#d3a00f;stop-opacity:1" offset="1" id="back17-lock52-stop1302" />
+  </linearGradient>
+  <linearGradient id="back17-lock52-linearGradient1280">
+   <stop style="stop-color:#d3a00f;stop-opacity:1" offset="0" id="back17-lock52-stop1276" />
+   <stop id="back17-lock52-stop1284" offset="0.5" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back17-lock52-stop1278" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.34240342,0,0,0.34240342,-3.2525125,-0.41773589)" xlink:href="#back17-lock52-linearGradient1280" id="back17-lock52-linearGradient1282" x1="70.567711" y1="21" x2="70.567711" y2="3" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(0.34240342,0,0,0.34240342,-3.2525125,-0.41773589)" xlink:href="#back17-lock52-linearGradient1308" id="back17-lock52-linearGradient1300" x1="57.544079" y1="18.976562" x2="82.567711" y2="18.976562" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(0.34240342,0,0,0.34240342,-3.2525125,-0.41773589)" xlink:href="#back17-lock52-linearGradient1317" id="back17-lock52-linearGradient1319" x1="62.567711" y1="43.5" x2="62.567711" y2="22.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(0.34240342,0,0,0.34240342,-3.2525125,-0.41773589)" xlink:href="#back17-lock52-linearGradient1325" id="back17-lock52-linearGradient1327" x1="57.067711" y1="41" x2="57.067711" y2="24" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="matrix(0.34240342,0,0,0.34240342,-3.0949155,-0.16773589)" xlink:href="#back17-lock52-linearGradient1339" id="back17-lock52-linearGradient1341" x1="60.817451" y1="43.861931" x2="60.817451" y2="25.458643" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back17-lock52-linearGradient1365" id="back17-lock52-linearGradient1367" x1="53.067711" y1="74.257309" x2="53.067711" y2="64.257309" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.34240342,0,0,0.34240342,3.4601474,-13.003564)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="31.061457" x2="96.567711" y1="31.061457" x1="71.567711" id="back17-lock52-linearGradient1208" xlink:href="#back17-lock52-linearGradient2" gradientTransform="matrix(0.34240342,0,0,0.34240342,-7.5325552,-0.41773589)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="18.976562" x2="96.325989" y1="18.976562" x1="67.567711" id="back17-lock52-linearGradient1216" xlink:href="#back17-lock52-linearGradient4" gradientTransform="matrix(0.34240342,0,0,0.34240342,-7.5325552,-0.41773589)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="21" x2="78.567711" y1="2" x1="78.567711" id="back17-lock52-linearGradient1224" xlink:href="#back17-lock52-linearGradient1206" gradientTransform="matrix(0.34240342,0,0,0.34240342,-7.5325552,-0.41773589)" />
+ </defs>
+ <g id="back">
+  <g id="back17-brackets">
+   <g transform="translate(6.5009,7.5000) scale(0.99911,0.99911) translate(-7.4933,-7.5067)">
+    <g id="back17-brackets51-brackets" class="no-shadow">
+     <rect x="1" y="0" width="2" height="15" style="fill:#0066cc;stroke:none" />
+     <rect x="3" y="0" width="2" height="1" style="fill:#0066cc;stroke:none" />
+     <rect x="3" y="14" width="2" height="1" style="fill:#0066cc;stroke:none" />
+     <rect x="12" y="0" width="2" height="15" style="fill:#0066cc;stroke:none" />
+     <rect x="10" y="0" width="2" height="1" style="fill:#0066cc;stroke:none" />
+     <rect x="10" y="14" width="2" height="1" style="fill:#0066cc;stroke:none" />
+    </g>
+   </g>
+  </g>
+  <g id="back17-lock">
+   <g transform="translate(12.0027,10.5000) scale(0.59947,0.59947) translate(-7.9867,-7.5067)">
+    <g transform="translate(-12.567709)" id="back17-lock52-layer1">
+     <g id="back17-lock52-g4" transform="matrix(0.98852102,0,0,0.98852102,0.22184839,0.06163095)">
+      <path style="fill:url(#back17-lock52-linearGradient1327);fill-opacity:1;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 15.774061,6.6015342 v 6.5056648 c 0,0.513605 0.856009,1.712017 1.369614,1.712017 V 7.9711479 C 16.756432,7.8647043 15.960284,6.9102849 15.774061,6.6015342 Z" id="back17-lock52-path1329" />
+      <path style="fill:url(#back17-lock52-linearGradient1319);fill-opacity:1;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 17.143675,7.9711479 v 6.8480681 c 2.396824,0.342404 7.875278,-1.540815 8.217682,-2.739227 V 5.574324" id="back17-lock52-path1333" />
+      <path id="back17-lock52-path1331" d="M 25.167665,6.3392164 C 24.43722,6.8963475 19.869297,8.5635513 17.643675,8.5635513 V 15.069216" style="fill:none;stroke:url(#back17-lock52-linearGradient1341);stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back17-lock52-path1266" d="m 15.774061,6.6015342 v 6.5056648 c 0,0.513605 0.856009,1.712017 1.369614,1.712017" style="fill:none;fill-opacity:1;stroke:#cc9900;stroke-width:0.50625;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back17-lock52-path1264" d="m 17.143675,7.9711479 v 6.8480681 c 2.396824,0.342404 7.875278,-1.540815 8.217682,-2.739227 V 5.574324" style="fill:none;fill-opacity:1;stroke:url(#back17-lock52-linearGradient1208);stroke-width:0.50625;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back17-lock52-path1260" d="m 17.143675,7.9711479 c -0.342404,0 -1.198412,-0.8560086 -1.369614,-1.3696137 0.856009,-1.324389 5.649657,-2.5680256 8.217682,-2.3968239 0.644212,0.042947 1.369614,1.0272102 1.369614,1.3696137 -0.395373,0.6848071 -5.36432,2.3968239 -8.217682,2.3968239 z" style="fill:url(#back17-lock52-linearGradient1300);fill-opacity:1;stroke:url(#back17-lock52-linearGradient1216);stroke-width:0.50625;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+      <ellipse rx="1.0320587" ry="0.62111574" style="fill:#996600;fill-opacity:1;fill-rule:evenodd;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" id="back17-lock52-path1129" cx="16.602846" cy="9.8024263" transform="rotate(-9.5940686)" />
+      <ellipse rx="1.070702" ry="0.62111574" transform="rotate(-9.5940686)" cy="9.5574827" cx="21.808987" id="back17-lock52-path1129-3" style="fill:#996600;fill-opacity:1;fill-rule:evenodd;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none" />
+      <path id="back17-lock52-path1262" d="M 18.513289,6.7727359 V 4.375912 c 0,-1.7120171 1.369613,-2.7636848 2.396823,-2.9104291 1.198412,-0.1712017 1.712018,1.0272103 1.712018,2.0544205 v 2.396824 c 0,0.3424034 1.02721,0 1.02721,-0.3424034 V 2.8350966 c 0,-1.3696137 -1.250545,-2.77365534 -2.561532,-2.63828789 -1.715575,0.1771436 -3.60173,1.61107759 -3.60173,4.00790159 v 2.7392273 c 0,0.3424035 1.027211,0.1242487 1.027211,-0.1712017 z" style="fill:url(#back17-lock52-linearGradient1282);fill-opacity:1;stroke:url(#back17-lock52-linearGradient1224);stroke-width:0.50625;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+      <path d="M 22.108524,8.732599 21.252516,8.9983582 V 10.19677 c -0.36353,0.163399 -0.571543,0.454025 -0.516949,0.722257 0.04236,0.207265 0.235992,0.369589 0.516949,0.433355 v 1.241212 l 0.856008,-0.252218 v -1.089308 c 0.354534,-0.165102 0.555035,-0.451531 0.500899,-0.715569 -0.0416,-0.202958 -0.228382,-0.363055 -0.500899,-0.429342 v -0.07089 z" style="fill:url(#back17-lock52-linearGradient1367);fill-opacity:1;stroke:none;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" id="back17-lock52-path1345" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
