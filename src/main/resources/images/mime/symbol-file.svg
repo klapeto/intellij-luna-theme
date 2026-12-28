@@ -87,7 +87,7 @@
   </g>
  </g>
  <g id="breakpoint-inner">
-  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#breakpoint-on)" fill="url(#breakpoint-soft)" />
+  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#breakpoint-on)" transform="translate(0.5)" fill="url(#breakpoint-soft)" />
  </g>
  <g id="breakpoint">
   <g transform="translate(7.5000,9.1000) scale(0.38717,0.38717) translate(-23.5200,-24.4800)">

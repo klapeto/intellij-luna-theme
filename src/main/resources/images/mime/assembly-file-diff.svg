@@ -192,7 +192,7 @@
  </g>
  <g id="front-inner">
   <g clip-path="url(#front-on)">
-   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" fill="url(#front-soft)" />
+   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" transform="translate(-1.5)" fill="url(#front-soft)" />
   </g>
  </g>
  <g id="front">
@@ -262,7 +262,7 @@
  </g>
  <g id="top-inner">
   <g clip-path="url(#top-on)">
-   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" fill="url(#top-soft)" />
+   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" transform="translate(-1.5)" fill="url(#top-soft)" />
   </g>
  </g>
  <g id="top">

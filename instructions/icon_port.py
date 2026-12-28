@@ -162,7 +162,7 @@ def grow(*objects, strokes=ip.STROKES_16):
     return out
 
 
-def lift(obj, style, left=False, page=PAGE[0]):
+def lift(obj, style, left=False, page=None):
     """Mark an object that lies on another one: it gets the sister's internal shadow.
 
     style  'soft' on a file page (in every folder, see AGENTS.md), 'blur' on everything else;
@@ -170,10 +170,11 @@ def lift(obj, style, left=False, page=PAGE[0]):
            icon has one too, and not if the drawing already contains its own (a pale blue
            #99ccff copy of the object behind it, as in actions/network/link).
     left   for an object that sticks out on the right of the one below
-    page   for 'soft': the left edge of the page, if it isn't at PAGE
+    page   for 'soft': the left edge of the page; normally found by itself. Give it if the object
+           lies on another page than the leftmost one
     """
     assert style in ('soft', 'blur')
-    obj.set('data-inner', style + ('-left' if left else '') + f'@{page}')
+    obj.set('data-inner', style + ('-left' if left else '') + f'@{"" if page is None else page}')
     return obj
 
 
@@ -409,6 +410,13 @@ class Port:
             if seen < .5 * other:
                 print(f'HIDDEN SHADOW: {self.icons[[o in q[2] for q in self.icons].index(True)][0]}, {o.get("id")}: '
                       f'most of it falls beside the object below; use left={seen == right}')
+            if o.get('data-inner').startswith('soft') and o.get('data-inner').endswith('@'):
+                rows = b[(b > .5).sum(1) > 40]                        # where the page starts, 8 pixels per px
+                edge = float(np.median([(r > .5).argmax() + 1 - r[(r > .5).argmax()] for r in rows])) / 8
+                if len(rows) < 110:
+                    print(f'SMALL PAGE: {self.icons[[o in q[2] for q in self.icons].index(True)][0]}, {o.get("id")}: '
+                          "the page-coloured shadow is drawn for a page of 12 x 15 px; look whether it stays on this one")
+                o.set('data-inner', o.get('data-inner') + f'{round(edge * 2) / 2 if abs(edge * 2 - round(edge * 2)) < .15 else round(edge, 2):g}')
             under[o] = self._inner(o.get('id'), o.attrib.pop('data-inner'), shape, below)
         shadows = {}
         for k, (o, b, n) in enumerate(plan):

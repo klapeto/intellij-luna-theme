@@ -31,6 +31,17 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — inner shadow on 64 file pages — edited
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "fix the page shadows"
+- **What was wrong:** the crisp internal shadow on a file page is drawn with the page's own colours, for a page that starts at x = 1.5. Many pages start at 0 (those with a sign in the corner), some at 0.6 or 2, so the shadow lay up to 1.5 px too far to the side and could cover the page's border.
+- **Change:** only the position of the shadow's page shape; the drawings are the same. In `document-scan` and `conflict-content`, whose pages are smaller, it is scaled too. `document-new-from-template` was set by hand before and is unchanged.
+- **Tool:** `icon_port.py` finds the page's left edge by itself and prints `SMALL PAGE` for smaller pages.
+- **Icons:** `actions/file/document-nested`, `actions/file/document-scan`, `actions/vcs/conflict-content`, `mime/application-x-designer`, `mime/application-x-gdscript`, `mime/assembly-file`, `mime/assembly-file-add`, `mime/assembly-file-diff`, `mime/assembly-file-error`, `mime/assembly-file-link`, `mime/assembly-file-search`, `mime/binary-bug`, `mime/class-file`, `mime/cs-script-file`, `mime/css`, `mime/database-file`, `mime/document-camera`, `mime/document-compass`, `mime/document-placeholder`, `mime/document-plugin`, `mime/document-scope`, `mime/document-shortcut`, `mime/document-table`, `mime/document-tag`, `mime/document-wand`, `mime/document-wheel`, `mime/document-window`, `mime/event-file`, `mime/file-ignored`, `mime/file-locked`, `mime/file-user`, `mime/fs-script-file`, `mime/fs-signature-file`, `mime/html`, `mime/image-file`, `mime/iso-file`, `mime/java-web-file`, `mime/json-key`, `mime/json-schema`, `mime/json-wheel`, `mime/json-wheel-blue`, `mime/library`, `mime/library-add`, `mime/library-lock`, `mime/library-remove`, `mime/library-warning`, `mime/list-wheel`, `mime/profile-file`, `mime/regex-file`, `mime/ruby`, `mime/schema-add`, `mime/schema-link`, `mime/script-file`, `mime/script-function`, `mime/script-plug`, `mime/script-test`, `mime/shader-file`, `mime/signature-file`, `mime/symbol-file`, `mime/text-refresh`, `mime/unknown-file`, `mime/xpath-file`, `mime/xslt-file`, `status/image-missing`.
+- **Verification:** compared before and after at 16 px; drawn with the SVG engine of the installed Rider; the tool gives the same positions for six of them. Not tried in a running IDE.
+- **Open issues:** none. The sister uses soft light and isn't affected.
+
 ### 2026-12-28 — D65, C, C++ and embedded 1 of 3: 11 icons, 58 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

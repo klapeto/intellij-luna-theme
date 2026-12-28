@@ -96,7 +96,7 @@
   </g>
  </g>
  <g id="question-inner">
-  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#question-on)" fill="url(#question-soft)" />
+  <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" clip-path="url(#question-on)" transform="translate(0.5)" fill="url(#question-soft)" />
  </g>
  <g id="question">
   <g transform="translate(7.5000,7.9000) scale(0.07597,0.07597) translate(-129.7067,-135.8933)">
