@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/transform/transform-rotate.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="frame-blur" x="-0.1558" y="-0.1391" width="1.3116" height="1.2782">
+   <feGaussianBlur stdDeviation="0.8116" />
+  </filter>
+  <linearGradient id="front25-shape-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" id="front25-e1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" id="front25-e2" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" id="front25-e3" />
+  </linearGradient>
+ </defs>
+ <g id="frame-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#frame-blur)">
+  <g>
+   <g>
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <g transform="rotate(24 25.4 29)">
+      <rect x="12.6" y="17" width="22.4" height="22.4" rx="0" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+     </g>
+     <path d="M20.5 2.2 C31 1 39.6 6 41.6 14.4 L45.2 13 L40 24.6 L31 17.6 L35.6 16.2 C33.6 10.6 28.4 7.6 21.4 8.6 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="frame">
+  <g id="frame24-shape">
+   <g transform="translate(0.150,0.150) scale(0.31957)" id="frame24-e4">
+    <path d="M1.533 16.867 H29.133 V44.467 H1.533 z" style="stroke-dasharray:6.13 3.07;fill:none;stroke:#666666;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" id="frame24-e5" />
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front25-shape">
+   <g transform="translate(0.150,0.150) scale(0.31957)" id="front25-e4">
+    <g transform="rotate(24 25.4 29)" id="front25-e6">
+     <rect x="12.6" y="17" width="22.4" height="22.4" rx="0" style="fill:#99ccff;stroke:#000000;stroke-width:3.036" id="front25-e7" />
+    </g>
+    <path d="M20.5 2.2 C31 1 39.6 6 41.6 14.4 L45.2 13 L40 24.6 L31 17.6 L35.6 16.2 C33.6 10.6 28.4 7.6 21.4 8.6 z" style="fill:url(#front25-shape-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" id="front25-e8" />
+   </g>
+  </g>
+ </g>
+</svg>

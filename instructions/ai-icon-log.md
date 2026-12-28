@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D28, Markdown editing, templates and devices: 22 icons, 64 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D28"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/text/heading-level-up`, `heading-level-down`, `actions/code/mustache`, `mustache-block`, `mustache-inverse`, `mustache-partial`, `mustache-unescaped`.
+- **Pictures the sister already had, 15:** `actions/edit/edit-table-insert-column-left`, `-column-right`, `-row-above`, `-row-below`, `actions/text/bold`, `italic`, `format-text-strikethrough`, `format-list-unordered`, `format-list-ordered`, `actions/draw/curve-connector`, `actions/transform/transform-rotate`, `actions/window/view-fullscreen`, `actions/uml/entity`, `devices/laptop`, `devices/tablet`. `bold`, `italic` and `laptop` have no 16 px drawing there and were laid out here.
+- **Based on:** each SVG names its source.
+- **Shadows:** none for letters, braces, lists and the connector; under a heading only the arrow has one. The dashed frame of `transform-rotate` has none either. No internal ones, as in the sister.
+- **Choices:** custom media (CSS) shows the monitor, custom selectors share `pseudo-class`, a FreeMarker template the HTML page, an endpoint the web server. "Critical" is a cross in the IDE, so it shows the error sign. "Go to declaration" shows the external link.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-center`: `/icons/editor_actions/centerAlign.svg`, `/icons/expui/editorActions/centerAlign.svg`
+  - `actions/alignment/align-horizontal-right`: `/icons/editor_actions/rightAlign.svg`, `/icons/expui/editorActions/rightAlign.svg`
+  - `actions/code/dependency-analyzer`: `/icons/dependencies.svg`, `/icons/expui/dependencies.svg`
+  - `actions/code/mustache`: `/icons/elements/openMustache.svg`, `/icons/expui/elements/openMustache.svg`
+  - `actions/code/mustache-block`: `/icons/elements/openBlock.svg`, `/icons/expui/elements/openBlock.svg`
+  - `actions/code/mustache-inverse`: `/icons/elements/openInverse.svg`, `/icons/expui/elements/openInverse.svg`
+  - `actions/code/mustache-partial`: `/icons/elements/openPartial.svg`, `/icons/expui/elements/openPartial.svg`
+  - `actions/code/mustache-unescaped`: `/icons/elements/openUnescaped.svg`, `/icons/expui/elements/openUnescaped.svg`
+  - `actions/code/pseudo-class`: `/icons/custom_selectors.svg`
+  - `actions/code/xml-node`: `/icons/editor_actions/Code_span.svg`, `/icons/expui/editorActions/codeSpan.svg`
+  - `actions/draw/curve-connector`: `/icons/edgemode.svg`, `/icons/expui/edgeMod.svg`
+  - `actions/edit/edit-table-insert-column-left`: `/icons/editor_actions/addColumnLeft.svg`, `/icons/expui/editorActions/addColumnLeft.svg`
+  - `actions/edit/edit-table-insert-column-right`: `/icons/editor_actions/addColumnRight.svg`, `/icons/expui/editorActions/addColumnRight.svg`
+  - `actions/edit/edit-table-insert-row-above`: `/icons/editor_actions/addRowAbove.svg`, `/icons/expui/editorActions/addRowAbove.svg`
+  - `actions/edit/edit-table-insert-row-below`: `/icons/editor_actions/addRowBelow.svg`, `/icons/expui/editorActions/addRowBelow.svg`
+  - `actions/edit/insert-link`: `/icons/editor_actions/Link.svg`, `/icons/expui/editorActions/link.svg`
+  - `actions/navigation/external-link`: `/icons/goToDeclaration.svg`
+  - `actions/network/connect`: `/icons/connectPassive.svg`
+  - `actions/network/disconnect`: `/icons/disconnectedSerial.svg`
+  - `actions/pim/view-task`: `/icons/editor_actions/checkmarkList.svg`, `/icons/expui/editorActions/checkmarkList.svg`
+  - `actions/symbols/error`: `/icons/critical.svg`, `/icons/severityError.svg`
+  - `actions/text/bold`: `/icons/editor_actions/Bold.svg`, `/icons/expui/editorActions/bold.svg`
+  - `actions/text/format-list-ordered`: `/icons/editor_actions/numberedList.svg`, `/icons/expui/editorActions/numberedList.svg`
+  - `actions/text/format-list-unordered`: `/icons/editor_actions/bulletList.svg`, `/icons/expui/editorActions/bulletList.svg`
+  - `actions/text/format-text-strikethrough`: `/icons/editor_actions/Strike_through.svg`, `/icons/expui/editorActions/strikeThrough.svg`
+  - `actions/text/heading-level-down`: `/icons/editor_actions/Header_level_down.svg`, `/icons/expui/editorActions/headerLevelDown.svg`
+  - `actions/text/heading-level-up`: `/icons/editor_actions/Header_level_up.svg`, `/icons/expui/editorActions/headerLevelUp.svg`
+  - `actions/text/italic`: `/icons/editor_actions/Italic.svg`, `/icons/expui/editorActions/italic.svg`
+  - `actions/transform/transform-rotate`: `/icons/dimensionRotate.svg`
+  - `actions/uml/entity`: `/icons/entity.svg`
+  - `actions/uml/exception`: `/icons/exception.svg`
+  - `actions/window/view-fullscreen`: `/icons/dimensionFill.svg`
+  - `devices/cellphone`: `/icons/dimensionPhone.svg`
+  - `devices/laptop`: `/icons/dimensionDesktop.svg`
+  - `devices/monitor`: `/icons/custom_media.svg`
+  - `devices/tablet`: `/icons/dimensionTablet.svg`
+  - `mime/html`: `/icons/freemarker-icon.svg`, `/icons/expui/freemarker.svg`
+  - `network/web-server`: `/icons/endpoint.svg`, `/icons/endpointGutter.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D27, web, charts and emoji categories: 18 icons, 51 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

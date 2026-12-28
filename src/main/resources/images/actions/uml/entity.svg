@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/uml/entity.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back20-entity-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="0" style="fill:#000000;stroke-width:0" />
+    <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="0" style="fill:none;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-entity">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="0" style="fill:#ffffff;stroke:none;stroke-width:0" />
+    <rect x="1.4" y="1.4" width="43.2" height="10.7" rx="0" style="fill:url(#back20-entity-h);stroke:none;stroke-width:0" />
+    <path d="M10.733 23.0 H29.133 M10.733 32.2 H35.267" style="fill:none;stroke:#9999ad;stroke-width:2.800;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M1.4 12.233 H44.6" style="fill:none;stroke:#003399;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="0" style="fill:none;stroke:#003399;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+</svg>

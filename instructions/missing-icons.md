@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 884 icons for 3556 IDE paths. The number of D designs is an upper limit: many
+Already done: 906 icons for 3620 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -124,7 +124,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D25 (done) | Databases (3 of 4) | 42 | 79 |
 | D26 (done) | Databases (4 of 4) | 41 | 80 |
 | D27 (done) | Terminal, web, markup and built-in tools (1 of 5) | 34 | 51 |
-| D28 | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
+| D28 (done) | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
 | D29 | Terminal, web, markup and built-in tools (3 of 5) | 39 | 51 |
 | D30 | Terminal, web, markup and built-in tools (4 of 5) | 39 | 58 |
 | D31 | Terminal, web, markup and built-in tools (5 of 5) | 39 | 53 |
@@ -1244,45 +1244,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D28: Terminal, web, markup and built-in tools (2 of 5)
 
-- [ ] `/icons/connectPassive.svg`
-- [ ] `/icons/critical.svg`; also: `/icons/severityError.svg`; sister: emblems/critical
-- [ ] `/icons/custom_media.svg`
-- [ ] `/icons/custom_selectors.svg`
-- [ ] `/icons/dependencies.svg`; also: `/icons/expui/dependencies.svg`
-- [ ] `/icons/dimensionDesktop.svg`
-- [ ] `/icons/dimensionFill.svg`
-- [ ] `/icons/dimensionPhone.svg`
-- [ ] `/icons/dimensionRotate.svg`
-- [ ] `/icons/dimensionTablet.svg`
-- [ ] `/icons/disconnectedSerial.svg`
-- [ ] `/icons/edgemode.svg`; also: `/icons/expui/edgeMod.svg`
-- [ ] `/icons/editor_actions/addColumnLeft.svg`; also: `/icons/expui/editorActions/addColumnLeft.svg`
-- [ ] `/icons/editor_actions/addColumnRight.svg`; also: `/icons/expui/editorActions/addColumnRight.svg`
-- [ ] `/icons/editor_actions/addRowAbove.svg`; also: `/icons/expui/editorActions/addRowAbove.svg`
-- [ ] `/icons/editor_actions/addRowBelow.svg`; also: `/icons/expui/editorActions/addRowBelow.svg`
-- [ ] `/icons/editor_actions/Bold.svg`; also: `/icons/expui/editorActions/bold.svg`; sister: actions/text/bold
-- [ ] `/icons/editor_actions/bulletList.svg`; also: `/icons/expui/editorActions/bulletList.svg`
-- [ ] `/icons/editor_actions/centerAlign.svg`; also: `/icons/expui/editorActions/centerAlign.svg`
-- [ ] `/icons/editor_actions/checkmarkList.svg`; also: `/icons/expui/editorActions/checkmarkList.svg`
-- [ ] `/icons/editor_actions/Code_span.svg`; also: `/icons/expui/editorActions/codeSpan.svg`
-- [ ] `/icons/editor_actions/Header_level_down.svg`; also: `/icons/expui/editorActions/headerLevelDown.svg`
-- [ ] `/icons/editor_actions/Header_level_up.svg`; also: `/icons/expui/editorActions/headerLevelUp.svg`
-- [ ] `/icons/editor_actions/Italic.svg`; also: `/icons/expui/editorActions/italic.svg`; sister: actions/text/italic
-- [ ] `/icons/editor_actions/Link.svg`; also: `/icons/expui/editorActions/link.svg`; sister: actions/network/link
-- [ ] `/icons/editor_actions/numberedList.svg`; also: `/icons/expui/editorActions/numberedList.svg`
-- [ ] `/icons/editor_actions/rightAlign.svg`; also: `/icons/expui/editorActions/rightAlign.svg`
-- [ ] `/icons/editor_actions/Strike_through.svg`; also: `/icons/expui/editorActions/strikeThrough.svg`
-- [ ] `/icons/elements/openBlock.svg`; also: `/icons/expui/elements/openBlock.svg`
-- [ ] `/icons/elements/openInverse.svg`; also: `/icons/expui/elements/openInverse.svg`
-- [ ] `/icons/elements/openMustache.svg`; also: `/icons/expui/elements/openMustache.svg`
-- [ ] `/icons/elements/openPartial.svg`; also: `/icons/expui/elements/openPartial.svg`
-- [ ] `/icons/elements/openUnescaped.svg`; also: `/icons/expui/elements/openUnescaped.svg`
-- [ ] `/icons/endpoint.svg`
-- [ ] `/icons/endpointGutter.svg` (12×12)
-- [ ] `/icons/entity.svg`; sister: actions/uml/entity
-- [ ] `/icons/exception.svg`; sister: actions/uml/exception
-- [ ] `/icons/freemarker-icon.svg`; also: `/icons/expui/freemarker.svg`
-- [ ] `/icons/goToDeclaration.svg` (12×12)
+- [x] `/icons/connectPassive.svg`
+- [x] `/icons/critical.svg`; also: `/icons/severityError.svg`; sister: emblems/critical
+- [x] `/icons/custom_media.svg`
+- [x] `/icons/custom_selectors.svg`
+- [x] `/icons/dependencies.svg`; also: `/icons/expui/dependencies.svg`
+- [x] `/icons/dimensionDesktop.svg`
+- [x] `/icons/dimensionFill.svg`
+- [x] `/icons/dimensionPhone.svg`
+- [x] `/icons/dimensionRotate.svg`
+- [x] `/icons/dimensionTablet.svg`
+- [x] `/icons/disconnectedSerial.svg`
+- [x] `/icons/edgemode.svg`; also: `/icons/expui/edgeMod.svg`
+- [x] `/icons/editor_actions/addColumnLeft.svg`; also: `/icons/expui/editorActions/addColumnLeft.svg`
+- [x] `/icons/editor_actions/addColumnRight.svg`; also: `/icons/expui/editorActions/addColumnRight.svg`
+- [x] `/icons/editor_actions/addRowAbove.svg`; also: `/icons/expui/editorActions/addRowAbove.svg`
+- [x] `/icons/editor_actions/addRowBelow.svg`; also: `/icons/expui/editorActions/addRowBelow.svg`
+- [x] `/icons/editor_actions/Bold.svg`; also: `/icons/expui/editorActions/bold.svg`; sister: actions/text/bold
+- [x] `/icons/editor_actions/bulletList.svg`; also: `/icons/expui/editorActions/bulletList.svg`
+- [x] `/icons/editor_actions/centerAlign.svg`; also: `/icons/expui/editorActions/centerAlign.svg`
+- [x] `/icons/editor_actions/checkmarkList.svg`; also: `/icons/expui/editorActions/checkmarkList.svg`
+- [x] `/icons/editor_actions/Code_span.svg`; also: `/icons/expui/editorActions/codeSpan.svg`
+- [x] `/icons/editor_actions/Header_level_down.svg`; also: `/icons/expui/editorActions/headerLevelDown.svg`
+- [x] `/icons/editor_actions/Header_level_up.svg`; also: `/icons/expui/editorActions/headerLevelUp.svg`
+- [x] `/icons/editor_actions/Italic.svg`; also: `/icons/expui/editorActions/italic.svg`; sister: actions/text/italic
+- [x] `/icons/editor_actions/Link.svg`; also: `/icons/expui/editorActions/link.svg`; sister: actions/network/link
+- [x] `/icons/editor_actions/numberedList.svg`; also: `/icons/expui/editorActions/numberedList.svg`
+- [x] `/icons/editor_actions/rightAlign.svg`; also: `/icons/expui/editorActions/rightAlign.svg`
+- [x] `/icons/editor_actions/Strike_through.svg`; also: `/icons/expui/editorActions/strikeThrough.svg`
+- [x] `/icons/elements/openBlock.svg`; also: `/icons/expui/elements/openBlock.svg`
+- [x] `/icons/elements/openInverse.svg`; also: `/icons/expui/elements/openInverse.svg`
+- [x] `/icons/elements/openMustache.svg`; also: `/icons/expui/elements/openMustache.svg`
+- [x] `/icons/elements/openPartial.svg`; also: `/icons/expui/elements/openPartial.svg`
+- [x] `/icons/elements/openUnescaped.svg`; also: `/icons/expui/elements/openUnescaped.svg`
+- [x] `/icons/endpoint.svg`
+- [x] `/icons/endpointGutter.svg` (12×12)
+- [x] `/icons/entity.svg`; sister: actions/uml/entity
+- [x] `/icons/exception.svg`; sister: actions/uml/exception
+- [x] `/icons/freemarker-icon.svg`; also: `/icons/expui/freemarker.svg`
+- [x] `/icons/goToDeclaration.svg` (12×12)
 
 ## D29: Terminal, web, markup and built-in tools (3 of 5)
 
