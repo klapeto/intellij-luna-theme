@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/function-intercepted.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1451" y="-0.1489" width="1.2903" height="1.2978">
+   <feGaussianBlur stdDeviation="0.8996" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M140.9 92.9 L194.8 39 L265.8 110.5 V182 L212.4 231.5 L140.9 163.3 z" transform="translate(-7.15,-1.55) scale(0.055)" style="fill:#000000;stroke:#000000;stroke-width:14.55;stroke-linejoin:round;stroke-dasharray:21.8 18.2" />
+  </g>
+  <g>
+   <g transform="translate(11.5118,9.7500) scale(0.88682,0.88682) translate(-10.0667,-7.8400)">
+    <g transform="translate(-12.567709)">
+     <path d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-outline">
+   <path d="M140.9 92.9 L194.8 39 L265.8 110.5 V182 L212.4 231.5 L140.9 163.3 z" transform="translate(-7.15,-1.55) scale(0.055)" style="fill:#ffffff;stroke:#990000;stroke-width:14.55;stroke-linejoin:round;stroke-dasharray:21.8 18.2" />
+  </g>
+  <g id="back14-method">
+   <g transform="translate(11.5118,9.7500) scale(0.88682,0.88682) translate(-10.0667,-7.8400)">
+    <g id="back14-method18-layer1" transform="translate(-12.567709)">
+     <path id="back14-method18-path1781" d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#ff794b;fill-opacity:1;stroke:#ff3300;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="back14-method18-path1779" d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#ff3300;fill-opacity:1;stroke:#990000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path id="back14-method18-path1777" d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#990000;fill-opacity:1;stroke:#700000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

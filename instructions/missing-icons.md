@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1148 icons for 4874 IDE paths. The number of D designs is an upper limit: many
+Already done: 1163 icons for 4964 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -158,7 +158,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D46 (done) | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
 | D47 (done) | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
 | D48 (done) | ReSharper: symbols, projects and files (6 of 8) | 43 | 62 |
-| D49 | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
+| D49 (done) | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
 | D50 | ReSharper: symbols, projects and files (8 of 8) | 44 | 82 |
 | D51 | ReSharper: common, inspections and services (1 of 11) | 42 | 64 |
 | D52 | ReSharper: common, inspections and services (2 of 11) | 42 | 64 |
@@ -2137,49 +2137,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D49: ReSharper: symbols, projects and files (7 of 8)
 
-- [ ] `/resharper/PsiServices/Hides.svg`; also: `/resharper/expui/PsiServices/Hides.svg`
-- [ ] `/resharper/PsiServices/HidesAndImplements.svg`; also: `/resharper/expui/PsiServices/HidesAndImplements.svg`
-- [ ] `/resharper/PsiServices/Implements.svg`; also: `/resharper/expui/PsiServices/Implements.svg`
-- [ ] `/resharper/PsiServices/ImplementsOverDefault.svg`; also: `/resharper/PsiServices/ImplementsWithDefault.svg`, `/resharper/expui/PsiServices/ImplementsOverDefault.svg`, `/resharper/expui/PsiServices/ImplementsWithDefault.svg`
-- [ ] `/resharper/PsiServices/Overrides.svg`; also: `/resharper/expui/PsiServices/Overrides.svg`
-- [ ] `/resharper/PsiServices/OverridesAndImplements.svg`; also: `/resharper/expui/PsiServices/OverridesAndImplements.svg`
-- [ ] `/resharper/PsiServices/QuasiImplements.svg`; also: `/resharper/expui/PsiServices/QuasiImplements.svg`
-- [ ] `/resharper/PsiServices/Switch.svg`
-- [ ] `/resharper/PsiServices/TypeConversionHint.svg`
-- [ ] `/resharper/PsiSymbols/AnonymousTypeProperty.svg`; also: `/resharper/expui/PsiSymbols/AnonymousTypeProperty.svg`
-- [ ] `/resharper/PsiSymbols/CppSource.svg`; also: `/resharper/expui/PsiSymbols/CppSource.svg`
-- [ ] `/resharper/PsiSymbols/DynamicMethod.svg`; also: `/resharper/expui/PsiSymbols/DynamicMethod.svg`
-- [ ] `/resharper/PsiSymbols/DynamicProperty.svg`; also: `/resharper/expui/PsiSymbols/DynamicProperty.svg`
-- [ ] `/resharper/PsiSymbols/FileShader.svg`; also: `/resharper/expui/PsiSymbols/FileShader.svg`
-- [ ] `/resharper/PsiSymbols/GlobalFunction.svg`; also: `/resharper/expui/PsiSymbols/GlobalFunction.svg`
-- [ ] `/resharper/PsiSymbols/GlobalVariable.svg`; also: `/resharper/expui/PsiSymbols/GlobalVariable.svg`
-- [ ] `/resharper/PsiSymbols/Glsl.svg`; same name: `/resharper/expui/PsiSymbols/GLSL.svg`
-- [ ] `/resharper/PsiSymbols/Hlsl.svg`; same name: `/resharper/expui/PsiSymbols/HLSL.svg`
-- [ ] `/resharper/PsiSymbols/InterceptedCall.svg`; also: `/resharper/expui/PsiSymbols/InterceptedCall.svg`
-- [ ] `/resharper/PsiSymbols/Macro.svg`; also: `/resharper/expui/PsiSymbols/Macro.svg`
-- [ ] `/resharper/PsiSymbols/ModifiersLambda.svg`; also: `/resharper/expui/PsiSymbols/ModifiersLambda.svg`
-- [ ] `/resharper/PsiSymbols/ModifiersProtected.svg`; also: `/resharper/expui/PsiSymbols/ModifiersProtected.svg`, `/resharper/PsiSymbols/ModifiersProtectedInternal.svg`, `/resharper/expui/PsiSymbols/ModifiersProtectedInternal.svg`
-- [ ] `/resharper/PsiSymbols/ModifiersRead.svg` **[overlay]**; also: `/resharper/expui/PsiSymbols/ModifiersRead.svg`
-- [ ] `/resharper/PsiSymbols/ModifiersReadWrite.svg` **[overlay]**; also: `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg`
-- [ ] `/resharper/PsiSymbols/ModifiersStatic.svg`; also: `/resharper/expui/PsiSymbols/ModifiersStatic.svg`
-- [ ] `/resharper/PsiSymbols/ModifiersVirtual.svg`; also: `/resharper/expui/PsiSymbols/ModifiersVirtual.svg`
-- [ ] `/resharper/PsiSymbols/Operator.svg`; also: `/resharper/expui/PsiSymbols/Operator.svg`, `/resharper/StructuralSearch/Expression.svg`, `/resharper/expui/StructuralSearch/Expression.svg`
-- [ ] `/resharper/PsiSymbols/Pipeline.svg`; also: `/resharper/expui/PsiSymbols/Pipeline.svg`
-- [ ] `/resharper/PsiSymbols/Private.svg`; also: `/resharper/expui/PsiSymbols/Private.svg`
-- [ ] `/resharper/PsiSymbols/Property.svg`; also: `/resharper/expui/PsiSymbols/Property.svg`
-- [ ] `/resharper/PsiSymbols/PropertyWrite.svg`; also: `/resharper/expui/PsiSymbols/PropertyWrite.svg`
-- [ ] `/resharper/PsiSymbols/Protected.svg`; also: `/resharper/expui/PsiSymbols/Protected.svg`
-- [ ] `/resharper/PsiSymbols/Public.svg`; also: `/resharper/expui/PsiSymbols/Public.svg`
-- [ ] `/resharper/PsiSymbols/Reference.svg`; also: `/resharper/expui/PsiSymbols/Reference.svg`
-- [ ] `/resharper/PsiSymbols/ShaderGlsl.svg`; also: `/resharper/expui/PsiSymbols/ShaderGlsl.svg`
-- [ ] `/resharper/PsiSymbols/ShaderHlsl.svg`; also: `/resharper/expui/PsiSymbols/ShaderHlsl.svg`
-- [ ] `/resharper/PsiSymbols/ShaderPass.svg`; also: `/resharper/expui/PsiSymbols/ShaderPass.svg`
-- [ ] `/resharper/PsiSymbols/SubShader.svg`; also: `/resharper/expui/PsiSymbols/SubShader.svg`
-- [ ] `/resharper/PsiSymbols/SymbolUnitTestSet.svg`; also: `/resharper/expui/PsiSymbols/SymbolUnitTestSet.svg`
-- [ ] `/resharper/PsiSymbols/Syntax.svg`; also: `/resharper/expui/PsiSymbols/Syntax.svg`
-- [ ] `/resharper/PsiSymbols/SyntheticsGroup.svg`; also: `/resharper/expui/PsiSymbols/SyntheticsGroup.svg`
-- [ ] `/resharper/PsiSymbols/SyntheticVariable.svg`; also: `/resharper/expui/PsiSymbols/SyntheticVariable.svg`
-- [ ] `/resharper/PsiSymbols/Token.svg`; also: `/resharper/expui/PsiSymbols/Token.svg`
+- [x] `/resharper/PsiServices/Hides.svg`; also: `/resharper/expui/PsiServices/Hides.svg`
+- [x] `/resharper/PsiServices/HidesAndImplements.svg`; also: `/resharper/expui/PsiServices/HidesAndImplements.svg`
+- [x] `/resharper/PsiServices/Implements.svg`; also: `/resharper/expui/PsiServices/Implements.svg`
+- [x] `/resharper/PsiServices/ImplementsOverDefault.svg`; also: `/resharper/PsiServices/ImplementsWithDefault.svg`, `/resharper/expui/PsiServices/ImplementsOverDefault.svg`, `/resharper/expui/PsiServices/ImplementsWithDefault.svg`
+- [x] `/resharper/PsiServices/Overrides.svg`; also: `/resharper/expui/PsiServices/Overrides.svg`
+- [x] `/resharper/PsiServices/OverridesAndImplements.svg`; also: `/resharper/expui/PsiServices/OverridesAndImplements.svg`
+- [x] `/resharper/PsiServices/QuasiImplements.svg`; also: `/resharper/expui/PsiServices/QuasiImplements.svg`
+- [x] `/resharper/PsiServices/Switch.svg`
+- [x] `/resharper/PsiServices/TypeConversionHint.svg`
+- [x] `/resharper/PsiSymbols/AnonymousTypeProperty.svg`; also: `/resharper/expui/PsiSymbols/AnonymousTypeProperty.svg`
+- [x] `/resharper/PsiSymbols/CppSource.svg`; also: `/resharper/expui/PsiSymbols/CppSource.svg`
+- [x] `/resharper/PsiSymbols/DynamicMethod.svg`; also: `/resharper/expui/PsiSymbols/DynamicMethod.svg`
+- [x] `/resharper/PsiSymbols/DynamicProperty.svg`; also: `/resharper/expui/PsiSymbols/DynamicProperty.svg`
+- [x] `/resharper/PsiSymbols/FileShader.svg`; also: `/resharper/expui/PsiSymbols/FileShader.svg`
+- [x] `/resharper/PsiSymbols/GlobalFunction.svg`; also: `/resharper/expui/PsiSymbols/GlobalFunction.svg`
+- [x] `/resharper/PsiSymbols/GlobalVariable.svg`; also: `/resharper/expui/PsiSymbols/GlobalVariable.svg`
+- [x] `/resharper/PsiSymbols/Glsl.svg`; same name: `/resharper/expui/PsiSymbols/GLSL.svg`
+- [x] `/resharper/PsiSymbols/Hlsl.svg`; same name: `/resharper/expui/PsiSymbols/HLSL.svg`
+- [x] `/resharper/PsiSymbols/InterceptedCall.svg`; also: `/resharper/expui/PsiSymbols/InterceptedCall.svg`
+- [x] `/resharper/PsiSymbols/Macro.svg`; also: `/resharper/expui/PsiSymbols/Macro.svg`
+- [x] `/resharper/PsiSymbols/ModifiersLambda.svg`; also: `/resharper/expui/PsiSymbols/ModifiersLambda.svg`
+- [x] `/resharper/PsiSymbols/ModifiersProtected.svg`; also: `/resharper/expui/PsiSymbols/ModifiersProtected.svg`, `/resharper/PsiSymbols/ModifiersProtectedInternal.svg`, `/resharper/expui/PsiSymbols/ModifiersProtectedInternal.svg`
+- [x] `/resharper/PsiSymbols/ModifiersRead.svg` **[overlay]**; also: `/resharper/expui/PsiSymbols/ModifiersRead.svg`
+- [x] `/resharper/PsiSymbols/ModifiersReadWrite.svg` **[overlay]**; also: `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg`
+- [x] `/resharper/PsiSymbols/ModifiersStatic.svg`; also: `/resharper/expui/PsiSymbols/ModifiersStatic.svg`
+- [x] `/resharper/PsiSymbols/ModifiersVirtual.svg`; also: `/resharper/expui/PsiSymbols/ModifiersVirtual.svg`
+- [x] `/resharper/PsiSymbols/Operator.svg`; also: `/resharper/expui/PsiSymbols/Operator.svg`, `/resharper/StructuralSearch/Expression.svg`, `/resharper/expui/StructuralSearch/Expression.svg`
+- [x] `/resharper/PsiSymbols/Pipeline.svg`; also: `/resharper/expui/PsiSymbols/Pipeline.svg`
+- [x] `/resharper/PsiSymbols/Private.svg`; also: `/resharper/expui/PsiSymbols/Private.svg`
+- [x] `/resharper/PsiSymbols/Property.svg`; also: `/resharper/expui/PsiSymbols/Property.svg`
+- [x] `/resharper/PsiSymbols/PropertyWrite.svg`; also: `/resharper/expui/PsiSymbols/PropertyWrite.svg`
+- [x] `/resharper/PsiSymbols/Protected.svg`; also: `/resharper/expui/PsiSymbols/Protected.svg`
+- [x] `/resharper/PsiSymbols/Public.svg`; also: `/resharper/expui/PsiSymbols/Public.svg`
+- [x] `/resharper/PsiSymbols/Reference.svg`; also: `/resharper/expui/PsiSymbols/Reference.svg`
+- [x] `/resharper/PsiSymbols/ShaderGlsl.svg`; also: `/resharper/expui/PsiSymbols/ShaderGlsl.svg`
+- [x] `/resharper/PsiSymbols/ShaderHlsl.svg`; also: `/resharper/expui/PsiSymbols/ShaderHlsl.svg`
+- [x] `/resharper/PsiSymbols/ShaderPass.svg`; also: `/resharper/expui/PsiSymbols/ShaderPass.svg`
+- [x] `/resharper/PsiSymbols/SubShader.svg`; also: `/resharper/expui/PsiSymbols/SubShader.svg`
+- [x] `/resharper/PsiSymbols/SymbolUnitTestSet.svg`; also: `/resharper/expui/PsiSymbols/SymbolUnitTestSet.svg`
+- [x] `/resharper/PsiSymbols/Syntax.svg`; also: `/resharper/expui/PsiSymbols/Syntax.svg`
+- [x] `/resharper/PsiSymbols/SyntheticsGroup.svg`; also: `/resharper/expui/PsiSymbols/SyntheticsGroup.svg`
+- [x] `/resharper/PsiSymbols/SyntheticVariable.svg`; also: `/resharper/expui/PsiSymbols/SyntheticVariable.svg`
+- [x] `/resharper/PsiSymbols/Token.svg`; also: `/resharper/expui/PsiSymbols/Token.svg`
 
 ## D50: ReSharper: symbols, projects and files (8 of 8)
 

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/shader-pass.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back5-back-ball39-u" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.25" style="stop-color:#66ffb3;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#00b36b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00401a;stop-opacity:1" />
+  </radialGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 5.501 3.11 C 3.356 3.11 1.609 4.856 1.609 7 C 1.609 9.144 3.356 10.89 5.501 10.89 C 7.645 10.89 9.39 9.144 9.39 7 C 9.39 4.856 7.645 3.11 5.501 3.11 z " transform="translate(5.0000,5.0000) scale(1.27986,1.27986) translate(-5.5067,-7.0000)" />
+  </clipPath>
+  <radialGradient id="front6-front-ball36-u" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.25" style="stop-color:#66ffb3;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#00b36b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00401a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.0000,5.0000) scale(1.27986,1.27986) translate(-5.5067,-7.0000)">
+     <g>
+      <circle cx="5.5" cy="7" r="3.5" style="fill:#000000;stroke:#000000;stroke-width:0.78134" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.0000,10.0000) scale(1.27986,1.27986) translate(-5.5067,-7.0000)">
+     <g>
+      <circle cx="5.5" cy="7" r="3.5" style="fill:#000000;stroke:#000000;stroke-width:0.78134" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-back-ball">
+   <g transform="translate(5.0000,5.0000) scale(1.27986,1.27986) translate(-5.5067,-7.0000)">
+    <g id="back5-back-ball39-shaded-ball">
+     <circle cx="5.5" cy="7" r="3.5" style="fill:url(#back5-back-ball39-u);stroke:#00401a;stroke-width:0.78134" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 5.501 3.11 C 3.356 3.11 1.609 4.856 1.609 7 C 1.609 9.144 3.356 10.89 5.501 10.89 C 7.645 10.89 9.39 9.144 9.39 7 C 9.39 4.856 7.645 3.11 5.501 3.11 z " transform="translate(-0.5,0.4) translate(10.0000,10.0000) scale(1.27986,1.27986) translate(-5.5067,-7.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front6-front-ball">
+   <g transform="translate(10.0000,10.0000) scale(1.27986,1.27986) translate(-5.5067,-7.0000)">
+    <g id="front6-front-ball36-shaded-ball">
+     <circle cx="5.5" cy="7" r="3.5" style="fill:url(#front6-front-ball36-u);stroke:#00401a;stroke-width:0.78134" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

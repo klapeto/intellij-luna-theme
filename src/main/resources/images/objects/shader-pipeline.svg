@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/shader-pipeline.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4900" />
+  </filter>
+  <radialGradient id="front17-shaded-ball44-u" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.25" style="stop-color:#66ffb3;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#00b36b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00401a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(1.02389,1.02389) translate(-5.5067,-7.0000)">
+     <g>
+      <circle cx="5.5" cy="7" r="3.5" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back16-brackets">
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.4933,-7.5067)">
+    <g id="back16-brackets43-brackets" class="no-shadow">
+     <rect x="1" y="0" width="2" height="15" style="fill:#0066cc;stroke:none" />
+     <rect x="3" y="0" width="2" height="1" style="fill:#0066cc;stroke:none" />
+     <rect x="3" y="14" width="2" height="1" style="fill:#0066cc;stroke:none" />
+     <rect x="12" y="0" width="2" height="15" style="fill:#0066cc;stroke:none" />
+     <rect x="10" y="0" width="2" height="1" style="fill:#0066cc;stroke:none" />
+     <rect x="10" y="14" width="2" height="1" style="fill:#0066cc;stroke:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front17-shaded-ball">
+   <g transform="translate(7.5000,7.5000) scale(1.02389,1.02389) translate(-5.5067,-7.0000)">
+    <g id="front17-shaded-ball44-shaded-ball">
+     <circle cx="5.5" cy="7" r="3.5" style="fill:url(#front17-shaded-ball44-u);stroke:#00401a;stroke-width:0.8" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

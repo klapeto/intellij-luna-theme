@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D49, ReSharper symbols, projects and files 7 of 8: 16 icons, 90 mappings — new, mapping, deleted
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D49"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/variable-globe`, `method-hiding`, `function-intercepted`, `property-anonymous`, `actions/test/unit-tests` (there `actions/code/unit-tests`), `mime/shader-file`, `objects/shader`, `shader-pass`, `shader-pipeline`.
+- **Corner marks, 7:** `emblems/read-mark`, `write-mark`, `read-write-mark` (the arrows of the sister's `variable-read`, `variable-write` and `variable-read-write`), `lambda-mark-top`, `static-mark-top`, `virtual-modifier` (the down arrow of `method-overridden`), `protected-modifier` (the key). Each is in the corner where ReSharper has it.
+- **Corrected:** write access had the green arrow `emblems/arrow-right-mark-top` since D43, but green means read, in ReSharper and in the sister's variable icons. Its 4 paths now show the red `write-mark`; the old mark was used nowhere else and is deleted.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, crisp on the page, blurred elsewhere. None in `function-intercepted`, whose cubes hardly touch. The brackets of `shader-pipeline` are lines and have no outer shadow.
+- **Choices:** a shader is a green shaded ball, as in the sister's `application-x-godot-shader`, instead of ReSharper's checkerboard; GLSL and HLSL share the page with it. "Implements" and "overrides" show the IDE's own pictures for these; where a member does both, the overriding one. "Quasi implements" has two arrows down in ReSharper, so it is the implemented one. Dynamic members show the normal ones. "Switch" shows the exchanged shapes, a macro the hash sign (`#define`), a token the marked word, syntax the same picture as the view menu.
+- **Left out:** nothing.
+- **Changed mappings:** `/resharper/CallHierarchy/Write.svg`, `/resharper/PsiSymbols/ModifiersWrite.svg` and their `expui` twins, see "Corrected".
+- **Mapped:**
+  - `actions/code/function`: `/resharper/PsiSymbols/DynamicMethod.svg`, `/resharper/expui/PsiSymbols/DynamicMethod.svg`
+  - `actions/code/function-globe`: `/resharper/PsiSymbols/GlobalFunction.svg`, `/resharper/expui/PsiSymbols/GlobalFunction.svg`
+  - `actions/code/function-intercepted`: `/resharper/PsiSymbols/InterceptedCall.svg`, `/resharper/expui/PsiSymbols/InterceptedCall.svg`
+  - `actions/code/keyword`: `/resharper/PsiSymbols/Token.svg`, `/resharper/expui/PsiSymbols/Token.svg`
+  - `actions/code/method-hiding`: `/resharper/PsiServices/Hides.svg`, `/resharper/expui/PsiServices/Hides.svg`, `/resharper/PsiServices/HidesAndImplements.svg`, `/resharper/expui/PsiServices/HidesAndImplements.svg`
+  - `actions/code/method-implemented`: `/resharper/PsiServices/QuasiImplements.svg`, `/resharper/expui/PsiServices/QuasiImplements.svg`
+  - `actions/code/method-implementing`: `/resharper/PsiServices/Implements.svg`, `/resharper/expui/PsiServices/Implements.svg`, `/resharper/PsiServices/ImplementsOverDefault.svg`, `/resharper/PsiServices/ImplementsWithDefault.svg`, `/resharper/expui/PsiServices/ImplementsOverDefault.svg`, `/resharper/expui/PsiServices/ImplementsWithDefault.svg`
+  - `actions/code/method-overriding`: `/resharper/PsiServices/Overrides.svg`, `/resharper/expui/PsiServices/Overrides.svg`, `/resharper/PsiServices/OverridesAndImplements.svg`, `/resharper/expui/PsiServices/OverridesAndImplements.svg`
+  - `actions/code/operator`: `/resharper/PsiSymbols/Operator.svg`, `/resharper/expui/PsiSymbols/Operator.svg`, `/resharper/StructuralSearch/Expression.svg`, `/resharper/expui/StructuralSearch/Expression.svg`
+  - `actions/code/property`: `/resharper/PsiSymbols/DynamicProperty.svg`, `/resharper/expui/PsiSymbols/DynamicProperty.svg`, `/resharper/PsiSymbols/Property.svg`, `/resharper/expui/PsiSymbols/Property.svg`
+  - `actions/code/property-anonymous`: `/resharper/PsiSymbols/AnonymousTypeProperty.svg`, `/resharper/expui/PsiSymbols/AnonymousTypeProperty.svg`
+  - `actions/code/type-cast`: `/resharper/PsiServices/TypeConversionHint.svg`
+  - `actions/code/variable-globe`: `/resharper/PsiSymbols/GlobalVariable.svg`, `/resharper/expui/PsiSymbols/GlobalVariable.svg`
+  - `actions/code/variable-violet`: `/resharper/PsiSymbols/SyntheticVariable.svg`, `/resharper/expui/PsiSymbols/SyntheticVariable.svg`
+  - `actions/code/variable-write`: `/resharper/PsiSymbols/PropertyWrite.svg`, `/resharper/expui/PsiSymbols/PropertyWrite.svg`
+  - `actions/object/exchange-positions`: `/resharper/PsiServices/Switch.svg`
+  - `actions/security/lock`: `/resharper/PsiSymbols/Private.svg`, `/resharper/expui/PsiSymbols/Private.svg`
+  - `actions/security/unlock`: `/resharper/PsiSymbols/Public.svg`, `/resharper/expui/PsiSymbols/Public.svg`
+  - `actions/test/unit-tests`: `/resharper/PsiSymbols/SymbolUnitTestSet.svg`, `/resharper/expui/PsiSymbols/SymbolUnitTestSet.svg`
+  - `actions/text/hash-sign`: `/resharper/PsiSymbols/Macro.svg`, `/resharper/expui/PsiSymbols/Macro.svg`
+  - `actions/view/view-syntax`: `/resharper/PsiSymbols/Syntax.svg`, `/resharper/expui/PsiSymbols/Syntax.svg`
+  - `emblems/lambda-mark-top`: `/resharper/PsiSymbols/ModifiersLambda.svg`, `/resharper/expui/PsiSymbols/ModifiersLambda.svg`
+  - `emblems/protected-modifier`: `/resharper/PsiSymbols/ModifiersProtected.svg`, `/resharper/expui/PsiSymbols/ModifiersProtected.svg`, `/resharper/PsiSymbols/ModifiersProtectedInternal.svg`, `/resharper/expui/PsiSymbols/ModifiersProtectedInternal.svg`
+  - `emblems/read-mark`: `/resharper/PsiSymbols/ModifiersRead.svg`, `/resharper/expui/PsiSymbols/ModifiersRead.svg`
+  - `emblems/read-write-mark`: `/resharper/PsiSymbols/ModifiersReadWrite.svg`, `/resharper/expui/PsiSymbols/ModifiersReadWrite.svg`
+  - `emblems/static-mark-top`: `/resharper/PsiSymbols/ModifiersStatic.svg`, `/resharper/expui/PsiSymbols/ModifiersStatic.svg`
+  - `emblems/virtual-modifier`: `/resharper/PsiSymbols/ModifiersVirtual.svg`, `/resharper/expui/PsiSymbols/ModifiersVirtual.svg`
+  - `mime/cpp`: `/resharper/PsiSymbols/CppSource.svg`, `/resharper/expui/PsiSymbols/CppSource.svg`
+  - `mime/document-shortcut`: `/resharper/PsiSymbols/Reference.svg`, `/resharper/expui/PsiSymbols/Reference.svg`
+  - `mime/shader-file`: `/resharper/PsiSymbols/FileShader.svg`, `/resharper/expui/PsiSymbols/FileShader.svg`, `/resharper/PsiSymbols/Glsl.svg`, `/resharper/expui/PsiSymbols/GLSL.svg`, `/resharper/PsiSymbols/Hlsl.svg`, `/resharper/expui/PsiSymbols/HLSL.svg`, `/resharper/PsiSymbols/ShaderGlsl.svg`, `/resharper/expui/PsiSymbols/ShaderGlsl.svg`, `/resharper/PsiSymbols/ShaderHlsl.svg`, `/resharper/expui/PsiSymbols/ShaderHlsl.svg`
+  - `objects/flask`: `/resharper/PsiSymbols/SyntheticsGroup.svg`, `/resharper/expui/PsiSymbols/SyntheticsGroup.svg`
+  - `objects/key`: `/resharper/PsiSymbols/Protected.svg`, `/resharper/expui/PsiSymbols/Protected.svg`
+  - `objects/shader`: `/resharper/PsiSymbols/SubShader.svg`, `/resharper/expui/PsiSymbols/SubShader.svg`
+  - `objects/shader-pass`: `/resharper/PsiSymbols/ShaderPass.svg`, `/resharper/expui/PsiSymbols/ShaderPass.svg`
+  - `objects/shader-pipeline`: `/resharper/PsiSymbols/Pipeline.svg`, `/resharper/expui/PsiSymbols/Pipeline.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no other earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — document-new-from-template — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

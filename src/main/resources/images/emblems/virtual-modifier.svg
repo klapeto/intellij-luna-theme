@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, top-left -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/method-overridden.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1537" y="-0.1409" width="1.3074" height="1.2817">
+   <feGaussianBlur stdDeviation="0.4402" />
+  </filter>
+  <linearGradient id="mark23-arrow27-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="mark23-arrow-shadow-clip">
+   <path d="M 22.142 1.929 A 0.25 0.25 0 0 0 21.965 2.001 L 18.793 5.173 A 0.25 0.25 0 0 0 18.73 5.28 A 0.25 0.25 0 0 0 18.73 5.282 A 0.25 0.25 0 0 0 18.723 5.311 A 0.25 0.25 0 0 0 18.723 5.315 A 0.25 0.25 0 0 0 18.721 5.374 L 18.721 9.493 A 0.25 0.25 0 0 0 18.798 9.675 L 23.006 13.687 A 0.25 0.25 0 0 0 23.011 13.691 A 0.25 0.25 0 0 0 23.028 13.706 A 0.25 0.25 0 0 0 23.033 13.708 A 0.25 0.25 0 0 0 23.059 13.728 A 0.25 0.25 0 0 0 23.061 13.728 A 0.25 0.25 0 0 0 23.087 13.739 A 0.25 0.25 0 0 0 23.109 13.746 A 0.25 0.25 0 0 0 23.122 13.75 A 0.25 0.25 0 0 0 23.125 13.75 A 0.25 0.25 0 0 0 23.155 13.754 A 0.25 0.25 0 0 0 23.16 13.754 A 0.25 0.25 0 0 0 23.26 13.741 A 0.25 0.25 0 0 0 23.293 13.728 A 0.25 0.25 0 0 0 23.321 13.711 A 0.25 0.25 0 0 0 23.372 13.665 L 26.489 10.777 A 0.25 0.25 0 0 0 26.568 10.593 L 26.568 6.396 A 0.25 0.25 0 0 0 26.565 6.352 A 0.25 0.25 0 0 0 26.561 6.328 A 0.25 0.25 0 0 0 26.559 6.319 A 0.25 0.25 0 0 0 26.559 6.317 A 0.25 0.25 0 0 0 26.552 6.295 A 0.25 0.25 0 0 0 26.548 6.286 A 0.25 0.25 0 0 0 26.537 6.264 A 0.25 0.25 0 0 0 26.533 6.256 A 0.25 0.25 0 0 0 26.52 6.236 A 0.25 0.25 0 0 0 26.513 6.229 A 0.25 0.25 0 0 0 26.506 6.223 A 0.25 0.25 0 0 0 26.495 6.21 L 26.491 6.203 A 0.25 0.25 0 0 0 26.478 6.192 L 22.32 2.001 A 0.25 0.25 0 0 0 22.142 1.929 z M 14.569 5 L 14.569 6 L 17.568 6 L 17.568 5 L 14.569 5 z M 12.568 6.999 L 12.568 7.999 L 17.568 7.999 L 17.568 6.999 L 12.568 6.999 z M 13.567 9.001 L 13.567 10.001 L 17.568 10.001 L 17.568 9.001 L 13.567 9.001 z " transform="translate(6.2500,5.2857) scale(0.89286,0.89286) translate(-7.0000,-7.8400) translate(-12.567709)" />
+  </clipPath>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(3.4113,3.7500) scale(0.90726,0.90726) translate(-11.2533,-10.8800)">
+   <g>
+    <g transform="translate(11.2500,10.8750) scale(0.08333,0.08333) translate(-50.0000,-50.5000)">
+     <path d="M32 4 V48 H8 L50 97 L92 48 H68 V4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(3.4113,3.7500) scale(0.90726,0.90726) translate(-11.2533,-10.8800)">
+   <g id="mark23-arrow-shadow" clip-path="url(#mark23-arrow-shadow-clip)" />
+   <g id="mark23-arrow">
+    <g transform="translate(11.2500,10.8750) scale(0.08333,0.08333) translate(-50.0000,-50.5000)">
+     <path d="M32 4 V48 H8 L50 97 L92 48 H68 V4 z" style="fill:url(#mark23-arrow27-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
