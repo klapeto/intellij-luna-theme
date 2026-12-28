@@ -31,6 +31,46 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D71, Python and notebooks 1 of 2: 9 icons, 42 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D71"
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/run/run-next`, `mime/list-package`, `actions/code/package-off`, `actions/code/variable-delete`, `apps/console-python`, `apps/notepad-python`, `apps/notepad-run`, `places/folder-python`.
+- **Picture the sister already had, 1:** `apps/notepad`. It has no `.16.svg` there, so its 16 px version was drawn here from the 48 px master.
+- **Based on:** each SVG names its source.
+- **Shadows:** internal shadows sharp and page-coloured on `list-package`, blurred on the others, to the side where they show.
+- **Choices:** a notebook is the spiral notepad, with the Python sign for `.ipynb` files and a run arrow while it runs; Kotlin notebooks have the plain one. A property's getter, setter and deleter are the blue cube with an arrow or a cross. The marks for private, protected and predefined members are the lock, the key and the ball. "Run and select" is the run arrow with an arrow down, to the next cell. A Python environment and a Python project folder are the folder with the Python sign, the requirements file a list with a package. A package repository is the network folder, a failed one the folder with an exclamation mark. Cython has the Python page, the remote interpreter the remote computer.
+- **Left out:** the logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch (14 paths).
+- **Mapped:**
+  - `actions/code/package`: `/icons/com/jetbrains/python/packaging/packagePipInstalled.svg`
+  - `actions/code/package-add`: `/icons/com/jetbrains/python/packaging/addPackage.svg`
+  - `actions/code/package-off`: `/icons/com/jetbrains/python/packaging/packageGray.svg`
+  - `actions/code/variable-delete`: `/icons/com/jetbrains/python/psi/propertyDeleter.svg`
+  - `actions/code/variable-read`: `/icons/com/jetbrains/python/psi/propertyGetter.svg`
+  - `actions/code/variable-write`: `/icons/com/jetbrains/python/psi/propertySetter.svg`
+  - `actions/refresh/refresh-arrows`: `/icons/com/jetbrains/python/packaging/changeVersion.svg`
+  - `actions/run/run-next`: `/icons/actions/runAndSelect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndSelect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndSelect.svg`
+  - `actions/sort/queue`: `/icons/com/jetbrains/pythonCore/python/commandQueue.svg`, `/icons/com/jetbrains/pythonCore/python/expui/commandQueue.svg`
+  - `actions/table/table-view`: `/icons/com/jetbrains/pythonCore/python/DataView.svg`, `/icons/com/jetbrains/pythonCore/python/expui/sciView.svg`, `/icons/com/jetbrains/pythonCore/python/expui/sciView@20x20.svg`
+  - `actions/test/unit-test`: `/icons/com/jetbrains/pythonCore/python/pythonTests.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonTests.svg`
+  - `apps/console-python`: `/icons/com/jetbrains/pythonCore/python/pythonConsole.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsole.svg`, `/icons/com/jetbrains/pythonCore/python/pythonConsoleToolWindow.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow@20x20.svg`
+  - `apps/notepad`: `/icons/fileIcon.svg`, `/icons/fileIconGreyKotlin.svg`
+  - `apps/notepad-python`: `/icons/com/jetbrains/python/psi/iPythonNotebook.svg`
+  - `apps/notepad-run`: `/icons/fileIconRunning.svg`
+  - `apps/remote-desktop`: `/icons/com/jetbrains/pythonCore/python/RemoteInterpreter.svg`, `/icons/com/jetbrains/pythonCore/python/expui/remoteInterpreter.svg`
+  - `emblems/ball-mark-left`: `/icons/com/jetbrains/python/psi/nodes/cyan-dot.svg`
+  - `emblems/private-modifier`: `/icons/com/jetbrains/python/psi/nodes/lock.svg`
+  - `emblems/protected-modifier`: `/icons/com/jetbrains/python/psi/nodes/red-inv-triangle.svg`
+  - `mime/document-shortcut`: `/icons/com/jetbrains/pythonCore/python/referencedFile.svg`
+  - `mime/list-package`: `/icons/com/intellij/python/requirements/expui/requirements.svg`
+  - `mime/python`: `/icons/com/jetbrains/pythonCore/cython/cythonFile.svg`
+  - `mime/toml`: `/icons/com/intellij/python/pyproject/expui/toml.svg`
+  - `places/folder-important`: `/icons/com/jetbrains/python/packaging/repositoryFailed.svg`
+  - `places/folder-network`: `/icons/com/jetbrains/python/packaging/repository.svg`
+  - `places/folder-python`: `/icons/com/jetbrains/pythonCore/python/condaenv.svg`, `/icons/com/jetbrains/pythonCore/python/expui/condaEnv.svg`, `/icons/com/jetbrains/pythonCore/python/pythonClosed.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonClosed.svg`, `/icons/com/intellij/python/pyproject/expui/model/pyProjectModule.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all nine compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D70, JavaScript, TypeScript and Node.js 3 of 3: 7 icons, 25 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

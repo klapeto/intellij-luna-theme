@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1321 icons for 6173 IDE paths. The number of D designs is an upper limit: many
+Already done: 1330 icons for 6215 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -79,6 +79,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React | 13 |
 | Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
+| Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -189,7 +190,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D68 (done) | JavaScript, TypeScript and Node.js (1 of 3) | 22 | 31 |
 | D69 (done) | JavaScript, TypeScript and Node.js (2 of 3) | 21 | 32 |
 | D70 (done) | JavaScript, TypeScript and Node.js (3 of 3) | 22 | 25 |
-| D71 | Python and notebooks (1 of 2) | 39 | 56 |
+| D71 (done) | Python and notebooks (1 of 2) | 29 | 42 |
 | D72 | Python and notebooks (2 of 2) | 39 | 61 |
 | D73 | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 44 | 80 |
 | D74 | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 45 | 81 |
@@ -2953,45 +2954,35 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D71: Python and notebooks (1 of 2)
 
-- [ ] `/icons/actions/runAndSelect.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndSelect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndSelect.svg`
-- [ ] `/icons/com/intellij/python/community/system/providers/expui/asdf.svg`
-- [ ] `/icons/com/intellij/python/community/system/providers/expui/homebrew.svg`
-- [ ] `/icons/com/intellij/python/community/system/providers/expui/pyenv.svg`
-- [ ] `/icons/com/intellij/python/pyproject/expui/model/preview/poetry.svg`; same name: `/icons/intellij/python/community/impl/poetry/common/expui/poetry.svg`
-- [ ] `/icons/com/intellij/python/pyproject/expui/toml.svg`
-- [ ] `/icons/com/intellij/python/requirements/expui/requirements.svg`
-- [ ] `/icons/com/jetbrains/python/packaging/addPackage.svg`
-- [ ] `/icons/com/jetbrains/python/packaging/changeVersion.svg`
-- [ ] `/icons/com/jetbrains/python/packaging/packageGray.svg`
-- [ ] `/icons/com/jetbrains/python/packaging/packagePipInstalled.svg`
-- [ ] `/icons/com/jetbrains/python/packaging/repository.svg`
-- [ ] `/icons/com/jetbrains/python/packaging/repositoryFailed.svg`
-- [ ] `/icons/com/jetbrains/python/psi/iPythonNotebook.svg`
-- [ ] `/icons/com/jetbrains/python/psi/nodes/cyan-dot.svg`
-- [ ] `/icons/com/jetbrains/python/psi/nodes/lock.svg` **[overlay]**; sister: actions/security/lock
-- [ ] `/icons/com/jetbrains/python/psi/nodes/red-inv-triangle.svg`
-- [ ] `/icons/com/jetbrains/python/psi/propertyDeleter.svg`
-- [ ] `/icons/com/jetbrains/python/psi/propertyGetter.svg`
-- [ ] `/icons/com/jetbrains/python/psi/propertySetter.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/cython/cythonFile.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/commandQueue.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/commandQueue.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/condaenv.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/condaEnv.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/DataView.svg` (13×13); also: `/icons/com/jetbrains/pythonCore/python/expui/sciView.svg`, `/icons/com/jetbrains/pythonCore/python/expui/sciView@20x20.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/origami.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/pythonClosed.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/pythonClosed.svg`, `/icons/com/intellij/python/pyproject/expui/model/pyProjectModule.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/pythonConsole.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/pythonConsole.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/pythonConsoleToolWindow.svg` (13×13); also: `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow@20x20.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/pythonTests.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/pythonTests.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/referencedFile.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/RemoteInterpreter.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/remoteInterpreter.svg`
-- [ ] `/icons/dataframes/numPy.svg`; also: `/icons/com/jetbrains/pythonCore/python/numPy.svg`
-- [ ] `/icons/dataframes/pandas.svg`; also: `/icons/com/jetbrains/pythonCore/python/pandas.svg`
-- [ ] `/icons/dataframes/polars.svg`; also: `/icons/com/jetbrains/pythonCore/python/polars.svg`
-- [ ] `/icons/dataframes/pyTorch.svg`
-- [ ] `/icons/evo.svg`
-- [ ] `/icons/fileIcon.svg`
-- [ ] `/icons/fileIconGreyKotlin.svg`
-- [ ] `/icons/fileIconRunning.svg`
+- [x] `/icons/actions/runAndSelect.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndSelect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndSelect.svg`
+- [x] `/icons/com/intellij/python/pyproject/expui/toml.svg`
+- [x] `/icons/com/intellij/python/requirements/expui/requirements.svg`
+- [x] `/icons/com/jetbrains/python/packaging/addPackage.svg`
+- [x] `/icons/com/jetbrains/python/packaging/changeVersion.svg`
+- [x] `/icons/com/jetbrains/python/packaging/packageGray.svg`
+- [x] `/icons/com/jetbrains/python/packaging/packagePipInstalled.svg`
+- [x] `/icons/com/jetbrains/python/packaging/repository.svg`
+- [x] `/icons/com/jetbrains/python/packaging/repositoryFailed.svg`
+- [x] `/icons/com/jetbrains/python/psi/iPythonNotebook.svg`
+- [x] `/icons/com/jetbrains/python/psi/nodes/cyan-dot.svg`
+- [x] `/icons/com/jetbrains/python/psi/nodes/lock.svg` **[overlay]**; sister: actions/security/lock
+- [x] `/icons/com/jetbrains/python/psi/nodes/red-inv-triangle.svg`
+- [x] `/icons/com/jetbrains/python/psi/propertyDeleter.svg`
+- [x] `/icons/com/jetbrains/python/psi/propertyGetter.svg`
+- [x] `/icons/com/jetbrains/python/psi/propertySetter.svg`
+- [x] `/icons/com/jetbrains/pythonCore/cython/cythonFile.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/commandQueue.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/commandQueue.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/condaenv.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/condaEnv.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/DataView.svg` (13×13); also: `/icons/com/jetbrains/pythonCore/python/expui/sciView.svg`, `/icons/com/jetbrains/pythonCore/python/expui/sciView@20x20.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/pythonClosed.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/pythonClosed.svg`, `/icons/com/intellij/python/pyproject/expui/model/pyProjectModule.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/pythonConsole.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/pythonConsole.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/pythonConsoleToolWindow.svg` (13×13); also: `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow.svg`, `/icons/com/jetbrains/pythonCore/python/expui/pythonConsoleToolWindow@20x20.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/pythonTests.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/pythonTests.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/referencedFile.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/RemoteInterpreter.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/remoteInterpreter.svg`
+- [x] `/icons/fileIcon.svg`
+- [x] `/icons/fileIconGreyKotlin.svg`
+- [x] `/icons/fileIconRunning.svg`
 
 ## D72: Python and notebooks (2 of 2)
 

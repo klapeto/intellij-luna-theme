@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/places/folder-python.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1446" y="-0.1495" width="1.2891" height="1.2991">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back13-folder42-linearGradient1">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="back13-folder42-stop1" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" id="back13-folder42-stop2" />
+  </linearGradient>
+  <linearGradient id="back13-folder42-linearGradient99492">
+   <stop style="stop-color:#d3a03a;stop-opacity:1" offset="0" id="back13-folder42-stop99488" />
+   <stop style="stop-color:#f8c55f;stop-opacity:1" offset="1" id="back13-folder42-stop99490" />
+  </linearGradient>
+  <linearGradient id="back13-folder42-linearGradient70027">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back13-folder42-stop70023" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back13-folder42-stop70025" />
+  </linearGradient>
+  <linearGradient id="back13-folder42-linearGradient17863">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back13-folder42-stop17859" />
+   <stop style="stop-color:#ffd46e;stop-opacity:1" offset="0.5" id="back13-folder42-stop30484" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back13-folder42-stop17861" />
+  </linearGradient>
+  <linearGradient xlink:href="#back13-folder42-linearGradient17863" id="back13-folder42-linearGradient17865" x1="-3.932291" y1="12.5" x2="-3.932291" y2="4.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#back13-folder42-linearGradient70027" id="back13-folder42-linearGradient70029" x1="-1.432291" y1="15.5" x2="-1.432291" y2="11.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(22,-3)" />
+  <linearGradient xlink:href="#back13-folder42-linearGradient99492" id="back13-folder42-linearGradient99494" x1="7.067709" y1="12.5" x2="7.067709" y2="8.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#back13-folder42-linearGradient1" id="back13-folder42-linearGradient2" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" gradientUnits="userSpaceOnUse" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 14.569 1.999 L 14.569 2.999 L 13.567 2.999 L 13.567 4.001 L 12.567 4.001 L 12.567 5.5 L 12.567 13 L 13.567 13 L 13.567 14 L 16.068 14 L 25.567 14 L 26.567 14 L 26.567 13.5 L 26.569 13.5 L 26.569 13 L 27.569 13 L 27.569 6 L 25.567 6 L 25.567 4.001 L 21.069 4.001 L 20.005 4.001 L 19.567 4.001 L 19.567 2.999 L 18.567 2.999 L 18.567 1.999 L 14.569 1.999 z " transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000) translate(-12.567709)" />
+  </clipPath>
+  <linearGradient id="front14-python39-n" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#80bfff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a5c99;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front14-python39-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffee80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffbf00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000)">
+     <g transform="translate(-12.567709)">
+      <path d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" style="fill:#000000;stroke-width:0.1;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.6213,10.0000) scale(0.90970,0.90970) translate(-7.4533,-9.0800)">
+     <g>
+      <g transform="translate(2.7,4.2) scale(0.093)">
+       <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:#000000;stroke:#000000;stroke-width:5.38" />
+       <g transform="rotate(180 51 52.5)">
+        <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:#000000;stroke:#000000;stroke-width:5.38" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-folder">
+   <g transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000)">
+    <g id="back13-folder42-layer1" transform="translate(-12.567709)">
+     <path id="back13-folder42-path50157" style="fill:url(#back13-folder42-linearGradient17865);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" />
+     <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 19.567709,5.5 h 5.5" id="back13-folder42-path50009" />
+     <path id="back13-folder42-rect51881" style="fill:url(#back13-folder42-linearGradient70029);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" />
+     <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 16.067709,7.5 v 6" id="back13-folder42-path90149" />
+     <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,7.5 v 6" id="back13-folder42-path90149-3" />
+     <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.067709,7.5 h 12" id="back13-folder42-path84301" />
+     <path style="fill:none;stroke:url(#back13-folder42-linearGradient99494);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.067709,6.5 v 7" id="back13-folder42-path99486" />
+     <rect style="fill:#ffe680;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back13-folder42-rect109807" width="1" height="1" x="24.567709" y="7" />
+     <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back13-folder42-rect1-3-6" width="1" height="1" x="18.567709" y="4" />
+     <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back13-folder42-rect1-3-6-6" width="1" height="1" x="13.567709" y="4" />
+     <path id="back13-folder42-rect1-3-0" style="fill:#ffffff" d="m 14.567709,3 h 4 v 1 h -4 z" />
+     <path id="back13-folder42-rect1" style="fill:url(#back13-folder42-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 50 -0.694 C 39.642 -0.694 33.332 1.361 29.592 5.101 C 25.852 8.84 25.321 13.782 25.321 18.006 L 25.321 29.318 L 18.003 29.318 C 11.256 29.318 6.18 32.359 3.251 36.752 C 0.323 41.144 -0.697 46.653 -0.697 52.011 C -0.697 58.31 0.313 64.028 3.112 68.449 C 5.912 72.869 10.777 75.698 17.01 75.698 L 25.321 75.698 L 25.321 87.01 C 25.321 92.727 27.819 97.774 32.478 100.977 C 37.136 104.18 43.672 105.686 52.009 105.686 C 62.367 105.686 68.654 103.632 72.394 99.892 C 76.133 96.152 76.688 91.234 76.688 87.01 L 76.688 75.698 L 84.006 75.698 C 90.753 75.698 95.806 72.634 98.735 68.241 C 101.663 63.848 102.682 58.363 102.682 53.004 C 102.682 46.705 101.696 40.987 98.896 36.567 C 96.097 32.146 91.232 29.318 84.999 29.318 L 76.688 29.318 L 76.688 18.006 C 76.688 12.288 74.189 7.241 69.531 4.039 C 64.872 0.836 58.336 -0.694 50 -0.694 z M 73.317 43.516 L 73.317 44.993 C 73.317 51.424 67.644 56.305 60.989 56.305 L 40.004 56.305 C 35.392 56.305 31.359 58.307 28.692 61.5 L 28.692 59.999 C 28.692 53.568 34.342 48.687 40.997 48.687 L 62.005 48.687 C 66.617 48.687 70.65 46.708 73.317 43.516 z " transform="translate(-0.5,0.4) translate(10.6213,10.0000) scale(0.90970,0.90970) translate(-7.4533,-9.0800) translate(2.7,4.2) scale(0.093)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front14-python">
+   <g transform="translate(10.6213,10.0000) scale(0.90970,0.90970) translate(-7.4533,-9.0800)">
+    <g id="front14-python39-python">
+     <g transform="translate(2.7,4.2) scale(0.093)">
+      <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:url(#front14-python39-n);stroke:#0d3359;stroke-width:5.38" />
+      <circle cx="38" cy="14" r="6" style="fill:#ffffff;stroke:none;stroke-width:0" />
+      <g transform="rotate(180 51 52.5)">
+       <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:url(#front14-python39-w);stroke:#996600;stroke-width:5.38" />
+       <circle cx="38" cy="14" r="6" style="fill:#ffffff;stroke:none;stroke-width:0" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
