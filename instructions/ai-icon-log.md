@@ -31,6 +31,53 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D82, dotMemory, dotTrace and dotCover 1 of 10: 3 icons, 57 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D82"
+- **New designs, 3:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `status/security/shield-cancel`, `actions/code/annotation-cancel`, `actions/edit/filter-new`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the sign in front, to the lower left; to the lower right under the spark of `filter-new`, which sits in the upper left. `annotation-cancel` has the blurred one too, like `annotation-warning`: its page is smaller than the usual one, and the page-coloured shadow stuck out below it.
+- **Choices:** the tree of a coverage report shows the same symbols as ReSharper's code symbols. Coverage is the shield, as in its tool window; a failed summary has the red cross, a good one the checkmark. A symbol's own coverage is the plain shield. The root of a solution is the solution, other roots the folder with an assembly. Continuous testing is the icon for running again by itself.
+- **Mapped:**
+  - `actions/code/annotation`: `/resharper/DotCover/FilterEditorAttribute.svg`
+  - `actions/code/annotation-cancel`: `/resharper/DotCover/FilterEditorExcludeByAttribute.svg`
+  - `actions/code/brackets`: `/resharper/DotCover/CoverageTreeNodeNamespace.svg`
+  - `actions/code/class`: `/resharper/DotCover/CoverageTreeNodeClass.svg`, `/resharper/DotCover/FilterEditorClass.svg`
+  - `actions/code/constructor`: `/resharper/DotCover/CoverageTreeNodeConstructor.svg`, `/resharper/expui/DotCover/CoverageTreeNodeConstructor.svg`
+  - `actions/code/event`: `/resharper/DotCover/CoverageTreeNodeEvent.svg`
+  - `actions/code/extension-method`: `/resharper/DotCover/CoverageTreeNodeExtensionMethod.svg`
+  - `actions/code/function`: `/resharper/DotCover/CoverageTreeNodeMethod.svg`
+  - `actions/code/function-home`: `/resharper/DotCover/CoverageTreeNodeLocalFunction.svg`, `/resharper/expui/DotCover/CoverageTreeNodeLocalFunction.svg`
+  - `actions/code/project`: `/resharper/DotCover/CoverageTreeNodeProject.svg`
+  - `actions/code/property`: `/resharper/DotCover/CoverageTreeNodeProperty.svg`
+  - `actions/code/solution`: `/resharper/DotCover/CoverageTreeNodeSolutionRoot.svg`
+  - `actions/code/struct`: `/resharper/DotCover/CoverageTreeNodeStruct.svg`
+  - `actions/edit/delete`: `/resharper/DotCover/FilterEditorRemove.svg`
+  - `actions/edit/edit`: `/resharper/DotCover/OptionsEditor.svg`
+  - `actions/edit/filter-new`: `/resharper/DotCover/FilterEditorCreate.svg`
+  - `actions/player/pause`: `/resharper/DotCover/ContinuousTestingPause.svg`, `/resharper/expui/DotCover/ContinuousTestingPause.svg`
+  - `actions/run/rerun-auto`: `/resharper/DotCover/OptionsContinuousTesting.svg`
+  - `actions/symbols/add`: `/resharper/DotCover/FilterEditorInclude.svg`
+  - `actions/symbols/cancel`: `/resharper/DotCover/FilterEditorExclude.svg`
+  - `actions/symbols/error`: `/resharper/DotCover/FilterEditorError.svg`, `/resharper/DotCover/NotificationsError.svg`
+  - `actions/symbols/information`: `/resharper/DotCover/FilterEditorInfo.svg`, `/resharper/DotCover/NotificationsInfo.svg`
+  - `actions/symbols/warning`: `/resharper/DotCover/NotificationsWarning.svg`
+  - `actions/test/coverage`: `/resharper/DotCover/CodeInsightsNeutral.svg`, `/resharper/DotCover/CoverageToolWindow.svg`, `/resharper/DotCover/CoverageTreeNodeOwnCoverage.svg`, `/resharper/DotCover/DocumentSummaryNeutral.svg`, `/resharper/expui/DotCover/DocumentSummaryNeutral.svg`
+  - `emblems/internal-mark`: `/resharper/DotCover/CoverageTreeNodeModifierInternal.svg`
+  - `emblems/private-modifier`: `/resharper/DotCover/CoverageTreeNodeModifierPrivate.svg`
+  - `emblems/protected-modifier`: `/resharper/DotCover/CoverageTreeNodeModifierProtected.svg`, `/resharper/DotCover/CoverageTreeNodeModifierProtectedInternal.svg`
+  - `emblems/static-mark`: `/resharper/DotCover/CoverageTreeNodeModifierStatic.svg`
+  - `mime/assembly-file`: `/resharper/DotCover/CoverageTreeNodeAssembly.svg`, `/resharper/DotTraceCore/PlainListGroupByAssembly.svg`, `/resharper/expui/DotCover/CoverageTreeNodeAssembly.svg`, `/resharper/expui/DotTraceCore/PlainListGroupByAssembly.svg`, `/resharper/DotCover/FilterEditorAssembly.svg`
+  - `objects/flame`: `/icons/flame.svg`, `/icons/expui/flame.svg`, `/resharper/DpaCore/Flame.svg`, `/resharper/expui/DpaCore/Flame.svg`
+  - `places/folder`: `/resharper/CodeCompletion/Abbreviation.svg`, `/resharper/DotCover/CoverageTreeNodeSolutionFolder.svg`
+  - `places/folder-assembly`: `/resharper/DotCover/CoverageTreeNodeRegularRoot.svg`
+  - `status/security/security-high`: `/resharper/DotCover/DocumentSummarySuccess.svg`, `/resharper/expui/DotCover/DocumentSummarySuccess.svg`
+  - `status/security/security-low`: `/resharper/DotCover/DocumentSummaryFailure.svg`, `/resharper/expui/DotCover/DocumentSummaryFailure.svg`
+  - `status/security/shield-cancel`: `/resharper/DotCover/CoverageAnalysisUnavailable.svg`, `/resharper/expui/DotCover/CoverageAnalysisUnavailable.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D81, Unity, Godot and game development: 16 icons, 67 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

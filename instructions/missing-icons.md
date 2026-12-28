@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1441 icons for 6874 IDE paths. The number of D designs is an upper limit: many
+Already done: 1444 icons for 6931 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -210,7 +210,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D79 (done) | JPA (1 of 2) | 25 | 50 |
 | D80 (done) | JPA (2 of 2) | 26 | 57 |
 | D81 (done) | Unity, Godot and game development | 35 | 67 |
-| D82 | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
+| D82 (done) | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
 | D83 | dotMemory, dotTrace and dotCover (2 of 10) | 43 | 61 |
 | D84 | dotMemory, dotTrace and dotCover (3 of 10) | 43 | 57 |
 | D85 | dotMemory, dotTrace and dotCover (4 of 10) | 43 | 44 |
@@ -3353,48 +3353,48 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D82: dotMemory, dotTrace and dotCover (1 of 10)
 
-- [ ] `/icons/flame.svg` (14×14); also: `/icons/expui/flame.svg`, `/resharper/DpaCore/Flame.svg`, `/resharper/expui/DpaCore/Flame.svg`
-- [ ] `/resharper/CodeCompletion/Abbreviation.svg`; also: `/resharper/DotCover/CoverageTreeNodeSolutionFolder.svg`
-- [ ] `/resharper/DotCover/CodeInsightsNeutral.svg`
-- [ ] `/resharper/DotCover/ContinuousTestingPause.svg`; also: `/resharper/expui/DotCover/ContinuousTestingPause.svg`
-- [ ] `/resharper/DotCover/CoverageAnalysisUnavailable.svg`; also: `/resharper/expui/DotCover/CoverageAnalysisUnavailable.svg`
-- [ ] `/resharper/DotCover/CoverageToolWindow.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeAssembly.svg`; also: `/resharper/DotTraceCore/PlainListGroupByAssembly.svg`, `/resharper/expui/DotCover/CoverageTreeNodeAssembly.svg`, `/resharper/expui/DotTraceCore/PlainListGroupByAssembly.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeClass.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeConstructor.svg`; also: `/resharper/expui/DotCover/CoverageTreeNodeConstructor.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeEvent.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeExtensionMethod.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeLocalFunction.svg`; also: `/resharper/expui/DotCover/CoverageTreeNodeLocalFunction.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeMethod.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeModifierInternal.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeModifierPrivate.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeModifierProtected.svg`; also: `/resharper/DotCover/CoverageTreeNodeModifierProtectedInternal.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeModifierStatic.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeNamespace.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeOwnCoverage.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeProject.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeProperty.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeRegularRoot.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeSolutionRoot.svg`
-- [ ] `/resharper/DotCover/CoverageTreeNodeStruct.svg`
-- [ ] `/resharper/DotCover/DocumentSummaryFailure.svg`; also: `/resharper/expui/DotCover/DocumentSummaryFailure.svg`
-- [ ] `/resharper/DotCover/DocumentSummaryNeutral.svg`; also: `/resharper/expui/DotCover/DocumentSummaryNeutral.svg`
-- [ ] `/resharper/DotCover/DocumentSummarySuccess.svg`; also: `/resharper/expui/DotCover/DocumentSummarySuccess.svg`
-- [ ] `/resharper/DotCover/FilterEditorAssembly.svg`
-- [ ] `/resharper/DotCover/FilterEditorAttribute.svg`
-- [ ] `/resharper/DotCover/FilterEditorClass.svg`
-- [ ] `/resharper/DotCover/FilterEditorCreate.svg`
-- [ ] `/resharper/DotCover/FilterEditorError.svg`
-- [ ] `/resharper/DotCover/FilterEditorExclude.svg`
-- [ ] `/resharper/DotCover/FilterEditorExcludeByAttribute.svg`
-- [ ] `/resharper/DotCover/FilterEditorInclude.svg`
-- [ ] `/resharper/DotCover/FilterEditorInfo.svg`
-- [ ] `/resharper/DotCover/FilterEditorRemove.svg`
-- [ ] `/resharper/DotCover/NotificationsError.svg`
-- [ ] `/resharper/DotCover/NotificationsInfo.svg`
-- [ ] `/resharper/DotCover/NotificationsWarning.svg`
-- [ ] `/resharper/DotCover/OptionsContinuousTesting.svg`
-- [ ] `/resharper/DotCover/OptionsEditor.svg`
+- [x] `/icons/flame.svg` (14×14); also: `/icons/expui/flame.svg`, `/resharper/DpaCore/Flame.svg`, `/resharper/expui/DpaCore/Flame.svg`
+- [x] `/resharper/CodeCompletion/Abbreviation.svg`; also: `/resharper/DotCover/CoverageTreeNodeSolutionFolder.svg`
+- [x] `/resharper/DotCover/CodeInsightsNeutral.svg`
+- [x] `/resharper/DotCover/ContinuousTestingPause.svg`; also: `/resharper/expui/DotCover/ContinuousTestingPause.svg`
+- [x] `/resharper/DotCover/CoverageAnalysisUnavailable.svg`; also: `/resharper/expui/DotCover/CoverageAnalysisUnavailable.svg`
+- [x] `/resharper/DotCover/CoverageToolWindow.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeAssembly.svg`; also: `/resharper/DotTraceCore/PlainListGroupByAssembly.svg`, `/resharper/expui/DotCover/CoverageTreeNodeAssembly.svg`, `/resharper/expui/DotTraceCore/PlainListGroupByAssembly.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeClass.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeConstructor.svg`; also: `/resharper/expui/DotCover/CoverageTreeNodeConstructor.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeEvent.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeExtensionMethod.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeLocalFunction.svg`; also: `/resharper/expui/DotCover/CoverageTreeNodeLocalFunction.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeMethod.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeModifierInternal.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeModifierPrivate.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeModifierProtected.svg`; also: `/resharper/DotCover/CoverageTreeNodeModifierProtectedInternal.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeModifierStatic.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeNamespace.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeOwnCoverage.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeProject.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeProperty.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeRegularRoot.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeSolutionRoot.svg`
+- [x] `/resharper/DotCover/CoverageTreeNodeStruct.svg`
+- [x] `/resharper/DotCover/DocumentSummaryFailure.svg`; also: `/resharper/expui/DotCover/DocumentSummaryFailure.svg`
+- [x] `/resharper/DotCover/DocumentSummaryNeutral.svg`; also: `/resharper/expui/DotCover/DocumentSummaryNeutral.svg`
+- [x] `/resharper/DotCover/DocumentSummarySuccess.svg`; also: `/resharper/expui/DotCover/DocumentSummarySuccess.svg`
+- [x] `/resharper/DotCover/FilterEditorAssembly.svg`
+- [x] `/resharper/DotCover/FilterEditorAttribute.svg`
+- [x] `/resharper/DotCover/FilterEditorClass.svg`
+- [x] `/resharper/DotCover/FilterEditorCreate.svg`
+- [x] `/resharper/DotCover/FilterEditorError.svg`
+- [x] `/resharper/DotCover/FilterEditorExclude.svg`
+- [x] `/resharper/DotCover/FilterEditorExcludeByAttribute.svg`
+- [x] `/resharper/DotCover/FilterEditorInclude.svg`
+- [x] `/resharper/DotCover/FilterEditorInfo.svg`
+- [x] `/resharper/DotCover/FilterEditorRemove.svg`
+- [x] `/resharper/DotCover/NotificationsError.svg`
+- [x] `/resharper/DotCover/NotificationsInfo.svg`
+- [x] `/resharper/DotCover/NotificationsWarning.svg`
+- [x] `/resharper/DotCover/OptionsContinuousTesting.svg`
+- [x] `/resharper/DotCover/OptionsEditor.svg`
 
 ## D83: dotMemory, dotTrace and dotCover (2 of 10)
 
