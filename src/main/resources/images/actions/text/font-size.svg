@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/text/font-size.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="whole22-linearGradient1169">
+   <stop id="whole22-stop1165" offset="0" style="stop-color:#25b20e;stop-opacity:1" />
+   <stop style="stop-color:#6cc22f;stop-opacity:1" offset="0.5" id="whole22-stop1175" />
+   <stop id="whole22-stop1167" offset="1" style="stop-color:#8bd16b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="whole22-linearGradient1055">
+   <stop style="stop-color:#0164c9;stop-opacity:1" offset="0" id="whole22-stop1051" />
+   <stop id="whole22-stop1057" offset="0.5" style="stop-color:#0173d8;stop-opacity:1" />
+   <stop style="stop-color:#4cacf9;stop-opacity:1" offset="1" id="whole22-stop1053" />
+  </linearGradient>
+  <linearGradient id="whole22-linearGradient878">
+   <stop id="whole22-stop874" offset="0" style="stop-color:#0167cc;stop-opacity:1" />
+   <stop id="whole22-stop876" offset="1" style="stop-color:#0699fd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(-7.2760418)" gradientUnits="userSpaceOnUse" y2="6.7463374" x2="13.027307" y1="6.7468753" x1="16.668751" id="whole22-linearGradient880" xlink:href="#whole22-linearGradient878" />
+  <linearGradient gradientTransform="translate(3.5763945,5.2763542)" gradientUnits="userSpaceOnUse" y2="-2.778125" x2="2.9104171" y1="0.39687502" x1="4.3656254" id="whole22-linearGradient1286" xlink:href="#whole22-linearGradient1055" />
+  <linearGradient gradientTransform="translate(4.8867112,4.47823)" xlink:href="#whole22-linearGradient1169" id="whole22-linearGradient1286-1" x1="4.3656254" y1="0.39687502" x2="2.9104171" y2="-2.778125" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.05859,0.05859) translate(-128.0000,-128.0000)">
+   <g id="whole22-layer1" transform="translate(-12.567709)">
+    <g transform="matrix(40.370603,0,0,40.370603,-158.83614,-45.748942)" id="whole22-g1341">
+     <path d="m 7.6250552,1.9683057 -0.635815,1.425218 -0.00495,0.7901507 h 1.610755 l 0.277502,0.6330363 h -0.402062 v 0.1307414 h 0.458886 0.351917 0.7746298 V 4.8167107 H 9.5515532 L 8.1402692,1.5926181 7.9681872,1.1993604 Z m 0.172073,0.3932576 0.617017,1.4086996 h -1.245402 z" style="fill:url(#whole22-linearGradient1286-1);fill-opacity:1;stroke:#019901;stroke-width:0.132292;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="whole22-rect917-7-8" />
+     <path id="whole22-rect917-7" style="fill:url(#whole22-linearGradient1286);fill-opacity:1;stroke:#013499;stroke-width:0.132292;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 6.3147382,2.7664299 -1.2707236,2.848405 h -0.267167 v 0.1307414 h 0.2087727 0.3477798 0.502295 V 5.6148349 H 5.3917975 L 5.673951,4.9817986 H 7.2847052 L 7.5622079,5.6148349 H 7.1601651 V 5.7455763 H 7.6190518 7.9709682 8.7455981 V 5.6148349 H 8.2412361 L 6.8299526,2.3907423 6.6578703,1.9974846 Z M 6.4868116,3.1596875 7.1038284,4.5683872 H 5.8584262 Z" />
+     <path style="fill:url(#whole22-linearGradient880);fill-opacity:1;stroke:#013ea3;stroke-width:0.132292;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 6.3500005,6.6145833 V 6.0854166 l -0.793751,0.6614586 0.793751,0.6614583 V 6.8791668 H 8.7312506 V 7.4083335 L 9.5249996,6.7468752 8.7312506,6.0854168 V 6.6145833 H 6.3500005" id="whole22-path872" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

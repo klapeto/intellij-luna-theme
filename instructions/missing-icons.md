@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 943 icons for 3809 IDE paths. The number of D designs is an upper limit: many
+Already done: 963 icons for 3850 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
 | Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
 | Logos of Qodana, Redoc and Swagger | 3 |
@@ -133,7 +134,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D30 (done) | Terminal, web, markup and built-in tools (4 of 5) | 36 | 55 |
 | D31 (done) | Terminal, web, markup and built-in tools (5 of 5) | 34 | 47 |
 | D32 (done) | AI Assistant and Air (1 of 5) | 34 | 37 |
-| D33 | AI Assistant and Air (2 of 5) | 41 | 51 |
+| D33 (done) | AI Assistant and Air (2 of 5) | 34 | 41 |
 | D34 | AI Assistant and Air (3 of 5) | 40 | 51 |
 | D35 | AI Assistant and Air (4 of 5) | 41 | 50 |
 | D36 | AI Assistant and Air (5 of 5) | 41 | 52 |
@@ -1444,47 +1445,40 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D33: AI Assistant and Air (2 of 5)
 
-- [ ] `/icons/full-line.svg`; also: `/icons/status-bar/full-line.svg`, `/icons/status-bar/next-edit.svg`
-- [ ] `/icons/generateCommitMessage.svg`
-- [ ] `/icons/goal.svg`
-- [ ] `/icons/grazie.svg`
-- [ ] `/icons/imageMarkupArrow.svg`
-- [ ] `/icons/imageMarkupBlur.svg`
-- [ ] `/icons/imageMarkupBox.svg`
-- [ ] `/icons/imageMarkupCrop.svg`
-- [ ] `/icons/imageMarkupText.svg`
-- [ ] `/icons/imageMarkupTextSizeLarge.svg`
-- [ ] `/icons/imageMarkupTextSizeMedium.svg`
-- [ ] `/icons/imageMarkupTextSizeSmall.svg`
-- [ ] `/icons/imageMarkupTextStyleOutline.svg`
-- [ ] `/icons/imageMarkupTextStylePlain.svg`
-- [ ] `/icons/imageMarkupTextStyleSemiTransparent.svg`
-- [ ] `/icons/imageMarkupTextStyleSolid.svg`
-- [ ] `/icons/jetBrains.svg`; also: `/icons/expui/jetBrains.svg`
-- [ ] `/icons/jetBrainsGray.svg`
-- [ ] `/icons/junie.svg`
-- [ ] `/icons/junieGray.svg`
-- [ ] `/icons/JunieIcon.svg` (13×15)
-- [ ] `/icons/layout/layoutEditorTabs.svg`
-- [ ] `/icons/layout/layoutSeparateToolWindow.svg`
-- [ ] `/icons/layout/layoutSingleToolWindow.svg`
-- [ ] `/icons/login/featureAnswer.svg`; also: `/icons/expui/login/featureAnswer.svg`
-- [ ] `/icons/login/featureCodeBlock.svg`; also: `/icons/expui/login/featureCodeBlock.svg`
-- [ ] `/icons/login/featureComment.svg`; also: `/icons/expui/login/featureComment.svg`
-- [ ] `/icons/login/featureCommit.svg`; also: `/icons/expui/login/featureCommit.svg`
-- [ ] `/icons/login/featureContext.svg`; also: `/icons/expui/login/featureContext.svg`
-- [ ] `/icons/lookup/red-code.svg`
-- [ ] `/icons/lookup/regular.svg`
-- [ ] `/icons/markUnread.svg`
-- [ ] `/icons/megachat.svg`; also: `/icons/megachat@20x20.svg`
-- [ ] `/icons/mobile/androidDevice.svg`
-- [ ] `/icons/mobile/iPhoneDevice.svg`
-- [ ] `/icons/mobile/remoteControlConnected.svg` (20×16)
-- [ ] `/icons/mobile/remoteControlLost.svg`
-- [ ] `/icons/mobile/remoteControlOff.svg`
-- [ ] `/icons/opencode.svg`; also: `/icons/opencodeGray.svg`
-- [ ] `/icons/openInNewSession.svg`
-- [ ] `/icons/openInWeb.svg`
+- [x] `/icons/full-line.svg`; also: `/icons/status-bar/full-line.svg`, `/icons/status-bar/next-edit.svg`
+- [x] `/icons/generateCommitMessage.svg`
+- [x] `/icons/goal.svg`
+- [x] `/icons/grazie.svg`
+- [x] `/icons/imageMarkupArrow.svg`
+- [x] `/icons/imageMarkupBlur.svg`
+- [x] `/icons/imageMarkupBox.svg`
+- [x] `/icons/imageMarkupCrop.svg`
+- [x] `/icons/imageMarkupText.svg`
+- [x] `/icons/imageMarkupTextSizeLarge.svg`
+- [x] `/icons/imageMarkupTextSizeMedium.svg`
+- [x] `/icons/imageMarkupTextSizeSmall.svg`
+- [x] `/icons/imageMarkupTextStyleOutline.svg`
+- [x] `/icons/imageMarkupTextStylePlain.svg`
+- [x] `/icons/imageMarkupTextStyleSemiTransparent.svg`
+- [x] `/icons/imageMarkupTextStyleSolid.svg`
+- [x] `/icons/layout/layoutEditorTabs.svg`
+- [x] `/icons/layout/layoutSeparateToolWindow.svg`
+- [x] `/icons/layout/layoutSingleToolWindow.svg`
+- [x] `/icons/login/featureAnswer.svg`; also: `/icons/expui/login/featureAnswer.svg`
+- [x] `/icons/login/featureCodeBlock.svg`; also: `/icons/expui/login/featureCodeBlock.svg`
+- [x] `/icons/login/featureComment.svg`; also: `/icons/expui/login/featureComment.svg`
+- [x] `/icons/login/featureCommit.svg`; also: `/icons/expui/login/featureCommit.svg`
+- [x] `/icons/login/featureContext.svg`; also: `/icons/expui/login/featureContext.svg`
+- [x] `/icons/lookup/red-code.svg`
+- [x] `/icons/lookup/regular.svg`
+- [x] `/icons/markUnread.svg`
+- [x] `/icons/mobile/androidDevice.svg`
+- [x] `/icons/mobile/iPhoneDevice.svg`
+- [x] `/icons/mobile/remoteControlConnected.svg` (20×16)
+- [x] `/icons/mobile/remoteControlLost.svg`
+- [x] `/icons/mobile/remoteControlOff.svg`
+- [x] `/icons/openInNewSession.svg`
+- [x] `/icons/openInWeb.svg`
 
 ## D34: AI Assistant and Air (3 of 5)
 

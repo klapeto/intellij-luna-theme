@@ -31,6 +31,53 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D33, AI Assistant 2 of 5: 20 icons, 41 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D33"
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/text/text-style-plain`, `-outline`, `-semi-transparent`, `-solid`, `actions/window/window-pane-left-tabs`, `actions/code/completion-error`, `devices/cellphone-android`, `cellphone-off`.
+- **Pictures the sister already had, 12:** `actions/code/completion`, `actions/draw/draw-arrow`, `draw-rectangle`, `draw-text`, `actions/text/format-font-size-more`, `format-font-size-less`, `font-size`, `actions/transform/transform-crop`, `actions/window/view-file-columns`, `devices/phone-apple-iphone`, `status/devices/smartphoneconnected`, `smartphonedisconnected`.
+- **Based on:** each SVG names its source. `completion`, `font-size` and the two smartphones have no 16 px drawing in the sister, so they were laid out here from the large ones. `draw-rectangle` is 12 px wide in the sister and was redrawn at 15 px on whole pixels, same line width.
+- **Shadows:** none for the drawing tools, frames and letters, which are lines. Blurred internal shadow under the sign beside a phone, crisp blue on the completion pages.
+- **Choices:** line completion shows the completion pages, with an error sign when the suggestion has errors. Blur is the drop that was already here (`raindrop-single`), not the sister's nearly identical `blur`. Text sizes large, medium and small are "larger", "size" and "smaller". A letter is the subject of the text icons. Open in web shows the browser.
+- **Left out:** the logos of JetBrains, Junie, Megachat and OpenCode, 10 paths.
+- **Mapped:**
+  - `actions/code/brackets`: `/icons/login/featureCodeBlock.svg`, `/icons/expui/login/featureCodeBlock.svg`
+  - `actions/code/completion`: `/icons/full-line.svg`, `/icons/status-bar/full-line.svg`, `/icons/status-bar/next-edit.svg`, `/icons/lookup/regular.svg`
+  - `actions/code/completion-error`: `/icons/lookup/red-code.svg`
+  - `actions/code/hierarchy`: `/icons/login/featureContext.svg`, `/icons/expui/login/featureContext.svg`
+  - `actions/draw/draw-arrow`: `/icons/imageMarkupArrow.svg`
+  - `actions/draw/draw-rectangle`: `/icons/imageMarkupBox.svg`
+  - `actions/draw/draw-text`: `/icons/imageMarkupText.svg`
+  - `actions/im/chat`: `/icons/login/featureComment.svg`, `/icons/expui/login/featureComment.svg`
+  - `actions/photo/raindrop-single`: `/icons/imageMarkupBlur.svg`
+  - `actions/symbols/commit`: `/icons/login/featureCommit.svg`, `/icons/expui/login/featureCommit.svg`
+  - `actions/symbols/question`: `/icons/login/featureAnswer.svg`, `/icons/expui/login/featureAnswer.svg`
+  - `actions/system/notification-progress-active`: `/icons/markUnread.svg`
+  - `actions/text/font-size`: `/icons/imageMarkupTextSizeMedium.svg`
+  - `actions/text/format-font-size-less`: `/icons/imageMarkupTextSizeSmall.svg`
+  - `actions/text/format-font-size-more`: `/icons/imageMarkupTextSizeLarge.svg`
+  - `actions/text/grammar-inspection`: `/icons/grazie.svg`
+  - `actions/text/text-style-outline`: `/icons/imageMarkupTextStyleOutline.svg`
+  - `actions/text/text-style-plain`: `/icons/imageMarkupTextStylePlain.svg`
+  - `actions/text/text-style-semi-transparent`: `/icons/imageMarkupTextStyleSemiTransparent.svg`
+  - `actions/text/text-style-solid`: `/icons/imageMarkupTextStyleSolid.svg`
+  - `actions/transform/transform-crop`: `/icons/imageMarkupCrop.svg`
+  - `actions/vcs/split`: `/icons/openInNewSession.svg`
+  - `actions/window/view-file-columns`: `/icons/layout/layoutSeparateToolWindow.svg`
+  - `actions/window/window-pane-left`: `/icons/layout/layoutSingleToolWindow.svg`
+  - `actions/window/window-pane-left-tabs`: `/icons/layout/layoutEditorTabs.svg`
+  - `devices/cellphone-android`: `/icons/mobile/androidDevice.svg`
+  - `devices/cellphone-off`: `/icons/mobile/remoteControlOff.svg`
+  - `devices/phone-apple-iphone`: `/icons/mobile/iPhoneDevice.svg`
+  - `mime/text-refresh`: `/icons/generateCommitMessage.svg`
+  - `network/browser`: `/icons/openInWeb.svg`
+  - `objects/scope`: `/icons/goal.svg`
+  - `status/devices/smartphoneconnected`: `/icons/mobile/remoteControlConnected.svg`
+  - `status/devices/smartphonedisconnected`: `/icons/mobile/remoteControlLost.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D32, AI Assistant 1 of 5: 9 icons, 37 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

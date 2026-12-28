@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/transform/transform-crop.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back16-crop-u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back16-crop">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="10.733" y="10.733" width="24.534000000000002" height="24.534000000000002" rx="0" style="fill:url(#back16-crop-u);stroke:none;stroke-width:0" />
+    <circle cx="29.38" cy="17.11" r="2.6987400000000004" style="fill:#ffee66;stroke:none;stroke-width:0" />
+    <path d="M10.73 26.93 L18.09 19.07 L23.49 25.45 L27.42 22.02 L35.27 29.38 V35.27 H10.73 z" style="fill:#339966;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M10.73 30.85 C18.09 26.93 27.91 33.3 35.27 29.87 V35.27 H10.73 z" style="fill:#66cc33;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="10.733" y="10.733" width="24.534000000000002" height="24.534000000000002" rx="0" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+    <path d="M10.733 0 V35.267 H46 M0 10.733 H35.267 V46" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:butt" />
+   </g>
+  </g>
+ </g>
+</svg>
