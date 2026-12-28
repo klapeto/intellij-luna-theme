@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1477 icons for 7223 IDE paths. The number of D designs is an upper limit: many
+Already done: 1477 icons for 7261 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -90,7 +90,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of dotCover and dotMemory | 4 |
-| Colours of dotMemory's charts, for their legends | 28 |
+| Colours of dotMemory's charts, for their legends | 40 |
 | Logo of dotTrace | 1 |
 | Colours of dotTrace's charts, for their legends | 6 |
 | Logo of Mono | 5 |
@@ -223,7 +223,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D86 (done) | dotMemory, dotTrace and dotCover (5 of 10) | 36 | 44 |
 | D87 (done) | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
 | D88 (done) | dotMemory, dotTrace and dotCover (7 of 10) | 29 | 58 |
-| D89 | dotMemory, dotTrace and dotCover (8 of 10) | 43 | 50 |
+| D89 (done) | dotMemory, dotTrace and dotCover (8 of 10) | 37 | 38 |
 | D90 | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
 | D91 | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
 | D92 | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
@@ -3641,49 +3641,43 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D89: dotMemory, dotTrace and dotCover (8 of 10)
 
-- [ ] `/resharper/RiderDotMemorySvg/ChartSampledAllocations.svg`; also: `/resharper/RiderDotMemorySvg/ChartSampledAllocationsRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartSampledAllocationsDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartSampledAllocationsRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartSplitRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartSplitRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartTotalUsed.svg`; also: `/resharper/RiderDotMemorySvg/ChartTotalUsedRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartTotalUsedDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartTotalUsedRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartUnmanagedMemory.svg`; also: `/resharper/RiderDotMemorySvg/ChartUnmanagedMemoryRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartUnmanagedMemoryDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartUnmanagedMemoryRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ClassDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ClassLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ClearSearchDarcula.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ClearSearchIdeaLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ClearSearchRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ClearSearchRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CloneAnalysisIconRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CloneAnalysisIconRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CloseSmallRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CloseSmallRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CollapseTree.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CollapsibleDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CollapsibleLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CompareSnapshotsDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CompareSnapshotsRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/CompareSnapshotsRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ComparisonDarcula.svg`; also: `/resharper/RiderDotMemorySvg/ComparisonIdeaLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ComparisonRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ComparisonRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ConstructorDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ConstructorLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DelegateDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DelegateLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DetachDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DetachRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DetachRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DotMemoryProfiler.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DotMemoryProfilerDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DotMemoryProfilerRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/DotMemoryProfilerRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/EditPencilDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/EditPencilLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/EnumDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/EnumLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ExpandableDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ChartSplitRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ChartSplitRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ClassDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ClassLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ClearSearchDarcula.svg`
+- [x] `/resharper/RiderDotMemorySvg/ClearSearchIdeaLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ClearSearchRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ClearSearchRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/CloneAnalysisIconRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/CloneAnalysisIconRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/CloseSmallRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/CloseSmallRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/CollapseTree.svg`
+- [x] `/resharper/RiderDotMemorySvg/CollapsibleDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/CollapsibleLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/CompareSnapshotsDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/CompareSnapshotsRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/CompareSnapshotsRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ComparisonDarcula.svg`; also: `/resharper/RiderDotMemorySvg/ComparisonIdeaLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ComparisonRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ComparisonRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ConstructorDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ConstructorLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/DelegateDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/DelegateLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/DetachDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/DetachRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/DetachRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/DotMemoryProfiler.svg`
+- [x] `/resharper/RiderDotMemorySvg/DotMemoryProfilerDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/DotMemoryProfilerRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/DotMemoryProfilerRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/EditPencilDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/EditPencilLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/EnumDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/EnumLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ExpandableDark.svg`
 
 ## D90: dotMemory, dotTrace and dotCover (9 of 10)
 

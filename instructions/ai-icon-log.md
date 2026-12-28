@@ -31,6 +31,31 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D89, dotMemory, dotTrace and dotCover 8 of 10: 38 mappings — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D89"
+- **New designs:** none. The lines are light and dark versions of dotMemory's icons, whose pictures were all here already.
+- **Choices:** the same picture as for the same symbol elsewhere. Rows of a tree that can be opened and closed are the plus and minus boxes of Windows XP, where the IDE has triangles. "Clone analysis" is the plus, as in the IDE. "Comparison" is the same as "compare snapshots".
+- **Left out:** plain colour samples for the legends of dotMemory's charts, as in D88 (12 paths).
+- **Mapped:**
+  - `actions/code/class`: `/resharper/RiderDotMemorySvg/ClassDark.svg`, `/resharper/RiderDotMemorySvg/ClassLight.svg`
+  - `actions/code/constructor`: `/resharper/RiderDotMemorySvg/ConstructorDark.svg`, `/resharper/RiderDotMemorySvg/ConstructorLight.svg`
+  - `actions/code/delegate`: `/resharper/RiderDotMemorySvg/DelegateDark.svg`, `/resharper/RiderDotMemorySvg/DelegateLight.svg`
+  - `actions/code/enum`: `/resharper/RiderDotMemorySvg/EnumDark.svg`, `/resharper/RiderDotMemorySvg/EnumLight.svg`
+  - `actions/edit/edit`: `/resharper/RiderDotMemorySvg/EditPencilDark.svg`, `/resharper/RiderDotMemorySvg/EditPencilLight.svg`
+  - `actions/file/diff`: `/resharper/RiderDotMemorySvg/CompareSnapshotsDark.svg`, `/resharper/RiderDotMemorySvg/CompareSnapshotsRiderDark.svg`, `/resharper/RiderDotMemorySvg/CompareSnapshotsRiderLight.svg`, `/resharper/RiderDotMemorySvg/ComparisonDarcula.svg`, `/resharper/RiderDotMemorySvg/ComparisonIdeaLight.svg`, `/resharper/RiderDotMemorySvg/ComparisonRiderDark.svg`, `/resharper/RiderDotMemorySvg/ComparisonRiderLight.svg`
+  - `actions/navigation/collapse`: `/resharper/RiderDotMemorySvg/CollapseTree.svg`
+  - `actions/navigation/exit`: `/resharper/RiderDotMemorySvg/ClearSearchDarcula.svg`, `/resharper/RiderDotMemorySvg/ClearSearchIdeaLight.svg`, `/resharper/RiderDotMemorySvg/ClearSearchRiderDark.svg`, `/resharper/RiderDotMemorySvg/ClearSearchRiderLight.svg`, `/resharper/RiderDotMemorySvg/CloseSmallRiderDark.svg`, `/resharper/RiderDotMemorySvg/CloseSmallRiderLight.svg`
+  - `actions/navigation/pan-start`: `/resharper/RiderDotMemorySvg/ChartSplitRiderDark.svg`, `/resharper/RiderDotMemorySvg/ChartSplitRiderLight.svg`
+  - `actions/network/disconnect`: `/resharper/RiderDotMemorySvg/DetachDark.svg`, `/resharper/RiderDotMemorySvg/DetachRiderDark.svg`, `/resharper/RiderDotMemorySvg/DetachRiderLight.svg`
+  - `actions/symbols/add`: `/resharper/RiderDotMemorySvg/CloneAnalysisIconRiderDark.svg`, `/resharper/RiderDotMemorySvg/CloneAnalysisIconRiderLight.svg`
+  - `actions/window/tree-node-collapse`: `/resharper/RiderDotMemorySvg/CollapsibleDark.svg`, `/resharper/RiderDotMemorySvg/CollapsibleLight.svg`
+  - `actions/window/tree-node-expand`: `/resharper/RiderDotMemorySvg/ExpandableDark.svg`
+  - `objects/chart/pie`: `/resharper/RiderDotMemorySvg/DotMemoryProfiler.svg`, `/resharper/RiderDotMemorySvg/DotMemoryProfilerDark.svg`, `/resharper/RiderDotMemorySvg/DotMemoryProfilerRiderDark.svg`, `/resharper/RiderDotMemorySvg/DotMemoryProfilerRiderLight.svg`
+- **Verification:** every IDE icon compared with its picture; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D88, dotMemory, dotTrace and dotCover 7 of 10: 7 icons, 58 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
