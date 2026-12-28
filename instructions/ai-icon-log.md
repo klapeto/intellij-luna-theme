@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D47, ReSharper symbols, projects and files 5 of 8: 12 icons, 77 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D47"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/project/setup-project` (there `mime/project-software`), `mime/document-placeholder`, `document-wand`, `document-compass`, `actions/code/xml-node-class`, `annotation-warning`, `variables`, `destructor`, `property-array`, `function-home`, `objects/syringe-cancel`, `actions/layout/checkbox-important`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front is on the lower left, but on the lower right in `xml-node-class`, because it shows more there. Crisp on the pages, blurred elsewhere. None in `property-array` and `variables`, where nothing lies on top of anything.
+- **Choices:** the IDE's letters in black tiles (`PsiBuildScripts`) got pictures by their names. A WiX project is a setup project, without the logo. Generated code has the wand, as in the Roslyn generators. A CSS pseudo-element is the orange tile from D27, because a ghost has a face. Overridden options look the same with and without the "back" arrow.
+- **Mapped:**
+  - `actions/code/annotation`: `/resharper/PsiBuildScripts/Attribute.svg`, `/resharper/PsiCss/CssAtRule.svg`
+  - `actions/code/annotation-warning`: `/resharper/PsiBuildScripts/AttributeRequired.svg`
+  - `actions/code/class`: `/resharper/PsiCss/CssClass.svg`
+  - `actions/code/destructor`: `/resharper/PsiCSharp/CSharpDestructor.svg`, `/resharper/expui/PsiCSharp/CSharpDestructor.svg`
+  - `actions/code/function`: `/resharper/PsiCss/CssFunction.svg`
+  - `actions/code/function-home`: `/resharper/PsiCSharp/LocalFunction.svg`, `/resharper/expui/PsiCSharp/LocalFunction.svg`
+  - `actions/code/property`: `/resharper/PsiCss/CssProperty.svg`
+  - `actions/code/property-array`: `/resharper/PsiCSharp/CSharpIndexer.svg`, `/resharper/expui/PsiCSharp/CSharpIndexer.svg`
+  - `actions/code/pseudo-element`: `/resharper/PsiCss/CssPseudoElement.svg`
+  - `actions/code/refactor-code`: `/resharper/PsiFeaturesUnsorted/Refactor.svg`, `/resharper/expui/PsiFeaturesUnsorted/Refactor.svg`, `/resharper/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`
+  - `actions/code/variable-write`: `/resharper/PsiCss/CssPropertyValue.svg`
+  - `actions/code/variables`: `/resharper/PsiCSharp/AllParameters.svg`, `/resharper/expui/PsiCSharp/AllParameters.svg`
+  - `actions/code/xml-node`: `/resharper/PsiAsp/AspTag.svg`, `/resharper/expui/PsiAsp/AspTag.svg`, `/resharper/PsiBuildScripts/Element.svg`
+  - `actions/code/xml-node-class`: `/resharper/PsiAsp/AspUserControl.svg`, `/resharper/expui/PsiAsp/AspUserControl.svg`
+  - `actions/file/document-multiple`: `/resharper/PsiBuildScripts/Fileset.svg`, `/resharper/PsiCss/CssRuleset.svg`
+  - `actions/file/document-nested`: `/resharper/PsiAsp/AspContent.svg`, `/resharper/expui/PsiAsp/AspContent.svg`
+  - `actions/folder/new-folder`: `/resharper/PsiFeaturesUnsorted/AddFolder.svg`, `/resharper/expui/PsiFeaturesUnsorted/AddFolder.svg`
+  - `actions/layout/checkbox-important`: `/resharper/PsiFeaturesUnsorted/OverrideOptions.svg`, `/resharper/expui/PsiFeaturesUnsorted/OverrideOptions.svg`, `/resharper/PsiFeaturesUnsorted/OverrideOptionsBack.svg`, `/resharper/expui/PsiFeaturesUnsorted/OverrideOptionsBack.svg`
+  - `actions/navigation/expand`: `/resharper/PsiFeaturesUnsorted/ExpandHaircomb.svg`, `/resharper/expui/PsiFeaturesUnsorted/ExpandHaircomb.svg`
+  - `actions/navigation/external-link`: `/resharper/PsiFeaturesUnsorted/FindSymbolsExternalToScope.svg`, `/resharper/expui/PsiFeaturesUnsorted/FindSymbolsExternalToScope.svg`
+  - `actions/object/object-group`: `/resharper/PsiBuildScripts/ItemGroup.svg`
+  - `actions/text/hash-sign`: `/resharper/PsiCss/CssId.svg`
+  - `actions/window/view-groups`: `/resharper/PsiBuildScripts/PropertyGroup.svg`
+  - `actions/window/window-pane-left-tabs`: `/resharper/PsiAsp/AspMasterPage.svg`, `/resharper/expui/PsiAsp/AspMasterPage.svg`
+  - `mime/css`: `/resharper/PsiCss/Css.svg`
+  - `mime/document`: `/resharper/PsiCss/CssRuleset2.svg`
+  - `mime/document-compass`: `/resharper/PsiFeaturesUnsorted/NavigateToSource.svg`, `/resharper/expui/PsiFeaturesUnsorted/NavigateToSource.svg`
+  - `mime/document-placeholder`: `/resharper/PsiAsp/AspContentPlaceholder.svg`, `/resharper/expui/PsiAsp/AspContentPlaceholder.svg`
+  - `mime/document-tag`: `/resharper/PsiBuildScripts/Metadata.svg`
+  - `mime/document-wand`: `/resharper/PsiFeaturesUnsorted/FuncZoneGenerate.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneGenerate.svg`, `/resharper/PsiFeaturesUnsorted/Generate.svg`, `/resharper/expui/PsiFeaturesUnsorted/Generate.svg`, `/resharper/PsiFeaturesUnsorted/GenerateQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/GenerateQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneGenerateQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneGenerateQuickFix.svg`
+  - `network/browser`: `/resharper/PsiAsxx/Asxx.svg`, `/resharper/PsiAsp/AspNet.svg`, `/resharper/expui/PsiAsxx/Asxx.svg`, `/resharper/expui/PsiAsp/AspNet.svg`
+  - `objects/compass`: `/resharper/PsiFeaturesUnsorted/Navigate.svg`, `/resharper/expui/PsiFeaturesUnsorted/Navigate.svg`
+  - `objects/flask`: `/resharper/PsiFeaturesUnsorted/Analyze.svg`, `/resharper/expui/PsiFeaturesUnsorted/Analyze.svg`
+  - `objects/gear-run`: `/resharper/PsiBuildScripts/UsingTask.svg`
+  - `objects/project/setup-project`: `/resharper/ProjectModel/WIXProject.svg`, `/resharper/expui/ProjectModel/WIXProject.svg`
+  - `objects/scope`: `/resharper/PsiBuildScripts/Target.svg`
+  - `objects/syringe`: `/resharper/PsiFeaturesUnsorted/LangInjection.svg`, `/resharper/expui/PsiFeaturesUnsorted/LangInjection.svg`
+  - `objects/syringe-cancel`: `/resharper/PsiFeaturesUnsorted/LangInjectionOff.svg`, `/resharper/expui/PsiFeaturesUnsorted/LangInjectionOff.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D46, ReSharper symbols, projects and files 4 of 8: 24 icons, 88 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

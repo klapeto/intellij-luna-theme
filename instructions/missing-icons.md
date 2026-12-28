@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1128 icons for 4735 IDE paths. The number of D designs is an upper limit: many
+Already done: 1140 icons for 4812 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -155,7 +155,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D44 (done) | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
 | D45 (done) | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
 | D46 (done) | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
-| D47 | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
+| D47 (done) | ReSharper: symbols, projects and files (5 of 8) | 43 | 77 |
 | D48 | ReSharper: symbols, projects and files (6 of 8) | 44 | 63 |
 | D49 | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
 | D50 | ReSharper: symbols, projects and files (8 of 8) | 44 | 82 |
@@ -2044,49 +2044,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D47: ReSharper: symbols, projects and files (5 of 8)
 
-- [ ] `/resharper/ProjectModel/WIXProject.svg`; also: `/resharper/expui/ProjectModel/WIXProject.svg`
-- [ ] `/resharper/PsiAsp/AspContent.svg`; also: `/resharper/expui/PsiAsp/AspContent.svg`
-- [ ] `/resharper/PsiAsp/AspContentPlaceholder.svg`; also: `/resharper/expui/PsiAsp/AspContentPlaceholder.svg`
-- [ ] `/resharper/PsiAsp/AspMasterPage.svg`; also: `/resharper/expui/PsiAsp/AspMasterPage.svg`
-- [ ] `/resharper/PsiAsp/AspTag.svg`; also: `/resharper/expui/PsiAsp/AspTag.svg`
-- [ ] `/resharper/PsiAsp/AspUserControl.svg`; also: `/resharper/expui/PsiAsp/AspUserControl.svg`
-- [ ] `/resharper/PsiAsxx/Asxx.svg`; also: `/resharper/PsiAsp/AspNet.svg`, `/resharper/expui/PsiAsxx/Asxx.svg`, `/resharper/expui/PsiAsp/AspNet.svg`
-- [ ] `/resharper/PsiBuildScripts/Attribute.svg`
-- [ ] `/resharper/PsiBuildScripts/AttributeRequired.svg`
-- [ ] `/resharper/PsiBuildScripts/Element.svg`
-- [ ] `/resharper/PsiBuildScripts/Fileset.svg`
-- [ ] `/resharper/PsiBuildScripts/ItemGroup.svg`
-- [ ] `/resharper/PsiBuildScripts/Metadata.svg`
-- [ ] `/resharper/PsiBuildScripts/PropertyGroup.svg`
-- [ ] `/resharper/PsiBuildScripts/Target.svg`
-- [ ] `/resharper/PsiBuildScripts/UsingTask.svg`
-- [ ] `/resharper/PsiCSharp/AllParameters.svg`; also: `/resharper/expui/PsiCSharp/AllParameters.svg`
-- [ ] `/resharper/PsiCSharp/CSharpDestructor.svg`; also: `/resharper/expui/PsiCSharp/CSharpDestructor.svg`
-- [ ] `/resharper/PsiCSharp/CSharpIndexer.svg`; also: `/resharper/expui/PsiCSharp/CSharpIndexer.svg`
-- [ ] `/resharper/PsiCSharp/LocalFunction.svg`; also: `/resharper/expui/PsiCSharp/LocalFunction.svg`
-- [ ] `/resharper/PsiCss/Css.svg`; sister: mime/css
-- [ ] `/resharper/PsiCss/CssAtRule.svg`
-- [ ] `/resharper/PsiCss/CssClass.svg`
-- [ ] `/resharper/PsiCss/CssFunction.svg`
-- [ ] `/resharper/PsiCss/CssId.svg`
-- [ ] `/resharper/PsiCss/CssProperty.svg`
-- [ ] `/resharper/PsiCss/CssPropertyValue.svg`
-- [ ] `/resharper/PsiCss/CssPseudoElement.svg`
-- [ ] `/resharper/PsiCss/CssRuleset.svg`
-- [ ] `/resharper/PsiCss/CssRuleset2.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/AddFolder.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/AddFolder.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/Analyze.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Analyze.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/ExpandHaircomb.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/ExpandHaircomb.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/FindSymbolsExternalToScope.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/FindSymbolsExternalToScope.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/FuncZoneGenerate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/FuncZoneGenerate.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/Generate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Generate.svg`, `/resharper/PsiFeaturesUnsorted/GenerateQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/GenerateQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneGenerateQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneGenerateQuickFix.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/LangInjection.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/LangInjection.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/LangInjectionOff.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/LangInjectionOff.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/Navigate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Navigate.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/NavigateToSource.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/NavigateToSource.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/OverrideOptions.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/OverrideOptions.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/OverrideOptionsBack.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/OverrideOptionsBack.svg`
-- [ ] `/resharper/PsiFeaturesUnsorted/Refactor.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Refactor.svg`, `/resharper/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`
+- [x] `/resharper/ProjectModel/WIXProject.svg`; also: `/resharper/expui/ProjectModel/WIXProject.svg`
+- [x] `/resharper/PsiAsp/AspContent.svg`; also: `/resharper/expui/PsiAsp/AspContent.svg`
+- [x] `/resharper/PsiAsp/AspContentPlaceholder.svg`; also: `/resharper/expui/PsiAsp/AspContentPlaceholder.svg`
+- [x] `/resharper/PsiAsp/AspMasterPage.svg`; also: `/resharper/expui/PsiAsp/AspMasterPage.svg`
+- [x] `/resharper/PsiAsp/AspTag.svg`; also: `/resharper/expui/PsiAsp/AspTag.svg`
+- [x] `/resharper/PsiAsp/AspUserControl.svg`; also: `/resharper/expui/PsiAsp/AspUserControl.svg`
+- [x] `/resharper/PsiAsxx/Asxx.svg`; also: `/resharper/PsiAsp/AspNet.svg`, `/resharper/expui/PsiAsxx/Asxx.svg`, `/resharper/expui/PsiAsp/AspNet.svg`
+- [x] `/resharper/PsiBuildScripts/Attribute.svg`
+- [x] `/resharper/PsiBuildScripts/AttributeRequired.svg`
+- [x] `/resharper/PsiBuildScripts/Element.svg`
+- [x] `/resharper/PsiBuildScripts/Fileset.svg`
+- [x] `/resharper/PsiBuildScripts/ItemGroup.svg`
+- [x] `/resharper/PsiBuildScripts/Metadata.svg`
+- [x] `/resharper/PsiBuildScripts/PropertyGroup.svg`
+- [x] `/resharper/PsiBuildScripts/Target.svg`
+- [x] `/resharper/PsiBuildScripts/UsingTask.svg`
+- [x] `/resharper/PsiCSharp/AllParameters.svg`; also: `/resharper/expui/PsiCSharp/AllParameters.svg`
+- [x] `/resharper/PsiCSharp/CSharpDestructor.svg`; also: `/resharper/expui/PsiCSharp/CSharpDestructor.svg`
+- [x] `/resharper/PsiCSharp/CSharpIndexer.svg`; also: `/resharper/expui/PsiCSharp/CSharpIndexer.svg`
+- [x] `/resharper/PsiCSharp/LocalFunction.svg`; also: `/resharper/expui/PsiCSharp/LocalFunction.svg`
+- [x] `/resharper/PsiCss/Css.svg`; sister: mime/css
+- [x] `/resharper/PsiCss/CssAtRule.svg`
+- [x] `/resharper/PsiCss/CssClass.svg`
+- [x] `/resharper/PsiCss/CssFunction.svg`
+- [x] `/resharper/PsiCss/CssId.svg`
+- [x] `/resharper/PsiCss/CssProperty.svg`
+- [x] `/resharper/PsiCss/CssPropertyValue.svg`
+- [x] `/resharper/PsiCss/CssPseudoElement.svg`
+- [x] `/resharper/PsiCss/CssRuleset.svg`
+- [x] `/resharper/PsiCss/CssRuleset2.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/AddFolder.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/AddFolder.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/Analyze.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Analyze.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/ExpandHaircomb.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/ExpandHaircomb.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/FindSymbolsExternalToScope.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/FindSymbolsExternalToScope.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/FuncZoneGenerate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/FuncZoneGenerate.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/Generate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Generate.svg`, `/resharper/PsiFeaturesUnsorted/GenerateQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/GenerateQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneGenerateQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneGenerateQuickFix.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/LangInjection.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/LangInjection.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/LangInjectionOff.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/LangInjectionOff.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/Navigate.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Navigate.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/NavigateToSource.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/NavigateToSource.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/OverrideOptions.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/OverrideOptions.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/OverrideOptionsBack.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/OverrideOptionsBack.svg`
+- [x] `/resharper/PsiFeaturesUnsorted/Refactor.svg`; also: `/resharper/expui/PsiFeaturesUnsorted/Refactor.svg`, `/resharper/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/RefactorQuickFix.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoringQuickFix.svg`
 
 ## D48: ReSharper: symbols, projects and files (6 of 8)
 

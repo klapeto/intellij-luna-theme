@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/layout/checkbox-important.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back11-checkbox65-check-box-wt" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#dcdcd7;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back11-checkbox65-check-box-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 0.003 0.003 L 0.003 46.003 L 46.003 46.003 L 46.003 0.003 L 0.003 0.003 z " transform="translate(6.5000,6.5000) scale(0.88315,0.88315) translate(-7.4933,-7.4933) translate(0.150,0.150) scale(0.31957)" />
+  </clipPath>
+  <linearGradient id="front12-important62-linearGradient1167">
+   <stop id="front12-important62-stop1163" offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop id="front12-important62-stop1165" offset="1" style="stop-color:#ffff9f;stop-opacity:0;" />
+  </linearGradient>
+  <linearGradient id="front12-important62-linearGradient1139">
+   <stop id="front12-important62-stop1134" offset="0" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0.82758605" id="front12-important62-stop1143" />
+   <stop id="front12-important62-stop1137" offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(0.63756024,0.81466051,-0.7931036,0.62068962,30.036713,-18.771984)" gradientUnits="userSpaceOnUse" r="14.5" fy="22.18968" fx="33.14151" cy="22.18968" cx="33.14151" id="front12-important62-radialGradient1141" xlink:href="#front12-important62-linearGradient1139" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="12.825213" x2="31.85717" y1="9.3635864" x1="31.209026" id="front12-important62-linearGradient1169" xlink:href="#front12-important62-linearGradient1167" />
+  <radialGradient gradientTransform="matrix(1.4759239,-1.4759239,1.4759239,1.4759239,-32.510199,-101.87489)" gradientUnits="userSpaceOnUse" r="3.4962177" fy="39.448181" fx="-57.593822" cy="39.448181" cx="-57.593822" id="front12-important62-radialGradient967" xlink:href="#front12-important62-linearGradient965" />
+  <linearGradient id="front12-important62-linearGradient965">
+   <stop id="front12-important62-stop961" offset="0" style="stop-color:#fff3ff;stop-opacity:1" />
+   <stop style="stop-color:#190439;stop-opacity:1" offset="0.5" id="front12-important62-stop969" />
+   <stop id="front12-important62-stop963" offset="1" style="stop-color:#010001;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.2702308,0,0,4.6409836,13.865667,-85.439811)" r="3.5" fy="23.439772" fx="-58.816338" cy="23.439772" cx="-58.816338" id="front12-important62-radialGradient979" xlink:href="#front12-important62-linearGradient987" />
+  <linearGradient id="front12-important62-linearGradient987">
+   <stop style="stop-color:#9886ba;stop-opacity:1" offset="0" id="front12-important62-stop981" />
+   <stop id="front12-important62-stop983" offset="0.5" style="stop-color:#1b053a;stop-opacity:1" />
+   <stop style="stop-color:#010001;stop-opacity:1" offset="1" id="front12-important62-stop985" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,6.5000) scale(0.88315,0.88315) translate(-7.4933,-7.4933)">
+     <g>
+      <g transform="translate(0.150,0.150) scale(0.31957)">
+       <rect x="1.5" y="1.5" width="43" height="43" rx="0" style="fill:#000000;stroke:#000000;stroke-width:3.000" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0000,11.0000) scale(0.17762,0.17762) translate(-22.5200,-22.5200)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(1.5517241,0,0,1.5517241,-58.151923,-12.413793)">
+       <g transform="translate(26.007162)">
+        <circle r="14.5" cy="22.5" cx="34.067711" style="fill:#000000;stroke-width:1;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-checkbox">
+   <g transform="translate(6.5000,6.5000) scale(0.88315,0.88315) translate(-7.4933,-7.4933)">
+    <g id="back11-checkbox65-check-box">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <rect x="1.5" y="1.5" width="43" height="43" rx="0" style="fill:url(#back11-checkbox65-check-box-wt);stroke:#1c5180;stroke-width:3.000" />
+      <path d="M10.6 20 V30.4 L19 38.8 L36 21.8 V11.4 L19 28.4 z" style="fill:url(#back11-checkbox65-check-box-g);stroke:#006600;stroke-width:2.660;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 34.066 8 A 14.5 14.5 0 0 0 19.568 22.499 A 14.5 14.5 0 0 0 34.066 36.997 A 14.5 14.5 0 0 0 48.565 22.499 A 14.5 14.5 0 0 0 34.066 8 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.17762,0.17762) translate(-22.5200,-22.5200) translate(-12.567709) matrix(1.5517241,0,0,1.5517241,-58.151923,-12.413793) translate(26.007162)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front12-important">
+   <g transform="translate(11.0000,11.0000) scale(0.17762,0.17762) translate(-22.5200,-22.5200)">
+    <g id="front12-important62-layer1" transform="translate(-12.567709)">
+     <g transform="matrix(1.5517241,0,0,1.5517241,-58.151923,-12.413793)" id="front12-important62-g1188">
+      <g id="front12-important62-g1181" transform="translate(26.007162)">
+       <circle r="14.5" cy="22.5" cx="34.067711" id="front12-important62-path1132" style="opacity:1;fill:url(#front12-important62-radialGradient1141);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+       <path id="front12-important62-path1161" d="M 47.560547,21.919918 C 47.51624,14.507746 41.490864,8.5 34.068359,8.5 c -7.449923,0 -13.5,6.050077 -13.5,13.5 0.364964,-4.757309 5.151453,-12.1938491 13.534173,-12.1938491 7.350455,0 13.219473,5.5263991 13.458015,12.1137671 z" style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:url(#front12-important62-linearGradient1169);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1" />
+      </g>
+     </g>
+     <g id="front12-important62-g1" transform="matrix(0.89571825,0,0,0.89571825,90.539487,-0.22806239)">
+      <path style="fill:url(#front12-important62-radialGradient979);fill-opacity:1;stroke:none;stroke-width:1.27023px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -66.121501,12.202237 c 0,-7.6213845 8.891615,-7.6213845 8.891615,0 0,5.080923 -4.445809,20.323693 -4.445809,20.323693 0,0 -4.445806,-15.24277 -4.445806,-20.323693 z" id="front12-important62-path949" />
+      <circle style="fill:url(#front12-important62-radialGradient967);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:9.52676;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="front12-important62-path951" cx="-61.6805" cy="38.73716" r="4.4410033" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
