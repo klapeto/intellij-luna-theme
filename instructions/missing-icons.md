@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1309 icons for 6085 IDE paths. The number of D designs is an upper limit: many
+Already done: 1311 icons for 6116 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -100,6 +100,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Colima | 1 |
 | Logos of Podman and werf | 3 |
 | Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west | 24 |
+| Logos of Angular, Bun, Grunt, gulp, Mocha and V8 | 9 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
@@ -183,7 +184,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D65 (done) | C, C++ and embedded (1 of 3) | 31 | 58 |
 | D66 (done) | C, C++ and embedded (2 of 3) | 25 | 39 |
 | D67 (done) | C, C++ and embedded (3 of 3) | 21 | 59 |
-| D68 | JavaScript, TypeScript and Node.js (1 of 3) | 31 | 40 |
+| D68 (done) | JavaScript, TypeScript and Node.js (1 of 3) | 22 | 31 |
 | D69 | JavaScript, TypeScript and Node.js (2 of 3) | 31 | 45 |
 | D70 | JavaScript, TypeScript and Node.js (3 of 3) | 32 | 36 |
 | D71 | Python and notebooks (1 of 2) | 39 | 56 |
@@ -2876,37 +2877,28 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D68: JavaScript, TypeScript and Node.js (1 of 3)
 
-- [ ] `/com/jetbrains/nodejs/icons/mocha.svg`
-- [ ] `/com/jetbrains/nodejs/icons/Navigate_inMainTree.svg`
-- [ ] `/com/jetbrains/nodejs/icons/nodejsTestRunner.svg`
-- [ ] `/com/jetbrains/nodejs/icons/OpenV8HeapSnapshot.svg`
-- [ ] `/com/jetbrains/nodejs/icons/OpenV8HeapSnapshot_ToolWin.svg` (13×13)
-- [ ] `/com/jetbrains/nodejs/icons/OpenV8ProfilingLog.svg`
-- [ ] `/com/jetbrains/nodejs/icons/OpenV8ProfilingLog_ToolWin.svg` (13×13)
-- [ ] `/com/jetbrains/nodejs/icons/v8.svg` (17×16)
-- [ ] `/com/jetbrains/nodejs/icons/v8_ToolWin.svg` (13×13)
-- [ ] `/icons/addToContext.svg`
-- [ ] `/icons/angular2.svg`
-- [ ] `/icons/autoLayoutHorizontalBottom.svg`
-- [ ] `/icons/autoLayoutHorizontalCenter.svg`
-- [ ] `/icons/autoLayoutHorizontalTop.svg`
-- [ ] `/icons/autoLayoutVerticalCenter.svg`
-- [ ] `/icons/autoLayoutVerticalLeft.svg`
-- [ ] `/icons/autoLayoutVerticalRight.svg`
-- [ ] `/icons/buildTools/grunt/grunt.svg`
-- [ ] `/icons/buildTools/grunt/grunt_toolwindow.svg` (13×13)
-- [ ] `/icons/buildTools/gulp16.svg`
-- [ ] `/icons/buildTools/gulp_toolwindow.svg` (13×13)
-- [ ] `/icons/bun.svg`
-- [ ] `/icons/classes/ActionScriptAlias.svg`; also: `/icons/expui/classes/actionScriptAlias.svg`
-- [ ] `/icons/classes/ActionScriptClass.svg`; also: `/icons/expui/classes/actionScriptClass.svg`
-- [ ] `/icons/classes/ActionScriptEnum.svg`; also: `/icons/expui/classes/actionScriptEnum.svg`
-- [ ] `/icons/classes/ActionScriptInterface.svg`; also: `/icons/expui/classes/actionScriptInterface.svg`
-- [ ] `/icons/classes/ActionScriptModule.svg`; also: `/icons/expui/classes/actionScriptModule.svg`
-- [ ] `/icons/classes/alias.svg`; also: `/icons/expui/classes/alias.svg`
-- [ ] `/icons/classes/javaScriptAlias.svg`; also: `/icons/expui/classes/javaScriptAlias.svg`
-- [ ] `/icons/classes/javaScriptClass.svg`; also: `/icons/expui/classes/javaScriptClass.svg`
-- [ ] `/icons/classes/javaScriptEnum.svg`; also: `/icons/expui/classes/javaScriptEnum.svg`
+- [x] `/com/jetbrains/nodejs/icons/Navigate_inMainTree.svg`
+- [x] `/com/jetbrains/nodejs/icons/nodejsTestRunner.svg`
+- [x] `/com/jetbrains/nodejs/icons/OpenV8HeapSnapshot.svg`
+- [x] `/com/jetbrains/nodejs/icons/OpenV8HeapSnapshot_ToolWin.svg` (13×13)
+- [x] `/com/jetbrains/nodejs/icons/OpenV8ProfilingLog.svg`
+- [x] `/com/jetbrains/nodejs/icons/OpenV8ProfilingLog_ToolWin.svg` (13×13)
+- [x] `/icons/addToContext.svg`
+- [x] `/icons/autoLayoutHorizontalBottom.svg`
+- [x] `/icons/autoLayoutHorizontalCenter.svg`
+- [x] `/icons/autoLayoutHorizontalTop.svg`
+- [x] `/icons/autoLayoutVerticalCenter.svg`
+- [x] `/icons/autoLayoutVerticalLeft.svg`
+- [x] `/icons/autoLayoutVerticalRight.svg`
+- [x] `/icons/classes/ActionScriptAlias.svg`; also: `/icons/expui/classes/actionScriptAlias.svg`
+- [x] `/icons/classes/ActionScriptClass.svg`; also: `/icons/expui/classes/actionScriptClass.svg`
+- [x] `/icons/classes/ActionScriptEnum.svg`; also: `/icons/expui/classes/actionScriptEnum.svg`
+- [x] `/icons/classes/ActionScriptInterface.svg`; also: `/icons/expui/classes/actionScriptInterface.svg`
+- [x] `/icons/classes/ActionScriptModule.svg`; also: `/icons/expui/classes/actionScriptModule.svg`
+- [x] `/icons/classes/alias.svg`; also: `/icons/expui/classes/alias.svg`
+- [x] `/icons/classes/javaScriptAlias.svg`; also: `/icons/expui/classes/javaScriptAlias.svg`
+- [x] `/icons/classes/javaScriptClass.svg`; also: `/icons/expui/classes/javaScriptClass.svg`
+- [x] `/icons/classes/javaScriptEnum.svg`; also: `/icons/expui/classes/javaScriptEnum.svg`
 
 ## D69: JavaScript, TypeScript and Node.js (2 of 3)
 

@@ -31,6 +31,35 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D68, JavaScript, TypeScript and Node.js 1 of 3: 2 icons, 31 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D68"
+- **New designs, 2:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/wand-add`, `actions/window/view-list-tree-goto`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under the plus and the arrow, blurred, to the lower left.
+- **Choices:** the classes, enums, interfaces, modules and aliases of ActionScript and JavaScript show the same pictures as in every other language, without the language. The auto layout icons are the alignment icons that place the bars the same way. A V8 heap snapshot is the page with a camera, a V8 profiling log the page with a stopwatch: both open a file. Adding to the AI context is the wand with a plus, as the wand stands for the AI Assistant. The Node.js test runner has the test cube, like the other test frameworks. A design with a memory module and a camera was tried and dropped, both being grey.
+- **Left out:** the logos of Angular, Bun, Grunt, gulp, Mocha and V8 (9 paths).
+- **Mapped:**
+  - `actions/alignment/align-horizontal-center`: `/icons/autoLayoutVerticalCenter.svg`
+  - `actions/alignment/align-horizontal-left`: `/icons/autoLayoutVerticalLeft.svg`
+  - `actions/alignment/align-horizontal-right`: `/icons/autoLayoutVerticalRight.svg`
+  - `actions/alignment/align-vertical-bottom`: `/icons/autoLayoutHorizontalBottom.svg`
+  - `actions/alignment/align-vertical-center`: `/icons/autoLayoutHorizontalCenter.svg`
+  - `actions/alignment/align-vertical-top`: `/icons/autoLayoutHorizontalTop.svg`
+  - `actions/code/class`: `/icons/classes/ActionScriptClass.svg`, `/icons/expui/classes/actionScriptClass.svg`, `/icons/classes/javaScriptClass.svg`, `/icons/expui/classes/javaScriptClass.svg`
+  - `actions/code/code-typedef`: `/icons/classes/ActionScriptAlias.svg`, `/icons/expui/classes/actionScriptAlias.svg`, `/icons/classes/alias.svg`, `/icons/expui/classes/alias.svg`, `/icons/classes/javaScriptAlias.svg`, `/icons/expui/classes/javaScriptAlias.svg`
+  - `actions/code/enum`: `/icons/classes/ActionScriptEnum.svg`, `/icons/expui/classes/actionScriptEnum.svg`, `/icons/classes/javaScriptEnum.svg`, `/icons/expui/classes/javaScriptEnum.svg`
+  - `actions/code/interface`: `/icons/classes/ActionScriptInterface.svg`, `/icons/expui/classes/actionScriptInterface.svg`
+  - `actions/code/module`: `/icons/classes/ActionScriptModule.svg`, `/icons/expui/classes/actionScriptModule.svg`
+  - `actions/test/unit-test`: `/com/jetbrains/nodejs/icons/nodejsTestRunner.svg`
+  - `actions/window/view-list-tree-goto`: `/com/jetbrains/nodejs/icons/Navigate_inMainTree.svg`
+  - `mime/document-camera`: `/com/jetbrains/nodejs/icons/OpenV8HeapSnapshot.svg`, `/com/jetbrains/nodejs/icons/OpenV8HeapSnapshot_ToolWin.svg`
+  - `mime/profile-file`: `/com/jetbrains/nodejs/icons/OpenV8ProfilingLog.svg`, `/com/jetbrains/nodejs/icons/OpenV8ProfilingLog_ToolWin.svg`
+  - `objects/wand-add`: `/icons/addToContext.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; both icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D67, C, C++ and embedded 3 of 3: 7 icons, 59 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

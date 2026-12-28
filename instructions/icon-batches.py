@@ -58,6 +58,8 @@ LEFT_OUT = [
     ('Logos of Podman and werf', r'^/icons/(expui/podman|(newui/)?werf)\.svg$'),
     ('Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west',
      r'^/icons/(cygwin|lauterbach|(logo|mod)PlatformIO|toolWindowPlatformIO|minGW|MSVC|qnx|vcpkg|west(ToolWindow)?|(expui/)?(meson(RC)?|toolWindowMeson|qtCMake|STM32CubeMX))(@20x20)?\.svg$'),
+    ('Logos of Angular, Bun, Grunt, gulp, Mocha and V8',
+     r'^/(com/jetbrains/nodejs/icons/(mocha|v8(_ToolWin)?)|icons/(angular2|bun|buildTools/(grunt/grunt(_toolwindow)?|gulp(16|_toolwindow))))\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),
