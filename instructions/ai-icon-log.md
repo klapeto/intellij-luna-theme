@@ -31,6 +31,47 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D19, reviews, comments and file states: 10 icons, 36 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D19"
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/comment/comment-unread`, `comments`, `comments-unread`, `actions/symbols/equal`, `unequal`, `actions/vcs/merge-undo`, `actions/file/diff-applied`, `mime/file-ignored`.
+- **Pictures the sister already had, 2:** `actions/mail/mail-send`, `actions/system/notification-progress-active` (the blue ball).
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under `merge-undo`, as in the sister at 16 px. Internal shadow under an object in front: crisp blue on the pages of `file-ignored` and `diff-applied`, blurred on the balloons.
+- **Choices:** unread is a blue ball, on a comment or alone for a file; several comments are two balloons instead of "9+". A signed commit has `certificate`, a verified one the shield `security-high`, a worktree the folder with the git nodes. An open issue has `important`, a closed one `checkmark`, an accepted review the tick, a rejected one the red cross. Abort is `cancel`, unversioned files `unknown-file`.
+- **Left out:** the logos of GitHub and GitLab, 5 paths.
+- **Mapped:**
+  - `actions/clock/history`: `/org/jetbrains/plugins/github/timeline.svg`
+  - `actions/code/branch`: `/vcs/fromVCSDialog.svg`
+  - `actions/comment/comment-unread`: `/icons/review/commentUnread.svg`, `/icons/expui/review/commentUnread.svg`
+  - `actions/comment/comments`: `/icons/review/commentReadMany.svg`
+  - `actions/comment/comments-unread`: `/icons/review/commentUnreadMany.svg`
+  - `actions/file/diff-applied`: `/vcs/patch_applied.svg`, `/expui/vcs/patchApplied.svg`
+  - `actions/im/chat`: `/icons/review/commentHovered.svg`
+  - `actions/mail/mail-send`: `/icons/send.svg`, `/icons/sendHovered.svg`
+  - `actions/navigation/move-back`: `/vcs/arrow_left.svg`, `/expui/vcs/arrowLeft.svg`
+  - `actions/symbols/cancel`: `/expui/vcs/abort.svg`
+  - `actions/symbols/commit`: `/org/jetbrains/plugins/github/reviewAccepted.svg`
+  - `actions/symbols/equal`: `/vcs/equal.svg`
+  - `actions/symbols/error`: `/icons/review/nonMergeable.svg`
+  - `actions/symbols/eye`: `/org/jetbrains/plugins/github/review.svg`
+  - `actions/symbols/remove`: `/org/jetbrains/plugins/github/reviewRejected.svg`
+  - `actions/symbols/unequal`: `/vcs/not_equal.svg`
+  - `actions/system/notification-progress-active`: `/icons/review/fileUnread.svg`, `/icons/expui/review/fileUnread.svg`
+  - `actions/tag/tag`: `/org/jetbrains/plugins/github/localBranch.svg`
+  - `actions/vcs/merge`: `/org/jetbrains/plugins/github/pullRequestMerged.svg`, `/org/jetbrains/plugins/github/expui/pullRequestMerged.svg`
+  - `actions/vcs/merge-undo`: `/icons/UndoIntegrateToBranch.svg`
+  - `emblems/checkmark`: `/org/jetbrains/plugins/github/issueClosed.svg`
+  - `emblems/important`: `/org/jetbrains/plugins/github/issueOpened.svg`
+  - `mime/certificate`: `/icons/signed.svg`
+  - `mime/file-ignored`: `/vcs/ignore_file.svg`, `/expui/fileTypes/ignored.svg`
+  - `mime/unknown-file`: `/vcs/ShowUnversionedFiles.svg`, `/expui/vcs/showUnversionedFiles.svg`
+  - `places/folder-git`: `/icons/worktree.svg`, `/icons/expui/worktree.svg`
+  - `status/security/security-high`: `/icons/verified.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D18, conflicts, incoming and outgoing changes, merging: 20 icons, 32 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

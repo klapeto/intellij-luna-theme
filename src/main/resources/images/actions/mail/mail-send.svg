@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/mail/mail-send.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1182" y="-0.1943" width="1.2364" height="1.3886">
+   <feGaussianBlur stdDeviation="0.7388" />
+  </filter>
+  <linearGradient id="back15-envelope133-e1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="27.599999999999998" y2="46">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffe3a0" />
+  </linearGradient>
+  <linearGradient id="back15-envelope133-e2" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="27">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#ffd27a" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(1.8000,7.7000) scale(0.03711,0.03711) translate(-50.0000,-50.0000)">
+    <path d="M10 12 H90" style="fill:none;stroke:#000000;stroke-width:17;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M40 50 H90" style="fill:none;stroke:#000000;stroke-width:17;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M10 88 H90" style="fill:none;stroke:#000000;stroke-width:17;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g>
+   <g transform="translate(9.2000,7.5000) rotate(-8) scale(0.70716,0.70716) translate(-7.5067,-7.4933)">
+    <g transform="matrix(0.32609,0,0,0.32609,0,0)">
+     <rect x="0.92" y="7" width="44.16" height="32" rx="1.5" style="fill:#000000;stroke:#000000;stroke-width:1.84" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-speed-lines">
+   <g transform="translate(1.8000,7.7000) scale(0.03711,0.03711) translate(-50.0000,-50.0000)">
+    <path d="M10 12 H90" style="fill:none;stroke:#0066cc;stroke-width:17;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M40 50 H90" style="fill:none;stroke:#0066cc;stroke-width:17;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M10 88 H90" style="fill:none;stroke:#0066cc;stroke-width:17;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g id="back15-envelope">
+   <g transform="translate(9.2000,7.5000) rotate(-8) scale(0.70716,0.70716) translate(-7.5067,-7.4933)">
+    <g id="back15-envelope133-envelope" transform="matrix(0.32609,0,0,0.32609,0,0)">
+     <rect x="0.92" y="7" width="44.16" height="32" rx="1.5" fill="url(#back15-envelope133-e1)" stroke="#cc8020" stroke-width="1.84" />
+     <path d="M1.5,38 L17,22.5 M44.5,38 L29,22.5" stroke="#e0a850" stroke-width="1.84" fill="none" />
+     <path d="M1.5,7.5 H44.5 L25,26.5 Q23,28 21,26.5 Z" fill="url(#back15-envelope133-e2)" stroke="#cc8020" stroke-width="1.84" stroke-linejoin="round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

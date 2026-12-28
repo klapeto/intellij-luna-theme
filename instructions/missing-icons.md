@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 692 icons for 2983 IDE paths. The number of D designs is an upper limit: many
+Already done: 702 icons for 3019 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of GitHub and GitLab with a warning, or for a tool window | 5 |
 | Logo of Perforce | 1 |
 | Logo of Azure DevOps | 4 |
 | Logos of Tomcat and Vagrant | 2 |
@@ -108,7 +109,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D16 (done) | Run, debug, test and profile (3 of 3) | 35 | 76 |
 | D17 (done) | Version control, diff and review (1 of 3) | 27 | 44 |
 | D18 (done) | Version control, diff and review (2 of 3) | 30 | 32 |
-| D19 | Version control, diff and review (3 of 3) | 31 | 41 |
+| D19 (done) | Version control, diff and review (3 of 3) | 28 | 36 |
 | D20 | File types and languages (1 of 2) | 32 | 64 |
 | D21 | File types and languages (2 of 2) | 33 | 82 |
 | D22 | Code With Me | 37 | 64 |
@@ -894,37 +895,34 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D19: Version control, diff and review (3 of 3)
 
-- [ ] `/icons/review/commentHovered.svg`
-- [ ] `/icons/review/commentReadMany.svg`
-- [ ] `/icons/review/commentUnread.svg`; also: `/icons/expui/review/commentUnread.svg`
-- [ ] `/icons/review/commentUnreadMany.svg`
-- [ ] `/icons/review/fileUnread.svg`; also: `/icons/expui/review/fileUnread.svg`
-- [ ] `/icons/review/nonMergeable.svg`
-- [ ] `/icons/send.svg`
-- [ ] `/icons/sendHovered.svg`
-- [ ] `/icons/signed.svg`
-- [ ] `/icons/UndoIntegrateToBranch.svg`
-- [ ] `/icons/verified.svg`
-- [ ] `/icons/worktree.svg`; also: `/icons/expui/worktree.svg`
-- [ ] `/org/jetbrains/plugins/github/githubWarning.svg`
-- [ ] `/org/jetbrains/plugins/github/issueClosed.svg`
-- [ ] `/org/jetbrains/plugins/github/issueOpened.svg`
-- [ ] `/org/jetbrains/plugins/github/localBranch.svg`
-- [ ] `/org/jetbrains/plugins/github/pullRequestMerged.svg`; also: `/org/jetbrains/plugins/github/expui/pullRequestMerged.svg`
-- [ ] `/org/jetbrains/plugins/github/review.svg`
-- [ ] `/org/jetbrains/plugins/github/reviewAccepted.svg`
-- [ ] `/org/jetbrains/plugins/github/reviewRejected.svg`
-- [ ] `/org/jetbrains/plugins/github/timeline.svg`
-- [ ] `/org/jetbrains/plugins/gitlab/gitLabToolWindow.svg` (13×13); also: `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow@20x20.svg`
-- [ ] `/org/jetbrains/plugins/gitlab/gitLabWarning.svg`
-- [ ] `/expui/vcs/abort.svg`
-- [ ] `/vcs/arrow_left.svg`; also: `/expui/vcs/arrowLeft.svg`
-- [ ] `/vcs/equal.svg`
-- [ ] `/vcs/fromVCSDialog.svg` (24×24)
-- [ ] `/vcs/ignore_file.svg`; also: `/expui/fileTypes/ignored.svg`
-- [ ] `/vcs/not_equal.svg`
-- [ ] `/vcs/patch_applied.svg`; also: `/expui/vcs/patchApplied.svg`
-- [ ] `/vcs/ShowUnversionedFiles.svg`; also: `/expui/vcs/showUnversionedFiles.svg`
+- [x] `/icons/review/commentHovered.svg`
+- [x] `/icons/review/commentReadMany.svg`
+- [x] `/icons/review/commentUnread.svg`; also: `/icons/expui/review/commentUnread.svg`
+- [x] `/icons/review/commentUnreadMany.svg`
+- [x] `/icons/review/fileUnread.svg`; also: `/icons/expui/review/fileUnread.svg`
+- [x] `/icons/review/nonMergeable.svg`
+- [x] `/icons/send.svg`
+- [x] `/icons/sendHovered.svg`
+- [x] `/icons/signed.svg`
+- [x] `/icons/UndoIntegrateToBranch.svg`
+- [x] `/icons/verified.svg`
+- [x] `/icons/worktree.svg`; also: `/icons/expui/worktree.svg`
+- [x] `/org/jetbrains/plugins/github/issueClosed.svg`
+- [x] `/org/jetbrains/plugins/github/issueOpened.svg`
+- [x] `/org/jetbrains/plugins/github/localBranch.svg`
+- [x] `/org/jetbrains/plugins/github/pullRequestMerged.svg`; also: `/org/jetbrains/plugins/github/expui/pullRequestMerged.svg`
+- [x] `/org/jetbrains/plugins/github/review.svg`
+- [x] `/org/jetbrains/plugins/github/reviewAccepted.svg`
+- [x] `/org/jetbrains/plugins/github/reviewRejected.svg`
+- [x] `/org/jetbrains/plugins/github/timeline.svg`
+- [x] `/expui/vcs/abort.svg`
+- [x] `/vcs/arrow_left.svg`; also: `/expui/vcs/arrowLeft.svg`
+- [x] `/vcs/equal.svg`
+- [x] `/vcs/fromVCSDialog.svg` (24×24)
+- [x] `/vcs/ignore_file.svg`; also: `/expui/fileTypes/ignored.svg`
+- [x] `/vcs/not_equal.svg`
+- [x] `/vcs/patch_applied.svg`; also: `/expui/vcs/patchApplied.svg`
+- [x] `/vcs/ShowUnversionedFiles.svg`; also: `/expui/vcs/showUnversionedFiles.svg`
 
 ## D20: File types and languages (1 of 2)
 

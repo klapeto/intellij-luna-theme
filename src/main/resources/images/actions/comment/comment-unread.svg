@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/comment/comment-unread.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="below-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="below1-balloon4-linearGradient972">
+   <stop id="below1-balloon4-stop968" offset="0" style="stop-color:#ff9933;stop-opacity:1" />
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0.18335964" id="below1-balloon4-stop976" />
+   <stop id="below1-balloon4-stop970" offset="1" style="stop-color:#ffff99;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(0.067496,-2.7521824)" gradientUnits="userSpaceOnUse" y2="7.3165359" x2="74.4655" y1="19.125887" x1="86.274849" id="below1-balloon4-linearGradient974" xlink:href="#below1-balloon4-linearGradient972" />
+  <filter id="above-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="above-on">
+   <path d="M 80.794 0.831 C 77.443 1.42 74.254 3.089 72.869 6.204 C 70.875 10.691 72.052 13.978 73.881 16.066 C 74.795 17.109 75.855 17.869 76.75 18.405 C 77.407 18.798 77.773 18.951 78.117 19.112 C 76.926 21.354 75.483 23.363 75.483 23.363 L 74.441 24.706 L 76.051 24.159 C 76.051 24.159 77.741 23.588 79.747 22.608 C 81.699 21.654 83.937 20.316 85.3 18.65 C 89.297 17.117 91.563 14.608 92.485 13.292 C 94.071 11.03 94.354 8.639 93.784 6.605 C 93.214 4.571 91.82 2.891 90.08 1.961 C 88.891 1.325 87.408 0.896 85.804 0.699 C 84.199 0.501 82.469 0.536 80.794 0.831 z " transform="translate(7.0000,6.9238) scale(0.31760,0.31760) translate(-22.4400,-22.6800) translate(-12.567709) matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)" />
+  </clipPath>
+  <radialGradient id="above2-unread5-q" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ccebff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0052cc;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="below-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#below-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.0000,6.9238) scale(0.31760,0.31760) translate(-22.4400,-22.6800)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)" style="stroke-width:0.999981;stroke-dasharray:none">
+       <path d="M 85.035588,18.212412 C 88.975675,16.727372 91.188698,14.254479 92.067709,13 95.079898,8.7011626 93.06581,4.1371189 89.837049,2.4108988 c -4.460791,-2.38491071 -13.91323,-1.82023387 -16.5,4 -3.857674,8.6797672 4.5,12.0000012 5.5,12.5000012 -1.285758,2.619628 -2.950654,4.765389 -2.950654,4.765389 0,0 6.651829,-2.255811 9.149193,-5.463877 z" style="fill:#000000;stroke:#000000;stroke-width:1.02197;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.5000,11.5000) scale(0.46625,0.46625) translate(-7.5067,-7.5067)">
+     <g>
+      <circle cx="7.5" cy="7.5" r="7.05" style="fill:#000000;stroke:#000000;stroke-width:0.9" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="below">
+  <g id="below1-balloon">
+   <g transform="translate(7.0000,6.9238) scale(0.31760,0.31760) translate(-22.4400,-22.6800)">
+    <g transform="translate(-12.567709)" id="below1-balloon4-layer1">
+     <g style="stroke-width:0.999981;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)" id="below1-balloon4-g991">
+      <path style="fill:url(#below1-balloon4-linearGradient974);fill-opacity:1;stroke:#cc9900;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 85.035588,18.212412 C 88.975675,16.727372 91.188698,14.254479 92.067709,13 95.079898,8.7011626 93.06581,4.1371189 89.837049,2.4108988 c -4.460791,-2.38491071 -13.91323,-1.82023387 -16.5,4 -3.857674,8.6797672 4.5,12.0000012 5.5,12.5000012 -1.285758,2.619628 -2.950654,4.765389 -2.950654,4.765389 0,0 6.651829,-2.255811 9.149193,-5.463877 z" id="below1-balloon4-path966" />
+      <path style="fill:none;stroke:#ffffff;stroke-width:1.02197;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 75.157635,14.001763 C 73.154965,10.829009 74.332604,6.8771898 76.875188,4.8248576 78.923899,3.1711733 82.581433,2.4047233 85.857943,2.8107752" id="below1-balloon4-path978" />
+      <path style="fill:none;stroke:#cc9900;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 76.972437,7.8483369 88.508867,5.6045881" id="below1-balloon4-path980" />
+      <path style="fill:none;stroke:#cc9900;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.557763,10.85784 89.094193,8.6140916" id="below1-balloon4-path982" />
+      <path style="fill:none;stroke:#cc9900;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 78.143089,13.867344 7.523759,-1.463315" id="below1-balloon4-path984" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="above-inner" clip-path="url(#above-on)">
+  <path d="M 7.498 -2.413e-06 C 3.362 -2.413e-06 -2.413e-06 3.362 -2.413e-06 7.498 C -2.413e-06 11.635 3.362 15.001 7.498 15.001 C 11.635 15.001 15.001 11.635 15.001 7.498 C 15.001 3.362 11.635 -2.413e-06 7.498 -2.413e-06 z " transform="translate(0.5,0.4) translate(11.5000,11.5000) scale(0.46625,0.46625) translate(-7.5067,-7.5067)" style="opacity:0.5;filter:url(#above-lift)" />
+ </g>
+ <g id="above">
+  <g id="above2-unread">
+   <g transform="translate(11.5000,11.5000) scale(0.46625,0.46625) translate(-7.5067,-7.5067)">
+    <g id="above2-unread5-disc">
+     <circle cx="7.5" cy="7.5" r="7.05" style="fill:url(#above2-unread5-q);stroke:#003399;stroke-width:0.9" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
