@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/refresh/refresh-arrows-error.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4900" />
+  </filter>
+  <linearGradient id="front4-error20-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="front4-error20-stop1047" />
+   <stop id="front4-error20-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="front4-error20-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="front4-error20-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#front4-error20-linearGradient1053" id="front4-error20-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(11.0000,11.0000) scale(0.17762,0.17762) translate(-22.5200,-22.5200)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+       <circle cx="135.4584" cy="119.19077" r="100.98163" style="fill:#000000;stroke-width:25.196;stroke-linecap:round;fill-rule:evenodd" />
+       <clipPath>
+        <use xlink:href="#front4-error20-path855" style="fill:#000000" />
+       </clipPath>
+       <path d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" style="fill:#000000;stroke-width:190.545;stroke-linecap:round;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-arrows">
+   <g transform="translate(4.6957,6.7500) scale(0.29348,0.29348) translate(-24.0000,-23.0000)">
+    <g id="back3-arrows23-layer1" transform="translate(-12.567709)">
+     <g transform="matrix(0.2992156,0,0,0.2992156,-4.5815403,-15.584833)" id="back3-arrows23-g1103" style="fill:#009900">
+      <path style="fill:#009900;fill-opacity:1;stroke:none;stroke-width:10.6294px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 84.036304,133.14534 C 99.48626,93.276798 133.08927,79.634142 147.81248,95.942566 c -2.98972,11.202254 -9.24108,15.400984 -21.25869,21.258724 19.15456,5.89993 38.60688,6.68023 58.4615,5.31469 1.75611,-28.520048 4.49803,-51.205565 -4.18807,-70.430349 -3.50234,9.260505 -7.75358,16.031285 -11.75598,17.283523 -30.0946,-33.622826 -85.19406,9.056563 -85.034936,63.776186 z" id="back3-arrows23-path2383-0" />
+      <path id="back3-arrows23-path2383-8-3" d="m 190.98016,132.30897 c -15.07808,37.15737 -49.15423,37.64502 -61.51084,25.91926 5.20352,-5.54483 13.02393,-8.23411 26.27716,-11.96876 -18.52847,-5.70708 -43.4817,-6.64537 -62.687323,-5.32446 -3.513006,23.6316 -4.747041,49.66409 4.133045,64.88592 3.387888,-8.9578 7.405158,-15.94584 11.116088,-18.26505 29.11088,32.52378 84.20567,-2.61945 82.67187,-55.24691 z" style="fill:#009900;fill-opacity:1;stroke:none;stroke-width:10.2819px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front4-error">
+   <g transform="translate(11.0000,11.0000) scale(0.17762,0.17762) translate(-22.5200,-22.5200)">
+    <g id="front4-error20-layer1" transform="translate(-12.567709)">
+     <g id="front4-error20-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+      <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="front4-error20-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+      <clipPath id="front4-error20-shadow-clip1">
+       <use xlink:href="#front4-error20-path855" />
+      </clipPath>
+      <g clip-path="url(#front4-error20-shadow-clip1)" />
+      <path id="front4-error20-path884-4" style="fill:url(#front4-error20-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

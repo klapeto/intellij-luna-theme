@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1227 icons for 5576 IDE paths. The number of D designs is an upper limit: many
+Already done: 1231 icons for 5637 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -171,7 +171,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D56 (done) | ReSharper: common, inspections and services (6 of 11) | 36 | 66 |
 | D57 (done) | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
 | D58 (done) | ReSharper: common, inspections and services (8 of 11) | 41 | 111 |
-| D59 | ReSharper: common, inspections and services (9 of 11) | 12 | 61 |
+| D59 (done) | ReSharper: common, inspections and services (9 of 11) | 12 | 61 |
 | D60 | ReSharper: common, inspections and services (10 of 11) | 42 | 55 |
 | D61 | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
 | D62 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
@@ -2584,18 +2584,18 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D59: ReSharper: common, inspections and services (9 of 11)
 
-- [ ] `/resharper/SolutionAnalysis/CacheLocked.svg`; also: `/resharper/expui/SolutionAnalysis/CacheLocked.svg`
-- [ ] `/resharper/SolutionAnalysis/ErrorsGroupNode.svg`
-- [ ] `/resharper/SolutionAnalysis/FilterIssues.svg`
-- [ ] `/resharper/SolutionAnalysis/FinishedWarningsSwea.svg`; also: `/resharper/expui/SolutionAnalysis/FinishedWarningsSwea.svg`
-- [ ] `/resharper/SolutionAnalysis/IgnoreErrors.svg`; also: `/resharper/expui/SolutionAnalysis/IgnoreErrors.svg`
-- [ ] `/resharper/SolutionAnalysis/InvalidError.svg`
-- [ ] `/resharper/SolutionAnalysis/IssueGroup.svg`
-- [ ] `/resharper/SolutionAnalysis/Loading1.svg`; also: `/resharper/SolutionAnalysis/Loading2.svg`, `/resharper/SolutionAnalysis/Loading3.svg`, `/resharper/SolutionAnalysis/Loading4.svg`, `/resharper/SolutionAnalysis/Loading5.svg`, `/resharper/SolutionAnalysis/Loading6.svg`, `/resharper/SolutionAnalysis/Loading7.svg`, `/resharper/SolutionAnalysis/Loading8.svg`, `/resharper/SolutionAnalysis/Loading9.svg`, `/resharper/expui/SolutionAnalysis/Loading1.svg`, `/resharper/expui/SolutionAnalysis/Loading2.svg`, `/resharper/expui/SolutionAnalysis/Loading3.svg`, `/resharper/expui/SolutionAnalysis/Loading4.svg`, `/resharper/expui/SolutionAnalysis/Loading5.svg`, `/resharper/expui/SolutionAnalysis/Loading6.svg`, `/resharper/expui/SolutionAnalysis/Loading7.svg`, `/resharper/expui/SolutionAnalysis/Loading8.svg`, `/resharper/expui/SolutionAnalysis/Loading9.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors1.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors9.svg`, `/resharper/SolutionAnalysis/CheckingForChanges1.svg`, `/resharper/SolutionAnalysis/CheckingForChanges2.svg`, `/resharper/SolutionAnalysis/CheckingForChanges3.svg`, `/resharper/SolutionAnalysis/CheckingForChanges4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors9.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges1.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges2.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges3.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges4.svg`
-- [ ] `/resharper/SolutionAnalysis/ReanalyzeAllFiles.svg`; also: `/resharper/expui/SolutionAnalysis/ReanalyzeAllFiles.svg`
-- [ ] `/resharper/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`; also: `/resharper/expui/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`
-- [ ] `/resharper/SolutionAnalysis/ShowIgnoredErrors.svg`; also: `/resharper/expui/SolutionAnalysis/ShowIgnoredErrors.svg`
-- [ ] `/resharper/SolutionAnalysis/SkipFile.svg`
+- [x] `/resharper/SolutionAnalysis/CacheLocked.svg`; also: `/resharper/expui/SolutionAnalysis/CacheLocked.svg`
+- [x] `/resharper/SolutionAnalysis/ErrorsGroupNode.svg`
+- [x] `/resharper/SolutionAnalysis/FilterIssues.svg`
+- [x] `/resharper/SolutionAnalysis/FinishedWarningsSwea.svg`; also: `/resharper/expui/SolutionAnalysis/FinishedWarningsSwea.svg`
+- [x] `/resharper/SolutionAnalysis/IgnoreErrors.svg`; also: `/resharper/expui/SolutionAnalysis/IgnoreErrors.svg`
+- [x] `/resharper/SolutionAnalysis/InvalidError.svg`
+- [x] `/resharper/SolutionAnalysis/IssueGroup.svg`
+- [x] `/resharper/SolutionAnalysis/Loading1.svg`; also: `/resharper/SolutionAnalysis/Loading2.svg`, `/resharper/SolutionAnalysis/Loading3.svg`, `/resharper/SolutionAnalysis/Loading4.svg`, `/resharper/SolutionAnalysis/Loading5.svg`, `/resharper/SolutionAnalysis/Loading6.svg`, `/resharper/SolutionAnalysis/Loading7.svg`, `/resharper/SolutionAnalysis/Loading8.svg`, `/resharper/SolutionAnalysis/Loading9.svg`, `/resharper/expui/SolutionAnalysis/Loading1.svg`, `/resharper/expui/SolutionAnalysis/Loading2.svg`, `/resharper/expui/SolutionAnalysis/Loading3.svg`, `/resharper/expui/SolutionAnalysis/Loading4.svg`, `/resharper/expui/SolutionAnalysis/Loading5.svg`, `/resharper/expui/SolutionAnalysis/Loading6.svg`, `/resharper/expui/SolutionAnalysis/Loading7.svg`, `/resharper/expui/SolutionAnalysis/Loading8.svg`, `/resharper/expui/SolutionAnalysis/Loading9.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors1.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors9.svg`, `/resharper/SolutionAnalysis/CheckingForChanges1.svg`, `/resharper/SolutionAnalysis/CheckingForChanges2.svg`, `/resharper/SolutionAnalysis/CheckingForChanges3.svg`, `/resharper/SolutionAnalysis/CheckingForChanges4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors9.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges1.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges2.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges3.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges4.svg`
+- [x] `/resharper/SolutionAnalysis/ReanalyzeAllFiles.svg`; also: `/resharper/expui/SolutionAnalysis/ReanalyzeAllFiles.svg`
+- [x] `/resharper/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`; also: `/resharper/expui/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`
+- [x] `/resharper/SolutionAnalysis/ShowIgnoredErrors.svg`; also: `/resharper/expui/SolutionAnalysis/ShowIgnoredErrors.svg`
+- [x] `/resharper/SolutionAnalysis/SkipFile.svg`
 
 ## D60: ReSharper: common, inspections and services (10 of 11)
 

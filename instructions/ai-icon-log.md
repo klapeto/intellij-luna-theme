@@ -31,6 +31,30 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D59, ReSharper common, inspections and services 9 of 11: 4 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D59"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/symbols/errors`, `actions/edit/filter-error`, `actions/refresh/refresh-arrows-error`, `objects/database-lock`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left; in `errors` to the lower right, because the front one is on the left. None on the green arrows of `refresh-arrows-error`, which have no outer shadow either, see the entry above.
+- **Choices:** loading, checking for changes and the running analysis without errors share the hourglass, for all their steps. An error that is no longer valid is the error with a clock, a skipped file the sign for "skipped". "Filter issues" and "show ignored errors" are both a funnel with a sign in ReSharper and share the filter with an error.
+- **Left out:** nothing more; the ring segments of this batch were left out with D58.
+- **Mapped:**
+  - `actions/edit/filter-error`: `/resharper/SolutionAnalysis/FilterIssues.svg`, `/resharper/SolutionAnalysis/ShowIgnoredErrors.svg`, `/resharper/expui/SolutionAnalysis/ShowIgnoredErrors.svg`
+  - `actions/refresh/refresh`: `/resharper/SolutionAnalysis/ReanalyzeAllFiles.svg`, `/resharper/expui/SolutionAnalysis/ReanalyzeAllFiles.svg`
+  - `actions/refresh/refresh-arrows-error`: `/resharper/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`, `/resharper/expui/SolutionAnalysis/ReanalyzeFilesWithErrors.svg`
+  - `actions/symbols/error-outdated`: `/resharper/SolutionAnalysis/InvalidError.svg`
+  - `actions/symbols/errors`: `/resharper/SolutionAnalysis/ErrorsGroupNode.svg`
+  - `actions/symbols/skipped`: `/resharper/SolutionAnalysis/SkipFile.svg`
+  - `actions/symbols/warning`: `/resharper/SolutionAnalysis/FinishedWarningsSwea.svg`, `/resharper/expui/SolutionAnalysis/FinishedWarningsSwea.svg`
+  - `actions/view/view-hidden`: `/resharper/SolutionAnalysis/IgnoreErrors.svg`, `/resharper/expui/SolutionAnalysis/IgnoreErrors.svg`
+  - `objects/database-lock`: `/resharper/SolutionAnalysis/CacheLocked.svg`, `/resharper/expui/SolutionAnalysis/CacheLocked.svg`
+  - `objects/hourglass`: `/resharper/SolutionAnalysis/Loading1.svg`, `/resharper/SolutionAnalysis/Loading2.svg`, `/resharper/SolutionAnalysis/Loading3.svg`, `/resharper/SolutionAnalysis/Loading4.svg`, `/resharper/SolutionAnalysis/Loading5.svg`, `/resharper/SolutionAnalysis/Loading6.svg`, `/resharper/SolutionAnalysis/Loading7.svg`, `/resharper/SolutionAnalysis/Loading8.svg`, `/resharper/SolutionAnalysis/Loading9.svg`, `/resharper/expui/SolutionAnalysis/Loading1.svg`, `/resharper/expui/SolutionAnalysis/Loading2.svg`, `/resharper/expui/SolutionAnalysis/Loading3.svg`, `/resharper/expui/SolutionAnalysis/Loading4.svg`, `/resharper/expui/SolutionAnalysis/Loading5.svg`, `/resharper/expui/SolutionAnalysis/Loading6.svg`, `/resharper/expui/SolutionAnalysis/Loading7.svg`, `/resharper/expui/SolutionAnalysis/Loading8.svg`, `/resharper/expui/SolutionAnalysis/Loading9.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors1.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingNoErrors9.svg`, `/resharper/SolutionAnalysis/CheckingForChanges1.svg`, `/resharper/SolutionAnalysis/CheckingForChanges2.svg`, `/resharper/SolutionAnalysis/CheckingForChanges3.svg`, `/resharper/SolutionAnalysis/CheckingForChanges4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingNoErrors9.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges1.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges2.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges3.svg`, `/resharper/expui/SolutionAnalysis/CheckingForChanges4.svg`
+  - `places/folder-important`: `/resharper/SolutionAnalysis/IssueGroup.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D58, ReSharper common, inspections and services 8 of 11: 4 icons, 111 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
