@@ -31,6 +31,43 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D20, file types and languages: 15 icons, 56 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do 20" (batch D20)
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/file-user`, `http-file`, `interface-file`, `profile-file`, `json-schema`, `java-web-file`, `regex-file`.
+- **Pictures the sister already had, 8:** `mime/java-file`, `cpp`, `css`, `csv-file`, `translation-file`, `flash-file`, `actions/file/document-multiple`, `apps/windows`.
+- **Based on:** each SVG names its source.
+- **Shadows:** crisp blue internal shadow on the pages, where the sister has a soft-light one in any size.
+- **Choices:** ActionScript has the Flash page, AspectJ the Java page. Groovy, Perl and JSX have `script-file`, as JavaScript does; .htaccess and manifests `config-file`; .gitignore `file-ignored`; a heap dump `core-dump`, a flight recording the stopwatch. JSP is Java with a globe.
+- **Left out:** the logos of Bazel, GraphQL, Jupyter, Swift and Terraform, 8 paths.
+- **Mapped:**
+  - `actions/file/add-file`: `/fileTypes/addAny.svg`, `/expui/fileTypes/addAny.svg`
+  - `actions/file/document-multiple`: `/fileTypes/contexts.svg`, `/expui/fileTypes/contexts.svg`
+  - `apps/windows`: `/fileTypes/microsoftWindows.svg`, `/rider/runConfigurations/uwp.svg`, `/expui/fileTypes/microsoftWindows.svg`, `/rider/expui/runConfigurations/uwp.svg`
+  - `mime/config-file`: `/fileTypes/htaccess.svg`, `/fileTypes/manifest.svg`, `/expui/fileTypes/manifest.svg`
+  - `mime/core-dump`: `/fileTypes/hprof.svg`, `/expui/fileTypes/hprof.svg`
+  - `mime/cpp`: `/expui/fileTypes/cpp.svg`, `/icons/fileTypes/cpp.svg`, `/icons/expui/fileTypes/cpp.svg`
+  - `mime/css`: `/fileTypes/css.svg`, `/expui/fileTypes/css.svg`
+  - `mime/csv-file`: `/expui/fileTypes/csv.svg`
+  - `mime/file-ignored`: `/expui/fileTypes/gitignore.svg`
+  - `mime/file-user`: `/fileTypes/custom.svg`
+  - `mime/flash-file`: `/fileTypes/as.svg`, `/expui/fileTypes/actionScript.svg`
+  - `mime/font-file`: `/expui/fileTypes/font.svg`
+  - `mime/http-file`: `/fileTypes/http.svg`, `/expui/fileTypes/http.svg`
+  - `mime/interface-file`: `/fileTypes/idl.svg`, `/expui/fileTypes/idl.svg`
+  - `mime/java-file`: `/fileTypes/aspectj.svg`, `/expui/fileTypes/aspectJ.svg`, `/fileTypes/java.svg`, `/expui/fileTypes/java.svg`, `/fileTypes/javaOutsideSource.svg`
+  - `mime/java-web-file`: `/fileTypes/jsp.svg`, `/expui/fileTypes/jsp.svg`, `/fileTypes/jspx.svg`, `/expui/fileTypes/jspx.svg`
+  - `mime/json-schema`: `/fileTypes/jsonSchema.svg`, `/expui/fileTypes/jsonSchema.svg`
+  - `mime/profile-file`: `/fileTypes/jfr.svg`, `/expui/fileTypes/jfr.svg`
+  - `mime/regex-file`: `/fileTypes/regexp.svg`, `/expui/fileTypes/regexp.svg`
+  - `mime/schema`: `/fileTypes/diagram.svg`, `/expui/fileTypes/diagram.svg`
+  - `mime/script-file`: `/expui/fileTypes/groovy.svg`, `/icons/groovy/groovyFile.svg`, `/icons/groovy/groovy_16x16.svg`, `/icons/groovy/newui/groovy.svg`, `/icons/groovy/groovy_outsideSources.svg`, `/expui/fileTypes/perl.svg`, `/icons/fileTypes/jsx.svg`, `/icons/expui/fileTypes/jsx.svg`
+  - `mime/text-file`: `/expui/fileTypes/rst.svg`
+  - `mime/translation-file`: `/fileTypes/i18n.svg`, `/expui/fileTypes/i18n.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D19, reviews, comments and file states: 10 icons, 36 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

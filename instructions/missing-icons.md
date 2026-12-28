@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 702 icons for 3019 IDE paths. The number of D designs is an upper limit: many
+Already done: 717 icons for 3075 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types | 8 |
 | Logos of GitHub and GitLab with a warning, or for a tool window | 5 |
 | Logo of Perforce | 1 |
 | Logo of Azure DevOps | 4 |
@@ -110,7 +111,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D17 (done) | Version control, diff and review (1 of 3) | 27 | 44 |
 | D18 (done) | Version control, diff and review (2 of 3) | 30 | 32 |
 | D19 (done) | Version control, diff and review (3 of 3) | 28 | 36 |
-| D20 | File types and languages (1 of 2) | 32 | 64 |
+| D20 (done) | File types and languages (1 of 2) | 27 | 56 |
 | D21 | File types and languages (2 of 2) | 33 | 82 |
 | D22 | Code With Me | 37 | 64 |
 | D23 | Databases (1 of 4) | 42 | 80 |
@@ -926,38 +927,33 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D20: File types and languages (1 of 2)
 
-- [ ] `/fileTypes/addAny.svg`; also: `/expui/fileTypes/addAny.svg`
-- [ ] `/fileTypes/as.svg`; also: `/expui/fileTypes/actionScript.svg`
-- [ ] `/fileTypes/aspectj.svg`; also: `/expui/fileTypes/aspectJ.svg`
-- [ ] `/expui/fileTypes/bazel.svg`
-- [ ] `/fileTypes/contexts.svg`; also: `/expui/fileTypes/contexts.svg`
-- [ ] `/expui/fileTypes/cpp.svg`; also: `/icons/fileTypes/cpp.svg`, `/icons/expui/fileTypes/cpp.svg`
-- [ ] `/fileTypes/css.svg`; also: `/expui/fileTypes/css.svg`; sister: mime/css
-- [ ] `/expui/fileTypes/csv.svg`
-- [ ] `/fileTypes/custom.svg`
-- [ ] `/fileTypes/diagram.svg`; also: `/expui/fileTypes/diagram.svg`
-- [ ] `/expui/fileTypes/font.svg`
-- [ ] `/expui/fileTypes/gitignore.svg`
-- [ ] `/expui/fileTypes/graphql.svg`
-- [ ] `/expui/fileTypes/groovy.svg`; also: `/icons/groovy/groovyFile.svg`, `/icons/groovy/groovy_16x16.svg`, `/icons/groovy/newui/groovy.svg`, `/icons/groovy/groovy_outsideSources.svg`
-- [ ] `/fileTypes/hprof.svg`; also: `/expui/fileTypes/hprof.svg`
-- [ ] `/fileTypes/htaccess.svg`
-- [ ] `/fileTypes/http.svg`; also: `/expui/fileTypes/http.svg`
-- [ ] `/fileTypes/i18n.svg`; also: `/expui/fileTypes/i18n.svg`
-- [ ] `/fileTypes/idl.svg`; also: `/expui/fileTypes/idl.svg`
-- [ ] `/fileTypes/java.svg`; also: `/expui/fileTypes/java.svg`, `/fileTypes/javaOutsideSource.svg`
-- [ ] `/fileTypes/jfr.svg`; also: `/expui/fileTypes/jfr.svg`
-- [ ] `/fileTypes/jsonSchema.svg`; also: `/expui/fileTypes/jsonSchema.svg`
-- [ ] `/fileTypes/jsp.svg`; also: `/expui/fileTypes/jsp.svg`
-- [ ] `/fileTypes/jspx.svg`; also: `/icons/fileTypes/jsx.svg`, `/expui/fileTypes/jspx.svg`, `/icons/expui/fileTypes/jsx.svg`
-- [ ] `/fileTypes/jupyter.svg`; also: `/expui/fileTypes/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyter.svg`
-- [ ] `/fileTypes/manifest.svg`; also: `/expui/fileTypes/manifest.svg`
-- [ ] `/fileTypes/microsoftWindows.svg`; also: `/rider/runConfigurations/uwp.svg`, `/expui/fileTypes/microsoftWindows.svg`, `/rider/expui/runConfigurations/uwp.svg`
-- [ ] `/expui/fileTypes/perl.svg`
-- [ ] `/fileTypes/regexp.svg`; also: `/expui/fileTypes/regexp.svg`
-- [ ] `/expui/fileTypes/rst.svg`
-- [ ] `/expui/fileTypes/swiftLang.svg`
-- [ ] `/expui/fileTypes/terraform.svg`
+- [x] `/fileTypes/addAny.svg`; also: `/expui/fileTypes/addAny.svg`
+- [x] `/fileTypes/as.svg`; also: `/expui/fileTypes/actionScript.svg`
+- [x] `/fileTypes/aspectj.svg`; also: `/expui/fileTypes/aspectJ.svg`
+- [x] `/fileTypes/contexts.svg`; also: `/expui/fileTypes/contexts.svg`
+- [x] `/expui/fileTypes/cpp.svg`; also: `/icons/fileTypes/cpp.svg`, `/icons/expui/fileTypes/cpp.svg`
+- [x] `/fileTypes/css.svg`; also: `/expui/fileTypes/css.svg`; sister: mime/css
+- [x] `/expui/fileTypes/csv.svg`
+- [x] `/fileTypes/custom.svg`
+- [x] `/fileTypes/diagram.svg`; also: `/expui/fileTypes/diagram.svg`
+- [x] `/expui/fileTypes/font.svg`
+- [x] `/expui/fileTypes/gitignore.svg`
+- [x] `/expui/fileTypes/groovy.svg`; also: `/icons/groovy/groovyFile.svg`, `/icons/groovy/groovy_16x16.svg`, `/icons/groovy/newui/groovy.svg`, `/icons/groovy/groovy_outsideSources.svg`
+- [x] `/fileTypes/hprof.svg`; also: `/expui/fileTypes/hprof.svg`
+- [x] `/fileTypes/htaccess.svg`
+- [x] `/fileTypes/http.svg`; also: `/expui/fileTypes/http.svg`
+- [x] `/fileTypes/i18n.svg`; also: `/expui/fileTypes/i18n.svg`
+- [x] `/fileTypes/idl.svg`; also: `/expui/fileTypes/idl.svg`
+- [x] `/fileTypes/java.svg`; also: `/expui/fileTypes/java.svg`, `/fileTypes/javaOutsideSource.svg`
+- [x] `/fileTypes/jfr.svg`; also: `/expui/fileTypes/jfr.svg`
+- [x] `/fileTypes/jsonSchema.svg`; also: `/expui/fileTypes/jsonSchema.svg`
+- [x] `/fileTypes/jsp.svg`; also: `/expui/fileTypes/jsp.svg`
+- [x] `/fileTypes/jspx.svg`; also: `/icons/fileTypes/jsx.svg`, `/expui/fileTypes/jspx.svg`, `/icons/expui/fileTypes/jsx.svg`
+- [x] `/fileTypes/manifest.svg`; also: `/expui/fileTypes/manifest.svg`
+- [x] `/fileTypes/microsoftWindows.svg`; also: `/rider/runConfigurations/uwp.svg`, `/expui/fileTypes/microsoftWindows.svg`, `/rider/expui/runConfigurations/uwp.svg`
+- [x] `/expui/fileTypes/perl.svg`
+- [x] `/fileTypes/regexp.svg`; also: `/expui/fileTypes/regexp.svg`
+- [x] `/expui/fileTypes/rst.svg`
 
 ## D21: File types and languages (2 of 2)
 
