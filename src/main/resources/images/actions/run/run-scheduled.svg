@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/run/run-scheduled.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -68,7 +69,7 @@
   </g>
  </g>
  <g id="front-clock-inner" clip-path="url(#front-clock-on)">
-  <path d="M 15.757 0.014 C 14.004 0.014 12.582 1.437 12.582 3.189 C 12.582 4.942 14.004 6.365 15.757 6.365 C 17.51 6.365 18.934 4.942 18.934 3.189 C 18.934 1.437 17.51 0.014 15.757 0.014 z " transform="translate(0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)" style="opacity:0.5;filter:url(#front-clock-lift)" />
+  <path d="M 15.757 0.014 C 14.004 0.014 12.582 1.437 12.582 3.189 C 12.582 4.942 14.004 6.365 15.757 6.365 C 17.51 6.365 18.934 4.942 18.934 3.189 C 18.934 1.437 17.51 0.014 15.757 0.014 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(-12.567709) matrix(2.372191,0,0,2.372191,-17.311873,-0.06657568)" style="opacity:0.5;filter:url(#front-clock-lift)" />
  </g>
  <g id="front-clock">
   <g id="front-clock15-clock">

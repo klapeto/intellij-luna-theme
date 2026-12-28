@@ -152,6 +152,12 @@ never use it here. Soft light with black squares each colour channel of what lie
 so draw the same sharp silhouette, moved by (0.5, 0.5) and clipped to the page,
 with the page's gradient squared: `#5ca3ff` to `#ffffff`.
 
+**On the side where it shows:** an object in the lower right usually sticks out on the right of
+the object below, so its shadow must fall to the lower **left** (`left=True`); on the right
+it would lie outside and not be seen. The same side in every size, also in the sister, and in
+the `.16.svg` as well as in the 48 px master. `icon_port.py` prints `HIDDEN SHADOW` when the side is
+wrong. If hardly anything shows on either side, leave the shadow out.
+
 **Never two internal shadows:** some of the sister's 16 px drawings contain their own,
 a pale blue (`#99ccff`) copy of the object behind it (`actions/network/link`). Keep
 that one and add none.

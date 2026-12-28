@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/find-dynamic-usages.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -122,7 +123,7 @@
   </g>
  </g>
  <g id="front-inner" clip-path="url(#front-on)">
-  <path d="M 83.262 3.52 A 3.973 3.973 0 0 0 79.582 5.973 L 21.888 144.194 A 3.973 3.973 0 0 0 26.086 149.666 L 111.566 138.533 L 58.542 239.015 A 3.973 3.973 0 0 0 64.864 243.685 L 212.142 95.888 A 3.973 3.973 0 0 0 208.84 89.142 L 137.654 97.539 L 234.456 10.454 A 3.973 3.973 0 0 0 231.767 3.52 L 83.262 3.52 z " transform="translate(0.5,0.4) translate(10.5595,10.0000) scale(0.66607,0.66607) translate(-7.9200,-7.5067) matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="opacity:0.5;filter:url(#front-lift)" />
+  <path d="M 83.262 3.52 A 3.973 3.973 0 0 0 79.582 5.973 L 21.888 144.194 A 3.973 3.973 0 0 0 26.086 149.666 L 111.566 138.533 L 58.542 239.015 A 3.973 3.973 0 0 0 64.864 243.685 L 212.142 95.888 A 3.973 3.973 0 0 0 208.84 89.142 L 137.654 97.539 L 234.456 10.454 A 3.973 3.973 0 0 0 231.767 3.52 L 83.262 3.52 z " transform="translate(-0.5,0.4) translate(10.5595,10.0000) scale(0.66607,0.66607) translate(-7.9200,-7.5067) matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="opacity:0.5;filter:url(#front-lift)" />
  </g>
  <g id="front">
   <g id="front5-lightning">

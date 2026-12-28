@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/objects/database-table.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -88,7 +89,7 @@
   </g>
  </g>
  <g id="front-table-inner" clip-path="url(#front-table-on)">
-  <path d="M 19.529 5.023 L 19.529 8.315 L 19.529 16.219 L 32.485 16.219 L 32.485 6.777 L 32.485 5.023 L 19.529 5.023 z " transform="translate(0.5,0.4) translate(10.5000,11.1092) scale(0.60921,0.60921) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="opacity:0.5;filter:url(#front-table-lift)" />
+  <path d="M 19.529 5.023 L 19.529 8.315 L 19.529 16.219 L 32.485 16.219 L 32.485 6.777 L 32.485 5.023 L 19.529 5.023 z " transform="translate(-0.5,0.4) translate(10.5000,11.1092) scale(0.60921,0.60921) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="opacity:0.5;filter:url(#front-table-lift)" />
  </g>
  <g id="front-table">
   <g id="front-table23-table">

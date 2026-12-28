@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/run/rerun-auto.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -57,7 +58,7 @@
   </g>
  </g>
  <g id="front-inner" clip-path="url(#front-on)">
-  <path d="M 14.04 1.505 A 3.5 3.5 0 0 0 12.278 1.967 A 3.5 3.5 0 0 0 10.493 5.007 L 10.493 94.997 A 3.5 3.5 0 0 0 15.78 98.015 L 91.782 53.009 A 3.5 3.5 0 0 0 91.782 46.995 L 15.78 1.989 A 3.5 3.5 0 0 0 14.04 1.505 z " transform="translate(0.5,0.4) translate(11.3206,10.7000) scale(0.08866,0.08866) translate(-52.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+  <path d="M 14.04 1.505 A 3.5 3.5 0 0 0 12.278 1.967 A 3.5 3.5 0 0 0 10.493 5.007 L 10.493 94.997 A 3.5 3.5 0 0 0 15.78 98.015 L 91.782 53.009 A 3.5 3.5 0 0 0 91.782 46.995 L 15.78 1.989 A 3.5 3.5 0 0 0 14.04 1.505 z " transform="translate(-0.5,0.4) translate(11.3206,10.7000) scale(0.08866,0.08866) translate(-52.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
  </g>
  <g id="front">
   <g id="front2-triangle">

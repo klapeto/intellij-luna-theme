@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/edit/insert-link.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -77,7 +78,8 @@
     </g>
    </g>
   </g>
-  <g id="back30-plus">
+  <g id="lift-plus-inner" clip-path="url(#lift-plus-on)"><defs><filter id="lift-plus-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter><clipPath id="lift-plus-on"><path d="M -137.757 -60.068 C -159.768 -60.068 -178.588 -52.343 -194.204 -36.876 C -209.672 -21.408 -217.422 -2.678 -217.422 19.334 C -217.422 41.196 -209.672 59.953 -194.204 75.569 C -178.588 91.037 -159.768 98.761 -137.757 98.761 C -127.231 98.761 -117.436 96.958 -108.358 93.373 C -99.643 97.736 -89.598 100.467 -78.404 100.769 L -78.404 121.874 A 2.029 2.029 0 0 0 -74.891 123.274 L -34.477 81.09 A 2.029 2.029 0 0 0 -34.53 78.211 L -64.246 50.027 C -60.314 40.592 -58.356 30.357 -58.356 19.334 C -58.356 -2.678 -66.08 -21.408 -81.547 -36.876 C -97.164 -52.343 -115.894 -60.068 -137.757 -60.068 z " transform="translate(6.7883,8.2000) scale(0.05496,0.05496) translate(-123.5200,-123.7333) translate(-12.567709) translate(-20.908936) matrix(1.3453812,0,0,1.3453812,326.06987,80.827871)" /></clipPath></defs><path d="M 97.937 90.637 L 97.937 94.637 L 93.937 94.637 L 93.937 98.637 L 97.937 98.637 L 97.937 102.637 L 101.937 102.634 L 101.937 98.637 L 105.938 98.637 L 105.938 94.637 L 101.937 94.637 L 101.937 90.637 L 97.937 90.637 z " transform="translate(-0.5,0.4) translate(11.3000,3.7000) scale(0.61667,0.61667) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#lift-plus-lift)" /></g>
+ <g id="back30-plus">
    <g transform="translate(11.3000,3.7000) scale(0.61667,0.61667) translate(-8.0000,-8.0000)">
     <g transform="translate(-91.93755,-88.636871)" id="back30-plus88-layer1">
      <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#back30-plus88-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back30-plus88-rect849" />

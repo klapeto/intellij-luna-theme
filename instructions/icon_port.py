@@ -214,6 +214,8 @@ class Port:
         ids = [e.get('id') for e in ip.load(src)[0].iter()]
         for i in [*top, *drop, *then]:
             assert i in ids, f'{src} has no {i}'
+        if inner:                            # its own internal shadow gives way to the one drawn here
+            drop = [*drop, *(f'{i}-shadow' for i in [*top, *then] if f'{i}-shadow' in ids)]
         if not glyph:                        # strokes over 1 px that the sister allows in this drawing stay
             m = re.search(r'luna: stroke-exception: (.*?) -->', (SISTER / f'icons-svg/{src}.svg').read_text(encoding='utf-8'))
             glyph = m and m[1]
@@ -399,7 +401,13 @@ class Port:
         _render(jobs, 128)
         lines = self._outlines([g for _, g in inner])
         under = {}
-        for (o, _), shape, below in zip(inner[::2], lines[::2], lines[1::2]):
+        for i, ((o, _), shape, below) in enumerate(zip(inner[::2], lines[::2], lines[1::2])):
+            a, b = (np.asarray(Image.open(tmp / f'union{2 * i + j}.b.png').convert('RGBA'), float)[..., 3] / 255 for j in (0, 1))
+            right, left = ((np.roll(a, (3, x), (0, 1)) * (1 - a) * b).sum() for x in (4, -4))    # what shows on each side
+            seen, other = (left, right) if o.get('data-inner').split('@')[0].endswith('left') else (right, left)
+            if seen < .5 * other:
+                print(f'HIDDEN SHADOW: {self.icons[[o in q[2] for q in self.icons].index(True)][0]}, {o.get("id")}: '
+                      f'most of it falls beside the object below; use left={seen == right}')
             under[o] = self._inner(o.get('id'), o.attrib.pop('data-inner'), shape, below)
         shadows = {}
         for k, (o, b, n) in enumerate(plan):

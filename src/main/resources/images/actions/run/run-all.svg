@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/run/run-all.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1286" y="-0.1715" width="1.2572" height="1.3430">
    <feGaussianBlur stdDeviation="0.8039" />
@@ -35,7 +36,8 @@
     <path d="M14 5 L90 50 L14 95 z" style="fill:url(#back13-back17-a);stroke:#003399;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
    </g>
   </g>
-  <g id="back13-front">
+  <g id="lift-front-inner" clip-path="url(#lift-front-on)"><defs><filter id="lift-front-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter><clipPath id="lift-front-on"><path d="M 14.033 1.505 A 3.5 3.5 0 0 0 12.275 1.965 A 3.5 3.5 0 0 0 10.501 5.003 L 10.501 94.997 A 3.5 3.5 0 0 0 15.791 98.018 L 91.776 53.003 A 3.5 3.5 0 0 0 91.776 46.997 L 15.791 1.982 A 3.5 3.5 0 0 0 14.033 1.505 z " transform="translate(4.7500,7.5000) scale(0.11446,0.11446) translate(-52.0000,-50.0000)" /></clipPath></defs><path d="M 14.033 1.505 A 3.5 3.5 0 0 0 12.275 1.965 A 3.5 3.5 0 0 0 10.501 5.003 L 10.501 94.997 A 3.5 3.5 0 0 0 15.791 98.018 L 91.776 53.003 A 3.5 3.5 0 0 0 91.776 46.997 L 15.791 1.982 A 3.5 3.5 0 0 0 14.033 1.505 z " transform="translate(-0.5,0.4) translate(10.2500,7.5000) scale(0.11446,0.11446) translate(-52.0000,-50.0000)" style="opacity:0.5;filter:url(#lift-front-lift)" /></g>
+ <g id="back13-front">
    <g transform="translate(10.2500,7.5000) scale(0.11446,0.11446) translate(-52.0000,-50.0000)">
     <path d="M14 5 L90 50 L14 95 z" style="fill:url(#back13-front18-a);stroke:#006600;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
    </g>

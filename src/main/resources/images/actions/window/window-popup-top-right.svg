@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/window/window-popup-top-right.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1372" y="-0.1583" width="1.2744" height="1.3166">
    <feGaussianBlur stdDeviation="0.8575" />
@@ -44,7 +45,8 @@
     </g>
    </g>
   </g>
-  <g id="back13-popup">
+  <g id="lift-popup-inner" clip-path="url(#lift-popup-on)"><defs><filter id="lift-popup-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter><clipPath id="lift-popup-on"><path d="M 14.865 27.355 C 13.71 27.355 12.759 28.309 12.759 29.464 L 12.759 30.231 L 12.759 30.499 L 12.759 46.909 L 35.378 46.909 L 35.378 30.231 L 35.378 29.966 L 35.378 29.464 C 35.378 28.309 34.424 27.355 33.269 27.355 L 14.865 27.355 z " transform="translate(7.5000,7.5000) scale(1.01534,1.01534) translate(-7.4933,-7.5067) translate(-12.567709) matrix(0.65211534,0,0,0.65211534,4.3733415,-16.71446)" /></clipPath></defs><path d="M 9 5 L 9 8 L 13 8 L 13 5 L 9 5 z " transform="translate(0.5,0.4)" style="opacity:0.5;filter:url(#lift-popup-lift)" /></g>
+ <g id="back13-popup">
    <rect x="9.3" y="5.3" width="3.4" height="2.4" style="fill:url(#back13-popup-f);stroke:#996600;stroke-width:0.6" />
   </g>
  </g>

@@ -52,7 +52,8 @@
    <path d="M10.5 4.0 H14.5 M10.5 7.5 H14.5 M10.5 11.0 H14.5" style="fill:none;stroke:#009900;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
    <rect x="10.5" y="0.5" width="4" height="14" rx="0" style="fill:none;stroke:#006600;stroke-width:1" />
   </g>
-  <g id="back15-plus">
+  <g id="lift-plus-inner" clip-path="url(#lift-plus-on)"><defs><filter id="lift-plus-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter><clipPath id="lift-plus-on"><path d="M 0 0 L 0 15 L 9 15 L 9 0 L 0 0 z M 10 0 L 10 15 L 15 15 L 15 0 L 10 0 z " /></clipPath></defs><path d="M 97.938 90.637 L 97.938 94.637 L 93.938 94.637 L 93.938 98.637 L 97.938 98.637 L 97.938 102.637 L 101.938 102.634 L 101.938 98.637 L 105.938 98.637 L 105.938 94.637 L 101.938 94.637 L 101.938 90.637 L 97.938 90.637 z " transform="translate(0.5,0.4) translate(11.2000,11.2000) scale(0.63333,0.63333) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#lift-plus-lift)" /></g>
+ <g id="back15-plus">
    <g transform="translate(11.2000,11.2000) scale(0.63333,0.63333) translate(-8.0000,-8.0000)">
     <g transform="translate(-91.93755,-88.636871)" id="back15-plus52-layer1">
      <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#back15-plus52-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back15-plus52-rect849" />

@@ -31,6 +31,53 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — internal shadows of 208 icons — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "some of icons we generated may need inner shadows"
+- **Fault:** objects that stick out on the right of the object below had their internal shadow on the lower right, where it lies outside that object and can't be seen. It is on the lower left now. 18 icons had none and got one: `rebuild`, `drop-frame`, `git-add`, `refactor-code`, `restart-frame`, `threads-check`, `edit-table-insert-column-left`, `edit-table-insert-column-right`, `edit-table-insert-row-above`, `edit-table-insert-row-below`, `insert-link`, `run-all`, `merge-undo`, `window-popup-bottom-left`, `window-popup-bottom-right`, `window-popup-top-left`, `window-popup-top-right`, `application-x-gdscript`.
+- **Based on:** the same drawings; corrected in KDE-plasma-luna first, see its log of the same day. 10 icons made from older drawings of the sister (`document-multiple`, `store-document`, `im-kick-user`, `mail-queue`, `smiley-add`, `list-add-user`, `view-hidden`, `color-chooser`, `monitor-blocked`, `preferences-system-network-server-ftp`) were corrected only here.
+- **SVG:**
+  - `actions/build/`: `rebuild`
+  - `actions/code/`: `bulb-error`, `bulb-error-off`, `bulb-wand`, `class-table`, `completion-error`, `drop-frame`, `find-dynamic-usages`, `function-info`, `function-plug`, `function-run`, `git-add`, `java-add`, `method-implementing-anonymous`, `method-implementing-sibling`, `method-overridden`, `method-overriding`, `method-reference`, `module-web`, `operator-family`, `package-abbreviate`, `project-add`, `projects`, `property`, `property-overriding`, `refactor-code`, `restart-frame`, `threads-check`, `variable-reference`, `variable-star`
+  - `actions/comment/`: `comment-add`, `comment-important`, `comment-unread`, `comments-unread`
+  - `actions/database/`: `database-add`, `database-index-function-unique`, `database-index-unique`
+  - `actions/debug/`: `breakpoint-field-valid`, `breakpoint-field-yellow-valid`, `breakpoint-method-valid`, `breakpoint-method-yellow-valid`, `breakpoint-multiple`, `breakpoint-multiple-all-disabled`, `breakpoint-multiple-disabled`, `breakpoint-multiple-grey`, `breakpoint-mute`, `breakpoint-star`, `breakpoint-valid`, `breakpoint-yellow-star`, `breakpoint-yellow-valid`, `bug-attach`, `bug-disabled`, `bug-restart`, `remote-debug`
+  - `actions/edit/`: `edit-table-insert-column-left`, `edit-table-insert-column-right`, `edit-table-insert-row-above`, `edit-table-insert-row-below`, `filter-check`, `find-shortcut`, `insert-link`
+  - `actions/file/`: `diff-applied`, `document-multiple`, `store-document`
+  - `actions/im/`: `im-kick-user`
+  - `actions/mail/`: `mail-queue`
+  - `actions/network/`: `globe-user`, `server-deploy`, `server-undeploy`
+  - `actions/player/`: `media-seek-forward-key`, `smiley-add`
+  - `actions/refresh/`: `refresh-auto`
+  - `actions/run/`: `memory-profile`, `profile`, `profile-android`, `profile-blue`, `profile-red`, `profile-stop`, `profile-yellow`, `rerun-auto`, `rerun-error`, `run-all`, `run-error`, `run-scheduled`, `run-success`, `run-warning`, `run-with-coverage`, `stop-and-restart`
+  - `actions/sort/`: `sort-by-usage`, `sort-by-visibility`
+  - `actions/symbols/`: `checkmark-outdated`, `error-outdated`
+  - `actions/system/`: `todo-important`, `todo-question`
+  - `actions/tab/`: `tab-list`
+  - `actions/table/`: `column-dot-index`, `column-filter`, `column-key-blue`, `column-key-blue-dot`, `column-key-blue-dot-index`, `column-key-blue-index`, `column-key-gold`, `column-key-gold-blue`, `column-key-gold-blue-dot`, `column-key-gold-blue-dot-index`, `column-key-gold-blue-index`, `column-key-gold-dot`, `column-key-gold-dot-index`, `column-key-gold-index`, `column-key-grey`, `table-camera`, `table-download`, `table-go`, `table-link`, `table-number`, `table-plug`, `table-projection`, `table-search`, `table-search-violet`, `table-view`, `tables`, `tables-hash`, `tables-index`
+  - `actions/test/`: `unit-test-ignored`
+  - `actions/text/`: `hash-sign-key`
+  - `actions/user/`: `list-add-user`, `user-follow-force`, `user-follow-me`, `users-blocked`, `users-online`
+  - `actions/vcs/`: `conflict-content`, `conflict-property`, `conflict-tree`, `merge-undo`
+  - `actions/view/`: `view-hidden`
+  - `actions/window/`: `view-list-tree-compact`, `view-list-tree-package`, `window-globe`, `window-popup-bottom-left`, `window-popup-bottom-right`, `window-popup-top-left`, `window-popup-top-right`
+  - `apps/`: `color-chooser`, `console-database`, `console-recent`
+  - `devices/`: `cellphone-off`, `monitor-blocked`, `monitor-share`, `monitor-share-off`
+  - `emblems/`: `checkmark-cancel`
+  - `mime/`: `application-x-gdscript`, `assembly-file`, `assembly-file-link`, `document-camera`, `document-table`, `file-ignored`, `file-locked`, `file-user`, `fs-script-file`, `fs-signature-file`, `java-web-file`, `json-schema`, `profile-file`, `regex-file`, `schema-add`, `schema-link`, `script-plug`, `script-test`, `xpath-file`, `xslt-file`
+  - `network/`: `cloud-error`, `cloud-folder`, `globe-check`, `globe-warning`, `server-key`, `server-lock`, `web-server`
+  - `objects/`: `database-blue-chip`, `database-blue-gear`, `database-blue-plugin`, `database-blue-star`, `database-green-chip`, `database-green-gear`, `database-green-plugin`, `database-green-star`, `database-link`, `database-plug`, `database-publish`, `database-red-chip`, `database-red-gear`, `database-red-plugin`, `database-red-star`, `database-script`, `database-share`, `database-speed`, `database-table`, `database-tools`, `database-violet-chip`, `database-violet-gear`, `database-violet-plugin`, `database-violet-star`, `factory-user`, `plugin-download`, `plugin-plug`
+  - `preferences/`: `preferences-system-network-server-ftp`
+  - `status/camera/`: `camera-video-off`
+  - `status/security/`: `security-info`, `security-unknown`
+- **Shadow:** the outer shadow is unchanged.
+- **Tool:** `icon_port.py` prints `HIDDEN SHADOW` when a shadow falls on the side where it doesn't show; rule added to `AGENTS.md`.
+- **Mappings:** none changed.
+- **Verification:** measured for each shadow how much of it shows on either side; all looked at before and after at 16 px, and drawn with Rider's SVG engine at 16 and 64 px. Not tried in a running IDE.
+- **Deviations:** none.
+- **Open issues:** none.
+
 ### 2026-12-28 — D37, Rider 1 of 6: 11 icons, 85 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

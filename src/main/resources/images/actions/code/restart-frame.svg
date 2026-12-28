@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/restart-frame.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -58,7 +59,8 @@
   <g id="back14-bottom">
    <rect x="0.35" y="10.35" width="11.3" height="3.3" style="fill:url(#back14-bottom-f);stroke:#003399;stroke-width:0.7" />
   </g>
-  <g id="back14-arrows">
+  <g id="lift-arrows-inner" clip-path="url(#lift-arrows-on)"><defs><filter id="lift-arrows-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter><clipPath id="lift-arrows-on"><path d="M 0 0 L 0 4 L 12 4 L 12 0 L 0 0 z M 0 5 L 0 9 L 12 9 L 12 5 L 0 5 z M 0 10 L 0 14 L 12 14 L 12 10 L 0 10 z " /></clipPath></defs><path d="M 57.864 -0.506 A 2.5 2.5 0 0 0 56.861 -0.234 A 2.5 2.5 0 0 0 55.502 2.003 L 55.502 11.495 L 40.01 11.495 C 30.547 11.495 21.88 14.138 15.569 19.9 C 9.258 25.662 5.492 34.462 5.492 45.992 A 2.5 2.5 0 0 0 8.001 48.501 L 28.009 48.501 A 2.5 2.5 0 0 0 30.497 45.992 C 30.497 42.617 31.642 40.489 33.57 38.946 C 35.499 37.403 38.413 36.5 41.996 36.5 L 55.502 36.5 L 55.502 45.992 A 2.5 2.5 0 0 0 59.474 48.02 L 89.476 26.025 A 2.5 2.5 0 0 0 89.476 21.99 L 59.474 -0.025 A 2.5 2.5 0 0 0 57.864 -0.506 z M 71.998 51.491 A 2.5 2.5 0 0 0 69.51 53.999 C 69.51 57.374 68.365 59.502 66.436 61.045 C 64.508 62.588 61.573 63.491 57.99 63.491 L 44.505 63.491 L 44.505 53.999 A 2.5 2.5 0 0 0 40.511 51.992 L 10.53 73.987 A 2.5 2.5 0 0 0 10.53 78.022 L 40.511 100.016 A 2.5 2.5 0 0 0 44.505 98.009 L 44.505 88.496 L 59.997 88.496 C 69.46 88.496 78.127 85.854 84.438 80.092 C 90.748 74.33 94.494 65.53 94.494 53.999 A 2.5 2.5 0 0 0 92.006 51.491 L 71.998 51.491 z " transform="translate(-0.5,0.4) translate(10.8398,10.3000) scale(0.62279,0.62279) translate(-7.5067,-7.5467) translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#lift-arrows-lift)" /></g>
+ <g id="back14-arrows">
    <g transform="translate(10.8398,10.3000) scale(0.62279,0.62279) translate(-7.5067,-7.5467)">
     <g id="back14-arrows12-arrows">
      <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)">

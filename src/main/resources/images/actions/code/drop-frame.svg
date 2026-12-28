@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/drop-frame.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -53,7 +54,8 @@
   <g id="back38-bottom">
    <rect x="0.35" y="11.35" width="12.3" height="3.3" style="fill:url(#back38-bottom-f);stroke:#003399;stroke-width:0.7" />
   </g>
-  <g id="back38-cross">
+  <g id="lift-cross-inner" clip-path="url(#lift-cross-on)"><defs><filter id="lift-cross-lift" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="0.25" /></filter><clipPath id="lift-cross-on"><path d="M 0 1.5 L 0 5.5 L 9 5.5 L 9 1.5 L 0 1.5 z M 0 6.5 L 0 10.5 L 13 10.5 L 13 6.5 L 0 6.5 z M 0 11 L 0 15 L 13 15 L 13 11 L 0 11 z " /></clipPath></defs><path d="M 20.001 2.002 A 3 3 0 0 0 17.885 2.886 L 2.886 17.885 A 3 3 0 0 0 2.886 22.117 L 30.769 50 L 2.886 77.883 A 3 3 0 0 0 2.886 82.115 L 17.885 97.114 A 3 3 0 0 0 22.117 97.114 L 50 69.231 L 77.883 97.114 A 3 3 0 0 0 82.115 97.114 L 97.114 82.115 A 3 3 0 0 0 97.114 77.883 L 69.231 50 L 97.114 22.117 A 3 3 0 0 0 97.114 17.885 L 82.115 2.886 A 3 3 0 0 0 77.883 2.886 L 50 30.769 L 22.117 2.886 A 3 3 0 0 0 20.001 2.002 z " transform="translate(-0.5,0.4) translate(11.5000,3.5000) scale(0.07292,0.07292) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#lift-cross-lift)" /></g>
+ <g id="back38-cross">
    <g transform="translate(11.5000,3.5000) scale(0.07292,0.07292) translate(-50.0000,-50.0000)">
     <path d="M20 5 L50 35 L80 5 L95 20 L65 50 L95 80 L80 95 L50 65 L20 95 L5 80 L35 50 L5 20 z" style="fill:url(#back38-cross91-a);stroke:#990000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
    </g>

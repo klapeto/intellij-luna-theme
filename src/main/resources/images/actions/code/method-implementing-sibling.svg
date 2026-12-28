@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/method-implementing-sibling.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1360" y="-0.1600" width="1.2719" height="1.3199">
    <feGaussianBlur stdDeviation="0.8498" />
@@ -105,7 +106,7 @@
   </g>
  </g>
  <g id="front-arrow-down-inner" clip-path="url(#front-arrow-down-on)">
-  <path d="M 32.013 0.991 A 3 3 0 0 0 28.995 4.008 L 28.995 44.992 L 7.99 44.992 A 3 3 0 0 0 5.735 49.943 L 47.715 98.955 A 3 3 0 0 0 52.285 98.955 L 94.265 49.943 A 3 3 0 0 0 92.01 44.992 L 71.005 44.992 L 71.005 4.008 A 3 3 0 0 0 67.987 0.991 L 32.013 0.991 z " transform="translate(0.5,0.4) translate(3.0000,10.5000) scale(0.06667,0.06667) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#front-arrow-down-lift)" />
+  <path d="M 32.013 0.991 A 3 3 0 0 0 28.995 4.008 L 28.995 44.992 L 7.99 44.992 A 3 3 0 0 0 5.735 49.943 L 47.715 98.955 A 3 3 0 0 0 52.285 98.955 L 94.265 49.943 A 3 3 0 0 0 92.01 44.992 L 71.005 44.992 L 71.005 4.008 A 3 3 0 0 0 67.987 0.991 L 32.013 0.991 z " transform="translate(-0.5,0.4) translate(3.0000,10.5000) scale(0.06667,0.06667) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#front-arrow-down-lift)" />
  </g>
  <g id="front-arrow-down">
   <g id="front-arrow-down6-arrow-down">

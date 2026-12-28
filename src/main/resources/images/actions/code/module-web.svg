@@ -2,6 +2,7 @@
 <!-- Source: KDE-plasma-luna icons-svg/actions/code/module-web.16.svg -->
 <!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
 <!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
  <defs>
   <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
    <feGaussianBlur stdDeviation="0.9187" />
@@ -110,7 +111,7 @@
   </g>
  </g>
  <g id="front-globe-inner" clip-path="url(#front-globe-on)">
-  <path d="M -139.502 -60.074 C -161.035 -60.074 -179.431 -52.515 -194.708 -37.384 C -209.839 -22.253 -217.398 -3.934 -217.398 17.599 C -217.398 38.987 -209.839 57.342 -194.708 72.619 C -179.431 87.751 -161.035 95.309 -139.502 95.309 C -118.115 95.309 -99.796 87.751 -84.519 72.619 C -69.388 57.342 -61.792 38.987 -61.792 17.599 C -61.792 -3.934 -69.388 -22.253 -84.519 -37.384 C -99.796 -52.515 -118.115 -60.074 -139.502 -60.074 z " transform="translate(0.5,0.4) translate(10.9000,10.9071) scale(0.17795,0.17795) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)" style="opacity:0.5;filter:url(#front-globe-lift)" />
+  <path d="M -139.502 -60.074 C -161.035 -60.074 -179.431 -52.515 -194.708 -37.384 C -209.839 -22.253 -217.398 -3.934 -217.398 17.599 C -217.398 38.987 -209.839 57.342 -194.708 72.619 C -179.431 87.751 -161.035 95.309 -139.502 95.309 C -118.115 95.309 -99.796 87.751 -84.519 72.619 C -69.388 57.342 -61.792 38.987 -61.792 17.599 C -61.792 -3.934 -69.388 -22.253 -84.519 -37.384 C -99.796 -52.515 -118.115 -60.074 -139.502 -60.074 z " transform="translate(-0.5,0.4) translate(10.9000,10.9071) scale(0.17795,0.17795) translate(-23.0400,-23.0000) matrix(0.1865033,0,0,0.1865033,-2.343919,5.9630943e-8) matrix(1.5527891,0,0,1.5527891,350.16286,93.28853) matrix(1.0222222,0,0,1.0222222,4.8313802,1.3350676)" style="opacity:0.5;filter:url(#front-globe-lift)" />
  </g>
  <g id="front-globe">
   <g id="front-globe19-globe">
