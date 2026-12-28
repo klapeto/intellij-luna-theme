@@ -31,6 +31,44 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D96, ReSharper: options, Visual Studio and product UI 5 of 5: 7 icons, 48 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D96"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/debug/breakpoint-plus`, `breakpoint-plus-disabled`, `breakpoint-method-plus`, `breakpoint-method-plus-disabled` and `breakpoint-delete`.
+- **From the sister as it is, 2:** `mime/android-package-archive` and `preferences/preferences-desktop-icons`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the cross of `breakpoint-delete`, to the lower left. The robot of `android-package-archive` keeps the one its drawing has. The plus signs are flat signs on the breakpoint, without a shadow.
+- **Choices:** Visual Studio's breakpoints with a condition have a plus, its tracepoints are diamonds, as in Visual Studio; the plain diamonds are the ones of the method breakpoints. All versions of Visual Studio share its icon, in grey if unavailable, as in D95. Android is the phone with the robot and iOS the iPhone, as elsewhere here, also for the archive of an iOS app. An app's icons are the window with icons, its colours the colour wheel. A storyboard is the page with a diagram, a XIB file the page of a visual designer.
+- **Mapped:**
+  - `actions/code/module`: `/resharper/WinForms/Component.svg`
+  - `actions/code/stack-frame-current`: `/resharper/VsDebugger/CallStackActiveFrame.svg`
+  - `actions/code/stack-frames`: `/resharper/VsDebugger/CallStack.svg`
+  - `actions/debug/breakpoint`: `/resharper/VsDebugger/BreakpointEnabled.svg`
+  - `actions/debug/breakpoint-delete`: `/resharper/VsDebugger/BreakpointDeleted.svg`
+  - `actions/debug/breakpoint-disabled`: `/resharper/VsDebugger/BreakpointDisabled.svg`
+  - `actions/debug/breakpoint-method`: `/resharper/VsDebugger/BreakpointTraceEnabled.svg`
+  - `actions/debug/breakpoint-method-disabled`: `/resharper/VsDebugger/BreakpointTraceDisabled.svg`
+  - `actions/debug/breakpoint-method-plus`: `/resharper/VsDebugger/BreakpointTraceConditionalEnabled.svg`
+  - `actions/debug/breakpoint-method-plus-disabled`: `/resharper/VsDebugger/BreakpointTraceConditionalDisabled.svg`
+  - `actions/debug/breakpoint-plus`: `/resharper/VsDebugger/BreakpointConditionalEnabled.svg`
+  - `actions/debug/breakpoint-plus-disabled`: `/resharper/VsDebugger/BreakpointConditionalDisabled.svg`
+  - `actions/window/window-user`: `/resharper/WinForms/UserControl.svg`
+  - `apps/color-chooser`: `/resharper/Xamarin/AssetsColors.svg`
+  - `apps/visual-studio`: `/resharper/VisualStudio/Vs2017.svg`, `/resharper/VisualStudio/Vs2017Preview.svg`, `/resharper/VisualStudio/Vs2019.svg`, `/resharper/VisualStudio/Vs2019Preview.svg`, `/resharper/VisualStudio/Vs2022.svg`, `/resharper/VisualStudio/Vs2022Preview.svg`, `/resharper/VisualStudio/VsNoname.svg`
+  - `apps/visual-studio-off`: `/resharper/VisualStudio/Vs2015unavailable.svg`, `/resharper/VisualStudio/Vs2017Previewunavailable.svg`, `/resharper/VisualStudio/Vs2017unavailable.svg`, `/resharper/VisualStudio/Vs2019Previewunavailable.svg`, `/resharper/VisualStudio/Vs2019unavailable.svg`, `/resharper/VisualStudio/Vs2022Previewunavailable.svg`, `/resharper/VisualStudio/Vs2022unavailable.svg`, `/resharper/VisualStudio/VsNonameunavailable.svg`
+  - `devices/cellphone-android`: `/resharper/Xamarin/XamarinAndroid.svg`, `/resharper/expui/Xamarin/XamarinAndroid.svg`
+  - `devices/keyboard`: `/resharper/VsOptionPages/Keyboard.svg`, `/resharper/expui/VsOptionPages/Keyboard.svg`
+  - `devices/phone-apple-iphone`: `/resharper/Xamarin/XamarinApple.svg`, `/resharper/expui/Xamarin/XamarinApple.svg`, `/resharper/Xamarin/XamarinArchiveIos.svg`, `/resharper/expui/Xamarin/XamarinArchiveIos.svg`
+  - `emblems/critical`: `/resharper/VsOptionPages/ProductSuspended.svg`
+  - `mime/android-package-archive`: `/resharper/Xamarin/XamarinArchiveAab.svg`, `/resharper/Xamarin/XamarinArchiveApk.svg`, `/resharper/expui/Xamarin/XamarinArchiveAab.svg`, `/resharper/expui/Xamarin/XamarinArchiveApk.svg`
+  - `mime/application-x-designer`: `/resharper/Xamarin/XibFile.svg`, `/resharper/expui/Xamarin/XibFile.svg`
+  - `mime/image-file`: `/resharper/Xamarin/AssetsImages.svg`
+  - `mime/schema`: `/resharper/Xamarin/StoryboardFile.svg`, `/resharper/expui/Xamarin/StoryboardFile.svg`
+  - `preferences/preferences-desktop-icons`: `/resharper/Xamarin/AssetsIcons.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D95, ReSharper: options, Visual Studio and product UI 4 of 5: 4 icons, 38 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

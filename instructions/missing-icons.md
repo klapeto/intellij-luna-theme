@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1510 icons for 7529 IDE paths. The number of D designs is an upper limit: many
+Already done: 1517 icons for 7577 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -232,7 +232,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D93 (done) | ReSharper: options, Visual Studio and product UI (2 of 5) | 33 | 48 |
 | D94 (done) | ReSharper: options, Visual Studio and product UI (3 of 5) | 33 | 36 |
 | D95 (done) | ReSharper: options, Visual Studio and product UI (4 of 5) | 36 | 38 |
-| D96 | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
+| D96 (done) | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
 | D97 | Other platform icons (1 of 2) | 27 | 44 |
 | D98 | Other platform icons (2 of 2) | 27 | 51 |
 
@@ -3927,45 +3927,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D96: ReSharper: options, Visual Studio and product UI (5 of 5)
 
-- [ ] `/resharper/VisualStudio/Vs2015unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2017.svg`
-- [ ] `/resharper/VisualStudio/Vs2017Preview.svg`
-- [ ] `/resharper/VisualStudio/Vs2017Previewunavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2017unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2019.svg`
-- [ ] `/resharper/VisualStudio/Vs2019Preview.svg`
-- [ ] `/resharper/VisualStudio/Vs2019Previewunavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2019unavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2022.svg`
-- [ ] `/resharper/VisualStudio/Vs2022Preview.svg`
-- [ ] `/resharper/VisualStudio/Vs2022Previewunavailable.svg`
-- [ ] `/resharper/VisualStudio/Vs2022unavailable.svg`
-- [ ] `/resharper/VisualStudio/VsNoname.svg`
-- [ ] `/resharper/VisualStudio/VsNonameunavailable.svg`
-- [ ] `/resharper/VsDebugger/BreakpointConditionalDisabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointConditionalEnabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointDeleted.svg`
-- [ ] `/resharper/VsDebugger/BreakpointDisabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointEnabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointTraceConditionalDisabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointTraceConditionalEnabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointTraceDisabled.svg`
-- [ ] `/resharper/VsDebugger/BreakpointTraceEnabled.svg`
-- [ ] `/resharper/VsDebugger/CallStack.svg`
-- [ ] `/resharper/VsDebugger/CallStackActiveFrame.svg`
-- [ ] `/resharper/VsOptionPages/Keyboard.svg`; also: `/resharper/expui/VsOptionPages/Keyboard.svg`; sister: devices/keyboard
-- [ ] `/resharper/VsOptionPages/ProductSuspended.svg`
-- [ ] `/resharper/WinForms/Component.svg`
-- [ ] `/resharper/WinForms/UserControl.svg`
-- [ ] `/resharper/Xamarin/AssetsColors.svg`
-- [ ] `/resharper/Xamarin/AssetsIcons.svg`
-- [ ] `/resharper/Xamarin/AssetsImages.svg`
-- [ ] `/resharper/Xamarin/StoryboardFile.svg`; also: `/resharper/expui/Xamarin/StoryboardFile.svg`
-- [ ] `/resharper/Xamarin/XamarinAndroid.svg`; also: `/resharper/expui/Xamarin/XamarinAndroid.svg`
-- [ ] `/resharper/Xamarin/XamarinApple.svg`; also: `/resharper/expui/Xamarin/XamarinApple.svg`
-- [ ] `/resharper/Xamarin/XamarinArchiveAab.svg`; also: `/resharper/Xamarin/XamarinArchiveApk.svg`, `/resharper/expui/Xamarin/XamarinArchiveAab.svg`, `/resharper/expui/Xamarin/XamarinArchiveApk.svg`
-- [ ] `/resharper/Xamarin/XamarinArchiveIos.svg`; also: `/resharper/expui/Xamarin/XamarinArchiveIos.svg`
-- [ ] `/resharper/Xamarin/XibFile.svg`; also: `/resharper/expui/Xamarin/XibFile.svg`
+- [x] `/resharper/VisualStudio/Vs2015unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2017.svg`
+- [x] `/resharper/VisualStudio/Vs2017Preview.svg`
+- [x] `/resharper/VisualStudio/Vs2017Previewunavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2017unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2019.svg`
+- [x] `/resharper/VisualStudio/Vs2019Preview.svg`
+- [x] `/resharper/VisualStudio/Vs2019Previewunavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2019unavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2022.svg`
+- [x] `/resharper/VisualStudio/Vs2022Preview.svg`
+- [x] `/resharper/VisualStudio/Vs2022Previewunavailable.svg`
+- [x] `/resharper/VisualStudio/Vs2022unavailable.svg`
+- [x] `/resharper/VisualStudio/VsNoname.svg`
+- [x] `/resharper/VisualStudio/VsNonameunavailable.svg`
+- [x] `/resharper/VsDebugger/BreakpointConditionalDisabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointConditionalEnabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointDeleted.svg`
+- [x] `/resharper/VsDebugger/BreakpointDisabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointEnabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointTraceConditionalDisabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointTraceConditionalEnabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointTraceDisabled.svg`
+- [x] `/resharper/VsDebugger/BreakpointTraceEnabled.svg`
+- [x] `/resharper/VsDebugger/CallStack.svg`
+- [x] `/resharper/VsDebugger/CallStackActiveFrame.svg`
+- [x] `/resharper/VsOptionPages/Keyboard.svg`; also: `/resharper/expui/VsOptionPages/Keyboard.svg`; sister: devices/keyboard
+- [x] `/resharper/VsOptionPages/ProductSuspended.svg`
+- [x] `/resharper/WinForms/Component.svg`
+- [x] `/resharper/WinForms/UserControl.svg`
+- [x] `/resharper/Xamarin/AssetsColors.svg`
+- [x] `/resharper/Xamarin/AssetsIcons.svg`
+- [x] `/resharper/Xamarin/AssetsImages.svg`
+- [x] `/resharper/Xamarin/StoryboardFile.svg`; also: `/resharper/expui/Xamarin/StoryboardFile.svg`
+- [x] `/resharper/Xamarin/XamarinAndroid.svg`; also: `/resharper/expui/Xamarin/XamarinAndroid.svg`
+- [x] `/resharper/Xamarin/XamarinApple.svg`; also: `/resharper/expui/Xamarin/XamarinApple.svg`
+- [x] `/resharper/Xamarin/XamarinArchiveAab.svg`; also: `/resharper/Xamarin/XamarinArchiveApk.svg`, `/resharper/expui/Xamarin/XamarinArchiveAab.svg`, `/resharper/expui/Xamarin/XamarinArchiveApk.svg`
+- [x] `/resharper/Xamarin/XamarinArchiveIos.svg`; also: `/resharper/expui/Xamarin/XamarinArchiveIos.svg`
+- [x] `/resharper/Xamarin/XibFile.svg`; also: `/resharper/expui/Xamarin/XibFile.svg`
 
 ## D97: Other platform icons (1 of 2)
 
