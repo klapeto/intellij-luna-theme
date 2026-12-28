@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D54, ReSharper common, inspections and services 4 of 11: 2 icons, 54 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D54"
+- **New design, 1:** made in KDE-plasma-luna first, see its log of the same day, then brought here from its `.16.svg`: `objects/flask-globe`.
+- **Already in the sister, 1:** `actions/window/window-list`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under the globe, blurred, to the lower left. None in `window-list`, where nothing lies on top.
+- **Choices:** the results of the file analysis look as in the IDE's own widget; a partial result shows the same as a full one, like the IDE's "empty" versions. The hourglass means that the analysis is due again. The severity of a vulnerability is shown by the same shields as in the IDE's own list. The diagram of types and its two layouts are the class, whose three connected parts resemble ReSharper's picture. Solution-wide analysis is the flask with a globe. "N/A" is the grey "no" sign, without letters.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/code/brackets`: `/resharper/FeaturesDiagramming/GroupingNamespace.svg`, `/resharper/FeaturesEnvironmentOptions/BracesLayout.svg`, `/resharper/expui/FeaturesEnvironmentOptions/BracesLayout.svg`
+  - `actions/code/bulb`: `/resharper/FeaturesEnvironment/Tip.svg`
+  - `actions/code/class`: `/resharper/Diagramming/DiagramTypeDependency.svg`, `/resharper/expui/Diagramming/DiagramTypeDependency.svg`, `/resharper/FeaturesDiagramming/TypeLayout.svg`, `/resharper/expui/FeaturesDiagramming/TypeLayout.svg`, `/resharper/FeaturesEnvironment/TypeLayoutAlt.svg`, `/resharper/expui/FeaturesEnvironment/TypeLayoutAlt.svg`
+  - `actions/code/class-return`: `/resharper/FeaturesDiagramming/Return.svg`
+  - `actions/code/group-by-folder`: `/resharper/FeaturesDiagramming/GroupingFolder.svg`
+  - `actions/database/database-changes`: `/resharper/FeaturesEnvironment/CacheNotifierGlyph.svg`
+  - `actions/draw/draw-path`: `/resharper/Diagramming/PossiblePaths.svg`
+  - `actions/edit/find-forward`: `/resharper/ErrorStripe/ErrorStripeFindNext.svg`
+  - `actions/file/diagram-diff`: `/resharper/Diagramming/GraphDiff.svg`
+  - `actions/file/document-analyze`: `/resharper/FeaturesEnvironmentOptions/CodeInspections.svg`, `/resharper/expui/FeaturesEnvironmentOptions/CodeInspections.svg`
+  - `actions/file/edit-scheme`: `/resharper/FeaturesEnvironmentOptions/CodeStyle.svg`, `/resharper/expui/FeaturesEnvironmentOptions/CodeStyle.svg`
+  - `actions/navigation/collapse`: `/resharper/Diagramming/CollapseGraph.svg`
+  - `actions/navigation/expand-all`: `/resharper/Diagramming/ExpandGraph.svg`
+  - `actions/navigation/move-forward`: `/resharper/FeaturesEnvironment/MoveLiveTemplate.svg`
+  - `actions/navigation/pan-end`: `/resharper/Diagramming/ScrollRight.svg`
+  - `actions/navigation/pan-start`: `/resharper/Diagramming/ScrollLeft.svg`
+  - `actions/notification/notification-blank`: `/resharper/ErrorStripe/PushToHintOff.svg`
+  - `actions/notification/notification-info`: `/resharper/ErrorStripe/PushToHintOn.svg`
+  - `actions/player/pause`: `/resharper/ErrorStripe/ErrorStripeOff.svg`
+  - `actions/save/save`: `/resharper/Diagramming/SaveGraph.svg`
+  - `actions/symbols/cancel-off`: `/resharper/FeaturesEnvironment/NAEnvironment.svg`
+  - `actions/symbols/error`: `/resharper/ErrorStripe/ErrorStripeError.svg`, `/resharper/ErrorStripe/errorStripeErrorPartial.svg`
+  - `actions/symbols/warning`: `/resharper/ErrorStripe/ErrorStripeWarning.svg`, `/resharper/ErrorStripe/errorStripeWarningPartial.svg`
+  - `actions/text/format-indent-more`: `/resharper/FeaturesEnvironmentOptions/FormattingStyle.svg`, `/resharper/expui/FeaturesEnvironmentOptions/FormattingStyle.svg`
+  - `actions/uml/aggregation`: `/resharper/FeaturesDiagramming/Aggregation.svg`
+  - `actions/vcs/merge`: `/resharper/FeaturesCommon/MergeOccurrencesInFeaturesCommon.svg`, `/resharper/expui/FeaturesCommon/MergeOccurrencesInFeaturesCommon.svg`
+  - `actions/window/window-list`: `/resharper/FeaturesDiagramming/GroupingNone.svg`
+  - `actions/window/window-user`: `/resharper/FeaturesCommon/UserTemplates.svg`, `/resharper/Services/PersonalSolutionTemplates.svg`
+  - `emblems/checkmark`: `/resharper/ErrorStripe/ErrorStripeOK.svg`, `/resharper/ErrorStripe/errorStripeOKPartial.svg`
+  - `mime/event-file`: `/resharper/FeaturesCommon/UsageHandles.svg`
+  - `objects/flask-globe`: `/resharper/FeaturesEnvironmentOptions/GlobalAnalysis.svg`
+  - `objects/hourglass`: `/resharper/ErrorStripe/ErrorStripeInvalid.svg`
+  - `status/process/process-working-1`: `/resharper/ErrorStripe/ErrorStripeRunning.svg`
+  - `status/security/security-info`: `/resharper/FeaturesEnvironment/VulnerabilityLow.svg`, `/resharper/expui/FeaturesEnvironment/VulnerabilityLow.svg`
+  - `status/security/security-low`: `/resharper/FeaturesEnvironment/VulnerabilityCritical.svg`, `/resharper/expui/FeaturesEnvironment/VulnerabilityCritical.svg`
+  - `status/security/security-medium`: `/resharper/FeaturesEnvironment/VulnerabilityMedium.svg`, `/resharper/expui/FeaturesEnvironment/VulnerabilityMedium.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; both icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D53, ReSharper common, inspections and services 3 of 11: 8 icons, 54 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

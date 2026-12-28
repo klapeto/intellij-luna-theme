@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1203 icons for 5222 IDE paths. The number of D designs is an upper limit: many
+Already done: 1205 icons for 5276 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -164,7 +164,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D51 (done) | ReSharper: common, inspections and services (1 of 11) | 41 | 63 |
 | D52 (done) | ReSharper: common, inspections and services (2 of 11) | 40 | 61 |
 | D53 (done) | ReSharper: common, inspections and services (3 of 11) | 42 | 54 |
-| D54 | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
+| D54 (done) | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
 | D55 | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
 | D56 | ReSharper: common, inspections and services (6 of 11) | 42 | 75 |
 | D57 | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
@@ -2362,48 +2362,48 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D54: ReSharper: common, inspections and services (4 of 11)
 
-- [ ] `/resharper/Diagramming/CollapseGraph.svg`
-- [ ] `/resharper/Diagramming/DiagramTypeDependency.svg`; also: `/resharper/expui/Diagramming/DiagramTypeDependency.svg`
-- [ ] `/resharper/Diagramming/ExpandGraph.svg`
-- [ ] `/resharper/Diagramming/GraphDiff.svg`
-- [ ] `/resharper/Diagramming/PossiblePaths.svg`
-- [ ] `/resharper/Diagramming/SaveGraph.svg`
-- [ ] `/resharper/Diagramming/ScrollLeft.svg`
-- [ ] `/resharper/Diagramming/ScrollRight.svg`
-- [ ] `/resharper/ErrorStripe/ErrorStripeError.svg`
-- [ ] `/resharper/ErrorStripe/errorStripeErrorPartial.svg` (13×13)
-- [ ] `/resharper/ErrorStripe/ErrorStripeFindNext.svg`
-- [ ] `/resharper/ErrorStripe/ErrorStripeInvalid.svg`
-- [ ] `/resharper/ErrorStripe/ErrorStripeOff.svg`
-- [ ] `/resharper/ErrorStripe/ErrorStripeOK.svg`
-- [ ] `/resharper/ErrorStripe/errorStripeOKPartial.svg` (13×13)
-- [ ] `/resharper/ErrorStripe/ErrorStripeRunning.svg`
-- [ ] `/resharper/ErrorStripe/ErrorStripeWarning.svg`
-- [ ] `/resharper/ErrorStripe/errorStripeWarningPartial.svg` (13×13)
-- [ ] `/resharper/ErrorStripe/PushToHintOff.svg` (13×13)
-- [ ] `/resharper/ErrorStripe/PushToHintOn.svg` (13×13)
-- [ ] `/resharper/FeaturesCommon/MergeOccurrencesInFeaturesCommon.svg`; also: `/resharper/expui/FeaturesCommon/MergeOccurrencesInFeaturesCommon.svg`
-- [ ] `/resharper/FeaturesCommon/UsageHandles.svg`
-- [ ] `/resharper/FeaturesCommon/UserTemplates.svg`; also: `/resharper/Services/PersonalSolutionTemplates.svg`
-- [ ] `/resharper/FeaturesDiagramming/Aggregation.svg`; sister: actions/uml/aggregation
-- [ ] `/resharper/FeaturesDiagramming/GroupingFolder.svg`
-- [ ] `/resharper/FeaturesDiagramming/GroupingNamespace.svg`
-- [ ] `/resharper/FeaturesDiagramming/GroupingNone.svg`
-- [ ] `/resharper/FeaturesDiagramming/Return.svg`
-- [ ] `/resharper/FeaturesDiagramming/TypeLayout.svg`; also: `/resharper/expui/FeaturesDiagramming/TypeLayout.svg`
-- [ ] `/resharper/FeaturesEnvironment/CacheNotifierGlyph.svg`
-- [ ] `/resharper/FeaturesEnvironment/MoveLiveTemplate.svg`
-- [ ] `/resharper/FeaturesEnvironment/NAEnvironment.svg`
-- [ ] `/resharper/FeaturesEnvironment/Tip.svg`
-- [ ] `/resharper/FeaturesEnvironment/TypeLayoutAlt.svg`; also: `/resharper/expui/FeaturesEnvironment/TypeLayoutAlt.svg`
-- [ ] `/resharper/FeaturesEnvironment/VulnerabilityCritical.svg`; also: `/resharper/expui/FeaturesEnvironment/VulnerabilityCritical.svg`
-- [ ] `/resharper/FeaturesEnvironment/VulnerabilityLow.svg`; also: `/resharper/expui/FeaturesEnvironment/VulnerabilityLow.svg`
-- [ ] `/resharper/FeaturesEnvironment/VulnerabilityMedium.svg`; also: `/resharper/expui/FeaturesEnvironment/VulnerabilityMedium.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/BracesLayout.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/BracesLayout.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/CodeInspections.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/CodeInspections.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/CodeStyle.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/CodeStyle.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/FormattingStyle.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/FormattingStyle.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/GlobalAnalysis.svg`
+- [x] `/resharper/Diagramming/CollapseGraph.svg`
+- [x] `/resharper/Diagramming/DiagramTypeDependency.svg`; also: `/resharper/expui/Diagramming/DiagramTypeDependency.svg`
+- [x] `/resharper/Diagramming/ExpandGraph.svg`
+- [x] `/resharper/Diagramming/GraphDiff.svg`
+- [x] `/resharper/Diagramming/PossiblePaths.svg`
+- [x] `/resharper/Diagramming/SaveGraph.svg`
+- [x] `/resharper/Diagramming/ScrollLeft.svg`
+- [x] `/resharper/Diagramming/ScrollRight.svg`
+- [x] `/resharper/ErrorStripe/ErrorStripeError.svg`
+- [x] `/resharper/ErrorStripe/errorStripeErrorPartial.svg` (13×13)
+- [x] `/resharper/ErrorStripe/ErrorStripeFindNext.svg`
+- [x] `/resharper/ErrorStripe/ErrorStripeInvalid.svg`
+- [x] `/resharper/ErrorStripe/ErrorStripeOff.svg`
+- [x] `/resharper/ErrorStripe/ErrorStripeOK.svg`
+- [x] `/resharper/ErrorStripe/errorStripeOKPartial.svg` (13×13)
+- [x] `/resharper/ErrorStripe/ErrorStripeRunning.svg`
+- [x] `/resharper/ErrorStripe/ErrorStripeWarning.svg`
+- [x] `/resharper/ErrorStripe/errorStripeWarningPartial.svg` (13×13)
+- [x] `/resharper/ErrorStripe/PushToHintOff.svg` (13×13)
+- [x] `/resharper/ErrorStripe/PushToHintOn.svg` (13×13)
+- [x] `/resharper/FeaturesCommon/MergeOccurrencesInFeaturesCommon.svg`; also: `/resharper/expui/FeaturesCommon/MergeOccurrencesInFeaturesCommon.svg`
+- [x] `/resharper/FeaturesCommon/UsageHandles.svg`
+- [x] `/resharper/FeaturesCommon/UserTemplates.svg`; also: `/resharper/Services/PersonalSolutionTemplates.svg`
+- [x] `/resharper/FeaturesDiagramming/Aggregation.svg`; sister: actions/uml/aggregation
+- [x] `/resharper/FeaturesDiagramming/GroupingFolder.svg`
+- [x] `/resharper/FeaturesDiagramming/GroupingNamespace.svg`
+- [x] `/resharper/FeaturesDiagramming/GroupingNone.svg`
+- [x] `/resharper/FeaturesDiagramming/Return.svg`
+- [x] `/resharper/FeaturesDiagramming/TypeLayout.svg`; also: `/resharper/expui/FeaturesDiagramming/TypeLayout.svg`
+- [x] `/resharper/FeaturesEnvironment/CacheNotifierGlyph.svg`
+- [x] `/resharper/FeaturesEnvironment/MoveLiveTemplate.svg`
+- [x] `/resharper/FeaturesEnvironment/NAEnvironment.svg`
+- [x] `/resharper/FeaturesEnvironment/Tip.svg`
+- [x] `/resharper/FeaturesEnvironment/TypeLayoutAlt.svg`; also: `/resharper/expui/FeaturesEnvironment/TypeLayoutAlt.svg`
+- [x] `/resharper/FeaturesEnvironment/VulnerabilityCritical.svg`; also: `/resharper/expui/FeaturesEnvironment/VulnerabilityCritical.svg`
+- [x] `/resharper/FeaturesEnvironment/VulnerabilityLow.svg`; also: `/resharper/expui/FeaturesEnvironment/VulnerabilityLow.svg`
+- [x] `/resharper/FeaturesEnvironment/VulnerabilityMedium.svg`; also: `/resharper/expui/FeaturesEnvironment/VulnerabilityMedium.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/BracesLayout.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/BracesLayout.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/CodeInspections.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/CodeInspections.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/CodeStyle.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/CodeStyle.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/FormattingStyle.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/FormattingStyle.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/GlobalAnalysis.svg`
 
 ## D55: ReSharper: common, inspections and services (5 of 11)
 
