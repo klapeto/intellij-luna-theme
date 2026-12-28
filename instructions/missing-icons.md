@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1223 icons for 5465 IDE paths. The number of D designs is an upper limit: many
+Already done: 1227 icons for 5576 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -81,6 +81,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 3 |
 | Empty frame that ReSharper draws around its bulb | 1 |
+| Moving ring segments that ReSharper draws over its analysis icon | 32 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -169,8 +170,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D55 (done) | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
 | D56 (done) | ReSharper: common, inspections and services (6 of 11) | 36 | 66 |
 | D57 (done) | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
-| D58 | ReSharper: common, inspections and services (8 of 11) | 42 | 112 |
-| D59 | ReSharper: common, inspections and services (9 of 11) | 43 | 92 |
+| D58 (done) | ReSharper: common, inspections and services (8 of 11) | 41 | 111 |
+| D59 | ReSharper: common, inspections and services (9 of 11) | 12 | 61 |
 | D60 | ReSharper: common, inspections and services (10 of 11) | 42 | 55 |
 | D61 | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
 | D62 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
@@ -2539,82 +2540,50 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D58: ReSharper: common, inspections and services (8 of 11)
 
-- [ ] `/resharper/ServicesNavigation/UsageExtendedType.svg`; also: `/resharper/expui/ServicesNavigation/UsageExtendedType.svg`
-- [ ] `/resharper/ServicesNavigation/UsageExtensionMethod.svg`; also: `/resharper/expui/ServicesNavigation/UsageExtensionMethod.svg`
-- [ ] `/resharper/ServicesNavigation/UsageFieldTypeDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageFieldTypeDeclaration.svg`
-- [ ] `/resharper/ServicesNavigation/UsageIniFile.svg`; also: `/resharper/expui/ServicesNavigation/UsageIniFile.svg`
-- [ ] `/resharper/ServicesNavigation/UsageInstanceCreation.svg`; also: `/resharper/expui/ServicesNavigation/UsageInstanceCreation.svg`
-- [ ] `/resharper/ServicesNavigation/UsageInterface.svg`; also: `/resharper/expui/ServicesNavigation/UsageInterface.svg`
-- [ ] `/resharper/ServicesNavigation/UsageInUsings.svg`; also: `/resharper/expui/ServicesNavigation/UsageInUsings.svg`
-- [ ] `/resharper/ServicesNavigation/UsageInvocation.svg`; also: `/resharper/expui/ServicesNavigation/UsageInvocation.svg`
-- [ ] `/resharper/ServicesNavigation/UsageLocalVariableDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageLocalVariableDeclaration.svg`
-- [ ] `/resharper/ServicesNavigation/UsageMethod.svg`; also: `/resharper/expui/ServicesNavigation/UsageMethod.svg`
-- [ ] `/resharper/ServicesNavigation/UsageMethodParameterDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageMethodParameterDeclaration.svg`
-- [ ] `/resharper/ServicesNavigation/UsageNestedClassAccess.svg`; also: `/resharper/expui/ServicesNavigation/UsageNestedClassAccess.svg`
-- [ ] `/resharper/ServicesNavigation/UsageOther.svg`; also: `/resharper/expui/ServicesNavigation/UsageOther.svg`
-- [ ] `/resharper/ServicesNavigation/UsagePatternChecking.svg`; also: `/resharper/expui/ServicesNavigation/UsagePatternChecking.svg`
-- [ ] `/resharper/ServicesNavigation/UsagePropertyTypeDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsagePropertyTypeDeclaration.svg`
-- [ ] `/resharper/ServicesNavigation/UsageRead.svg`; also: `/resharper/expui/ServicesNavigation/UsageRead.svg`
-- [ ] `/resharper/ServicesNavigation/UsageReadWrite.svg`; also: `/resharper/expui/ServicesNavigation/UsageReadWrite.svg`
-- [ ] `/resharper/ServicesNavigation/UsageRecursion.svg`; also: `/resharper/expui/ServicesNavigation/UsageRecursion.svg`
-- [ ] `/resharper/ServicesNavigation/UsageRecursionPartialCall.svg`; also: `/resharper/expui/ServicesNavigation/UsageRecursionPartialCall.svg`
-- [ ] `/resharper/ServicesNavigation/UsageRecursionProblematic.svg`; also: `/resharper/expui/ServicesNavigation/UsageRecursionProblematic.svg`
-- [ ] `/resharper/ServicesNavigation/UsageReturnType.svg`; also: `/resharper/expui/ServicesNavigation/UsageReturnType.svg`
-- [ ] `/resharper/ServicesNavigation/UsageStaticClassMemberAccess.svg`; also: `/resharper/expui/ServicesNavigation/UsageStaticClassMemberAccess.svg`
-- [ ] `/resharper/ServicesNavigation/UsageString.svg`; also: `/resharper/expui/ServicesNavigation/UsageString.svg`
-- [ ] `/resharper/ServicesNavigation/UsageStruct.svg`; also: `/resharper/expui/ServicesNavigation/UsageStruct.svg`
-- [ ] `/resharper/ServicesNavigation/UsageTag.svg`; also: `/resharper/expui/ServicesNavigation/UsageTag.svg`
-- [ ] `/resharper/ServicesNavigation/UsageTest.svg`; also: `/resharper/expui/ServicesNavigation/UsageTest.svg`
-- [ ] `/resharper/ServicesNavigation/UsageTupleComponent.svg`; also: `/resharper/expui/ServicesNavigation/UsageTupleComponent.svg`
-- [ ] `/resharper/ServicesNavigation/UsageTypeArgument.svg`; also: `/resharper/expui/ServicesNavigation/UsageTypeArgument.svg`
-- [ ] `/resharper/ServicesNavigation/UsageTypeConversions.svg`; also: `/resharper/expui/ServicesNavigation/UsageTypeConversions.svg`
-- [ ] `/resharper/ServicesNavigation/UsageTypeOf.svg`; also: `/resharper/expui/ServicesNavigation/UsageTypeOf.svg`
-- [ ] `/resharper/ServicesNavigation/UsageUnitTestOverlay.svg`; also: `/resharper/expui/ServicesNavigation/UsageUnitTestOverlay.svg`
-- [ ] `/resharper/ServicesNavigation/UsageVBHandles.svg`; also: `/resharper/expui/ServicesNavigation/UsageVBHandles.svg`, `/resharper/ServicesNavigation/UsageEventDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageEventDeclaration.svg`
-- [ ] `/resharper/ServicesNavigation/UsageWrite.svg`; also: `/resharper/expui/ServicesNavigation/UsageWrite.svg`
-- [ ] `/resharper/ServicesRazor/RazorBaseType.svg`
-- [ ] `/resharper/ServicesRazor/RazorCodeBlock.svg`
-- [ ] `/resharper/ServicesRazor/RazorImplicitExpression.svg`
-- [ ] `/resharper/ServicesRazor/RazorLineMarkup.svg`
-- [ ] `/resharper/ServicesRazor/RazorNamespaceImport.svg`
-- [ ] `/resharper/SolutionAnalysis/AnalysingWarnings1.svg`; also: `/resharper/SolutionAnalysis/AnalysingWarnings2.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings3.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings4.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings5.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings6.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings7.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings8.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings9.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings1.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings2.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings3.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings4.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings5.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings6.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings7.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings8.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings9.svg`
-- [ ] `/resharper/SolutionAnalysis/AnalysisOff.svg`; also: `/resharper/expui/SolutionAnalysis/AnalysisOff.svg`
-- [ ] `/resharper/SolutionAnalysis/AnalyzingErrors1.svg`; also: `/resharper/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors9.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors9.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors1.svg`
+- [x] `/resharper/ServicesNavigation/UsageExtendedType.svg`; also: `/resharper/expui/ServicesNavigation/UsageExtendedType.svg`
+- [x] `/resharper/ServicesNavigation/UsageExtensionMethod.svg`; also: `/resharper/expui/ServicesNavigation/UsageExtensionMethod.svg`
+- [x] `/resharper/ServicesNavigation/UsageFieldTypeDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageFieldTypeDeclaration.svg`
+- [x] `/resharper/ServicesNavigation/UsageIniFile.svg`; also: `/resharper/expui/ServicesNavigation/UsageIniFile.svg`
+- [x] `/resharper/ServicesNavigation/UsageInstanceCreation.svg`; also: `/resharper/expui/ServicesNavigation/UsageInstanceCreation.svg`
+- [x] `/resharper/ServicesNavigation/UsageInterface.svg`; also: `/resharper/expui/ServicesNavigation/UsageInterface.svg`
+- [x] `/resharper/ServicesNavigation/UsageInUsings.svg`; also: `/resharper/expui/ServicesNavigation/UsageInUsings.svg`
+- [x] `/resharper/ServicesNavigation/UsageInvocation.svg`; also: `/resharper/expui/ServicesNavigation/UsageInvocation.svg`
+- [x] `/resharper/ServicesNavigation/UsageLocalVariableDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageLocalVariableDeclaration.svg`
+- [x] `/resharper/ServicesNavigation/UsageMethod.svg`; also: `/resharper/expui/ServicesNavigation/UsageMethod.svg`
+- [x] `/resharper/ServicesNavigation/UsageMethodParameterDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageMethodParameterDeclaration.svg`
+- [x] `/resharper/ServicesNavigation/UsageNestedClassAccess.svg`; also: `/resharper/expui/ServicesNavigation/UsageNestedClassAccess.svg`
+- [x] `/resharper/ServicesNavigation/UsageOther.svg`; also: `/resharper/expui/ServicesNavigation/UsageOther.svg`
+- [x] `/resharper/ServicesNavigation/UsagePatternChecking.svg`; also: `/resharper/expui/ServicesNavigation/UsagePatternChecking.svg`
+- [x] `/resharper/ServicesNavigation/UsagePropertyTypeDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsagePropertyTypeDeclaration.svg`
+- [x] `/resharper/ServicesNavigation/UsageRead.svg`; also: `/resharper/expui/ServicesNavigation/UsageRead.svg`
+- [x] `/resharper/ServicesNavigation/UsageReadWrite.svg`; also: `/resharper/expui/ServicesNavigation/UsageReadWrite.svg`
+- [x] `/resharper/ServicesNavigation/UsageRecursion.svg`; also: `/resharper/expui/ServicesNavigation/UsageRecursion.svg`
+- [x] `/resharper/ServicesNavigation/UsageRecursionPartialCall.svg`; also: `/resharper/expui/ServicesNavigation/UsageRecursionPartialCall.svg`
+- [x] `/resharper/ServicesNavigation/UsageRecursionProblematic.svg`; also: `/resharper/expui/ServicesNavigation/UsageRecursionProblematic.svg`
+- [x] `/resharper/ServicesNavigation/UsageReturnType.svg`; also: `/resharper/expui/ServicesNavigation/UsageReturnType.svg`
+- [x] `/resharper/ServicesNavigation/UsageStaticClassMemberAccess.svg`; also: `/resharper/expui/ServicesNavigation/UsageStaticClassMemberAccess.svg`
+- [x] `/resharper/ServicesNavigation/UsageString.svg`; also: `/resharper/expui/ServicesNavigation/UsageString.svg`
+- [x] `/resharper/ServicesNavigation/UsageStruct.svg`; also: `/resharper/expui/ServicesNavigation/UsageStruct.svg`
+- [x] `/resharper/ServicesNavigation/UsageTag.svg`; also: `/resharper/expui/ServicesNavigation/UsageTag.svg`
+- [x] `/resharper/ServicesNavigation/UsageTest.svg`; also: `/resharper/expui/ServicesNavigation/UsageTest.svg`
+- [x] `/resharper/ServicesNavigation/UsageTupleComponent.svg`; also: `/resharper/expui/ServicesNavigation/UsageTupleComponent.svg`
+- [x] `/resharper/ServicesNavigation/UsageTypeArgument.svg`; also: `/resharper/expui/ServicesNavigation/UsageTypeArgument.svg`
+- [x] `/resharper/ServicesNavigation/UsageTypeConversions.svg`; also: `/resharper/expui/ServicesNavigation/UsageTypeConversions.svg`
+- [x] `/resharper/ServicesNavigation/UsageTypeOf.svg`; also: `/resharper/expui/ServicesNavigation/UsageTypeOf.svg`
+- [x] `/resharper/ServicesNavigation/UsageUnitTestOverlay.svg`; also: `/resharper/expui/ServicesNavigation/UsageUnitTestOverlay.svg`
+- [x] `/resharper/ServicesNavigation/UsageVBHandles.svg`; also: `/resharper/expui/ServicesNavigation/UsageVBHandles.svg`, `/resharper/ServicesNavigation/UsageEventDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageEventDeclaration.svg`
+- [x] `/resharper/ServicesNavigation/UsageWrite.svg`; also: `/resharper/expui/ServicesNavigation/UsageWrite.svg`
+- [x] `/resharper/ServicesRazor/RazorBaseType.svg`
+- [x] `/resharper/ServicesRazor/RazorCodeBlock.svg`
+- [x] `/resharper/ServicesRazor/RazorImplicitExpression.svg`
+- [x] `/resharper/ServicesRazor/RazorLineMarkup.svg`
+- [x] `/resharper/ServicesRazor/RazorNamespaceImport.svg`
+- [x] `/resharper/SolutionAnalysis/AnalysingWarnings1.svg`; also: `/resharper/SolutionAnalysis/AnalysingWarnings2.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings3.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings4.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings5.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings6.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings7.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings8.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings9.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings1.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings2.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings3.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings4.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings5.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings6.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings7.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings8.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings9.svg`
+- [x] `/resharper/SolutionAnalysis/AnalysisOff.svg`; also: `/resharper/expui/SolutionAnalysis/AnalysisOff.svg`
+- [x] `/resharper/SolutionAnalysis/AnalyzingErrors1.svg`; also: `/resharper/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors9.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors9.svg`
 
 ## D59: ReSharper: common, inspections and services (9 of 11)
 
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors8.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading8.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors8.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings8.svg`
 - [ ] `/resharper/SolutionAnalysis/CacheLocked.svg`; also: `/resharper/expui/SolutionAnalysis/CacheLocked.svg`
 - [ ] `/resharper/SolutionAnalysis/ErrorsGroupNode.svg`
 - [ ] `/resharper/SolutionAnalysis/FilterIssues.svg`

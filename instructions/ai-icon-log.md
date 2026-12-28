@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D58, ReSharper common, inspections and services 8 of 11: 4 icons, 111 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D58"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/class-check`, `class-search`, `actions/symbols/error-hourglass`, `warning-hourglass`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each sign in front, blurred, to the lower left. The thin lines of the two class icons have no outer shadow.
+- **Choices:** the kinds of usages show the thing itself, as in D57. A type pattern check is the class with a check mark, `typeof` the class with a magnifier, creating an instance the star, a local variable the blue target as for "local" in D55, a tuple the group of variables. Razor code follows ASP code: script page, calculator for expressions, code tag for markup, braces for namespaces. The nine steps of the running analysis share one picture each, with an hourglass.
+- **Left out:** `AnimationErrors`, `AnimationLoading`, `AnimationNoErrors` and `AnimationWarnings`, 8 steps each: pieces of a ring that ReSharper draws over another icon. 1 path in D58, 31 in D59.
+- **Mapped:**
+  - `actions/code/brackets`: `/resharper/ServicesNavigation/UsageInUsings.svg`, `/resharper/expui/ServicesNavigation/UsageInUsings.svg`, `/resharper/ServicesRazor/RazorNamespaceImport.svg`
+  - `actions/code/class-check`: `/resharper/ServicesNavigation/UsagePatternChecking.svg`, `/resharper/expui/ServicesNavigation/UsagePatternChecking.svg`
+  - `actions/code/class-nested`: `/resharper/ServicesNavigation/UsageNestedClassAccess.svg`, `/resharper/expui/ServicesNavigation/UsageNestedClassAccess.svg`
+  - `actions/code/class-return`: `/resharper/ServicesNavigation/UsageReturnType.svg`, `/resharper/expui/ServicesNavigation/UsageReturnType.svg`
+  - `actions/code/class-search`: `/resharper/ServicesNavigation/UsageTypeOf.svg`, `/resharper/expui/ServicesNavigation/UsageTypeOf.svg`
+  - `actions/code/event`: `/resharper/ServicesNavigation/UsageVBHandles.svg`, `/resharper/expui/ServicesNavigation/UsageVBHandles.svg`, `/resharper/ServicesNavigation/UsageEventDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageEventDeclaration.svg`
+  - `actions/code/extension-method`: `/resharper/ServicesNavigation/UsageExtensionMethod.svg`, `/resharper/expui/ServicesNavigation/UsageExtensionMethod.svg`
+  - `actions/code/function`: `/resharper/ServicesNavigation/UsageMethod.svg`, `/resharper/expui/ServicesNavigation/UsageMethod.svg`
+  - `actions/code/function-run`: `/resharper/ServicesNavigation/UsageInvocation.svg`, `/resharper/expui/ServicesNavigation/UsageInvocation.svg`
+  - `actions/code/hierarchy`: `/resharper/ServicesNavigation/UsageExtendedType.svg`, `/resharper/expui/ServicesNavigation/UsageExtendedType.svg`
+  - `actions/code/hierarchy-up`: `/resharper/ServicesRazor/RazorBaseType.svg`
+  - `actions/code/interface`: `/resharper/ServicesNavigation/UsageInterface.svg`, `/resharper/expui/ServicesNavigation/UsageInterface.svg`
+  - `actions/code/method-recursive`: `/resharper/ServicesNavigation/UsageRecursion.svg`, `/resharper/expui/ServicesNavigation/UsageRecursion.svg`, `/resharper/ServicesNavigation/UsageRecursionPartialCall.svg`, `/resharper/expui/ServicesNavigation/UsageRecursionPartialCall.svg`
+  - `actions/code/property`: `/resharper/ServicesNavigation/UsagePropertyTypeDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsagePropertyTypeDeclaration.svg`
+  - `actions/code/static`: `/resharper/ServicesNavigation/UsageStaticClassMemberAccess.svg`, `/resharper/expui/ServicesNavigation/UsageStaticClassMemberAccess.svg`
+  - `actions/code/struct`: `/resharper/ServicesNavigation/UsageStruct.svg`, `/resharper/expui/ServicesNavigation/UsageStruct.svg`
+  - `actions/code/type-cast`: `/resharper/ServicesNavigation/UsageTypeConversions.svg`, `/resharper/expui/ServicesNavigation/UsageTypeConversions.svg`
+  - `actions/code/variable`: `/resharper/ServicesNavigation/UsageFieldTypeDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageFieldTypeDeclaration.svg`, `/resharper/ServicesNavigation/UsageMethodParameterDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageMethodParameterDeclaration.svg`
+  - `actions/code/variable-read`: `/resharper/ServicesNavigation/UsageRead.svg`, `/resharper/expui/ServicesNavigation/UsageRead.svg`
+  - `actions/code/variable-read-write`: `/resharper/ServicesNavigation/UsageReadWrite.svg`, `/resharper/expui/ServicesNavigation/UsageReadWrite.svg`
+  - `actions/code/variable-write`: `/resharper/ServicesNavigation/UsageWrite.svg`, `/resharper/expui/ServicesNavigation/UsageWrite.svg`
+  - `actions/code/variables`: `/resharper/ServicesNavigation/UsageTupleComponent.svg`, `/resharper/expui/ServicesNavigation/UsageTupleComponent.svg`
+  - `actions/code/xml-node`: `/resharper/ServicesNavigation/UsageTypeArgument.svg`, `/resharper/expui/ServicesNavigation/UsageTypeArgument.svg`, `/resharper/ServicesRazor/RazorLineMarkup.svg`
+  - `actions/refresh/refresh-arrows-warning`: `/resharper/ServicesNavigation/UsageRecursionProblematic.svg`, `/resharper/expui/ServicesNavigation/UsageRecursionProblematic.svg`
+  - `actions/symbols/create`: `/resharper/ServicesNavigation/UsageInstanceCreation.svg`, `/resharper/expui/ServicesNavigation/UsageInstanceCreation.svg`
+  - `actions/symbols/error-hourglass`: `/resharper/SolutionAnalysis/AnalyzingErrors1.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/SolutionAnalysis/AnalyzingErrors9.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors1.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors2.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors3.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors4.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors5.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors6.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors7.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors8.svg`, `/resharper/expui/SolutionAnalysis/AnalyzingErrors9.svg`
+  - `actions/symbols/warning-hourglass`: `/resharper/SolutionAnalysis/AnalysingWarnings1.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings2.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings3.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings4.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings5.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings6.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings7.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings8.svg`, `/resharper/SolutionAnalysis/AnalysingWarnings9.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings1.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings2.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings3.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings4.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings5.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings6.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings7.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings8.svg`, `/resharper/expui/SolutionAnalysis/AnalysingWarnings9.svg`
+  - `actions/tag/tag`: `/resharper/ServicesNavigation/UsageTag.svg`, `/resharper/expui/ServicesNavigation/UsageTag.svg`
+  - `actions/test/unit-test`: `/resharper/ServicesNavigation/UsageTest.svg`, `/resharper/expui/ServicesNavigation/UsageTest.svg`
+  - `actions/text/format-text-blockquote`: `/resharper/ServicesNavigation/UsageString.svg`, `/resharper/expui/ServicesNavigation/UsageString.svg`
+  - `apps/calculator`: `/resharper/ServicesRazor/RazorImplicitExpression.svg`
+  - `emblems/test-mark`: `/resharper/ServicesNavigation/UsageUnitTestOverlay.svg`, `/resharper/expui/ServicesNavigation/UsageUnitTestOverlay.svg`
+  - `mime/config-file`: `/resharper/ServicesNavigation/UsageIniFile.svg`, `/resharper/expui/ServicesNavigation/UsageIniFile.svg`
+  - `mime/file`: `/resharper/ServicesNavigation/UsageOther.svg`, `/resharper/expui/ServicesNavigation/UsageOther.svg`
+  - `mime/script-file`: `/resharper/ServicesRazor/RazorCodeBlock.svg`
+  - `objects/flask-cancel`: `/resharper/SolutionAnalysis/AnalysisOff.svg`, `/resharper/expui/SolutionAnalysis/AnalysisOff.svg`
+  - `objects/scope`: `/resharper/ServicesNavigation/UsageLocalVariableDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageLocalVariableDeclaration.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the ring segments keep moving over whatever icon ReSharper puts below them; not checked in the IDE.
+
 ### 2026-12-28 — character-set and its four variants: no shadow on the letters — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
