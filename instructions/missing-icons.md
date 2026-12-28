@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 845 icons for 3425 IDE paths. The number of D designs is an upper limit: many
+Already done: 866 icons for 3505 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of tSQLt and utPLSQL | 2 |
 | Logo of DataGrip | 1 |
 | Logo of Code With Me | 2 |
 | Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
@@ -120,7 +121,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D23 (done) | Databases (1 of 4) | 41 | 79 |
 | D24 (done) | Databases (2 of 4) | 43 | 69 |
 | D25 (done) | Databases (3 of 4) | 42 | 79 |
-| D26 | Databases (4 of 4) | 43 | 82 |
+| D26 (done) | Databases (4 of 4) | 41 | 80 |
 | D27 | Terminal, web, markup and built-in tools (1 of 5) | 38 | 58 |
 | D28 | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
 | D29 | Terminal, web, markup and built-in tools (3 of 5) | 39 | 51 |
@@ -1161,49 +1162,47 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D26: Databases (4 of 4)
 
-- [ ] `/icons/scheduledEvent.svg`; also: `/icons/expui/scheduledEvent.svg`
-- [ ] `/icons/scripting_script.svg`; also: `/icons/expui/scriptingScript.svg`
-- [ ] `/icons/sequence.svg`; also: `/icons/expui/sequence.svg`
-- [ ] `/icons/serverObjGroup.svg`; also: `/icons/expui/serverObjectsGroup.svg`
-- [ ] `/icons/setKey.svg`; also: `/icons/expui/setKey.svg`
-- [ ] `/icons/shieldBlue.svg`
-- [ ] `/icons/singleRecordView.svg`; also: `/icons/expui/singleRecordView.svg`
-- [ ] `/icons/sortedSet.svg`; also: `/icons/expui/sortedSet.svg`
-- [ ] `/icons/sortedSetKey.svg`; also: `/icons/expui/sortedSetKey.svg`
-- [ ] `/icons/sortHistory.svg`; also: `/icons/expui/sortHistory.svg`
-- [ ] `/icons/sqlDmlStatement.svg`; also: `/icons/expui/SQLDMLStatement.svg`
-- [ ] `/icons/expui/sqlFolder.svg`
-- [ ] `/icons/sqlGroupByType.svg`; also: `/icons/expui/SQLGroupByType.svg`
-- [ ] `/icons/sqlOtherStatement.svg`; also: `/icons/expui/SQLOtherStatement.svg`
-- [ ] `/icons/expui/sqlScript.svg`
-- [ ] `/icons/sqlSelectStatement.svg`; also: `/icons/expui/SQLSelectStatement.svg`
-- [ ] `/icons/statisticsPanel.svg`; also: `/icons/expui/statisticsPanel.svg`
-- [ ] `/icons/stream.svg`; also: `/icons/expui/stream.svg`
-- [ ] `/icons/streamKey.svg`; also: `/icons/expui/streamKey.svg`
-- [ ] `/icons/string.svg`; also: `/icons/expui/string.svg`, `/icons/editor_actions/leftAlign.svg`, `/icons/expui/editorActions/leftAlign.svg`
-- [ ] `/icons/stringKey.svg`; also: `/icons/expui/stringKey.svg`
-- [ ] `/icons/submitDB.svg`; also: `/icons/expui/submitDB.svg`
-- [ ] `/icons/suspendScaled.svg`
-- [ ] `/icons/tableHeatmap.svg`; also: `/icons/expui/tableHeatmap.svg`
-- [ ] `/icons/tableMapping.svg`; also: `/icons/expui/tableMapping.svg`
-- [ ] `/icons/tablespace.svg`; also: `/icons/expui/tablespace.svg`
-- [ ] `/icons/textAutoGenerate.svg`; also: `/icons/expui/textAutoGenerate.svg`
-- [ ] `/icons/toolWindowConsole.svg` (13×13); also: `/icons/expui/toolWindowConsole.svg`, `/icons/expui/toolWindowConsole@20x20.svg`
-- [ ] `/icons/expui/toolWindowDatabaseOutput.svg`; also: `/icons/expui/toolWindowDatabaseOutput@20x20.svg`
-- [ ] `/icons/toolWindowFiles.svg` (13×13)
-- [ ] `/icons/toolWindowSQLGenerator.svg` (13×13); also: `/icons/expui/toolWindowSQLGenerator.svg`, `/icons/expui/toolWindowSQLGenerator@20x20.svg`
-- [ ] `/icons/trigger.svg`; also: `/icons/expui/trigger.svg`
-- [ ] `/icons/tSQLt.svg`
-- [ ] `/icons/udf_script.svg`; also: `/icons/expui/UDFScript.svg`
-- [ ] `/icons/unspecifiedCluster.svg`; also: `/icons/expui/unspecifiedCluster.svg`
-- [ ] `/icons/user_mapping.svg`; also: `/icons/expui/userMapping.svg`
-- [ ] `/icons/userDriver.svg`; also: `/icons/expui/userDriver.svg`
-- [ ] `/icons/utPLSQL.svg`
-- [ ] `/icons/viewParameters.svg`; also: `/icons/expui/viewParameters.svg`
-- [ ] `/icons/virtualColumn.svg`; also: `/icons/expui/virtualColumn.svg`
-- [ ] `/icons/virtualForeignKey.svg`; also: `/icons/expui/virtualForeignKey.svg`
-- [ ] `/icons/virtualView.svg`; also: `/icons/expui/virtualView.svg`
-- [ ] `/icons/warehouse.svg`
+- [x] `/icons/scheduledEvent.svg`; also: `/icons/expui/scheduledEvent.svg`
+- [x] `/icons/scripting_script.svg`; also: `/icons/expui/scriptingScript.svg`
+- [x] `/icons/sequence.svg`; also: `/icons/expui/sequence.svg`
+- [x] `/icons/serverObjGroup.svg`; also: `/icons/expui/serverObjectsGroup.svg`
+- [x] `/icons/setKey.svg`; also: `/icons/expui/setKey.svg`
+- [x] `/icons/shieldBlue.svg`
+- [x] `/icons/singleRecordView.svg`; also: `/icons/expui/singleRecordView.svg`
+- [x] `/icons/sortedSet.svg`; also: `/icons/expui/sortedSet.svg`
+- [x] `/icons/sortedSetKey.svg`; also: `/icons/expui/sortedSetKey.svg`
+- [x] `/icons/sortHistory.svg`; also: `/icons/expui/sortHistory.svg`
+- [x] `/icons/sqlDmlStatement.svg`; also: `/icons/expui/SQLDMLStatement.svg`
+- [x] `/icons/expui/sqlFolder.svg`
+- [x] `/icons/sqlGroupByType.svg`; also: `/icons/expui/SQLGroupByType.svg`
+- [x] `/icons/sqlOtherStatement.svg`; also: `/icons/expui/SQLOtherStatement.svg`
+- [x] `/icons/expui/sqlScript.svg`
+- [x] `/icons/sqlSelectStatement.svg`; also: `/icons/expui/SQLSelectStatement.svg`
+- [x] `/icons/statisticsPanel.svg`; also: `/icons/expui/statisticsPanel.svg`
+- [x] `/icons/stream.svg`; also: `/icons/expui/stream.svg`
+- [x] `/icons/streamKey.svg`; also: `/icons/expui/streamKey.svg`
+- [x] `/icons/string.svg`; also: `/icons/expui/string.svg`, `/icons/editor_actions/leftAlign.svg`, `/icons/expui/editorActions/leftAlign.svg`
+- [x] `/icons/stringKey.svg`; also: `/icons/expui/stringKey.svg`
+- [x] `/icons/submitDB.svg`; also: `/icons/expui/submitDB.svg`
+- [x] `/icons/suspendScaled.svg`
+- [x] `/icons/tableHeatmap.svg`; also: `/icons/expui/tableHeatmap.svg`
+- [x] `/icons/tableMapping.svg`; also: `/icons/expui/tableMapping.svg`
+- [x] `/icons/tablespace.svg`; also: `/icons/expui/tablespace.svg`
+- [x] `/icons/textAutoGenerate.svg`; also: `/icons/expui/textAutoGenerate.svg`
+- [x] `/icons/toolWindowConsole.svg` (13×13); also: `/icons/expui/toolWindowConsole.svg`, `/icons/expui/toolWindowConsole@20x20.svg`
+- [x] `/icons/expui/toolWindowDatabaseOutput.svg`; also: `/icons/expui/toolWindowDatabaseOutput@20x20.svg`
+- [x] `/icons/toolWindowFiles.svg` (13×13)
+- [x] `/icons/toolWindowSQLGenerator.svg` (13×13); also: `/icons/expui/toolWindowSQLGenerator.svg`, `/icons/expui/toolWindowSQLGenerator@20x20.svg`
+- [x] `/icons/trigger.svg`; also: `/icons/expui/trigger.svg`
+- [x] `/icons/udf_script.svg`; also: `/icons/expui/UDFScript.svg`
+- [x] `/icons/unspecifiedCluster.svg`; also: `/icons/expui/unspecifiedCluster.svg`
+- [x] `/icons/user_mapping.svg`; also: `/icons/expui/userMapping.svg`
+- [x] `/icons/userDriver.svg`; also: `/icons/expui/userDriver.svg`
+- [x] `/icons/viewParameters.svg`; also: `/icons/expui/viewParameters.svg`
+- [x] `/icons/virtualColumn.svg`; also: `/icons/expui/virtualColumn.svg`
+- [x] `/icons/virtualForeignKey.svg`; also: `/icons/expui/virtualForeignKey.svg`
+- [x] `/icons/virtualView.svg`; also: `/icons/expui/virtualView.svg`
+- [x] `/icons/warehouse.svg`
 
 ## D27: Terminal, web, markup and built-in tools (1 of 5)
 

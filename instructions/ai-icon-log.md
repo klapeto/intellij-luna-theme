@@ -31,6 +31,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D26, databases: 21 icons, 80 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D26"
+- **New designs, 16:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/table/table-number`, `table-trigger`, `table-row-view`, `table-search-violet`, `tables`, `column-violet`, `actions/code/code-context-sort`, `code-context-sort-key`, `actions/player/media-seek-forward-key`, `actions/text/text-key`, `mime/text-refresh`, `script-function`, `objects/key-violet`, `places/folder-server`, `folder-scroll`, `status/security/shield`.
+- **Pictures the sister already had, 5:** `actions/graphs/statistics`, `actions/player/media-seek-forward`, `actions/draw/fill-color`, `places/folder-table`, `objects/factory`. The first has no 16 px drawing there and was laid out here.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under braces and text lines. Blurred internal shadow under an object in front, crisp blue on the file pages.
+- **Choices:** violet means virtual, as in the IDE. A trigger is a table with a lightning bolt, a sequence a table with a number, a warehouse the factory. A set with a key shares `code-context-key`, a table mapping `table-link`, the SQL generator and SQL scripts `database-script`. SQL statements: arrow to the left for a query, to the right for a change, grey ball for others.
+- **Left out:** the logos of tSQLt and utPLSQL, 2 paths.
+- **Correction to D23:** the grey key there was called virtual. The IDE draws virtual ones in violet; grey is only its grey key. The entry is corrected.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-left`: `/icons/string.svg`, `/icons/expui/string.svg`, `/icons/editor_actions/leftAlign.svg`, `/icons/expui/editorActions/leftAlign.svg`
+  - `actions/code/code-context-key`: `/icons/setKey.svg`, `/icons/expui/setKey.svg`
+  - `actions/code/code-context-sort`: `/icons/sortedSet.svg`, `/icons/expui/sortedSet.svg`
+  - `actions/code/code-context-sort-key`: `/icons/sortedSetKey.svg`, `/icons/expui/sortedSetKey.svg`
+  - `actions/code/group-by-class`: `/icons/sqlGroupByType.svg`, `/icons/expui/SQLGroupByType.svg`
+  - `actions/code/variable`: `/icons/viewParameters.svg`, `/icons/expui/viewParameters.svg`
+  - `actions/draw/fill-color`: `/icons/tableHeatmap.svg`, `/icons/expui/tableHeatmap.svg`
+  - `actions/folder/folders`: `/icons/toolWindowFiles.svg`
+  - `actions/graphs/statistics`: `/icons/statisticsPanel.svg`, `/icons/expui/statisticsPanel.svg`
+  - `actions/navigation/move-back`: `/icons/sqlSelectStatement.svg`, `/icons/expui/SQLSelectStatement.svg`
+  - `actions/navigation/move-forward`: `/icons/sqlDmlStatement.svg`, `/icons/expui/SQLDMLStatement.svg`
+  - `actions/network/upload`: `/icons/submitDB.svg`, `/icons/expui/submitDB.svg`
+  - `actions/player/media-seek-forward`: `/icons/stream.svg`, `/icons/expui/stream.svg`
+  - `actions/player/media-seek-forward-key`: `/icons/streamKey.svg`, `/icons/expui/streamKey.svg`
+  - `actions/sort/sort`: `/icons/sortHistory.svg`, `/icons/expui/sortHistory.svg`
+  - `actions/system/notification-progress-inactive`: `/icons/sqlOtherStatement.svg`, `/icons/expui/SQLOtherStatement.svg`
+  - `actions/table/column-violet`: `/icons/virtualColumn.svg`, `/icons/expui/virtualColumn.svg`
+  - `actions/table/table-link`: `/icons/tableMapping.svg`, `/icons/expui/tableMapping.svg`
+  - `actions/table/table-number`: `/icons/sequence.svg`, `/icons/expui/sequence.svg`
+  - `actions/table/table-row-view`: `/icons/singleRecordView.svg`, `/icons/expui/singleRecordView.svg`
+  - `actions/table/table-search-violet`: `/icons/virtualView.svg`, `/icons/expui/virtualView.svg`
+  - `actions/table/table-trigger`: `/icons/trigger.svg`, `/icons/expui/trigger.svg`
+  - `actions/table/tables`: `/icons/expui/toolWindowDatabaseOutput.svg`, `/icons/expui/toolWindowDatabaseOutput@20x20.svg`, `/icons/unspecifiedCluster.svg`, `/icons/expui/unspecifiedCluster.svg`
+  - `actions/text/text-key`: `/icons/stringKey.svg`, `/icons/expui/stringKey.svg`
+  - `actions/user/users`: `/icons/user_mapping.svg`, `/icons/expui/userMapping.svg`
+  - `apps/console-database`: `/icons/toolWindowConsole.svg`, `/icons/expui/toolWindowConsole.svg`, `/icons/expui/toolWindowConsole@20x20.svg`
+  - `devices/cpu`: `/icons/userDriver.svg`, `/icons/expui/userDriver.svg`
+  - `emblems/stop-mark`: `/icons/suspendScaled.svg`
+  - `mime/script-file`: `/icons/scripting_script.svg`, `/icons/expui/scriptingScript.svg`
+  - `mime/script-function`: `/icons/udf_script.svg`, `/icons/expui/UDFScript.svg`
+  - `mime/text-refresh`: `/icons/textAutoGenerate.svg`, `/icons/expui/textAutoGenerate.svg`
+  - `objects/clock`: `/icons/scheduledEvent.svg`, `/icons/expui/scheduledEvent.svg`
+  - `objects/database-script`: `/icons/expui/sqlScript.svg`, `/icons/toolWindowSQLGenerator.svg`, `/icons/expui/toolWindowSQLGenerator.svg`, `/icons/expui/toolWindowSQLGenerator@20x20.svg`
+  - `objects/factory`: `/icons/warehouse.svg`
+  - `objects/key-violet`: `/icons/virtualForeignKey.svg`, `/icons/expui/virtualForeignKey.svg`
+  - `places/folder-scroll`: `/icons/expui/sqlFolder.svg`
+  - `places/folder-server`: `/icons/serverObjGroup.svg`, `/icons/expui/serverObjectsGroup.svg`
+  - `places/folder-table`: `/icons/tablespace.svg`, `/icons/expui/tablespace.svg`
+  - `status/security/shield`: `/icons/shieldBlue.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D25, databases: 29 icons, 79 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -150,7 +204,7 @@ than deleting a line.
 - **Pictures the sister already had, 4:** `actions/table/check-constraint`, `places/folder-database`, `objects/bucket`, `actions/network/connect`. The last two have no 16 px drawing there and were laid out here.
 - **Corner mark, 1:** `emblems/script-mark`, for a data source made from DDL scripts.
 - **Based on:** each SVG names its source.
-- **Column icons:** a gold column is a plain one, a green one has an index. A gold key is the primary key, a blue one a foreign key, gold and blue both, grey a virtual one. The grey ball at the lower left means not null.
+- **Column icons:** a gold column is a plain one, a green one has an index. A gold key is the primary key, a blue one a foreign key, gold and blue both, grey the grey key of the IDE. The grey ball at the lower left means not null.
 - **Shadows:** none under the lines of `class-info`. Blurred internal shadow under an object in front, crisp blue on the page of `script-plug`.
 - **Choices:** a collection is a `bucket`, a collection type `array`, a data structure `hierarchy`, an SQL assembly `library`, clearing outputs `clean`, the body of a package `brackets`, converting audio `waveform`.
 - **Left out:** the logo of DataGrip, 1 path.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/factory.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back22-fwall" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff6633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back22-fch" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6633;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#993300;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M11.5 6 V.5 H13.5 V6 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round" />
+   <path d="M.5 14.5 V6.5 L4.5 3.5 V6.5 L8.5 3.5 V6.5 H14.5 V14.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-factory">
+   <path d="M11.5 6 V.5 H13.5 V6 z" style="fill:url(#back22-fch);stroke:#663300;stroke-width:1;stroke-linejoin:round" />
+   <path d="M.5 14.5 V6.5 L4.5 3.5 V6.5 L8.5 3.5 V6.5 H14.5 V14.5 z" style="fill:url(#back22-fwall);stroke:#990000;stroke-width:1;stroke-linejoin:round" />
+   <rect x="2" y="8" width="2" height="2" style="fill:#99ccff;stroke:none" />
+   <rect x="5" y="8" width="2" height="2" style="fill:#99ccff;stroke:none" />
+   <rect x="8" y="8" width="2" height="2" style="fill:#99ccff;stroke:none" />
+   <rect x="11" y="10" width="2" height="4" style="fill:#663300;stroke:none" />
+  </g>
+ </g>
+</svg>

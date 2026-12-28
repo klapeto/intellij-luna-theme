@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/graphs/statistics.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="whole-blur" x="-0.1384" y="-0.1567" width="1.2769" height="1.3134">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+  <linearGradient id="whole35-linearGradient1065">
+   <stop style="stop-color:#333399;stop-opacity:1;" offset="0" id="whole35-stop1061" />
+   <stop style="stop-color:#9589dc;stop-opacity:1" offset="1" id="whole35-stop1063" />
+  </linearGradient>
+  <linearGradient id="whole35-linearGradient1057">
+   <stop style="stop-color:#cfd1fc;stop-opacity:1" offset="0" id="whole35-stop1053" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="whole35-stop1055" />
+  </linearGradient>
+  <linearGradient id="whole35-linearGradient961">
+   <stop style="stop-color:#4d94e5;stop-opacity:1" offset="0" id="whole35-stop957" />
+   <stop style="stop-color:#1761b5;stop-opacity:1" offset="1" id="whole35-stop959" />
+  </linearGradient>
+  <linearGradient id="whole35-linearGradient936">
+   <stop id="whole35-stop932" offset="0" style="stop-color:#9999ff;stop-opacity:1" />
+   <stop id="whole35-stop934" offset="1" style="stop-color:#6666cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="whole35-linearGradient928">
+   <stop id="whole35-stop924" offset="0" style="stop-color:#0072f9;stop-opacity:1" />
+   <stop id="whole35-stop926" offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="whole35-linearGradient920">
+   <stop id="whole35-stop916" offset="0" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop id="whole35-stop918" offset="1" style="stop-color:#b51717;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="whole35-linearGradient902">
+   <stop id="whole35-stop898" offset="0" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop id="whole35-stop900" offset="1" style="stop-color:#17b51f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="198.8692" x2="97.567711" y1="100" x1="97.567711" id="whole35-linearGradient904" xlink:href="#whole35-linearGradient902" gradientTransform="matrix(0.85634182,0,0,0.9096862,17.016401,11.949611)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="198.8692" x2="142.5677" y1="50" x1="142.5677" id="whole35-linearGradient922" xlink:href="#whole35-linearGradient920" gradientTransform="matrix(0.85634182,0,0,0.9096862,18.481011,11.949611)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="197.5" x2="187.5677" y1="132" x1="187.5677" id="whole35-linearGradient930" xlink:href="#whole35-linearGradient928" gradientTransform="matrix(0.85634182,0,0,0.9096862,19.945631,11.949611)" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="201.26904" x2="232.5677" y1="71.5" x1="232.5677" id="whole35-linearGradient938" xlink:href="#whole35-linearGradient936" gradientTransform="matrix(0.85634182,0,0,0.9096862,21.410251,9.7665074)" />
+  <linearGradient gradientTransform="matrix(0.85634182,0,0,0.9096862,-138.58973,7.9505856)" xlink:href="#whole35-linearGradient961" id="whole35-linearGradient938-3" x1="232.5677" y1="71.5" x2="232.5677" y2="203.26524" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="translate(0,-57.554262)" xlink:href="#whole35-linearGradient1057" id="whole35-linearGradient1059" x1="241.94696" y1="273.42429" x2="40.067711" y2="97.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientTransform="translate(0,-57.554262)" xlink:href="#whole35-linearGradient1065" id="whole35-linearGradient1067" x1="250.17789" y1="274.28809" x2="35.067711" y2="92.5" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="whole-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#whole-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.06813,0.06813) translate(-128.0000,-128.0000)">
+   <g transform="translate(-12.567709)">
+    <g transform="translate(0,-0.71960449)">
+     <rect y="34.94574" x="33.067711" height="187.54773" width="215" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.06813,0.06813) translate(-128.0000,-128.0000)">
+   <g id="whole35-layer1" transform="translate(-12.567709)">
+    <g transform="translate(0,-0.71960449)" id="whole35-g911">
+     <rect y="34.94574" x="33.067711" height="187.54773" width="215" id="whole35-rect915" style="fill:url(#whole35-linearGradient1059);fill-opacity:1;fill-rule:evenodd;stroke:url(#whole35-linearGradient1067);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+     <path id="whole35-path854-3" d="M 220.56771,194.85586 V 73.444546" style="fill:none;stroke:url(#whole35-linearGradient938);stroke-width:14.678;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     <path style="fill:none;stroke:url(#whole35-linearGradient930);stroke-width:14.678;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 180.56771,194.85586 V 130.2088" id="whole35-path854-3-7" />
+     <path style="fill:none;stroke:url(#whole35-linearGradient904);stroke-width:14.678;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 100.56771,194.85586 V 100.64401" id="whole35-path854" />
+     <path style="fill:none;stroke:url(#whole35-linearGradient922);stroke-width:14.678;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 140.56771,194.85586 V 52.885482" id="whole35-path854-3-6" />
+     <path style="fill:none;stroke:url(#whole35-linearGradient938-3);stroke-width:14.678;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 60.567706,194.85586 V 71.628623" id="whole35-path854-3-5" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
