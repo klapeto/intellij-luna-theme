@@ -31,6 +31,16 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — character-set and its four variants: no shadow on the letters — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): 'the "localization letters" are not very recognizable because of their shadows. maybe remove the shadow from this?'
+- **Changed:** `actions/localization/character-set`, `character-set-cancel`, `character-set-up`, `character-set-down`, `character-set-up-down`. The letters have no shadow any more, as the rule for flat letters says; it filled the gaps between them. The signs and arrows keep their outer shadow, but cast none on the letters.
+- **Based on:** the sister's `.16.svg` files; the four variants were changed there first, see its log of the same day.
+- **Mapped:** no change.
+- **Verification:** compared at 16 and 32 px as they were, with a shadow only under the sign, and without any; the second was clearest. Side by side with the sister's drawings at 16 px, and drawn with the SVG engine of the installed Rider. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D57, ReSharper common, inspections and services 7 of 11: 5 icons, 69 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
