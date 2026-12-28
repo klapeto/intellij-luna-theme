@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1104 icons for 4643 IDE paths. The number of D designs is an upper limit: many
+Already done: 1104 icons for 4647 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -74,7 +74,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of OpenAPI | 4 |
 | Logos of Noesis, .NET Aspire and Unity | 28 |
 | Logos of JetBrains and ReSharper in Rider | 4 |
-| Logos of Claude and VS Code on folders, and dotUltimate | 7 |
+| Logo of dotUltimate | 3 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |

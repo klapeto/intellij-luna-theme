@@ -69,7 +69,7 @@ LEFT_OUT = [
     ('Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client', r'^/(icons/(tailwind_16|toolbox_logo_large|toolboxWelcome|jetBrainsClient)|JetBrainsClient_16(_EAP)?)\.svg$'),
     ('Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf', r'^/icons/(agentSetup/clients/(air|cursor|githubCopilot|vscode|windsurf)|air(@20x20)?|claudeGray)\.svg$'),
     ('Logos of JetBrains, Junie, Megachat and OpenCode', r'^/icons/((expui/)?jetBrains|jetBrainsGray|junie|junieGray|JunieIcon|megachat(@20x20)?|opencode(Gray)?)\.svg$'),
-    ('Logos of Claude and VS Code on folders, and dotUltimate', r'^/rider/(expui/)?(nodes/FolderClaude|fileTypes/folderVSCode|general/dotUltimate(@20x20)?)\.svg$'),
+    ('Logo of dotUltimate', r'^/rider/(expui/)?general/dotUltimate(@20x20)?\.svg$'),
     ('Logos of Angular, Apple and Blazor in Rider', r'^/rider/(expui/)?(runConfigurations/xamarinApple|templates/Template(Angular|AppleApp|Blazor))\.svg$'),
     ('Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider', r'^/(rider/(expui/)?(templates/Template(GRPC|ReactJS|Redux)|toolwindows/toolWindowUnreal|unreal/(newClass|connectionStatus)|wizard/resharper)|transferSettings/resharper|resharper/Cpp/Unreal)\.svg$'),
     ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
