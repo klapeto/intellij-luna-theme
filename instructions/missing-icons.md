@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1275 icons for 5883 IDE paths. The number of D designs is an upper limit: many
+Already done: 1287 icons for 5929 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -98,6 +98,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Perforce | 1 |
 | Logo of Azure DevOps | 4 |
 | Logo of Colima | 1 |
+| Logos of Podman and werf | 3 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
@@ -177,7 +178,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D61 (done) | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
 | D62 (done) | Docker, Kubernetes and cloud (1 of 3) | 29 | 61 |
 | D63 (done) | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
-| D64 | Docker, Kubernetes and cloud (3 of 3) | 31 | 49 |
+| D64 (done) | Docker, Kubernetes and cloud (3 of 3) | 29 | 46 |
 | D65 | C, C++ and embedded (1 of 3) | 31 | 58 |
 | D66 | C, C++ and embedded (2 of 3) | 31 | 47 |
 | D67 | C, C++ and embedded (3 of 3) | 31 | 75 |
@@ -2756,37 +2757,35 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D64: Docker, Kubernetes and cloud (3 of 3)
 
-- [ ] `/icons/newui/modStop.svg` **[overlay]**
-- [ ] `/icons/newui/networkPolicy.svg`
-- [ ] `/icons/newui/pendingScaled.svg`
-- [ ] `/icons/newui/persistentVolumeClaim.svg`
-- [ ] `/icons/newui/pod.svg`
-- [ ] `/icons/newui/podSecurityPolicy.svg`
-- [ ] `/icons/newui/quota.svg`
-- [ ] `/icons/newui/replicaSet.svg`
-- [ ] `/icons/newui/runningPod.svg`
-- [ ] `/icons/newui/runningPodWithErrors.svg`
-- [ ] `/icons/newui/serviceAccount.svg`
-- [ ] `/icons/newui/showInvisible.svg`
-- [ ] `/icons/newui/statefulSet.svg`
-- [ ] `/icons/newui/storageClass.svg`
-- [ ] `/icons/pending.svg`; also: `/icons/newui/pending.svg`
-- [ ] `/icons/expui/podman.svg`
-- [ ] `/icons/pods.svg`; also: `/icons/newui/pods.svg`, `/icons/ContainersList_3.svg`, `/icons/expui/containersList.svg`
-- [ ] `/icons/expui/ppWebInvisible.svg`; also: `/icons/newui/ppWebInvisible.svg`
-- [ ] `/icons/PullImage.svg`; also: `/icons/expui/pullImage.svg`
-- [ ] `/icons/rebuildRecreate.svg`
-- [ ] `/icons/refreshKubernetesConfiguration.svg`; also: `/icons/newui/refreshKubernetesConfiguration.svg`
-- [ ] `/icons/replicaSets.svg`; also: `/icons/ContainersList_2.svg`, `/icons/newui/replicaSets.svg`, `/icons/expui/containersRunning.svg`
-- [ ] `/icons/roleBinding.svg`; also: `/icons/newui/roleBinding.svg`
-- [ ] `/icons/selectorGutter.svg` (12×12)
-- [ ] `/icons/started.svg`
-- [ ] `/icons/startResource.svg`
-- [ ] `/icons/statusRunning.svg` (14×14)
-- [ ] `/icons/succeeded.svg`; also: `/icons/newui/succeeded.svg`
-- [ ] `/icons/toolWindowKubernetes.svg` (13×13); also: `/icons/newui/toolWindowKubernetes.svg`, `/icons/newui/toolWindowKubernetes@20x20.svg`
-- [ ] `/icons/werf.svg`; also: `/icons/newui/werf.svg`
-- [ ] `/icons/workloads.svg`; also: `/icons/ImagesList_2.svg`, `/icons/newui/workloads.svg`, `/icons/expui/imagesList.svg`
+- [x] `/icons/newui/modStop.svg` **[overlay]**
+- [x] `/icons/newui/networkPolicy.svg`
+- [x] `/icons/newui/pendingScaled.svg`
+- [x] `/icons/newui/persistentVolumeClaim.svg`
+- [x] `/icons/newui/pod.svg`
+- [x] `/icons/newui/podSecurityPolicy.svg`
+- [x] `/icons/newui/quota.svg`
+- [x] `/icons/newui/replicaSet.svg`
+- [x] `/icons/newui/runningPod.svg`
+- [x] `/icons/newui/runningPodWithErrors.svg`
+- [x] `/icons/newui/serviceAccount.svg`
+- [x] `/icons/newui/showInvisible.svg`
+- [x] `/icons/newui/statefulSet.svg`
+- [x] `/icons/newui/storageClass.svg`
+- [x] `/icons/pending.svg`; also: `/icons/newui/pending.svg`
+- [x] `/icons/pods.svg`; also: `/icons/newui/pods.svg`, `/icons/ContainersList_3.svg`, `/icons/expui/containersList.svg`
+- [x] `/icons/expui/ppWebInvisible.svg`; also: `/icons/newui/ppWebInvisible.svg`
+- [x] `/icons/PullImage.svg`; also: `/icons/expui/pullImage.svg`
+- [x] `/icons/rebuildRecreate.svg`
+- [x] `/icons/refreshKubernetesConfiguration.svg`; also: `/icons/newui/refreshKubernetesConfiguration.svg`
+- [x] `/icons/replicaSets.svg`; also: `/icons/ContainersList_2.svg`, `/icons/newui/replicaSets.svg`, `/icons/expui/containersRunning.svg`
+- [x] `/icons/roleBinding.svg`; also: `/icons/newui/roleBinding.svg`
+- [x] `/icons/selectorGutter.svg` (12×12)
+- [x] `/icons/started.svg`
+- [x] `/icons/startResource.svg`
+- [x] `/icons/statusRunning.svg` (14×14)
+- [x] `/icons/succeeded.svg`; also: `/icons/newui/succeeded.svg`
+- [x] `/icons/toolWindowKubernetes.svg` (13×13); also: `/icons/newui/toolWindowKubernetes.svg`, `/icons/newui/toolWindowKubernetes@20x20.svg`
+- [x] `/icons/workloads.svg`; also: `/icons/ImagesList_2.svg`, `/icons/newui/workloads.svg`, `/icons/expui/imagesList.svg`
 
 ## D65: C, C++ and embedded (1 of 3)
 

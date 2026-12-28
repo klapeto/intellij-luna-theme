@@ -31,6 +31,48 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D64, Docker, Kubernetes and cloud 3 of 3: 12 icons, 46 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D64"
+- **New designs, 11:** made in KDE-plasma-luna first, see its log of the same day (`objects/cube` with D63), then brought here from their `.16.svg`: `objects/cube`, `objects/cubes`, `objects/cube-lock`, `objects/cube-green-warning`, `objects/ship-wheel-blue-refresh`, `status/security/shield-user`, `network/globe-lock`, `network/browser-off`, `devices/hard-disk-claim`, `devices/hard-disk-gear`, `actions/symbols/eye-off` (in the sister in `actions/view/`).
+- **Already in the sister, 1:** `devices/drive-multidisk`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left. In `cubes` the left cube casts it to the lower right in the sister's drawing.
+- **Choices:** pods are cubes, a running one the green cube that also stands for a unit test. Storage is the hard disk, as for volumes; a claim has an arrow to it, a class a gear, a stateful set is the stack of disks. "Pending" is the hourglass, and the clock as a corner mark, where the IDE has an arrow. The container lists show the virtual machines and the image lists the image file, although the IDE draws them like pods and workloads. A selector is the filter. The faint "invisible" icons are grey.
+- **Left out:** the logos of Podman and werf (3 paths).
+- **Mapped:**
+  - `actions/build/rebuild`: `/icons/rebuildRecreate.svg`
+  - `actions/edit/filter`: `/icons/selectorGutter.svg`
+  - `actions/network/download`: `/icons/PullImage.svg`, `/icons/expui/pullImage.svg`
+  - `actions/run/run`: `/icons/started.svg`, `/icons/startResource.svg`
+  - `actions/symbols/eye-off`: `/icons/newui/showInvisible.svg`
+  - `actions/test/unit-test`: `/icons/newui/runningPod.svg`
+  - `actions/virtual-machine/virtual-machines`: `/icons/ContainersList_3.svg`, `/icons/expui/containersList.svg`, `/icons/ContainersList_2.svg`, `/icons/expui/containersRunning.svg`
+  - `devices/drive-multidisk`: `/icons/newui/statefulSet.svg`
+  - `devices/hard-disk-claim`: `/icons/newui/persistentVolumeClaim.svg`
+  - `devices/hard-disk-gear`: `/icons/newui/storageClass.svg`
+  - `emblems/checkmark`: `/icons/succeeded.svg`, `/icons/newui/succeeded.svg`
+  - `emblems/clock-mark`: `/icons/newui/pendingScaled.svg`
+  - `emblems/stop-mark`: `/icons/newui/modStop.svg`
+  - `mime/iso-file`: `/icons/ImagesList_2.svg`, `/icons/expui/imagesList.svg`
+  - `network/browser-off`: `/icons/expui/ppWebInvisible.svg`, `/icons/newui/ppWebInvisible.svg`
+  - `network/globe-lock`: `/icons/newui/networkPolicy.svg`
+  - `objects/cube`: `/icons/newui/pod.svg`
+  - `objects/cube-green-warning`: `/icons/newui/runningPodWithErrors.svg`
+  - `objects/cube-lock`: `/icons/newui/podSecurityPolicy.svg`
+  - `objects/cubes`: `/icons/newui/replicaSet.svg`, `/icons/pods.svg`, `/icons/newui/pods.svg`, `/icons/replicaSets.svg`, `/icons/newui/replicaSets.svg`
+  - `objects/gear-run`: `/icons/statusRunning.svg`
+  - `objects/gears`: `/icons/workloads.svg`, `/icons/newui/workloads.svg`
+  - `objects/hourglass`: `/icons/pending.svg`, `/icons/newui/pending.svg`
+  - `objects/ship-wheel-blue`: `/icons/toolWindowKubernetes.svg`, `/icons/newui/toolWindowKubernetes.svg`, `/icons/newui/toolWindowKubernetes@20x20.svg`
+  - `objects/ship-wheel-blue-refresh`: `/icons/refreshKubernetesConfiguration.svg`, `/icons/newui/refreshKubernetesConfiguration.svg`
+  - `objects/speedometer`: `/icons/newui/quota.svg`
+  - `status/security/shield-link`: `/icons/roleBinding.svg`, `/icons/newui/roleBinding.svg`
+  - `status/security/shield-user`: `/icons/newui/serviceAccount.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D63, Docker, Kubernetes and cloud 2 of 3: 15 icons, 41 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
