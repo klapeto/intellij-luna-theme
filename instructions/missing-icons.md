@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1517 icons for 7577 IDE paths. The number of D designs is an upper limit: many
+Already done: 1522 icons for 7617 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -86,7 +86,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Hibernate and Ktor in the Java plugins | 4 |
 | Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
 | Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
-| Logo of Spring for Spring Boot and inlay hints | 5 |
+| Logo of Spring for Spring Boot and inlay hints | 6 |
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of dotCover and dotMemory | 4 |
@@ -95,6 +95,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Colours of dotTrace's charts, for their legends | 6 |
 | Legend samples of ReSharper's live charts | 3 |
 | Dot pattern that ReSharper repeats in the title of its tool windows | 2 |
+| Logo of Google | 1 |
+| White arrows of menus, for selected rows | 2 |
 | Logo of Mono | 5 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
@@ -233,7 +235,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D94 (done) | ReSharper: options, Visual Studio and product UI (3 of 5) | 33 | 36 |
 | D95 (done) | ReSharper: options, Visual Studio and product UI (4 of 5) | 36 | 38 |
 | D96 (done) | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
-| D97 | Other platform icons (1 of 2) | 27 | 44 |
+| D97 (done) | Other platform icons (1 of 2) | 23 | 40 |
 | D98 | Other platform icons (2 of 2) | 27 | 51 |
 
 ## D01: Editor, actions and general controls (1 of 5)
@@ -3969,33 +3971,29 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D97: Other platform icons (1 of 2)
 
-- [ ] `/icons/abstractBean.svg`; also: `/icons/expui/abstractBean.svg`
-- [ ] `/icons/backTrace.svg`; also: `/icons/arrowTopLeft.svg`, `/icons/expui/backTrace.svg`
-- [ ] `/icons/conflict.svg`; also: `/icons/expui/conflict.svg`
-- [ ] `/icons/dictionary.svg`; also: `/icons/newui/dictionary.svg`; sister: preferences/dictionary
-- [ ] `/icons/factoryMethodBean.svg`; also: `/icons/expui/factoryMethodBean.svg`; same name: `/icons/gutter/factoryMethodBean.svg`
-- [ ] `/icons/fileSet.svg`; also: `/icons/expui/fileSet.svg`
-- [ ] `/icons/expui/google.svg`
-- [ ] `/icons/gutter/parentBeanGutter.svg` (12×12)
-- [ ] `/icons/gutter/publisher.svg` (12×12)
-- [ ] `/icons/gutter/showAutowiredDependencies.svg` (12×12)
-- [ ] `/icons/gutter/showCacheable.svg` (12×12)
-- [ ] `/icons/gutter/spring.svg` (12×12)
-- [ ] `/icons/gutter/springBeanMethod.svg` (12×12)
-- [ ] `/icons/gutter/springScan.svg` (12×12)
-- [ ] `/icons/ide/menuArrow.svg` (12×12)
-- [ ] `/icons/ide/menuArrowSelected.svg` (12×12)
-- [ ] `/icons/ide/nextStep.svg` (12×12)
-- [ ] `/icons/ide/nextStepInverted.svg` (12×12)
-- [ ] `/icons/implicitBean.svg`; also: `/icons/expui/implicitBean.svg`
-- [ ] `/icons/infrastructureBean.svg`; also: `/icons/expui/infrastructureBean.svg`; same name: `/icons/gutter/infrastructureBean.svg`
-- [ ] `/icons/integration.svg`; also: `/icons/expui/integration.svg`
-- [ ] `/icons/keyboard.svg`; sister: devices/keyboard
-- [ ] `/icons/listener.svg`; also: `/icons/expui/listener.svg`; same name: `/icons/gutter/listener.svg`
-- [ ] `/icons/memoryView/active.svg`
-- [ ] `/icons/mergeCallees.svg`; also: `/icons/arrowDownRight.svg`, `/icons/expui/mergeCallees.svg`
-- [ ] `/icons/parallelStacks/parallelStacks.svg`
-- [ ] `/icons/prototypeBean.svg`; also: `/icons/expui/prototypeBean.svg`
+- [x] `/icons/abstractBean.svg`; also: `/icons/expui/abstractBean.svg`
+- [x] `/icons/backTrace.svg`; also: `/icons/arrowTopLeft.svg`, `/icons/expui/backTrace.svg`
+- [x] `/icons/conflict.svg`; also: `/icons/expui/conflict.svg`
+- [x] `/icons/dictionary.svg`; also: `/icons/newui/dictionary.svg`; sister: preferences/dictionary
+- [x] `/icons/factoryMethodBean.svg`; also: `/icons/expui/factoryMethodBean.svg`; same name: `/icons/gutter/factoryMethodBean.svg`
+- [x] `/icons/fileSet.svg`; also: `/icons/expui/fileSet.svg`
+- [x] `/icons/gutter/parentBeanGutter.svg` (12×12)
+- [x] `/icons/gutter/publisher.svg` (12×12)
+- [x] `/icons/gutter/showAutowiredDependencies.svg` (12×12)
+- [x] `/icons/gutter/showCacheable.svg` (12×12)
+- [x] `/icons/gutter/springBeanMethod.svg` (12×12)
+- [x] `/icons/gutter/springScan.svg` (12×12)
+- [x] `/icons/ide/menuArrow.svg` (12×12)
+- [x] `/icons/ide/nextStep.svg` (12×12)
+- [x] `/icons/implicitBean.svg`; also: `/icons/expui/implicitBean.svg`
+- [x] `/icons/infrastructureBean.svg`; also: `/icons/expui/infrastructureBean.svg`; same name: `/icons/gutter/infrastructureBean.svg`
+- [x] `/icons/integration.svg`; also: `/icons/expui/integration.svg`
+- [x] `/icons/keyboard.svg`; sister: devices/keyboard
+- [x] `/icons/listener.svg`; also: `/icons/expui/listener.svg`; same name: `/icons/gutter/listener.svg`
+- [x] `/icons/memoryView/active.svg`
+- [x] `/icons/mergeCallees.svg`; also: `/icons/arrowDownRight.svg`, `/icons/expui/mergeCallees.svg`
+- [x] `/icons/parallelStacks/parallelStacks.svg`
+- [x] `/icons/prototypeBean.svg`; also: `/icons/expui/prototypeBean.svg`
 
 ## D98: Other platform icons (2 of 2)
 

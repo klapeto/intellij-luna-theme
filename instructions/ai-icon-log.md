@@ -31,6 +31,42 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D97, other platform icons 1 of 2: 5 icons, 40 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D97"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/coffee-bean-abstract`, `coffee-bean-down`, `coffee-bean-lock` and `coffee-bean-new`.
+- **From the sister as it is, 1:** `preferences/dictionary`. The sister has no 16 px drawing of it, so it was fitted to 16 px here from the large one.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the arrow, the lock and the burst, to the lower left. The flat letter "A" has no outer shadow.
+- **Choices:** the Spring beans are the brown coffee beans of the other Java plugins, where the IDE has green ones: abstract with the "A" of abstract methods, a parent bean with an arrow down, an implicit bean with a lock, a prototype bean, of which each use gets a new one, with the burst for "new". A conflict in the synced settings is the warning sign.
+- **Left out:** the logos of Google and Spring (2 paths), and two white arrows of menus (2): they are drawn on the blue of a selected row, where our blue arrow could hardly be seen.
+- **Mapped:**
+  - `actions/code/module-bean`: `/icons/integration.svg`, `/icons/expui/integration.svg`
+  - `actions/code/stack-frames`: `/icons/parallelStacks/parallelStacks.svg`
+  - `actions/file/document-multiple`: `/icons/fileSet.svg`, `/icons/expui/fileSet.svg`
+  - `actions/navigation/down-right`: `/icons/mergeCallees.svg`, `/icons/arrowDownRight.svg`, `/icons/expui/mergeCallees.svg`
+  - `actions/navigation/pan-end`: `/icons/ide/menuArrow.svg`, `/icons/ide/nextStep.svg`
+  - `actions/navigation/up-left`: `/icons/backTrace.svg`, `/icons/arrowTopLeft.svg`, `/icons/expui/backTrace.svg`
+  - `actions/player/speaker`: `/icons/gutter/publisher.svg`
+  - `actions/symbols/warning`: `/icons/conflict.svg`, `/icons/expui/conflict.svg`
+  - `devices/cpu`: `/icons/gutter/showCacheable.svg`
+  - `devices/dram`: `/icons/memoryView/active.svg`
+  - `devices/keyboard`: `/icons/keyboard.svg`
+  - `objects/coffee-bean-abstract`: `/icons/abstractBean.svg`, `/icons/expui/abstractBean.svg`
+  - `objects/coffee-bean-down`: `/icons/gutter/parentBeanGutter.svg`
+  - `objects/coffee-bean-factory`: `/icons/factoryMethodBean.svg`, `/icons/expui/factoryMethodBean.svg`, `/icons/gutter/factoryMethodBean.svg`
+  - `objects/coffee-bean-function`: `/icons/gutter/springBeanMethod.svg`
+  - `objects/coffee-bean-gear`: `/icons/infrastructureBean.svg`, `/icons/expui/infrastructureBean.svg`, `/icons/gutter/infrastructureBean.svg`
+  - `objects/coffee-bean-headphones`: `/icons/listener.svg`, `/icons/expui/listener.svg`, `/icons/gutter/listener.svg`
+  - `objects/coffee-bean-lock`: `/icons/implicitBean.svg`, `/icons/expui/implicitBean.svg`
+  - `objects/coffee-bean-new`: `/icons/prototypeBean.svg`, `/icons/expui/prototypeBean.svg`
+  - `objects/coffee-bean-right`: `/icons/gutter/showAutowiredDependencies.svg`
+  - `objects/coffee-bean-search`: `/icons/gutter/springScan.svg`
+  - `preferences/dictionary`: `/icons/dictionary.svg`, `/icons/newui/dictionary.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D96, ReSharper: options, Visual Studio and product UI 5 of 5: 7 icons, 48 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
