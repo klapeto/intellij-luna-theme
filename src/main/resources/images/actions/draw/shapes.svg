@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/shapes.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="10.733" cy="10.733" r="9.2" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <path d="M26.07 1.53 L44.47 1.53 L44.47 19.93 L26.07 19.93 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M4.60 26.07 L16.87 26.07 L16.87 44.47 L4.60 44.47 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M35.27 26.07 L44.47 44.47 L26.07 44.47 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back25-shapes">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <circle cx="10.733" cy="10.733" r="9.2" style="fill:#99ccff;stroke:#000000;stroke-width:3.036" />
+    <path d="M26.07 1.53 L44.47 1.53 L44.47 19.93 L26.07 19.93 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M4.60 26.07 L16.87 26.07 L16.87 44.47 L4.60 44.47 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M35.27 26.07 L44.47 44.47 L26.07 44.47 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

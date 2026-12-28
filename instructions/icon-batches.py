@@ -47,7 +47,7 @@ LEFT_OUT = [
     ('Godot engine node types', r'/godot_editor/'),
     ('Icon set for the branding of GitHub Actions', r'^/icons/action/'),
     ('Internal tools of the IDE developers', r'^/com/intellij/internal/'),
-    ('Logos of Godot and Xcode', r'^/((rider|resharper)/)?(expui/)?([Ii]cons/|toolbar/|toolwindows/)?(Godot(Disconnected)?|Xcode)(@20x20)?\.svg$'),
+    ('Logos of Godot and Xcode', r'^/((rider|resharper)/)?(expui/)?([Ii]cons/|toolbar/|toolwindows/|actions/)?(Godot(Disconnected)?|(OpenIn)?Xcode)(@20x20)?\.svg$'),
     ('Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring', r'^/(modifiers/(github|jetbrains|js|kotlin|spring)|icons/kotlinLayer)\.svg$'),
     ('Logo of CVS', r'^/nodes/cvs_(global|roots)\.svg$'),
     ('Folder with the GitHub logo', r'^/expui/nodes/folderGithub\.svg$'),

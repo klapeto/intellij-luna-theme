@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/key-9.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back37-key-cap52-side" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#e6e6e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#999999;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back37-key-cap52-top" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cccccc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+    <g>
+     <rect x="0.5" y="0.5" width="14" height="14" rx="1.5" style="fill:#000000;stroke:#000000;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back37-key-cap">
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+    <g id="back37-key-cap52-key-cap">
+     <rect x="0.5" y="0.5" width="14" height="14" rx="1.5" style="fill:url(#back37-key-cap52-side);stroke:#666666;stroke-width:1" />
+     <rect x="2" y="1" width="11" height="11" rx="1" style="fill:url(#back37-key-cap52-top);stroke:none" />
+    </g>
+   </g>
+  </g>
+  <g id="back37-digit">
+   <path d="M5 2 H10 V3 H5 z M4 3 H6 V4 H4 z M9 3 H11 V4 H9 z M4 4 H6 V5 H4 z M9 4 H11 V5 H9 z M4 5 H6 V6 H4 z M9 5 H11 V6 H9 z M4 6 H6 V7 H4 z M9 6 H11 V7 H9 z M5 7 H11 V8 H5 z M9 8 H11 V9 H9 z M8 9 H10 V10 H8 z M5 10 H9 V11 H5 z" style="fill:#003399;stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

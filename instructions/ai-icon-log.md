@@ -31,6 +31,59 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D38, Rider 2 of 6: 26 icons, 69 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D38"
+- **New designs, 23:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/build/build-cancel`, `build-check`, `build-leaf`, `build-start` (there in `actions/code/`), `objects/flask`, `flask-check`, `flask-cancel`, `key-0` to `key-9`, `apps/console-add`, `calculator-breakpoint`, `actions/text/text-field-framed-add`, `actions/debug/breakpoint-add`, `next-statement-hollow`, `actions/code/stack-frame-hourglass`.
+- **Pictures the sister already had, 3:** `actions/draw/shapes`, `actions/vcs/stateshape`, `actions/window/dialog-layers`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the blurred internal shadow under each object in front, to the lower left, where it shows.
+- **Choices:** live compiling is the build icon with a leaf, as in the IDE; building the startup project has the start button. Solution analysis is a flask, with a check mark when on and the "no" sign when off. Code vision hotkeys are number keys, like the bookmark key; its generic lens is the eye. The pyramid of a solution or project is the solution icon. Evaluating with breakpoints is the calculator with a breakpoint, an async frame the stack frame with an hourglass, a place where no breakpoint can be added the "no" sign. The SDK manager is the package, as in Android Studio's own path.
+- **Left out:** the logo of Xcode, 2 paths.
+- **Mapped:**
+  - `actions/build/build-cancel`: `/rider/actions/cancelCompile.svg`, `/rider/expui/actions/cancelCompile.svg`, `/rider/expui/actions/cancelCompile@20x20.svg`
+  - `actions/build/build-check`: `/rider/actions/compileSelected.svg`, `/rider/expui/actions/compileSelected.svg`
+  - `actions/build/build-leaf`: `/rider/actions/compileLive.svg`, `/rider/expui/actions/compileLive.svg`, `/rider/expui/actions/compileLive@20x20.svg`
+  - `actions/build/build-start`: `/rider/actions/compileStartup.svg`, `/rider/expui/actions/compileStartup.svg`
+  - `actions/code/hierarchy`: `/resharper/UnityObjectType/UsageAnimatorStateMachine.svg`, `/expui/resharper/UnityObjectType/UsageAnimatorStateMachine.svg`
+  - `actions/code/package`: `/rider/android/sdk_manager.svg`
+  - `actions/code/solution`: `/rider/actions/menu-openSolution.svg`, `/rider/codeStyle/configurableProject.svg`, `/rider/expui/codeStyle/configurableProject.svg`
+  - `actions/code/stack-frame-hourglass`: `/rider/debugger/frameAsync.svg`, `/rider/expui/debugger/frameAsync.svg`
+  - `actions/debug/breakpoint-add`: `/rider/debugger/db_add_breakpoint.svg`
+  - `actions/debug/bug`: `/rider/debugger/debugger.svg`
+  - `actions/debug/next-statement-hollow`: `/rider/debugger/followupStatement.svg`
+  - `actions/draw/shapes`: `/rider/actions/groupByKind.svg`, `/rider/expui/actions/groupByKind.svg`, `/resharper/ServicesNavigation/Kind.svg`, `/resharper/expui/ServicesNavigation/Kind.svg`
+  - `actions/menu/menu-more`: `/rider/codelens/insightMore.svg`
+  - `actions/navigation/external-link`: `/rider/debugger/external.svg`
+  - `actions/symbols/cancel`: `/rider/debugger/db_cant_add_breakpoint.svg`
+  - `actions/symbols/eye`: `/rider/codelens/insightGenericLens.svg`
+  - `actions/text/text-field-framed-add`: `/rider/commandLineArgs/addValue.svg`, `/rider/expui/commandLineArgs/addValue.svg`
+  - `actions/vcs/stateshape`: `/resharper/UnityObjectType/UsageAnimatorState.svg`, `/expui/resharper/UnityObjectType/UsageAnimatorState.svg`
+  - `actions/window/dialog-layers`: `/rider/codeStyle/configurableLayer.svg`, `/rider/expui/codeStyle/configurableLayer.svg`
+  - `apps/calculator-breakpoint`: `/rider/debugger/evaluateWithBreakpoints.svg`, `/rider/expui/debugger/evaluateWithBreakpoints.svg`
+  - `apps/console-add`: `/rider/commandLineArgs/addArgument.svg`, `/rider/expui/commandLineArgs/addArgument.svg`
+  - `devices/virtual-cellphone`: `/rider/android/avd_manager.svg`
+  - `mime/list-file`: `/rider/actions/showLog.svg`, `/rider/expui/actions/showLog.svg`
+  - `mime/outline-file`: `/resharper/YamlFileType/FileYaml.svg`, `/expui/resharper/YamlFileType/FileYaml.svg`
+  - `objects/flask`: `/rider/actions/solutionAnalysis.svg`, `/resharper/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis@20x20.svg`
+  - `objects/flask-cancel`: `/rider/actions/solutionAnalysisOff.svg`, `/rider/expui/actions/solutionAnalysisOff.svg`
+  - `objects/flask-check`: `/rider/actions/solutionAnalysisOn.svg`, `/rider/expui/actions/solutionAnalysisOn.svg`
+  - `objects/key-0`: `/rider/codelens/insightHotkey0.svg`
+  - `objects/key-1`: `/rider/codelens/insightHotkey1.svg`
+  - `objects/key-2`: `/rider/codelens/insightHotkey2.svg`
+  - `objects/key-3`: `/rider/codelens/insightHotkey3.svg`
+  - `objects/key-4`: `/rider/codelens/insightHotkey4.svg`
+  - `objects/key-5`: `/rider/codelens/insightHotkey5.svg`
+  - `objects/key-6`: `/rider/codelens/insightHotkey6.svg`
+  - `objects/key-7`: `/rider/codelens/insightHotkey7.svg`
+  - `objects/key-8`: `/rider/codelens/insightHotkey8.svg`
+  - `objects/key-9`: `/rider/codelens/insightHotkey9.svg`
+  - `objects/project/database-project`: `/rider/databaseProjectToolWindow.svg`, `/rider/expui/databaseProjectToolWindow.svg`, `/rider/expui/databaseProjectToolWindow@20x20.svg`
+  - `preferences/preferences-desktop-animations`: `/resharper/UnityObjectType/UsageAnimationClip.svg`, `/expui/resharper/UnityObjectType/UsageAnimationClip.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — internal shadows of 208 icons — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

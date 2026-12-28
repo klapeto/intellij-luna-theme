@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 980 icons for 4082 IDE paths. The number of D designs is an upper limit: many
+Already done: 1006 icons for 4151 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -69,7 +69,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Promotion, "what's new", surveys and onboarding | 73 |
 | Internal tools of the IDE developers | 28 |
 | Pictures larger than 24 px (illustrations and large logos) | 321 |
-| Logos of Godot and Xcode | 10 |
+| Logos of Godot and Xcode | 12 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
 | Logos of Noesis, .NET Aspire and Unity | 28 |
@@ -142,7 +142,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D35 (done) | AI Assistant and Air (4 of 5) | 41 | 50 |
 | D36 (done) | AI Assistant and Air (5 of 5) | 39 | 48 |
 | D37 (done) | Rider (1 of 6) | 35 | 85 |
-| D38 | Rider (2 of 6) | 41 | 71 |
+| D38 | Rider (2 of 6) | 40 | 69 |
 | D39 | Rider (3 of 6) | 42 | 69 |
 | D40 | Rider (4 of 6) | 41 | 84 |
 | D41 | Rider (5 of 6) | 41 | 83 |
@@ -1660,7 +1660,6 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/rider/actions/compileStartup.svg`; also: `/rider/expui/actions/compileStartup.svg`
 - [ ] `/rider/actions/groupByKind.svg`; also: `/rider/expui/actions/groupByKind.svg`, `/resharper/ServicesNavigation/Kind.svg`, `/resharper/expui/ServicesNavigation/Kind.svg`
 - [ ] `/rider/actions/menu-openSolution.svg`
-- [ ] `/rider/actions/OpenInXcode.svg`; also: `/rider/expui/actions/OpenInXcode.svg`
 - [ ] `/rider/actions/showLog.svg`; also: `/rider/expui/actions/showLog.svg`
 - [ ] `/rider/actions/solutionAnalysis.svg`; same name: `/resharper/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis@20x20.svg`
 - [ ] `/rider/actions/solutionAnalysisOff.svg`; also: `/rider/expui/actions/solutionAnalysisOff.svg`
