@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/camera-video.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1323" y="-0.1654" width="1.2646" height="1.3308">
+   <feGaussianBlur stdDeviation="0.8269" />
+  </filter>
+  <linearGradient id="back25-silver" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#eeeeee" />
+   <stop offset="1" stop-color="#aaaabb" />
+  </linearGradient>
+  <linearGradient id="back25-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="back25-screen" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" stop-color="#ccffff" />
+   <stop offset="0.45" stop-color="#2da8ff" />
+   <stop offset="1" stop-color="#0066cc" />
+  </linearGradient>
+  <linearGradient id="back25-lens" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#99ccff" />
+   <stop offset="0.4" stop-color="#0066cc" />
+   <stop offset="1" stop-color="#0d1a33" />
+  </linearGradient>
+  <linearGradient id="back25-hnd" gradientUnits="userSpaceOnUse" x1="9" y1="6" x2="32" y2="13">
+   <stop offset="0" stop-color="#eeeeee" />
+   <stop offset="1" stop-color="#888888" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="matrix(0.97967,0,0,0.97967,0.1525,-0.3986) matrix(0.32609,0,0,0.32609,0,0)">
+   <g transform="matrix(1,-0.13,0,1,0,4.5)">
+    <path d="M 9,13 C 9,7.5 12,6.8 16,6.8 H 27 C 31,6.8 32,8.5 32,13" style="fill:none;stroke:#000000;stroke-width:3.0677;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M 0.60,11.00 Q 0.60,9.50 2.07,9.80 L 6.53,10.70 Q 8.00,11.00 9.44,11.43 L 11.56,12.07 Q 13.00,12.50 13.00,14.00 L 13.00,18.50 Q 13.00,20.00 11.50,19.88 L 2.10,19.12 Q 0.60,19.00 0.60,17.50 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M 31.00,18.20 Q 31.00,17.00 32.20,16.91 L 36.80,16.59 Q 38.00,16.50 39.06,15.93 L 44.34,13.07 Q 45.40,12.50 45.40,13.70 L 45.40,36.80 Q 45.40,38.00 44.32,37.49 L 39.08,35.01 Q 38.00,34.50 36.80,34.41 L 32.20,34.09 Q 31.00,34.00 31.00,32.80 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="5.5" y="12.5" width="29" height="26.5" rx="4" style="fill:#000000;stroke:#000000;stroke-width:1.84" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back25-camcorder" transform="matrix(0.97967,0,0,0.97967,0.1525,-0.3986) matrix(0.32609,0,0,0.32609,0,0)">
+   <g transform="matrix(1,-0.13,0,1,0,4.5)">
+    <path d="M 9,13 C 9,7.5 12,6.8 16,6.8 H 27 C 31,6.8 32,8.5 32,13" fill="none" stroke="#333333" stroke-width="3.0677" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 9,13 C 9,7.5 12,6.8 16,6.8 H 27 C 31,6.8 32,8.5 32,13" fill="none" stroke="url(#back25-hnd)" stroke-width="2.600" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 0.60,11.00 Q 0.60,9.50 2.07,9.80 L 6.53,10.70 Q 8.00,11.00 9.44,11.43 L 11.56,12.07 Q 13.00,12.50 13.00,14.00 L 13.00,18.50 Q 13.00,20.00 11.50,19.88 L 2.10,19.12 Q 0.60,19.00 0.60,17.50 Z" fill="url(#back25-dark)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 31.00,18.20 Q 31.00,17.00 32.20,16.91 L 36.80,16.59 Q 38.00,16.50 39.06,15.93 L 44.34,13.07 Q 45.40,12.50 45.40,13.70 L 45.40,36.80 Q 45.40,38.00 44.32,37.49 L 39.08,35.01 Q 38.00,34.50 36.80,34.41 L 32.20,34.09 Q 31.00,34.00 31.00,32.80 Z" fill="url(#back25-dark)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse rx="2.10" ry="9.50" fill="url(#back25-lens)" stroke="#212121" stroke-width="1.288" transform="matrix(1,0.000,0,1,43.40,25.30)" />
+    <rect x="5.5" y="12.5" width="29" height="26.5" rx="4" fill="url(#back25-silver)" stroke="#333333" stroke-width="1.84" />
+    <rect x="9.5" y="17" width="17.5" height="13.5" rx="1.5" fill="#333333" />
+    <rect x="11.2" y="18.7" width="14.1" height="10.1" rx=".5" fill="url(#back25-screen)" />
+    <ellipse rx="2.20" ry="2.20" fill="#ff3300" stroke="#990000" transform="matrix(1,0.000,0,1,30.60,17.50)" style="stroke-width:0.93908" />
+   </g>
+  </g>
+ </g>
+</svg>

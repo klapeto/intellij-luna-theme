@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 730 icons for 3136 IDE paths. The number of D designs is an upper limit: many
+Already done: 749 icons for 3198 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logo of Code With Me | 2 |
 | Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
 | Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types | 8 |
 | Logos of GitHub and GitLab with a warning, or for a tool window | 5 |
@@ -114,7 +115,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D19 (done) | Version control, diff and review (3 of 3) | 28 | 36 |
 | D20 (done) | File types and languages (1 of 2) | 27 | 56 |
 | D21 (done) | File types and languages (2 of 2) | 25 | 61 |
-| D22 | Code With Me | 37 | 64 |
+| D22 (done) | Code With Me | 35 | 62 |
 | D23 | Databases (1 of 4) | 42 | 80 |
 | D24 | Databases (2 of 4) | 43 | 69 |
 | D25 | Databases (3 of 4) | 42 | 79 |
@@ -986,43 +987,41 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D22: Code With Me
 
-- [ ] `/codeWithMe/cwmAccessDotOff.svg` (12×16)
-- [ ] `/codeWithMe/cwmAccessDotOn.svg` (12×16)
-- [ ] `/codeWithMe/cwmAccessOff.svg`
-- [ ] `/codeWithMe/cwmAccessOn.svg`
-- [ ] `/codeWithMe/cwmCamAvatarOff.svg` (11×11); also: `/expui/codeWithMe/cwmCamAvatarOff.svg`
-- [ ] `/codeWithMe/cwmCamAvatarOn.svg` (11×11); also: `/expui/codeWithMe/cwmCamAvatarOn.svg`
-- [ ] `/codeWithMe/cwmCamOff.svg`; also: `/expui/codeWithMe/cwmCamOff.svg`
-- [ ] `/codeWithMe/cwmCamOn.svg`; also: `/expui/codeWithMe/cwmCamOn.svg`
-- [ ] `/codeWithMe/cwmDisableCall.svg`; also: `/expui/codeWithMe/cwmDisableCall.svg`
-- [ ] `/codeWithMe/cwmFollow.svg`
-- [ ] `/codeWithMe/cwmFollowMe.svg`
-- [ ] `/codeWithMe/cwmForceFollowMe.svg`
-- [ ] `/codeWithMe/cwmFullSync.svg`
-- [ ] `/codeWithMe/cwmIconModificator.svg` (17×17); also: `/expui/codeWithMe/cwmIconModificator.svg`, `/expui/codeWithMe/cwmIconModificator@20x20.svg`
-- [ ] `/codeWithMe/cwmIconModificatorMenu.svg`; also: `/expui/codeWithMe/cwmIconModificatorMenu.svg`
-- [ ] `/codeWithMe/cwmInvite.svg`; also: `/expui/codeWithMe/cwmInvite.svg`
-- [ ] `/codeWithMe/cwmJoin.svg`
-- [ ] `/codeWithMe/cwmJump.svg`
-- [ ] `/codeWithMe/cwmKick.svg`
-- [ ] `/codeWithMe/cwmLeaveCall.svg`
-- [ ] `/codeWithMe/cwmLogoToolbar.svg`
-- [ ] `/codeWithMe/cwmMicAvatarOff.svg` (11×11); also: `/expui/codeWithMe/cwmMicAvatarOff.svg`
-- [ ] `/codeWithMe/cwmMicAvatarOn.svg` (11×11); also: `/expui/codeWithMe/cwmMicAvatarOn.svg`
-- [ ] `/codeWithMe/cwmMicOff.svg`; also: `/expui/codeWithMe/cwmMicOff.svg`
-- [ ] `/codeWithMe/cwmPermissionEdit.svg`; also: `/expui/codeWithMe/cwmPermissionEdit.svg`
-- [ ] `/codeWithMe/cwmPermissionFull.svg`; also: `/expui/codeWithMe/cwmPermissionFull.svg`
-- [ ] `/codeWithMe/cwmPermissionsDenied.svg`; also: `/expui/codeWithMe/cwmPermissionsDenied.svg`
-- [ ] `/codeWithMe/cwmPermissionsGranted.svg`; also: `/expui/codeWithMe/cwmPermissionsGranted.svg`
-- [ ] `/codeWithMe/cwmPermissionView.svg`; also: `/expui/codeWithMe/cwmPermissionView.svg`
-- [ ] `/codeWithMe/cwmScreenInBrowserOff.svg`; also: `/expui/codeWithMe/cwmScreenInBrowserOff.svg`
-- [ ] `/codeWithMe/cwmScreenInBrowserOn.svg`; also: `/expui/codeWithMe/cwmScreenInBrowserOn.svg`
-- [ ] `/codeWithMe/cwmScreenOff.svg`; also: `/expui/codeWithMe/cwmScreenOff.svg`
-- [ ] `/codeWithMe/cwmShared.svg`; also: `/expui/codeWithMe/cwmShare.svg`
-- [ ] `/expui/codeWithMe/cwmSharingAvatarOn.svg` (11×11)
-- [ ] `/codeWithMe/cwmVerified.svg` (14×14); also: `/expui/codeWithMe/cwmVerified.svg`
-- [ ] `/CodeWithMeProduct_20.svg` (20×20)
-- [ ] `/icons/collectionKey.svg`; also: `/icons/dataStructureKey.svg`, `/codeWithMe/cwmPermissions.svg`, `/icons/expui/collectionKey.svg`, `/icons/expui/dataStructureKey.svg`, `/expui/codeWithMe/cwmPermissions.svg`
+- [x] `/codeWithMe/cwmAccessDotOff.svg` (12×16)
+- [x] `/codeWithMe/cwmAccessDotOn.svg` (12×16)
+- [x] `/codeWithMe/cwmAccessOff.svg`
+- [x] `/codeWithMe/cwmAccessOn.svg`
+- [x] `/codeWithMe/cwmCamAvatarOff.svg` (11×11); also: `/expui/codeWithMe/cwmCamAvatarOff.svg`
+- [x] `/codeWithMe/cwmCamAvatarOn.svg` (11×11); also: `/expui/codeWithMe/cwmCamAvatarOn.svg`
+- [x] `/codeWithMe/cwmCamOff.svg`; also: `/expui/codeWithMe/cwmCamOff.svg`
+- [x] `/codeWithMe/cwmCamOn.svg`; also: `/expui/codeWithMe/cwmCamOn.svg`
+- [x] `/codeWithMe/cwmDisableCall.svg`; also: `/expui/codeWithMe/cwmDisableCall.svg`
+- [x] `/codeWithMe/cwmFollow.svg`
+- [x] `/codeWithMe/cwmFollowMe.svg`
+- [x] `/codeWithMe/cwmForceFollowMe.svg`
+- [x] `/codeWithMe/cwmFullSync.svg`
+- [x] `/codeWithMe/cwmIconModificator.svg` (17×17); also: `/expui/codeWithMe/cwmIconModificator.svg`, `/expui/codeWithMe/cwmIconModificator@20x20.svg`
+- [x] `/codeWithMe/cwmIconModificatorMenu.svg`; also: `/expui/codeWithMe/cwmIconModificatorMenu.svg`
+- [x] `/codeWithMe/cwmInvite.svg`; also: `/expui/codeWithMe/cwmInvite.svg`
+- [x] `/codeWithMe/cwmJoin.svg`
+- [x] `/codeWithMe/cwmJump.svg`
+- [x] `/codeWithMe/cwmKick.svg`
+- [x] `/codeWithMe/cwmLeaveCall.svg`
+- [x] `/codeWithMe/cwmMicAvatarOff.svg` (11×11); also: `/expui/codeWithMe/cwmMicAvatarOff.svg`
+- [x] `/codeWithMe/cwmMicAvatarOn.svg` (11×11); also: `/expui/codeWithMe/cwmMicAvatarOn.svg`
+- [x] `/codeWithMe/cwmMicOff.svg`; also: `/expui/codeWithMe/cwmMicOff.svg`
+- [x] `/codeWithMe/cwmPermissionEdit.svg`; also: `/expui/codeWithMe/cwmPermissionEdit.svg`
+- [x] `/codeWithMe/cwmPermissionFull.svg`; also: `/expui/codeWithMe/cwmPermissionFull.svg`
+- [x] `/codeWithMe/cwmPermissionsDenied.svg`; also: `/expui/codeWithMe/cwmPermissionsDenied.svg`
+- [x] `/codeWithMe/cwmPermissionsGranted.svg`; also: `/expui/codeWithMe/cwmPermissionsGranted.svg`
+- [x] `/codeWithMe/cwmPermissionView.svg`; also: `/expui/codeWithMe/cwmPermissionView.svg`
+- [x] `/codeWithMe/cwmScreenInBrowserOff.svg`; also: `/expui/codeWithMe/cwmScreenInBrowserOff.svg`
+- [x] `/codeWithMe/cwmScreenInBrowserOn.svg`; also: `/expui/codeWithMe/cwmScreenInBrowserOn.svg`
+- [x] `/codeWithMe/cwmScreenOff.svg`; also: `/expui/codeWithMe/cwmScreenOff.svg`
+- [x] `/codeWithMe/cwmShared.svg`; also: `/expui/codeWithMe/cwmShare.svg`
+- [x] `/expui/codeWithMe/cwmSharingAvatarOn.svg` (11×11)
+- [x] `/codeWithMe/cwmVerified.svg` (14×14); also: `/expui/codeWithMe/cwmVerified.svg`
+- [x] `/icons/collectionKey.svg`; also: `/icons/dataStructureKey.svg`, `/codeWithMe/cwmPermissions.svg`, `/icons/expui/collectionKey.svg`, `/icons/expui/dataStructureKey.svg`, `/expui/codeWithMe/cwmPermissions.svg`
 
 ## D23: Databases (1 of 4)
 

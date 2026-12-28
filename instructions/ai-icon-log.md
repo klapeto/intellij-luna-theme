@@ -31,6 +31,51 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D22, Code With Me: 19 icons, 62 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D22"
+- **New designs, 11:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/user/users-online`, `users-blocked`, `users-sync`, `user-follow`, `user-follow-me`, `user-follow-force`, `status/camera/camera-video-off`, `objects/key-granted`, `key-denied`, `devices/monitor-share`, `monitor-share-off`.
+- **Pictures the sister already had, 8:** `devices/camera-video`, `monitor`, `monitor-blocked`, `status/audio/microphone-sensitivity-muted`, `actions/im/im-kick-user`, `actions/user/list-add-user`, `actions/network/shared`, `actions/call/call-stop`. The sister has no 16 px drawing of `monitor-blocked`, `shared` and `call-stop`; they were laid out here.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred internal shadow under an object in front, none in the two keys, as in the sister.
+- **Choices:** following shows a user and an arrow towards them: blue from the left when I follow, green from the right when others follow me, yellow when they must. Jumping to someone's caret is `run-to-caret`, full access `execute-program`, a verified person `security-high`.
+- **Corrected:** `cwmScreenOn` (2 paths) showed `swap-panels`, which has nothing to do with sharing a screen; it now has `devices/monitor`, next to `monitor-blocked` for off.
+- **Left out:** the logo of Code With Me, 2 paths.
+- **Mapped:**
+  - `actions/call/call-stop`: `/codeWithMe/cwmDisableCall.svg`, `/expui/codeWithMe/cwmDisableCall.svg`, `/codeWithMe/cwmLeaveCall.svg`
+  - `actions/edit/edit`: `/codeWithMe/cwmPermissionEdit.svg`, `/expui/codeWithMe/cwmPermissionEdit.svg`
+  - `actions/edit/insert-link`: `/codeWithMe/cwmInvite.svg`, `/expui/codeWithMe/cwmInvite.svg`
+  - `actions/im/im-kick-user`: `/codeWithMe/cwmKick.svg`
+  - `actions/network/shared`: `/codeWithMe/cwmShared.svg`, `/expui/codeWithMe/cwmShare.svg`
+  - `actions/step/run-to-caret`: `/codeWithMe/cwmJump.svg`
+  - `actions/symbols/cancel-off`: `/codeWithMe/cwmAccessDotOff.svg`
+  - `actions/symbols/eye`: `/codeWithMe/cwmPermissionView.svg`, `/expui/codeWithMe/cwmPermissionView.svg`
+  - `actions/user/list-add-user`: `/codeWithMe/cwmJoin.svg`
+  - `actions/user/user-follow`: `/codeWithMe/cwmFollow.svg`
+  - `actions/user/user-follow-force`: `/codeWithMe/cwmForceFollowMe.svg`
+  - `actions/user/user-follow-me`: `/codeWithMe/cwmFollowMe.svg`
+  - `actions/user/users-blocked`: `/codeWithMe/cwmAccessOff.svg`
+  - `actions/user/users-online`: `/codeWithMe/cwmAccessOn.svg`
+  - `actions/user/users-sync`: `/codeWithMe/cwmFullSync.svg`
+  - `apps/execute-program`: `/codeWithMe/cwmPermissionFull.svg`, `/expui/codeWithMe/cwmPermissionFull.svg`
+  - `devices/camera-video`: `/codeWithMe/cwmCamAvatarOn.svg`, `/expui/codeWithMe/cwmCamAvatarOn.svg`, `/codeWithMe/cwmCamOn.svg`, `/expui/codeWithMe/cwmCamOn.svg`
+  - `devices/microphone`: `/codeWithMe/cwmMicAvatarOn.svg`, `/expui/codeWithMe/cwmMicAvatarOn.svg`
+  - `devices/monitor`: `/expui/codeWithMe/cwmSharingAvatarOn.svg`
+  - `devices/monitor-blocked`: `/codeWithMe/cwmScreenOff.svg`, `/expui/codeWithMe/cwmScreenOff.svg`
+  - `devices/monitor-share`: `/codeWithMe/cwmScreenInBrowserOn.svg`, `/expui/codeWithMe/cwmScreenInBrowserOn.svg`
+  - `devices/monitor-share-off`: `/codeWithMe/cwmScreenInBrowserOff.svg`, `/expui/codeWithMe/cwmScreenInBrowserOff.svg`
+  - `emblems/checkmark`: `/codeWithMe/cwmAccessDotOn.svg`
+  - `emblems/key-mark`: `/codeWithMe/cwmIconModificator.svg`, `/expui/codeWithMe/cwmIconModificator.svg`, `/expui/codeWithMe/cwmIconModificator@20x20.svg`, `/codeWithMe/cwmIconModificatorMenu.svg`, `/expui/codeWithMe/cwmIconModificatorMenu.svg`
+  - `objects/key`: `/icons/collectionKey.svg`, `/icons/dataStructureKey.svg`, `/codeWithMe/cwmPermissions.svg`, `/icons/expui/collectionKey.svg`, `/icons/expui/dataStructureKey.svg`, `/expui/codeWithMe/cwmPermissions.svg`
+  - `objects/key-denied`: `/codeWithMe/cwmPermissionsDenied.svg`, `/expui/codeWithMe/cwmPermissionsDenied.svg`
+  - `objects/key-granted`: `/codeWithMe/cwmPermissionsGranted.svg`, `/expui/codeWithMe/cwmPermissionsGranted.svg`
+  - `status/audio/microphone-sensitivity-muted`: `/codeWithMe/cwmMicAvatarOff.svg`, `/expui/codeWithMe/cwmMicAvatarOff.svg`, `/codeWithMe/cwmMicOff.svg`, `/expui/codeWithMe/cwmMicOff.svg`
+  - `status/camera/camera-video-off`: `/codeWithMe/cwmCamAvatarOff.svg`, `/expui/codeWithMe/cwmCamAvatarOff.svg`, `/codeWithMe/cwmCamOff.svg`, `/expui/codeWithMe/cwmCamOff.svg`
+  - `status/security/security-high`: `/codeWithMe/cwmVerified.svg`, `/expui/codeWithMe/cwmVerified.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed except the corrected one. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D21, file types and languages: 13 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
