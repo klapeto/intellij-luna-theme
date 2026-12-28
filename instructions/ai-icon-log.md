@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D83, dotMemory, dotTrace and dotCover 2 of 10: 4 icons, 57 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D83"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `status/security/shield-red-hourglass`, `shield-green-hourglass` and `shield-refresh`; `actions/edit/filter-tools`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the object in front, to the lower left.
+- **Choices:** a finished coverage run is the shield with a cross or checkmark, one that is still running a red or green shield with an hourglass. Adding tests to continuous testing is the shield with green arrows. Reports to export show the page of their format. dotMemory is the pie chart, as in its tool window. The filter settings are the funnel with tools; when filters are active, the funnel with a checkmark. Detaching the profiler is the unplugged plug.
+- **Left out:** the logos of dotCover and dotMemory (4 paths).
+- **Mapped:**
+  - `actions/comment/edit-comment`: `/resharper/DotMemoryPublic/Feedback.svg`
+  - `actions/debug/bug-attach`: `/resharper/DotProfiler/Attach.svg`
+  - `actions/debug/bug-record`: `/resharper/DotCover/UnitTestingDebugWithBreakpoint.svg`
+  - `actions/edit/delete`: `/resharper/DotCover/ToolbarDropCoverageData.svg`, `/resharper/expui/DotCover/ToolbarDropCoverageData.svg`
+  - `actions/edit/edit`: `/resharper/DotProfiler/EditName.svg`
+  - `actions/edit/filter`: `/resharper/DotCover/OptionsFiltering.svg`
+  - `actions/edit/filter-check`: `/resharper/DotCover/ToolbarHighlightedFilterSettings.svg`
+  - `actions/edit/filter-tools`: `/resharper/DotCover/ToolbarFilterSettings.svg`
+  - `actions/edit/insert-link`: `/resharper/DotProfiler/ConfiguratorTransparentIntegration.svg`
+  - `actions/file/export`: `/resharper/DotCover/ToolbarExportReport.svg`, `/resharper/expui/DotCover/ToolbarExportReport.svg`, `/resharper/DotProfiler/ExportWorkspace.svg`
+  - `actions/navigation/move-back`: `/resharper/DotProfiler/ConfiguratorHomeHide.svg`
+  - `actions/navigation/pan-down`: `/resharper/DotProfiler/ConfiguratorOpenedList.svg`
+  - `actions/navigation/pan-end`: `/resharper/DotProfiler/ConfiguratorClosedList.svg`
+  - `actions/network/disconnect`: `/resharper/DotProfiler/Detach.svg`, `/resharper/expui/DotProfiler/Detach.svg`, `/resharper/RiderDotMemorySvg/Detach.svg`
+  - `actions/run/memory-profile`: `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`, `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`
+  - `actions/run/run-with-coverage`: `/resharper/DotCover/UnitTestingCoverAll.svg`, `/resharper/expui/DotCover/UnitTestingCoverAll.svg`
+  - `actions/save/save`: `/resharper/DotCover/ToolbarExportSnapshot.svg`, `/resharper/expui/DotCover/ToolbarExportSnapshot.svg`
+  - `actions/symbols/add`: `/resharper/DotProfiler/AddGrey.svg`
+  - `actions/symbols/help`: `/resharper/DotMemoryPublic/OnlineHelp.svg`
+  - `actions/symbols/warning`: `/resharper/DotProfiler/ConfiguratorError.svg`
+  - `actions/tools/configure`: `/resharper/DotCover/ToolbarInternalToolkit.svg`
+  - `actions/tools/pin`: `/resharper/DotProfiler/ControllerPinOn.svg`
+  - `actions/tools/pin-off`: `/resharper/DotProfiler/ControllerPinOff.svg`
+  - `actions/window/view-list-tree`: `/resharper/DotCover/ToolbarCoverageTree.svg`
+  - `actions/window/view-list-tree-module`: `/resharper/DotCover/ToolbarMatchWithProjectStructure.svg`
+  - `mime/html`: `/resharper/DotCover/ToolbarExportReportHtml.svg`, `/resharper/expui/DotCover/ToolbarExportReportHtml.svg`
+  - `mime/json`: `/resharper/DotCover/ToolbarExportReportJson.svg`, `/resharper/expui/DotCover/ToolbarExportReportJson.svg`
+  - `mime/xml`: `/resharper/DotCover/ToolbarExportReportXml.svg`, `/resharper/expui/DotCover/ToolbarExportReportXml.svg`
+  - `objects/chart/pie`: `/resharper/DotMemoryPublic/ProfileApplication.svg`, `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRun.svg`, `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRun.svg`, `/resharper/DotProfiler/DotMemoryProfiling.svg`
+  - `objects/flame`: `/resharper/DotCover/ToolbarHotSpots.svg`
+  - `objects/gears`: `/resharper/DotCover/ToolbarTargetFramework.svg`, `/resharper/expui/DotCover/ToolbarTargetFramework.svg`
+  - `status/mail/mail-attachment`: `/resharper/DotProfiler/AttachAiAnalyses.svg`
+  - `status/security/security-high`: `/resharper/DotCover/StatusBarCompleteSuccess.svg`, `/resharper/expui/DotCover/StatusBarCompleteSuccess.svg`
+  - `status/security/security-low`: `/resharper/DotCover/StatusBarCompleteFailure.svg`, `/resharper/expui/DotCover/StatusBarCompleteFailure.svg`
+  - `status/security/shield-green-hourglass`: `/resharper/DotCover/StatusBarOngoingSuccess.svg`, `/resharper/expui/DotCover/StatusBarOngoingSuccess.svg`
+  - `status/security/shield-red-hourglass`: `/resharper/DotCover/StatusBarOngoingFailure.svg`, `/resharper/expui/DotCover/StatusBarOngoingFailure.svg`
+  - `status/security/shield-refresh`: `/resharper/DotCover/UnitTestingAppendToContinuousTestingSession.svg`, `/resharper/expui/DotCover/UnitTestingAppendToContinuousTestingSession.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D82, dotMemory, dotTrace and dotCover 1 of 10: 3 icons, 57 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

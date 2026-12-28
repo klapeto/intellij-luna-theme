@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1444 icons for 6931 IDE paths. The number of D designs is an upper limit: many
+Already done: 1448 icons for 6988 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -89,6 +89,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Spring for Spring Boot and inlay hints | 5 |
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
+| Logos of dotCover and dotMemory | 4 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -211,7 +212,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D80 (done) | JPA (2 of 2) | 26 | 57 |
 | D81 (done) | Unity, Godot and game development | 35 | 67 |
 | D82 (done) | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
-| D83 | dotMemory, dotTrace and dotCover (2 of 10) | 43 | 61 |
+| D83 (done) | dotMemory, dotTrace and dotCover (2 of 10) | 40 | 57 |
 | D84 | dotMemory, dotTrace and dotCover (3 of 10) | 43 | 57 |
 | D85 | dotMemory, dotTrace and dotCover (4 of 10) | 43 | 44 |
 | D86 | dotMemory, dotTrace and dotCover (5 of 10) | 43 | 51 |
@@ -3398,49 +3399,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D83: dotMemory, dotTrace and dotCover (2 of 10)
 
-- [ ] `/resharper/DotCover/OptionsFiltering.svg`
-- [ ] `/resharper/DotCover/OptionsGeneral.svg`; also: `/resharper/Options/DotCoverIntegration.svg`
-- [ ] `/resharper/DotCover/StatusBarCompleteFailure.svg`; also: `/resharper/expui/DotCover/StatusBarCompleteFailure.svg`
-- [ ] `/resharper/DotCover/StatusBarCompleteSuccess.svg`; also: `/resharper/expui/DotCover/StatusBarCompleteSuccess.svg`
-- [ ] `/resharper/DotCover/StatusBarOngoingFailure.svg`; also: `/resharper/expui/DotCover/StatusBarOngoingFailure.svg`
-- [ ] `/resharper/DotCover/StatusBarOngoingSuccess.svg`; also: `/resharper/expui/DotCover/StatusBarOngoingSuccess.svg`
-- [ ] `/resharper/DotCover/ToolbarCoverageTree.svg`
-- [ ] `/resharper/DotCover/ToolbarDropCoverageData.svg`; also: `/resharper/expui/DotCover/ToolbarDropCoverageData.svg`
-- [ ] `/resharper/DotCover/ToolbarExportReport.svg`; also: `/resharper/expui/DotCover/ToolbarExportReport.svg`
-- [ ] `/resharper/DotCover/ToolbarExportReportHtml.svg`; also: `/resharper/expui/DotCover/ToolbarExportReportHtml.svg`
-- [ ] `/resharper/DotCover/ToolbarExportReportJson.svg`; also: `/resharper/expui/DotCover/ToolbarExportReportJson.svg`
-- [ ] `/resharper/DotCover/ToolbarExportReportXml.svg`; also: `/resharper/expui/DotCover/ToolbarExportReportXml.svg`
-- [ ] `/resharper/DotCover/ToolbarExportSnapshot.svg`; also: `/resharper/expui/DotCover/ToolbarExportSnapshot.svg`
-- [ ] `/resharper/DotCover/ToolbarFilterSettings.svg`
-- [ ] `/resharper/DotCover/ToolbarHighlightedFilterSettings.svg`
-- [ ] `/resharper/DotCover/ToolbarHotSpots.svg`
-- [ ] `/resharper/DotCover/ToolbarInternalToolkit.svg`
-- [ ] `/resharper/DotCover/ToolbarMatchWithProjectStructure.svg`
-- [ ] `/resharper/DotCover/ToolbarTargetFramework.svg`; also: `/resharper/expui/DotCover/ToolbarTargetFramework.svg`
-- [ ] `/resharper/DotCover/UnitTestingAppendToContinuousTestingSession.svg`; also: `/resharper/expui/DotCover/UnitTestingAppendToContinuousTestingSession.svg`
-- [ ] `/resharper/DotCover/UnitTestingCoverAll.svg`; also: `/resharper/expui/DotCover/UnitTestingCoverAll.svg`
-- [ ] `/resharper/DotCover/UnitTestingDebugWithBreakpoint.svg`
-- [ ] `/resharper/DotCoverProduct/DotCover.svg`
-- [ ] `/resharper/DotMemoryPublic/DotMemory.svg`
-- [ ] `/resharper/DotMemoryPublic/Feedback.svg`
-- [ ] `/resharper/DotMemoryPublic/OnlineHelp.svg`
-- [ ] `/resharper/DotMemoryPublic/ProfileApplication.svg`
-- [ ] `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRun.svg`; also: `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRun.svg`
-- [ ] `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`; also: `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`
-- [ ] `/resharper/DotProfiler/AddGrey.svg`
-- [ ] `/resharper/DotProfiler/Attach.svg`
-- [ ] `/resharper/DotProfiler/AttachAiAnalyses.svg`
-- [ ] `/resharper/DotProfiler/ConfiguratorClosedList.svg`
-- [ ] `/resharper/DotProfiler/ConfiguratorError.svg`
-- [ ] `/resharper/DotProfiler/ConfiguratorHomeHide.svg`
-- [ ] `/resharper/DotProfiler/ConfiguratorOpenedList.svg`
-- [ ] `/resharper/DotProfiler/ConfiguratorTransparentIntegration.svg`
-- [ ] `/resharper/DotProfiler/ControllerPinOff.svg`
-- [ ] `/resharper/DotProfiler/ControllerPinOn.svg`
-- [ ] `/resharper/DotProfiler/Detach.svg`; also: `/resharper/expui/DotProfiler/Detach.svg`; same name: `/resharper/RiderDotMemorySvg/Detach.svg`
-- [ ] `/resharper/DotProfiler/DotMemoryProfiling.svg`
-- [ ] `/resharper/DotProfiler/EditName.svg` (14×13)
-- [ ] `/resharper/DotProfiler/ExportWorkspace.svg` (12×12)
+- [x] `/resharper/DotCover/OptionsFiltering.svg`
+- [x] `/resharper/DotCover/StatusBarCompleteFailure.svg`; also: `/resharper/expui/DotCover/StatusBarCompleteFailure.svg`
+- [x] `/resharper/DotCover/StatusBarCompleteSuccess.svg`; also: `/resharper/expui/DotCover/StatusBarCompleteSuccess.svg`
+- [x] `/resharper/DotCover/StatusBarOngoingFailure.svg`; also: `/resharper/expui/DotCover/StatusBarOngoingFailure.svg`
+- [x] `/resharper/DotCover/StatusBarOngoingSuccess.svg`; also: `/resharper/expui/DotCover/StatusBarOngoingSuccess.svg`
+- [x] `/resharper/DotCover/ToolbarCoverageTree.svg`
+- [x] `/resharper/DotCover/ToolbarDropCoverageData.svg`; also: `/resharper/expui/DotCover/ToolbarDropCoverageData.svg`
+- [x] `/resharper/DotCover/ToolbarExportReport.svg`; also: `/resharper/expui/DotCover/ToolbarExportReport.svg`
+- [x] `/resharper/DotCover/ToolbarExportReportHtml.svg`; also: `/resharper/expui/DotCover/ToolbarExportReportHtml.svg`
+- [x] `/resharper/DotCover/ToolbarExportReportJson.svg`; also: `/resharper/expui/DotCover/ToolbarExportReportJson.svg`
+- [x] `/resharper/DotCover/ToolbarExportReportXml.svg`; also: `/resharper/expui/DotCover/ToolbarExportReportXml.svg`
+- [x] `/resharper/DotCover/ToolbarExportSnapshot.svg`; also: `/resharper/expui/DotCover/ToolbarExportSnapshot.svg`
+- [x] `/resharper/DotCover/ToolbarFilterSettings.svg`
+- [x] `/resharper/DotCover/ToolbarHighlightedFilterSettings.svg`
+- [x] `/resharper/DotCover/ToolbarHotSpots.svg`
+- [x] `/resharper/DotCover/ToolbarInternalToolkit.svg`
+- [x] `/resharper/DotCover/ToolbarMatchWithProjectStructure.svg`
+- [x] `/resharper/DotCover/ToolbarTargetFramework.svg`; also: `/resharper/expui/DotCover/ToolbarTargetFramework.svg`
+- [x] `/resharper/DotCover/UnitTestingAppendToContinuousTestingSession.svg`; also: `/resharper/expui/DotCover/UnitTestingAppendToContinuousTestingSession.svg`
+- [x] `/resharper/DotCover/UnitTestingCoverAll.svg`; also: `/resharper/expui/DotCover/UnitTestingCoverAll.svg`
+- [x] `/resharper/DotCover/UnitTestingDebugWithBreakpoint.svg`
+- [x] `/resharper/DotMemoryPublic/Feedback.svg`
+- [x] `/resharper/DotMemoryPublic/OnlineHelp.svg`
+- [x] `/resharper/DotMemoryPublic/ProfileApplication.svg`
+- [x] `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRun.svg`; also: `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRun.svg`
+- [x] `/resharper/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`; also: `/resharper/expui/DotMemoryUnitPrivate/DotMemoryUnitRunAll.svg`
+- [x] `/resharper/DotProfiler/AddGrey.svg`
+- [x] `/resharper/DotProfiler/Attach.svg`
+- [x] `/resharper/DotProfiler/AttachAiAnalyses.svg`
+- [x] `/resharper/DotProfiler/ConfiguratorClosedList.svg`
+- [x] `/resharper/DotProfiler/ConfiguratorError.svg`
+- [x] `/resharper/DotProfiler/ConfiguratorHomeHide.svg`
+- [x] `/resharper/DotProfiler/ConfiguratorOpenedList.svg`
+- [x] `/resharper/DotProfiler/ConfiguratorTransparentIntegration.svg`
+- [x] `/resharper/DotProfiler/ControllerPinOff.svg`
+- [x] `/resharper/DotProfiler/ControllerPinOn.svg`
+- [x] `/resharper/DotProfiler/Detach.svg`; also: `/resharper/expui/DotProfiler/Detach.svg`; same name: `/resharper/RiderDotMemorySvg/Detach.svg`
+- [x] `/resharper/DotProfiler/DotMemoryProfiling.svg`
+- [x] `/resharper/DotProfiler/EditName.svg` (14×13)
+- [x] `/resharper/DotProfiler/ExportWorkspace.svg` (12×12)
 
 ## D84: dotMemory, dotTrace and dotCover (3 of 10)
 
