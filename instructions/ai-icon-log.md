@@ -31,6 +31,35 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D78, Spring: 3 icons, 32 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D78"
+- **New designs, 2:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `network/cloud-transfer`, `objects/heart-pulse`.
+- **Already in the sister, 1:** `places/folder-locked`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the arrows on the cloud, to the lower left.
+- **Choices:** Spring's modules show what they do, without the leaf: Cloud is the cloud, Cloud Stream the cloud with arrows, Integration the two joined parts, Security the shield. The file sets of both clouds are the cloud with a folder. A repository query is the database with a run arrow, also for MongoDB. Conditions and their live versions are the usual error and check signs. Internal and nested packages are the locked folder, public ones the open padlock, as for other public members. Endpoints are the web server, as before.
+- **Left out:** the logo of Spring (5 paths).
+- **Mapped:**
+  - `actions/security/unlock`: `/icons/packagePublic.svg`
+  - `actions/symbols/error`: `/icons/expui/gutter/conditionError.svg`, `/icons/expui/gutter/liveError.svg`
+  - `emblems/checkmark`: `/icons/expui/gutter/conditionSuccess.svg`, `/icons/expui/gutter/liveSuccess.svg`
+  - `emblems/globe-mark`: `/icons/WebOverlay.svg`, `/icons/expui/webOverlay.svg`
+  - `emblems/start-mark`: `/icons/SpringBoot_Overlay.svg`, `/icons/expui/springBootOverlay.svg`
+  - `network/cloud`: `/icons/springCloud.svg`, `/icons/expui/springCloud.svg`
+  - `network/cloud-folder`: `/icons/springCloudFileSet.svg`, `/icons/expui/springCloudFileSet.svg`, `/icons/springCloudStreamFileSet.svg`, `/icons/expui/springCloudStreamFileSet.svg`
+  - `network/cloud-transfer`: `/icons/springCloudStream.svg`, `/icons/expui/springCloudStream.svg`
+  - `network/web-server`: `/icons/SpringBootEndpoint.svg`, `/icons/expui/springBootEndpoint.svg`
+  - `objects/coffee-bean-check`: `/icons/gutter/liveBean.svg`, `/icons/gutter/autowiredLiveBean.svg`
+  - `objects/database-run`: `/icons/springRepositoryRun.svg`, `/icons/expui/springRepositoryRun.svg`, `/icons/expui/springRepositoryRunMongo.svg`
+  - `objects/heart-pulse`: `/icons/SpringBootHealth.svg`, `/icons/expui/springBootHealth.svg`
+  - `objects/plugin-pair`: `/icons/SpringIntegration.svg`, `/icons/expui/springIntegration.svg`
+  - `places/folder-locked`: `/icons/packageInternal.svg`, `/icons/packageNested.svg`
+  - `status/security/shield`: `/icons/SpringSecurity.svg`, `/icons/expui/springSecurity.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D77, Java and build tools 3 of 3: 11 icons, 81 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1396 icons for 6668 IDE paths. The number of D designs is an upper limit: many
+Already done: 1399 icons for 6700 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -86,6 +86,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Hibernate and Ktor in the Java plugins | 4 |
 | Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
 | Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
+| Logo of Spring for Spring Boot and inlay hints | 5 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -203,7 +204,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D75 (done) | Java and build tools (1 of 3) | 39 | 91 |
 | D76 (done) | Java and build tools (2 of 3) | 36 | 78 |
 | D77 (done) | Java and build tools (3 of 3) | 33 | 81 |
-| D78 | Spring | 22 | 37 |
+| D78 (done) | Spring | 20 | 32 |
 | D79 | JPA (1 of 2) | 26 | 51 |
 | D80 | JPA (2 of 2) | 26 | 57 |
 | D81 | Unity, Godot and game development | 39 | 75 |
@@ -3232,28 +3233,26 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D78: Spring
 
-- [ ] `/icons/expui/gutter/conditionError.svg` (14×14)
-- [ ] `/icons/expui/gutter/conditionSuccess.svg` (14×14)
-- [ ] `/icons/gutter/liveBean.svg` (12×12); also: `/icons/gutter/autowiredLiveBean.svg`
-- [ ] `/icons/expui/gutter/liveError.svg` (14×14)
-- [ ] `/icons/expui/gutter/liveSuccess.svg` (14×14)
-- [ ] `/icons/inlaySpring.svg` (12×12)
-- [ ] `/icons/packageInternal.svg`
-- [ ] `/icons/packageNested.svg`
-- [ ] `/icons/packagePublic.svg`
-- [ ] `/icons/SpringBoot.svg`; also: `/icons/SpringInitializr.svg`, `/icons/expui/springBoot.svg`; same name: `/icons/gutter/springBoot.svg`
-- [ ] `/icons/SpringBoot_Overlay.svg`; also: `/icons/expui/springBootOverlay.svg`
-- [ ] `/icons/SpringBootEndpoint.svg`; same name: `/icons/expui/springBootEndpoint.svg`
-- [ ] `/icons/SpringBootHealth.svg`; same name: `/icons/expui/springBootHealth.svg`
-- [ ] `/icons/springCloud.svg`; also: `/icons/expui/springCloud.svg`
-- [ ] `/icons/springCloudFileSet.svg`; also: `/icons/expui/springCloudFileSet.svg`
-- [ ] `/icons/springCloudStream.svg`; also: `/icons/expui/springCloudStream.svg`
-- [ ] `/icons/springCloudStreamFileSet.svg`; also: `/icons/expui/springCloudStreamFileSet.svg`
-- [ ] `/icons/SpringIntegration.svg`; also: `/icons/expui/springIntegration.svg`
-- [ ] `/icons/springRepositoryRun.svg` (12×12); also: `/icons/expui/springRepositoryRun.svg`
-- [ ] `/icons/expui/springRepositoryRunMongo.svg` (14×14)
-- [ ] `/icons/SpringSecurity.svg`; same name: `/icons/expui/springSecurity.svg`
-- [ ] `/icons/WebOverlay.svg` **[overlay]**; also: `/icons/expui/webOverlay.svg`
+- [x] `/icons/expui/gutter/conditionError.svg` (14×14)
+- [x] `/icons/expui/gutter/conditionSuccess.svg` (14×14)
+- [x] `/icons/gutter/liveBean.svg` (12×12); also: `/icons/gutter/autowiredLiveBean.svg`
+- [x] `/icons/expui/gutter/liveError.svg` (14×14)
+- [x] `/icons/expui/gutter/liveSuccess.svg` (14×14)
+- [x] `/icons/packageInternal.svg`
+- [x] `/icons/packageNested.svg`
+- [x] `/icons/packagePublic.svg`
+- [x] `/icons/SpringBoot_Overlay.svg`; also: `/icons/expui/springBootOverlay.svg`
+- [x] `/icons/SpringBootEndpoint.svg`; same name: `/icons/expui/springBootEndpoint.svg`
+- [x] `/icons/SpringBootHealth.svg`; same name: `/icons/expui/springBootHealth.svg`
+- [x] `/icons/springCloud.svg`; also: `/icons/expui/springCloud.svg`
+- [x] `/icons/springCloudFileSet.svg`; also: `/icons/expui/springCloudFileSet.svg`
+- [x] `/icons/springCloudStream.svg`; also: `/icons/expui/springCloudStream.svg`
+- [x] `/icons/springCloudStreamFileSet.svg`; also: `/icons/expui/springCloudStreamFileSet.svg`
+- [x] `/icons/SpringIntegration.svg`; also: `/icons/expui/springIntegration.svg`
+- [x] `/icons/springRepositoryRun.svg` (12×12); also: `/icons/expui/springRepositoryRun.svg`
+- [x] `/icons/expui/springRepositoryRunMongo.svg` (14×14)
+- [x] `/icons/SpringSecurity.svg`; same name: `/icons/expui/springSecurity.svg`
+- [x] `/icons/WebOverlay.svg` **[overlay]**; also: `/icons/expui/webOverlay.svg`
 
 ## D79: JPA (1 of 2)
 
