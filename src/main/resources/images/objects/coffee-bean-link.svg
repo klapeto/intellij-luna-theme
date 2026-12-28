@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/coffee-bean-link.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back1-bean5-bean2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 33.263 8.433 C 30.312 10.682 27.631 13.491 25.329 16.729 C 19.19 25.362 15.493 37.091 15.493 49.998 C 15.493 62.905 19.193 74.641 25.332 83.274 C 31.471 91.907 40.218 97.501 50.005 97.501 C 59.791 97.501 68.527 91.904 74.666 83.271 C 80.805 74.638 84.501 62.908 84.501 50.001 C 84.501 37.095 80.801 25.358 74.662 16.725 C 68.523 8.093 59.795 2.5 50.009 2.5 C 43.892 2.5 38.182 4.686 33.263 8.433 z " transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000) rotate(40 50 50)" />
+  </clipPath>
+  <linearGradient id="front2-chain2-chain2-chain152-linearGradient1837">
+   <stop style="stop-color:#9999cc;stop-opacity:1" offset="0" id="front2-chain2-chain2-chain152-stop1833" />
+   <stop style="stop-color:#666699;stop-opacity:1" offset="1" id="front2-chain2-chain2-chain152-stop1835" />
+  </linearGradient>
+  <linearGradient id="front2-chain2-chain2-chain152-linearGradient1271">
+   <stop id="front2-chain2-chain2-chain152-stop1267" offset="0" style="stop-color:#ffffff;stop-opacity:1;" />
+   <stop id="front2-chain2-chain2-chain152-stop1269" offset="1" style="stop-color:#9999cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(-1,0,0,1,149.48698,0)" gradientUnits="userSpaceOnUse" y2="206.6225" x2="134.74335" y1="206.6225" x1="14.743349" id="front2-chain2-chain2-chain152-linearGradient1273" xlink:href="#front2-chain2-chain2-chain152-linearGradient1271" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="206.6225" x2="194.74335" y1="206.6225" x1="74.743347" id="front2-chain2-chain2-chain152-linearGradient1308" xlink:href="#front2-chain2-chain2-chain152-linearGradient1271" />
+  <linearGradient gradientTransform="matrix(-1,0,0,1,136.91927,0)" gradientUnits="userSpaceOnUse" y2="206.62305" x2="119.67578" y1="206.62305" x1="4.6757812" id="front2-chain2-chain2-chain152-linearGradient1316" xlink:href="#front2-chain2-chain2-chain152-linearGradient1837" />
+  <linearGradient xlink:href="#front2-chain2-chain2-chain152-linearGradient1271" id="front2-chain2-chain2-chain152-linearGradient1273-2" x1="14.743349" y1="206.6225" x2="134.74335" y2="206.6225" gradientUnits="userSpaceOnUse" gradientTransform="translate(115)" />
+  <linearGradient gradientTransform="translate(127.56771)" xlink:href="#front2-chain2-chain2-chain152-linearGradient1837" id="front2-chain2-chain2-chain152-linearGradient1316-8" x1="4.6757812" y1="206.62305" x2="119.67578" y2="206.62305" gradientUnits="userSpaceOnUse" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="206.6225" x2="192.24335" y1="206.6225" x1="77.243347" id="front2-chain2-chain2-chain152-linearGradient1357" xlink:href="#front2-chain2-chain2-chain152-linearGradient1837" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+       <g transform="rotate(40 50 50)">
+        <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:#000000;stroke:#000000;stroke-width:5" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(9.2500,12.8581) scale(0.95621,0.95621) translate(-9.0000,-12.7733)">
+     <g>
+      <g transform="translate(9.0000,12.7794) scale(0.80071,0.80071) translate(-7.4933,-3.9733)">
+       <g>
+        <g transform="translate(7.5000,3.9778) scale(0.06510,0.06510) translate(-128.0000,-202.2400)">
+         <g transform="translate(-12.567709)">
+          <g transform="translate(8.2857171,-4.4576374)">
+           <path d="m 89.743489,166.62305 c 22.160001,0 40.000001,17.84 40.000001,40 0,22.16 -17.84,40 -40.000001,40 h -30 c -22.160001,0 -39.999999,-17.84 -39.999999,-40 0,-22.16 17.839998,-40 39.999999,-40 z m 0,20 h -30 c -11.080003,0 -20,8.92 -20,20 0,11.08 8.919997,20 20,20 h 30 c 11.080001,0 20.000001,-8.92 20.000001,-20 0,-11.08 -8.92,-20 -20.000001,-20 z" style="fill:#000000;stroke:#000000;stroke-width:6.0188;stroke-linecap:square;stroke-dasharray:none;fill-rule:evenodd" />
+           <path d="m 174.74349,166.62305 c -22.16,0 -40,17.84 -40,40 0,22.16 17.84,40 40,40 h 30 c 22.16,0 40,-17.84 40,-40 0,-22.16 -17.84,-40 -40,-40 z m 0,20 h 30 c 11.08,0 20,8.92 20,20 0,11.08 -8.92,20 -20,20 h -30 c -11.08,0 -20,-8.92 -20,-20 0,-11.08 8.92,-20 20,-20 z" style="fill:#000000;stroke:#000000;stroke-width:6.0188;stroke-linecap:square;stroke-dasharray:none;fill-rule:evenodd" />
+           <rect width="110" height="24" x="79.743347" y="194.6225" rx="10" ry="13.147983" style="fill:#000000;stroke:#000000;stroke-width:6.0188;stroke-linecap:square;stroke-dasharray:none;fill-rule:evenodd" />
+          </g>
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-bean">
+   <g transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067)">
+    <g id="back1-bean5-bean">
+     <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+      <g transform="rotate(40 50 50)">
+       <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#back1-bean5-bean2-a);stroke:#663300;stroke-width:5" />
+       <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:5.6889;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 59.726 163.629 C 35.951 163.629 16.74 182.84 16.74 206.615 C 16.74 230.391 35.951 249.641 59.726 249.641 L 89.742 249.641 C 108.236 249.641 123.981 237.985 130.063 221.623 L 134.413 221.623 C 140.496 237.985 156.24 249.641 174.734 249.641 L 204.75 249.641 C 228.525 249.641 247.736 230.391 247.736 206.615 C 247.736 182.84 228.525 163.629 204.75 163.629 L 174.734 163.629 C 156.24 163.629 140.496 175.246 134.413 191.608 L 130.063 191.608 C 123.981 175.246 108.236 163.629 89.742 163.629 L 59.726 163.629 z M 59.726 189.648 L 89.742 189.648 C 92.658 189.648 95.39 190.342 97.775 191.608 L 89.742 191.608 C 82.263 191.608 76.732 198.621 76.732 206.615 C 76.732 214.609 82.263 221.623 89.742 221.623 L 97.775 221.623 C 95.39 222.889 92.658 223.622 89.742 223.622 L 59.726 223.622 C 50.261 223.622 42.759 216.08 42.759 206.615 C 42.759 197.151 50.261 189.648 59.726 189.648 z M 174.734 189.648 L 204.75 189.648 C 214.215 189.648 221.717 197.151 221.717 206.615 C 221.717 216.08 214.215 223.622 204.75 223.622 L 174.734 223.622 C 171.817 223.622 169.086 222.889 166.701 221.623 L 179.75 221.623 C 187.228 221.623 192.759 214.609 192.759 206.615 C 192.759 198.621 187.228 191.608 179.75 191.608 L 166.701 191.608 C 169.086 190.342 171.817 189.648 174.734 189.648 z " transform="translate(-0.5,0.4) translate(9.2500,12.8581) scale(0.95621,0.95621) translate(-9.0000,-12.7733) translate(9.0000,12.7794) scale(0.80071,0.80071) translate(-7.4933,-3.9733) translate(7.5000,3.9778) scale(0.06510,0.06510) translate(-128.0000,-202.2400) translate(-12.567709) translate(8.2857171,-4.4576374)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front2-chain">
+   <g transform="translate(9.2500,12.8581) scale(0.95621,0.95621) translate(-9.0000,-12.7733)">
+    <g id="front2-chain2-chain">
+     <g transform="translate(9.0000,12.7794) scale(0.80071,0.80071) translate(-7.4933,-3.9733)">
+      <g id="front2-chain2-chain2-chain">
+       <g transform="translate(7.5000,3.9778) scale(0.06510,0.06510) translate(-128.0000,-202.2400)">
+        <g id="front2-chain2-chain2-chain152-layer1" transform="translate(-12.567709)">
+         <g transform="translate(8.2857171,-4.4576374)" id="front2-chain2-chain2-chain152-g1362">
+          <path id="front2-chain2-chain2-chain152-rect1118" style="fill:url(#front2-chain2-chain2-chain152-linearGradient1273);fill-opacity:1.0;fill-rule:evenodd;stroke:url(#front2-chain2-chain2-chain152-linearGradient1316);stroke-width:6.0188;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 89.743489,166.62305 c 22.160001,0 40.000001,17.84 40.000001,40 0,22.16 -17.84,40 -40.000001,40 h -30 c -22.160001,0 -39.999999,-17.84 -39.999999,-40 0,-22.16 17.839998,-40 39.999999,-40 z m 0,20 h -30 c -11.080003,0 -20,8.92 -20,20 0,11.08 8.919997,20 20,20 h 30 c 11.080001,0 20.000001,-8.92 20.000001,-20 0,-11.08 -8.92,-20 -20.000001,-20 z" />
+          <path d="m 174.74349,166.62305 c -22.16,0 -40,17.84 -40,40 0,22.16 17.84,40 40,40 h 30 c 22.16,0 40,-17.84 40,-40 0,-22.16 -17.84,-40 -40,-40 z m 0,20 h 30 c 11.08,0 20,8.92 20,20 0,11.08 -8.92,20 -20,20 h -30 c -11.08,0 -20,-8.92 -20,-20 0,-11.08 8.92,-20 20,-20 z" style="fill:url(#front2-chain2-chain2-chain152-linearGradient1273-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#front2-chain2-chain2-chain152-linearGradient1316-8);stroke-width:6.0188;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front2-chain2-chain2-chain152-rect1118-2" />
+          <rect style="fill:url(#front2-chain2-chain2-chain152-linearGradient1308);fill-opacity:1.0;fill-rule:evenodd;stroke:url(#front2-chain2-chain2-chain152-linearGradient1357);stroke-width:6.0188;stroke-linecap:square;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front2-chain2-chain2-chain152-rect1205" width="110" height="24" x="79.743347" y="194.6225" rx="10" ry="13.147983" />
+         </g>
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

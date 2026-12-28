@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1372 icons for 6509 IDE paths. The number of D designs is an upper limit: many
+Already done: 1385 icons for 6587 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -84,6 +84,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Actix, Axum, dep and Google App Engine | 5 |
 | Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
 | Logos of Hibernate and Ktor in the Java plugins | 4 |
+| Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -199,7 +200,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D73 (done) | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 40 | 75 |
 | D74 (done) | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 43 | 77 |
 | D75 (done) | Java and build tools (1 of 3) | 39 | 91 |
-| D76 | Java and build tools (2 of 3) | 41 | 89 |
+| D76 (done) | Java and build tools (2 of 3) | 36 | 78 |
 | D77 | Java and build tools (3 of 3) | 42 | 100 |
 | D78 | Spring | 22 | 37 |
 | D79 | JPA (1 of 2) | 26 | 51 |
@@ -3155,47 +3156,42 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D76: Java and build tools (2 of 3)
 
-- [ ] `/icons/javaee/buildOnFrameDeactivation.svg`; also: `/icons/javaee/newui/buildOnFrameDeactivation.svg`
-- [ ] `/icons/javaee/ejb-jar_xml.svg`; also: `/icons/javaee/newui/ejb-jarXml.svg`
-- [ ] `/icons/javaee/ejbBusinessMethod.svg`; also: `/icons/javaee/newui/ejbBusinessMethod.svg`
-- [ ] `/icons/javaee/ejbClass.svg`; also: `/icons/javaee/newui/ejbClass.svg`
-- [ ] `/icons/javaee/ejbCmpField.svg`; also: `/icons/javaee/newui/ejbCmpField.svg`
-- [ ] `/icons/javaee/ejbCmrField.svg`; also: `/icons/javaee/newui/ejbCmrField.svg`
-- [ ] `/icons/javaee/ejbCreateMethod.svg`; also: `/icons/javaee/newui/ejbCreateMethod.svg`
-- [ ] `/icons/javaee/ejbFinderMethod.svg`; also: `/icons/javaee/newui/ejbFinderMethod.svg`
-- [ ] `/icons/javaee/ejbModule.svg`; also: `/icons/javaee/newui/ejbModule.svg`
-- [ ] `/icons/javaee/ejbPrimaryKeyClass.svg`; also: `/icons/javaee/newui/ejbPrimaryKeyClass.svg`
-- [ ] `/icons/javaee/ejbReference.svg`; also: `/icons/javaee/newui/ejbReference.svg`
-- [ ] `/icons/javaee/embeddedAttributeOverlay.svg`; also: `/icons/javaee/newui/embeddedAttributeOverlay.svg`; same name: `/icons/javaee/gutter/embeddedAttributeOverlay.svg`
-- [ ] `/icons/javaee/entityBean.svg`; also: `/icons/javaee/newui/entityBean.svg`
-- [ ] `/icons/javaee/gutter/persistenceAttribute.svg` (12×12)
-- [ ] `/icons/javaee/gutter/persistenceEmbeddable.svg` (12×12)
-- [ ] `/icons/javaee/gutter/persistenceEntity.svg` (12×12)
-- [ ] `/icons/javaee/gutter/persistenceId.svg` (12×12)
-- [ ] `/icons/javaee/gutter/persistenceMappedSuperclass.svg` (12×12)
-- [ ] `/icons/javaee/gutter/persistenceRelationship.svg` (12×12)
-- [ ] `/icons/javaee/inheritedAttributeOverlay.svg`; also: `/icons/javaee/newui/inheritedAttributeOverlay.svg`
-- [ ] `/icons/javaee/interceptorClass.svg`; also: `/icons/javaee/newui/interceptorClass.svg`
-- [ ] `/icons/javaee/interceptorMethod.svg`; also: `/icons/javaee/newui/interceptorMethod.svg`
-- [ ] `/icons/javaee/jakartaEE.svg`; also: `/icons/javaee/newui/jakartaEE.svg`
-- [ ] `/icons/javaee/JavaeeAppModule.svg`; also: `/icons/javaee/newui/javaeeAppModule.svg`; same name: `/icons/javaee/gutter/javaeeAppModule.svg`
-- [ ] `/icons/javaee/jpaFacet.svg`; also: `/icons/javaee/newui/jpaFacet.svg`; same name: `/icons/javaee/gutter/jpaFacet.svg`
-- [ ] `/icons/javaee/messageBean.svg`; also: `/icons/javaee/newui/messageBean.svg`
-- [ ] `/icons/javaee/persistenceIdRelationship.svg`; also: `/icons/javaee/newui/persistenceIdRelationship.svg`; same name: `/icons/javaee/gutter/persistenceIdRelationship.svg`
-- [ ] `/icons/javaee/remote.svg`; also: `/icons/javaee/newui/remote.svg`
-- [ ] `/icons/javaee/sessionBean.svg`; also: `/icons/javaee/newui/sessionBean.svg`
-- [ ] `/icons/javaee/web_xml.svg`; also: `/icons/javaee/newui/webXml.svg`
-- [ ] `/icons/javaee_artifact.svg`; also: `/icons/newui/javaeeArtifact.svg`
-- [ ] `/icons/javaeeToolWindow.svg` (13×13); also: `/icons/newui/javaeeToolWindow.svg`, `/icons/newui/javaeeToolWindow@20x20.svg`
-- [ ] `/icons/jpaConsoleToolWindow.svg` (13×13); also: `/icons/newui/jpaConsoleToolWindow.svg`, `/icons/newui/jpaConsoleToolWindow@20x20.svg`
-- [ ] `/icons/jpaToolWindow.svg` (13×13); also: `/icons/ormToolWindow.svg`, `/icons/newui/jpaToolWindow.svg`, `/icons/newui/ormToolWindow.svg`, `/icons/newui/jpaToolWindow@20x20.svg`, `/icons/newui/ormToolWindow@20x20.svg`
-- [ ] `/icons/jsf/component.svg`; also: `/icons/jsf/newui/component.svg`
-- [ ] `/icons/jsf/validator.svg`; also: `/icons/jsf/newui/validator.svg`
-- [ ] `/icons/ktor.svg`
-- [ ] `/icons/ktorGutter.svg` (14×14)
-- [ ] `/icons/lombok.svg`; also: `/icons/expui/lombok.svg`
-- [ ] `/icons/mappedSuperclass.svg`; also: `/icons/newui/mappedSuperclass.svg`, `/icons/javaee/persistenceMappedSuperclass.svg`, `/icons/javaee/newui/persistenceMappedSuperclass.svg`
-- [ ] `/icons/expui/maven.svg`; also: `/images/mavenProject.svg`, `/images/mavenRepoLocal.svg`, `/icons/repositoryLibraryLogo.svg`, `/images/expui/build/mavenProject.svg`
+- [x] `/icons/javaee/buildOnFrameDeactivation.svg`; also: `/icons/javaee/newui/buildOnFrameDeactivation.svg`
+- [x] `/icons/javaee/ejb-jar_xml.svg`; also: `/icons/javaee/newui/ejb-jarXml.svg`
+- [x] `/icons/javaee/ejbBusinessMethod.svg`; also: `/icons/javaee/newui/ejbBusinessMethod.svg`
+- [x] `/icons/javaee/ejbClass.svg`; also: `/icons/javaee/newui/ejbClass.svg`
+- [x] `/icons/javaee/ejbCmpField.svg`; also: `/icons/javaee/newui/ejbCmpField.svg`
+- [x] `/icons/javaee/ejbCmrField.svg`; also: `/icons/javaee/newui/ejbCmrField.svg`
+- [x] `/icons/javaee/ejbCreateMethod.svg`; also: `/icons/javaee/newui/ejbCreateMethod.svg`
+- [x] `/icons/javaee/ejbFinderMethod.svg`; also: `/icons/javaee/newui/ejbFinderMethod.svg`
+- [x] `/icons/javaee/ejbModule.svg`; also: `/icons/javaee/newui/ejbModule.svg`
+- [x] `/icons/javaee/ejbPrimaryKeyClass.svg`; also: `/icons/javaee/newui/ejbPrimaryKeyClass.svg`
+- [x] `/icons/javaee/ejbReference.svg`; also: `/icons/javaee/newui/ejbReference.svg`
+- [x] `/icons/javaee/embeddedAttributeOverlay.svg`; also: `/icons/javaee/newui/embeddedAttributeOverlay.svg`; same name: `/icons/javaee/gutter/embeddedAttributeOverlay.svg`
+- [x] `/icons/javaee/entityBean.svg`; also: `/icons/javaee/newui/entityBean.svg`
+- [x] `/icons/javaee/gutter/persistenceAttribute.svg` (12×12)
+- [x] `/icons/javaee/gutter/persistenceEmbeddable.svg` (12×12)
+- [x] `/icons/javaee/gutter/persistenceEntity.svg` (12×12)
+- [x] `/icons/javaee/gutter/persistenceId.svg` (12×12)
+- [x] `/icons/javaee/gutter/persistenceMappedSuperclass.svg` (12×12)
+- [x] `/icons/javaee/gutter/persistenceRelationship.svg` (12×12)
+- [x] `/icons/javaee/inheritedAttributeOverlay.svg`; also: `/icons/javaee/newui/inheritedAttributeOverlay.svg`
+- [x] `/icons/javaee/interceptorClass.svg`; also: `/icons/javaee/newui/interceptorClass.svg`
+- [x] `/icons/javaee/interceptorMethod.svg`; also: `/icons/javaee/newui/interceptorMethod.svg`
+- [x] `/icons/javaee/JavaeeAppModule.svg`; also: `/icons/javaee/newui/javaeeAppModule.svg`; same name: `/icons/javaee/gutter/javaeeAppModule.svg`
+- [x] `/icons/javaee/jpaFacet.svg`; also: `/icons/javaee/newui/jpaFacet.svg`; same name: `/icons/javaee/gutter/jpaFacet.svg`
+- [x] `/icons/javaee/messageBean.svg`; also: `/icons/javaee/newui/messageBean.svg`
+- [x] `/icons/javaee/persistenceIdRelationship.svg`; also: `/icons/javaee/newui/persistenceIdRelationship.svg`; same name: `/icons/javaee/gutter/persistenceIdRelationship.svg`
+- [x] `/icons/javaee/remote.svg`; also: `/icons/javaee/newui/remote.svg`
+- [x] `/icons/javaee/sessionBean.svg`; also: `/icons/javaee/newui/sessionBean.svg`
+- [x] `/icons/javaee/web_xml.svg`; also: `/icons/javaee/newui/webXml.svg`
+- [x] `/icons/javaee_artifact.svg`; also: `/icons/newui/javaeeArtifact.svg`
+- [x] `/icons/javaeeToolWindow.svg` (13×13); also: `/icons/newui/javaeeToolWindow.svg`, `/icons/newui/javaeeToolWindow@20x20.svg`
+- [x] `/icons/jpaConsoleToolWindow.svg` (13×13); also: `/icons/newui/jpaConsoleToolWindow.svg`, `/icons/newui/jpaConsoleToolWindow@20x20.svg`
+- [x] `/icons/jpaToolWindow.svg` (13×13); also: `/icons/ormToolWindow.svg`, `/icons/newui/jpaToolWindow.svg`, `/icons/newui/ormToolWindow.svg`, `/icons/newui/jpaToolWindow@20x20.svg`, `/icons/newui/ormToolWindow@20x20.svg`
+- [x] `/icons/jsf/component.svg`; also: `/icons/jsf/newui/component.svg`
+- [x] `/icons/jsf/validator.svg`; also: `/icons/jsf/newui/validator.svg`
+- [x] `/icons/mappedSuperclass.svg`; also: `/icons/newui/mappedSuperclass.svg`, `/icons/javaee/persistenceMappedSuperclass.svg`, `/icons/javaee/newui/persistenceMappedSuperclass.svg`
 
 ## D77: Java and build tools (3 of 3)
 

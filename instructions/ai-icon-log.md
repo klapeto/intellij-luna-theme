@@ -31,6 +31,48 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D76, Java and build tools 2 of 3: 13 icons, 78 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D76"
+- **New designs, 13:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/coffee-bean-link`, `-mail`, `-table` and `-user`; `objects/software-java`; `actions/code/class-bean`, `function-search`, `function-star`, `interface-globe`, `module-bean` and `module-java`; `actions/window/window-down`; `mime/xml-bean`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under each object in front, to the lower left, except under the star of `function-star`, where it shows on the right; sharp and page-coloured under the bean on the XML page. None under the lines of `class-bean`.
+- **Choices:** as in D75, an enterprise bean is the coffee bean: an entity bean has a table, a message bean an envelope, a session bean a user, a reference a chain. Its business method is the bean with a function, "create" the function with a star, "find" the one with a magnifier. Fields kept by the container are the database with a variable, those that point to another bean the variable with a chain, as is a relationship. A relationship that is also the key looks like the key field. JPA is the database with a class. `web.xml` is the Java page with a globe. Java EE is the coffee cup. Interceptor classes and methods share the intercepted function.
+- **Left out:** the logos of Jakarta EE, Ktor, Lombok and Maven (11 paths).
+- **Mapped:**
+  - `actions/code/class-bean`: `/icons/javaee/ejbClass.svg`, `/icons/javaee/newui/ejbClass.svg`
+  - `actions/code/class-key`: `/icons/javaee/ejbPrimaryKeyClass.svg`, `/icons/javaee/newui/ejbPrimaryKeyClass.svg`
+  - `actions/code/function-intercepted`: `/icons/javaee/interceptorClass.svg`, `/icons/javaee/newui/interceptorClass.svg`, `/icons/javaee/interceptorMethod.svg`, `/icons/javaee/newui/interceptorMethod.svg`
+  - `actions/code/function-search`: `/icons/javaee/ejbFinderMethod.svg`, `/icons/javaee/newui/ejbFinderMethod.svg`
+  - `actions/code/function-star`: `/icons/javaee/ejbCreateMethod.svg`, `/icons/javaee/newui/ejbCreateMethod.svg`
+  - `actions/code/interface-globe`: `/icons/javaee/remote.svg`, `/icons/javaee/newui/remote.svg`
+  - `actions/code/module-bean`: `/icons/javaee/ejbModule.svg`, `/icons/javaee/newui/ejbModule.svg`
+  - `actions/code/module-java`: `/icons/javaee/JavaeeAppModule.svg`, `/icons/javaee/newui/javaeeAppModule.svg`, `/icons/javaee/gutter/javaeeAppModule.svg`, `/icons/javaeeToolWindow.svg`, `/icons/newui/javaeeToolWindow.svg`, `/icons/newui/javaeeToolWindow@20x20.svg`
+  - `actions/code/variable`: `/icons/javaee/gutter/persistenceAttribute.svg`
+  - `actions/code/variable-key`: `/icons/javaee/gutter/persistenceId.svg`, `/icons/javaee/persistenceIdRelationship.svg`, `/icons/javaee/newui/persistenceIdRelationship.svg`, `/icons/javaee/gutter/persistenceIdRelationship.svg`
+  - `actions/code/variable-link`: `/icons/javaee/ejbCmrField.svg`, `/icons/javaee/newui/ejbCmrField.svg`, `/icons/javaee/gutter/persistenceRelationship.svg`
+  - `actions/pim/view-task`: `/icons/jsf/validator.svg`, `/icons/jsf/newui/validator.svg`
+  - `actions/window/window-down`: `/icons/javaee/buildOnFrameDeactivation.svg`, `/icons/javaee/newui/buildOnFrameDeactivation.svg`
+  - `apps/console-database`: `/icons/jpaConsoleToolWindow.svg`, `/icons/newui/jpaConsoleToolWindow.svg`, `/icons/newui/jpaConsoleToolWindow@20x20.svg`
+  - `emblems/base-class`: `/icons/javaee/gutter/persistenceMappedSuperclass.svg`, `/icons/mappedSuperclass.svg`, `/icons/newui/mappedSuperclass.svg`, `/icons/javaee/persistenceMappedSuperclass.svg`, `/icons/javaee/newui/persistenceMappedSuperclass.svg`
+  - `emblems/plugin-mark`: `/icons/javaee/embeddedAttributeOverlay.svg`, `/icons/javaee/newui/embeddedAttributeOverlay.svg`, `/icons/javaee/gutter/embeddedAttributeOverlay.svg`
+  - `emblems/up-right-mark`: `/icons/javaee/inheritedAttributeOverlay.svg`, `/icons/javaee/newui/inheritedAttributeOverlay.svg`
+  - `mime/java-web-file`: `/icons/javaee/web_xml.svg`, `/icons/javaee/newui/webXml.svg`
+  - `mime/xml-bean`: `/icons/javaee/ejb-jar_xml.svg`, `/icons/javaee/newui/ejb-jarXml.svg`
+  - `objects/coffee-bean-function`: `/icons/javaee/ejbBusinessMethod.svg`, `/icons/javaee/newui/ejbBusinessMethod.svg`
+  - `objects/coffee-bean-link`: `/icons/javaee/ejbReference.svg`, `/icons/javaee/newui/ejbReference.svg`
+  - `objects/coffee-bean-mail`: `/icons/javaee/messageBean.svg`, `/icons/javaee/newui/messageBean.svg`
+  - `objects/coffee-bean-table`: `/icons/javaee/entityBean.svg`, `/icons/javaee/newui/entityBean.svg`
+  - `objects/coffee-bean-user`: `/icons/javaee/sessionBean.svg`, `/icons/javaee/newui/sessionBean.svg`
+  - `objects/database-class`: `/icons/javaee/gutter/persistenceEmbeddable.svg`, `/icons/javaee/jpaFacet.svg`, `/icons/javaee/newui/jpaFacet.svg`, `/icons/javaee/gutter/jpaFacet.svg`, `/icons/jpaToolWindow.svg`, `/icons/ormToolWindow.svg`, `/icons/newui/jpaToolWindow.svg`, `/icons/newui/ormToolWindow.svg`, `/icons/newui/jpaToolWindow@20x20.svg`, `/icons/newui/ormToolWindow@20x20.svg`
+  - `objects/database-table`: `/icons/javaee/gutter/persistenceEntity.svg`
+  - `objects/database-variable`: `/icons/javaee/ejbCmpField.svg`, `/icons/javaee/newui/ejbCmpField.svg`
+  - `objects/plugin`: `/icons/jsf/component.svg`, `/icons/jsf/newui/component.svg`
+  - `objects/software-java`: `/icons/javaee_artifact.svg`, `/icons/newui/javaeeArtifact.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D75, Java and build tools 1 of 3: 21 icons, 91 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
