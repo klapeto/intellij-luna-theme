@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1483 icons for 7358 IDE paths. The number of D designs is an upper limit: many
+Already done: 1494 icons for 7407 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -226,7 +226,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D89 (done) | dotMemory, dotTrace and dotCover (8 of 10) | 37 | 38 |
 | D90 (done) | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
 | D91 (done) | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
-| D92 | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
+| D92 (done) | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
 | D93 | ReSharper: options, Visual Studio and product UI (2 of 5) | 38 | 55 |
 | D94 | ReSharper: options, Visual Studio and product UI (3 of 5) | 38 | 41 |
 | D95 | ReSharper: options, Visual Studio and product UI (4 of 5) | 38 | 40 |
@@ -3773,44 +3773,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D92: ReSharper: options, Visual Studio and product UI (1 of 5)
 
-- [ ] `/icons/ContextAction(RiderDark).svg`; also: `/icons/themes/dark/ContextAction.svg`
-- [ ] `/icons/ContextAction(RiderNight).svg`
-- [ ] `/icons/RefactorThis(RiderDark).svg`; also: `/icons/themes/dark/RefactorThis.svg`
-- [ ] `/icons/RefactorThis(RiderLight).svg`; also: `/icons/themes/light/RefactorThis.svg`
-- [ ] `/icons/RefactorThis(RiderNight).svg`
-- [ ] `/icons/remove-hover.svg` (18×18)
-- [ ] `/icons/tree_black_right_arrow.svg`
-- [ ] `/icons/tree_white_down_arrow.svg`
-- [ ] `/icons/tree_white_right_arrow.svg`
-- [ ] `/icons/treeDownArrow.svg`
-- [ ] `/icons/treeRightArrow.svg`
-- [ ] `/resharper/AzureAppService/MicrosoftWebFunctions.svg`; also: `/resharper/expui/AzureAppService/MicrosoftWebFunctions.svg`
-- [ ] `/resharper/AzureFrontend/FunctionAppRun.svg`; also: `/resharper/expui/AzureFrontend/FunctionAppRun.svg`
-- [ ] `/resharper/AzureFrontend/FunctionAppTemplateAzureFunc.svg`; also: `/resharper/expui/AzureFrontend/FunctionAppTemplateAzureFunc.svg`
-- [ ] `/resharper/AzureStorage/MicrosoftStorageAzuriteDefault.svg`; also: `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteDefault.svg`
-- [ ] `/resharper/AzureStorage/MicrosoftStorageAzuriteRunning.svg`; also: `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteRunning.svg`
-- [ ] `/resharper/AzureStorage/MicrosoftStorageAzuriteStopped.svg`; also: `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteStopped.svg`
-- [ ] `/resharper/CommonFeaturesOptions/CodeStyleSharing.svg`
-- [ ] `/resharper/CommonFeaturesOptions/CsharpOptionPage.svg`; also: `/resharper/expui/CommonFeaturesOptions/CsharpOptionPage.svg`
-- [ ] `/resharper/CommonFeaturesOptions/Inc.svg`
-- [ ] `/resharper/CommonFeaturesOptions/LanguagesCommon.svg`
-- [ ] `/resharper/CommonFeaturesOptions/Master.svg`
-- [ ] `/resharper/CommonFeaturesOptions/Vbnet.svg`; also: `/resharper/expui/CommonFeaturesOptions/Vbnet.svg`
-- [ ] `/resharper/DesignSystem/BackMenu16.svg`
-- [ ] `/resharper/DesignSystem/CancelSearch12.svg`
-- [ ] `/resharper/DesignSystem/ErrorIcons16.svg`
-- [ ] `/resharper/DesignSystem/InformationIcons16.svg`
-- [ ] `/resharper/DesignSystem/MoreMenu16.svg`
-- [ ] `/resharper/DesignSystem/SearchIconSearch12.svg`
-- [ ] `/resharper/DesignSystem/ShevronMenu12.svg`
-- [ ] `/resharper/DesignSystem/SuccessIcons16.svg`
-- [ ] `/resharper/DesignSystem/WarningIcons16.svg`
-- [ ] `/resharper/DockPlacement/DocingRightHalf.svg`
-- [ ] `/resharper/DockPlacement/DocingToBottom.svg`
-- [ ] `/resharper/DockPlacement/DockingBottomHalf.svg`
-- [ ] `/resharper/DockPlacement/DockingCenter.svg`
-- [ ] `/resharper/DockPlacement/DockingLeftHalf.svg`
-- [ ] `/resharper/DockPlacement/DockingToLeft.svg`
+- [x] `/icons/ContextAction(RiderDark).svg`; also: `/icons/themes/dark/ContextAction.svg`
+- [x] `/icons/ContextAction(RiderNight).svg`
+- [x] `/icons/RefactorThis(RiderDark).svg`; also: `/icons/themes/dark/RefactorThis.svg`
+- [x] `/icons/RefactorThis(RiderLight).svg`; also: `/icons/themes/light/RefactorThis.svg`
+- [x] `/icons/RefactorThis(RiderNight).svg`
+- [x] `/icons/remove-hover.svg` (18×18)
+- [x] `/icons/tree_black_right_arrow.svg`
+- [x] `/icons/tree_white_down_arrow.svg`
+- [x] `/icons/tree_white_right_arrow.svg`
+- [x] `/icons/treeDownArrow.svg`
+- [x] `/icons/treeRightArrow.svg`
+- [x] `/resharper/AzureAppService/MicrosoftWebFunctions.svg`; also: `/resharper/expui/AzureAppService/MicrosoftWebFunctions.svg`
+- [x] `/resharper/AzureFrontend/FunctionAppRun.svg`; also: `/resharper/expui/AzureFrontend/FunctionAppRun.svg`
+- [x] `/resharper/AzureFrontend/FunctionAppTemplateAzureFunc.svg`; also: `/resharper/expui/AzureFrontend/FunctionAppTemplateAzureFunc.svg`
+- [x] `/resharper/AzureStorage/MicrosoftStorageAzuriteDefault.svg`; also: `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteDefault.svg`
+- [x] `/resharper/AzureStorage/MicrosoftStorageAzuriteRunning.svg`; also: `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteRunning.svg`
+- [x] `/resharper/AzureStorage/MicrosoftStorageAzuriteStopped.svg`; also: `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteStopped.svg`
+- [x] `/resharper/CommonFeaturesOptions/CodeStyleSharing.svg`
+- [x] `/resharper/CommonFeaturesOptions/CsharpOptionPage.svg`; also: `/resharper/expui/CommonFeaturesOptions/CsharpOptionPage.svg`
+- [x] `/resharper/CommonFeaturesOptions/Inc.svg`
+- [x] `/resharper/CommonFeaturesOptions/LanguagesCommon.svg`
+- [x] `/resharper/CommonFeaturesOptions/Master.svg`
+- [x] `/resharper/CommonFeaturesOptions/Vbnet.svg`; also: `/resharper/expui/CommonFeaturesOptions/Vbnet.svg`
+- [x] `/resharper/DesignSystem/BackMenu16.svg`
+- [x] `/resharper/DesignSystem/CancelSearch12.svg`
+- [x] `/resharper/DesignSystem/ErrorIcons16.svg`
+- [x] `/resharper/DesignSystem/InformationIcons16.svg`
+- [x] `/resharper/DesignSystem/MoreMenu16.svg`
+- [x] `/resharper/DesignSystem/SearchIconSearch12.svg`
+- [x] `/resharper/DesignSystem/ShevronMenu12.svg`
+- [x] `/resharper/DesignSystem/SuccessIcons16.svg`
+- [x] `/resharper/DesignSystem/WarningIcons16.svg`
+- [x] `/resharper/DockPlacement/DocingRightHalf.svg`
+- [x] `/resharper/DockPlacement/DocingToBottom.svg`
+- [x] `/resharper/DockPlacement/DockingBottomHalf.svg`
+- [x] `/resharper/DockPlacement/DockingCenter.svg`
+- [x] `/resharper/DockPlacement/DockingLeftHalf.svg`
+- [x] `/resharper/DockPlacement/DockingToLeft.svg`
 
 ## D93: ReSharper: options, Visual Studio and product UI (2 of 5)
 

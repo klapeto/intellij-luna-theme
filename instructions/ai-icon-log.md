@@ -31,6 +31,50 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D92, ReSharper: options, Visual Studio and product UI 1 of 5: 11 icons, 49 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D92"
+- **New designs, 10:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/window/window-dock-left`, `-bottom`, `-left-half`, `-right-half`, `-bottom-half` and `-full`; `actions/code/code-event` and `code-event-run`; `apps/console-run` and `console-stop`.
+- **From the sister as it is, 1:** `actions/file/document-share`. The sister has no 16 px drawing of it, so it was fitted to 16 px here from the large one.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the arrow and the stop sign, to the lower left. The flat code brackets have no outer shadow.
+- **Choices:** docking to a half of the window shows that half in blue; docking to an edge shows a narrow pane there and an arrow. Azure Functions are code brackets with lightning, after the IDE's icon. Azurite, the local storage of Azure, is the console with a database; running or stopped, the run arrow or the stop sign takes the place of the database. The pages for C# and Visual Basic options are the project windows with the letters. Triangles that open tree rows are the plus and minus boxes, as in D89.
+- **Mapped:**
+  - `actions/code/code-event`: `/resharper/AzureAppService/MicrosoftWebFunctions.svg`, `/resharper/expui/AzureAppService/MicrosoftWebFunctions.svg`, `/resharper/AzureFrontend/FunctionAppTemplateAzureFunc.svg`, `/resharper/expui/AzureFrontend/FunctionAppTemplateAzureFunc.svg`
+  - `actions/code/code-event-run`: `/resharper/AzureFrontend/FunctionAppRun.svg`, `/resharper/expui/AzureFrontend/FunctionAppRun.svg`
+  - `actions/code/refactor-code`: `/icons/RefactorThis(RiderDark).svg`, `/icons/themes/dark/RefactorThis.svg`, `/icons/RefactorThis(RiderLight).svg`, `/icons/themes/light/RefactorThis.svg`, `/icons/RefactorThis(RiderNight).svg`
+  - `actions/edit/search`: `/resharper/DesignSystem/SearchIconSearch12.svg`
+  - `actions/file/document-multiple`: `/resharper/CommonFeaturesOptions/Inc.svg`
+  - `actions/file/document-share`: `/resharper/CommonFeaturesOptions/CodeStyleSharing.svg`
+  - `actions/menu/menu-more`: `/resharper/DesignSystem/MoreMenu16.svg`
+  - `actions/navigation/exit`: `/resharper/DesignSystem/CancelSearch12.svg`
+  - `actions/navigation/move-back`: `/resharper/DesignSystem/BackMenu16.svg`
+  - `actions/navigation/pan-end`: `/resharper/DesignSystem/ShevronMenu12.svg`
+  - `actions/path/path-intersection`: `/resharper/CommonFeaturesOptions/LanguagesCommon.svg`
+  - `actions/symbols/error`: `/resharper/DesignSystem/ErrorIcons16.svg`
+  - `actions/symbols/information`: `/resharper/DesignSystem/InformationIcons16.svg`
+  - `actions/symbols/remove`: `/icons/remove-hover.svg`
+  - `actions/symbols/warning`: `/resharper/DesignSystem/WarningIcons16.svg`
+  - `actions/window/tree-node-collapse`: `/icons/tree_white_down_arrow.svg`, `/icons/treeDownArrow.svg`
+  - `actions/window/tree-node-expand`: `/icons/tree_black_right_arrow.svg`, `/icons/tree_white_right_arrow.svg`, `/icons/treeRightArrow.svg`
+  - `actions/window/window-dock-bottom`: `/resharper/DockPlacement/DocingToBottom.svg`
+  - `actions/window/window-dock-bottom-half`: `/resharper/DockPlacement/DockingBottomHalf.svg`
+  - `actions/window/window-dock-full`: `/resharper/DockPlacement/DockingCenter.svg`
+  - `actions/window/window-dock-left`: `/resharper/DockPlacement/DockingToLeft.svg`
+  - `actions/window/window-dock-left-half`: `/resharper/DockPlacement/DockingLeftHalf.svg`
+  - `actions/window/window-dock-right-half`: `/resharper/DockPlacement/DocingRightHalf.svg`
+  - `actions/window/window-pane-left-tabs`: `/resharper/CommonFeaturesOptions/Master.svg`
+  - `apps/console-database`: `/resharper/AzureStorage/MicrosoftStorageAzuriteDefault.svg`, `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteDefault.svg`
+  - `apps/console-run`: `/resharper/AzureStorage/MicrosoftStorageAzuriteRunning.svg`, `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteRunning.svg`
+  - `apps/console-stop`: `/resharper/AzureStorage/MicrosoftStorageAzuriteStopped.svg`, `/resharper/expui/AzureStorage/MicrosoftStorageAzuriteStopped.svg`
+  - `emblems/checkmark`: `/resharper/DesignSystem/SuccessIcons16.svg`
+  - `objects/project/cs-project`: `/resharper/CommonFeaturesOptions/CsharpOptionPage.svg`, `/resharper/expui/CommonFeaturesOptions/CsharpOptionPage.svg`
+  - `objects/project/vb-project`: `/resharper/CommonFeaturesOptions/Vbnet.svg`, `/resharper/expui/CommonFeaturesOptions/Vbnet.svg`
+  - `objects/tools`: `/icons/ContextAction(RiderDark).svg`, `/icons/themes/dark/ContextAction.svg`, `/icons/ContextAction(RiderNight).svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D91, dotMemory, dotTrace and dotCover 10 of 10: 1 icon, 49 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

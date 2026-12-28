@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/code-event-run.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1502" y="-0.1440" width="1.3003" height="1.2879">
+   <feGaussianBlur stdDeviation="0.7273" />
+  </filter>
+  <linearGradient xlink:href="#mid14-event22-linearGradient996" id="mid14-event22-linearGradient988" gradientUnits="userSpaceOnUse" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" x1="90.466614" y1="89.24865" x2="91.577782" y2="89.817749" />
+  <linearGradient id="mid14-event22-linearGradient996">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="mid14-event22-stop990" />
+   <stop id="mid14-event22-stop992" offset="0.54039264" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="mid14-event22-stop994" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.923935" x2="91.340279" y1="90.819946" x1="91.198753" id="mid14-event22-linearGradient909-3" xlink:href="#mid14-event22-linearGradient978" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="mid14-event22-linearGradient978">
+   <stop id="mid14-event22-stop966" offset="0" style="stop-color:#ffff00;stop-opacity:1" />
+   <stop id="mid14-event22-stop976" offset="1" style="stop-color:#ff3300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="90.204994" x2="92.123573" y1="89.430618" x1="90.614632" id="mid14-event22-linearGradient901-2" xlink:href="#mid14-event22-linearGradient964" gradientTransform="matrix(80.185566,0,0,80.185566,-7203.9292,-7110.5127)" />
+  <linearGradient id="mid14-event22-linearGradient964">
+   <stop id="mid14-event22-stop960" offset="0" style="stop-color:#cc9900;stop-opacity:1" />
+   <stop id="mid14-event22-stop962" offset="1" style="stop-color:#996600;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 83.256 3.471 A 4.022 4.022 0 0 0 79.538 5.932 L 21.879 144.135 A 4.022 4.022 0 0 0 26.069 149.686 L 111.483 138.583 L 58.485 238.975 A 4.022 4.022 0 0 0 64.927 243.688 L 212.189 95.902 A 4.022 4.022 0 0 0 208.837 89.094 L 137.825 97.474 L 234.498 10.488 A 4.022 4.022 0 0 0 231.775 3.471 L 83.256 3.471 z M 198.311 98.416 L 78.124 219.075 L 122.219 135.441 A 4.022 4.022 0 0 0 118.134 129.628 L 117.348 129.733 L 127.77 106.743 L 198.311 98.416 z " transform="translate(7.5000,7.5000) scale(0.60000,0.60000) translate(-7.9200,-7.5067) matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" />
+  </clipPath>
+  <linearGradient id="front15-arrow20-linearGradient13090">
+   <stop style="stop-color:#0d6c00;stop-opacity:1" offset="0" id="front15-arrow20-stop13086" />
+   <stop style="stop-color:#1acc00;stop-opacity:1" offset="1" id="front15-arrow20-stop13088" />
+  </linearGradient>
+  <linearGradient id="front15-arrow20-linearGradient1698">
+   <stop style="stop-color:#129900;stop-opacity:1" offset="0" id="front15-arrow20-stop1694" />
+   <stop style="stop-color:#9dff7e;stop-opacity:1" offset="1" id="front15-arrow20-stop1696" />
+  </linearGradient>
+  <linearGradient xlink:href="#front15-arrow20-linearGradient1698" id="front15-arrow20-linearGradient1700" x1="317.28595" y1="273.63574" x2="260.22446" y2="181.2579" gradientUnits="userSpaceOnUse" gradientTransform="translate(-162.49525,-122)" />
+  <linearGradient xlink:href="#front15-arrow20-linearGradient13090" id="front15-arrow20-linearGradient13092" x1="147.63657" y1="169.41605" x2="106.65976" y2="38.476788" gradientUnits="userSpaceOnUse" gradientTransform="translate(-10.520651,6.0706721)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(0.60000,0.60000) translate(-7.9200,-7.5067)">
+     <g>
+      <g transform="matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="stroke-width:7.94576;stroke-dasharray:none">
+       <path d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:#000000;stroke-width:7.94576;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" style="fill:#000000;stroke-width:7.94576;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;stroke:#000000;stroke-width:8.0439;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(13.0494,11.0000) scale(0.03858,0.03858) translate(-127.7867,-128.0000)">
+     <g transform="translate(-12.567709)">
+      <path d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" style="fill:#000000;stroke:#000000;stroke-width:7.776;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-brackets" class="no-shadow">
+   <path d="M4 2.5 L0 7.5 L4 12.5 H6 L2 7.5 L6 2.5 z" style="fill:#0066cc" />
+   <path d="M11 2.5 L15 7.5 L14.2 8.5 L12.3 6.6 L9 2.5 z" style="fill:#0066cc" />
+  </g>
+ </g>
+ <g id="mid">
+  <g id="mid14-event">
+   <g transform="translate(7.5000,7.5000) scale(0.60000,0.60000) translate(-7.9200,-7.5067)">
+    <g id="mid14-event22-layer1">
+     <g id="mid14-event22-g1" transform="matrix(0.06215879,0,0,0.06215879,-0.08061571,-0.21880396)" style="stroke-width:7.94576;stroke-dasharray:none">
+      <path id="mid14-event22-path986" d="M 83.272201,7.4929607 H 231.78229 L 129.23736,103.4968 l -13.9377,30.67809 -89.727987,11.53059 z" style="fill:url(#mid14-event22-linearGradient988);fill-opacity:1;stroke:none;stroke-width:7.94576;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path style="fill:url(#mid14-event22-linearGradient909-3);fill-opacity:1;stroke:none;stroke-width:7.94576;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.67636,111.50305 207.13441,94.892343 62.055912,240.86666 117.19807,133.90956 63.568526,139.19159 Z" id="mid14-event22-path893-2" />
+      <path id="mid14-event22-path982" d="M 83.272201,7.4929607 H 231.78229 L 125.70317,102.96388 209.32331,93.070204 62.055912,240.86641 118.64461,133.59093 25.571673,145.70548 Z" style="fill:none;fill-opacity:1;stroke:url(#mid14-event22-linearGradient901-2);stroke-width:8.0439;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 88.702 20.927 L 88.702 235.073 L 192.99 128 L 88.702 20.927 z " transform="translate(-0.5,0.4) translate(13.0494,11.0000) scale(0.03858,0.03858) translate(-127.7867,-128.0000) translate(-12.567709)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front15-arrow">
+   <g transform="translate(13.0494,11.0000) scale(0.03858,0.03858) translate(-127.7867,-128.0000)">
+    <g transform="translate(-12.567709)" id="front15-arrow20-layer1">
+     <path style="opacity:1;fill:url(#front15-arrow20-linearGradient1700);fill-opacity:1;stroke:url(#front15-arrow20-linearGradient13092);stroke-width:7.776;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 92.572459,30.499998 V 225.5 L 187.57246,128 Z" id="front15-arrow20-path969" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
