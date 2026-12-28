@@ -31,6 +31,17 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — symbols of 35 pages kept inside the border — edited
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "some mime 16x16 icons have its inner object very close to bounds. the inner object should be inside the borders"
+- **Change:** the symbols lay on the page's border or crossed it. Corrected in KDE-plasma-luna first, see its log of the same day, then brought here again. The project windows of F# and Visual Basic got the same smaller letters. The mappings are the same.
+- **Icons:** `mime/application-x-designer`, `mime/translation-file`, `mime/java-file`, `mime/php`, `mime/flash-file`, `mime/virtual-machine-file`, `mime/cmake-bug`, `mime/cmake-refresh`, `objects/project/fs-project`, `objects/project/fs-project-clock`, `mime/fs-script-file`, `mime/fs-signature-file`, `mime/fs-source-file`, `mime/go-lock`, `mime/go-module`, `mime/go-workspace`, `mime/interface-file`, `mime/java-web-file`, `mime/js-source-file`, `mime/mustache-file`, `mime/rust-refresh`, `mime/rust`, `mime/text-x-cmake`, `mime/go`, `mime/kotlin`, `mime/markdown`, `mime/python`, `mime/text-x-qml`, `mime/scala`, `mime/ts-source-file`, `mime/ts-source-file-gear`, `mime/ts-source-file-gear-off`, `objects/project/vb-project`, `objects/project/vb-project-clock`, `mime/vb-source-file`.
+- **Shadows:** as before. The page-coloured one under the Rust gear and the Java cup was drawn by hand in `rust-refresh` and `java-web-file`, because the sister's soft-light one can't be used here.
+- **Rule added:** `AGENTS.md`, under "Shadows".
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared before and after and with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D74, Go, Rust, Kotlin and other languages 2 of 2: 3 icons, 77 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
