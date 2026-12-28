@@ -75,6 +75,8 @@ LEFT_OUT = [
     ('Logos of Hibernate and Ktor in the Java plugins', r'^/icons/(hibernate|javaee/(newui/)?hibernate|inlayKtor)\.svg$'),
     ('Logos of Jakarta EE, Ktor, Lombok and Maven',
      r'^/(icons/(javaee/(newui/)?jakartaEE|ktor(Gutter)?|(expui/)?lombok|expui/maven|repositoryLibraryLogo)|images/(mavenProject|mavenRepoLocal|expui/build/mavenProject))\.svg$'),
+    ('Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring',
+     r'^/(icons/(micronautLogo|microprofile|newui/micronaut(Logo|Inlay)|projectReactor|quarkus(Inlay)?|(expui/)?spring|(newui/)?spring-promo)|resources/jboss|images/(mavenIgnored|toolWindowMaven|executeMavenGoal|expui/(build/mavenGoal|toolwindow/maven(@20x20)?|fileTypes/mavenIgnored)))\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

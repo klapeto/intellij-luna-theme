@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/variable-code.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 141.16 90.401 A 2.5 2.5 0 0 1 142.613 91.05 L 212.466 156.084 L 264.123 108.66 A 2.5 2.5 0 0 1 266.81 108.197 A 2.5 2.5 0 0 1 268.324 110.514 L 268.324 182.036 A 2.5 2.5 0 0 1 267.521 183.859 L 214.196 233.321 L 214.134 233.383 A 2.5 2.5 0 0 1 213.949 233.569 A 2.5 2.5 0 0 1 213.887 233.599 A 2.5 2.5 0 0 1 213.64 233.754 A 2.5 2.5 0 0 1 213.578 233.785 A 2.5 2.5 0 0 1 213.269 233.908 A 2.5 2.5 0 0 1 212.991 234.001 A 2.5 2.5 0 0 1 212.96 234.001 A 2.5 2.5 0 0 1 212.651 234.032 A 2.5 2.5 0 0 1 212.621 234.032 A 2.5 2.5 0 0 1 211.941 234.001 A 2.5 2.5 0 0 1 210.767 233.414 A 2.5 2.5 0 0 1 210.705 233.352 L 210.489 233.136 L 139.183 165.136 A 2.5 2.5 0 0 1 138.411 163.313 L 138.411 92.904 A 2.5 2.5 0 0 1 139.925 90.587 A 2.5 2.5 0 0 1 141.16 90.401 z " transform="translate(4.1106,6.2500) scale(0.30048,0.30048) translate(-24.0000,-24.0000) translate(-12.567709) matrix(-0.21039073,0,0,0.21039073,79.353525,-4.457604)" />
+  </clipPath>
+  <linearGradient id="front10-code38-linearGradient19433">
+   <stop style="stop-color:#c4b27f;stop-opacity:1" offset="0" id="front10-code38-stop19429" />
+   <stop style="stop-color:#745737;stop-opacity:1" offset="1" id="front10-code38-stop19431" />
+  </linearGradient>
+  <linearGradient id="front10-code38-linearGradient1135">
+   <stop style="stop-color:#e1d464;stop-opacity:1" offset="0" id="front10-code38-stop1131" />
+   <stop style="stop-color:#f6f3b5;stop-opacity:1" offset="1" id="front10-code38-stop1133" />
+  </linearGradient>
+  <linearGradient xlink:href="#front10-code38-linearGradient1135" id="front10-code38-linearGradient1137" x1="3" y1="11" x2="2" y2="6.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front10-code38-linearGradient19433" id="front10-code38-linearGradient19435" x1="1" y1="4" x2="8" y2="12" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(4.1106,6.2500) scale(0.30048,0.30048) translate(-24.0000,-24.0000)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(-0.21039073,0,0,0.21039073,79.353525,-4.457604)">
+       <path d="m 140.91072,92.891924 53.92407,-53.924073 70.98169,71.531939 -53.37383,48.97186 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="M 212.44265,159.47165 140.91072,92.891924 v 70.431446 l 71.53193,68.23046 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m 212.44265,159.47165 53.37383,-48.97186 v 71.53193 l -53.37383,49.52211 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(9.5000,11.6980) scale(0.73268,0.73268) translate(-7.5067,-7.4933)">
+     <g>
+      <rect width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" style="fill:#000000;stroke:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-variable">
+   <g transform="translate(4.1106,6.2500) scale(0.30048,0.30048) translate(-24.0000,-24.0000)">
+    <g id="back9-variable41-layer1" transform="translate(-12.567709)">
+     <g id="back9-variable41-g1867" transform="matrix(-0.21039073,0,0,0.21039073,79.353525,-4.457604)">
+      <path id="back9-variable41-path1781" d="m 140.91072,92.891924 53.92407,-53.924073 70.98169,71.531939 -53.37383,48.97186 z" style="fill:#99ccff;fill-opacity:1;stroke:#3e9ade;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back9-variable41-path1779" d="M 212.44265,159.47165 140.91072,92.891924 v 70.431446 l 71.53193,68.23046 z" style="fill:#003399;fill-opacity:1;stroke:#001c54;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back9-variable41-path1777" d="m 212.44265,159.47165 53.37383,-48.97186 v 71.53193 l -53.37383,49.52211 z" style="fill:#0099ff;fill-opacity:1;stroke:#0066cc;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 1.999 3.001 C 0.9 3.001 1.222e-05 3.9 1.222e-05 5 L 1.222e-05 10.001 C 1.222e-05 11.1 0.9 12 1.999 12 L 13.001 12 C 14.1 12 15 11.1 15 10.001 L 15 5 C 15 3.9 14.1 3.001 13.001 3.001 L 1.999 3.001 z " transform="translate(-0.5,0.4) translate(9.5000,11.6980) scale(0.73268,0.73268) translate(-7.5067,-7.4933)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front10-code">
+   <g transform="translate(9.5000,11.6980) scale(0.73268,0.73268) translate(-7.5067,-7.4933)">
+    <g id="front10-code38-g29720">
+     <rect style="fill:url(#front10-code38-linearGradient1137);fill-rule:evenodd;stroke:url(#front10-code38-linearGradient19435);stroke-linecap:round;stroke-linejoin:round;stop-color:#000000;fill-opacity:1" id="front10-code38-rect1027" width="14" height="8" x="0.5" y="3.5" rx="1.5" ry="1.5" />
+     <g transform="matrix(1.0155827,0,0,1.0155827,-0.70344484,-0.62059927)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" id="front10-code38-g6">
+      <path d="M 6.4683,5.8496 3.8595,7.9957 6.4683,10.1024" id="front10-code38-path2" />
+      <path d="m 9.3747,5.823 2.6415,2.173 -2.6415,2.1331" id="front10-code38-path4" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

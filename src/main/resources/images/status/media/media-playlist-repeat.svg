@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/status/media/media-playlist-repeat.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back18-l" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="24">
+   <stop offset="0" stop-color="#99ccff" />
+   <stop offset="0.5" stop-color="#3377ee" />
+   <stop offset="1" stop-color="#003399" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back18-loop" transform="matrix(0.99050,0,0,0.99050,0.0713,0.0713) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M1,20.5 V16 Q1,7.5 9.5,7.5 H30 V.9 L45.2,11.3 L30,21.7 V15.2 H11 Q9,15.2 9,17.5 V20.5 Z" fill="url(#back18-l)" stroke="#002277" stroke-width="1.84" stroke-linejoin="round" />
+   <path d="M1,20.5 V16 Q1,7.5 9.5,7.5 H30 V.9 L45.2,11.3 L30,21.7 V15.2 H11 Q9,15.2 9,17.5 V20.5 Z" fill="url(#back18-l)" stroke="#002277" stroke-width="1.84" stroke-linejoin="round" transform="rotate(180 23 23)" />
+  </g>
+ </g>
+</svg>

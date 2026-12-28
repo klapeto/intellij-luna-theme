@@ -31,6 +31,49 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D77, Java and build tools 3 of 3: 11 icons, 81 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D77"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/coffee-bean-check` and `-code`; `objects/software-globe`; `actions/code/class-wand`, `package-link`, `variable-code` and `variable-wand`; `actions/navigation/go-child-folder`; `places/folder-refresh`.
+- **Already in the sister, 2:** `actions/graphs/labplot-matrix`, `status/media/media-playlist-repeat`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under each object in front, to the lower left, except under the chain of `package-link`, where it shows on the right. No outer shadow under the matrix (thin lines), the plain arrows of `media-playlist-repeat` and the lines of `class-wand`.
+- **Choices:** what Lombok generates has the wand, like other generated code. In Maven, a module, a profile and a repository folder are the folder with the module tiles, the parent and child projects the folder with an arrow up or down, a goal of a plugin the plugin with a gear, and checksums the package with a lock. Relationships and attributes look as in D76. A pointcut is the target, as for goals. The dependency matrix is the matrix, "show cycles" the two arrows in a circle. Constraints written in XML have the code sign. An annotation or validator from a library looks like any other one.
+- **Left out:** the logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring (19 paths).
+- **Mapped:**
+  - `actions/code/annotation`: `/resources/icons/libAnnotation.svg`, `/resources/icons/expui/libAnnotation.svg`
+  - `actions/code/class-wand`: `/icons/nodes/lombokClass.svg`, `/icons/expui/nodes/lombokClass.svg`
+  - `actions/code/function-code`: `/icons/web/xmlService.svg`, `/icons/web/newui/xmlService.svg`, `/resources/icons/getterInXml.svg`, `/resources/icons/expui/getterInXml.svg`
+  - `actions/code/function-wand`: `/icons/nodes/lombokMethod.svg`, `/icons/expui/nodes/lombokMethod.svg`
+  - `actions/code/module-web`: `/icons/web/webModule.svg`, `/icons/web/newui/webModule.svg`, `/icons/web/gutter/webModule.svg`
+  - `actions/code/package-link`: `/icons/mavenBind.svg`, `/icons/expui/mavenBind.svg`
+  - `actions/code/package-lock`: `/icons/mavenBindChecksum.svg`, `/icons/expui/mavenBindChecksum.svg`, `/icons/mavenChecksum.svg`, `/icons/expui/mavenChecksum.svg`
+  - `actions/code/variable`: `/icons/standardBasic.svg`, `/icons/attributeBasic.svg`, `/icons/newui/standardBasic.svg`, `/icons/newui/attributeBasic.svg`, `/icons/javaee/persistenceAttribute.svg`, `/icons/javaee/newui/persistenceAttribute.svg`
+  - `actions/code/variable-code`: `/resources/icons/fieldInXml.svg`, `/resources/icons/expui/fieldInXml.svg`
+  - `actions/code/variable-link`: `/icons/relationship.svg`, `/icons/newui/relationship.svg`, `/icons/javaee/persistenceRelationship.svg`, `/icons/javaee/newui/persistenceRelationship.svg`
+  - `actions/code/variable-wand`: `/icons/nodes/lombokField.svg`, `/icons/expui/nodes/lombokField.svg`
+  - `actions/graphs/labplot-matrix`: `/icons/toolWindowDsm.svg`
+  - `actions/navigation/go-child-folder`: `/images/childrenProjects.svg`, `/images/expui/build/mavenChildrenProjects.svg`
+  - `actions/navigation/go-parent-folder`: `/images/parentProject.svg`, `/images/expui/build/mavenParentProjects.svg`
+  - `actions/navigation/move-forward`: `/icons/to_arrow.svg`, `/icons/expui/toArrow.svg`
+  - `actions/refresh/refresh`: `/images/mavenLoadChanges.svg`, `/images/expui/build/mavenLoadChanges.svg`
+  - `actions/user/user`: `/icons/source-icon.svg`
+  - `objects/coffee-bean-check`: `/resources/icons/beanValidation.svg`, `/resources/icons/constraintValidator.svg`, `/resources/icons/expui/constraintValidator.svg`, `/resources/icons/gutter/beanValidation.svg`, `/resources/icons/bvToolWindow.svg`, `/resources/icons/expui/toolWindowBeanValidator.svg`, `/resources/icons/expui/toolWindowBeanValidator@20x20.svg`, `/resources/icons/libValidator.svg`, `/resources/icons/expui/libValidator.svg`
+  - `objects/coffee-bean-code`: `/resources/icons/constraintMappings.svg`, `/resources/icons/expui/constraintMappings.svg`
+  - `objects/coffee-bean-gear`: `/resources/icons/constraints.svg`, `/resources/icons/expui/constraints.svg`
+  - `objects/coffee-bean-globe`: `/icons/web/requestMapping.svg`, `/icons/web/newui/requestMapping.svg`, `/icons/web/gutter/requestMapping.svg`
+  - `objects/plugin`: `/images/mavenPlugin.svg`, `/images/expui/build/mavenPlugin.svg`
+  - `objects/plugin-gear`: `/images/pluginGoal.svg`, `/images/mavenRepoRemote.svg`, `/images/expui/build/mavenPluginGoal.svg`
+  - `objects/scope`: `/icons/pointcut.svg`, `/icons/expui/pointcut.svg`
+  - `objects/software-globe`: `/icons/web_artifact.svg`, `/icons/newui/webArtifact.svg`
+  - `places/folder-database`: `/icons/persistenceUnit.svg`, `/icons/newui/persistenceUnit.svg`, `/icons/javaee/persistenceUnit.svg`, `/icons/javaee/newui/persistenceUnit.svg`
+  - `places/folder-module`: `/images/mavenModule.svg`, `/images/modulesClosed.svg`, `/images/profilesClosed.svg`, `/images/mavenRepoFolder.svg`, `/images/expui/build/mavenModule.svg`, `/images/expui/build/mavenProfiles.svg`
+  - `places/folder-refresh`: `/images/updateFolders.svg`, `/images/expui/build/updateFolders.svg`
+  - `status/media/media-playlist-repeat`: `/icons/toggleCycles.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D76, Java and build tools 2 of 3: 13 icons, 78 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

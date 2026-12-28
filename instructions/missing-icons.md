@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1385 icons for 6587 IDE paths. The number of D designs is an upper limit: many
+Already done: 1396 icons for 6668 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -85,6 +85,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
 | Logos of Hibernate and Ktor in the Java plugins | 4 |
 | Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
+| Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -201,7 +202,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D74 (done) | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 43 | 77 |
 | D75 (done) | Java and build tools (1 of 3) | 39 | 91 |
 | D76 (done) | Java and build tools (2 of 3) | 36 | 78 |
-| D77 | Java and build tools (3 of 3) | 42 | 100 |
+| D77 (done) | Java and build tools (3 of 3) | 33 | 81 |
 | D78 | Spring | 22 | 37 |
 | D79 | JPA (1 of 2) | 26 | 51 |
 | D80 | JPA (2 of 2) | 26 | 57 |
@@ -3195,48 +3196,39 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D77: Java and build tools (3 of 3)
 
-- [ ] `/icons/mavenBind.svg`; also: `/icons/expui/mavenBind.svg`
-- [ ] `/icons/mavenBindChecksum.svg`; also: `/icons/expui/mavenBindChecksum.svg`
-- [ ] `/icons/mavenChecksum.svg`; also: `/icons/expui/mavenChecksum.svg`
-- [ ] `/icons/micronautLogo.svg`; also: `/icons/newui/micronautLogo.svg`
-- [ ] `/icons/microprofile.svg`
-- [ ] `/icons/newui/micronautInlay.svg` (12×12)
-- [ ] `/icons/nodes/lombokClass.svg`; also: `/icons/expui/nodes/lombokClass.svg`
-- [ ] `/icons/nodes/lombokField.svg`; also: `/icons/expui/nodes/lombokField.svg`
-- [ ] `/icons/nodes/lombokMethod.svg`; also: `/icons/expui/nodes/lombokMethod.svg`
-- [ ] `/icons/persistenceUnit.svg`; also: `/icons/newui/persistenceUnit.svg`, `/icons/javaee/persistenceUnit.svg`, `/icons/javaee/newui/persistenceUnit.svg`
-- [ ] `/icons/pointcut.svg`; also: `/icons/expui/pointcut.svg`
-- [ ] `/icons/projectReactor.svg`
-- [ ] `/icons/quarkus.svg`
-- [ ] `/icons/quarkusInlay.svg` (12×12)
-- [ ] `/icons/relationship.svg`; also: `/icons/newui/relationship.svg`, `/icons/javaee/persistenceRelationship.svg`, `/icons/javaee/newui/persistenceRelationship.svg`
-- [ ] `/icons/source-icon.svg`
-- [ ] `/icons/spring.svg`; also: `/icons/expui/spring.svg`, `/icons/spring-promo.svg`, `/icons/newui/spring-promo.svg`
-- [ ] `/icons/standardBasic.svg`; also: `/icons/attributeBasic.svg`, `/icons/newui/standardBasic.svg`, `/icons/newui/attributeBasic.svg`, `/icons/javaee/persistenceAttribute.svg`, `/icons/javaee/newui/persistenceAttribute.svg`
-- [ ] `/icons/to_arrow.svg`; also: `/icons/expui/toArrow.svg`
-- [ ] `/icons/toggleCycles.svg`
-- [ ] `/icons/toolWindowDsm.svg` (13×13)
-- [ ] `/icons/web/requestMapping.svg`; also: `/icons/web/newui/requestMapping.svg`; same name: `/icons/web/gutter/requestMapping.svg`
-- [ ] `/icons/web/webModule.svg`; also: `/icons/web/newui/webModule.svg`; same name: `/icons/web/gutter/webModule.svg`
-- [ ] `/icons/web/xmlService.svg`; also: `/icons/web/newui/xmlService.svg`
-- [ ] `/icons/web_artifact.svg`; also: `/icons/newui/webArtifact.svg`
-- [ ] `/images/childrenProjects.svg` (12×12); also: `/images/expui/build/mavenChildrenProjects.svg`
-- [ ] `/images/mavenIgnored.svg`; also: `/images/toolWindowMaven.svg`, `/images/executeMavenGoal.svg`, `/images/expui/build/mavenGoal.svg`, `/images/expui/toolwindow/maven.svg`, `/images/expui/fileTypes/mavenIgnored.svg`, `/images/expui/toolwindow/maven@20x20.svg`
-- [ ] `/images/mavenLoadChanges.svg`; also: `/images/expui/build/mavenLoadChanges.svg`
-- [ ] `/images/mavenModule.svg`; also: `/images/modulesClosed.svg`, `/images/profilesClosed.svg`, `/images/mavenRepoFolder.svg`, `/images/expui/build/mavenModule.svg`, `/images/expui/build/mavenProfiles.svg`
-- [ ] `/images/mavenPlugin.svg`; also: `/images/expui/build/mavenPlugin.svg`
-- [ ] `/images/parentProject.svg` (12×12); also: `/images/expui/build/mavenParentProjects.svg`
-- [ ] `/images/pluginGoal.svg`; also: `/images/mavenRepoRemote.svg`, `/images/expui/build/mavenPluginGoal.svg`
-- [ ] `/images/updateFolders.svg`; also: `/images/expui/build/updateFolders.svg`
-- [ ] `/resources/icons/beanValidation.svg`; also: `/resources/icons/constraintValidator.svg`, `/resources/icons/expui/constraintValidator.svg`; same name: `/resources/icons/gutter/beanValidation.svg`
-- [ ] `/resources/icons/bvToolWindow.svg` (13×13); also: `/resources/icons/expui/toolWindowBeanValidator.svg`, `/resources/icons/expui/toolWindowBeanValidator@20x20.svg`
-- [ ] `/resources/icons/constraintMappings.svg`; also: `/resources/icons/expui/constraintMappings.svg`
-- [ ] `/resources/icons/constraints.svg`; also: `/resources/icons/expui/constraints.svg`
-- [ ] `/resources/icons/fieldInXml.svg`; also: `/resources/icons/expui/fieldInXml.svg`
-- [ ] `/resources/icons/getterInXml.svg`; also: `/resources/icons/expui/getterInXml.svg`
-- [ ] `/resources/icons/libAnnotation.svg`; also: `/resources/icons/expui/libAnnotation.svg`
-- [ ] `/resources/icons/libValidator.svg`; also: `/resources/icons/expui/libValidator.svg`
-- [ ] `/resources/jboss.svg`
+- [x] `/icons/mavenBind.svg`; also: `/icons/expui/mavenBind.svg`
+- [x] `/icons/mavenBindChecksum.svg`; also: `/icons/expui/mavenBindChecksum.svg`
+- [x] `/icons/mavenChecksum.svg`; also: `/icons/expui/mavenChecksum.svg`
+- [x] `/icons/nodes/lombokClass.svg`; also: `/icons/expui/nodes/lombokClass.svg`
+- [x] `/icons/nodes/lombokField.svg`; also: `/icons/expui/nodes/lombokField.svg`
+- [x] `/icons/nodes/lombokMethod.svg`; also: `/icons/expui/nodes/lombokMethod.svg`
+- [x] `/icons/persistenceUnit.svg`; also: `/icons/newui/persistenceUnit.svg`, `/icons/javaee/persistenceUnit.svg`, `/icons/javaee/newui/persistenceUnit.svg`
+- [x] `/icons/pointcut.svg`; also: `/icons/expui/pointcut.svg`
+- [x] `/icons/relationship.svg`; also: `/icons/newui/relationship.svg`, `/icons/javaee/persistenceRelationship.svg`, `/icons/javaee/newui/persistenceRelationship.svg`
+- [x] `/icons/source-icon.svg`
+- [x] `/icons/standardBasic.svg`; also: `/icons/attributeBasic.svg`, `/icons/newui/standardBasic.svg`, `/icons/newui/attributeBasic.svg`, `/icons/javaee/persistenceAttribute.svg`, `/icons/javaee/newui/persistenceAttribute.svg`
+- [x] `/icons/to_arrow.svg`; also: `/icons/expui/toArrow.svg`
+- [x] `/icons/toggleCycles.svg`
+- [x] `/icons/toolWindowDsm.svg` (13×13)
+- [x] `/icons/web/requestMapping.svg`; also: `/icons/web/newui/requestMapping.svg`; same name: `/icons/web/gutter/requestMapping.svg`
+- [x] `/icons/web/webModule.svg`; also: `/icons/web/newui/webModule.svg`; same name: `/icons/web/gutter/webModule.svg`
+- [x] `/icons/web/xmlService.svg`; also: `/icons/web/newui/xmlService.svg`
+- [x] `/icons/web_artifact.svg`; also: `/icons/newui/webArtifact.svg`
+- [x] `/images/childrenProjects.svg` (12×12); also: `/images/expui/build/mavenChildrenProjects.svg`
+- [x] `/images/mavenLoadChanges.svg`; also: `/images/expui/build/mavenLoadChanges.svg`
+- [x] `/images/mavenModule.svg`; also: `/images/modulesClosed.svg`, `/images/profilesClosed.svg`, `/images/mavenRepoFolder.svg`, `/images/expui/build/mavenModule.svg`, `/images/expui/build/mavenProfiles.svg`
+- [x] `/images/mavenPlugin.svg`; also: `/images/expui/build/mavenPlugin.svg`
+- [x] `/images/parentProject.svg` (12×12); also: `/images/expui/build/mavenParentProjects.svg`
+- [x] `/images/pluginGoal.svg`; also: `/images/mavenRepoRemote.svg`, `/images/expui/build/mavenPluginGoal.svg`
+- [x] `/images/updateFolders.svg`; also: `/images/expui/build/updateFolders.svg`
+- [x] `/resources/icons/beanValidation.svg`; also: `/resources/icons/constraintValidator.svg`, `/resources/icons/expui/constraintValidator.svg`; same name: `/resources/icons/gutter/beanValidation.svg`
+- [x] `/resources/icons/bvToolWindow.svg` (13×13); also: `/resources/icons/expui/toolWindowBeanValidator.svg`, `/resources/icons/expui/toolWindowBeanValidator@20x20.svg`
+- [x] `/resources/icons/constraintMappings.svg`; also: `/resources/icons/expui/constraintMappings.svg`
+- [x] `/resources/icons/constraints.svg`; also: `/resources/icons/expui/constraints.svg`
+- [x] `/resources/icons/fieldInXml.svg`; also: `/resources/icons/expui/fieldInXml.svg`
+- [x] `/resources/icons/getterInXml.svg`; also: `/resources/icons/expui/getterInXml.svg`
+- [x] `/resources/icons/libAnnotation.svg`; also: `/resources/icons/expui/libAnnotation.svg`
+- [x] `/resources/icons/libValidator.svg`; also: `/resources/icons/expui/libValidator.svg`
 
 ## D78: Spring
 
