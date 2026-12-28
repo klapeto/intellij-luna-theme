@@ -31,6 +31,49 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D63, Docker, Kubernetes and cloud 2 of 3: 15 icons, 41 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D63"
+- **New designs, 14:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/ship-wheel-blue`, `objects/ship-wheel-blue-error`, `objects/ship-wheel-off`, `mime/json-wheel`, `mime/json-wheel-blue`, `mime/list-wheel`, `objects/cube-warning`, `objects/cube-resize`, `devices/server-clock`, `devices/server-warning`, `devices/server-go-off`, `actions/edit/copy-off`, `actions/network/chain`, `apps/console-show`. The sister's plain `objects/cube` is not here yet: it is meant for the pods of D64.
+- **Corner mark, 1:** `emblems/ball-mark-left`, from the sister's `actions/system/notification-progress-inactive`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, to the lower left: crisp on the three pages, blurred elsewhere. None in `cube-resize`, where it would fall beside the cube.
+- **Choices:** Kubernetes is the ship's wheel in blue, Helm the one in wood; the object, not the logo. A pod is a cube, as in the IDE. A container that did not start is a server with a warning, a short-lived one a server with a clock, running or stopped. The faint "invisible" icons are grey. Kustomize shows a configuration file instead of its "K". Limits are the speedometer, jobs the build icon, as the IDE shows a hammer for both.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/build/build`: `/icons/jobs.svg`, `/icons/newui/jobs.svg`
+  - `actions/debug/bug`: `/icons/newui/blankStateDebug.svg`
+  - `actions/edit/copy-off`: `/icons/newui/copyInvisible.svg`
+  - `actions/network/chain`: `/icons/helmRequirementsYaml.svg`, `/icons/newui/helmRequirements.svg`
+  - `actions/network/server-deploy`: `/icons/newui/deployment.svg`
+  - `actions/refresh/refresh-arrows`: `/icons/helmUpdateGutter.svg`
+  - `actions/tag/tag`: `/icons/labelsGutter.svg`
+  - `apps/console-show`: `/icons/newui/consoleCommand.svg`
+  - `devices/server-clock`: `/icons/newui/ephemeralContainer.svg`, `/icons/newui/ephemeralStoppedContainer.svg`
+  - `devices/server-go`: `/icons/newui/blankStateForwardPorts.svg`
+  - `devices/server-go-off`: `/icons/newui/forwardPortsInvisible.svg`
+  - `devices/server-warning`: `/icons/newui/failedContainer.svg`
+  - `emblems/ball-mark-left`: `/icons/namespacedMark.svg`, `/icons/newui/namespacedMark.svg`
+  - `emblems/error-mark-bottom`: `/icons/newui/failedScaled.svg`
+  - `mime/config-file`: `/icons/kustomize.svg`, `/icons/newui/kustomize.svg`
+  - `mime/document-plugin`: `/icons/newui/customResourceDefinitionNamespace.svg`
+  - `mime/json-wheel`: `/icons/helmValuesSchemaJson.svg`, `/icons/newui/helmValuesSchemaJson.svg`
+  - `mime/json-wheel-blue`: `/icons/kubernetes_J.svg`, `/icons/newui/kubernetesJ.svg`
+  - `mime/list-file`: `/icons/newui/blankStateShowLogs.svg`
+  - `mime/list-wheel`: `/icons/helmValues.svg`, `/icons/newui/helmValues.svg`
+  - `network/globe-transfer`: `/icons/ingress.svg`, `/icons/newui/ingress.svg`
+  - `network/web-server`: `/icons/newui/endpoints.svg`
+  - `objects/cube-resize`: `/icons/newui/horizontalPodAutoscaler.svg`
+  - `objects/cube-warning`: `/icons/newui/failedPod.svg`
+  - `objects/database`: `/icons/newui/blankStateDataBase.svg`
+  - `objects/ship-wheel-blue`: `/icons/kubernetes_Y.svg`, `/icons/newui/kubernetesY.svg`, `/icons/expui/minikube.svg`
+  - `objects/ship-wheel-blue-error`: `/icons/newui/clusterError.svg`
+  - `objects/ship-wheel-off`: `/icons/helmUndeployable.svg`, `/icons/newui/helmUndeployable.svg`
+  - `objects/speedometer`: `/icons/newui/limits.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D62, Docker, Kubernetes and cloud 1 of 3: 14 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

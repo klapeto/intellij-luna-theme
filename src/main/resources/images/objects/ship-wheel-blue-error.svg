@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/ship-wheel-blue-error.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back9-wheel27-wheel2-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 43.994 -0.505 A 2.5 2.5 0 0 0 41.51 2.162 L 42.268 14.319 C 37.927 15.259 33.869 16.98 30.251 19.316 L 22.18 10.163 A 2.5 2.5 0 0 0 20.383 9.321 A 2.5 2.5 0 0 0 18.53 10.051 L 10.051 18.53 A 2.5 2.5 0 0 0 10.163 22.18 L 19.316 30.251 C 16.98 33.869 15.259 37.927 14.319 42.268 L 2.162 41.51 A 2.5 2.5 0 0 0 -0.505 43.994 L -0.505 55.997 A 2.5 2.5 0 0 0 2.162 58.495 L 14.319 57.737 C 15.258 62.074 16.983 66.139 19.316 69.754 L 10.163 77.825 A 2.5 2.5 0 0 0 10.051 81.461 L 18.53 89.954 A 2.5 2.5 0 0 0 22.18 89.828 L 30.251 80.689 C 33.869 83.025 37.927 84.732 42.268 85.672 L 41.51 97.843 A 2.5 2.5 0 0 0 43.994 100.496 L 55.997 100.496 A 2.5 2.5 0 0 0 58.495 97.843 L 57.737 85.672 C 62.078 84.732 66.136 83.025 69.754 80.689 L 77.825 89.828 A 2.5 2.5 0 0 0 81.461 89.954 L 89.954 81.461 A 2.5 2.5 0 0 0 89.828 77.825 L 80.689 69.754 C 83.025 66.136 84.732 62.078 85.672 57.737 L 97.843 58.495 A 2.5 2.5 0 0 0 100.496 55.997 L 100.496 43.994 A 2.5 2.5 0 0 0 97.843 41.51 L 85.672 42.268 C 84.732 37.927 83.025 33.869 80.689 30.251 L 89.828 22.18 A 2.5 2.5 0 0 0 89.954 18.53 L 81.461 10.051 A 2.5 2.5 0 0 0 79.622 9.321 A 2.5 2.5 0 0 0 77.825 10.163 L 69.754 19.316 L 69.74 19.316 C 66.124 16.983 62.074 15.258 57.737 14.319 L 58.495 2.162 A 2.5 2.5 0 0 0 55.997 -0.505 L 43.994 -0.505 z M 45.749 33.017 L 45.749 39.741 L 40.99 34.982 C 42.451 34.107 44.049 33.438 45.749 33.017 z M 54.256 33.017 C 55.956 33.438 57.554 34.107 59.015 34.982 L 54.256 39.741 L 54.256 33.017 z M 34.982 40.99 L 39.741 45.749 L 33.017 45.749 C 33.438 44.049 34.107 42.451 34.982 40.99 z M 65.023 40.99 C 65.898 42.451 66.567 44.049 66.988 45.749 L 60.264 45.749 L 65.023 40.99 z M 33.017 54.256 L 39.741 54.256 L 34.982 59.015 C 34.107 57.554 33.438 55.956 33.017 54.256 z M 60.264 54.256 L 66.988 54.256 C 66.567 55.956 65.898 57.554 65.023 59.015 L 60.264 54.256 z M 45.749 60.264 L 45.749 66.988 C 44.049 66.567 42.451 65.898 40.99 65.023 L 45.749 60.264 z M 54.256 60.264 L 59.015 65.023 C 57.554 65.898 55.956 66.567 54.256 66.988 L 54.256 60.264 z " transform="translate(7.0000,7.0000) scale(0.92756,0.92756) translate(-7.5467,-7.5467) translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)" />
+  </clipPath>
+  <linearGradient id="front10-error24-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="front10-error24-stop1047" />
+   <stop id="front10-error24-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="front10-error24-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="front10-error24-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#front10-error24-linearGradient1053" id="front10-error24-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.0000,7.0000) scale(0.92756,0.92756) translate(-7.5467,-7.5467)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)">
+       <path d="M82.00 45.00 L98.00 44.00 L98.00 56.00 L82.00 55.00 z M76.16 69.09 L88.18 79.70 L79.70 88.18 L69.09 76.16 z M55.00 82.00 L56.00 98.00 L44.00 98.00 L45.00 82.00 z M30.91 76.16 L20.30 88.18 L11.82 79.70 L23.84 69.09 z M18.00 55.00 L2.00 56.00 L2.00 44.00 L18.00 45.00 z M23.84 30.91 L11.82 20.30 L20.30 11.82 L30.91 23.84 z M45.00 18.00 L44.00 2.00 L56.00 2.00 L55.00 18.00 z M69.09 23.84 L79.70 11.82 L88.18 20.30 L76.16 30.91 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M50.00 47.50 L72.00 47.50 L72.00 52.50 L50.00 52.50 z M51.77 48.23 L67.32 63.79 L63.79 67.32 L48.23 51.77 z M52.50 50.00 L52.50 72.00 L47.50 72.00 L47.50 50.00 z M51.77 51.77 L36.21 67.32 L32.68 63.79 L48.23 48.23 z M50.00 52.50 L28.00 52.50 L28.00 47.50 L50.00 47.50 z M48.23 51.77 L32.68 36.21 L36.21 32.68 L51.77 48.23 z M47.50 50.00 L47.50 28.00 L52.50 28.00 L52.50 50.00 z M48.23 48.23 L63.79 32.68 L67.32 36.21 L51.77 51.77 z" style="fill:#000000;stroke:#000000;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M16 50 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 z M30 50 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0 z" style="fill:#000000;stroke:#000000;stroke-width:5;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.2500,11.2500) scale(0.16652,0.16652) translate(-22.5200,-22.5200)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+       <circle cx="135.4584" cy="119.19077" r="100.98163" style="fill:#000000;stroke-width:25.196;stroke-linecap:round;fill-rule:evenodd" />
+       <clipPath>
+        <use xlink:href="#front10-error24-path855" style="fill:#000000" />
+       </clipPath>
+       <path d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" style="fill:#000000;stroke-width:190.545;stroke-linecap:round;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-wheel">
+   <g transform="translate(7.0000,7.0000) scale(0.92756,0.92756) translate(-7.5467,-7.5467)">
+    <g id="back9-wheel27-wheel">
+     <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-50.0000)">
+      <path d="M82.00 45.00 L98.00 44.00 L98.00 56.00 L82.00 55.00 z M76.16 69.09 L88.18 79.70 L79.70 88.18 L69.09 76.16 z M55.00 82.00 L56.00 98.00 L44.00 98.00 L45.00 82.00 z M30.91 76.16 L20.30 88.18 L11.82 79.70 L23.84 69.09 z M18.00 55.00 L2.00 56.00 L2.00 44.00 L18.00 45.00 z M23.84 30.91 L11.82 20.30 L20.30 11.82 L30.91 23.84 z M45.00 18.00 L44.00 2.00 L56.00 2.00 L55.00 18.00 z M69.09 23.84 L79.70 11.82 L88.18 20.30 L76.16 30.91 z" style="fill:url(#back9-wheel27-wheel2-a);stroke:#003399;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M50.00 47.50 L72.00 47.50 L72.00 52.50 L50.00 52.50 z M51.77 48.23 L67.32 63.79 L63.79 67.32 L48.23 51.77 z M52.50 50.00 L52.50 72.00 L47.50 72.00 L47.50 50.00 z M51.77 51.77 L36.21 67.32 L32.68 63.79 L48.23 48.23 z M50.00 52.50 L28.00 52.50 L28.00 47.50 L50.00 47.50 z M48.23 51.77 L32.68 36.21 L36.21 32.68 L51.77 48.23 z M47.50 50.00 L47.50 28.00 L52.50 28.00 L52.50 50.00 z M48.23 48.23 L63.79 32.68 L67.32 36.21 L51.77 51.77 z" style="fill:url(#back9-wheel27-wheel2-a);stroke:#003399;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M16 50 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 z M30 50 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0 z" style="fill:url(#back9-wheel27-wheel2-a);fill-rule:evenodd;stroke:#003399;stroke-width:5" />
+      <path d="M42 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 z" style="fill:#ffcc00;stroke:#003399;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 133.549 0.001 A 121 121 0 0 0 12.569 120.981 A 121 121 0 0 0 133.549 242.025 A 121 121 0 0 0 254.593 120.981 A 121 121 0 0 0 133.549 0.001 z " transform="translate(-0.5,0.4) translate(11.2500,11.2500) scale(0.16652,0.16652) translate(-22.5200,-22.5200) translate(-12.567709) matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front10-error">
+   <g transform="translate(11.2500,11.2500) scale(0.16652,0.16652) translate(-22.5200,-22.5200)">
+    <g id="front10-error24-layer1" transform="translate(-12.567709)">
+     <g id="front10-error24-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+      <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="front10-error24-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+      <clipPath id="front10-error24-shadow-clip1">
+       <use xlink:href="#front10-error24-path855" />
+      </clipPath>
+      <g clip-path="url(#front10-error24-shadow-clip1)" />
+      <path id="front10-error24-path884-4" style="fill:url(#front10-error24-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

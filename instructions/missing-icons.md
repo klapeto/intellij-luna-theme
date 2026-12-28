@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1260 icons for 5842 IDE paths. The number of D designs is an upper limit: many
+Already done: 1275 icons for 5883 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -176,7 +176,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D60 (done) | ReSharper: common, inspections and services (10 of 11) | 41 | 54 |
 | D61 (done) | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
 | D62 (done) | Docker, Kubernetes and cloud (1 of 3) | 29 | 61 |
-| D63 | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
+| D63 (done) | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
 | D64 | Docker, Kubernetes and cloud (3 of 3) | 31 | 49 |
 | D65 | C, C++ and embedded (1 of 3) | 31 | 58 |
 | D66 | C, C++ and embedded (2 of 3) | 31 | 47 |
@@ -2722,37 +2722,37 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D63: Docker, Kubernetes and cloud (2 of 3)
 
-- [ ] `/icons/helmRequirementsYaml.svg`; also: `/icons/newui/helmRequirements.svg`
-- [ ] `/icons/helmUndeployable.svg`; also: `/icons/newui/helmUndeployable.svg`
-- [ ] `/icons/helmUpdateGutter.svg` (12×12)
-- [ ] `/icons/helmValues.svg`; also: `/icons/newui/helmValues.svg`
-- [ ] `/icons/helmValuesSchemaJson.svg`; also: `/icons/newui/helmValuesSchemaJson.svg`
-- [ ] `/icons/ingress.svg`; also: `/icons/newui/ingress.svg`
-- [ ] `/icons/jobs.svg`; also: `/icons/newui/jobs.svg`
-- [ ] `/icons/kubernetes_J.svg`; also: `/icons/newui/kubernetesJ.svg`
-- [ ] `/icons/kubernetes_Y.svg`; also: `/icons/newui/kubernetesY.svg`
-- [ ] `/icons/kustomize.svg`; also: `/icons/newui/kustomize.svg`
-- [ ] `/icons/labelsGutter.svg` (12×12)
-- [ ] `/icons/expui/minikube.svg`
-- [ ] `/icons/namespacedMark.svg`; also: `/icons/newui/namespacedMark.svg`
-- [ ] `/icons/newui/blankStateDataBase.svg`
-- [ ] `/icons/newui/blankStateDebug.svg`
-- [ ] `/icons/newui/blankStateForwardPorts.svg`
-- [ ] `/icons/newui/blankStateShowLogs.svg`
-- [ ] `/icons/newui/clusterError.svg`
-- [ ] `/icons/newui/consoleCommand.svg`
-- [ ] `/icons/newui/copyInvisible.svg`
-- [ ] `/icons/newui/customResourceDefinitionNamespace.svg`
-- [ ] `/icons/newui/deployment.svg`
-- [ ] `/icons/newui/endpoints.svg`
-- [ ] `/icons/newui/ephemeralContainer.svg`
-- [ ] `/icons/newui/ephemeralStoppedContainer.svg`
-- [ ] `/icons/newui/failedContainer.svg`
-- [ ] `/icons/newui/failedPod.svg`
-- [ ] `/icons/newui/failedScaled.svg`
-- [ ] `/icons/newui/forwardPortsInvisible.svg`
-- [ ] `/icons/newui/horizontalPodAutoscaler.svg`
-- [ ] `/icons/newui/limits.svg`
+- [x] `/icons/helmRequirementsYaml.svg`; also: `/icons/newui/helmRequirements.svg`
+- [x] `/icons/helmUndeployable.svg`; also: `/icons/newui/helmUndeployable.svg`
+- [x] `/icons/helmUpdateGutter.svg` (12×12)
+- [x] `/icons/helmValues.svg`; also: `/icons/newui/helmValues.svg`
+- [x] `/icons/helmValuesSchemaJson.svg`; also: `/icons/newui/helmValuesSchemaJson.svg`
+- [x] `/icons/ingress.svg`; also: `/icons/newui/ingress.svg`
+- [x] `/icons/jobs.svg`; also: `/icons/newui/jobs.svg`
+- [x] `/icons/kubernetes_J.svg`; also: `/icons/newui/kubernetesJ.svg`
+- [x] `/icons/kubernetes_Y.svg`; also: `/icons/newui/kubernetesY.svg`
+- [x] `/icons/kustomize.svg`; also: `/icons/newui/kustomize.svg`
+- [x] `/icons/labelsGutter.svg` (12×12)
+- [x] `/icons/expui/minikube.svg`
+- [x] `/icons/namespacedMark.svg`; also: `/icons/newui/namespacedMark.svg`
+- [x] `/icons/newui/blankStateDataBase.svg`
+- [x] `/icons/newui/blankStateDebug.svg`
+- [x] `/icons/newui/blankStateForwardPorts.svg`
+- [x] `/icons/newui/blankStateShowLogs.svg`
+- [x] `/icons/newui/clusterError.svg`
+- [x] `/icons/newui/consoleCommand.svg`
+- [x] `/icons/newui/copyInvisible.svg`
+- [x] `/icons/newui/customResourceDefinitionNamespace.svg`
+- [x] `/icons/newui/deployment.svg`
+- [x] `/icons/newui/endpoints.svg`
+- [x] `/icons/newui/ephemeralContainer.svg`
+- [x] `/icons/newui/ephemeralStoppedContainer.svg`
+- [x] `/icons/newui/failedContainer.svg`
+- [x] `/icons/newui/failedPod.svg`
+- [x] `/icons/newui/failedScaled.svg`
+- [x] `/icons/newui/forwardPortsInvisible.svg`
+- [x] `/icons/newui/horizontalPodAutoscaler.svg`
+- [x] `/icons/newui/limits.svg`
 
 ## D64: Docker, Kubernetes and cloud (3 of 3)
 
