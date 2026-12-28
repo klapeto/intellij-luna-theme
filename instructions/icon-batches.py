@@ -71,6 +71,7 @@ LEFT_OUT = [
     ('Logos of JetBrains, Junie, Megachat and OpenCode', r'^/icons/((expui/)?jetBrains|jetBrainsGray|junie|junieGray|JunieIcon|megachat(@20x20)?|opencode(Gray)?)\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
     ('Logos of JetBrains and ReSharper in Rider', r'^/resharper/(AIChat/(JBLogo16|ReSharper16x16)|Common/ReSharperLogo|Services/ReSharperServices16x16)\.svg$'),
+    ('Logos of Noesis, .NET Aspire and Unity', r'^/(expui/)?(icons/(Logo/(expui/)?Noesis|(expui/)?(service|runConfig)Aspire)|rider/(expui/)?templates/TemplateAspire|resharper/(expui/)?(Logo/Unity|PsiSymbols/UnityHint|UnityGutter/UnityLogo|UnityFileType/FileUnity|Toolbar/UnityToolbar(Connected|Disconnected)?))(@20x20)?\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]

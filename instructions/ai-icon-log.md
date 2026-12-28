@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D37, Rider 1 of 6: 11 icons, 85 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D37"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/fs-source-file`, `fs-script-file`, `fs-signature-file`, `assembly-file-link`, `event-file`, `objects/database-publish`, `objects/ball-axes`, `actions/code/projects`, `places/folder-assembly`.
+- **Pictures the sister already had, 2:** `mime/application-x-gdscript`, `preferences/preferences-desktop-animations`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the blue internal shadow on the file pages, a blurred one under the arrow, the front window and the page on the folder. The three lines of `ball-axes` follow the sister.
+- **Choices:** column types of tables show the check box (true or false), the number, the cube (object), the text box and the clock. The hammer of context actions is the tools icon, because `build` has no hammer here. "dotnet watch" is the eye, as in the IDE. T4 is a text template and shows the page with braces instead of its letters. Unity: assembly definitions are the page with the chip, a prefab the blue cube, an asset the green one, a component the three blocks, an animation controller the hierarchy, a meta file the tag. RenderDoc, which captures frames, shows the screen capture.
+- **Left out:** the logos of Noesis, .NET Aspire and Unity, 28 paths.
+- **Mapped:**
+  - `actions/code/hierarchy`: `/resharper/UnityFileType/FileAnimatorController.svg`, `/expui/resharper/UnityFileType/FileAnimatorController.svg`
+  - `actions/code/module`: `/resharper/UnityObjectType/UnityComponent.svg`, `/expui/resharper/UnityObjectType/UnityComponent.svg`
+  - `actions/code/package`: `/resharper/UnityObjectType/UnityPackages.svg`, `/unityIcons/Explorer/UnityPackageDependency.svg`, `/expui/resharper/UnityObjectType/UnityPackages.svg`, `/expui/unityIcons/Explorer/UnityPackageDependency.svg`
+  - `actions/code/projects`: `/resharper/ProjectModel/SharedProject.svg`, `/rider/templates/TemplateSharedProject.svg`, `/resharper/expui/ProjectModel/SharedProject.svg`, `/rider/expui/templates/TemplateSharedProject.svg`
+  - `actions/code/refactor-code`: `/icons/RefactorThis(RiderDay).svg`, `/rider/actions/refactoringBulb.svg`, `/resharper/Refactorings/RefactorThis.svg`, `/rider/expui/actions/refactoringBulb.svg`, `/resharper/expui/Refactorings/RefactorThis.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`
+  - `actions/code/text-box`: `/icons/columnTypes/stringType.svg`, `/rider/debugger/table_view_stringType.svg`
+  - `actions/code/variable`: `/icons/columnTypes/objectType.svg`, `/rider/debugger/table_view_objectType.svg`, `/resharper/UnityFileType/FileUnityPrefab.svg`, `/expui/resharper/UnityFileType/FileUnityPrefab.svg`
+  - `actions/draw/draw-number`: `/icons/columnTypes/numericType.svg`, `/rider/debugger/table_view_numericType.svg`
+  - `actions/layout/checkbox`: `/icons/columnTypes/boolType.svg`, `/rider/debugger/table_view_boolType.svg`
+  - `actions/symbols/eye`: `/icons/runConfiguration.svg`
+  - `actions/tag/tag`: `/resharper/UnityFileType/FileUnityMeta.svg`, `/expui/resharper/UnityFileType/FileUnityMeta.svg`
+  - `actions/test/unit-test`: `/resharper/UnityFileType/FileUnityAsset.svg`, `/expui/resharper/UnityFileType/FileUnityAsset.svg`
+  - `actions/text/hash-sign`: `/resharper/Ungrouped/T4Entity.svg`
+  - `actions/window/window`: `/resharper/DpaCore/Process.svg`, `/resharper/expui/DpaCore/Process.svg`, `/rider/inspections/issueGroupProject.svg`, `/rider/expui/inspections/issueGroupProject.svg`
+  - `apps/console`: `/icons/welcome/welcomeTerminal.svg`
+  - `apps/screenshot`: `/icons/toolWindowRenderdoc.svg`, `/icons/expui/toolWindowRenderdoc.svg`, `/icons/expui/toolWindowRenderdoc@20x20.svg`
+  - `mime/application-x-gdscript`: `/icons/GDScript.svg`
+  - `mime/assembly-file`: `/resharper/UnityFileType/Asmdef.svg`, `/expui/resharper/UnityFileType/Asmdef.svg`, `/resharper/UnityFileType/UsageAsmdef.svg`, `/expui/resharper/UnityFileType/UsageAsmdef.svg`
+  - `mime/assembly-file-link`: `/resharper/UnityFileType/Asmref.svg`, `/expui/resharper/UnityFileType/Asmref.svg`
+  - `mime/database-file`: `/resharper/DatabaseProjects/TemplateDatabaseFile.svg`, `/resharper/expui/DatabaseProjects/TemplateDatabaseFile.svg`
+  - `mime/event-file`: `/resharper/UnityFileType/InputActions.svg`, `/expui/resharper/UnityFileType/InputActions.svg`, `/resharper/UnityFileType/UsageInputActions.svg`, `/expui/resharper/UnityFileType/UsageInputActions.svg`
+  - `mime/fs-script-file`: `/icons/FsharpScript.svg`, `/expui/icons/FsharpScript.svg`, `/resharper/ProjectModel/FsharpScript.svg`, `/resharper/expui/ProjectModel/FsharpScript.svg`
+  - `mime/fs-signature-file`: `/icons/FsharpSignature.svg`, `/expui/icons/FsharpSignature.svg`, `/resharper/ProjectModel/FsharpSignature.svg`, `/resharper/expui/ProjectModel/FsharpSignature.svg`
+  - `mime/fs-source-file`: `/icons/Fsharp.svg`, `/expui/icons/Fsharp.svg`, `/resharper/ProjectModel/Fsharp.svg`, `/resharper/expui/ProjectModel/Fsharp.svg`
+  - `mime/mustache-file`: `/resharper/Ungrouped/T4.svg`
+  - `objects/ball-axes`: `/resharper/UnityObjectType/UnityGameObject.svg`, `/expui/resharper/UnityObjectType/UnityGameObject.svg`
+  - `objects/clock`: `/icons/columnTypes/temporalType.svg`, `/rider/debugger/table_view_dateTimeType.svg`
+  - `objects/database-publish`: `/resharper/DatabaseProjects/TemplatePublishDatabaseFile.svg`, `/resharper/expui/DatabaseProjects/TemplatePublishDatabaseFile.svg`
+  - `objects/tools`: `/icons/ContextAction(RiderLight).svg`, `/rider/actions/realIntentionBulb.svg`, `/icons/themes/light/ContextAction.svg`, `/rider/expui/actions/realIntentionBulb.svg`
+  - `places/folder-assembly`: `/resharper/UnityFileType/AsmdefPackage.svg`, `/expui/resharper/UnityFileType/AsmdefPackage.svg`
+  - `places/package-folder`: `/resharper/UnityFileType/FolderPackageReferenced.svg`, `/expui/resharper/UnityFileType/FolderPackageReferenced.svg`
+  - `preferences/preferences-desktop-animations`: `/resharper/UnityFileType/FileAnimationClip.svg`, `/expui/resharper/UnityFileType/FileAnimationClip.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D36, AI Assistant 5 of 5: 48 mappings — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

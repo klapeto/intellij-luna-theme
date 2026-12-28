@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 969 icons for 3997 IDE paths. The number of D designs is an upper limit: many
+Already done: 980 icons for 4082 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of Noesis, .NET Aspire and Unity | 28 |
 | Logos of JetBrains and ReSharper in Rider | 4 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
@@ -140,7 +141,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D34 (done) | AI Assistant and Air (3 of 5) | 38 | 49 |
 | D35 (done) | AI Assistant and Air (4 of 5) | 41 | 50 |
 | D36 (done) | AI Assistant and Air (5 of 5) | 39 | 48 |
-| D37 | Rider (1 of 6) | 40 | 113 |
+| D37 (done) | Rider (1 of 6) | 35 | 85 |
 | D38 | Rider (2 of 6) | 41 | 71 |
 | D39 | Rider (3 of 6) | 42 | 69 |
 | D40 | Rider (4 of 6) | 41 | 84 |
@@ -1611,46 +1612,41 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D37: Rider (1 of 6)
 
-- [ ] `/icons/columnTypes/boolType.svg`; also: `/rider/debugger/table_view_boolType.svg`
-- [ ] `/icons/columnTypes/numericType.svg`; also: `/rider/debugger/table_view_numericType.svg`
-- [ ] `/icons/columnTypes/objectType.svg`; also: `/rider/debugger/table_view_objectType.svg`
-- [ ] `/icons/columnTypes/stringType.svg`; also: `/rider/debugger/table_view_stringType.svg`
-- [ ] `/icons/columnTypes/temporalType.svg`; also: `/rider/debugger/table_view_dateTimeType.svg`
-- [ ] `/icons/ContextAction(RiderLight).svg`; also: `/rider/actions/realIntentionBulb.svg`, `/icons/themes/light/ContextAction.svg`, `/rider/expui/actions/realIntentionBulb.svg`
-- [ ] `/icons/Fsharp.svg`; also: `/expui/icons/Fsharp.svg`, `/resharper/ProjectModel/Fsharp.svg`, `/resharper/expui/ProjectModel/Fsharp.svg`
-- [ ] `/icons/FsharpScript.svg`; also: `/expui/icons/FsharpScript.svg`, `/resharper/ProjectModel/FsharpScript.svg`, `/resharper/expui/ProjectModel/FsharpScript.svg`
-- [ ] `/icons/FsharpSignature.svg` (16×16.08); also: `/expui/icons/FsharpSignature.svg`, `/resharper/ProjectModel/FsharpSignature.svg`, `/resharper/expui/ProjectModel/FsharpSignature.svg`
-- [ ] `/icons/GDScript.svg`
-- [ ] `/icons/Logo/Noesis.svg`; also: `/icons/Logo/expui/Noesis.svg`
-- [ ] `/icons/RefactorThis(RiderDay).svg`; also: `/rider/actions/refactoringBulb.svg`, `/resharper/Refactorings/RefactorThis.svg`, `/rider/expui/actions/refactoringBulb.svg`, `/resharper/expui/Refactorings/RefactorThis.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`
-- [ ] `/icons/runConfiguration.svg`
-- [ ] `/icons/serviceAspire.svg`; also: `/icons/runConfigAspire.svg`, `/icons/expui/serviceAspire.svg`, `/icons/expui/runConfigAspire.svg`, `/rider/templates/TemplateAspire.svg`, `/rider/expui/templates/TemplateAspire.svg`
-- [ ] `/icons/toolWindowRenderdoc.svg` (13×13); also: `/icons/expui/toolWindowRenderdoc.svg`, `/icons/expui/toolWindowRenderdoc@20x20.svg`
-- [ ] `/icons/welcome/welcomeTerminal.svg`
-- [ ] `/resharper/DatabaseProjects/TemplateDatabaseFile.svg`; also: `/resharper/expui/DatabaseProjects/TemplateDatabaseFile.svg`
-- [ ] `/resharper/DatabaseProjects/TemplatePublishDatabaseFile.svg`; also: `/resharper/expui/DatabaseProjects/TemplatePublishDatabaseFile.svg`
-- [ ] `/resharper/DpaCore/Process.svg`; also: `/resharper/expui/DpaCore/Process.svg`, `/rider/inspections/issueGroupProject.svg`, `/rider/expui/inspections/issueGroupProject.svg`
-- [ ] `/resharper/Logo/Unity.svg`; also: `/expui/resharper/Logo/Unity.svg`, `/resharper/expui/Logo/Unity.svg`, `/resharper/PsiSymbols/UnityHint.svg`, `/resharper/Toolbar/UnityToolbar.svg`, `/resharper/UnityGutter/UnityLogo.svg`, `/resharper/UnityFileType/FileUnity.svg`, `/expui/resharper/Toolbar/UnityToolbar.svg`, `/resharper/expui/PsiSymbols/UnityHint.svg`, `/resharper/expui/UnityGutter/UnityLogo.svg`, `/expui/resharper/UnityFileType/FileUnity.svg`, `/resharper/expui/UnityFileType/FileUnity.svg`, `/expui/resharper/Logo/Unity@20x20.svg`, `/expui/resharper/Toolbar/UnityToolbar@20x20.svg`
-- [ ] `/resharper/ProjectModel/SharedProject.svg`; also: `/rider/templates/TemplateSharedProject.svg`, `/resharper/expui/ProjectModel/SharedProject.svg`, `/rider/expui/templates/TemplateSharedProject.svg`
-- [ ] `/resharper/Toolbar/UnityToolbarConnected.svg`; also: `/expui/resharper/Toolbar/UnityToolbarConnected.svg`, `/expui/resharper/Toolbar/UnityToolbarConnected@20x20.svg`
-- [ ] `/resharper/Toolbar/UnityToolbarDisconnected.svg`; also: `/expui/resharper/Toolbar/UnityToolbarDisconnected.svg`, `/expui/resharper/Toolbar/UnityToolbarDisconnected@20x20.svg`
-- [ ] `/resharper/Ungrouped/T4.svg`
-- [ ] `/resharper/Ungrouped/T4Entity.svg`
-- [ ] `/resharper/UnityFileType/Asmdef.svg`; also: `/expui/resharper/UnityFileType/Asmdef.svg`
-- [ ] `/resharper/UnityFileType/AsmdefPackage.svg`; also: `/expui/resharper/UnityFileType/AsmdefPackage.svg`
-- [ ] `/resharper/UnityFileType/Asmref.svg`; also: `/expui/resharper/UnityFileType/Asmref.svg`
-- [ ] `/resharper/UnityFileType/FileAnimationClip.svg`; also: `/expui/resharper/UnityFileType/FileAnimationClip.svg`
-- [ ] `/resharper/UnityFileType/FileAnimatorController.svg`; also: `/expui/resharper/UnityFileType/FileAnimatorController.svg`
-- [ ] `/resharper/UnityFileType/FileUnityAsset.svg`; also: `/expui/resharper/UnityFileType/FileUnityAsset.svg`
-- [ ] `/resharper/UnityFileType/FileUnityMeta.svg`; also: `/expui/resharper/UnityFileType/FileUnityMeta.svg`
-- [ ] `/resharper/UnityFileType/FileUnityPrefab.svg`; also: `/expui/resharper/UnityFileType/FileUnityPrefab.svg`
-- [ ] `/resharper/UnityFileType/FolderPackageReferenced.svg`; also: `/expui/resharper/UnityFileType/FolderPackageReferenced.svg`
-- [ ] `/resharper/UnityFileType/InputActions.svg`; also: `/expui/resharper/UnityFileType/InputActions.svg`
-- [ ] `/resharper/UnityFileType/UsageAsmdef.svg`; also: `/expui/resharper/UnityFileType/UsageAsmdef.svg`
-- [ ] `/resharper/UnityFileType/UsageInputActions.svg`; also: `/expui/resharper/UnityFileType/UsageInputActions.svg`
-- [ ] `/resharper/UnityObjectType/UnityComponent.svg`; also: `/expui/resharper/UnityObjectType/UnityComponent.svg`
-- [ ] `/resharper/UnityObjectType/UnityGameObject.svg`; also: `/expui/resharper/UnityObjectType/UnityGameObject.svg`
-- [ ] `/resharper/UnityObjectType/UnityPackages.svg`; also: `/unityIcons/Explorer/UnityPackageDependency.svg`, `/expui/resharper/UnityObjectType/UnityPackages.svg`, `/expui/unityIcons/Explorer/UnityPackageDependency.svg`
+- [x] `/icons/columnTypes/boolType.svg`; also: `/rider/debugger/table_view_boolType.svg`
+- [x] `/icons/columnTypes/numericType.svg`; also: `/rider/debugger/table_view_numericType.svg`
+- [x] `/icons/columnTypes/objectType.svg`; also: `/rider/debugger/table_view_objectType.svg`
+- [x] `/icons/columnTypes/stringType.svg`; also: `/rider/debugger/table_view_stringType.svg`
+- [x] `/icons/columnTypes/temporalType.svg`; also: `/rider/debugger/table_view_dateTimeType.svg`
+- [x] `/icons/ContextAction(RiderLight).svg`; also: `/rider/actions/realIntentionBulb.svg`, `/icons/themes/light/ContextAction.svg`, `/rider/expui/actions/realIntentionBulb.svg`
+- [x] `/icons/Fsharp.svg`; also: `/expui/icons/Fsharp.svg`, `/resharper/ProjectModel/Fsharp.svg`, `/resharper/expui/ProjectModel/Fsharp.svg`
+- [x] `/icons/FsharpScript.svg`; also: `/expui/icons/FsharpScript.svg`, `/resharper/ProjectModel/FsharpScript.svg`, `/resharper/expui/ProjectModel/FsharpScript.svg`
+- [x] `/icons/FsharpSignature.svg` (16×16.08); also: `/expui/icons/FsharpSignature.svg`, `/resharper/ProjectModel/FsharpSignature.svg`, `/resharper/expui/ProjectModel/FsharpSignature.svg`
+- [x] `/icons/GDScript.svg`
+- [x] `/icons/RefactorThis(RiderDay).svg`; also: `/rider/actions/refactoringBulb.svg`, `/resharper/Refactorings/RefactorThis.svg`, `/rider/expui/actions/refactoringBulb.svg`, `/resharper/expui/Refactorings/RefactorThis.svg`, `/resharper/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`, `/resharper/expui/PsiFeaturesUnsorted/FuncZoneRefactoring.svg`
+- [x] `/icons/runConfiguration.svg`
+- [x] `/icons/toolWindowRenderdoc.svg` (13×13); also: `/icons/expui/toolWindowRenderdoc.svg`, `/icons/expui/toolWindowRenderdoc@20x20.svg`
+- [x] `/icons/welcome/welcomeTerminal.svg`
+- [x] `/resharper/DatabaseProjects/TemplateDatabaseFile.svg`; also: `/resharper/expui/DatabaseProjects/TemplateDatabaseFile.svg`
+- [x] `/resharper/DatabaseProjects/TemplatePublishDatabaseFile.svg`; also: `/resharper/expui/DatabaseProjects/TemplatePublishDatabaseFile.svg`
+- [x] `/resharper/DpaCore/Process.svg`; also: `/resharper/expui/DpaCore/Process.svg`, `/rider/inspections/issueGroupProject.svg`, `/rider/expui/inspections/issueGroupProject.svg`
+- [x] `/resharper/ProjectModel/SharedProject.svg`; also: `/rider/templates/TemplateSharedProject.svg`, `/resharper/expui/ProjectModel/SharedProject.svg`, `/rider/expui/templates/TemplateSharedProject.svg`
+- [x] `/resharper/Ungrouped/T4.svg`
+- [x] `/resharper/Ungrouped/T4Entity.svg`
+- [x] `/resharper/UnityFileType/Asmdef.svg`; also: `/expui/resharper/UnityFileType/Asmdef.svg`
+- [x] `/resharper/UnityFileType/AsmdefPackage.svg`; also: `/expui/resharper/UnityFileType/AsmdefPackage.svg`
+- [x] `/resharper/UnityFileType/Asmref.svg`; also: `/expui/resharper/UnityFileType/Asmref.svg`
+- [x] `/resharper/UnityFileType/FileAnimationClip.svg`; also: `/expui/resharper/UnityFileType/FileAnimationClip.svg`
+- [x] `/resharper/UnityFileType/FileAnimatorController.svg`; also: `/expui/resharper/UnityFileType/FileAnimatorController.svg`
+- [x] `/resharper/UnityFileType/FileUnityAsset.svg`; also: `/expui/resharper/UnityFileType/FileUnityAsset.svg`
+- [x] `/resharper/UnityFileType/FileUnityMeta.svg`; also: `/expui/resharper/UnityFileType/FileUnityMeta.svg`
+- [x] `/resharper/UnityFileType/FileUnityPrefab.svg`; also: `/expui/resharper/UnityFileType/FileUnityPrefab.svg`
+- [x] `/resharper/UnityFileType/FolderPackageReferenced.svg`; also: `/expui/resharper/UnityFileType/FolderPackageReferenced.svg`
+- [x] `/resharper/UnityFileType/InputActions.svg`; also: `/expui/resharper/UnityFileType/InputActions.svg`
+- [x] `/resharper/UnityFileType/UsageAsmdef.svg`; also: `/expui/resharper/UnityFileType/UsageAsmdef.svg`
+- [x] `/resharper/UnityFileType/UsageInputActions.svg`; also: `/expui/resharper/UnityFileType/UsageInputActions.svg`
+- [x] `/resharper/UnityObjectType/UnityComponent.svg`; also: `/expui/resharper/UnityObjectType/UnityComponent.svg`
+- [x] `/resharper/UnityObjectType/UnityGameObject.svg`; also: `/expui/resharper/UnityObjectType/UnityGameObject.svg`
+- [x] `/resharper/UnityObjectType/UnityPackages.svg`; also: `/unityIcons/Explorer/UnityPackageDependency.svg`, `/expui/resharper/UnityObjectType/UnityPackages.svg`, `/expui/unityIcons/Explorer/UnityPackageDependency.svg`
 
 ## D38: Rider (2 of 6)
 
