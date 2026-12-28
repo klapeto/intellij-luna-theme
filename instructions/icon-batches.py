@@ -70,6 +70,7 @@ LEFT_OUT = [
     ('Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf', r'^/icons/(agentSetup/clients/(air|cursor|githubCopilot|vscode|windsurf)|air(@20x20)?|claudeGray)\.svg$'),
     ('Logos of JetBrains, Junie, Megachat and OpenCode', r'^/icons/((expui/)?jetBrains|jetBrainsGray|junie|junieGray|JunieIcon|megachat(@20x20)?|opencode(Gray)?)\.svg$'),
     ('Logos of Claude and VS Code on folders, and dotUltimate', r'^/rider/(expui/)?(nodes/FolderClaude|fileTypes/folderVSCode|general/dotUltimate(@20x20)?)\.svg$'),
+    ('Logos of Angular, Apple and Blazor in Rider', r'^/rider/(expui/)?(runConfigurations/xamarinApple|templates/Template(Angular|AppleApp|Blazor))\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
     ('Logos of JetBrains and ReSharper in Rider', r'^/resharper/(AIChat/(JBLogo16|ReSharper16x16)|Common/ReSharperLogo|Services/ReSharperServices16x16)\.svg$'),
     ('Logos of Noesis, .NET Aspire and Unity', r'^/(expui/)?(icons/(Logo/(expui/)?Noesis|(expui/)?(service|runConfig)Aspire)|rider/(expui/)?templates/TemplateAspire|resharper/(expui/)?(Logo/Unity|PsiSymbols/UnityHint|UnityGutter/UnityLogo|UnityFileType/FileUnity|Toolbar/UnityToolbar(Connected|Disconnected)?))(@20x20)?\.svg$'),

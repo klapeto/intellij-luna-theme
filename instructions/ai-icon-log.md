@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D41, Rider 5 of 6: 15 icons, 75 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D41"
+- **New designs, 13:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/lambda`, `lambda-off`, `lambda-important`, `lambda-hourglass`, `lambda-hourglass-red`, `network/globe-gear`, `globe-upload`, `devices/cpu-bug`, `mime/binary-bug`, `objects/pencils-selected-two`, `pencils-selected-two-off`, `pencils-selected-all`, `pencils-selected-all-off`.
+- **Picture the sister already had, 1:** `devices/game-controller`, which has no 16 px drawing there and was scaled from its master.
+- **Corner mark, 1:** `emblems/lambda-mark`, from `lambda`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, to the lower left, where it shows: crisp on the page of `binary-bug`, blurred elsewhere.
+- **Choices:** Roslyn is an orange lambda, grey when off, with "!" for issues, with an hourglass while it updates, and red with an hourglass when both. Publishing is the globe: with an upward arrow for .NET, a user for a custom server, a gear for a publish profile, and `update`, a globe with the Windows flag, for IIS. Azure is the plain cloud. A core dump is the binary page or the chip with a ladybug. A remote Mono program is remote debugging. In a schema comparison a new object is the plus, a deleted one the delete sign, a changed one the green arrow.
+- **Left out:** the logos of Angular, Apple and Blazor, 8 paths.
+- **Mapped:**
+  - `actions/code/function-run`: `/rider/runConfigurations/staticMethod.svg`, `/rider/expui/runConfigurations/staticMethod.svg`
+  - `actions/code/lambda`: `/rider/roslyn/Roslyn.svg`, `/rider/expui/roslyn/Roslyn.svg`, `/rider/roslyn/RoslynStatus.svg`, `/rider/expui/roslyn/RoslynStatus.svg`
+  - `actions/code/lambda-hourglass`: `/rider/roslyn/RoslynStatusUpdate.svg`, `/rider/expui/roslyn/RoslynStatusUpdate.svg`
+  - `actions/code/lambda-hourglass-red`: `/rider/roslyn/RoslynStatusUpdateIssues.svg`, `/rider/expui/roslyn/RoslynStatusUpdateIssues.svg`
+  - `actions/code/lambda-important`: `/rider/roslyn/RoslynStatusIssues.svg`, `/rider/expui/roslyn/RoslynStatusIssues.svg`
+  - `actions/code/lambda-off`: `/rider/roslyn/RoslynStatusOff.svg`, `/rider/expui/roslyn/RoslynStatusOff.svg`
+  - `actions/code/stack-frame`: `/rider/stacktrace/Stacktrace.svg`
+  - `actions/debug/remote-debug`: `/rider/runConfigurations/monoRemote.svg`, `/rider/expui/runConfigurations/monoRemote.svg`
+  - `actions/edit/delete`: `/rider/schemaComparison/elementDelete.svg`, `/rider/expui/schemaComparison/elementDelete.svg`
+  - `actions/file/diagram-diff`: `/rider/schemaComparison/fileSchemaComp.svg`, `/rider/schemaComparison/fileDataTierApp.svg`, `/rider/expui/schemaComparison/fileSchemaComp.svg`, `/rider/expui/schemaComparison/fileDataTierApp.svg`
+  - `actions/file/diff`: `/rider/schemaComparison/compare.svg`, `/rider/expui/schemaComparison/compare.svg`
+  - `actions/network/globe-user`: `/rider/publish/publishCustomServer.svg`, `/rider/expui/publish/publishCustomServer.svg`
+  - `actions/symbols/add`: `/rider/schemaComparison/elementCreate.svg`, `/rider/expui/schemaComparison/elementCreate.svg`
+  - `actions/symbols/equal`: `/rider/schemaComparison/elementSame.svg`, `/rider/expui/schemaComparison/elementSame.svg`, `/rider/schemaComparison/showEqual.svg`, `/rider/expui/schemaComparison/showEqual.svg`
+  - `actions/symbols/question`: `/rider/schemaComparison/showUnsupported.svg`, `/rider/expui/schemaComparison/showUnsupported.svg`
+  - `actions/window/window-globe`: `/rider/runConfigurations/IISApplication.svg`, `/rider/expui/runConfigurations/IISApplication.svg`
+  - `apps/execute-program`: `/rider/runConfigurations/dotNetExecutable.svg`, `/rider/expui/runConfigurations/dotNetExecutable.svg`
+  - `devices/cellphone-android`: `/rider/runConfigurations/xamarinAndroid.svg`, `/rider/expui/runConfigurations/xamarinAndroid.svg`, `/rider/templates/TemplateAndroidApp.svg`, `/rider/expui/templates/TemplateAndroidApp.svg`
+  - `devices/cpu-bug`: `/rider/runConfigurations/coreDumpNative.svg`, `/rider/expui/runConfigurations/coreDumpNative.svg`
+  - `devices/game-controller`: `/rider/runConfigurations/Uproject.svg`, `/rider/expui/runConfigurations/Uproject.svg`
+  - `emblems/lambda-mark`: `/rider/roslyn/RoslynOverlay.svg`, `/rider/expui/roslyn/RoslynOverlay.svg`
+  - `emblems/upgrade`: `/rider/schemaComparison/elementUpdate.svg`, `/rider/expui/schemaComparison/elementUpdate.svg`
+  - `mime/application-x-designer`: `/rider/templates/formsApp.svg`, `/rider/expui/templates/formsApp.svg`
+  - `mime/binary-bug`: `/rider/runConfigurations/coreDumpDotNet.svg`, `/rider/expui/runConfigurations/coreDumpDotNet.svg`
+  - `mime/library`: `/rider/templates/TemplateClassLibrary.svg`, `/rider/expui/templates/TemplateClassLibrary.svg`
+  - `network/cloud`: `/rider/publish/publishAzure.svg`, `/rider/expui/publish/publishAzure.svg`
+  - `network/globe-gear`: `/rider/publish/pubxml.svg`, `/rider/expui/publish/pubxml.svg`
+  - `network/globe-upload`: `/rider/publish/DotNetPublish.svg`, `/rider/expui/publish/DotNetPublish.svg`
+  - `objects/pencils-selected-all`: `/rider/pencils/Pencils3Pressed.svg`, `/rider/expui/pencils/Pencils3Pressed.svg`
+  - `objects/pencils-selected-all-off`: `/rider/pencils/Pencils3Regular.svg`, `/rider/expui/pencils/Pencils3Regular.svg`
+  - `objects/pencils-selected-two`: `/rider/pencils/Pencils2Pressed.svg`, `/rider/expui/pencils/Pencils2Pressed.svg`
+  - `objects/pencils-selected-two-off`: `/rider/pencils/Pencils2Regular.svg`, `/rider/expui/pencils/Pencils2Regular.svg`
+  - `objects/plugin`: `/rider/schemaComparison/elementGeneric.svg`, `/rider/expui/schemaComparison/elementGeneric.svg`
+  - `objects/update`: `/rider/publish/publishIIS.svg`, `/rider/expui/publish/publishIIS.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D40, Rider 4 of 6: 14 icons, 77 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

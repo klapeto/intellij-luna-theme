@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/lambda.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1654" y="-0.1323" width="1.3308" height="1.2646">
+   <feGaussianBlur stdDeviation="0.8269" />
+  </filter>
+  <linearGradient id="back15-lambda2-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ff9933;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff794b;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.23438,0.23438) translate(-48.0000,-49.5000)">
+    <path d="M32 19 H46 L72 80 H59 L47 51 L37 80 H24 L41 37 L38 30 H32 z" style="fill:#000000;stroke:#000000;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-lambda">
+   <g transform="translate(7.5000,7.5000) scale(0.23438,0.23438) translate(-48.0000,-49.5000)">
+    <path d="M32 19 H46 L72 80 H59 L47 51 L37 80 H24 L41 37 L38 30 H32 z" style="fill:url(#back15-lambda2-a);stroke:#996600;stroke-width:3;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

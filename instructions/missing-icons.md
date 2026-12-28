@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1042 icons for 4297 IDE paths. The number of D designs is an upper limit: many
+Already done: 1057 icons for 4372 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -75,6 +75,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Noesis, .NET Aspire and Unity | 28 |
 | Logos of JetBrains and ReSharper in Rider | 4 |
 | Logos of Claude and VS Code on folders, and dotUltimate | 7 |
+| Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -146,7 +147,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D38 (done) | Rider (2 of 6) | 40 | 69 |
 | D39 (done) | Rider (3 of 6) | 42 | 69 |
 | D40 (done) | Rider (4 of 6) | 38 | 77 |
-| D41 | Rider (5 of 6) | 41 | 83 |
+| D41 (done) | Rider (5 of 6) | 37 | 75 |
 | D42 | Rider (6 of 6) | 41 | 87 |
 | D43 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
 | D44 | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
@@ -1780,47 +1781,43 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D41: Rider (5 of 6)
 
-- [ ] `/rider/pencils/Pencils2Pressed.svg`; also: `/rider/expui/pencils/Pencils2Pressed.svg`
-- [ ] `/rider/pencils/Pencils2Regular.svg`; also: `/rider/expui/pencils/Pencils2Regular.svg`
-- [ ] `/rider/pencils/Pencils3Pressed.svg`; also: `/rider/expui/pencils/Pencils3Pressed.svg`
-- [ ] `/rider/pencils/Pencils3Regular.svg`; also: `/rider/expui/pencils/Pencils3Regular.svg`
-- [ ] `/rider/publish/DotNetPublish.svg`; also: `/rider/expui/publish/DotNetPublish.svg`
-- [ ] `/rider/publish/publishAzure.svg`; also: `/rider/expui/publish/publishAzure.svg`
-- [ ] `/rider/publish/publishCustomServer.svg`; also: `/rider/expui/publish/publishCustomServer.svg`
-- [ ] `/rider/publish/publishIIS.svg`; also: `/rider/expui/publish/publishIIS.svg`
-- [ ] `/rider/publish/pubxml.svg`; also: `/rider/expui/publish/pubxml.svg`
-- [ ] `/rider/roslyn/Roslyn.svg`; also: `/rider/expui/roslyn/Roslyn.svg`
-- [ ] `/rider/roslyn/RoslynOverlay.svg`; also: `/rider/expui/roslyn/RoslynOverlay.svg`
-- [ ] `/rider/roslyn/RoslynStatus.svg`; also: `/rider/expui/roslyn/RoslynStatus.svg`
-- [ ] `/rider/roslyn/RoslynStatusIssues.svg`; also: `/rider/expui/roslyn/RoslynStatusIssues.svg`
-- [ ] `/rider/roslyn/RoslynStatusOff.svg`; also: `/rider/expui/roslyn/RoslynStatusOff.svg`
-- [ ] `/rider/roslyn/RoslynStatusUpdate.svg`; also: `/rider/expui/roslyn/RoslynStatusUpdate.svg`
-- [ ] `/rider/roslyn/RoslynStatusUpdateIssues.svg`; also: `/rider/expui/roslyn/RoslynStatusUpdateIssues.svg`
-- [ ] `/rider/runConfigurations/coreDumpDotNet.svg`; also: `/rider/expui/runConfigurations/coreDumpDotNet.svg`
-- [ ] `/rider/runConfigurations/coreDumpNative.svg`; also: `/rider/expui/runConfigurations/coreDumpNative.svg`
-- [ ] `/rider/runConfigurations/dotNetExecutable.svg`; also: `/rider/expui/runConfigurations/dotNetExecutable.svg`
-- [ ] `/rider/runConfigurations/IISApplication.svg`; also: `/rider/expui/runConfigurations/IISApplication.svg`
-- [ ] `/rider/runConfigurations/monoRemote.svg`; also: `/rider/expui/runConfigurations/monoRemote.svg`
-- [ ] `/rider/runConfigurations/staticMethod.svg`; also: `/rider/expui/runConfigurations/staticMethod.svg`
-- [ ] `/rider/runConfigurations/Uproject.svg`; also: `/rider/expui/runConfigurations/Uproject.svg`
-- [ ] `/rider/runConfigurations/xamarinAndroid.svg`; also: `/rider/expui/runConfigurations/xamarinAndroid.svg`
-- [ ] `/rider/runConfigurations/xamarinApple.svg`; also: `/rider/expui/runConfigurations/xamarinApple.svg`
-- [ ] `/rider/schemaComparison/compare.svg`; also: `/rider/expui/schemaComparison/compare.svg`
-- [ ] `/rider/schemaComparison/elementCreate.svg`; also: `/rider/expui/schemaComparison/elementCreate.svg`
-- [ ] `/rider/schemaComparison/elementDelete.svg`; also: `/rider/expui/schemaComparison/elementDelete.svg`
-- [ ] `/rider/schemaComparison/elementGeneric.svg`; also: `/rider/expui/schemaComparison/elementGeneric.svg`
-- [ ] `/rider/schemaComparison/elementSame.svg`; also: `/rider/expui/schemaComparison/elementSame.svg`
-- [ ] `/rider/schemaComparison/elementUpdate.svg`; also: `/rider/expui/schemaComparison/elementUpdate.svg`
-- [ ] `/rider/schemaComparison/fileSchemaComp.svg`; also: `/rider/schemaComparison/fileDataTierApp.svg`, `/rider/expui/schemaComparison/fileSchemaComp.svg`, `/rider/expui/schemaComparison/fileDataTierApp.svg`
-- [ ] `/rider/schemaComparison/showEqual.svg`; also: `/rider/expui/schemaComparison/showEqual.svg`
-- [ ] `/rider/schemaComparison/showUnsupported.svg`; also: `/rider/expui/schemaComparison/showUnsupported.svg`
-- [ ] `/rider/stacktrace/Stacktrace.svg`
-- [ ] `/rider/templates/formsApp.svg`; also: `/rider/expui/templates/formsApp.svg`
-- [ ] `/rider/templates/TemplateAndroidApp.svg`; also: `/rider/expui/templates/TemplateAndroidApp.svg`
-- [ ] `/rider/templates/TemplateAngular.svg`; also: `/rider/expui/templates/TemplateAngular.svg`
-- [ ] `/rider/templates/TemplateAppleApp.svg`; also: `/rider/expui/templates/TemplateAppleApp.svg`
-- [ ] `/rider/templates/TemplateBlazor.svg`; also: `/rider/expui/templates/TemplateBlazor.svg`
-- [ ] `/rider/templates/TemplateClassLibrary.svg`; also: `/rider/expui/templates/TemplateClassLibrary.svg`
+- [x] `/rider/pencils/Pencils2Pressed.svg`; also: `/rider/expui/pencils/Pencils2Pressed.svg`
+- [x] `/rider/pencils/Pencils2Regular.svg`; also: `/rider/expui/pencils/Pencils2Regular.svg`
+- [x] `/rider/pencils/Pencils3Pressed.svg`; also: `/rider/expui/pencils/Pencils3Pressed.svg`
+- [x] `/rider/pencils/Pencils3Regular.svg`; also: `/rider/expui/pencils/Pencils3Regular.svg`
+- [x] `/rider/publish/DotNetPublish.svg`; also: `/rider/expui/publish/DotNetPublish.svg`
+- [x] `/rider/publish/publishAzure.svg`; also: `/rider/expui/publish/publishAzure.svg`
+- [x] `/rider/publish/publishCustomServer.svg`; also: `/rider/expui/publish/publishCustomServer.svg`
+- [x] `/rider/publish/publishIIS.svg`; also: `/rider/expui/publish/publishIIS.svg`
+- [x] `/rider/publish/pubxml.svg`; also: `/rider/expui/publish/pubxml.svg`
+- [x] `/rider/roslyn/Roslyn.svg`; also: `/rider/expui/roslyn/Roslyn.svg`
+- [x] `/rider/roslyn/RoslynOverlay.svg`; also: `/rider/expui/roslyn/RoslynOverlay.svg`
+- [x] `/rider/roslyn/RoslynStatus.svg`; also: `/rider/expui/roslyn/RoslynStatus.svg`
+- [x] `/rider/roslyn/RoslynStatusIssues.svg`; also: `/rider/expui/roslyn/RoslynStatusIssues.svg`
+- [x] `/rider/roslyn/RoslynStatusOff.svg`; also: `/rider/expui/roslyn/RoslynStatusOff.svg`
+- [x] `/rider/roslyn/RoslynStatusUpdate.svg`; also: `/rider/expui/roslyn/RoslynStatusUpdate.svg`
+- [x] `/rider/roslyn/RoslynStatusUpdateIssues.svg`; also: `/rider/expui/roslyn/RoslynStatusUpdateIssues.svg`
+- [x] `/rider/runConfigurations/coreDumpDotNet.svg`; also: `/rider/expui/runConfigurations/coreDumpDotNet.svg`
+- [x] `/rider/runConfigurations/coreDumpNative.svg`; also: `/rider/expui/runConfigurations/coreDumpNative.svg`
+- [x] `/rider/runConfigurations/dotNetExecutable.svg`; also: `/rider/expui/runConfigurations/dotNetExecutable.svg`
+- [x] `/rider/runConfigurations/IISApplication.svg`; also: `/rider/expui/runConfigurations/IISApplication.svg`
+- [x] `/rider/runConfigurations/monoRemote.svg`; also: `/rider/expui/runConfigurations/monoRemote.svg`
+- [x] `/rider/runConfigurations/staticMethod.svg`; also: `/rider/expui/runConfigurations/staticMethod.svg`
+- [x] `/rider/runConfigurations/Uproject.svg`; also: `/rider/expui/runConfigurations/Uproject.svg`
+- [x] `/rider/runConfigurations/xamarinAndroid.svg`; also: `/rider/expui/runConfigurations/xamarinAndroid.svg`
+- [x] `/rider/schemaComparison/compare.svg`; also: `/rider/expui/schemaComparison/compare.svg`
+- [x] `/rider/schemaComparison/elementCreate.svg`; also: `/rider/expui/schemaComparison/elementCreate.svg`
+- [x] `/rider/schemaComparison/elementDelete.svg`; also: `/rider/expui/schemaComparison/elementDelete.svg`
+- [x] `/rider/schemaComparison/elementGeneric.svg`; also: `/rider/expui/schemaComparison/elementGeneric.svg`
+- [x] `/rider/schemaComparison/elementSame.svg`; also: `/rider/expui/schemaComparison/elementSame.svg`
+- [x] `/rider/schemaComparison/elementUpdate.svg`; also: `/rider/expui/schemaComparison/elementUpdate.svg`
+- [x] `/rider/schemaComparison/fileSchemaComp.svg`; also: `/rider/schemaComparison/fileDataTierApp.svg`, `/rider/expui/schemaComparison/fileSchemaComp.svg`, `/rider/expui/schemaComparison/fileDataTierApp.svg`
+- [x] `/rider/schemaComparison/showEqual.svg`; also: `/rider/expui/schemaComparison/showEqual.svg`
+- [x] `/rider/schemaComparison/showUnsupported.svg`; also: `/rider/expui/schemaComparison/showUnsupported.svg`
+- [x] `/rider/stacktrace/Stacktrace.svg`
+- [x] `/rider/templates/formsApp.svg`; also: `/rider/expui/templates/formsApp.svg`
+- [x] `/rider/templates/TemplateAndroidApp.svg`; also: `/rider/expui/templates/TemplateAndroidApp.svg`
+- [x] `/rider/templates/TemplateClassLibrary.svg`; also: `/rider/expui/templates/TemplateClassLibrary.svg`
 
 ## D42: Rider (6 of 6)
 
