@@ -42,7 +42,7 @@ LAST_A = 9              # A01 to A09 are finished and no longer in the list; --a
 # Not listed: (title, pattern on the path)
 LEFT_OUT = [
     ('Logos of Gemini and Gemma in Android Studio',
-     r'^/(icons/(gemini/gemini-logo|gemini-logo|gemini_spark|gemma|bot-avatar-small|bot-toolwindow)|studio/icons/studio-bot/gemini-logo-monochrome)(@20x20)?\.svg$'),
+     r'^/(icons/(gemini/gemini-logo|agents-core/logo|gemini-logo|gemini_spark|gemma|bot-avatar-small|bot-toolwindow)|studio/icons/studio-bot/gemini-logo-monochrome)(@20x20)?\.svg$'),
     ('Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio',
      r'^/(firebase/firebase-icon|icons/(google-assistant|tool-calls/gradle|agents-core/tool-calls/gradle)|studio/icons/(common/google-cloud|avd/device-play-store|shell/filetree/(maven|tflite-file))|studio/illustrations/common/(firebase-icon|google-logo|play-console-icon|play-store))(@20x20)?\.svg$'),
     ('Logo of PyCharm in the Python plugin', r'^/icons/com/(jetbrains/pythonCore/python/pycharm|intellij/python/pyproject/expui/logo)\.svg$'),

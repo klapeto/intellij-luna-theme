@@ -6,17 +6,17 @@ Work list for the clean slate. The icons inside the installed IDEs, their pictur
 and their names, are the only basis; every icon is made in or brought from KDE-plasma-luna. Made by
 `python3 instructions/icon-batches.py build` on 2026-12-27, which compares
 those icons with `luna.theme.json`. It does not update itself. D01 to D98 are done. Android Studio was
-added on 2026-12-29 with `build --append`: D99 to D115 and A10 to A12.
+added on 2026-12-29 with `build --append`: D99 to D115 and A10 to A12. What didn't fit in those went into D116.
 
 IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3, WebStorm 2026.2.0.1, IntelliJ IDEA 2025.2, GoLand 2024.3.5.
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
 | **D01 to D98**, done: new picture for missing IDE icons | 3784 | 3784 | 6286 |
-| **D99 to D115**: the same, for Android Studio | 576 | 576 | 681 |
-| **A10 to A12**: only mappings for Android Studio, to be checked | 0 | 0 | 195 |
+| **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
+| **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1526 icons for 7662 IDE paths. The number of D designs is an upper limit: many
+Already done: 1526 icons for 7844 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -70,7 +70,7 @@ No IDE path uses these 7 images now. Look here first when a D line needs a pictu
 | Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
 | Logos of Podman and werf | 3 |
 | Logos of Godot and Xcode | 12 |
-| Logos of Gemini and Gemma in Android Studio | 11 |
+| Logos of Gemini and Gemma in Android Studio | 12 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
 | Logos of Qodana, Redoc and Swagger | 4 |
 | Logos of tSQLt and utPLSQL | 2 |
@@ -253,9 +253,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D113 | Android Studio: Gemini (2 of 2) | 28 | 30 |
 | D114 | Android Studio: other icons | 18 | 20 |
 | D115 | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
-| A10 | Known twins (1 of 1) | 0 | 58 |
-| A11 | Same name, to be checked (1 of 2) | 0 | 70 |
-| A12 | Same name, to be checked (2 of 2) | 0 | 67 |
+| D116 | Android Studio: from A10 to A12 | 9 | 12 |
+| A10 (done) | Known twins (1 of 1) | 0 | 55 |
+| A11 (done) | Same name, to be checked (1 of 2) | 0 | 65 |
+| A12 (done) | Same name, to be checked (2 of 2) | 0 | 62 |
+
 
 
 ## D01: Editor, actions and general controls (1 of 5)
@@ -4668,166 +4670,168 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/org/jetbrains/kotlin/idea/icons/expui/fieldVariableKotlin.svg`
 - [ ] `/org/jetbrains/kotlin/idea/icons/expui/functionKotlin.svg`
 
+## D116: Android Studio: from A10 to A12
+
+- [ ] `/studio/icons/compose/toolbar/run-configuration.svg`
+- [ ] `/studio/icons/emulator/toolbar/fold.svg`; also: `/studio/icons/emulator/menu/posture-open.svg`, `/studio/icons/emulator/menu/mode-foldable.svg`
+- [ ] `/studio/icons/layout-editor/menu/switch.svg`
+- [ ] `/studio/icons/layout-editor/palette/flow.svg`; also: `/studio/icons/layout-editor/palette/grid-layout-compat.svg`
+- [ ] `/studio/icons/layout-editor/palette/guideline-horizontal.svg`
+- [ ] `/studio/icons/layout-editor/palette/guideline-vertical.svg`
+- [ ] `/studio/icons/layout-editor/palette/toolbar.svg`
+- [ ] `/studio/icons/layout-editor/palette/view.svg`
+- [ ] `/studio/icons/layout-inspector/panel/bottom.svg`
+
 ## A10: Known twins (1 of 1)
 
-- [ ] `actions/alignment/align-horizontal-right-out` <- `/studio/icons/layout-editor/palette/guideline-vertical.svg`
-- [ ] `actions/alignment/align-horizontal-top-out` <- `/studio/icons/layout-editor/palette/guideline-horizontal.svg`
-- [ ] `actions/build/build` <- `/studio/icons/shell/tool-windows/build-variants@20x20.svg`
-- [ ] `actions/code/annotation` <- `/org/jetbrains/kotlin/idea/icons/expui/dslMarkerAnnotation.svg`
-- [ ] `actions/code/brackets` <- `/icons/codebase-references.svg`
-- [ ] `actions/code/package` <- `/studio/icons/shell/toolbar/sdk-manager@20x20.svg`
-- [ ] `actions/code/stack-frame` <- `/icons/frame/frame.svg`
-- [ ] `actions/code/struct` <- `/icons/tool-calls/task.svg`
-- [ ] `actions/code/xml-node` <- `/icons/transform-generate.svg`
-- [ ] `actions/edit/insert-link` <- `/icons/citations.svg`
-- [ ] `actions/edit/search` <- `/studio/icons/layout-editor/menu/search.svg`
-- [ ] `actions/favourites/favourites` <- `/studio/icons/layout-editor/properties/favorites-hover.svg`
-- [ ] `actions/layout/checkbox` <- `/studio/icons/layout-editor/menu/switch.svg`
-- [ ] `actions/navigation/exit` <- `/studio/icons/common/close.svg`
-- [ ] `actions/navigation/go-bottom` <- `/icons/scrollDown.svg`
-- [ ] `actions/symbols/error` <- `/icons/error-inline.svg`
-- [ ] `actions/symbols/eye` <- `/studio/icons/emulator/xr/passthrough-on.svg` **[choose]** or: actions/window/view-groups
-- [ ] `actions/symbols/warning` <- `/icons/warning-inline.svg`
-- [ ] `actions/table/table` <- `/studio/icons/app-quality-insights/details.svg`
-- [ ] `actions/user/user` <- `/icons/user-profile.svg`, `/intui/icons/user-profile@20x20.svg`
-- [ ] `actions/view/preview` <- `/icons/attach-image.svg`, `/icons/tool-calls/image.svg`, `/icons/agents-core/tool-calls/image.svg`
-- [ ] `actions/view/preview` <- `/studio/icons/layout-editor/properties/image-picker.svg`
-- [ ] `actions/view/view-hidden` <- `/icons/hide-password.svg`, `/studio/icons/layout-editor/properties/invisible.svg`, `/studio/icons/layout-editor/toolbar/show-constraints.svg`
-- [ ] `actions/window/view-list-tree` <- `/studio/icons/shell/tool-windows/component-tree@20x20.svg`
-- [ ] `devices/cellphone` <- `/icons/portrait.svg`, `/studio/icons/avd/device-phone.svg`, `/studio/icons/emulator/menu/mode-phone.svg`
-- [ ] `devices/cpu` <- `/icons/kernel/kernel.svg`
-- [ ] `devices/hardware` <- `/icons/tool-calls/device-manager.svg`, `/icons/agents-core/tool-calls/device-manager.svg`, `/studio/icons/shell/toolbar/device-manager@20x20.svg`
-- [ ] `emblems/checkmark` <- `/icons/success.svg`, `/studio/icons/common/success.svg`
-- [ ] `emblems/checkmark` <- `/studio/icons/shell/toolbar/apply-all-changes@20x20.svg`
-- [ ] `mime/application-x-designer` <- `/com/intellij/designer/toolWindowUIDesigner.svg`
-- [ ] `mime/document` <- `/icons/tool-calls/logcat.svg`, `/icons/agents-core/tool-calls/logcat.svg`
-- [ ] `network/globe` <- `/icons/tool-calls/web.svg`, `/icons/agents-core/tool-calls/web.svg`
-- [ ] `network/globe` <- `/studio/icons/layout-editor/palette/map-fragment.svg`
-- [ ] `objects/book` <- `/icons/tool-calls/knowledge.svg`, `/icons/agents-core/tool-calls/knowledge.svg`
-- [ ] `objects/clock` <- `/icons/tool-calls/timer.svg`, `/icons/agents-core/tool-calls/timer.svg`
-- [ ] `objects/clock` <- `/studio/icons/profiler/toolbar/clock.svg`, `/studio/icons/layout-editor/palette/analog-clock.svg`
-- [ ] `objects/compass` <- `/icons/add-dependency.svg`
-- [ ] `objects/key-grey` <- `/icons/api-key.svg`
-- [ ] `objects/stopwatch` <- `/studio/icons/shell/tool-windows/android-profiler@20x20.svg`
-- [ ] `objects/tools` <- `/studio/icons/shell/tool-windows/palette.svg`, `/studio/icons/shell/tool-windows/palette@20x20.svg`
-- [ ] `places/resources-folder` <- `/studio/icons/shell/tool-windows/visual-assets@20x20.svg`
-- [ ] `preferences/preferences` <- `/studio/icons/shell/tool-windows/attributes@20x20.svg` **[choose]** or: actions/tools/configure
+- [x] `actions/build/build` <- `/studio/icons/shell/tool-windows/build-variants@20x20.svg`
+- [x] `actions/code/annotation` <- `/org/jetbrains/kotlin/idea/icons/expui/dslMarkerAnnotation.svg`
+- [x] `actions/code/brackets` <- `/icons/codebase-references.svg`
+- [x] `actions/code/package` <- `/studio/icons/shell/toolbar/sdk-manager@20x20.svg`
+- [x] `actions/code/stack-frame` <- `/icons/frame/frame.svg`
+- [x] `actions/code/struct` <- `/icons/tool-calls/task.svg`
+- [x] `actions/code/xml-node` <- `/icons/transform-generate.svg`
+- [x] `actions/edit/insert-link` <- `/icons/citations.svg`
+- [x] `actions/edit/search` <- `/studio/icons/layout-editor/menu/search.svg`
+- [x] `actions/favourites/favourites` <- `/studio/icons/layout-editor/properties/favorites-hover.svg`
+- [x] `actions/navigation/exit` <- `/studio/icons/common/close.svg`
+- [x] `actions/navigation/go-bottom` <- `/icons/scrollDown.svg`
+- [x] `actions/symbols/error` <- `/icons/error-inline.svg`
+- [x] `actions/symbols/eye` <- `/studio/icons/emulator/xr/passthrough-on.svg` **[choose]** or: actions/window/view-groups
+- [x] `actions/symbols/warning` <- `/icons/warning-inline.svg`
+- [x] `actions/table/table` <- `/studio/icons/app-quality-insights/details.svg`
+- [x] `actions/user/user` <- `/icons/user-profile.svg`, `/intui/icons/user-profile@20x20.svg`
+- [x] `actions/view/preview` <- `/icons/attach-image.svg`, `/icons/tool-calls/image.svg`, `/icons/agents-core/tool-calls/image.svg`
+- [x] `actions/view/preview` <- `/studio/icons/layout-editor/properties/image-picker.svg`
+- [x] `actions/view/view-hidden` <- `/icons/hide-password.svg`, `/studio/icons/layout-editor/properties/invisible.svg`, `/studio/icons/layout-editor/toolbar/show-constraints.svg`
+- [x] `actions/window/view-list-tree` <- `/studio/icons/shell/tool-windows/component-tree@20x20.svg`
+- [x] `devices/cellphone` <- `/icons/portrait.svg`, `/studio/icons/avd/device-phone.svg`, `/studio/icons/emulator/menu/mode-phone.svg`
+- [x] `devices/cpu` <- `/icons/kernel/kernel.svg`
+- [x] `devices/hardware` <- `/icons/tool-calls/device-manager.svg`, `/icons/agents-core/tool-calls/device-manager.svg`, `/studio/icons/shell/toolbar/device-manager@20x20.svg`
+- [x] `emblems/checkmark` <- `/icons/success.svg`, `/studio/icons/common/success.svg`
+- [x] `emblems/checkmark` <- `/studio/icons/shell/toolbar/apply-all-changes@20x20.svg`
+- [x] `mime/application-x-designer` <- `/com/intellij/designer/toolWindowUIDesigner.svg`
+- [x] `mime/document` <- `/icons/tool-calls/logcat.svg`, `/icons/agents-core/tool-calls/logcat.svg`
+- [x] `network/globe` <- `/icons/tool-calls/web.svg`, `/icons/agents-core/tool-calls/web.svg`
+- [x] `network/globe` <- `/studio/icons/layout-editor/palette/map-fragment.svg`
+- [x] `objects/book` <- `/icons/tool-calls/knowledge.svg`, `/icons/agents-core/tool-calls/knowledge.svg`
+- [x] `objects/clock` <- `/icons/tool-calls/timer.svg`, `/icons/agents-core/tool-calls/timer.svg`
+- [x] `objects/clock` <- `/studio/icons/profiler/toolbar/clock.svg`, `/studio/icons/layout-editor/palette/analog-clock.svg`
+- [x] `objects/compass` <- `/icons/add-dependency.svg`
+- [x] `objects/key-grey` <- `/icons/api-key.svg`
+- [x] `objects/stopwatch` <- `/studio/icons/shell/tool-windows/android-profiler@20x20.svg`
+- [x] `objects/tools` <- `/studio/icons/shell/tool-windows/palette.svg`, `/studio/icons/shell/tool-windows/palette@20x20.svg`
+- [x] `places/resources-folder` <- `/studio/icons/shell/tool-windows/visual-assets@20x20.svg`
+- [x] `preferences/preferences` <- `/studio/icons/shell/tool-windows/attributes@20x20.svg` **[choose]** or: actions/tools/configure
 
 ## A11: Same name, to be checked (1 of 2)
 
-- [ ] `actions/code/bulb` <- `/icons/thinking.svg` **[check]**
-- [ ] `actions/code/hierarchy` <- `/icons/hierarchy/hierarchy.svg` **[check]**
-- [ ] `actions/code/interface-home` <- `/studio/icons/emulator/tv/home.svg` **[check]** or: places/home
-- [ ] `actions/code/struct` <- `/studio/icons/profiler/toolbar/record.svg` **[check]** or: emblems/record-mark
-- [ ] `actions/code/struct` <- `/studio/icons/shell/tool-windows/structure.svg`, `/studio/icons/shell/tool-windows/structure@20x20.svg` **[check]**
-- [ ] `actions/code/variable` <- `/studio/icons/nav-editor/properties/argument.svg` **[check]**
-- [ ] `actions/code/xml-node` <- `/icons/tool-calls/generic.svg`, `/icons/agents-core/tool-calls/generic.svg` **[check]**
-- [ ] `actions/draw/color-picker` <- `/studio/icons/layout-editor/extras/pipette.svg`, `/studio/icons/layout-inspector/toolbar/color-picker.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/studio/icons/avd/edit.svg` **[check]** or: emblems/pencil-mark
-- [ ] `actions/edit/edit` <- `/studio/icons/common/edit.svg` **[check]** or: emblems/pencil-mark
-- [ ] `actions/edit/filter` <- `/icons/filter/filter.svg` **[check]**
-- [ ] `actions/edit/filter` <- `/studio/icons/common/filter.svg` **[check]**
-- [ ] `actions/edit/insert-link` <- `/studio/icons/common/link.svg`, `/studio/icons/assistant/app-links/all-links.svg` **[check]** or: actions/navigation/pan-end
-- [ ] `actions/edit/reset` <- `/studio/icons/layout-inspector/toolbar/reset-view.svg` **[check]**
-- [ ] `actions/edit/search` <- `/icons/search.svg`, `/studio/icons/common/search.svg` **[check]** or: emblems/search-mark
-- [ ] `actions/edit/search` <- `/studio/icons/layout-editor/toolbar/search.svg` **[check]** or: emblems/search-mark
-- [ ] `actions/favourites/dislike-off` <- `/icons/dislike.svg` **[check]** or: actions/favourites/dislike
-- [ ] `actions/favourites/dislike-off` <- `/studio/icons/common/dislike.svg` **[check]** or: actions/favourites/dislike
-- [ ] `actions/favourites/favourites` <- `/studio/icons/profiler/sessions/bookmark.svg` **[check]** or: emblems/book-mark
-- [ ] `actions/favourites/like-off` <- `/icons/like.svg` **[check]**
-- [ ] `actions/favourites/like-off` <- `/studio/icons/common/like.svg` **[check]**
-- [ ] `actions/file/add-file` <- `/studio/icons/layout-editor/palette/include.svg` **[check]** or: actions/folder/import
-- [ ] `actions/file/export` <- `/studio/icons/common/export.svg` **[check]**
-- [ ] `actions/finance/percent` <- `/studio/icons/layout-editor/toolbar/percent.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/agents-core/logo.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/planning/editor/comment.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/toolwindow_chat.svg`, `/icons/toolwindow_chat@20x20.svg` **[check]**
-- [ ] `actions/layout/radio-button` <- `/studio/icons/layout-editor/palette/radio-button.svg` **[check]**
-- [ ] `actions/localization/character-set` <- `/studio/icons/device-configuration/locale.svg`, `/studio/icons/nav-editor/properties/global-action.svg` **[check]**
-- [ ] `actions/mail/mail-send` <- `/studio/icons/app-quality-insights/send.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/studio/icons/layout-editor/menu/menu.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/studio/icons/layout-editor/palette/menu.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/icons/expand/collapse.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/studio/icons/emulator/tv/chevron-up.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/studio/icons/layout-editor/toolbar/arrow-up.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/icons/expand/expand.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/studio/icons/emulator/tv/chevron-down.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/studio/icons/layout-editor/toolbar/arrow-down.svg` **[check]**
-- [ ] `actions/navigation/move-back` <- `/studio/icons/emulator/tv/back.svg` **[check]**
-- [ ] `actions/navigation/move-back` <- `/studio/icons/layout-editor/toolbar/arrow-left.svg` **[check]** or: actions/navigation/pan-start
-- [ ] `actions/navigation/move-down` <- `/studio/icons/layout-inspector/panel/bottom.svg` **[check]**
-- [ ] `actions/navigation/move-forward` <- `/icons/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
-- [ ] `actions/navigation/move-forward` <- `/studio/icons/layout-editor/toolbar/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
-- [ ] `actions/navigation/pan-down` <- `/icons/fold/fold.svg` **[check]**
-- [ ] `actions/navigation/pan-down` <- `/studio/icons/emulator/toolbar/fold.svg`, `/studio/icons/emulator/menu/posture-open.svg`, `/studio/icons/emulator/menu/mode-foldable.svg` **[check]**
-- [ ] `actions/navigation/pan-end` <- `/icons/fold/unfold.svg` **[check]**
-- [ ] `actions/navigation/pan-end` <- `/studio/icons/emulator/tv/chevron-right.svg` **[check]**
-- [ ] `actions/navigation/pan-start` <- `/studio/icons/emulator/tv/chevron-left.svg` **[check]**
-- [ ] `actions/network/upload` <- `/studio/icons/profiler/toolbar/upload.svg` **[check]**
-- [ ] `actions/object/object-group` <- `/studio/icons/common/group.svg`, `/studio/icons/layout-editor/menu/group.svg` **[check]** or: emblems/group-mark
-- [ ] `actions/object/object-group` <- `/studio/icons/layout-editor/palette/group.svg`, `/studio/icons/layout-editor/toolbar/group.svg` **[check]** or: emblems/group-mark
-- [ ] `actions/pim/view-task` <- `/icons/tool-calls/plan.svg`, `/icons/agents-core/tool-calls/plan.svg`, `/studio/icons/shell/tool-windows/assistant.svg`, `/studio/icons/shell/tool-windows/assistant@20x20.svg` **[check]**
-- [ ] `actions/player/pause` <- `/studio/icons/layout-editor/motion/pause.svg` **[check]**
-- [ ] `actions/player/play-backward` <- `/studio/icons/layout-editor/motion/play-backward.svg` **[check]**
-- [ ] `actions/player/start` <- `/studio/icons/layout-editor/motion/play-forward.svg` **[check]**
-- [ ] `actions/player/stop` <- `/studio/icons/profiler/toolbar/stop-recording.svg` **[check]**
+- [x] `actions/code/bulb` <- `/icons/thinking.svg` **[check]**
+- [x] `actions/code/hierarchy` <- `/icons/hierarchy/hierarchy.svg` **[check]**
+- [x] `actions/code/interface-home` <- `/studio/icons/emulator/tv/home.svg` **[check]** or: places/home
+- [x] `actions/code/struct` <- `/studio/icons/profiler/toolbar/record.svg` **[check]** or: emblems/record-mark
+- [x] `actions/code/struct` <- `/studio/icons/shell/tool-windows/structure.svg`, `/studio/icons/shell/tool-windows/structure@20x20.svg` **[check]**
+- [x] `actions/code/variable` <- `/studio/icons/nav-editor/properties/argument.svg` **[check]**
+- [x] `actions/code/xml-node` <- `/icons/tool-calls/generic.svg`, `/icons/agents-core/tool-calls/generic.svg` **[check]**
+- [x] `actions/draw/color-picker` <- `/studio/icons/layout-editor/extras/pipette.svg`, `/studio/icons/layout-inspector/toolbar/color-picker.svg` **[check]**
+- [x] `actions/edit/edit` <- `/studio/icons/avd/edit.svg` **[check]** or: emblems/pencil-mark
+- [x] `actions/edit/edit` <- `/studio/icons/common/edit.svg` **[check]** or: emblems/pencil-mark
+- [x] `actions/edit/filter` <- `/icons/filter/filter.svg` **[check]**
+- [x] `actions/edit/filter` <- `/studio/icons/common/filter.svg` **[check]**
+- [x] `actions/edit/insert-link` <- `/studio/icons/common/link.svg`, `/studio/icons/assistant/app-links/all-links.svg` **[check]** or: actions/navigation/pan-end
+- [x] `actions/edit/reset` <- `/studio/icons/layout-inspector/toolbar/reset-view.svg` **[check]**
+- [x] `actions/edit/search` <- `/icons/search.svg`, `/studio/icons/common/search.svg` **[check]** or: emblems/search-mark
+- [x] `actions/edit/search` <- `/studio/icons/layout-editor/toolbar/search.svg` **[check]** or: emblems/search-mark
+- [x] `actions/favourites/dislike-off` <- `/icons/dislike.svg` **[check]** or: actions/favourites/dislike
+- [x] `actions/favourites/dislike-off` <- `/studio/icons/common/dislike.svg` **[check]** or: actions/favourites/dislike
+- [x] `actions/favourites/favourites` <- `/studio/icons/profiler/sessions/bookmark.svg` **[check]** or: emblems/book-mark
+- [x] `actions/favourites/like-off` <- `/icons/like.svg` **[check]**
+- [x] `actions/favourites/like-off` <- `/studio/icons/common/like.svg` **[check]**
+- [x] `actions/file/add-file` <- `/studio/icons/layout-editor/palette/include.svg` **[check]** or: actions/folder/import
+- [x] `actions/file/export` <- `/studio/icons/common/export.svg` **[check]**
+- [x] `actions/finance/percent` <- `/studio/icons/layout-editor/toolbar/percent.svg` **[check]**
+- [x] `actions/im/chat` <- `/icons/planning/editor/comment.svg` **[check]**
+- [x] `actions/im/chat` <- `/icons/toolwindow_chat.svg`, `/icons/toolwindow_chat@20x20.svg` **[check]**
+- [x] `actions/layout/radio-button` <- `/studio/icons/layout-editor/palette/radio-button.svg` **[check]**
+- [x] `actions/localization/character-set` <- `/studio/icons/device-configuration/locale.svg`, `/studio/icons/nav-editor/properties/global-action.svg` **[check]**
+- [x] `actions/mail/mail-send` <- `/studio/icons/app-quality-insights/send.svg` **[check]**
+- [x] `actions/menu/menu-more` <- `/studio/icons/layout-editor/menu/menu.svg` **[check]**
+- [x] `actions/menu/menu-more` <- `/studio/icons/layout-editor/palette/menu.svg` **[check]**
+- [x] `actions/navigation/collapse` <- `/icons/expand/collapse.svg` **[check]**
+- [x] `actions/navigation/collapse` <- `/studio/icons/emulator/tv/chevron-up.svg` **[check]**
+- [x] `actions/navigation/collapse` <- `/studio/icons/layout-editor/toolbar/arrow-up.svg` **[check]**
+- [x] `actions/navigation/expand` <- `/icons/expand/expand.svg` **[check]**
+- [x] `actions/navigation/expand` <- `/studio/icons/emulator/tv/chevron-down.svg` **[check]**
+- [x] `actions/navigation/expand` <- `/studio/icons/layout-editor/toolbar/arrow-down.svg` **[check]**
+- [x] `actions/navigation/move-back` <- `/studio/icons/emulator/tv/back.svg` **[check]**
+- [x] `actions/navigation/move-back` <- `/studio/icons/layout-editor/toolbar/arrow-left.svg` **[check]** or: actions/navigation/pan-start
+- [x] `actions/navigation/move-forward` <- `/icons/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
+- [x] `actions/navigation/move-forward` <- `/studio/icons/layout-editor/toolbar/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
+- [x] `actions/navigation/pan-down` <- `/icons/fold/fold.svg` **[check]**
+- [x] `actions/navigation/pan-end` <- `/icons/fold/unfold.svg` **[check]**
+- [x] `actions/navigation/pan-end` <- `/studio/icons/emulator/tv/chevron-right.svg` **[check]**
+- [x] `actions/navigation/pan-start` <- `/studio/icons/emulator/tv/chevron-left.svg` **[check]**
+- [x] `actions/network/upload` <- `/studio/icons/profiler/toolbar/upload.svg` **[check]**
+- [x] `actions/object/object-group` <- `/studio/icons/common/group.svg`, `/studio/icons/layout-editor/menu/group.svg` **[check]** or: emblems/group-mark
+- [x] `actions/object/object-group` <- `/studio/icons/layout-editor/palette/group.svg`, `/studio/icons/layout-editor/toolbar/group.svg` **[check]** or: emblems/group-mark
+- [x] `actions/pim/view-task` <- `/icons/tool-calls/plan.svg`, `/icons/agents-core/tool-calls/plan.svg`, `/studio/icons/shell/tool-windows/assistant.svg`, `/studio/icons/shell/tool-windows/assistant@20x20.svg` **[check]**
+- [x] `actions/player/pause` <- `/studio/icons/layout-editor/motion/pause.svg` **[check]**
+- [x] `actions/player/play-backward` <- `/studio/icons/layout-editor/motion/play-backward.svg` **[check]**
+- [x] `actions/player/start` <- `/studio/icons/layout-editor/motion/play-forward.svg` **[check]**
+- [x] `actions/player/stop` <- `/studio/icons/profiler/toolbar/stop-recording.svg` **[check]**
 
 ## A12: Same name, to be checked (2 of 2)
 
-- [ ] `actions/run/run` <- `/studio/icons/avd/run.svg` **[check]** or: emblems/start-mark
-- [ ] `actions/save/save` <- `/studio/icons/profiler/sessions/save.svg` **[check]** or: actions/save/save-all, emblems/save-mark
-- [ ] `actions/security/lock` <- `/studio/icons/layout-editor/toolbar/lock.svg` **[check]** or: emblems/private-modifier
-- [ ] `actions/security/unlock` <- `/studio/icons/layout-editor/toolbar/unlock.svg` **[check]**
-- [ ] `actions/symbols/add` <- `/icons/attach.svg` **[check]** or: status/mail/mail-attachment, actions/debug/bug-attach
-- [ ] `actions/symbols/error` <- `/icons/errorOutline.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/studio/icons/common/error.svg` **[check]**
-- [ ] `actions/symbols/eye` <- `/studio/icons/compose/toolbar/run-configuration.svg` **[check]**
-- [ ] `actions/symbols/eye` <- `/studio/icons/database-inspector/view.svg` **[check]**
-- [ ] `actions/symbols/eye` <- `/studio/icons/layout-editor/palette/view.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/studio/icons/common/info.svg` **[check]** or: actions/symbols/help
-- [ ] `actions/symbols/note` <- `/studio/icons/app-quality-insights/note.svg` **[check]**
-- [ ] `actions/symbols/question` <- `/icons/tool-calls/question.svg` **[check]**
-- [ ] `actions/symbols/question` <- `/studio/icons/layout-editor/toolbar/question.svg` **[check]**
-- [ ] `actions/symbols/remove` <- `/studio/icons/common/remove.svg` **[check]** or: actions/edit/delete, actions/symbols/remove-inline
-- [ ] `actions/symbols/skipped` <- `/icons/skipped.svg`, `/studio/icons/layout-inspector/toolbar/recomposition-skipped.svg` **[check]**
-- [ ] `actions/symbols/warning` <- `/icons/warning.svg`, `/studio/icons/common/warning.svg` **[check]**
-- [ ] `actions/table/table` <- `/studio/icons/database-inspector/table.svg` **[check]** or: emblems/table-mark
-- [ ] `actions/table/table-column` <- `/studio/icons/database-inspector/column.svg` **[check]**
-- [ ] `actions/test/unit-tests` <- `/studio/icons/emulator/toolbar/session.svg`, `/studio/icons/layout-editor/palette/chronometer.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/studio/icons/common/settings.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/studio/icons/emulator/tv/settings.svg` **[check]**
-- [ ] `actions/tools/pin` <- `/icons/pin/pin.svg` **[check]**
-- [ ] `actions/tools/pin` <- `/icons/pin/pinSelected.svg` **[check]**
-- [ ] `actions/transform/rotate-right` <- `/studio/icons/emulator/xr/rotate.svg` **[check]**
-- [ ] `actions/user/user` <- `/studio/icons/shell/toolbar/user-profile.svg`, `/studio/icons/shell/toolbar/user-profile@20x20.svg` **[check]**
-- [ ] `actions/vcs/merge` <- `/studio/icons/layout-editor/palette/merge.svg` **[check]**
-- [ ] `actions/view/preview` <- `/icons/tool-calls/preview.svg`, `/icons/agents-core/tool-calls/preview.svg`, `/studio/icons/compose/editor/preview-usage.svg` **[check]** or: actions/file/document-preview
-- [ ] `actions/zoom/zoom-in` <- `/studio/icons/common/zoom-in.svg` **[check]**
-- [ ] `actions/zoom/zoom-out` <- `/studio/icons/common/zoom-out.svg` **[check]**
-- [ ] `devices/camera-photo` <- `/icons/tool-calls/screenshot.svg`, `/icons/agents-core/tool-calls/screenshot.svg` **[check]** or: apps/screenshot
-- [ ] `devices/cpu` <- `/studio/icons/profiler/sessions/cpu.svg` **[check]**
-- [ ] `devices/cpu` <- `/studio/icons/wizards/modules/native.svg` **[check]**
-- [ ] `devices/keyboard` <- `/studio/icons/device-configuration/keyboard.svg` **[check]**
-- [ ] `devices/microphone` <- `/icons/microphone.svg` **[check]**
-- [ ] `devices/virtual-cellphone` <- `/studio/icons/shell/menu/avd-manager.svg` **[check]**
-- [ ] `emblems/camera-mark` <- `/studio/icons/layout-inspector/toolbar/snapshot.svg` **[check]**
-- [ ] `emblems/checkmark` <- `/studio/icons/common/checked.svg` **[check]**
-- [ ] `emblems/critical` <- `/studio/icons/app-quality-insights/fatal.svg`, `/studio/icons/device-process-monitor/force-stop.svg` **[check]**
-- [ ] `emblems/transfer-mark` <- `/studio/icons/layout-editor/palette/flow.svg`, `/studio/icons/layout-editor/palette/grid-layout-compat.svg` **[check]**
-- [ ] `mime/config-file` <- `/studio/icons/shell/filetree/config-file.svg` **[check]**
-- [ ] `mime/database-file` <- `/studio/icons/shell/filetree/database-file.svg` **[check]**
-- [ ] `mime/document-compass` <- `/studio/icons/common/navigate-to-source.svg` **[check]**
-- [ ] `mime/document-placeholder` <- `/studio/icons/layout-editor/palette/placeholder.svg` **[check]**
-- [ ] `mime/document-placeholder` <- `/studio/icons/nav-editor/tree/placeholder.svg` **[check]**
-- [ ] `mime/file-ignored` <- `/icons/tool-calls/gitignore.svg`, `/icons/agents-core/tool-calls/gitignore.svg` **[check]**
-- [ ] `mime/library-warning` <- `/studio/icons/shell/filetree/library-warning.svg` **[check]**
-- [ ] `mime/schema` <- `/studio/icons/common/layout.svg` **[check]**
-- [ ] `mime/schema` <- `/studio/icons/database-inspector/schema.svg` **[check]** or: emblems/hierarchy-mark
-- [ ] `mime/script-file` <- `/icons/tool-calls/shell.svg`, `/icons/agents-core/tool-calls/shell.svg` **[check]**
-- [ ] `mime/text-refresh` <- `/icons/generate-commit-message.svg` **[check]**
-- [ ] `objects/database` <- `/studio/icons/database-inspector/database.svg` **[check]**
-- [ ] `objects/stopwatch` <- `/studio/icons/shell/menu/profiler.svg` **[check]**
-- [ ] `objects/wand` <- `/studio/icons/layout-editor/palette/toolbar.svg` **[check]**
-- [ ] `preferences/sound` <- `/studio/icons/profiler/events/volume-up.svg` **[check]**
-- [ ] `status/audio/sound-medium` <- `/studio/icons/profiler/events/volume-down.svg` **[check]**
+- [x] `actions/run/run` <- `/studio/icons/avd/run.svg` **[check]** or: emblems/start-mark
+- [x] `actions/save/save` <- `/studio/icons/profiler/sessions/save.svg` **[check]** or: actions/save/save-all, emblems/save-mark
+- [x] `actions/security/lock` <- `/studio/icons/layout-editor/toolbar/lock.svg` **[check]** or: emblems/private-modifier
+- [x] `actions/security/unlock` <- `/studio/icons/layout-editor/toolbar/unlock.svg` **[check]**
+- [x] `actions/symbols/add` <- `/icons/attach.svg` **[check]** or: status/mail/mail-attachment, actions/debug/bug-attach
+- [x] `actions/symbols/error` <- `/icons/errorOutline.svg` **[check]**
+- [x] `actions/symbols/error` <- `/studio/icons/common/error.svg` **[check]**
+- [x] `actions/symbols/eye` <- `/studio/icons/database-inspector/view.svg` **[check]**
+- [x] `actions/symbols/information` <- `/studio/icons/common/info.svg` **[check]** or: actions/symbols/help
+- [x] `actions/symbols/note` <- `/studio/icons/app-quality-insights/note.svg` **[check]**
+- [x] `actions/symbols/question` <- `/icons/tool-calls/question.svg` **[check]**
+- [x] `actions/symbols/question` <- `/studio/icons/layout-editor/toolbar/question.svg` **[check]**
+- [x] `actions/symbols/remove` <- `/studio/icons/common/remove.svg` **[check]** or: actions/edit/delete, actions/symbols/remove-inline
+- [x] `actions/symbols/skipped` <- `/icons/skipped.svg`, `/studio/icons/layout-inspector/toolbar/recomposition-skipped.svg` **[check]**
+- [x] `actions/symbols/warning` <- `/icons/warning.svg`, `/studio/icons/common/warning.svg` **[check]**
+- [x] `actions/table/table` <- `/studio/icons/database-inspector/table.svg` **[check]** or: emblems/table-mark
+- [x] `actions/table/table-column` <- `/studio/icons/database-inspector/column.svg` **[check]**
+- [x] `actions/test/unit-tests` <- `/studio/icons/emulator/toolbar/session.svg`, `/studio/icons/layout-editor/palette/chronometer.svg` **[check]**
+- [x] `actions/tools/configure` <- `/studio/icons/common/settings.svg` **[check]**
+- [x] `actions/tools/configure` <- `/studio/icons/emulator/tv/settings.svg` **[check]**
+- [x] `actions/tools/pin` <- `/icons/pin/pin.svg` **[check]**
+- [x] `actions/tools/pin` <- `/icons/pin/pinSelected.svg` **[check]**
+- [x] `actions/transform/rotate-right` <- `/studio/icons/emulator/xr/rotate.svg` **[check]**
+- [x] `actions/user/user` <- `/studio/icons/shell/toolbar/user-profile.svg`, `/studio/icons/shell/toolbar/user-profile@20x20.svg` **[check]**
+- [x] `actions/vcs/merge` <- `/studio/icons/layout-editor/palette/merge.svg` **[check]**
+- [x] `actions/view/preview` <- `/icons/tool-calls/preview.svg`, `/icons/agents-core/tool-calls/preview.svg`, `/studio/icons/compose/editor/preview-usage.svg` **[check]** or: actions/file/document-preview
+- [x] `actions/zoom/zoom-in` <- `/studio/icons/common/zoom-in.svg` **[check]**
+- [x] `actions/zoom/zoom-out` <- `/studio/icons/common/zoom-out.svg` **[check]**
+- [x] `devices/camera-photo` <- `/icons/tool-calls/screenshot.svg`, `/icons/agents-core/tool-calls/screenshot.svg` **[check]** or: apps/screenshot
+- [x] `devices/cpu` <- `/studio/icons/profiler/sessions/cpu.svg` **[check]**
+- [x] `devices/cpu` <- `/studio/icons/wizards/modules/native.svg` **[check]**
+- [x] `devices/keyboard` <- `/studio/icons/device-configuration/keyboard.svg` **[check]**
+- [x] `devices/microphone` <- `/icons/microphone.svg` **[check]**
+- [x] `devices/virtual-cellphone` <- `/studio/icons/shell/menu/avd-manager.svg` **[check]**
+- [x] `emblems/camera-mark` <- `/studio/icons/layout-inspector/toolbar/snapshot.svg` **[check]**
+- [x] `emblems/checkmark` <- `/studio/icons/common/checked.svg` **[check]**
+- [x] `emblems/critical` <- `/studio/icons/app-quality-insights/fatal.svg`, `/studio/icons/device-process-monitor/force-stop.svg` **[check]**
+- [x] `mime/config-file` <- `/studio/icons/shell/filetree/config-file.svg` **[check]**
+- [x] `mime/database-file` <- `/studio/icons/shell/filetree/database-file.svg` **[check]**
+- [x] `mime/document-compass` <- `/studio/icons/common/navigate-to-source.svg` **[check]**
+- [x] `mime/document-placeholder` <- `/studio/icons/layout-editor/palette/placeholder.svg` **[check]**
+- [x] `mime/document-placeholder` <- `/studio/icons/nav-editor/tree/placeholder.svg` **[check]**
+- [x] `mime/file-ignored` <- `/icons/tool-calls/gitignore.svg`, `/icons/agents-core/tool-calls/gitignore.svg` **[check]**
+- [x] `mime/library-warning` <- `/studio/icons/shell/filetree/library-warning.svg` **[check]**
+- [x] `mime/schema` <- `/studio/icons/common/layout.svg` **[check]**
+- [x] `mime/schema` <- `/studio/icons/database-inspector/schema.svg` **[check]** or: emblems/hierarchy-mark
+- [x] `mime/script-file` <- `/icons/tool-calls/shell.svg`, `/icons/agents-core/tool-calls/shell.svg` **[check]**
+- [x] `mime/text-refresh` <- `/icons/generate-commit-message.svg` **[check]**
+- [x] `objects/database` <- `/studio/icons/database-inspector/database.svg` **[check]**
+- [x] `objects/stopwatch` <- `/studio/icons/shell/menu/profiler.svg` **[check]**
+- [x] `preferences/sound` <- `/studio/icons/profiler/events/volume-up.svg` **[check]**
+- [x] `status/audio/sound-medium` <- `/studio/icons/profiler/events/volume-down.svg` **[check]**
 
