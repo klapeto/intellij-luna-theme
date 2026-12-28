@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1461 icons for 7074 IDE paths. The number of D designs is an upper limit: many
+Already done: 1467 icons for 7118 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -90,6 +90,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of dotCover and dotMemory | 4 |
+| Logo of dotTrace | 1 |
+| Colours of dotTrace's charts, for their legends | 6 |
 | Logo of Mono | 5 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
@@ -217,7 +219,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D83 (done) | dotMemory, dotTrace and dotCover (2 of 10) | 40 | 57 |
 | D84 (done) | dotMemory, dotTrace and dotCover (3 of 10) | 40 | 53 |
 | D85 (done) | dotMemory, dotTrace and dotCover (4 of 10) | 32 | 33 |
-| D86 | dotMemory, dotTrace and dotCover (5 of 10) | 43 | 51 |
+| D86 (done) | dotMemory, dotTrace and dotCover (5 of 10) | 36 | 44 |
 | D87 | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
 | D88 | dotMemory, dotTrace and dotCover (7 of 10) | 43 | 86 |
 | D89 | dotMemory, dotTrace and dotCover (8 of 10) | 43 | 50 |
@@ -3522,49 +3524,42 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D86: dotMemory, dotTrace and dotCover (5 of 10)
 
-- [ ] `/resharper/DotTraceCore/ChangeSnapshotOrder.svg`
-- [ ] `/resharper/DotTraceCore/ClearFilters.svg`; also: `/resharper/expui/DotTraceCore/ClearFilters.svg`
-- [ ] `/resharper/DotTraceCore/CompareMode.svg`
-- [ ] `/resharper/DotTraceCore/DatailsTableOpen.svg`
-- [ ] `/resharper/DotTraceCore/DebugOutputEvent.svg`
-- [ ] `/resharper/DotTraceCore/DotInstantProcess.svg`
-- [ ] `/resharper/DotTraceCore/DotInstantRun.svg`
-- [ ] `/resharper/DotTraceCore/DotTrace16.svg`
-- [ ] `/resharper/DotTraceCore/DotTraceBackDisable.svg`
-- [ ] `/resharper/DotTraceCore/DotTraceForwardDisable.svg`
-- [ ] `/resharper/DotTraceCore/DotTraceNoBuild.svg`
-- [ ] `/resharper/DotTraceCore/DotTraceWindowsIcon.svg`
-- [ ] `/resharper/DotTraceCore/Events.svg`
-- [ ] `/resharper/DotTraceCore/ExceptionEvent.svg`
-- [ ] `/resharper/DotTraceCore/FileInputEvent.svg`
-- [ ] `/resharper/DotTraceCore/FileOperationEvent.svg`
-- [ ] `/resharper/DotTraceCore/FileOutputEvent.svg`
-- [ ] `/resharper/DotTraceCore/FlameGraph.svg`; also: `/resharper/expui/DotTraceCore/FlameGraph.svg`
-- [ ] `/resharper/DotTraceCore/FoundMethod.svg`; also: `/resharper/expui/DotTraceCore/FoundMethod.svg`
-- [ ] `/resharper/DotTraceCore/HttpRequestEvent.svg`
-- [ ] `/resharper/DotTraceCore/InfoVs.svg`
-- [ ] `/resharper/DotTraceCore/JitEvent.svg`
-- [ ] `/resharper/DotTraceCore/LegendBlockingGc.svg`
-- [ ] `/resharper/DotTraceCore/LegendCpuUtilization.svg`
-- [ ] `/resharper/DotTraceCore/LegendCurrent.svg`
-- [ ] `/resharper/DotTraceCore/LegendReady.svg`
-- [ ] `/resharper/DotTraceCore/LegendUiFreeze.svg`
-- [ ] `/resharper/DotTraceCore/LegendWaiting.svg`
-- [ ] `/resharper/DotTraceCore/Linked.svg`; also: `/resharper/expui/DotTraceCore/Linked.svg`
-- [ ] `/resharper/DotTraceCore/Loading.svg`
-- [ ] `/resharper/DotTraceCore/Methods.svg`; also: `/resharper/expui/DotTraceCore/Methods.svg`
-- [ ] `/resharper/DotTraceCore/NoSystemCode.svg`; also: `/resharper/expui/DotTraceCore/NoSystemCode.svg`
-- [ ] `/resharper/DotTraceCore/OpenExtraSnapshot.svg`
-- [ ] `/resharper/DotTraceCore/PlainListGroupByClass.svg`
-- [ ] `/resharper/DotTraceCore/PlainListToolwindow.svg`
-- [ ] `/resharper/DotTraceCore/ProcessOverview.svg`
-- [ ] `/resharper/DotTraceCore/RecursionFoldable.svg`; also: `/resharper/expui/DotTraceCore/RecursionFoldable.svg`
-- [ ] `/resharper/DotTraceCore/RecursionFolded.svg`; also: `/resharper/expui/DotTraceCore/RecursionFolded.svg`
-- [ ] `/resharper/DotTraceCore/SearchClose.svg`
-- [ ] `/resharper/DotTraceCore/SearchDoubleNext.svg`
-- [ ] `/resharper/DotTraceCore/SearchNext.svg`
-- [ ] `/resharper/DotTraceCore/SearchReview.svg`
-- [ ] `/resharper/DotTraceCore/SnapshotOverview.svg`
+- [x] `/resharper/DotTraceCore/ChangeSnapshotOrder.svg`
+- [x] `/resharper/DotTraceCore/ClearFilters.svg`; also: `/resharper/expui/DotTraceCore/ClearFilters.svg`
+- [x] `/resharper/DotTraceCore/CompareMode.svg`
+- [x] `/resharper/DotTraceCore/DatailsTableOpen.svg`
+- [x] `/resharper/DotTraceCore/DebugOutputEvent.svg`
+- [x] `/resharper/DotTraceCore/DotInstantProcess.svg`
+- [x] `/resharper/DotTraceCore/DotInstantRun.svg`
+- [x] `/resharper/DotTraceCore/DotTraceBackDisable.svg`
+- [x] `/resharper/DotTraceCore/DotTraceForwardDisable.svg`
+- [x] `/resharper/DotTraceCore/DotTraceNoBuild.svg`
+- [x] `/resharper/DotTraceCore/DotTraceWindowsIcon.svg`
+- [x] `/resharper/DotTraceCore/Events.svg`
+- [x] `/resharper/DotTraceCore/ExceptionEvent.svg`
+- [x] `/resharper/DotTraceCore/FileInputEvent.svg`
+- [x] `/resharper/DotTraceCore/FileOperationEvent.svg`
+- [x] `/resharper/DotTraceCore/FileOutputEvent.svg`
+- [x] `/resharper/DotTraceCore/FlameGraph.svg`; also: `/resharper/expui/DotTraceCore/FlameGraph.svg`
+- [x] `/resharper/DotTraceCore/FoundMethod.svg`; also: `/resharper/expui/DotTraceCore/FoundMethod.svg`
+- [x] `/resharper/DotTraceCore/HttpRequestEvent.svg`
+- [x] `/resharper/DotTraceCore/InfoVs.svg`
+- [x] `/resharper/DotTraceCore/JitEvent.svg`
+- [x] `/resharper/DotTraceCore/Linked.svg`; also: `/resharper/expui/DotTraceCore/Linked.svg`
+- [x] `/resharper/DotTraceCore/Loading.svg`
+- [x] `/resharper/DotTraceCore/Methods.svg`; also: `/resharper/expui/DotTraceCore/Methods.svg`
+- [x] `/resharper/DotTraceCore/NoSystemCode.svg`; also: `/resharper/expui/DotTraceCore/NoSystemCode.svg`
+- [x] `/resharper/DotTraceCore/OpenExtraSnapshot.svg`
+- [x] `/resharper/DotTraceCore/PlainListGroupByClass.svg`
+- [x] `/resharper/DotTraceCore/PlainListToolwindow.svg`
+- [x] `/resharper/DotTraceCore/ProcessOverview.svg`
+- [x] `/resharper/DotTraceCore/RecursionFoldable.svg`; also: `/resharper/expui/DotTraceCore/RecursionFoldable.svg`
+- [x] `/resharper/DotTraceCore/RecursionFolded.svg`; also: `/resharper/expui/DotTraceCore/RecursionFolded.svg`
+- [x] `/resharper/DotTraceCore/SearchClose.svg`
+- [x] `/resharper/DotTraceCore/SearchDoubleNext.svg`
+- [x] `/resharper/DotTraceCore/SearchNext.svg`
+- [x] `/resharper/DotTraceCore/SearchReview.svg`
+- [x] `/resharper/DotTraceCore/SnapshotOverview.svg`
 
 ## D87: dotMemory, dotTrace and dotCover (6 of 10)
 

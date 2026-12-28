@@ -31,6 +31,54 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D86, dotMemory, dotTrace and dotCover 5 of 10: 6 icons, 44 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D86"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/navigation/move-back-off` and `move-forward-off` (there `go-previous-off` and `go-next-off`), `actions/code/method-recursive-off`, `actions/graphs/office-chart-bar-cancel`, `actions/window/window-information`.
+- **From the sister as it is, 1:** `actions/edit/filter-delete` (there `actions/table/gnumeric-autofilter-delete`).
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the object in front, to the lower left.
+- **Choices:** reading and writing files are the pages with an arrow to the right and to the left, as the IDE draws them. The flame graph is the bar chart, as in the IDE, and hiding system code the same chart with a "no" sign. Folded recursion is the recursive method in grey. JIT compilation is the processor.
+- **Left out:** the dotTrace logo (1 path) and six plain colour samples for chart legends, which must match the colours of the charts (6 paths).
+- **Mapped:**
+  - `actions/code/class`: `/resharper/DotTraceCore/PlainListGroupByClass.svg`
+  - `actions/code/event`: `/resharper/DotTraceCore/Events.svg`
+  - `actions/code/function`: `/resharper/DotTraceCore/FoundMethod.svg`, `/resharper/expui/DotTraceCore/FoundMethod.svg`, `/resharper/DotTraceCore/Methods.svg`, `/resharper/expui/DotTraceCore/Methods.svg`
+  - `actions/code/method-recursive`: `/resharper/DotTraceCore/RecursionFoldable.svg`, `/resharper/expui/DotTraceCore/RecursionFoldable.svg`
+  - `actions/code/method-recursive-off`: `/resharper/DotTraceCore/RecursionFolded.svg`, `/resharper/expui/DotTraceCore/RecursionFolded.svg`
+  - `actions/debug/bug`: `/resharper/DotTraceCore/DebugOutputEvent.svg`
+  - `actions/edit/filter-delete`: `/resharper/DotTraceCore/ClearFilters.svg`, `/resharper/expui/DotTraceCore/ClearFilters.svg`
+  - `actions/edit/insert-link`: `/resharper/DotTraceCore/Linked.svg`, `/resharper/expui/DotTraceCore/Linked.svg`
+  - `actions/file/diff`: `/resharper/DotTraceCore/CompareMode.svg`
+  - `actions/file/document-left`: `/resharper/DotTraceCore/FileOutputEvent.svg`
+  - `actions/file/document-right`: `/resharper/DotTraceCore/FileInputEvent.svg`
+  - `actions/file/document-swap`: `/resharper/DotTraceCore/FileOperationEvent.svg`
+  - `actions/graphs/office-chart-bar`: `/resharper/DotTraceCore/FlameGraph.svg`, `/resharper/expui/DotTraceCore/FlameGraph.svg`
+  - `actions/graphs/office-chart-bar-cancel`: `/resharper/DotTraceCore/NoSystemCode.svg`, `/resharper/expui/DotTraceCore/NoSystemCode.svg`
+  - `actions/navigation/arrow-double-right`: `/resharper/DotTraceCore/SearchDoubleNext.svg`
+  - `actions/navigation/exit`: `/resharper/DotTraceCore/SearchClose.svg`
+  - `actions/navigation/external-link`: `/resharper/DotTraceCore/DatailsTableOpen.svg`
+  - `actions/navigation/move-back-off`: `/resharper/DotTraceCore/DotTraceBackDisable.svg`
+  - `actions/navigation/move-forward-off`: `/resharper/DotTraceCore/DotTraceForwardDisable.svg`
+  - `actions/navigation/pan-end`: `/resharper/DotTraceCore/SearchNext.svg`
+  - `actions/navigation/pan-start`: `/resharper/DotTraceCore/SearchReview.svg`
+  - `actions/network/transfer`: `/resharper/DotTraceCore/ChangeSnapshotOrder.svg`
+  - `actions/run/profile`: `/resharper/DotTraceCore/DotTraceNoBuild.svg`
+  - `actions/run/run`: `/resharper/DotTraceCore/DotInstantRun.svg`
+  - `actions/symbols/help`: `/resharper/DotTraceCore/InfoVs.svg`
+  - `actions/uml/exception`: `/resharper/DotTraceCore/ExceptionEvent.svg`
+  - `actions/window/window-information`: `/resharper/DotTraceCore/SnapshotOverview.svg`
+  - `actions/window/window-list`: `/resharper/DotTraceCore/PlainListToolwindow.svg`
+  - `devices/cpu`: `/resharper/DotTraceCore/JitEvent.svg`
+  - `network/globe-transfer`: `/resharper/DotTraceCore/HttpRequestEvent.svg`
+  - `objects/chart/line-chart`: `/resharper/DotTraceCore/DotInstantProcess.svg`, `/resharper/DotTraceCore/ProcessOverview.svg`
+  - `objects/stopwatch`: `/resharper/DotTraceCore/DotTraceWindowsIcon.svg`
+  - `places/folder-opened`: `/resharper/DotTraceCore/OpenExtraSnapshot.svg`
+  - `status/process/process-working-1`: `/resharper/DotTraceCore/Loading.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D85, dotMemory, dotTrace and dotCover 4 of 10: 6 icons, 33 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
