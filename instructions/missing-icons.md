@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 717 icons for 3075 IDE paths. The number of D designs is an upper limit: many
+Already done: 730 icons for 3136 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
 | Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types | 8 |
 | Logos of GitHub and GitLab with a warning, or for a tool window | 5 |
 | Logo of Perforce | 1 |
@@ -112,7 +113,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D18 (done) | Version control, diff and review (2 of 3) | 30 | 32 |
 | D19 (done) | Version control, diff and review (3 of 3) | 28 | 36 |
 | D20 (done) | File types and languages (1 of 2) | 27 | 56 |
-| D21 | File types and languages (2 of 2) | 33 | 82 |
+| D21 (done) | File types and languages (2 of 2) | 25 | 61 |
 | D22 | Code With Me | 37 | 64 |
 | D23 | Databases (1 of 4) | 42 | 80 |
 | D24 | Databases (2 of 4) | 43 | 69 |
@@ -957,39 +958,31 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D21: File types and languages (2 of 2)
 
-- [ ] `/expui/fileTypes/typeScript.svg`; also: `/icons/fileTypes/TypeScriptFile.svg`, `/icons/expui/fileTypes/typeScript.svg`
-- [ ] `/fileTypes/wsdlFile.svg`; also: `/expui/fileTypes/wsdl.svg`
-- [ ] `/fileTypes/xsdFile.svg`; also: `/expui/fileTypes/xsd.svg`
-- [ ] `/fileTypes/yaml.svg`; also: `/expui/fileTypes/yaml.svg`, `/images/intellij/python/community/impl/conda/common/expui/yaml.svg`
-- [ ] `/icons/cuda.svg`; also: `/icons/expui/cuda.svg`, `/icons/fileTypes/cu.svg`, `/icons/expui/fileTypes/cu.svg`
-- [ ] `/icons/fileTypes/asm.svg`; also: `/icons/expui/fileTypes/asm.svg`
-- [ ] `/icons/fileTypes/cassandraFileType.svg`; also: `/icons/expui/fileTypes/cassandraFileType.svg`
-- [ ] `/icons/fileTypes/closure.svg`
-- [ ] `/icons/fileTypes/cuh.svg`; also: `/icons/expui/fileTypes/cuh.svg`
-- [ ] `/icons/fileTypes/eslint.svg`; also: `/icons/expui/fileTypes/eslint.svg`
-- [ ] `/icons/fileTypes/hiveFileType.svg`; also: `/icons/expui/fileTypes/hiveFileType.svg`
-- [ ] `/icons/fileTypes/jsHint.svg`; also: `/icons/expui/fileTypes/jsHint.svg`
-- [ ] `/icons/fileTypes/jsTestFile.svg`; also: `/icons/expui/fileTypes/jsTest.svg`
-- [ ] `/icons/expui/fileTypes/jsxTest.svg`; also: `/icons/fileTypes/jsx_test_file.svg`
-- [ ] `/icons/fileTypes/m.svg`; also: `/icons/expui/fileTypes/m.svg`
-- [ ] `/icons/expui/fileTypes/prettier.svg`
-- [ ] `/icons/fileTypes/redisFileType.svg`; also: `/icons/expui/fileTypes/redisFileType.svg`
-- [ ] `/icons/fileTypes/stylelint.svg`; also: `/icons/expui/fileTypes/stylelint.svg`
-- [ ] `/icons/expui/fileTypes/tsTest.svg`; also: `/icons/fileTypes/TypeScriptTest.svg`
-- [ ] `/icons/fileTypes/TSX.svg`; also: `/icons/expui/fileTypes/tsx.svg`
-- [ ] `/icons/fileTypes/TsxTest.svg`; also: `/icons/expui/fileTypes/tsxTest.svg`
-- [ ] `/icons/go.svg`; also: `/language/go.svg`, `/icons/expui/go.svg`
-- [ ] `/icons/gradle.svg`; also: `/icons/gradleFile.svg`, `/icons/expui/gradle.svg`, `/expui/fileTypes/gradle.svg`, `/icons/toolWindowGradle.svg`, `/icons/expui/gradle@20x20.svg`
-- [ ] `/icons/jest/jest.svg`; also: `/icons/expui/jest/jest.svg`, `/icons/fileTypes/jestSnapshot.svg`
-- [ ] `/icons/MarkdownPlugin.svg`; also: `/icons/expui/markdown.svg`, `/expui/fileTypes/markdown.svg`
-- [ ] `/icons/rustMod.svg`; also: `/language/rust.svg`, `/icons/rustFile.svg`, `/icons/rustMain.svg`, `/icons/expui/rustFile.svg`
-- [ ] `/icons/toml-file.svg`; also: `/icons/newui/toml.svg`, `/expui/fileTypes/toml.svg`
-- [ ] `/icons/vue.svg`; also: `/expui/fileTypes/vue.svg`
-- [ ] `/language/kotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_file.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_launch_configuration.svg`
-- [ ] `/language/php.svg`; also: `/expui/language/php.svg`
-- [ ] `/language/python.svg`; also: `/icons/com/jetbrains/python/parser/pythonFile.svg`, `/icons/com/jetbrains/python/parser/expui/python.svg`
-- [ ] `/language/ruby.svg`
-- [ ] `/language/scala.svg`; also: `/expui/language/scala.svg`
+- [x] `/expui/fileTypes/typeScript.svg`; also: `/icons/fileTypes/TypeScriptFile.svg`, `/icons/expui/fileTypes/typeScript.svg`
+- [x] `/fileTypes/wsdlFile.svg`; also: `/expui/fileTypes/wsdl.svg`
+- [x] `/fileTypes/xsdFile.svg`; also: `/expui/fileTypes/xsd.svg`
+- [x] `/fileTypes/yaml.svg`; also: `/expui/fileTypes/yaml.svg`, `/images/intellij/python/community/impl/conda/common/expui/yaml.svg`
+- [x] `/icons/fileTypes/asm.svg`; also: `/icons/expui/fileTypes/asm.svg`
+- [x] `/icons/fileTypes/cassandraFileType.svg`; also: `/icons/expui/fileTypes/cassandraFileType.svg`
+- [x] `/icons/fileTypes/cuh.svg`; also: `/icons/expui/fileTypes/cuh.svg`
+- [x] `/icons/fileTypes/hiveFileType.svg`; also: `/icons/expui/fileTypes/hiveFileType.svg`
+- [x] `/icons/fileTypes/jsHint.svg`; also: `/icons/expui/fileTypes/jsHint.svg`
+- [x] `/icons/fileTypes/jsTestFile.svg`; also: `/icons/expui/fileTypes/jsTest.svg`
+- [x] `/icons/expui/fileTypes/jsxTest.svg`; also: `/icons/fileTypes/jsx_test_file.svg`
+- [x] `/icons/fileTypes/m.svg`; also: `/icons/expui/fileTypes/m.svg`
+- [x] `/icons/fileTypes/redisFileType.svg`; also: `/icons/expui/fileTypes/redisFileType.svg`
+- [x] `/icons/expui/fileTypes/tsTest.svg`; also: `/icons/fileTypes/TypeScriptTest.svg`
+- [x] `/icons/fileTypes/TSX.svg`; also: `/icons/expui/fileTypes/tsx.svg`
+- [x] `/icons/fileTypes/TsxTest.svg`; also: `/icons/expui/fileTypes/tsxTest.svg`
+- [x] `/icons/go.svg`; also: `/language/go.svg`, `/icons/expui/go.svg`
+- [x] `/icons/MarkdownPlugin.svg`; also: `/icons/expui/markdown.svg`, `/expui/fileTypes/markdown.svg`
+- [x] `/icons/rustMod.svg`; also: `/language/rust.svg`, `/icons/rustFile.svg`, `/icons/rustMain.svg`, `/icons/expui/rustFile.svg`
+- [x] `/icons/toml-file.svg`; also: `/icons/newui/toml.svg`, `/expui/fileTypes/toml.svg`
+- [x] `/language/kotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_file.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_launch_configuration.svg`
+- [x] `/language/php.svg`; also: `/expui/language/php.svg`
+- [x] `/language/python.svg`; also: `/icons/com/jetbrains/python/parser/pythonFile.svg`, `/icons/com/jetbrains/python/parser/expui/python.svg`
+- [x] `/language/ruby.svg`
+- [x] `/language/scala.svg`; also: `/expui/language/scala.svg`
 
 ## D22: Code With Me
 

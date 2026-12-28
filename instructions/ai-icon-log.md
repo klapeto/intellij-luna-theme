@@ -31,6 +31,39 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D21, file types and languages: 13 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D21"
+- **New designs, 3:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/assembly-file`, `outline-file`, `script-test`.
+- **Pictures the sister already had, 10:** `mime/go`, `rust`, `kotlin`, `php`, `python`, `ruby`, `scala`, `markdown`, `toml`, `database-file`.
+- **Based on:** each SVG names its source.
+- **Shadows:** crisp blue internal shadow on the pages, where the sister has a soft-light one in any size.
+- **Strokes:** the outline of the cylinder in `database-file` is 1 px instead of the 1.1 px of the sister: the checker allows thicker lines only in very simple icons, and at 16 px both look the same.
+- **Choices:** TypeScript, TSX and JSHint have `script-file`, as JavaScript does, their tests `script-test`. YAML has the outline, XSD `schema`, WSDL `interface-file`. Cassandra, Hive and Redis files share `database-file`, Objective-C has the C page, a CUDA header the header page.
+- **Left out:** the logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue, 21 paths.
+- **Mapped:**
+  - `mime/assembly-file`: `/icons/fileTypes/asm.svg`, `/icons/expui/fileTypes/asm.svg`
+  - `mime/c`: `/icons/fileTypes/m.svg`, `/icons/expui/fileTypes/m.svg`
+  - `mime/database-file`: `/icons/fileTypes/cassandraFileType.svg`, `/icons/expui/fileTypes/cassandraFileType.svg`, `/icons/fileTypes/hiveFileType.svg`, `/icons/expui/fileTypes/hiveFileType.svg`, `/icons/fileTypes/redisFileType.svg`, `/icons/expui/fileTypes/redisFileType.svg`
+  - `mime/go`: `/icons/go.svg`, `/language/go.svg`, `/icons/expui/go.svg`
+  - `mime/h`: `/icons/fileTypes/cuh.svg`, `/icons/expui/fileTypes/cuh.svg`
+  - `mime/interface-file`: `/fileTypes/wsdlFile.svg`, `/expui/fileTypes/wsdl.svg`
+  - `mime/kotlin`: `/language/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_file.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlin.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_launch_configuration.svg`
+  - `mime/markdown`: `/icons/MarkdownPlugin.svg`, `/icons/expui/markdown.svg`, `/expui/fileTypes/markdown.svg`
+  - `mime/outline-file`: `/fileTypes/yaml.svg`, `/expui/fileTypes/yaml.svg`, `/images/intellij/python/community/impl/conda/common/expui/yaml.svg`
+  - `mime/php`: `/language/php.svg`, `/expui/language/php.svg`
+  - `mime/python`: `/language/python.svg`, `/icons/com/jetbrains/python/parser/pythonFile.svg`, `/icons/com/jetbrains/python/parser/expui/python.svg`
+  - `mime/ruby`: `/language/ruby.svg`
+  - `mime/rust`: `/icons/rustMod.svg`, `/language/rust.svg`, `/icons/rustFile.svg`, `/icons/rustMain.svg`, `/icons/expui/rustFile.svg`
+  - `mime/scala`: `/language/scala.svg`, `/expui/language/scala.svg`
+  - `mime/schema`: `/fileTypes/xsdFile.svg`, `/expui/fileTypes/xsd.svg`
+  - `mime/script-file`: `/expui/fileTypes/typeScript.svg`, `/icons/fileTypes/TypeScriptFile.svg`, `/icons/expui/fileTypes/typeScript.svg`, `/icons/fileTypes/jsHint.svg`, `/icons/expui/fileTypes/jsHint.svg`, `/icons/fileTypes/TSX.svg`, `/icons/expui/fileTypes/tsx.svg`
+  - `mime/script-test`: `/icons/fileTypes/jsTestFile.svg`, `/icons/expui/fileTypes/jsTest.svg`, `/icons/expui/fileTypes/jsxTest.svg`, `/icons/fileTypes/jsx_test_file.svg`, `/icons/expui/fileTypes/tsTest.svg`, `/icons/fileTypes/TypeScriptTest.svg`, `/icons/fileTypes/TsxTest.svg`, `/icons/expui/fileTypes/tsxTest.svg`
+  - `mime/toml`: `/icons/toml-file.svg`, `/icons/newui/toml.svg`, `/expui/fileTypes/toml.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D20, file types and languages: 15 icons, 56 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
