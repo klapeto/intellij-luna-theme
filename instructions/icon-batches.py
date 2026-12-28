@@ -72,6 +72,7 @@ LEFT_OUT = [
      r'^/icons/(actixRS|axum|dep|(expui/)?appEngine)\.svg$'),
     ("Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard",
      r'^/org/jetbrains/(plugins/cucumber/icons/(newui/)?cucumber|kotlin/idea/icons/(expui/)?wizard/nodejs)\.svg$'),
+    ('Logos of Hibernate and Ktor in the Java plugins', r'^/icons/(hibernate|javaee/(newui/)?hibernate|inlayKtor)\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

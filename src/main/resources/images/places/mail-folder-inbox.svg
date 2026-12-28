@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/places/mail-folder-inbox.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back22-tf" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#9999cc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666699;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back22-ts" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#666699;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#333366;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back22-ti" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#333366;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666699;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back22-ar" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="back22-arrow-shadow-clip">
+   <path d="M 3.5 7.15 A 0.35 0.35 0 0 0 3.221 7.289 L 0.221 11.289 A 0.35 0.35 0 0 0 0.5 11.85 L 12.5 11.85 A 0.35 0.35 0 0 0 12.748 11.748 L 14.748 9.748 A 0.35 0.35 0 0 0 14.85 9.5 L 14.85 7.5 A 0.35 0.35 0 0 0 14.5 7.15 L 3.5 7.15 z " transform="" />
+  </clipPath>
+  <filter id="back22-arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3.5 7.5 H14.5 V9.5 L12.5 11.5 H.5 z" style="fill:#000000;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g>
+   <path d="M7.5 9 L11.7 4.67 H9.2 V0.35 H5.8 V4.67 H3.3 z" style="fill:#000000;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g>
+   <path d="M12.5 10 L14.65 7.6 V12.4 L12.5 14.65 z" style="fill:#000000;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M.35 10 H4 C4 12 5 12.4 6.5 12.4 C8 12.4 9 12 9 10 H12.5 V14.65 H.35 z" style="fill:#000000;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-tray-back">
+   <path d="M3.5 7.5 H14.5 V9.5 L12.5 11.5 H.5 z" style="fill:url(#back22-ti);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back22-arrow-shadow" clip-path="url(#back22-arrow-shadow-clip)">
+   <path d="M 5.801 0 A 0.35 0.35 0 0 0 5.449 0.35 L 5.449 4.32 L 3.301 4.32 A 0.35 0.35 0 0 0 3.049 4.914 L 7.248 9.244 A 0.35 0.35 0 0 0 7.752 9.244 L 11.951 4.914 A 0.35 0.35 0 0 0 11.699 4.32 L 9.551 4.32 L 9.551 0.35 A 0.35 0.35 0 0 0 9.199 0 L 5.801 0 z " transform="translate(0.5,0.4) " style="opacity:0.5;filter:url(#back22-arrow-shadow-blur)" />
+  </g>
+  <g id="back22-arrow">
+   <path d="M7.5 9 L11.7 4.67 H9.2 V0.35 H5.8 V4.67 H3.3 z" style="fill:url(#back22-ar);stroke:#006600;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back22-tray-front">
+   <path d="M12.5 10 L14.65 7.6 V12.4 L12.5 14.65 z" style="fill:url(#back22-ts);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M.35 10 H4 C4 12 5 12.4 6.5 12.4 C8 12.4 9 12 9 10 H12.5 V14.65 H.35 z" style="fill:url(#back22-tf);stroke:#333366;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

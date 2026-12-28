@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D75, Java and build tools 1 of 3: 21 icons, 91 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D75"
+- **New designs, 17:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/coffee-bean-…` with `factory`, `function`, `gear`, `globe`, `headphones`, `left`, `right`, `search`, `transfer` and `variable`; `objects/software-bean`; `actions/code/class-globe`, `actions/code/function-before`, `-after`, `-return` and `-exception`; `mime/xml-java`.
+- **Already in the sister, 4:** `objects/coffee-bean`, `actions/player/speaker`, `places/mail-folder-inbox`, `actions/draw/paint-gradient-linear`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under each object in front, on the side where it shows; sharp and page-coloured under the cup on the XML page. None under the lines of `class-globe`.
+- **Choices:** a Java bean is a coffee bean. Advice of aspects is the function with an arrow before or after it, an arrow back for "after returning" and the exception sign for "after throwing"; "around" and interceptors are the intercepted function. A publisher is the speaker, a listener the bean with headphones. An introduction adds to a class. The configuration file of Lombok is the usual one, Gradle's "load changes" the usual refresh, its subproject the folder with gears. `gradients` belongs to the dependency matrix and shades its cells.
+- **Left out:** the logos of Hibernate and Ktor (4 paths).
+- **Mapped:**
+  - `actions/code/class-add`: `/icons/gutter/introduction.svg`
+  - `actions/code/class-globe`: `/icons/cdi/decorator.svg`, `/icons/cdi/newui/decorator.svg`
+  - `actions/code/function-after`: `/icons/after_advice.svg`, `/icons/expui/afterAdvice.svg`
+  - `actions/code/function-before`: `/icons/before_advice.svg`, `/icons/expui/beforeAdvice.svg`
+  - `actions/code/function-exception`: `/icons/after_throwing_advice.svg`, `/icons/expui/afterThrowingAdvice.svg`
+  - `actions/code/function-intercepted`: `/icons/around_advice.svg`, `/icons/expui/aroundAdvice.svg`, `/icons/cdi/interceptors.svg`, `/icons/cdi/newui/interceptors.svg`, `/icons/cdi/gutter/interceptors.svg`
+  - `actions/code/function-return`: `/icons/after_returning_advice.svg`, `/icons/expui/afterReturningAdvice.svg`
+  - `actions/code/method-abstract`: `/icons/abstract_advice.svg`, `/icons/expui/abstractAdvice.svg`, `/icons/gutter/abstract_advice.svg`
+  - `actions/code/type-cast`: `/icons/converter.svg`, `/icons/jsf/converter.svg`, `/icons/newui/converter.svg`, `/icons/jsf/newui/converter.svg`
+  - `actions/code/variable-key`: `/icons/attributeId.svg`, `/icons/newui/attributeId.svg`, `/icons/javaee/persistenceId.svg`, `/icons/javaee/newui/persistenceId.svg`
+  - `actions/database/database-add`: `/icons/add-db-from-config.svg`, `/icons/expui/add-db-from-config.svg`
+  - `actions/draw/paint-gradient-linear`: `/icons/gradients.svg`
+  - `actions/navigation/move-back`: `/icons/from_arrow.svg`, `/icons/expui/fromArrow.svg`
+  - `actions/player/speaker`: `/icons/cdi/newui/publisher.svg`, `/icons/cdi/gutter/publisher.svg`
+  - `actions/refresh/refresh`: `/icons/gradleLoadChanges.svg`, `/icons/expui/gradleLoadChanges.svg`
+  - `actions/run/run-scheduled`: `/icons/cdi/gutter/scheduledEventRun.svg`
+  - `devices/cpu`: `/icons/cdi/newui/showCacheable.svg`, `/icons/cdi/gutter/showCacheable.svg`
+  - `mime/config-file`: `/icons/config.svg`, `/icons/expui/config.svg`
+  - `mime/xml-java`: `/icons/javaee/application_xml.svg`, `/icons/javaee/newui/applicationXml.svg`
+  - `network/web-server`: `/icons/endpointsAction.svg`, `/icons/expui/endpoints.svg`, `/icons/toolWindowEndpoints.svg`, `/icons/expui/endpoints@20x20.svg`
+  - `objects/clock`: `/icons/cdi/gutter/scheduledEvent.svg`
+  - `objects/coffee-bean`: `/icons/cdi/bean.svg`, `/icons/javaee/ejb.svg`, `/icons/cdi/newui/bean.svg`, `/icons/cdi/gutter/bean.svg`, `/icons/cdi/cdiToolWindow.svg`, `/icons/cdi/newui/cdiToolWindow.svg`, `/icons/cdi/newui/cdiToolWindow@20x20.svg`
+  - `objects/coffee-bean-factory`: `/icons/cdi/beanFactory.svg`, `/icons/cdi/newui/beanFactory.svg`, `/icons/cdi/gutter/beanFactory.svg`
+  - `objects/coffee-bean-function`: `/icons/cdi/beanMethod.svg`, `/icons/cdi/newui/beanMethod.svg`, `/icons/cdi/gutter/beanMethod.svg`
+  - `objects/coffee-bean-gear`: `/icons/cdi/beanInfrastructure.svg`, `/icons/cdi/newui/beanInfrastructure.svg`, `/icons/cdi/gutter/beanInfrastructure.svg`
+  - `objects/coffee-bean-globe`: `/icons/cdi/cdi.svg`, `/icons/cdi/newui/cdi.svg`, `/icons/cdi/gutter/cdi.svg`
+  - `objects/coffee-bean-headphones`: `/icons/cdi/listener.svg`, `/icons/cdi/newui/listener.svg`, `/icons/cdi/gutter/listener.svg`
+  - `objects/coffee-bean-left`: `/icons/cdi/newui/showAutowiredCandidates.svg`, `/icons/cdi/gutter/showAutowiredCandidates.svg`
+  - `objects/coffee-bean-right`: `/icons/cdi/newui/showAutowiredDependencies.svg`, `/icons/cdi/gutter/showAutowiredDependencies.svg`
+  - `objects/coffee-bean-search`: `/icons/cdi/gutter/configurationScan.svg`
+  - `objects/coffee-bean-transfer`: `/icons/cdi/deployments.svg`, `/icons/cdi/newui/deployments.svg`, `/icons/cdi/gutter/deployments.svg`
+  - `objects/coffee-bean-variable`: `/icons/cdi/beanProperty.svg`, `/icons/cdi/newui/beanProperty.svg`, `/icons/cdi/gutter/beanProperty.svg`
+  - `objects/compass`: `/icons/gradleNavigate.svg`, `/icons/expui/gradleNavigate.svg`
+  - `objects/database-class`: `/icons/embeddable.svg`, `/icons/newui/embeddable.svg`, `/icons/javaee/persistenceEmbeddable.svg`, `/icons/javaee/newui/persistenceEmbeddable.svg`
+  - `objects/software-bean`: `/icons/ejb_artifact.svg`, `/icons/newui/ejbArtifact.svg`
+  - `places/folder-build`: `/icons/gradleSubproject.svg`
+  - `places/mail-folder-inbox`: `/icons/gutter/messageQueueReceiver.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — symbols of 35 pages kept inside the border — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

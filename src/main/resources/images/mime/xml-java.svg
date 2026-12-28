@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/mime/xml-java.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1476" y="-0.1464" width="1.2952" height="1.2928">
+   <feGaussianBlur stdDeviation="0.9149" />
+  </filter>
+  <linearGradient xlink:href="#back37-page82-linearGradient861" id="back37-page82-linearGradient32816" x1="-28.683321" y1="21.127937" x2="-38.224697" y2="9.0368757" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back37-page82-linearGradient861">
+   <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="back37-page82-stop857" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back37-page82-stop859" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-page82-linearGradient1562" id="back37-page82-linearGradient26952" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.5871812,0,0,1.5871812,-42.560746,7.9304953)" x1="8.0956125" y1="1.4187587" x2="7.2706113" y2="0.4584797" />
+  <linearGradient id="back37-page82-linearGradient1562">
+   <stop style="stop-color:#2da8ff;stop-opacity:1" offset="0" id="back37-page82-stop1558" />
+   <stop style="stop-color:#74c0ff;stop-opacity:1" offset="1" id="back37-page82-stop1560" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-page82-linearGradient1601" id="back37-page82-linearGradient57243" x1="-31.155609" y1="10.5" x2="-28.432291" y2="10.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(0,-0.25000002)" />
+  <linearGradient id="back37-page82-linearGradient1601">
+   <stop style="stop-color:#0096fc;stop-opacity:1" offset="0" id="back37-page82-stop1597" />
+   <stop style="stop-color:#0068ce;stop-opacity:1" offset="1" id="back37-page82-stop1599" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-page82-linearGradient33218" id="back37-page82-linearGradient33220" x1="-30.932291" y1="11" x2="-28.932291" y2="11" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back37-page82-linearGradient33218">
+   <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="back37-page82-stop33214" />
+   <stop style="stop-color:#aab3f5;stop-opacity:1" offset="1" id="back37-page82-stop33216" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-page82-linearGradient19556" id="back37-page82-linearGradient19558" x1="-27.932291" y1="21" x2="-27.932291" y2="11.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back37-page82-linearGradient19556">
+   <stop style="stop-color:#a5bdee;stop-opacity:1" offset="0" id="back37-page82-stop19552" />
+   <stop style="stop-color:#bac9f4;stop-opacity:1" offset="1" id="back37-page82-stop19554" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-page82-linearGradient10735" id="back37-page82-linearGradient10737" x1="-37.932289" y1="22" x2="-28.932291" y2="22" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back37-page82-linearGradient10735">
+   <stop style="stop-color:#9dadd9;stop-opacity:1" offset="0" id="back37-page82-stop10731" />
+   <stop style="stop-color:#8b8eb8;stop-opacity:1" offset="1" id="back37-page82-stop10733" />
+  </linearGradient>
+  <linearGradient xlink:href="#back37-page82-linearGradient1920" id="back37-page82-linearGradient1922" x1="-38.932289" y1="21.5" x2="-38.932289" y2="8" gradientUnits="userSpaceOnUse" />
+  <linearGradient id="back37-page82-linearGradient1920">
+   <stop style="stop-color:#6e7bae;stop-opacity:1" offset="0" id="back37-page82-stop1916" />
+   <stop style="stop-color:#87a9dc;stop-opacity:1" offset="1" id="back37-page82-stop1918" />
+  </linearGradient>
+  <linearGradient id="front-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="front-on">
+   <path d="M 10.199 7.449 C 9.402 7.449 8.681 7.563 8.137 7.758 C 7.864 7.855 7.635 7.971 7.459 8.119 C 7.379 8.187 7.308 8.266 7.254 8.354 A 0.35 0.35 0 0 0 6.949 8.699 C 6.949 10.177 7.118 11.403 7.619 12.307 C 7.636 12.336 7.653 12.366 7.67 12.395 C 7.62 12.407 7.571 12.419 7.523 12.432 C 7.134 12.536 6.81 12.66 6.561 12.818 C 6.311 12.976 6.1 13.197 6.1 13.5 C 6.1 13.803 6.311 14.024 6.561 14.182 C 6.81 14.34 7.134 14.464 7.523 14.568 C 8.302 14.777 9.346 14.9 10.5 14.9 C 11.654 14.9 12.698 14.777 13.477 14.568 C 13.866 14.464 14.19 14.34 14.439 14.182 C 14.689 14.024 14.9 13.803 14.9 13.5 C 14.9 13.197 14.689 12.976 14.439 12.818 C 14.19 12.66 13.866 12.536 13.477 12.432 C 13.267 12.376 13.039 12.326 12.795 12.283 C 12.796 12.281 12.796 12.279 12.797 12.277 C 13.941 12.058 14.636 11.372 14.746 10.627 C 14.813 10.174 14.624 9.697 14.217 9.43 C 14.003 9.29 13.744 9.205 13.443 9.18 C 13.448 9.023 13.449 8.862 13.449 8.699 A 0.35 0.35 0 0 0 13.146 8.354 C 13.093 8.266 13.022 8.187 12.941 8.119 C 12.765 7.971 12.536 7.855 12.264 7.758 C 11.719 7.563 10.997 7.449 10.199 7.449 z M 13.406 9.879 C 13.596 9.898 13.736 9.951 13.832 10.014 C 14.024 10.14 14.088 10.301 14.055 10.523 C 14.011 10.82 13.726 11.222 13.131 11.457 C 13.272 10.986 13.36 10.458 13.406 9.879 z " transform="translate(-0.5,0.5)" />
+  </clipPath>
+  <linearGradient id="front38-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.0080,7.5000) scale(0.99911,0.99911) translate(-8.0133,-7.5067)">
+     <g transform="translate(41.438156,-7.4946405)">
+      <path d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="M -27.932291,22 V 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+      <path d="m -38.932291,22 h 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+      <path d="m -30.432291,8 h -8.5 v 14" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+      <path d="m -30.432291,8 2.5,3" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#000000;stroke:#000000;stroke-width:.6" />
+    <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#000000;stroke-width:.7" />
+    <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:#000000;stroke:#000000;stroke-width:.7;stroke-linejoin:round" />
+    <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#000000;stroke:#000000;stroke-width:.5" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back37-page">
+   <g transform="translate(6.0080,7.5000) scale(0.99911,0.99911) translate(-8.0133,-7.5067)">
+    <g id="back37-page82-g66635" transform="translate(41.438156,-7.4946405)">
+     <path id="back37-page82-rect32383" style="fill:url(#back37-page82-linearGradient32816);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" />
+     <path style="fill:url(#back37-page82-linearGradient26952);fill-opacity:1;stroke:none;stroke-width:0.419942px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -31.432291,8.1404667 V 11 h 3.499999 L -31.01235,8.1404667 Z" id="back37-page82-path1548-1-7" />
+     <path style="fill:none;stroke:url(#back37-page82-linearGradient57243);stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -31.432291,10.25 h 3" id="back37-page82-path57178" />
+     <path style="fill:#aab3f5;fill-opacity:1;stroke:url(#back37-page82-linearGradient33220);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -27.932291,11 h -3.5" id="back37-page82-path33155" />
+     <path style="fill:none;stroke:url(#back37-page82-linearGradient19558);stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="M -27.932291,22 V 11" id="back37-page82-path1357" />
+     <path style="fill:none;stroke:url(#back37-page82-linearGradient10737);stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -38.932291,22 h 11" id="back37-page82-path1355" />
+     <path style="fill:none;stroke:url(#back37-page82-linearGradient1922);stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -30.432291,8 h -8.5 v 14" id="back37-page82-path1225" />
+     <path style="fill:none;stroke:#87a9dc;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -30.432291,8 2.5,3" id="back37-page82-path1359" />
+    </g>
+    <g transform="translate(.23349)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" id="back37-page82-g24">
+     <path d="m6.4683 5.8496-2.6088 2.1461 2.6088 2.1067" id="back37-page82-path23" />
+     <path d="m9.3747 5.823 2.6415 2.173-2.6415 2.1331" id="back37-page82-path24" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner">
+  <g clip-path="url(#front-on)">
+   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" transform="translate(-1.5)" fill="url(#front-soft)" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front38-cup">
+   <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#cce6ff;stroke:#003399;stroke-width:.6" />
+   <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#003399;stroke-width:.7" />
+   <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:url(#front38-w);stroke:#003399;stroke-width:.7;stroke-linejoin:round" />
+   <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#804000;stroke:#663300;stroke-width:.5" />
+  </g>
+ </g>
+</svg>

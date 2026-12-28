@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/player/speaker.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1785" y="-0.1249" width="1.3570" height="1.2499">
+   <feGaussianBlur stdDeviation="0.7809" />
+  </filter>
+  <linearGradient id="back21-speaker97-top" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#dddde6" />
+  </linearGradient>
+  <linearGradient id="back21-speaker97-violet" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ccccff" />
+   <stop offset="0.5" stop-color="#9999cc" />
+   <stop offset="1" stop-color="#666699" />
+  </linearGradient>
+  <linearGradient id="back21-speaker97-violets" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#eeeeff" />
+   <stop offset="1" stop-color="#9999cc" />
+  </linearGradient>
+  <linearGradient id="back21-speaker97-cone" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#999999" />
+   <stop offset="0.55" stop-color="#555555" />
+   <stop offset="1" stop-color="#6666cc" />
+  </linearGradient>
+  <linearGradient id="back21-speaker97-rim" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#666666" />
+   <stop offset="1" stop-color="#dddddd" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.00446,1.00446) translate(-7.4933,-7.4933)">
+    <g transform="matrix(0.96908,0,0,0.96908,0.3934,0.5145) matrix(0.32609,0,0,0.32609,0,0)">
+     <path d="M 7.00,1.74 Q 7.00,0.30 8.44,0.25 L 30.96,-0.57 Q 32.40,-0.63 33.72,-0.05 L 36.68,1.25 Q 38.00,1.82 38.00,3.26 L 38.00,38.44 Q 38.00,39.88 36.59,40.18 L 15.41,44.70 Q 14.00,45.00 12.77,44.26 L 8.23,41.54 Q 7.00,40.80 7.00,39.36 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-speaker">
+   <g transform="translate(7.5000,7.5000) scale(1.00446,1.00446) translate(-7.4933,-7.4933)">
+    <g id="back21-speaker97-speaker" transform="matrix(0.96908,0,0,0.96908,0.3934,0.5145) matrix(0.32609,0,0,0.32609,0,0)">
+     <path d="M 7.00,1.74 Q 7.00,0.30 8.44,0.25 L 30.96,-0.57 Q 32.40,-0.63 33.72,-0.05 L 36.68,1.25 Q 38.00,1.82 38.00,3.26 L 38.00,38.44 Q 38.00,39.88 36.59,40.18 L 15.41,44.70 Q 14.00,45.00 12.77,44.26 L 8.23,41.54 Q 7.00,40.80 7.00,39.36 Z" fill="url(#back21-speaker97-top)" stroke="#333366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+     <path d="M 7.00,1.38 Q 7.00,0.30 8.03,0.61 L 14.00,2.40 L 14.00,44.28 Q 14.00,45.00 13.38,44.63 L 7.93,41.36 Q 7.00,40.80 7.00,39.72 Z" fill="url(#back21-speaker97-violets)" />
+     <path d="M 14.00,3.66 Q 14.00,2.40 15.26,2.37 L 36.74,1.85 Q 38.00,1.82 38.00,3.08 L 38.00,38.62 Q 38.00,39.88 36.77,40.14 L 15.23,44.74 Q 14.00,45.00 14.00,43.74 Z" fill="url(#back21-speaker97-violet)" />
+     <path d="M 14.00,43.20 L 14.00,2.90" fill="none" stroke="#ffffff" stroke-width="1.288" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+     <path d="M 7.00,1.74 Q 7.00,0.30 8.44,0.25 L 30.96,-0.57 Q 32.40,-0.63 33.72,-0.05 L 36.68,1.25 Q 38.00,1.82 38.00,3.26 L 38.00,38.44 Q 38.00,39.88 36.59,40.18 L 15.41,44.70 Q 14.00,45.00 12.77,44.26 L 8.23,41.54 Q 7.00,40.80 7.00,39.36 Z" fill="none" stroke="#333366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+     <ellipse rx="6.00" ry="6.48" fill="url(#back21-speaker97-rim)" stroke="#212121" stroke-width="1.840" transform="matrix(1,-0.068,0,1,26.00,11.39)" />
+     <ellipse rx="4.08" ry="4.44" fill="url(#back21-speaker97-cone)" transform="matrix(1,-0.068,0,1,26.00,11.39)" />
+     <ellipse rx="9.12" ry="9.85" fill="url(#back21-speaker97-rim)" stroke="#212121" stroke-width="1.840" transform="matrix(1,-0.149,0,1,26.00,28.73)" />
+     <ellipse rx="6.20" ry="6.75" fill="url(#back21-speaker97-cone)" transform="matrix(1,-0.149,0,1,26.00,28.73)" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

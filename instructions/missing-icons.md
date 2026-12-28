@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1351 icons for 6418 IDE paths. The number of D designs is an upper limit: many
+Already done: 1372 icons for 6509 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -83,6 +83,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
 | Logos of Actix, Axum, dep and Google App Engine | 5 |
 | Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
+| Logos of Hibernate and Ktor in the Java plugins | 4 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -197,7 +198,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D72 (done) | Python and notebooks (2 of 2) | 31 | 51 |
 | D73 (done) | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 40 | 75 |
 | D74 (done) | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 43 | 77 |
-| D75 | Java and build tools (1 of 3) | 41 | 95 |
+| D75 (done) | Java and build tools (1 of 3) | 39 | 91 |
 | D76 | Java and build tools (2 of 3) | 41 | 89 |
 | D77 | Java and build tools (3 of 3) | 42 | 100 |
 | D78 | Spring | 22 | 37 |
@@ -3112,47 +3113,45 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D75: Java and build tools (1 of 3)
 
-- [ ] `/icons/abstract_advice.svg`; also: `/icons/expui/abstractAdvice.svg`; same name: `/icons/gutter/abstract_advice.svg`
-- [ ] `/icons/add-db-from-config.svg` (12×12); also: `/icons/expui/add-db-from-config.svg`
-- [ ] `/icons/after_advice.svg`; also: `/icons/expui/afterAdvice.svg`
-- [ ] `/icons/after_returning_advice.svg`; also: `/icons/expui/afterReturningAdvice.svg`
-- [ ] `/icons/after_throwing_advice.svg`; also: `/icons/expui/afterThrowingAdvice.svg`
-- [ ] `/icons/around_advice.svg`; also: `/icons/expui/aroundAdvice.svg`
-- [ ] `/icons/attributeId.svg`; also: `/icons/newui/attributeId.svg`, `/icons/javaee/persistenceId.svg`, `/icons/javaee/newui/persistenceId.svg`
-- [ ] `/icons/before_advice.svg`; also: `/icons/expui/beforeAdvice.svg`
-- [ ] `/icons/cdi/bean.svg`; also: `/icons/javaee/ejb.svg`, `/icons/cdi/newui/bean.svg`; same name: `/icons/cdi/gutter/bean.svg`
-- [ ] `/icons/cdi/beanFactory.svg`; also: `/icons/cdi/newui/beanFactory.svg`; same name: `/icons/cdi/gutter/beanFactory.svg`
-- [ ] `/icons/cdi/beanInfrastructure.svg`; also: `/icons/cdi/newui/beanInfrastructure.svg`; same name: `/icons/cdi/gutter/beanInfrastructure.svg`
-- [ ] `/icons/cdi/beanMethod.svg`; also: `/icons/cdi/newui/beanMethod.svg`; same name: `/icons/cdi/gutter/beanMethod.svg`
-- [ ] `/icons/cdi/beanProperty.svg`; also: `/icons/cdi/newui/beanProperty.svg`; same name: `/icons/cdi/gutter/beanProperty.svg`
-- [ ] `/icons/cdi/cdi.svg`; also: `/icons/cdi/newui/cdi.svg`; same name: `/icons/cdi/gutter/cdi.svg`
-- [ ] `/icons/cdi/cdiToolWindow.svg` (13×13); also: `/icons/cdi/newui/cdiToolWindow.svg`, `/icons/cdi/newui/cdiToolWindow@20x20.svg`
-- [ ] `/icons/cdi/decorator.svg`; also: `/icons/cdi/newui/decorator.svg`
-- [ ] `/icons/cdi/deployments.svg`; also: `/icons/cdi/newui/deployments.svg`; same name: `/icons/cdi/gutter/deployments.svg`
-- [ ] `/icons/cdi/gutter/configurationScan.svg` (12×12)
-- [ ] `/icons/cdi/gutter/scheduledEvent.svg` (12×12)
-- [ ] `/icons/cdi/gutter/scheduledEventRun.svg` (12×12)
-- [ ] `/icons/cdi/interceptors.svg`; also: `/icons/cdi/newui/interceptors.svg`; same name: `/icons/cdi/gutter/interceptors.svg`
-- [ ] `/icons/cdi/listener.svg`; also: `/icons/cdi/newui/listener.svg`; same name: `/icons/cdi/gutter/listener.svg`
-- [ ] `/icons/cdi/newui/publisher.svg`; same name: `/icons/cdi/gutter/publisher.svg`
-- [ ] `/icons/cdi/newui/showAutowiredCandidates.svg`; same name: `/icons/cdi/gutter/showAutowiredCandidates.svg`
-- [ ] `/icons/cdi/newui/showAutowiredDependencies.svg`; same name: `/icons/cdi/gutter/showAutowiredDependencies.svg`
-- [ ] `/icons/cdi/newui/showCacheable.svg`; same name: `/icons/cdi/gutter/showCacheable.svg`
-- [ ] `/icons/config.svg`; also: `/icons/expui/config.svg`
-- [ ] `/icons/converter.svg`; also: `/icons/jsf/converter.svg`, `/icons/newui/converter.svg`, `/icons/jsf/newui/converter.svg`
-- [ ] `/icons/ejb_artifact.svg`; also: `/icons/newui/ejbArtifact.svg`
-- [ ] `/icons/embeddable.svg`; also: `/icons/newui/embeddable.svg`, `/icons/javaee/persistenceEmbeddable.svg`, `/icons/javaee/newui/persistenceEmbeddable.svg`
-- [ ] `/icons/endpointsAction.svg`; also: `/icons/expui/endpoints.svg`, `/icons/toolWindowEndpoints.svg`, `/icons/expui/endpoints@20x20.svg`
-- [ ] `/icons/from_arrow.svg`; also: `/icons/expui/fromArrow.svg`
-- [ ] `/icons/gradients.svg`
-- [ ] `/icons/gradleLoadChanges.svg`; also: `/icons/expui/gradleLoadChanges.svg`
-- [ ] `/icons/gradleNavigate.svg`; also: `/icons/expui/gradleNavigate.svg`
-- [ ] `/icons/gradleSubproject.svg`
-- [ ] `/icons/gutter/introduction.svg` (12×12)
-- [ ] `/icons/gutter/messageQueueReceiver.svg` (12×12)
-- [ ] `/icons/hibernate.svg`; also: `/icons/javaee/hibernate.svg`, `/icons/javaee/newui/hibernate.svg`
-- [ ] `/icons/inlayKtor.svg` (12×12)
-- [ ] `/icons/javaee/application_xml.svg`; also: `/icons/javaee/newui/applicationXml.svg`
+- [x] `/icons/abstract_advice.svg`; also: `/icons/expui/abstractAdvice.svg`; same name: `/icons/gutter/abstract_advice.svg`
+- [x] `/icons/add-db-from-config.svg` (12×12); also: `/icons/expui/add-db-from-config.svg`
+- [x] `/icons/after_advice.svg`; also: `/icons/expui/afterAdvice.svg`
+- [x] `/icons/after_returning_advice.svg`; also: `/icons/expui/afterReturningAdvice.svg`
+- [x] `/icons/after_throwing_advice.svg`; also: `/icons/expui/afterThrowingAdvice.svg`
+- [x] `/icons/around_advice.svg`; also: `/icons/expui/aroundAdvice.svg`
+- [x] `/icons/attributeId.svg`; also: `/icons/newui/attributeId.svg`, `/icons/javaee/persistenceId.svg`, `/icons/javaee/newui/persistenceId.svg`
+- [x] `/icons/before_advice.svg`; also: `/icons/expui/beforeAdvice.svg`
+- [x] `/icons/cdi/bean.svg`; also: `/icons/javaee/ejb.svg`, `/icons/cdi/newui/bean.svg`; same name: `/icons/cdi/gutter/bean.svg`
+- [x] `/icons/cdi/beanFactory.svg`; also: `/icons/cdi/newui/beanFactory.svg`; same name: `/icons/cdi/gutter/beanFactory.svg`
+- [x] `/icons/cdi/beanInfrastructure.svg`; also: `/icons/cdi/newui/beanInfrastructure.svg`; same name: `/icons/cdi/gutter/beanInfrastructure.svg`
+- [x] `/icons/cdi/beanMethod.svg`; also: `/icons/cdi/newui/beanMethod.svg`; same name: `/icons/cdi/gutter/beanMethod.svg`
+- [x] `/icons/cdi/beanProperty.svg`; also: `/icons/cdi/newui/beanProperty.svg`; same name: `/icons/cdi/gutter/beanProperty.svg`
+- [x] `/icons/cdi/cdi.svg`; also: `/icons/cdi/newui/cdi.svg`; same name: `/icons/cdi/gutter/cdi.svg`
+- [x] `/icons/cdi/cdiToolWindow.svg` (13×13); also: `/icons/cdi/newui/cdiToolWindow.svg`, `/icons/cdi/newui/cdiToolWindow@20x20.svg`
+- [x] `/icons/cdi/decorator.svg`; also: `/icons/cdi/newui/decorator.svg`
+- [x] `/icons/cdi/deployments.svg`; also: `/icons/cdi/newui/deployments.svg`; same name: `/icons/cdi/gutter/deployments.svg`
+- [x] `/icons/cdi/gutter/configurationScan.svg` (12×12)
+- [x] `/icons/cdi/gutter/scheduledEvent.svg` (12×12)
+- [x] `/icons/cdi/gutter/scheduledEventRun.svg` (12×12)
+- [x] `/icons/cdi/interceptors.svg`; also: `/icons/cdi/newui/interceptors.svg`; same name: `/icons/cdi/gutter/interceptors.svg`
+- [x] `/icons/cdi/listener.svg`; also: `/icons/cdi/newui/listener.svg`; same name: `/icons/cdi/gutter/listener.svg`
+- [x] `/icons/cdi/newui/publisher.svg`; same name: `/icons/cdi/gutter/publisher.svg`
+- [x] `/icons/cdi/newui/showAutowiredCandidates.svg`; same name: `/icons/cdi/gutter/showAutowiredCandidates.svg`
+- [x] `/icons/cdi/newui/showAutowiredDependencies.svg`; same name: `/icons/cdi/gutter/showAutowiredDependencies.svg`
+- [x] `/icons/cdi/newui/showCacheable.svg`; same name: `/icons/cdi/gutter/showCacheable.svg`
+- [x] `/icons/config.svg`; also: `/icons/expui/config.svg`
+- [x] `/icons/converter.svg`; also: `/icons/jsf/converter.svg`, `/icons/newui/converter.svg`, `/icons/jsf/newui/converter.svg`
+- [x] `/icons/ejb_artifact.svg`; also: `/icons/newui/ejbArtifact.svg`
+- [x] `/icons/embeddable.svg`; also: `/icons/newui/embeddable.svg`, `/icons/javaee/persistenceEmbeddable.svg`, `/icons/javaee/newui/persistenceEmbeddable.svg`
+- [x] `/icons/endpointsAction.svg`; also: `/icons/expui/endpoints.svg`, `/icons/toolWindowEndpoints.svg`, `/icons/expui/endpoints@20x20.svg`
+- [x] `/icons/from_arrow.svg`; also: `/icons/expui/fromArrow.svg`
+- [x] `/icons/gradients.svg`
+- [x] `/icons/gradleLoadChanges.svg`; also: `/icons/expui/gradleLoadChanges.svg`
+- [x] `/icons/gradleNavigate.svg`; also: `/icons/expui/gradleNavigate.svg`
+- [x] `/icons/gradleSubproject.svg`
+- [x] `/icons/gutter/introduction.svg` (12×12)
+- [x] `/icons/gutter/messageQueueReceiver.svg` (12×12)
+- [x] `/icons/javaee/application_xml.svg`; also: `/icons/javaee/newui/applicationXml.svg`
 
 ## D76: Java and build tools (2 of 3)
 

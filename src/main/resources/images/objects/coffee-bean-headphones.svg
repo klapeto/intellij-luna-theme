@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/coffee-bean-headphones.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1415" y="-0.1530" width="1.2830" height="1.3059">
+   <feGaussianBlur stdDeviation="0.8843" />
+  </filter>
+  <radialGradient id="back20-bean98-bean2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="back20-headphones99-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="back20-headphones99-blue" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#99ccff" />
+   <stop offset="0.45" stop-color="#0083d7" />
+   <stop offset="1" stop-color="#003399" />
+  </linearGradient>
+  <linearGradient id="back20-headphones99-band" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="40" y2="27">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#ccccdd" />
+   <stop offset="1" stop-color="#666699" />
+  </linearGradient>
+  <linearGradient id="back20-headphones99-blue2" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#003399" />
+   <stop offset="0.55" stop-color="#0083d7" />
+   <stop offset="1" stop-color="#3e9ade" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,8.6000) scale(0.63321,0.63321) translate(-7.5067,-7.5067)">
+    <g>
+     <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+      <g transform="rotate(40 50 50)">
+       <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:#000000;stroke:#000000;stroke-width:5" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g transform="translate(7.5000,7.2000) scale(1.00626,1.00626) translate(-7.5067,-7.4933)">
+    <g transform="matrix(0.97967,0,0,0.97967,0.1525,-0.1741) matrix(0.32609,0,0,0.32609,0,0)">
+     <path d="M 6.5,27 C 5,-3.5 41,-3.5 39.5,27" style="fill:none;stroke:#000000;stroke-width:3.0677;stroke-linejoin:round;stroke-linecap:round" />
+     <g>
+      <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <g transform="matrix(-1,0,0,1,46,0)">
+      <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-bean">
+   <g transform="translate(7.5000,8.6000) scale(0.63321,0.63321) translate(-7.5067,-7.5067)">
+    <g id="back20-bean98-bean">
+     <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+      <g transform="rotate(40 50 50)">
+       <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#back20-bean98-bean2-a);stroke:#663300;stroke-width:5" />
+       <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:5.6889;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="back20-headphones">
+   <g transform="translate(7.5000,7.2000) scale(1.00626,1.00626) translate(-7.5067,-7.4933)">
+    <g id="back20-headphones99-headphones" transform="matrix(0.97967,0,0,0.97967,0.1525,-0.1741) matrix(0.32609,0,0,0.32609,0,0)">
+     <path d="M 6.5,27 C 5,-3.5 41,-3.5 39.5,27" fill="none" stroke="#333333" stroke-width="3.0677" stroke-linejoin="round" stroke-linecap="round" />
+     <path d="M 6.5,27 C 5,-3.5 41,-3.5 39.5,27" fill="none" stroke="url(#back20-headphones99-band)" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round" />
+     <g>
+      <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" fill="url(#back20-headphones99-dark)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" fill="url(#back20-headphones99-blue)" stroke="#003366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+     </g>
+     <g transform="matrix(-1,0,0,1,46,0)">
+      <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" fill="url(#back20-headphones99-dark)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" fill="url(#back20-headphones99-blue2)" stroke="#003366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

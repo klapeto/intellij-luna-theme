@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/coffee-bean-transfer.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back11-bean35-bean2-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#663300;stop-opacity:1" />
+  </radialGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 33.263 8.433 C 30.312 10.682 27.631 13.491 25.329 16.729 C 19.19 25.362 15.493 37.091 15.493 49.998 C 15.493 62.905 19.193 74.641 25.332 83.274 C 31.471 91.907 40.218 97.501 50.005 97.501 C 59.791 97.501 68.527 91.904 74.666 83.271 C 80.805 74.638 84.501 62.908 84.501 50.001 C 84.501 37.095 80.801 25.358 74.662 16.725 C 68.523 8.093 59.795 2.5 50.009 2.5 C 43.892 2.5 38.182 4.686 33.263 8.433 z " transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067) translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000) rotate(40 50 50)" />
+  </clipPath>
+  <linearGradient id="front12-arrows32-up21-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front12-arrows32-down22-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+       <g transform="rotate(40 50 50)">
+        <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:#000000;stroke:#000000;stroke-width:5" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+     <g>
+      <g transform="translate(3.7500,6.4655) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+       <path d="M38 97 V38 H24 L50 3 L76 38 H62 V97 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+     <g>
+      <g transform="translate(11.2500,8.5345) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+       <path d="M38 3 V62 H24 L50 97 L76 62 H62 V3 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-bean">
+   <g transform="translate(5.9170,6.2500) scale(0.83259,0.83259) translate(-7.5067,-7.5067)">
+    <g id="back11-bean35-bean">
+     <g transform="translate(7.5000,7.5000) scale(0.17578,0.17578) translate(-50.0000,-50.0000)">
+      <g transform="rotate(40 50 50)">
+       <ellipse cx="50" cy="50" rx="32" ry="45" style="fill:url(#back11-bean35-bean2-a);stroke:#663300;stroke-width:5" />
+       <path d="M50 7 C34 28 66 42 50 58 C40 70 46 82 50 93" style="fill:none;stroke:#663300;stroke-width:5.6889;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 49.998 0 A 3 3 0 0 0 47.588 1.219 L 21.595 36.198 A 3 3 0 0 0 24.005 40.988 L 35.003 40.988 L 35.003 96.999 A 3 3 0 0 0 38.008 100.003 L 61.988 100.003 A 3 3 0 0 0 64.993 96.999 L 64.993 40.988 L 75.991 40.988 A 3 3 0 0 0 78.4 36.198 L 52.407 1.219 A 3 3 0 0 0 49.998 0 z M 96.003 15.987 A 3 3 0 0 0 92.998 18.992 L 92.998 75.003 L 82 75.003 A 3 3 0 0 0 79.59 79.793 L 105.583 114.8 A 3 3 0 0 0 110.402 114.8 L 136.395 79.793 A 3 3 0 0 0 134.014 75.003 L 122.987 75.003 L 122.987 18.992 A 3 3 0 0 0 120.011 15.987 L 96.003 15.987 z " transform="translate(-0.5,0.4) translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067) translate(3.7500,6.4655) scale(0.12931,0.12931) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front12-arrows">
+   <g transform="translate(11.0000,11.0000) scale(0.53286,0.53286) translate(-7.5067,-7.5067)">
+    <g id="front12-arrows32-up">
+     <g transform="translate(3.7500,6.4655) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+      <path d="M38 97 V38 H24 L50 3 L76 38 H62 V97 z" style="fill:url(#front12-arrows32-up21-a);stroke:#006600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+    <g id="front12-arrows32-down">
+     <g transform="translate(11.2500,8.5345) scale(0.12931,0.12931) translate(-50.0000,-50.0000)">
+      <path d="M38 3 V62 H24 L50 97 L76 62 H62 V3 z" style="fill:url(#front12-arrows32-down22-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
