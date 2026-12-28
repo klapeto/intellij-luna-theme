@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1330 icons for 6215 IDE paths. The number of D designs is an upper limit: many
+Already done: 1337 icons for 6266 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -80,6 +80,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React | 13 |
 | Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
 | Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
+| Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -191,7 +192,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D69 (done) | JavaScript, TypeScript and Node.js (2 of 3) | 21 | 32 |
 | D70 (done) | JavaScript, TypeScript and Node.js (3 of 3) | 22 | 25 |
 | D71 (done) | Python and notebooks (1 of 2) | 29 | 42 |
-| D72 | Python and notebooks (2 of 2) | 39 | 61 |
+| D72 (done) | Python and notebooks (2 of 2) | 31 | 51 |
 | D73 | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 44 | 80 |
 | D74 | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 45 | 81 |
 | D75 | Java and build tools (1 of 3) | 41 | 95 |
@@ -2986,45 +2987,37 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D72: Python and notebooks (2 of 2)
 
-- [ ] `/icons/jupyterVariablesToolWindow.svg`; also: `/icons/jupyterVariablesToolWindow@20x20.svg`
-- [ ] `/icons/logo.svg`; same name: `/images/intellij/python/hatch/common/expui/logo.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/addJupyterConnection.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/addJupyterConnection.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/consoleJupyter.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/duplicateCellBelow.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterNotebook.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterNotebook.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterStatusBar.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterNotebookRunning.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_waiting.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterNotebookRunning.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterProject.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/statusBarJupyter.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterRunning.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterToolWindow.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterToolWindow@20x20.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/kernel.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/kernel.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/markdownCell.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/markdownCell.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCellAbove.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCellAbove.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCellBelow.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCellBelow.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCells.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCells.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/restartKernel.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/restartKernel.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndAdd.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndAdd.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/runningPythonNotebook.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runningPythonNotebook.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_busy.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_error.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_stopped.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/splitCell.svg` (16×18); also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/splitCell.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/sqlCell.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/sqlCell.svg`
-- [ ] `/icons/org.jetbrains.plugins.notebooks.jupyter/toolWindowJupyter.svg` (13×13)
-- [ ] `/icons/process.svg`
-- [ ] `/icons/processHeavy.svg`
-- [ ] `/icons/processMedium.svg`
-- [ ] `/icons/resultIncorrect.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/resultIncorrect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/resultIncorrect.svg`
-- [ ] `/icons/toolWindowIcon.svg`
-- [ ] `/images/intellij/python/black/common/expui/black.svg`
-- [ ] `/images/intellij/python/community/impl/conda/common/expui/anaconda.svg`
-- [ ] `/images/intellij/python/community/impl/pipenv/common/expui/pipenv.svg`
-- [ ] `/images/intellij/python/pyright/common/expui/basedpyright.svg`
-- [ ] `/images/intellij/python/pyright/common/expui/pyright.svg`
-- [ ] `/images/intellij/python/pytools/frontend/expui/install.svg`
-- [ ] `/images/intellij/python/pytools/frontend/expui/upgrade.svg`; sister: emblems/upgrade
-- [ ] `/images/intellij/python/ruff/common/expui/ruff.svg`
-- [ ] `/images/intellij/python/uv/common/expui/uv.svg`; also: `/icons/com/intellij/python/pyproject/expui/model/preview/uv.svg`
-- [ ] `/images/intellij/python/venv/common/expui/virtualEnv.svg`
+- [x] `/icons/jupyterVariablesToolWindow.svg`; also: `/icons/jupyterVariablesToolWindow@20x20.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/addJupyterConnection.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/addJupyterConnection.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/consoleJupyter.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/duplicateCellBelow.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterNotebook.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterNotebook.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterStatusBar.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterNotebookRunning.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_waiting.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterNotebookRunning.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterProject.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/statusBarJupyter.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterRunning.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterToolWindow.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterToolWindow@20x20.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/kernel.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/kernel.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/markdownCell.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/markdownCell.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCellAbove.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCellAbove.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCellBelow.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCellBelow.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCells.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCells.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/restartKernel.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/restartKernel.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndAdd.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndAdd.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/runningPythonNotebook.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runningPythonNotebook.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_busy.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_error.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_stopped.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/splitCell.svg` (16×18); also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/splitCell.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/sqlCell.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/sqlCell.svg`
+- [x] `/icons/org.jetbrains.plugins.notebooks.jupyter/toolWindowJupyter.svg` (13×13)
+- [x] `/icons/process.svg`
+- [x] `/icons/processHeavy.svg`
+- [x] `/icons/processMedium.svg`
+- [x] `/icons/resultIncorrect.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/resultIncorrect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/resultIncorrect.svg`
+- [x] `/icons/toolWindowIcon.svg`
+- [x] `/images/intellij/python/pytools/frontend/expui/install.svg`
+- [x] `/images/intellij/python/pytools/frontend/expui/upgrade.svg`; sister: emblems/upgrade
+- [x] `/images/intellij/python/venv/common/expui/virtualEnv.svg`
 
 ## D73: Go, Rust, Kotlin, Groovy and other languages (1 of 2)
 

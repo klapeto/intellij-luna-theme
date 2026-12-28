@@ -66,6 +66,8 @@ LEFT_OUT = [
      r'^/icons/(nextJsGen|nuxt|playwright|vite|protractor/protractor|testing/vitest/vitest|(expui/)?nodejs/(express|nodejs|pnpm|yarn))\.svg$'),
     ('Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch',
      r'^/icons/(com/intellij/python/(community/system/providers/expui/(asdf|homebrew|pyenv)|pyproject/expui/model/preview/poetry)|intellij/python/community/impl/poetry/common/expui/poetry|com/jetbrains/pythonCore/python/(origami|numPy|pandas|polars)|dataframes/(numPy|pandas|polars|pyTorch)|evo)\.svg$'),
+    ('Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv',
+     r'^/(icons/logo|icons/com/intellij/python/pyproject/expui/model/preview/uv|images/intellij/python/(hatch/common/expui/logo|black/common/expui/black|community/impl/(conda/common/expui/anaconda|pipenv/common/expui/pipenv)|pyright/common/expui/(based)?pyright|ruff/common/expui/ruff|uv/common/expui/uv))\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

@@ -31,6 +31,44 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D72, Python and notebooks 2 of 2: 7 icons, 51 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D72"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/table/cell-merge-above`, `cell-merge-below`, `cells-merge`, `cell-split`, `apps/notepad-hourglass`, `apps/notepad-error`, `apps/notepad-off`.
+- **Based on:** each SVG names its source.
+- **Shadows:** a blurred internal shadow under the hourglass and the error sign, to the lower left. The cells and arrows don't overlap, so they have none.
+- **Choices:** everything of Jupyter, whose own icon is a logo, is the spiral notepad of D71: plain, running, busy, with an error and grey when the server is stopped. The kernel is the processor, restarting it the processor with green arrows. A Markdown cell is the Markdown page, an SQL cell the database. In "merge above" and "merge below" the white cell moves to the blue one. A virtual environment is the folder with the Python sign, like a Conda environment. Processes under medium and heavy load are the yellow and red profiler.
+- **Left out:** the logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv (10 paths).
+- **Mapped:**
+  - `actions/code/variable`: `/icons/jupyterVariablesToolWindow.svg`, `/icons/jupyterVariablesToolWindow@20x20.svg`
+  - `actions/edit/copy`: `/icons/org.jetbrains.plugins.notebooks.jupyter/duplicateCellBelow.svg`
+  - `actions/network/connect`: `/icons/org.jetbrains.plugins.notebooks.jupyter/addJupyterConnection.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/addJupyterConnection.svg`
+  - `actions/run/profile-red`: `/icons/processHeavy.svg`
+  - `actions/run/profile-yellow`: `/icons/processMedium.svg`
+  - `actions/run/run-add`: `/icons/org.jetbrains.plugins.notebooks.jupyter/runAndAdd.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runAndAdd.svg`
+  - `actions/symbols/error`: `/icons/resultIncorrect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/resultIncorrect.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/resultIncorrect.svg`
+  - `actions/table/cell-merge-above`: `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCellAbove.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCellAbove.svg`
+  - `actions/table/cell-merge-below`: `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCellBelow.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCellBelow.svg`
+  - `actions/table/cell-split`: `/icons/org.jetbrains.plugins.notebooks.jupyter/splitCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/splitCell.svg`
+  - `actions/table/cells-merge`: `/icons/org.jetbrains.plugins.notebooks.jupyter/mergeCells.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/mergeCells.svg`
+  - `actions/vcs/vcs-pull`: `/images/intellij/python/pytools/frontend/expui/install.svg`
+  - `apps/console`: `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/consoleJupyter.svg`
+  - `apps/notepad`: `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterNotebook.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterNotebook.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterStatusBar.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterProject.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/statusBarJupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterToolWindow.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterToolWindow@20x20.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/toolWindowJupyter.svg`, `/icons/toolWindowIcon.svg`
+  - `apps/notepad-error`: `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_error.svg`
+  - `apps/notepad-hourglass`: `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_busy.svg`
+  - `apps/notepad-off`: `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_stopped.svg`
+  - `apps/notepad-run`: `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterNotebookRunning.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/server/jupyter_waiting.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyterNotebookRunning.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterRunning.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/runningPythonNotebook.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/runningPythonNotebook.svg`
+  - `devices/cpu`: `/icons/org.jetbrains.plugins.notebooks.jupyter/kernel.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/kernel.svg`
+  - `devices/cpu-refresh`: `/icons/org.jetbrains.plugins.notebooks.jupyter/restartKernel.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/restartKernel.svg`
+  - `emblems/upgrade`: `/images/intellij/python/pytools/frontend/expui/upgrade.svg`
+  - `mime/markdown`: `/icons/org.jetbrains.plugins.notebooks.jupyter/markdownCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/markdownCell.svg`
+  - `objects/database`: `/icons/org.jetbrains.plugins.notebooks.jupyter/sqlCell.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/sqlCell.svg`
+  - `objects/gears`: `/icons/process.svg`
+  - `places/folder-python`: `/images/intellij/python/venv/common/expui/virtualEnv.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all seven compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D71, Python and notebooks 1 of 2: 9 icons, 42 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
