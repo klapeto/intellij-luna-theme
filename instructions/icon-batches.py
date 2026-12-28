@@ -69,6 +69,7 @@ LEFT_OUT = [
     ('Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client', r'^/(icons/(tailwind_16|toolbox_logo_large|toolboxWelcome|jetBrainsClient)|JetBrainsClient_16(_EAP)?)\.svg$'),
     ('Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf', r'^/icons/(agentSetup/clients/(air|cursor|githubCopilot|vscode|windsurf)|air(@20x20)?|claudeGray)\.svg$'),
     ('Logos of JetBrains, Junie, Megachat and OpenCode', r'^/icons/((expui/)?jetBrains|jetBrainsGray|junie|junieGray|JunieIcon|megachat(@20x20)?|opencode(Gray)?)\.svg$'),
+    ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]

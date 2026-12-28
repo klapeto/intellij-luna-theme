@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 963 icons for 3850 IDE paths. The number of D designs is an upper limit: many
+Already done: 969 icons for 3899 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
 | Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
@@ -135,7 +136,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D31 (done) | Terminal, web, markup and built-in tools (5 of 5) | 34 | 47 |
 | D32 (done) | AI Assistant and Air (1 of 5) | 34 | 37 |
 | D33 (done) | AI Assistant and Air (2 of 5) | 34 | 41 |
-| D34 | AI Assistant and Air (3 of 5) | 40 | 51 |
+| D34 (done) | AI Assistant and Air (3 of 5) | 38 | 49 |
 | D35 | AI Assistant and Air (4 of 5) | 41 | 50 |
 | D36 | AI Assistant and Air (5 of 5) | 41 | 52 |
 | D37 | Rider (1 of 6) | 40 | 113 |
@@ -1482,46 +1483,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D34: AI Assistant and Air (3 of 5)
 
-- [ ] `/icons/openRouter.svg`
-- [ ] `/icons/pi.svg`
-- [ ] `/icons/plan.svg`
-- [ ] `/icons/previous/aiAssistantDisabled.svg`; also: `/icons/expui/previous/aiAssistantDisabled.svg`
-- [ ] `/icons/previous/LogoToolbar.svg`; also: `/icons/rebranding/LogoToolbar.svg`, `/icons/expui/previous/LogoToolbar.svg`, `/icons/expui/rebranding/LogoToolbar.svg`
-- [ ] `/icons/queue/dragHandle.svg`
-- [ ] `/icons/queue/newChat.svg`
-- [ ] `/icons/queue/sendNow.svg`
-- [ ] `/icons/rebranding/Logo16.svg`; also: `/icons/expui/rebranding/Logo16.svg`, `/icons/rebranding/LogoToolWindow.svg`, `/icons/expui/rebranding/LogoToolWindow.svg`, `/icons/expui/rebranding/LogoToolWindow@20x20.svg`
-- [ ] `/icons/rebranding/Logo16Colored.svg`; also: `/icons/expui/rebranding/Logo16Colored.svg`
-- [ ] `/icons/rebranding/Logo16Disabled.svg`; also: `/icons/expui/rebranding/Logo16Disabled.svg`
-- [ ] `/icons/screenCapture.svg`
-- [ ] `/icons/sendButton.svg`
-- [ ] `/icons/sendButtonAccent.svg`
-- [ ] `/icons/sendButtonDisabled.svg`
-- [ ] `/icons/sendNowMenuItem.svg`
-- [ ] `/icons/skills.svg`
-- [ ] `/icons/statisticsEventLogExternal.svg`
-- [ ] `/icons/threadStatusArchived.svg`
-- [ ] `/icons/threadStatusDone.svg`
-- [ ] `/icons/threadStatusInputRequired.svg`
-- [ ] `/icons/threadStatusTypingStatic.svg`
-- [ ] `/icons/threadStatusWaiting.svg`
-- [ ] `/icons/todoItem.svg`
-- [ ] `/icons/typingDots.svg`
-- [ ] `/icons/expui/unattachedNotes.svg`
-- [ ] `/icons/unpinChatTab.svg`
-- [ ] `/icons/usageGauge.svg`
-- [ ] `/icons/voiceConfirm.svg`
-- [ ] `/icons/voiceDiscard.svg`
-- [ ] `/icons/workflow.svg`
-- [ ] `/images/nes/Dislike.svg`
-- [ ] `/images/nes/DislikeSelected.svg`
-- [ ] `/images/nes/Like.svg`
-- [ ] `/images/nes/LikeSelected.svg`
-- [ ] `/resharper/AIChat/AddHeaderDropdown16.svg`
-- [ ] `/resharper/AIChat/AddOther16.svg`
-- [ ] `/resharper/AIChat/AIColorHoverIcons12.svg` (12×12)
-- [ ] `/resharper/AIChat/AIColorPressedIcons12.svg` (12×12); same name: `/resharper/AIChat/AIColorPressedIcons16.svg`
-- [ ] `/resharper/AIChat/AIColorRestIcons12.svg` (12×12)
+- [x] `/icons/plan.svg`
+- [x] `/icons/previous/aiAssistantDisabled.svg`; also: `/icons/expui/previous/aiAssistantDisabled.svg`
+- [x] `/icons/previous/LogoToolbar.svg`; also: `/icons/rebranding/LogoToolbar.svg`, `/icons/expui/previous/LogoToolbar.svg`, `/icons/expui/rebranding/LogoToolbar.svg`
+- [x] `/icons/queue/dragHandle.svg`
+- [x] `/icons/queue/newChat.svg`
+- [x] `/icons/queue/sendNow.svg`
+- [x] `/icons/rebranding/Logo16.svg`; also: `/icons/expui/rebranding/Logo16.svg`, `/icons/rebranding/LogoToolWindow.svg`, `/icons/expui/rebranding/LogoToolWindow.svg`, `/icons/expui/rebranding/LogoToolWindow@20x20.svg`
+- [x] `/icons/rebranding/Logo16Colored.svg`; also: `/icons/expui/rebranding/Logo16Colored.svg`
+- [x] `/icons/rebranding/Logo16Disabled.svg`; also: `/icons/expui/rebranding/Logo16Disabled.svg`
+- [x] `/icons/screenCapture.svg`
+- [x] `/icons/sendButton.svg`
+- [x] `/icons/sendButtonAccent.svg`
+- [x] `/icons/sendButtonDisabled.svg`
+- [x] `/icons/sendNowMenuItem.svg`
+- [x] `/icons/skills.svg`
+- [x] `/icons/statisticsEventLogExternal.svg`
+- [x] `/icons/threadStatusArchived.svg`
+- [x] `/icons/threadStatusDone.svg`
+- [x] `/icons/threadStatusInputRequired.svg`
+- [x] `/icons/threadStatusTypingStatic.svg`
+- [x] `/icons/threadStatusWaiting.svg`
+- [x] `/icons/todoItem.svg`
+- [x] `/icons/typingDots.svg`
+- [x] `/icons/expui/unattachedNotes.svg`
+- [x] `/icons/unpinChatTab.svg`
+- [x] `/icons/usageGauge.svg`
+- [x] `/icons/voiceConfirm.svg`
+- [x] `/icons/voiceDiscard.svg`
+- [x] `/icons/workflow.svg`
+- [x] `/images/nes/Dislike.svg`
+- [x] `/images/nes/DislikeSelected.svg`
+- [x] `/images/nes/Like.svg`
+- [x] `/images/nes/LikeSelected.svg`
+- [x] `/resharper/AIChat/AddHeaderDropdown16.svg`
+- [x] `/resharper/AIChat/AddOther16.svg`
+- [x] `/resharper/AIChat/AIColorHoverIcons12.svg` (12×12)
+- [x] `/resharper/AIChat/AIColorPressedIcons12.svg` (12×12); same name: `/resharper/AIChat/AIColorPressedIcons16.svg`
+- [x] `/resharper/AIChat/AIColorRestIcons12.svg` (12×12)
 
 ## D35: AI Assistant and Air (4 of 5)
 

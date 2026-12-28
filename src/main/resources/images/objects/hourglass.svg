@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/hourglass.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1583" y="-0.1372" width="1.3166" height="1.2744">
+   <feGaussianBlur stdDeviation="0.8575" />
+  </filter>
+  <linearGradient id="back6-wood" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-glass" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-hourglass">
+   <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:url(#back6-glass);stroke:#336699;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#ffcc00" />
+   <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:url(#back6-wood);stroke:#662200;stroke-width:1" />
+   <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:url(#back6-wood);stroke:#662200;stroke-width:1" />
+  </g>
+ </g>
+</svg>

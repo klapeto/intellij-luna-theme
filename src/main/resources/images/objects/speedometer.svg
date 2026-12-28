@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/speedometer.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="whole-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="whole8-linearGradient910">
+   <stop style="stop-color:#c7c7f6;stop-opacity:1" offset="0" id="whole8-stop904" />
+   <stop id="whole8-stop906" offset="0.5" style="stop-color:#adadad;stop-opacity:1" />
+   <stop style="stop-color:#fdfdfd;stop-opacity:1" offset="1" id="whole8-stop908" />
+  </linearGradient>
+  <linearGradient id="whole8-linearGradient894">
+   <stop style="stop-color:#353535;stop-opacity:1" offset="0" id="whole8-stop890" />
+   <stop style="stop-color:#a5a5a5;stop-opacity:1" offset="1" id="whole8-stop892" />
+  </linearGradient>
+  <linearGradient id="whole8-linearGradient888">
+   <stop style="stop-color:#4e5256;stop-opacity:1" offset="0" id="whole8-stop884" />
+   <stop style="stop-color:#9fa5ab;stop-opacity:1" offset="1" id="whole8-stop886" />
+  </linearGradient>
+  <linearGradient id="whole8-linearGradient934">
+   <stop id="whole8-stop930" offset="0" style="stop-color:#e9ffff;stop-opacity:1" />
+   <stop style="stop-color:#c1f4ff;stop-opacity:1" offset="0.64871162" id="whole8-stop1358" />
+   <stop id="whole8-stop932" offset="1" style="stop-color:#a2d5ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient spreadMethod="reflect" gradientUnits="userSpaceOnUse" y2="0.26458332" x2="-52.916668" y1="4.3656249" x1="-49.741669" id="whole8-linearGradient928" xlink:href="#whole8-linearGradient888" gradientTransform="matrix(34.205351,0,0,34.205351,1888.4522,43.225934)" />
+  <radialGradient gradientTransform="matrix(24.121149,26.456686,-25.84604,23.56441,1401.4103,1445.3111)" gradientUnits="userSpaceOnUse" r="2.9104166" fy="1.4548606" fx="-52.313507" cy="1.4548606" cx="-52.313507" id="whole8-radialGradient936" xlink:href="#whole8-linearGradient934" />
+  <linearGradient y2="-0.22511943" x2="-53.541794" y1="4.4842973" x1="-48.914181" gradientUnits="userSpaceOnUse" id="whole8-linearGradient1500" xlink:href="#whole8-linearGradient910" gradientTransform="matrix(34.205351,0,0,34.205351,1888.4522,43.225934)" />
+  <linearGradient y2="-0.39687502" x2="-53.313541" y1="4.8947916" x1="-49.344791" gradientUnits="userSpaceOnUse" id="whole8-linearGradient1502" xlink:href="#whole8-linearGradient894" gradientTransform="matrix(34.205351,0,0,34.205351,1888.4522,43.225934)" />
+ </defs>
+ <g id="whole-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#whole-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.06233,0.06233) translate(-120.3200,-120.3200)">
+   <g transform="translate(-12.567709)">
+    <circle r="117.65216" cy="120.15234" cx="132.72005" style="fill:#000000;stroke:#000000;stroke-width:4.99999;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.06233,0.06233) translate(-120.3200,-120.3200)">
+   <g id="whole8-layer1" transform="translate(-12.567709)">
+    <circle r="117.65216" cy="120.15234" cx="132.72005" id="whole8-path878" style="fill:url(#whole8-linearGradient1500);fill-opacity:1;stroke:url(#whole8-linearGradient1502);stroke-width:4.99999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <circle r="95.026741" cy="120.15234" cx="132.72005" id="whole8-circle1360" style="fill:url(#whole8-radialGradient936);fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-linejoin:round" />
+    <path id="whole8-path1362" d="M 77.084608,126.65525 C 77.034583,77.555547 102.58225,57.339925 153.46531,53.392604 166.5317,25.73067 99.831931,15.279964 70.648504,46.702094 9.524678,112.51483 46.482309,148.59281 77.084608,126.65525 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:9.05016px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <circle style="fill:none;fill-opacity:1;stroke:url(#whole8-linearGradient928);stroke-width:4.99999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" id="whole8-circle912" cx="132.72005" cy="120.15234" r="95.026741" />
+    <circle r="9.0501652" cy="178.53568" cx="87.924706" id="whole8-path912-3-6-1" style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <circle style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="whole8-path912-3-6" cx="203.69769" cy="95.614792" r="9.0501652" />
+    <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:9.05016px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 201.6173,76.3912 c 15.35574,33.11374 9.74443,63.69425 -23.48258,93.42411 -33.22705,29.72985 -82.617589,29.10738 -99.378073,10.36749 22.826983,27.56983 72.256773,35.03977 110.050013,-0.11506 37.79325,-35.15483 30.92943,-72.18497 12.81064,-103.676755 z" id="whole8-path1362-6" />
+    <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="whole8-path912" cx="62.01712" cy="97.112328" r="9.0501652" />
+    <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="whole8-path912-3-67" cx="64.356956" cy="142.99091" r="9.0501652" />
+    <g id="whole8-g930">
+     <path style="fill:none;stroke:#9fd2ff;stroke-width:10.1814;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 137.83432,130.38092 174.45387,55.375022" id="whole8-path1463" />
+     <circle cy="124.67741" cx="137.24507" id="whole8-circle1461" style="fill:#9fd2ff;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" r="16.190567" />
+     <path style="fill:none;stroke:#333333;stroke-width:15.3428;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 132.15441,119.58671 166.19002,51.124597" id="whole8-path1405" />
+     <circle style="fill:#b2b2b2;fill-opacity:1;stroke:#333333;stroke-width:10.1814;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="whole8-path1385" cx="132.15442" cy="119.5867" r="10.747072" />
+    </g>
+    <circle r="9.0501652" cy="43.225929" cx="132.71997" id="whole8-path912-3" style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <circle style="fill:#fda552;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="whole8-path912-3-3" cx="86.708763" cy="60.831066" r="9.0501652" />
+    <circle style="fill:#e63e12;fill-opacity:1;stroke:none;stroke-width:9.05016;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" id="whole8-path912-3-6-7-5" cx="180.21071" cy="64.538002" r="9.0501652" />
+   </g>
+  </g>
+ </g>
+</svg>

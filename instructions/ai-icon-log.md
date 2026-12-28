@@ -31,6 +31,46 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D34, AI Assistant 3 of 5: 6 icons, 49 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D34"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/comment/comment-add`, `comment-off`, `actions/graphs/graph-line-external`, `objects/hourglass`.
+- **Pictures the sister already had, 2:** `apps/screenshot`, `objects/speedometer`.
+- **Based on:** each SVG names its source. Without a 16 px drawing in the sister and laid out here from the large one: `speedometer`.
+- **Shadows:** blurred internal shadow under the plus and the arrow.
+- **Choices:** the logos of the AI Assistant show the chat balloon, as before, grey when it is disabled. All send buttons show the flying envelope, as in D19. Like and dislike are the heart and the broken heart, as in D06. A chat that needs an answer shows the balloon with the exclamation mark, a finished one the blue ball of an unread message, as in the IDE.
+- **Left out:** the logos of OpenRouter and Pi, 2 paths.
+- **Mapped:**
+  - `actions/code/module`: `/icons/skills.svg`
+  - `actions/comment/comment-add`: `/icons/queue/newChat.svg`
+  - `actions/comment/comment-important`: `/icons/threadStatusInputRequired.svg`
+  - `actions/comment/comment-off`: `/icons/previous/aiAssistantDisabled.svg`, `/icons/expui/previous/aiAssistantDisabled.svg`, `/icons/rebranding/Logo16Disabled.svg`, `/icons/expui/rebranding/Logo16Disabled.svg`
+  - `actions/comment/comments`: `/icons/expui/unattachedNotes.svg`
+  - `actions/favourites/dislike`: `/images/nes/DislikeSelected.svg`
+  - `actions/favourites/dislike-off`: `/images/nes/Dislike.svg`
+  - `actions/favourites/like-liked`: `/images/nes/LikeSelected.svg`
+  - `actions/favourites/like-off`: `/images/nes/Like.svg`
+  - `actions/graphs/graph-line-external`: `/icons/statisticsEventLogExternal.svg`
+  - `actions/im/chat`: `/icons/previous/LogoToolbar.svg`, `/icons/rebranding/LogoToolbar.svg`, `/icons/expui/previous/LogoToolbar.svg`, `/icons/expui/rebranding/LogoToolbar.svg`, `/icons/rebranding/Logo16.svg`, `/icons/expui/rebranding/Logo16.svg`, `/icons/rebranding/LogoToolWindow.svg`, `/icons/expui/rebranding/LogoToolWindow.svg`, `/icons/expui/rebranding/LogoToolWindow@20x20.svg`, `/icons/rebranding/Logo16Colored.svg`, `/icons/expui/rebranding/Logo16Colored.svg`, `/resharper/AIChat/AIColorHoverIcons12.svg`, `/resharper/AIChat/AIColorPressedIcons12.svg`, `/resharper/AIChat/AIColorPressedIcons16.svg`, `/resharper/AIChat/AIColorRestIcons12.svg`
+  - `actions/mail/mail-send`: `/icons/queue/sendNow.svg`, `/icons/sendButton.svg`, `/icons/sendButtonAccent.svg`, `/icons/sendButtonDisabled.svg`, `/icons/sendNowMenuItem.svg`
+  - `actions/navigation/drag-handle`: `/icons/queue/dragHandle.svg`
+  - `actions/navigation/exit`: `/icons/voiceDiscard.svg`
+  - `actions/pim/view-task`: `/icons/plan.svg`
+  - `actions/symbols/add`: `/resharper/AIChat/AddHeaderDropdown16.svg`, `/resharper/AIChat/AddOther16.svg`
+  - `actions/system/notification-progress-active`: `/icons/threadStatusDone.svg`
+  - `actions/system/notification-progress-inactive`: `/icons/todoItem.svg`
+  - `actions/tools/pin-off`: `/icons/unpinChatTab.svg`
+  - `apps/screenshot`: `/icons/screenCapture.svg`
+  - `emblems/checkmark`: `/icons/threadStatusArchived.svg`, `/icons/voiceConfirm.svg`
+  - `objects/gears`: `/icons/workflow.svg`
+  - `objects/hourglass`: `/icons/threadStatusWaiting.svg`
+  - `objects/speedometer`: `/icons/usageGauge.svg`
+  - `status/process/process-dots-3`: `/icons/threadStatusTypingStatic.svg`
+  - `status/process/process-dots-5`: `/icons/typingDots.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D33, AI Assistant 2 of 5: 20 icons, 41 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

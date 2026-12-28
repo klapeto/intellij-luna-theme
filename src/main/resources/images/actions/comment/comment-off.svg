@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/comment/comment-off.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1458" y="-0.1482" width="1.2915" height="1.2965">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back5-comment7-linearGradient972">
+   <stop id="back5-comment7-stop968" offset="0" style="stop-color:#b9b9c7;stop-opacity:1" />
+   <stop style="stop-color:#d5d5e3;stop-opacity:1" offset="0.18335964" id="back5-comment7-stop976" />
+   <stop id="back5-comment7-stop970" offset="1" style="stop-color:#f1f1ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(0.067496,-2.7521824)" gradientUnits="userSpaceOnUse" y2="7.3165359" x2="74.4655" y1="19.125887" x1="86.274849" id="back5-comment7-linearGradient974" xlink:href="#back5-comment7-linearGradient972" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.34029,0.34029) translate(-22.4400,-22.6800)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)" style="stroke-width:0.999981;stroke-dasharray:none">
+      <path d="M 85.035588,18.212412 C 88.975675,16.727372 91.188698,14.254479 92.067709,13 95.079898,8.7011626 93.06581,4.1371189 89.837049,2.4108988 c -4.460791,-2.38491071 -13.91323,-1.82023387 -16.5,4 -3.857674,8.6797672 4.5,12.0000012 5.5,12.5000012 -1.285758,2.619628 -2.950654,4.765389 -2.950654,4.765389 0,0 6.651829,-2.255811 9.149193,-5.463877 z" style="fill:#000000;stroke:#000000;stroke-width:1.02197;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-comment">
+   <g transform="translate(7.5000,7.5000) scale(0.34029,0.34029) translate(-22.4400,-22.6800)">
+    <g transform="translate(-12.567709)" id="back5-comment7-layer1">
+     <g style="stroke-width:0.999981;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(1.9210174,0.37362342,-0.37362342,1.9210174,-120.68783,-30.835497)" id="back5-comment7-g991">
+      <path style="fill:url(#back5-comment7-linearGradient974);fill-opacity:1;stroke:#a3a3b1;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 85.035588,18.212412 C 88.975675,16.727372 91.188698,14.254479 92.067709,13 95.079898,8.7011626 93.06581,4.1371189 89.837049,2.4108988 c -4.460791,-2.38491071 -13.91323,-1.82023387 -16.5,4 -3.857674,8.6797672 4.5,12.0000012 5.5,12.5000012 -1.285758,2.619628 -2.950654,4.765389 -2.950654,4.765389 0,0 6.651829,-2.255811 9.149193,-5.463877 z" id="back5-comment7-path966" />
+      <path style="fill:none;stroke:#ffffff;stroke-width:1.02197;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 75.157635,14.001763 C 73.154965,10.829009 74.332604,6.8771898 76.875188,4.8248576 78.923899,3.1711733 82.581433,2.4047233 85.857943,2.8107752" id="back5-comment7-path978" />
+      <path style="fill:none;stroke:#a3a3b1;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 76.972437,7.8483369 88.508867,5.6045881" id="back5-comment7-path980" />
+      <path style="fill:none;stroke:#a3a3b1;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 77.557763,10.85784 89.094193,8.6140916" id="back5-comment7-path982" />
+      <path style="fill:none;stroke:#a3a3b1;stroke-width:1.02197;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 78.143089,13.867344 7.523759,-1.463315" id="back5-comment7-path984" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
