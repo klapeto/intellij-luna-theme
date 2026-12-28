@@ -31,6 +31,53 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D87, dotMemory, dotTrace and dotCover 6 of 10: 3 icons, 47 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D87"
+- **New designs, 2:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/window/window-flame` and `actions/graphs/office-chart-bar-cancel-off`.
+- **From the sister as it is, 1:** `actions/video/ruler-range` (there `timeline-use-zone-on`).
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the flame, to the lower left. In `ruler-range` only the ruler has an outer shadow, not the line arrow.
+- **Choices:** views that show calls from top to bottom are the tree in a window, reversed ones the stack frames with an arrow back, as for back traces in D85. Hot spots are the flame, in a window for the views. The selected time range is the ruler with an arrow, a point in time the pin.
+- **Mapped:**
+  - `actions/code/class`: `/resharper/DotTraceLegacy/ClassId.svg`
+  - `actions/code/event`: `/resharper/DotTraceLegacy/EventWaiting.svg`
+  - `actions/code/function-search`: `/resharper/DotTraceLegacy/FindFunction.svg`
+  - `actions/code/hierarchy`: `/resharper/DotTraceCore/TreePath.svg`
+  - `actions/code/stack-frame-external`: `/resharper/DotTraceLegacy/BackTrace.svg`, `/resharper/DotTraceLegacy/ModeReversedView.svg`
+  - `actions/code/threads`: `/resharper/DotTraceLegacy/ModeStraightViewPerThread.svg`
+  - `actions/edit/copy`: `/resharper/DotTraceLegacy/CopyIcon.svg`
+  - `actions/edit/filter`: `/resharper/DotTraceCore/TimelineFilters.svg`
+  - `actions/edit/search`: `/resharper/DotTraceCore/TableSearch.svg`
+  - `actions/file/diff`: `/resharper/DotTraceLegacy/CompareSnapshots.svg`, `/resharper/RiderDotMemorySvg/CompareSnapshots.svg`, `/resharper/DotTraceLegacy/DiffTabPage.svg`
+  - `actions/folder/folder-open`: `/resharper/DotTraceLegacy/OpenSnapshot.svg`
+  - `actions/graphs/office-chart-bar-cancel-off`: `/resharper/DotTraceCore/SystemCodeDisable.svg`
+  - `actions/menu/menu-more`: `/resharper/DotTraceCore/SqlFilterMore.svg`, `/resharper/DotTraceCore/SqlFilterMoreHover.svg`
+  - `actions/navigation/collapse`: `/resharper/DotTraceCore/SystemFoldingFold.svg`, `/resharper/expui/DotTraceCore/SystemFoldingFold.svg`
+  - `actions/navigation/expand`: `/resharper/DotTraceCore/SystemFoldingUnfold.svg`, `/resharper/expui/DotTraceCore/SystemFoldingUnfold.svg`
+  - `actions/navigation/pan-down`: `/resharper/DotTraceCore/SortArrowDown.svg`
+  - `actions/navigation/pan-horizontal`: `/resharper/DotTraceCore/TimeRangeInterval.svg`
+  - `actions/navigation/pan-up`: `/resharper/DotTraceCore/SortArrowUp.svg`
+  - `actions/run/profile`: `/resharper/DotTraceCore/UtrProfileAll.svg`, `/resharper/expui/DotTraceCore/UtrProfileAll.svg`
+  - `actions/save/save`: `/resharper/DotTraceLegacy/SaveSnapshot.svg`
+  - `actions/symbols/eye`: `/resharper/DotTraceCore/TimeRangeVisible.svg`
+  - `actions/tab/tab-new`: `/resharper/DotTraceLegacy/OpenTab.svg`
+  - `actions/tools/pin`: `/resharper/DotTraceCore/TimeRangeTimestamp.svg`
+  - `actions/video/ruler-range`: `/resharper/DotTraceCore/TimeRangeSelectedInterval.svg`
+  - `actions/window/view-list-icons`: `/resharper/DotTraceLegacy/ModeNamedRoots.svg`
+  - `actions/window/view-list-text`: `/resharper/DotTraceLegacy/ModePlainView.svg`, `/resharper/DotTraceLegacy/PlainList.svg`
+  - `actions/window/view-list-tree`: `/resharper/DotTraceCore/TimelineCallStacks.svg`, `/resharper/expui/DotTraceCore/TimelineCallStacks.svg`, `/resharper/DotTraceLegacy/CallTree.svg`, `/resharper/DotTraceLegacy/ModeStraightView.svg`
+  - `actions/window/window-flame`: `/resharper/DotTraceLegacy/HotSpots.svg`, `/resharper/DotTraceLegacy/ModeHotspotsView.svg`
+  - `actions/window/window-information`: `/resharper/DotTraceLegacy/InfoView.svg`
+  - `mime/text-file`: `/resharper/DotTraceCore/TimelineFileIO.svg`
+  - `network/globe`: `/resharper/DotTraceCore/TimelineHttpRequests.svg`
+  - `objects/clock`: `/resharper/DotTraceCore/TimeRangeTotalTime.svg`
+  - `objects/database`: `/resharper/DotTraceCore/SqlCommandEvent.svg`, `/resharper/DotTraceCore/TimelineSql.svg`
+  - `objects/flame`: `/resharper/DotTraceLegacy/HotSpot.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D86, dotMemory, dotTrace and dotCover 5 of 10: 6 icons, 44 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
