@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1063 icons for 4448 IDE paths. The number of D designs is an upper limit: many
+Already done: 1077 icons for 4520 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -76,7 +76,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of JetBrains and ReSharper in Rider | 4 |
 | Logos of Claude and VS Code on folders, and dotUltimate | 7 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
-| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 11 |
+| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
+| Colour swatches that ReSharper tints itself | 2 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -150,7 +151,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D40 (done) | Rider (4 of 6) | 38 | 77 |
 | D41 (done) | Rider (5 of 6) | 37 | 75 |
 | D42 (done) | Rider (6 of 6) | 35 | 76 |
-| D43 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
+| D43 (done) | ReSharper: symbols, projects and files (1 of 8) | 40 | 72 |
 | D44 | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
 | D45 | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
 | D46 | ReSharper: symbols, projects and files (4 of 8) | 44 | 88 |
@@ -1860,49 +1861,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D43: ReSharper: symbols, projects and files (1 of 8)
 
-- [ ] `/resharper/AssemblyExplorer/AddNugetPackage.svg`; also: `/resharper/expui/AssemblyExplorer/AddNugetPackage.svg`
-- [ ] `/resharper/AssemblyExplorer/AddProcess.svg`; also: `/resharper/expui/AssemblyExplorer/AddProcess.svg`
-- [ ] `/resharper/AssemblyExplorer/AssembliesDiff.svg`; also: `/resharper/expui/AssemblyExplorer/AssembliesDiff.svg`
-- [ ] `/resharper/AssemblyExplorer/AssemblyAdd.svg`; also: `/resharper/expui/AssemblyExplorer/AssemblyAdd.svg`
-- [ ] `/resharper/AssemblyExplorer/AssemblyBroken.svg`
-- [ ] `/resharper/AssemblyExplorer/AssemblyDiff.svg`; also: `/resharper/expui/AssemblyExplorer/AssemblyDiff.svg`
-- [ ] `/resharper/AssemblyExplorer/AssemblyExplorerToolWindow.svg`; also: `/resharper/expui/AssemblyExplorer/AssemblyExplorerToolWindow.svg`
-- [ ] `/resharper/AssemblyExplorer/AssemblyReferenceBroken.svg`
-- [ ] `/resharper/AssemblyExplorer/DiffAdded.svg`; also: `/resharper/expui/AssemblyExplorer/DiffAdded.svg`
-- [ ] `/resharper/AssemblyExplorer/DiffChanged.svg`; also: `/resharper/expui/AssemblyExplorer/DiffChanged.svg`
-- [ ] `/resharper/AssemblyExplorer/DiffRemoved.svg`; also: `/resharper/expui/AssemblyExplorer/DiffRemoved.svg`
-- [ ] `/resharper/AssemblyExplorer/DiffSame.svg`; also: `/resharper/expui/AssemblyExplorer/DiffSame.svg`
-- [ ] `/resharper/AssemblyExplorer/DocumentBitmap.svg`
-- [ ] `/resharper/AssemblyExplorer/DocumentContainer.svg`
-- [ ] `/resharper/AssemblyExplorer/FolderDiff.svg`; also: `/resharper/expui/AssemblyExplorer/FolderDiff.svg`
-- [ ] `/resharper/AssemblyExplorer/FolderReferencesClosed.svg`; also: `/resharper/AssemblyExplorer/FolderReferencesOpened.svg`
-- [ ] `/resharper/AssemblyExplorer/FolderUnloaded.svg`
-- [ ] `/resharper/AssemblyExplorer/LibraryAdd.svg`
-- [ ] `/resharper/AssemblyExplorer/NugetFolderDiff.svg`; also: `/resharper/expui/AssemblyExplorer/NugetFolderDiff.svg`
-- [ ] `/resharper/AssemblyExplorer/NugetFolderUnloaded.svg`; also: `/resharper/expui/AssemblyExplorer/NugetFolderUnloaded.svg`
-- [ ] `/resharper/AssemblyExplorer/Produce.svg`
-- [ ] `/resharper/AssemblyExplorer/ProjectGeneration.svg`; also: `/resharper/expui/AssemblyExplorer/ProjectGeneration.svg`
-- [ ] `/resharper/AssemblyExplorer/WorkspaceClear.svg`; also: `/resharper/expui/AssemblyExplorer/WorkspaceClear.svg`
-- [ ] `/resharper/AssemblyExplorer/WorkspaceLoad.svg`; also: `/resharper/expui/AssemblyExplorer/WorkspaceLoad.svg`
-- [ ] `/resharper/AssemblyExplorer/WorkspaceSave.svg`; also: `/resharper/expui/AssemblyExplorer/WorkspaceSave.svg`
-- [ ] `/resharper/AssemblyExplorer/ZipFolderClosed.svg`; also: `/resharper/AssemblyExplorer/ZipFolderOpened.svg`
-- [ ] `/resharper/AssemblyExplorer/ZipFolderDiff.svg`; also: `/resharper/expui/AssemblyExplorer/ZipFolderDiff.svg`
-- [ ] `/resharper/AssemblyExplorer/ZipFolderUnloaded.svg`
-- [ ] `/resharper/CallHierarchy/Write.svg`; also: `/resharper/PsiSymbols/ModifiersWrite.svg`, `/resharper/expui/CallHierarchy/Write.svg`, `/resharper/expui/PsiSymbols/ModifiersWrite.svg`
-- [ ] `/resharper/ColorIconIdOwner/ColorIconSwatchOpaque.svg`
-- [ ] `/resharper/ColorIconIdOwner/ColorIconSwatchTransparent.svg`
-- [ ] `/resharper/Cpp/ClangTidy.svg`
-- [ ] `/resharper/Cpp/CppFile.svg`
-- [ ] `/resharper/Cpp/CppHeaderFile.svg`
-- [ ] `/resharper/Cpp/CppModule.svg`; also: `/resharper/FSharp/FSharpModule.svg`, `/resharper/expui/Cpp/CppModule.svg`, `/resharper/expui/FSharp/FSharpModule.svg`
-- [ ] `/resharper/Cpp/Performance.svg`
-- [ ] `/resharper/Cpp/Unreal.svg`
-- [ ] `/resharper/CppClassLayout/ClassLayout.svg`; also: `/resharper/expui/CppClassLayout/ClassLayout.svg`
-- [ ] `/resharper/Databases/Code.svg`; also: `/resharper/expui/Databases/Code.svg`
-- [ ] `/resharper/Databases/DDL.svg`; also: `/resharper/expui/Databases/DDL.svg`
-- [ ] `/resharper/Databases/Expression.svg`; also: `/resharper/expui/Databases/Expression.svg`
-- [ ] `/resharper/Databases/Query.svg`; also: `/resharper/expui/Databases/Query.svg`
-- [ ] `/resharper/Databases/SqlColumn.svg`; also: `/resharper/expui/Databases/SqlColumn.svg`
+- [x] `/resharper/AssemblyExplorer/AddNugetPackage.svg`; also: `/resharper/expui/AssemblyExplorer/AddNugetPackage.svg`
+- [x] `/resharper/AssemblyExplorer/AddProcess.svg`; also: `/resharper/expui/AssemblyExplorer/AddProcess.svg`
+- [x] `/resharper/AssemblyExplorer/AssembliesDiff.svg`; also: `/resharper/expui/AssemblyExplorer/AssembliesDiff.svg`
+- [x] `/resharper/AssemblyExplorer/AssemblyAdd.svg`; also: `/resharper/expui/AssemblyExplorer/AssemblyAdd.svg`
+- [x] `/resharper/AssemblyExplorer/AssemblyBroken.svg`
+- [x] `/resharper/AssemblyExplorer/AssemblyDiff.svg`; also: `/resharper/expui/AssemblyExplorer/AssemblyDiff.svg`
+- [x] `/resharper/AssemblyExplorer/AssemblyExplorerToolWindow.svg`; also: `/resharper/expui/AssemblyExplorer/AssemblyExplorerToolWindow.svg`
+- [x] `/resharper/AssemblyExplorer/AssemblyReferenceBroken.svg`
+- [x] `/resharper/AssemblyExplorer/DiffAdded.svg`; also: `/resharper/expui/AssemblyExplorer/DiffAdded.svg`
+- [x] `/resharper/AssemblyExplorer/DiffChanged.svg`; also: `/resharper/expui/AssemblyExplorer/DiffChanged.svg`
+- [x] `/resharper/AssemblyExplorer/DiffRemoved.svg`; also: `/resharper/expui/AssemblyExplorer/DiffRemoved.svg`
+- [x] `/resharper/AssemblyExplorer/DiffSame.svg`; also: `/resharper/expui/AssemblyExplorer/DiffSame.svg`
+- [x] `/resharper/AssemblyExplorer/DocumentBitmap.svg`
+- [x] `/resharper/AssemblyExplorer/DocumentContainer.svg`
+- [x] `/resharper/AssemblyExplorer/FolderDiff.svg`; also: `/resharper/expui/AssemblyExplorer/FolderDiff.svg`
+- [x] `/resharper/AssemblyExplorer/FolderReferencesClosed.svg`; also: `/resharper/AssemblyExplorer/FolderReferencesOpened.svg`
+- [x] `/resharper/AssemblyExplorer/FolderUnloaded.svg`
+- [x] `/resharper/AssemblyExplorer/LibraryAdd.svg`
+- [x] `/resharper/AssemblyExplorer/NugetFolderDiff.svg`; also: `/resharper/expui/AssemblyExplorer/NugetFolderDiff.svg`
+- [x] `/resharper/AssemblyExplorer/NugetFolderUnloaded.svg`; also: `/resharper/expui/AssemblyExplorer/NugetFolderUnloaded.svg`
+- [x] `/resharper/AssemblyExplorer/Produce.svg`
+- [x] `/resharper/AssemblyExplorer/ProjectGeneration.svg`; also: `/resharper/expui/AssemblyExplorer/ProjectGeneration.svg`
+- [x] `/resharper/AssemblyExplorer/WorkspaceClear.svg`; also: `/resharper/expui/AssemblyExplorer/WorkspaceClear.svg`
+- [x] `/resharper/AssemblyExplorer/WorkspaceLoad.svg`; also: `/resharper/expui/AssemblyExplorer/WorkspaceLoad.svg`
+- [x] `/resharper/AssemblyExplorer/WorkspaceSave.svg`; also: `/resharper/expui/AssemblyExplorer/WorkspaceSave.svg`
+- [x] `/resharper/AssemblyExplorer/ZipFolderClosed.svg`; also: `/resharper/AssemblyExplorer/ZipFolderOpened.svg`
+- [x] `/resharper/AssemblyExplorer/ZipFolderDiff.svg`; also: `/resharper/expui/AssemblyExplorer/ZipFolderDiff.svg`
+- [x] `/resharper/AssemblyExplorer/ZipFolderUnloaded.svg`
+- [x] `/resharper/CallHierarchy/Write.svg`; also: `/resharper/PsiSymbols/ModifiersWrite.svg`, `/resharper/expui/CallHierarchy/Write.svg`, `/resharper/expui/PsiSymbols/ModifiersWrite.svg`
+- [x] `/resharper/Cpp/ClangTidy.svg`
+- [x] `/resharper/Cpp/CppFile.svg`
+- [x] `/resharper/Cpp/CppHeaderFile.svg`
+- [x] `/resharper/Cpp/CppModule.svg`; also: `/resharper/FSharp/FSharpModule.svg`, `/resharper/expui/Cpp/CppModule.svg`, `/resharper/expui/FSharp/FSharpModule.svg`
+- [x] `/resharper/Cpp/Performance.svg`
+- [x] `/resharper/CppClassLayout/ClassLayout.svg`; also: `/resharper/expui/CppClassLayout/ClassLayout.svg`
+- [x] `/resharper/Databases/Code.svg`; also: `/resharper/expui/Databases/Code.svg`
+- [x] `/resharper/Databases/DDL.svg`; also: `/resharper/expui/Databases/DDL.svg`
+- [x] `/resharper/Databases/Expression.svg`; also: `/resharper/expui/Databases/Expression.svg`
+- [x] `/resharper/Databases/Query.svg`; also: `/resharper/expui/Databases/Query.svg`
+- [x] `/resharper/Databases/SqlColumn.svg`; also: `/resharper/expui/Databases/SqlColumn.svg`
 
 ## D44: ReSharper: symbols, projects and files (2 of 8)
 

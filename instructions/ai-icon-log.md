@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D43, ReSharper symbols, projects and files 1 of 8: 14 icons, 72 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D43"
+- **New designs, 13:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/assembly-file-add`, `assembly-file-error`, `assembly-file-search`, `assembly-file-diff`, `library-add`, `actions/code/package-add`, `objects/gear-add`, `places/folder-diff`, `folder-link`, `folder-package-diff`, `folder-package-off`, `folder-tar-diff`, `folder-tar-off`.
+- **Corner mark, 1:** `emblems/arrow-right-mark-top`, from the sister's `actions/navigation/go-next`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, where it shows: crisp on the pages, blurred elsewhere; to the lower right only in `folder-tar-diff`, whose arrows stick out on the left.
+- **Choices:** an assembly is the page with the chip, a NuGet package the software box, a folder of packages the folder with the box, a zip folder the one with the archive. What is not loaded is grey. A comparison shows the red and green arrows of `diff`. A broken reference is the broken link. A workspace has no picture of its own: clear is the broom, load the open folder, save the disks. Clang-Tidy is the broom, performance the speedometer, a class layout the class with a table, an SQL expression the calculator.
+- **Left out:** the logo of Unreal Engine, 1 path, and two colour swatches that ReSharper tints itself, 2 paths.
+- **Mapped:**
+  - `actions/code/class-table`: `/resharper/CppClassLayout/ClassLayout.svg`, `/resharper/expui/CppClassLayout/ClassLayout.svg`
+  - `actions/code/module`: `/resharper/Cpp/CppModule.svg`, `/resharper/FSharp/FSharpModule.svg`, `/resharper/expui/Cpp/CppModule.svg`, `/resharper/expui/FSharp/FSharpModule.svg`
+  - `actions/code/package-add`: `/resharper/AssemblyExplorer/AddNugetPackage.svg`, `/resharper/expui/AssemblyExplorer/AddNugetPackage.svg`
+  - `actions/code/project`: `/resharper/AssemblyExplorer/ProjectGeneration.svg`, `/resharper/expui/AssemblyExplorer/ProjectGeneration.svg`
+  - `actions/edit/clean`: `/resharper/AssemblyExplorer/WorkspaceClear.svg`, `/resharper/expui/AssemblyExplorer/WorkspaceClear.svg`, `/resharper/Cpp/ClangTidy.svg`
+  - `actions/edit/search`: `/resharper/Databases/Query.svg`, `/resharper/expui/Databases/Query.svg`
+  - `actions/file/store-document`: `/resharper/AssemblyExplorer/DocumentContainer.svg`
+  - `actions/folder/folder-open`: `/resharper/AssemblyExplorer/WorkspaceLoad.svg`, `/resharper/expui/AssemblyExplorer/WorkspaceLoad.svg`
+  - `actions/network/remove-link`: `/resharper/AssemblyExplorer/AssemblyReferenceBroken.svg`
+  - `actions/save/save-all`: `/resharper/AssemblyExplorer/WorkspaceSave.svg`, `/resharper/expui/AssemblyExplorer/WorkspaceSave.svg`
+  - `actions/symbols/add`: `/resharper/AssemblyExplorer/DiffAdded.svg`, `/resharper/expui/AssemblyExplorer/DiffAdded.svg`
+  - `actions/symbols/asterisk`: `/resharper/AssemblyExplorer/DiffChanged.svg`, `/resharper/expui/AssemblyExplorer/DiffChanged.svg`
+  - `actions/symbols/equal`: `/resharper/AssemblyExplorer/DiffSame.svg`, `/resharper/expui/AssemblyExplorer/DiffSame.svg`
+  - `actions/symbols/remove`: `/resharper/AssemblyExplorer/DiffRemoved.svg`, `/resharper/expui/AssemblyExplorer/DiffRemoved.svg`
+  - `actions/table/table-column`: `/resharper/Databases/SqlColumn.svg`, `/resharper/expui/Databases/SqlColumn.svg`
+  - `actions/view/view-syntax`: `/resharper/Databases/Code.svg`, `/resharper/expui/Databases/Code.svg`
+  - `apps/calculator`: `/resharper/Databases/Expression.svg`, `/resharper/expui/Databases/Expression.svg`
+  - `emblems/arrow-right-mark-top`: `/resharper/CallHierarchy/Write.svg`, `/resharper/PsiSymbols/ModifiersWrite.svg`, `/resharper/expui/CallHierarchy/Write.svg`, `/resharper/expui/PsiSymbols/ModifiersWrite.svg`
+  - `mime/assembly-file-add`: `/resharper/AssemblyExplorer/AssemblyAdd.svg`, `/resharper/expui/AssemblyExplorer/AssemblyAdd.svg`
+  - `mime/assembly-file-diff`: `/resharper/AssemblyExplorer/AssembliesDiff.svg`, `/resharper/expui/AssemblyExplorer/AssembliesDiff.svg`, `/resharper/AssemblyExplorer/AssemblyDiff.svg`, `/resharper/expui/AssemblyExplorer/AssemblyDiff.svg`
+  - `mime/assembly-file-error`: `/resharper/AssemblyExplorer/AssemblyBroken.svg`
+  - `mime/assembly-file-search`: `/resharper/AssemblyExplorer/AssemblyExplorerToolWindow.svg`, `/resharper/expui/AssemblyExplorer/AssemblyExplorerToolWindow.svg`
+  - `mime/cpp`: `/resharper/Cpp/CppFile.svg`
+  - `mime/h`: `/resharper/Cpp/CppHeaderFile.svg`
+  - `mime/image-file`: `/resharper/AssemblyExplorer/DocumentBitmap.svg`
+  - `mime/library-add`: `/resharper/AssemblyExplorer/LibraryAdd.svg`
+  - `objects/database-script`: `/resharper/Databases/DDL.svg`, `/resharper/expui/Databases/DDL.svg`
+  - `objects/gear-add`: `/resharper/AssemblyExplorer/AddProcess.svg`, `/resharper/expui/AssemblyExplorer/AddProcess.svg`
+  - `objects/gears`: `/resharper/AssemblyExplorer/Produce.svg`
+  - `objects/speedometer`: `/resharper/Cpp/Performance.svg`
+  - `places/folder-diff`: `/resharper/AssemblyExplorer/FolderDiff.svg`, `/resharper/expui/AssemblyExplorer/FolderDiff.svg`
+  - `places/folder-grey`: `/resharper/AssemblyExplorer/FolderUnloaded.svg`
+  - `places/folder-link`: `/resharper/AssemblyExplorer/FolderReferencesClosed.svg`, `/resharper/AssemblyExplorer/FolderReferencesOpened.svg`
+  - `places/folder-package-diff`: `/resharper/AssemblyExplorer/NugetFolderDiff.svg`, `/resharper/expui/AssemblyExplorer/NugetFolderDiff.svg`
+  - `places/folder-package-off`: `/resharper/AssemblyExplorer/NugetFolderUnloaded.svg`, `/resharper/expui/AssemblyExplorer/NugetFolderUnloaded.svg`
+  - `places/folder-tar`: `/resharper/AssemblyExplorer/ZipFolderClosed.svg`, `/resharper/AssemblyExplorer/ZipFolderOpened.svg`
+  - `places/folder-tar-diff`: `/resharper/AssemblyExplorer/ZipFolderDiff.svg`, `/resharper/expui/AssemblyExplorer/ZipFolderDiff.svg`
+  - `places/folder-tar-off`: `/resharper/AssemblyExplorer/ZipFolderUnloaded.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D42, Rider 6 of 6: 6 icons, 76 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
