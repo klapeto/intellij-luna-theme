@@ -31,6 +31,19 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — fs-source-file, fs-script-file, fs-signature-file, folder — modified, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Fix the F# and map"
+- **Concept:** the F# letters are now `#0066cc`, a blue of the sister's palette and the one of `vb-source-file`, instead of `#006699`, which isn't in it. Changed in KDE-plasma-luna first. Only the colour differs.
+- **Based on:** the same drawings as before.
+- **SVG:** `mime/fs-source-file`, `mime/fs-script-file`, `mime/fs-signature-file`.
+- **Shadow:** unchanged.
+- **Mappings:** `/rider/nodes/FolderClaude.svg`, `/rider/expui/nodes/FolderClaude.svg`, `/rider/fileTypes/folderVSCode.svg`, `/rider/expui/fileTypes/folderVSCode.svg` -> `places/folder`. Their logos were left out in D40; the plain folder matches the rest of the project tree. The logo of dotUltimate stays left out.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared before and after at 16 px; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Deviations:** none.
+- **Open issues:** none.
+
 ### 2026-12-28 — D45, ReSharper symbols, projects and files 3 of 8: 12 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
