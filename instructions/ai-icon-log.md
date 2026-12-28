@@ -31,6 +31,37 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D85, dotMemory, dotTrace and dotCover 4 of 10: 6 icons, 33 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D85"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/server-monitor`, `apps/application-monitor`, `apps/windows-monitor`, `network/globe-monitor`, `objects/gears-monitor` and `actions/code/stack-frame-external-off`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the monitor, to the lower left. In `windows-monitor` it is clipped to the yellow pane, drawn by hand, because Inkscape could not merge the flag into one outline.
+- **Choices:** a remote kind of application is its picture with a small monitor, like `dotnet-monitor`. IIS and IIS Express look the same when remote. A WCF service is the globe with two arrows, also when remote. Back traces are the stack frames with an arrow back, in grey when switched off.
+- **Left out:** the logos of Mono (2 paths), Silverlight, Unity and Unreal Engine (9 paths).
+- **Mapped:**
+  - `actions/code/stack-frame-external`: `/resharper/DotTraceCore/BackTraces.svg`, `/resharper/expui/DotTraceCore/BackTraces.svg`
+  - `actions/code/stack-frame-external-off`: `/resharper/DotTraceCore/BackTracesDisable.svg`
+  - `actions/edit/search`: `/resharper/DotTraceCore/CallTreeSearch.svg`, `/resharper/DotTraceCore/CallTreeSearchVs.svg`
+  - `actions/navigation/exit`: `/resharper/DotTraceCore/CallTreeClose.svg`
+  - `actions/navigation/move-back`: `/resharper/DotTraceCore/CallTreeBack.svg`
+  - `actions/navigation/move-down`: `/resharper/DotTraceCore/CalltreeTransitionDown.svg`
+  - `actions/symbols/add`: `/resharper/DotTraceCore/AddComparisonSnapshot.svg`
+  - `actions/test/unit-test`: `/resharper/DotProfilerAppKind/UnitTestMin.svg`
+  - `apps/application`: `/resharper/DotProfilerAppKind/StandaloneApp.svg`, `/resharper/DotProfilerAppKind/StandaloneMin.svg`
+  - `apps/application-monitor`: `/resharper/DotProfilerAppKind/RemoteStandaloneApp.svg`, `/resharper/DotProfilerAppKind/RemoteStandaloneMin.svg`
+  - `apps/dotnet-monitor`: `/resharper/DotProfilerAppKind/RemoteCoreclrMin.svg`
+  - `apps/windows-monitor`: `/resharper/DotProfilerAppKind/RemoteMetroApp.svg`, `/resharper/DotProfilerAppKind/RemoteMetroMin.svg`
+  - `devices/server-monitor`: `/resharper/DotProfilerAppKind/RemoteIis.svg`, `/resharper/DotProfilerAppKind/RemoteIisExpress.svg`, `/resharper/DotProfilerAppKind/RemoteIisExpressMin.svg`, `/resharper/DotProfilerAppKind/RemoteIisMin.svg`
+  - `network/globe`: `/resharper/DotProfilerAppKind/WebDev.svg`, `/resharper/DotProfilerAppKind/WebDevMin.svg`
+  - `network/globe-monitor`: `/resharper/DotProfilerAppKind/RemoteWebDev.svg`, `/resharper/DotProfilerAppKind/RemoteWebDevMin.svg`
+  - `network/globe-transfer`: `/resharper/DotProfilerAppKind/RemoteWcfMin.svg`, `/resharper/DotProfilerAppKind/RemoteWcfServiceApp.svg`, `/resharper/DotProfilerAppKind/WcfMin.svg`, `/resharper/DotProfilerAppKind/WcfServiceApp.svg`
+  - `objects/gears`: `/resharper/DotProfilerAppKind/WindowsService.svg`, `/resharper/DotProfilerAppKind/WindowsServiceMin.svg`
+  - `objects/gears-monitor`: `/resharper/DotProfilerAppKind/RemoteWindowsService.svg`, `/resharper/DotProfilerAppKind/RemoteWindowsServiceMin.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D84, dotMemory, dotTrace and dotCover 3 of 10: 7 icons, 53 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1455 icons for 7041 IDE paths. The number of D designs is an upper limit: many
+Already done: 1461 icons for 7074 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -90,7 +90,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of dotCover and dotMemory | 4 |
-| Logo of Mono | 3 |
+| Logo of Mono | 5 |
+| Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 5 |
@@ -215,7 +216,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D82 (done) | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
 | D83 (done) | dotMemory, dotTrace and dotCover (2 of 10) | 40 | 57 |
 | D84 (done) | dotMemory, dotTrace and dotCover (3 of 10) | 40 | 53 |
-| D85 | dotMemory, dotTrace and dotCover (4 of 10) | 43 | 44 |
+| D85 (done) | dotMemory, dotTrace and dotCover (4 of 10) | 32 | 33 |
 | D86 | dotMemory, dotTrace and dotCover (5 of 10) | 43 | 51 |
 | D87 | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
 | D88 | dotMemory, dotTrace and dotCover (7 of 10) | 43 | 86 |
@@ -3486,49 +3487,38 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D85: dotMemory, dotTrace and dotCover (4 of 10)
 
-- [ ] `/resharper/DotProfilerAppKind/RemoteCoreclrMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteIis.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteIisExpress.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteIisExpressMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteIisMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteMetroApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteMetroMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteMonoApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteMonoAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteSilverlightApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteSilverlightMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteStandaloneApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteStandaloneMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteUnityAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteWcfMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteWcfServiceApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteWebDev.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteWebDevMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteWindowsService.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteWindowsServiceMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/SilverlightApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/SilverlightMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/StandaloneApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/StandaloneMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnitTestMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnityAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnrealEngine.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnrealEngine2.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnrealEngineMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/WcfMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/WcfServiceApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/WebDev.svg`
-- [ ] `/resharper/DotProfilerAppKind/WebDevMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/WindowsService.svg`
-- [ ] `/resharper/DotProfilerAppKind/WindowsServiceMin.svg`
-- [ ] `/resharper/DotTraceCore/AddComparisonSnapshot.svg`
-- [ ] `/resharper/DotTraceCore/BackTraces.svg`; also: `/resharper/expui/DotTraceCore/BackTraces.svg`
-- [ ] `/resharper/DotTraceCore/BackTracesDisable.svg`
-- [ ] `/resharper/DotTraceCore/CallTreeBack.svg`
-- [ ] `/resharper/DotTraceCore/CallTreeClose.svg`
-- [ ] `/resharper/DotTraceCore/CallTreeSearch.svg`
-- [ ] `/resharper/DotTraceCore/CallTreeSearchVs.svg`
-- [ ] `/resharper/DotTraceCore/CalltreeTransitionDown.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteCoreclrMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteIis.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteIisExpress.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteIisExpressMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteIisMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteMetroApp.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteMetroMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteStandaloneApp.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteStandaloneMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteWcfMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteWcfServiceApp.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteWebDev.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteWebDevMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteWindowsService.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteWindowsServiceMin.svg`
+- [x] `/resharper/DotProfilerAppKind/StandaloneApp.svg`
+- [x] `/resharper/DotProfilerAppKind/StandaloneMin.svg`
+- [x] `/resharper/DotProfilerAppKind/UnitTestMin.svg`
+- [x] `/resharper/DotProfilerAppKind/WcfMin.svg`
+- [x] `/resharper/DotProfilerAppKind/WcfServiceApp.svg`
+- [x] `/resharper/DotProfilerAppKind/WebDev.svg`
+- [x] `/resharper/DotProfilerAppKind/WebDevMin.svg`
+- [x] `/resharper/DotProfilerAppKind/WindowsService.svg`
+- [x] `/resharper/DotProfilerAppKind/WindowsServiceMin.svg`
+- [x] `/resharper/DotTraceCore/AddComparisonSnapshot.svg`
+- [x] `/resharper/DotTraceCore/BackTraces.svg`; also: `/resharper/expui/DotTraceCore/BackTraces.svg`
+- [x] `/resharper/DotTraceCore/BackTracesDisable.svg`
+- [x] `/resharper/DotTraceCore/CallTreeBack.svg`
+- [x] `/resharper/DotTraceCore/CallTreeClose.svg`
+- [x] `/resharper/DotTraceCore/CallTreeSearch.svg`
+- [x] `/resharper/DotTraceCore/CallTreeSearchVs.svg`
+- [x] `/resharper/DotTraceCore/CalltreeTransitionDown.svg`
 
 ## D86: dotMemory, dotTrace and dotCover (5 of 10)
 
