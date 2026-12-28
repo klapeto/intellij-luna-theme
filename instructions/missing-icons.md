@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1194 icons for 5168 IDE paths. The number of D designs is an upper limit: many
+Already done: 1203 icons for 5222 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -78,7 +78,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
-| Blank icons of ReSharper, empty on purpose | 2 |
+| Blank icons of ReSharper, empty on purpose | 3 |
 | Empty frame that ReSharper draws around its bulb | 1 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
@@ -163,7 +163,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D50 (done) | ReSharper: symbols, projects and files (8 of 8) | 43 | 80 |
 | D51 (done) | ReSharper: common, inspections and services (1 of 11) | 41 | 63 |
 | D52 (done) | ReSharper: common, inspections and services (2 of 11) | 40 | 61 |
-| D53 | ReSharper: common, inspections and services (3 of 11) | 43 | 55 |
+| D53 (done) | ReSharper: common, inspections and services (3 of 11) | 42 | 54 |
 | D54 | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
 | D55 | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
 | D56 | ReSharper: common, inspections and services (6 of 11) | 42 | 75 |
@@ -2317,49 +2317,48 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D53: ReSharper: common, inspections and services (3 of 11)
 
-- [ ] `/resharper/Common/PinnedTabStripItem.svg`
-- [ ] `/resharper/Common/Pointer.svg`; also: `/resharper/expui/Common/Pointer.svg`
-- [ ] `/resharper/Common/ProcessExplorer.svg`
-- [ ] `/resharper/Common/ProcessHierarchy.svg`
-- [ ] `/resharper/Common/QuickSearch.svg`; also: `/resharper/expui/Common/QuickSearch.svg`
-- [ ] `/resharper/Common/RasterImage.svg`
-- [ ] `/resharper/Common/ReSharperInProcess.svg`
-- [ ] `/resharper/Common/ReSharperInProcessLarge.svg` (21×21)
-- [ ] `/resharper/Common/ReSharperOutOfProcess.svg`
-- [ ] `/resharper/Common/ReSharperOutOfProcessLarge.svg` (21×21)
-- [ ] `/resharper/Common/ResizeCornerLeft.svg`
-- [ ] `/resharper/Common/ResizeCornerRight.svg` (11×11); also: `/resharper/expui/Common/ResizeCornerRight.svg`
-- [ ] `/resharper/Common/Save.svg`; also: `/resharper/expui/Common/Save.svg`; sister: actions/save/save
-- [ ] `/resharper/Common/ScanText.svg`
-- [ ] `/resharper/Common/Send.svg`
-- [ ] `/resharper/Common/SendDisabled.svg`
-- [ ] `/resharper/Common/ShowOverflowTabStripItems.svg`
-- [ ] `/resharper/Common/ShowRecentTabStripItems.svg`
-- [ ] `/resharper/Common/Substitute.svg`
-- [ ] `/resharper/Common/SuggestRefactoring.svg`
-- [ ] `/resharper/Common/TextSearch.svg`
-- [ ] `/resharper/Common/ToolWindowDebug.svg`
-- [ ] `/resharper/Common/TransparentNothing.svg`
-- [ ] `/resharper/Common/Unpin.svg`; also: `/resharper/expui/Common/Unpin.svg`
-- [ ] `/resharper/Common/UnpinnedTabStripItem.svg`
-- [ ] `/resharper/Common/View.svg`; also: `/resharper/expui/Common/View.svg`
-- [ ] `/resharper/Common/VisualStudio.svg`; sister: apps/visual-studio
-- [ ] `/resharper/Common/Warning5.svg`
-- [ ] `/resharper/Common/XPS.svg`
-- [ ] `/resharper/Daemon/Recursion.svg`; also: `/resharper/expui/Daemon/Recursion.svg`
-- [ ] `/resharper/Daemon/RecursionInPartialCall.svg`; also: `/resharper/expui/Daemon/RecursionInPartialCall.svg`
-- [ ] `/resharper/Daemon/RecursionProblematic.svg`; also: `/resharper/expui/Daemon/RecursionProblematic.svg`
-- [ ] `/resharper/Debugger/ForceRunToCursor.svg`
-- [ ] `/resharper/Debugger/ForceStepInto.svg`
-- [ ] `/resharper/Debugger/ForceStepOver.svg`
-- [ ] `/resharper/Debugger/SetNextStatement.svg`; also: `/resharper/expui/Debugger/SetNextStatement.svg`
-- [ ] `/resharper/Debugger/SmartStepInto.svg`
-- [ ] `/resharper/Dfa/DfaCollection.svg`
-- [ ] `/resharper/Dfa/DfaFrom.svg`; also: `/resharper/expui/Dfa/DfaFrom.svg`
-- [ ] `/resharper/Dfa/DfaLambda.svg`
-- [ ] `/resharper/Dfa/DfaTo.svg`; also: `/resharper/expui/Dfa/DfaTo.svg`
-- [ ] `/resharper/Diagramming/ArchScrollDown.svg`
-- [ ] `/resharper/Diagramming/ArchScrollUp.svg`
+- [x] `/resharper/Common/PinnedTabStripItem.svg`
+- [x] `/resharper/Common/Pointer.svg`; also: `/resharper/expui/Common/Pointer.svg`
+- [x] `/resharper/Common/ProcessExplorer.svg`
+- [x] `/resharper/Common/ProcessHierarchy.svg`
+- [x] `/resharper/Common/QuickSearch.svg`; also: `/resharper/expui/Common/QuickSearch.svg`
+- [x] `/resharper/Common/RasterImage.svg`
+- [x] `/resharper/Common/ReSharperInProcess.svg`
+- [x] `/resharper/Common/ReSharperInProcessLarge.svg` (21×21)
+- [x] `/resharper/Common/ReSharperOutOfProcess.svg`
+- [x] `/resharper/Common/ReSharperOutOfProcessLarge.svg` (21×21)
+- [x] `/resharper/Common/ResizeCornerLeft.svg`
+- [x] `/resharper/Common/ResizeCornerRight.svg` (11×11); also: `/resharper/expui/Common/ResizeCornerRight.svg`
+- [x] `/resharper/Common/Save.svg`; also: `/resharper/expui/Common/Save.svg`; sister: actions/save/save
+- [x] `/resharper/Common/ScanText.svg`
+- [x] `/resharper/Common/Send.svg`
+- [x] `/resharper/Common/SendDisabled.svg`
+- [x] `/resharper/Common/ShowOverflowTabStripItems.svg`
+- [x] `/resharper/Common/ShowRecentTabStripItems.svg`
+- [x] `/resharper/Common/Substitute.svg`
+- [x] `/resharper/Common/SuggestRefactoring.svg`
+- [x] `/resharper/Common/TextSearch.svg`
+- [x] `/resharper/Common/ToolWindowDebug.svg`
+- [x] `/resharper/Common/Unpin.svg`; also: `/resharper/expui/Common/Unpin.svg`
+- [x] `/resharper/Common/UnpinnedTabStripItem.svg`
+- [x] `/resharper/Common/View.svg`; also: `/resharper/expui/Common/View.svg`
+- [x] `/resharper/Common/VisualStudio.svg`; sister: apps/visual-studio
+- [x] `/resharper/Common/Warning5.svg`
+- [x] `/resharper/Common/XPS.svg`
+- [x] `/resharper/Daemon/Recursion.svg`; also: `/resharper/expui/Daemon/Recursion.svg`
+- [x] `/resharper/Daemon/RecursionInPartialCall.svg`; also: `/resharper/expui/Daemon/RecursionInPartialCall.svg`
+- [x] `/resharper/Daemon/RecursionProblematic.svg`; also: `/resharper/expui/Daemon/RecursionProblematic.svg`
+- [x] `/resharper/Debugger/ForceRunToCursor.svg`
+- [x] `/resharper/Debugger/ForceStepInto.svg`
+- [x] `/resharper/Debugger/ForceStepOver.svg`
+- [x] `/resharper/Debugger/SetNextStatement.svg`; also: `/resharper/expui/Debugger/SetNextStatement.svg`
+- [x] `/resharper/Debugger/SmartStepInto.svg`
+- [x] `/resharper/Dfa/DfaCollection.svg`
+- [x] `/resharper/Dfa/DfaFrom.svg`; also: `/resharper/expui/Dfa/DfaFrom.svg`
+- [x] `/resharper/Dfa/DfaLambda.svg`
+- [x] `/resharper/Dfa/DfaTo.svg`; also: `/resharper/expui/Dfa/DfaTo.svg`
+- [x] `/resharper/Diagramming/ArchScrollDown.svg`
+- [x] `/resharper/Diagramming/ArchScrollUp.svg`
 
 ## D54: ReSharper: common, inspections and services (4 of 11)
 

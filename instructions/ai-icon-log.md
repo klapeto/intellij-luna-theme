@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D53, ReSharper common, inspections and services 3 of 11: 8 icons, 54 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D53"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/bulb-gear`, `bulb-external`, `actions/refresh/refresh-arrows-warning`, `actions/window/resize-grip-left`, `resize-grip-right`, `objects/gear-search`.
+- **Already in the sister, 2:** `actions/file/document-scan` and `actions/save/save`; the latter has no `.16.svg` there and was scaled from its master.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, to the lower left; crisp on the page of `document-scan`, blurred elsewhere.
+- **Choices:** the bulb stands for ReSharper, which runs inside the process (gear) or outside it (arrow). A recursive call is `method-recursive`, also in a partial call; the problematic one is only the green arrows with the warning, because a method, arrows and a warning ran together at 16 px. Data flow "from" and "to" are the arrows of the call hierarchy. A removed or missing pin is grey. "Substitute" shows the exchanged shapes, XPS the XML page.
+- **Left out:** a blank icon, 1 path.
+- **Mapped:**
+  - `actions/clock/history`: `/resharper/Common/ShowRecentTabStripItems.svg`
+  - `actions/code/array`: `/resharper/Dfa/DfaCollection.svg`
+  - `actions/code/bulb-external`: `/resharper/Common/ReSharperOutOfProcess.svg`, `/resharper/Common/ReSharperOutOfProcessLarge.svg`
+  - `actions/code/bulb-gear`: `/resharper/Common/ReSharperInProcess.svg`, `/resharper/Common/ReSharperInProcessLarge.svg`
+  - `actions/code/hierarchy`: `/resharper/Common/ProcessHierarchy.svg`
+  - `actions/code/lambda`: `/resharper/Dfa/DfaLambda.svg`
+  - `actions/code/method-recursive`: `/resharper/Daemon/Recursion.svg`, `/resharper/expui/Daemon/Recursion.svg`, `/resharper/Daemon/RecursionInPartialCall.svg`, `/resharper/expui/Daemon/RecursionInPartialCall.svg`
+  - `actions/code/refactor-code`: `/resharper/Common/SuggestRefactoring.svg`
+  - `actions/debug/bug`: `/resharper/Common/ToolWindowDebug.svg`
+  - `actions/debug/next-statement`: `/resharper/Debugger/SetNextStatement.svg`, `/resharper/expui/Debugger/SetNextStatement.svg`
+  - `actions/edit/search`: `/resharper/Common/QuickSearch.svg`, `/resharper/expui/Common/QuickSearch.svg`
+  - `actions/file/document-analyze`: `/resharper/Common/TextSearch.svg`
+  - `actions/file/document-scan`: `/resharper/Common/ScanText.svg`
+  - `actions/mail/mail-send`: `/resharper/Common/Send.svg`, `/resharper/Common/SendDisabled.svg`
+  - `actions/navigation/down-right`: `/resharper/Dfa/DfaTo.svg`, `/resharper/expui/Dfa/DfaTo.svg`
+  - `actions/navigation/pan-down`: `/resharper/Diagramming/ArchScrollDown.svg`
+  - `actions/navigation/pan-up`: `/resharper/Diagramming/ArchScrollUp.svg`
+  - `actions/navigation/up-left`: `/resharper/Dfa/DfaFrom.svg`, `/resharper/expui/Dfa/DfaFrom.svg`
+  - `actions/object/exchange-positions`: `/resharper/Common/Substitute.svg`
+  - `actions/refresh/refresh-arrows-warning`: `/resharper/Daemon/RecursionProblematic.svg`, `/resharper/expui/Daemon/RecursionProblematic.svg`
+  - `actions/save/save`: `/resharper/Common/Save.svg`, `/resharper/expui/Common/Save.svg`
+  - `actions/selection/cursor`: `/resharper/Common/Pointer.svg`, `/resharper/expui/Common/Pointer.svg`
+  - `actions/step/debug-execute-to-cursor-forced`: `/resharper/Debugger/ForceRunToCursor.svg`
+  - `actions/step/debug-step-into-forced`: `/resharper/Debugger/ForceStepInto.svg`
+  - `actions/step/debug-step-into-function`: `/resharper/Debugger/SmartStepInto.svg`
+  - `actions/step/debug-step-over-forced`: `/resharper/Debugger/ForceStepOver.svg`
+  - `actions/symbols/eye`: `/resharper/Common/View.svg`, `/resharper/expui/Common/View.svg`
+  - `actions/symbols/warning`: `/resharper/Common/Warning5.svg`
+  - `actions/tab/tab-list`: `/resharper/Common/ShowOverflowTabStripItems.svg`
+  - `actions/tools/pin`: `/resharper/Common/PinnedTabStripItem.svg`
+  - `actions/tools/pin-off`: `/resharper/Common/Unpin.svg`, `/resharper/expui/Common/Unpin.svg`, `/resharper/Common/UnpinnedTabStripItem.svg`
+  - `actions/window/resize-grip-left`: `/resharper/Common/ResizeCornerLeft.svg`
+  - `actions/window/resize-grip-right`: `/resharper/Common/ResizeCornerRight.svg`, `/resharper/expui/Common/ResizeCornerRight.svg`
+  - `apps/visual-studio`: `/resharper/Common/VisualStudio.svg`
+  - `mime/image-file`: `/resharper/Common/RasterImage.svg`
+  - `mime/xml`: `/resharper/Common/XPS.svg`
+  - `objects/gear-search`: `/resharper/Common/ProcessExplorer.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the IDE's right resize corner is 11×11 px, this one 16×16.
+
 ### 2026-12-28 — D52, ReSharper common, inspections and services 2 of 11: 6 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
