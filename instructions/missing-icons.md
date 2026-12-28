@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1218 icons for 5396 IDE paths. The number of D designs is an upper limit: many
+Already done: 1223 icons for 5465 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -168,7 +168,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D54 (done) | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
 | D55 (done) | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
 | D56 (done) | ReSharper: common, inspections and services (6 of 11) | 36 | 66 |
-| D57 | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
+| D57 (done) | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
 | D58 | ReSharper: common, inspections and services (8 of 11) | 42 | 112 |
 | D59 | ReSharper: common, inspections and services (9 of 11) | 43 | 92 |
 | D60 | ReSharper: common, inspections and services (10 of 11) | 42 | 55 |
@@ -2493,49 +2493,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D57: ReSharper: common, inspections and services (7 of 11)
 
-- [ ] `/resharper/Services/FileStorage.svg`
-- [ ] `/resharper/Services/FileTemplate.svg`
-- [ ] `/resharper/Services/FindResultsToolWindow.svg`
-- [ ] `/resharper/Services/Hierarchy.svg`; also: `/resharper/expui/Services/Hierarchy.svg`
-- [ ] `/resharper/Services/InspectionToolWindow.svg`
-- [ ] `/resharper/Services/LiveTemplate.svg`; also: `/resharper/expui/Services/LiveTemplate.svg`
-- [ ] `/resharper/Services/PointForExceptionsFromTracker.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuildWarning.svg`
-- [ ] `/resharper/Services/PredefinedTemplates.svg`
-- [ ] `/resharper/Services/Recursion2.svg`; also: `/resharper/expui/Services/Recursion2.svg`
-- [ ] `/resharper/Services/RecursionInFeatures.svg`
-- [ ] `/resharper/Services/ScopeGlobal.svg`
-- [ ] `/resharper/Services/ScrollDown.svg`
-- [ ] `/resharper/Services/ScrollUp.svg`
-- [ ] `/resharper/Services/SharedSolutionTemplates.svg`
-- [ ] `/resharper/Services/StackTraceExplorerToolWindow.svg`; also: `/resharper/expui/Services/StackTraceExplorerToolWindow.svg`
-- [ ] `/resharper/Services/Subtypes.svg`; also: `/resharper/expui/Services/Subtypes.svg`
-- [ ] `/resharper/Services/Supertypes.svg`; also: `/resharper/expui/Services/Supertypes.svg`
-- [ ] `/resharper/Services/SurroundTemplate.svg`; also: `/resharper/expui/Services/SurroundTemplate.svg`
-- [ ] `/resharper/Services/SyncCaretToView.svg`
-- [ ] `/resharper/Services/SyncViewToCaret.svg`
-- [ ] `/resharper/Services118n/BaseCulture.svg`; also: `/resharper/expui/Services118n/BaseCulture.svg`
-- [ ] `/resharper/Services118n/SpecificAndBaseCulture.svg`; also: `/resharper/expui/Services118n/SpecificAndBaseCulture.svg`
-- [ ] `/resharper/Services118n/SpecificCulture.svg`; also: `/resharper/expui/Services118n/SpecificCulture.svg`
-- [ ] `/resharper/ServicesAsp/AspCode.svg`
-- [ ] `/resharper/ServicesAsp/AspCodeDataBinding.svg`
-- [ ] `/resharper/ServicesAsp/AspCodeExpression.svg`
-- [ ] `/resharper/ServicesAsp/AspCodeHtmlEncodedDataBinding.svg`
-- [ ] `/resharper/ServicesAsp/AspCodeHtmlEncoding.svg`
-- [ ] `/resharper/ServicesAsp/AspCodeRegular.svg`
-- [ ] `/resharper/ServicesAsp/ScopeAsp.svg`; also: `/resharper/ServicesAspVB/ScopeAspvb.svg`, `/resharper/expui/ServicesAsp/ScopeAsp.svg`, `/resharper/ServicesAspCSharp/ScopeAspcs.svg`, `/resharper/expui/ServicesAspVB/ScopeAspvb.svg`, `/resharper/expui/ServicesAspCSharp/ScopeAspcs.svg`
-- [ ] `/resharper/ServicesHtml/HtmlTagAttributeIcon.svg`
-- [ ] `/resharper/ServicesHtml/HtmlTagAttributeValueIcon.svg`
-- [ ] `/resharper/ServicesHtml/HtmlTagIcon.svg`
-- [ ] `/resharper/ServicesNavigation/UsageArrayCreation.svg`; also: `/resharper/expui/ServicesNavigation/UsageArrayCreation.svg`
-- [ ] `/resharper/ServicesNavigation/UsageAttribute.svg`; also: `/resharper/expui/ServicesNavigation/UsageAttribute.svg`
-- [ ] `/resharper/ServicesNavigation/UsageBase.svg`; also: `/resharper/expui/ServicesNavigation/UsageBase.svg`
-- [ ] `/resharper/ServicesNavigation/UsageCatchClause.svg`; also: `/resharper/expui/ServicesNavigation/UsageCatchClause.svg`
-- [ ] `/resharper/ServicesNavigation/UsageCompilerRelated.svg`; also: `/resharper/expui/ServicesNavigation/UsageCompilerRelated.svg`
-- [ ] `/resharper/ServicesNavigation/UsageConstantDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageConstantDeclaration.svg`
-- [ ] `/resharper/ServicesNavigation/UsageConstraint.svg`; also: `/resharper/expui/ServicesNavigation/UsageConstraint.svg`
-- [ ] `/resharper/ServicesNavigation/UsageConversionType.svg`; also: `/resharper/expui/ServicesNavigation/UsageConversionType.svg`
-- [ ] `/resharper/ServicesNavigation/UsageDefault.svg`; also: `/resharper/expui/ServicesNavigation/UsageDefault.svg`
-- [ ] `/resharper/ServicesNavigation/UsageDocumentation.svg`; also: `/resharper/expui/ServicesNavigation/UsageDocumentation.svg`
+- [x] `/resharper/Services/FileStorage.svg`
+- [x] `/resharper/Services/FileTemplate.svg`
+- [x] `/resharper/Services/FindResultsToolWindow.svg`
+- [x] `/resharper/Services/Hierarchy.svg`; also: `/resharper/expui/Services/Hierarchy.svg`
+- [x] `/resharper/Services/InspectionToolWindow.svg`
+- [x] `/resharper/Services/LiveTemplate.svg`; also: `/resharper/expui/Services/LiveTemplate.svg`
+- [x] `/resharper/Services/PointForExceptionsFromTracker.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuildWarning.svg`
+- [x] `/resharper/Services/PredefinedTemplates.svg`
+- [x] `/resharper/Services/Recursion2.svg`; also: `/resharper/expui/Services/Recursion2.svg`
+- [x] `/resharper/Services/RecursionInFeatures.svg`
+- [x] `/resharper/Services/ScopeGlobal.svg`
+- [x] `/resharper/Services/ScrollDown.svg`
+- [x] `/resharper/Services/ScrollUp.svg`
+- [x] `/resharper/Services/SharedSolutionTemplates.svg`
+- [x] `/resharper/Services/StackTraceExplorerToolWindow.svg`; also: `/resharper/expui/Services/StackTraceExplorerToolWindow.svg`
+- [x] `/resharper/Services/Subtypes.svg`; also: `/resharper/expui/Services/Subtypes.svg`
+- [x] `/resharper/Services/Supertypes.svg`; also: `/resharper/expui/Services/Supertypes.svg`
+- [x] `/resharper/Services/SurroundTemplate.svg`; also: `/resharper/expui/Services/SurroundTemplate.svg`
+- [x] `/resharper/Services/SyncCaretToView.svg`
+- [x] `/resharper/Services/SyncViewToCaret.svg`
+- [x] `/resharper/Services118n/BaseCulture.svg`; also: `/resharper/expui/Services118n/BaseCulture.svg`
+- [x] `/resharper/Services118n/SpecificAndBaseCulture.svg`; also: `/resharper/expui/Services118n/SpecificAndBaseCulture.svg`
+- [x] `/resharper/Services118n/SpecificCulture.svg`; also: `/resharper/expui/Services118n/SpecificCulture.svg`
+- [x] `/resharper/ServicesAsp/AspCode.svg`
+- [x] `/resharper/ServicesAsp/AspCodeDataBinding.svg`
+- [x] `/resharper/ServicesAsp/AspCodeExpression.svg`
+- [x] `/resharper/ServicesAsp/AspCodeHtmlEncodedDataBinding.svg`
+- [x] `/resharper/ServicesAsp/AspCodeHtmlEncoding.svg`
+- [x] `/resharper/ServicesAsp/AspCodeRegular.svg`
+- [x] `/resharper/ServicesAsp/ScopeAsp.svg`; also: `/resharper/ServicesAspVB/ScopeAspvb.svg`, `/resharper/expui/ServicesAsp/ScopeAsp.svg`, `/resharper/ServicesAspCSharp/ScopeAspcs.svg`, `/resharper/expui/ServicesAspVB/ScopeAspvb.svg`, `/resharper/expui/ServicesAspCSharp/ScopeAspcs.svg`
+- [x] `/resharper/ServicesHtml/HtmlTagAttributeIcon.svg`
+- [x] `/resharper/ServicesHtml/HtmlTagAttributeValueIcon.svg`
+- [x] `/resharper/ServicesHtml/HtmlTagIcon.svg`
+- [x] `/resharper/ServicesNavigation/UsageArrayCreation.svg`; also: `/resharper/expui/ServicesNavigation/UsageArrayCreation.svg`
+- [x] `/resharper/ServicesNavigation/UsageAttribute.svg`; also: `/resharper/expui/ServicesNavigation/UsageAttribute.svg`
+- [x] `/resharper/ServicesNavigation/UsageBase.svg`; also: `/resharper/expui/ServicesNavigation/UsageBase.svg`
+- [x] `/resharper/ServicesNavigation/UsageCatchClause.svg`; also: `/resharper/expui/ServicesNavigation/UsageCatchClause.svg`
+- [x] `/resharper/ServicesNavigation/UsageCompilerRelated.svg`; also: `/resharper/expui/ServicesNavigation/UsageCompilerRelated.svg`
+- [x] `/resharper/ServicesNavigation/UsageConstantDeclaration.svg`; also: `/resharper/expui/ServicesNavigation/UsageConstantDeclaration.svg`
+- [x] `/resharper/ServicesNavigation/UsageConstraint.svg`; also: `/resharper/expui/ServicesNavigation/UsageConstraint.svg`
+- [x] `/resharper/ServicesNavigation/UsageConversionType.svg`; also: `/resharper/expui/ServicesNavigation/UsageConversionType.svg`
+- [x] `/resharper/ServicesNavigation/UsageDefault.svg`; also: `/resharper/expui/ServicesNavigation/UsageDefault.svg`
+- [x] `/resharper/ServicesNavigation/UsageDocumentation.svg`; also: `/resharper/expui/ServicesNavigation/UsageDocumentation.svg`
 
 ## D58: ReSharper: common, inspections and services (8 of 11)
 

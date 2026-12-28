@@ -31,6 +31,56 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D57, ReSharper common, inspections and services 7 of 11: 5 icons, 69 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D57"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/localization/character-set-up`, `character-set-down`, `character-set-up-down`, `actions/code/array-new`, `actions/window/window-users`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left. None in `character-set-up-down` and `array-new`, where the parts lie apart, nor on the language letters, which have no outer shadow either, see the entry above. The brackets of `array-new` have no outer shadow, because they are lines.
+- **Choices:** the kinds of usages show the thing itself, without the page around it that ReSharper draws: an attribute is the annotation, a catch clause the exception, a default value the key "0". The base culture is the letters with an arrow up, a specific one down. ASP code is the script page, data binding the database with a script, an expression the calculator, HTML encoding the HTML page. The caret following the view and the reverse are the pages of the IDE's automatic scrolling. `SolBuilderDuoRunningBuildWarning` has the same picture as the exception point in ReSharper, but is a warning.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/build/build`: `/resharper/ServicesNavigation/UsageCompilerRelated.svg`, `/resharper/expui/ServicesNavigation/UsageCompilerRelated.svg`
+  - `actions/code/annotation`: `/resharper/ServicesNavigation/UsageAttribute.svg`, `/resharper/expui/ServicesNavigation/UsageAttribute.svg`
+  - `actions/code/array-new`: `/resharper/ServicesNavigation/UsageArrayCreation.svg`, `/resharper/expui/ServicesNavigation/UsageArrayCreation.svg`
+  - `actions/code/brackets`: `/resharper/Services/SurroundTemplate.svg`, `/resharper/expui/Services/SurroundTemplate.svg`
+  - `actions/code/constant`: `/resharper/ServicesNavigation/UsageConstantDeclaration.svg`, `/resharper/expui/ServicesNavigation/UsageConstantDeclaration.svg`
+  - `actions/code/hierarchy`: `/resharper/Services/Hierarchy.svg`, `/resharper/expui/Services/Hierarchy.svg`, `/resharper/Services/Subtypes.svg`, `/resharper/expui/Services/Subtypes.svg`
+  - `actions/code/hierarchy-up`: `/resharper/Services/Supertypes.svg`, `/resharper/expui/Services/Supertypes.svg`, `/resharper/ServicesNavigation/UsageBase.svg`, `/resharper/expui/ServicesNavigation/UsageBase.svg`
+  - `actions/code/method-recursive`: `/resharper/Services/Recursion2.svg`, `/resharper/expui/Services/Recursion2.svg`, `/resharper/Services/RecursionInFeatures.svg`
+  - `actions/code/package`: `/resharper/Services/PredefinedTemplates.svg`
+  - `actions/code/stack-frame-exception`: `/resharper/Services/PointForExceptionsFromTracker.svg`
+  - `actions/code/stack-frames`: `/resharper/Services/StackTraceExplorerToolWindow.svg`, `/resharper/expui/Services/StackTraceExplorerToolWindow.svg`
+  - `actions/code/type-cast`: `/resharper/ServicesNavigation/UsageConversionType.svg`, `/resharper/expui/ServicesNavigation/UsageConversionType.svg`
+  - `actions/code/xml-node`: `/resharper/ServicesHtml/HtmlTagIcon.svg`
+  - `actions/code/xml-node-frame`: `/resharper/ServicesNavigation/UsageConstraint.svg`, `/resharper/expui/ServicesNavigation/UsageConstraint.svg`
+  - `actions/code/xml-node-variable`: `/resharper/ServicesHtml/HtmlTagAttributeIcon.svg`, `/resharper/ServicesHtml/HtmlTagAttributeValueIcon.svg`
+  - `actions/file/document-analyze`: `/resharper/Services/FindResultsToolWindow.svg`, `/resharper/Services/InspectionToolWindow.svg`
+  - `actions/file/document-left`: `/resharper/Services/SyncViewToCaret.svg`
+  - `actions/file/document-right`: `/resharper/Services/SyncCaretToView.svg`
+  - `actions/localization/character-set-down`: `/resharper/Services118n/SpecificCulture.svg`, `/resharper/expui/Services118n/SpecificCulture.svg`
+  - `actions/localization/character-set-up`: `/resharper/Services118n/BaseCulture.svg`, `/resharper/expui/Services118n/BaseCulture.svg`
+  - `actions/localization/character-set-up-down`: `/resharper/Services118n/SpecificAndBaseCulture.svg`, `/resharper/expui/Services118n/SpecificAndBaseCulture.svg`
+  - `actions/navigation/pan-down`: `/resharper/Services/ScrollDown.svg`
+  - `actions/navigation/pan-up`: `/resharper/Services/ScrollUp.svg`
+  - `actions/symbols/warning`: `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuildWarning.svg`
+  - `actions/uml/exception`: `/resharper/ServicesNavigation/UsageCatchClause.svg`, `/resharper/expui/ServicesNavigation/UsageCatchClause.svg`
+  - `actions/window/dialog-layers`: `/resharper/Services/FileStorage.svg`
+  - `actions/window/window-users`: `/resharper/Services/SharedSolutionTemplates.svg`
+  - `apps/calculator`: `/resharper/ServicesAsp/AspCodeExpression.svg`
+  - `mime/document`: `/resharper/ServicesNavigation/UsageDocumentation.svg`, `/resharper/expui/ServicesNavigation/UsageDocumentation.svg`
+  - `mime/document-placeholder`: `/resharper/Services/FileTemplate.svg`
+  - `mime/html`: `/resharper/ServicesAsp/AspCodeHtmlEncoding.svg`
+  - `mime/script-file`: `/resharper/ServicesAsp/AspCode.svg`, `/resharper/ServicesAsp/AspCodeRegular.svg`
+  - `network/browser`: `/resharper/ServicesAsp/ScopeAsp.svg`, `/resharper/ServicesAspVB/ScopeAspvb.svg`, `/resharper/expui/ServicesAsp/ScopeAsp.svg`, `/resharper/ServicesAspCSharp/ScopeAspcs.svg`, `/resharper/expui/ServicesAspVB/ScopeAspvb.svg`, `/resharper/expui/ServicesAspCSharp/ScopeAspcs.svg`
+  - `network/globe`: `/resharper/Services/ScopeGlobal.svg`
+  - `objects/database-script`: `/resharper/ServicesAsp/AspCodeDataBinding.svg`, `/resharper/ServicesAsp/AspCodeHtmlEncodedDataBinding.svg`
+  - `objects/key-0`: `/resharper/ServicesNavigation/UsageDefault.svg`, `/resharper/expui/ServicesNavigation/UsageDefault.svg`
+  - `places/folder-templates`: `/resharper/Services/LiveTemplate.svg`, `/resharper/expui/Services/LiveTemplate.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D56, ReSharper common, inspections and services 6 of 11: 8 icons, 66 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
