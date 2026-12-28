@@ -31,6 +31,16 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — camera — deleted, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "merge the cameras"
+- **Deleted:** `actions/video/camera`. It was the same picture as `devices/camera-photo`, made from the same drawing of KDE-plasma-luna (`devices/camera-photo`), whose folder and name stay.
+- **Mapped:**
+  - `actions/video/camera` → `devices/camera-photo`: `/actions/dump.svg`, `/expui/run/dumpThreads.svg`, `/studio/icons/common/screenshot.svg`, `/studio/icons/emulator/toolbar/screenshot.svg`, `/icons/categories/Objects.svg`, `/org/jetbrains/plugins/emojipicker/icons/categories/Objects.svg`
+- **Verification:** both drawn at 64 px without any difference; every mapping has its image and no other mapping changed.
+- **Open issues:** none. This settles the open issue of D90.
+
 ### 2026-12-28 — D98, other platform icons 2 of 2: 5 icons, 45 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
