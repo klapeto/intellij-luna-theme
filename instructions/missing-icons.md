@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1337 icons for 6266 IDE paths. The number of D designs is an upper limit: many
+Already done: 1348 icons for 6341 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -81,6 +81,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
 | Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
 | Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
+| Logos of Actix, Axum, dep and Google App Engine | 5 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -193,7 +194,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D70 (done) | JavaScript, TypeScript and Node.js (3 of 3) | 22 | 25 |
 | D71 (done) | Python and notebooks (1 of 2) | 29 | 42 |
 | D72 (done) | Python and notebooks (2 of 2) | 31 | 51 |
-| D73 | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 44 | 80 |
+| D73 (done) | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 40 | 75 |
 | D74 | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 45 | 81 |
 | D75 | Java and build tools (1 of 3) | 41 | 95 |
 | D76 | Java and build tools (2 of 3) | 41 | 89 |
@@ -3021,50 +3022,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D73: Go, Rust, Kotlin, Groovy and other languages (1 of 2)
 
-- [ ] `/icons/actixRS.svg`
-- [ ] `/icons/appEngine.svg`; also: `/icons/expui/appEngine.svg`
-- [ ] `/icons/axum.svg`
-- [ ] `/icons/cargo.svg`; also: `/icons/expui/cargo.svg`
-- [ ] `/icons/cargoGenerate.svg`; also: `/icons/expui/cargoGenerate.svg`
-- [ ] `/icons/cargoLock.svg`; also: `/icons/expui/cargoLock.svg`
-- [ ] `/icons/CPU.svg`; sister: devices/cpu
-- [ ] `/icons/dep.svg`
-- [ ] `/icons/externalLinter.svg`; also: `/icons/expui/externalLinter.svg`
-- [ ] `/icons/gearOff.svg`
-- [ ] `/icons/go_template.svg`; also: `/icons/expui/goTemplate.svg`
-- [ ] `/icons/goMod.svg`; also: `/icons/expui/goMod.svg`
-- [ ] `/icons/goSum.svg`; also: `/icons/expui/goSum.svg`
-- [ ] `/icons/goWork.svg`; also: `/icons/expui/goWork.svg`
-- [ ] `/icons/groovy/abstractField.svg`; also: `/icons/groovy/newui/abstractField.svg`
-- [ ] `/icons/groovy/abstractProperty.svg`; also: `/icons/groovy/newui/abstractProperty.svg`
-- [ ] `/icons/groovy/annotationType.svg`; also: `/icons/groovy/newui/annotationType.svg`
-- [ ] `/icons/groovy/classInitializer.svg`; also: `/icons/groovy/newui/classInitializer.svg`
-- [ ] `/icons/groovy/gant_16x16.svg`
-- [ ] `/icons/groovy/gant_sdk.svg`
-- [ ] `/icons/groovy/gant_target.svg`
-- [ ] `/icons/groovy/groovy_13x13.svg` (13×13)
-- [ ] `/icons/groovy/property.svg`; also: `/icons/groovy/newui/property.svg`
-- [ ] `/icons/groovy/record.svg`; also: `/icons/groovy/newui/record.svg`
-- [ ] `/icons/importAlias.svg`; also: `/icons/expui/importAlias.svg`
-- [ ] `/icons/nodes/abstractConstant.svg`; also: `/icons/expui/nodes/abstractConstant.svg`
-- [ ] `/icons/nodes/abstractFunction.svg`; also: `/icons/expui/nodes/abstractFunction.svg`
-- [ ] `/icons/nodes/abstractTypeAlias.svg`; also: `/icons/expui/nodes/abstractTypeAlias.svg`
-- [ ] `/icons/nodes/impl.svg`; also: `/icons/expui/nodes/impl.svg`
-- [ ] `/icons/nodes/macro.svg`; also: `/icons/expui/nodes/macro.svg`
-- [ ] `/icons/nodes/macro2.svg`; also: `/icons/expui/nodes/macro2.svg`
-- [ ] `/icons/nodes/macroP.svg`; also: `/icons/expui/nodes/macroP.svg`
-- [ ] `/icons/nodes/static.svg`; also: `/icons/expui/nodes/static.svg`; sister: actions/code/static
-- [ ] `/icons/nodes/trait.svg`; also: `/icons/expui/nodes/trait.svg`; same name: `/icons/groovy/trait.svg`, `/icons/groovy/newui/trait.svg`
-- [ ] `/icons/expui/nodes/unsafeAbstractFunction.svg`
-- [ ] `/icons/expui/nodes/unsafeAbstractMethod.svg`
-- [ ] `/icons/expui/nodes/unsafeFunction.svg`
-- [ ] `/icons/expui/nodes/unsafeMethod.svg`
-- [ ] `/icons/recordDebug.svg`; also: `/icons/expui/recordDebug.svg`
-- [ ] `/icons/remoteDebug.svg`; also: `/icons/expui/remoteDebug.svg`
-- [ ] `/icons/resumeReverse.svg`; also: `/icons/expui/resumeReverse.svg`
-- [ ] `/icons/runApplication.svg`; also: `/icons/expui/runApplication.svg`
-- [ ] `/icons/runTest.svg`; also: `/icons/expui/runTest.svg`
-- [ ] `/icons/rust.svg`; also: `/icons/expui/rust.svg`, `/icons/toolWindow.svg`, `/icons/expui/toolWindow.svg`, `/icons/expui/rust@20x20.svg`
+- [x] `/icons/cargo.svg`; also: `/icons/expui/cargo.svg`
+- [x] `/icons/cargoGenerate.svg`; also: `/icons/expui/cargoGenerate.svg`
+- [x] `/icons/cargoLock.svg`; also: `/icons/expui/cargoLock.svg`
+- [x] `/icons/CPU.svg`; sister: devices/cpu
+- [x] `/icons/externalLinter.svg`; also: `/icons/expui/externalLinter.svg`
+- [x] `/icons/gearOff.svg`
+- [x] `/icons/go_template.svg`; also: `/icons/expui/goTemplate.svg`
+- [x] `/icons/goMod.svg`; also: `/icons/expui/goMod.svg`
+- [x] `/icons/goSum.svg`; also: `/icons/expui/goSum.svg`
+- [x] `/icons/goWork.svg`; also: `/icons/expui/goWork.svg`
+- [x] `/icons/groovy/abstractField.svg`; also: `/icons/groovy/newui/abstractField.svg`
+- [x] `/icons/groovy/abstractProperty.svg`; also: `/icons/groovy/newui/abstractProperty.svg`
+- [x] `/icons/groovy/annotationType.svg`; also: `/icons/groovy/newui/annotationType.svg`
+- [x] `/icons/groovy/classInitializer.svg`; also: `/icons/groovy/newui/classInitializer.svg`
+- [x] `/icons/groovy/gant_16x16.svg`
+- [x] `/icons/groovy/gant_sdk.svg`
+- [x] `/icons/groovy/gant_target.svg`
+- [x] `/icons/groovy/groovy_13x13.svg` (13×13)
+- [x] `/icons/groovy/property.svg`; also: `/icons/groovy/newui/property.svg`
+- [x] `/icons/groovy/record.svg`; also: `/icons/groovy/newui/record.svg`
+- [x] `/icons/importAlias.svg`; also: `/icons/expui/importAlias.svg`
+- [x] `/icons/nodes/abstractConstant.svg`; also: `/icons/expui/nodes/abstractConstant.svg`
+- [x] `/icons/nodes/abstractFunction.svg`; also: `/icons/expui/nodes/abstractFunction.svg`
+- [x] `/icons/nodes/abstractTypeAlias.svg`; also: `/icons/expui/nodes/abstractTypeAlias.svg`
+- [x] `/icons/nodes/impl.svg`; also: `/icons/expui/nodes/impl.svg`
+- [x] `/icons/nodes/macro.svg`; also: `/icons/expui/nodes/macro.svg`
+- [x] `/icons/nodes/macro2.svg`; also: `/icons/expui/nodes/macro2.svg`
+- [x] `/icons/nodes/macroP.svg`; also: `/icons/expui/nodes/macroP.svg`
+- [x] `/icons/nodes/static.svg`; also: `/icons/expui/nodes/static.svg`; sister: actions/code/static
+- [x] `/icons/nodes/trait.svg`; also: `/icons/expui/nodes/trait.svg`; same name: `/icons/groovy/trait.svg`, `/icons/groovy/newui/trait.svg`
+- [x] `/icons/expui/nodes/unsafeAbstractFunction.svg`
+- [x] `/icons/expui/nodes/unsafeAbstractMethod.svg`
+- [x] `/icons/expui/nodes/unsafeFunction.svg`
+- [x] `/icons/expui/nodes/unsafeMethod.svg`
+- [x] `/icons/recordDebug.svg`; also: `/icons/expui/recordDebug.svg`
+- [x] `/icons/remoteDebug.svg`; also: `/icons/expui/remoteDebug.svg`
+- [x] `/icons/resumeReverse.svg`; also: `/icons/expui/resumeReverse.svg`
+- [x] `/icons/runApplication.svg`; also: `/icons/expui/runApplication.svg`
+- [x] `/icons/runTest.svg`; also: `/icons/expui/runTest.svg`
+- [x] `/icons/rust.svg`; also: `/icons/expui/rust.svg`, `/icons/toolWindow.svg`, `/icons/expui/toolWindow.svg`, `/icons/expui/rust@20x20.svg`
 
 ## D74: Go, Rust, Kotlin, Groovy and other languages (2 of 2)
 

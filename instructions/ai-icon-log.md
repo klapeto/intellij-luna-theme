@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D73, Go, Rust, Groovy and other languages 1 of 2: 11 icons, 75 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D73"
+- **New designs, 11:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/variable-abstract`, `constant-abstract`, `code-typedef-abstract`, `function-warning`, `package-lock`, `actions/debug/bug-search`, `actions/debug/bug-record`, `actions/tools/configure-cancel`, `mime/go-module`, `mime/go-lock`, `mime/go-workspace`.
+- **Based on:** each SVG names its source.
+- **Shadows:** internal shadows sharp and page-coloured on the Go pages, blurred under the other signs, to the lower left. The letter A has none, as in `method-abstract`.
+- **Choices:** Rust is its page with the gear, as for the language. Cargo is the package, its lock file the package with a lock, "generate" the document made from a template. Go templates use the same braces as Mustache and share its page. Rust's trait is the interface, `impl` the struct with an extension arrow, a macro the hash sign. All four unsafe functions and methods are the function with a warning, so an abstract one doesn't show that it is abstract. An abstract field and an abstract property share one icon: with the gear as a third object nothing was readable at 16 px. Gant, which builds on Ant, is the ant.
+- **Left out:** the logos of Actix, Axum, dep and Google App Engine (5 paths).
+- **Mapped:**
+  - `actions/code/annotation`: `/icons/groovy/annotationType.svg`, `/icons/groovy/newui/annotationType.svg`
+  - `actions/code/code-typedef`: `/icons/importAlias.svg`, `/icons/expui/importAlias.svg`
+  - `actions/code/code-typedef-abstract`: `/icons/nodes/abstractTypeAlias.svg`, `/icons/expui/nodes/abstractTypeAlias.svg`
+  - `actions/code/constant-abstract`: `/icons/nodes/abstractConstant.svg`, `/icons/expui/nodes/abstractConstant.svg`
+  - `actions/code/constructor`: `/icons/groovy/classInitializer.svg`, `/icons/groovy/newui/classInitializer.svg`
+  - `actions/code/function-warning`: `/icons/expui/nodes/unsafeAbstractFunction.svg`, `/icons/expui/nodes/unsafeAbstractMethod.svg`, `/icons/expui/nodes/unsafeFunction.svg`, `/icons/expui/nodes/unsafeMethod.svg`
+  - `actions/code/interface`: `/icons/nodes/trait.svg`, `/icons/expui/nodes/trait.svg`, `/icons/groovy/trait.svg`, `/icons/groovy/newui/trait.svg`
+  - `actions/code/method-abstract`: `/icons/nodes/abstractFunction.svg`, `/icons/expui/nodes/abstractFunction.svg`
+  - `actions/code/package`: `/icons/cargo.svg`, `/icons/expui/cargo.svg`
+  - `actions/code/package-lock`: `/icons/cargoLock.svg`, `/icons/expui/cargoLock.svg`
+  - `actions/code/property`: `/icons/groovy/property.svg`, `/icons/groovy/newui/property.svg`
+  - `actions/code/static`: `/icons/nodes/static.svg`, `/icons/expui/nodes/static.svg`
+  - `actions/code/struct`: `/icons/groovy/record.svg`, `/icons/groovy/newui/record.svg`
+  - `actions/code/struct-extension`: `/icons/nodes/impl.svg`, `/icons/expui/nodes/impl.svg`
+  - `actions/code/variable-abstract`: `/icons/groovy/abstractField.svg`, `/icons/groovy/newui/abstractField.svg`, `/icons/groovy/abstractProperty.svg`, `/icons/groovy/newui/abstractProperty.svg`
+  - `actions/debug/bug-record`: `/icons/recordDebug.svg`, `/icons/expui/recordDebug.svg`
+  - `actions/debug/bug-search`: `/icons/externalLinter.svg`, `/icons/expui/externalLinter.svg`
+  - `actions/debug/remote-debug`: `/icons/remoteDebug.svg`, `/icons/expui/remoteDebug.svg`
+  - `actions/file/document-new-from-template`: `/icons/cargoGenerate.svg`, `/icons/expui/cargoGenerate.svg`
+  - `actions/player/play-backward`: `/icons/resumeReverse.svg`, `/icons/expui/resumeReverse.svg`
+  - `actions/run/run`: `/icons/runApplication.svg`, `/icons/expui/runApplication.svg`
+  - `actions/test/unit-test-run`: `/icons/runTest.svg`, `/icons/expui/runTest.svg`
+  - `actions/text/hash-sign`: `/icons/nodes/macro.svg`, `/icons/expui/nodes/macro.svg`, `/icons/nodes/macro2.svg`, `/icons/expui/nodes/macro2.svg`, `/icons/nodes/macroP.svg`, `/icons/expui/nodes/macroP.svg`
+  - `actions/tools/configure-cancel`: `/icons/gearOff.svg`
+  - `devices/cpu`: `/icons/CPU.svg`
+  - `mime/go-lock`: `/icons/goSum.svg`, `/icons/expui/goSum.svg`
+  - `mime/go-module`: `/icons/goMod.svg`, `/icons/expui/goMod.svg`
+  - `mime/go-workspace`: `/icons/goWork.svg`, `/icons/expui/goWork.svg`
+  - `mime/mustache-file`: `/icons/go_template.svg`, `/icons/expui/goTemplate.svg`
+  - `mime/rust`: `/icons/rust.svg`, `/icons/expui/rust.svg`, `/icons/toolWindow.svg`, `/icons/expui/toolWindow.svg`, `/icons/expui/rust@20x20.svg`
+  - `mime/script-file`: `/icons/groovy/groovy_13x13.svg`
+  - `objects/ant`: `/icons/groovy/gant_16x16.svg`, `/icons/groovy/gant_sdk.svg`
+  - `objects/scope`: `/icons/groovy/gant_target.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all eleven compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D72, Python and notebooks 2 of 2: 7 icons, 51 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
