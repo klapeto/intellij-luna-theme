@@ -31,6 +31,40 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D98, other platform icons 2 of 2: 5 icons, 45 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D98"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/event-record`, `event-refresh` and `class-gear`, `objects/database-bean` and `gear-java`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the object in front, to the lower left; the black lines of `class-gear` have none.
+- **Choices:** Spring's icons are the ones of the other Java plugins: the coffee bean for a bean, the page with a bean for its XML configuration, the class with a bean or a gear for Java beans and Java configuration. Spring's own leaf is a logo and was not drawn; Spring Web got the bean with a globe, like its request mappings, Spring Data the bean with a table, and profiles the bean with a user.
+- **Left out:** the logos of Spring, Hibernate, TestNG and Thymeleaf (6 paths).
+- **Mapped:**
+  - `actions/code/class-bean`: `/icons/springJavaBean.svg`, `/icons/expui/springJavaBean.svg`, `/icons/gutter/springJavaBean.svg`
+  - `actions/code/class-gear`: `/icons/springJavaConfig.svg`, `/icons/expui/springJavaConfig.svg`
+  - `actions/code/class-table`: `/icons/expui/toolwindows/toolWindowClassLayout.svg`, `/icons/expui/toolwindows/toolWindowClassLayout@20x20.svg`
+  - `actions/code/event-record`: `/icons/expui/recordSpringEvent.svg`
+  - `actions/code/event-refresh`: `/icons/expui/replaySpringEvent.svg`
+  - `devices/server-go`: `/icons/serversToolWindow.svg`
+  - `emblems/start-mark`: `/icons/resumeScaled.svg`, `/expui/remoteServers/resumeScaled.svg`
+  - `emblems/stop-mark`: `/expui/remoteServers/suspendScaled.svg`
+  - `mime/schema`: `/icons/springDiagrams.svg`, `/icons/expui/springDiagrams.svg`, `/icons/gutter/springDiagrams.svg`
+  - `mime/xml-bean`: `/icons/springConfig.svg`, `/icons/expui/springConfig.svg`, `/icons/gutter/springConfig.svg`
+  - `objects/clock`: `/icons/recent.svg`
+  - `objects/coffee-bean`: `/icons/springBean.svg`, `/icons/expui/springBean.svg`, `/icons/gutter/springBean.svg`
+  - `objects/coffee-bean-factory`: `/icons/springBeanFactory.svg`, `/icons/expui/springBeanFactory.svg`
+  - `objects/coffee-bean-globe`: `/icons/RequestMapping.svg`, `/icons/expui/requestMapping.svg`, `/icons/gutter/requestMapping.svg`, `/icons/SpringWeb.svg`, `/icons/expui/springWeb.svg`
+  - `objects/coffee-bean-left`: `/icons/showAutowiredCandidates.svg`, `/icons/expui/showAutowiredCandidates.svg`, `/icons/gutter/showAutowiredCandidates.svg`
+  - `objects/coffee-bean-table`: `/icons/SpringData.svg`, `/icons/expui/springData.svg`
+  - `objects/coffee-bean-user`: `/icons/SpringProfile.svg`, `/icons/expui/springProfile.svg`
+  - `objects/coffee-bean-variable`: `/icons/springProperty.svg`, `/icons/expui/springProperty.svg`, `/icons/gutter/springProperty.svg`
+  - `objects/database-bean`: `/icons/springSessionFactory.svg`, `/icons/expui/springSessionFactory.svg`
+  - `objects/gear-java`: `/icons/transactionManager.svg`, `/icons/expui/transactionManager.svg`
+  - `preferences/preferences-system-linux`: `/linux/linux.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D97, other platform icons 1 of 2: 5 icons, 40 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

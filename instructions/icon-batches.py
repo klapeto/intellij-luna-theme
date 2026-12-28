@@ -108,6 +108,7 @@ LEFT_OUT = [
     ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
     ('Empty frame that ReSharper draws around its bulb', r'^/resharper/Bulb/BulbFrame\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
+    ('Logos of Spring, Hibernate, TestNG and Thymeleaf as tool windows and files', r'^/(icons/(expui/)?springToolWindow(@20x20)?|resources/(icons/(hibConsoleToolWindow|Thymeleaf)|testNG))\.svg$'),
     ('Logo of Google', r'^/icons/expui/google\.svg$'),
     ('White arrows of menus, for selected rows', r'^/icons/ide/(menuArrowSelected|nextStepInverted)\.svg$'),
     ('Dot pattern that ReSharper repeats in the title of its tool windows', r'^/resharper/ToolWindowPattern/Pattern(Unfocused)?\.svg$'),

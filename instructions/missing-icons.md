@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1522 icons for 7617 IDE paths. The number of D designs is an upper limit: many
+Already done: 1527 icons for 7662 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -96,6 +96,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Legend samples of ReSharper's live charts | 3 |
 | Dot pattern that ReSharper repeats in the title of its tool windows | 2 |
 | Logo of Google | 1 |
+| Logos of Spring, Hibernate, TestNG and Thymeleaf as tool windows and files | 6 |
 | White arrows of menus, for selected rows | 2 |
 | Logo of Mono | 5 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
@@ -236,7 +237,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D95 (done) | ReSharper: options, Visual Studio and product UI (4 of 5) | 36 | 38 |
 | D96 (done) | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
 | D97 (done) | Other platform icons (1 of 2) | 23 | 40 |
-| D98 | Other platform icons (2 of 2) | 27 | 51 |
+| D98 (done) | Other platform icons (2 of 2) | 23 | 45 |
 
 ## D01: Editor, actions and general controls (1 of 5)
 
@@ -3997,30 +3998,26 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D98: Other platform icons (2 of 2)
 
-- [ ] `/icons/recent.svg`
-- [ ] `/icons/expui/recordSpringEvent.svg`
-- [ ] `/icons/expui/replaySpringEvent.svg`
-- [ ] `/icons/RequestMapping.svg`; also: `/icons/expui/requestMapping.svg`; same name: `/icons/gutter/requestMapping.svg`
-- [ ] `/icons/resumeScaled.svg`
-- [ ] `/icons/serversToolWindow.svg` (13×13)
-- [ ] `/icons/showAutowiredCandidates.svg`; also: `/icons/expui/showAutowiredCandidates.svg`; same name: `/icons/gutter/showAutowiredCandidates.svg`
-- [ ] `/icons/springBean.svg`; also: `/icons/expui/springBean.svg`; same name: `/icons/gutter/springBean.svg`
-- [ ] `/icons/springBeanFactory.svg`; also: `/icons/expui/springBeanFactory.svg`
-- [ ] `/icons/springConfig.svg`; also: `/icons/expui/springConfig.svg`; same name: `/icons/gutter/springConfig.svg`
-- [ ] `/icons/SpringData.svg`; also: `/icons/expui/springData.svg`
-- [ ] `/icons/springDiagrams.svg`; also: `/icons/expui/springDiagrams.svg`; same name: `/icons/gutter/springDiagrams.svg`
-- [ ] `/icons/springJavaBean.svg`; also: `/icons/expui/springJavaBean.svg`; same name: `/icons/gutter/springJavaBean.svg`
-- [ ] `/icons/springJavaConfig.svg`; also: `/icons/expui/springJavaConfig.svg`
-- [ ] `/icons/SpringProfile.svg`; also: `/icons/expui/springProfile.svg`
-- [ ] `/icons/springProperty.svg`; also: `/icons/expui/springProperty.svg`; same name: `/icons/gutter/springProperty.svg`
-- [ ] `/icons/springSessionFactory.svg`; also: `/icons/expui/springSessionFactory.svg`
-- [ ] `/icons/springToolWindow.svg` (13×13); also: `/icons/expui/springToolWindow.svg`, `/icons/expui/springToolWindow@20x20.svg`
-- [ ] `/icons/SpringWeb.svg`; also: `/icons/expui/springWeb.svg`
-- [ ] `/icons/expui/toolwindows/toolWindowClassLayout.svg`; also: `/icons/expui/toolwindows/toolWindowClassLayout@20x20.svg`
-- [ ] `/icons/transactionManager.svg`; also: `/icons/expui/transactionManager.svg`
-- [ ] `/linux/linux.svg`
-- [ ] `/expui/remoteServers/resumeScaled.svg` **[overlay]**
-- [ ] `/expui/remoteServers/suspendScaled.svg` **[overlay]**
-- [ ] `/resources/icons/hibConsoleToolWindow.svg` (13×13)
-- [ ] `/resources/icons/Thymeleaf.svg`
-- [ ] `/resources/testNG.svg`
+- [x] `/icons/recent.svg`
+- [x] `/icons/expui/recordSpringEvent.svg`
+- [x] `/icons/expui/replaySpringEvent.svg`
+- [x] `/icons/RequestMapping.svg`; also: `/icons/expui/requestMapping.svg`; same name: `/icons/gutter/requestMapping.svg`
+- [x] `/icons/resumeScaled.svg`
+- [x] `/icons/serversToolWindow.svg` (13×13)
+- [x] `/icons/showAutowiredCandidates.svg`; also: `/icons/expui/showAutowiredCandidates.svg`; same name: `/icons/gutter/showAutowiredCandidates.svg`
+- [x] `/icons/springBean.svg`; also: `/icons/expui/springBean.svg`; same name: `/icons/gutter/springBean.svg`
+- [x] `/icons/springBeanFactory.svg`; also: `/icons/expui/springBeanFactory.svg`
+- [x] `/icons/springConfig.svg`; also: `/icons/expui/springConfig.svg`; same name: `/icons/gutter/springConfig.svg`
+- [x] `/icons/SpringData.svg`; also: `/icons/expui/springData.svg`
+- [x] `/icons/springDiagrams.svg`; also: `/icons/expui/springDiagrams.svg`; same name: `/icons/gutter/springDiagrams.svg`
+- [x] `/icons/springJavaBean.svg`; also: `/icons/expui/springJavaBean.svg`; same name: `/icons/gutter/springJavaBean.svg`
+- [x] `/icons/springJavaConfig.svg`; also: `/icons/expui/springJavaConfig.svg`
+- [x] `/icons/SpringProfile.svg`; also: `/icons/expui/springProfile.svg`
+- [x] `/icons/springProperty.svg`; also: `/icons/expui/springProperty.svg`; same name: `/icons/gutter/springProperty.svg`
+- [x] `/icons/springSessionFactory.svg`; also: `/icons/expui/springSessionFactory.svg`
+- [x] `/icons/SpringWeb.svg`; also: `/icons/expui/springWeb.svg`
+- [x] `/icons/expui/toolwindows/toolWindowClassLayout.svg`; also: `/icons/expui/toolwindows/toolWindowClassLayout@20x20.svg`
+- [x] `/icons/transactionManager.svg`; also: `/icons/expui/transactionManager.svg`
+- [x] `/linux/linux.svg`
+- [x] `/expui/remoteServers/resumeScaled.svg` **[overlay]**
+- [x] `/expui/remoteServers/suspendScaled.svg` **[overlay]**
