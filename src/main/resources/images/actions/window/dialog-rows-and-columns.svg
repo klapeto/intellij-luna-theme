@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/window/dialog-rows-and-columns.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back18-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back18-y" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0.4" y="0.4" width="6.4" height="5.2" rx="0" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+   <rect x="8.2" y="0.4" width="6.4" height="8.2" rx="0" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+   <rect x="0.4" y="7" width="6.4" height="7.6" rx="0" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+   <rect x="8.2" y="10" width="6.4" height="4.6" rx="0" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-tiles">
+   <rect x="0.4" y="0.4" width="6.4" height="5.2" rx="0" style="fill:url(#back18-b);stroke:#003399;stroke-width:0.8" />
+   <rect x="8.2" y="0.4" width="6.4" height="8.2" rx="0" style="fill:url(#back18-y);stroke:#996600;stroke-width:0.8" />
+   <rect x="0.4" y="7" width="6.4" height="7.6" rx="0" style="fill:url(#back18-y);stroke:#996600;stroke-width:0.8" />
+   <rect x="8.2" y="10" width="6.4" height="4.6" rx="0" style="fill:url(#back18-b);stroke:#003399;stroke-width:0.8" />
+  </g>
+ </g>
+</svg>

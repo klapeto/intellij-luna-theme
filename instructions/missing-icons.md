@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1576 icons for 8046 IDE paths. The number of D designs is an upper limit: many
+Already done: 1596 icons for 8093 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -240,7 +240,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D100 (done) | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
 | D101 (done) | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
 | D102 (done) | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
-| D103 | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
+| D103 (done) | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
 | D104 | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
 | D105 | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
 | D106 | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
@@ -4201,50 +4201,50 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D103: Android Studio: layout, navigation and Compose editors (2 of 5)
 
-- [ ] `/studio/icons/layout-editor/palette/app-bar-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/auto-complete-text-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/barrier-horizontal.svg`; same name: `/studio/icons/layout-editor/toolbar/barrier-horizontal.svg`
-- [ ] `/studio/icons/layout-editor/palette/barrier-vertical.svg`; same name: `/studio/icons/layout-editor/toolbar/barrier-vertical.svg`
-- [ ] `/studio/icons/layout-editor/palette/bottom-app-bar.svg`
-- [ ] `/studio/icons/layout-editor/palette/bottom-navigation-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/button.svg`
-- [ ] `/studio/icons/layout-editor/palette/card-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/checked-text-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/chip-group.svg`
-- [ ] `/studio/icons/layout-editor/palette/chip.svg`
-- [ ] `/studio/icons/layout-editor/palette/collapsing-toolbar-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/constraint-helper.svg`
-- [ ] `/studio/icons/layout-editor/palette/constraint-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/coordinator-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/custom-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/date-picker.svg`
-- [ ] `/studio/icons/layout-editor/palette/dialog-popup.svg`
-- [ ] `/studio/icons/layout-editor/palette/edit-text.svg`
-- [ ] `/studio/icons/layout-editor/palette/expandable-list-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/floating-action-button.svg`
-- [ ] `/studio/icons/layout-editor/palette/frame-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/grid-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/grid-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/horizontal-divider.svg`
-- [ ] `/studio/icons/layout-editor/palette/horizontal-scroll-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/image-button.svg`
-- [ ] `/studio/icons/layout-editor/palette/image-switcher.svg`
-- [ ] `/studio/icons/layout-editor/palette/layer.svg`; same name: `/studio/icons/layout-editor/toolbar/layer.svg`
-- [ ] `/studio/icons/layout-editor/palette/linear-layout-horz.svg`
-- [ ] `/studio/icons/layout-editor/palette/linear-layout-vert.svg`
-- [ ] `/studio/icons/layout-editor/palette/multi-auto-complete-text-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/nav-host-fragment.svg`
-- [ ] `/studio/icons/layout-editor/palette/nested-scroll-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/number-decimal-textfield.svg`
-- [ ] `/studio/icons/layout-editor/palette/number-picker.svg`
-- [ ] `/studio/icons/layout-editor/palette/number-signed-textfield.svg`
-- [ ] `/studio/icons/layout-editor/palette/number-textfield.svg`
-- [ ] `/studio/icons/layout-editor/palette/password-numeric-textfield.svg`
-- [ ] `/studio/icons/layout-editor/palette/password-textfield.svg`
-- [ ] `/studio/icons/layout-editor/palette/progress-bar-horizontal.svg`
-- [ ] `/studio/icons/layout-editor/palette/progress-bar.svg`
-- [ ] `/studio/icons/layout-editor/palette/quick-contact-badge.svg`
-- [ ] `/studio/icons/layout-editor/palette/radio-group.svg`
+- [x] `/studio/icons/layout-editor/palette/app-bar-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/auto-complete-text-view.svg`
+- [x] `/studio/icons/layout-editor/palette/barrier-horizontal.svg`; same name: `/studio/icons/layout-editor/toolbar/barrier-horizontal.svg`
+- [x] `/studio/icons/layout-editor/palette/barrier-vertical.svg`; same name: `/studio/icons/layout-editor/toolbar/barrier-vertical.svg`
+- [x] `/studio/icons/layout-editor/palette/bottom-app-bar.svg`
+- [x] `/studio/icons/layout-editor/palette/bottom-navigation-view.svg`
+- [x] `/studio/icons/layout-editor/palette/button.svg`
+- [x] `/studio/icons/layout-editor/palette/card-view.svg`
+- [x] `/studio/icons/layout-editor/palette/checked-text-view.svg`
+- [x] `/studio/icons/layout-editor/palette/chip-group.svg`
+- [x] `/studio/icons/layout-editor/palette/chip.svg`
+- [x] `/studio/icons/layout-editor/palette/collapsing-toolbar-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/constraint-helper.svg`
+- [x] `/studio/icons/layout-editor/palette/constraint-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/coordinator-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/custom-view.svg`
+- [x] `/studio/icons/layout-editor/palette/date-picker.svg`
+- [x] `/studio/icons/layout-editor/palette/dialog-popup.svg`
+- [x] `/studio/icons/layout-editor/palette/edit-text.svg`
+- [x] `/studio/icons/layout-editor/palette/expandable-list-view.svg`
+- [x] `/studio/icons/layout-editor/palette/floating-action-button.svg`
+- [x] `/studio/icons/layout-editor/palette/frame-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/grid-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/grid-view.svg`
+- [x] `/studio/icons/layout-editor/palette/horizontal-divider.svg`
+- [x] `/studio/icons/layout-editor/palette/horizontal-scroll-view.svg`
+- [x] `/studio/icons/layout-editor/palette/image-button.svg`
+- [x] `/studio/icons/layout-editor/palette/image-switcher.svg`
+- [x] `/studio/icons/layout-editor/palette/layer.svg`; same name: `/studio/icons/layout-editor/toolbar/layer.svg`
+- [x] `/studio/icons/layout-editor/palette/linear-layout-horz.svg`
+- [x] `/studio/icons/layout-editor/palette/linear-layout-vert.svg`
+- [x] `/studio/icons/layout-editor/palette/multi-auto-complete-text-view.svg`
+- [x] `/studio/icons/layout-editor/palette/nav-host-fragment.svg`
+- [x] `/studio/icons/layout-editor/palette/nested-scroll-view.svg`
+- [x] `/studio/icons/layout-editor/palette/number-decimal-textfield.svg`
+- [x] `/studio/icons/layout-editor/palette/number-picker.svg`
+- [x] `/studio/icons/layout-editor/palette/number-signed-textfield.svg`
+- [x] `/studio/icons/layout-editor/palette/number-textfield.svg`
+- [x] `/studio/icons/layout-editor/palette/password-numeric-textfield.svg`
+- [x] `/studio/icons/layout-editor/palette/password-textfield.svg`
+- [x] `/studio/icons/layout-editor/palette/progress-bar-horizontal.svg`
+- [x] `/studio/icons/layout-editor/palette/progress-bar.svg`
+- [x] `/studio/icons/layout-editor/palette/quick-contact-badge.svg`
+- [x] `/studio/icons/layout-editor/palette/radio-group.svg`
 
 ## D104: Android Studio: layout, navigation and Compose editors (3 of 5)
 

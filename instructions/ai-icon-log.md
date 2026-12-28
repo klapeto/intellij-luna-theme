@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D103, Android Studio editors 2 of 5: 20 icons, 47 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D103"
+- **New designs, 13:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/alignment/barrier-horizontal` and `barrier-vertical`, `actions/code/password-box`, `actions/layout/image-button`, `actions/tag/tags`, `actions/view/images`, `actions/window/window-pane-top`, `window-pane-bottom`, `window-navigation-bottom`, `window-scrollbar-bottom` and `window-scrollbar-right`, `objects/calendar-check`, `objects/progress-bar`.
+- **From the sister, 7:** `actions/layout/button` and `spin-button` (there `actions/gnumeric/gnumeric-object-button` and `gnumeric-object-spinbutton`), `actions/object/object-columns` and `object-rows`, `actions/draw/draw-connector`, `actions/window/dialog-rows-and-columns` and `window-next`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred internal shadow to the lower left under the object in front in `tags`, `images` and `calendar-check`; no outer shadow under the line of `draw-connector`.
+- **Choices:** text fields for numbers are the same text box as the other fields, as in the IDE; password fields have dots. The collapsing toolbar is the pane pushed to the top.
+- **Mapped:**
+  - `actions/alignment/barrier-horizontal`: `/studio/icons/layout-editor/palette/barrier-horizontal.svg`, `/studio/icons/layout-editor/toolbar/barrier-horizontal.svg`
+  - `actions/alignment/barrier-vertical`: `/studio/icons/layout-editor/palette/barrier-vertical.svg`, `/studio/icons/layout-editor/toolbar/barrier-vertical.svg`
+  - `actions/code/completion`: `/studio/icons/layout-editor/palette/auto-complete-text-view.svg`, `/studio/icons/layout-editor/palette/multi-auto-complete-text-view.svg`
+  - `actions/code/password-box`: `/studio/icons/layout-editor/palette/password-numeric-textfield.svg`, `/studio/icons/layout-editor/palette/password-textfield.svg`
+  - `actions/code/text-box`: `/studio/icons/layout-editor/palette/edit-text.svg`, `/studio/icons/layout-editor/palette/number-decimal-textfield.svg`, `/studio/icons/layout-editor/palette/number-signed-textfield.svg`, `/studio/icons/layout-editor/palette/number-textfield.svg`
+  - `actions/draw/curve-connector`: `/studio/icons/layout-editor/palette/constraint-layout.svg`
+  - `actions/draw/draw-connector`: `/studio/icons/layout-editor/palette/constraint-helper.svg`
+  - `actions/draw/grid`: `/studio/icons/layout-editor/palette/grid-layout.svg`
+  - `actions/layout/button`: `/studio/icons/layout-editor/palette/button.svg`
+  - `actions/layout/image-button`: `/studio/icons/layout-editor/palette/image-button.svg`
+  - `actions/layout/radio-button`: `/studio/icons/layout-editor/palette/radio-group.svg`
+  - `actions/layout/spin-button`: `/studio/icons/layout-editor/palette/number-picker.svg`
+  - `actions/menu/separator`: `/studio/icons/layout-editor/palette/horizontal-divider.svg`
+  - `actions/object/object-columns`: `/studio/icons/layout-editor/palette/linear-layout-horz.svg`
+  - `actions/object/object-rows`: `/studio/icons/layout-editor/palette/linear-layout-vert.svg`
+  - `actions/symbols/add`: `/studio/icons/layout-editor/palette/floating-action-button.svg`
+  - `actions/tag/tag`: `/studio/icons/layout-editor/palette/chip.svg`
+  - `actions/tag/tags`: `/studio/icons/layout-editor/palette/chip-group.svg`
+  - `actions/text/tools-check-spelling`: `/studio/icons/layout-editor/palette/checked-text-view.svg`
+  - `actions/user/user`: `/studio/icons/layout-editor/palette/quick-contact-badge.svg`
+  - `actions/view/images`: `/studio/icons/layout-editor/palette/image-switcher.svg`
+  - `actions/window/dialog-layers`: `/studio/icons/layout-editor/palette/layer.svg`, `/studio/icons/layout-editor/toolbar/layer.svg`
+  - `actions/window/dialog-rows-and-columns`: `/studio/icons/layout-editor/palette/coordinator-layout.svg`
+  - `actions/window/view-groups`: `/studio/icons/layout-editor/palette/card-view.svg`
+  - `actions/window/view-list-icons`: `/studio/icons/layout-editor/palette/grid-view.svg`
+  - `actions/window/view-list-tree`: `/studio/icons/layout-editor/palette/expandable-list-view.svg`
+  - `actions/window/window-dock-top`: `/studio/icons/layout-editor/palette/collapsing-toolbar-layout.svg`
+  - `actions/window/window-information`: `/studio/icons/layout-editor/palette/dialog-popup.svg`
+  - `actions/window/window-navigation-bottom`: `/studio/icons/layout-editor/palette/bottom-navigation-view.svg`
+  - `actions/window/window-next`: `/studio/icons/layout-editor/palette/nav-host-fragment.svg`
+  - `actions/window/window-pane-bottom`: `/studio/icons/layout-editor/palette/bottom-app-bar.svg`
+  - `actions/window/window-pane-top`: `/studio/icons/layout-editor/palette/app-bar-layout.svg`
+  - `actions/window/window-pane-top-left`: `/studio/icons/layout-editor/palette/frame-layout.svg`
+  - `actions/window/window-scrollbar-bottom`: `/studio/icons/layout-editor/palette/horizontal-scroll-view.svg`
+  - `actions/window/window-scrollbar-right`: `/studio/icons/layout-editor/palette/nested-scroll-view.svg`
+  - `objects/calendar-check`: `/studio/icons/layout-editor/palette/date-picker.svg`
+  - `objects/progress-bar`: `/studio/icons/layout-editor/palette/progress-bar-horizontal.svg`
+  - `objects/tools`: `/studio/icons/layout-editor/palette/custom-view.svg`
+  - `status/process/process-working-1`: `/studio/icons/layout-editor/palette/progress-bar.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D102, Android Studio editors 1 of 5: 14 icons, 57 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
