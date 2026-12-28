@@ -31,6 +31,34 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D91, dotMemory, dotTrace and dotCover 10 of 10: 1 icon, 49 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D91"
+- **New design, 1:** made in KDE-plasma-luna first, see its log of the same day, then brought here from its `.16.svg`: `devices/dram-eye`.
+- **Based on:** the SVG names its source.
+- **Shadows:** blurred under the eye, to the lower left.
+- **Choices:** the same picture as for the same symbol elsewhere. Memory traffic, four blue squares in the IDE, is the memory chip, and viewing memory allocations the chip with an eye. Opening a process dump is the core dump page, without the IDE's folder. A running process is the stopwatch with an arrow, as for attaching the profiler. Retained objects are the hierarchy.
+- **Mapped:**
+  - `actions/code/hierarchy`: `/resharper/RiderDotMemorySvg/ShowRetainedObjectsDark.svg`, `/resharper/RiderDotMemorySvg/ShowRetainedObjectsLight.svg`
+  - `actions/code/struct`: `/resharper/RiderDotMemorySvg/StructDark.svg`, `/resharper/RiderDotMemorySvg/StructLight.svg`
+  - `actions/code/variable-question`: `/resharper/RiderDotMemorySvg/UnresolvedFieldDark.svg`, `/resharper/RiderDotMemorySvg/UnresolvedFieldLight.svg`
+  - `actions/edit/reset`: `/resharper/RiderDotMemorySvg/SubsystemsResetIcon.svg`
+  - `actions/edit/search`: `/resharper/RiderDotMemorySvg/SearchDarcula.svg`, `/resharper/RiderDotMemorySvg/SearchIdeaLight.svg`, `/resharper/RiderDotMemorySvg/SearchFieldWithHistory.svg`, `/resharper/RiderDotMemorySvg/SearchRiderDark.svg`, `/resharper/RiderDotMemorySvg/SearchRiderLight.svg`
+  - `actions/folder/folder-open`: `/resharper/RiderDotMemorySvg/OpenWorkspace.svg`, `/resharper/RiderDotMemorySvg/OpenWorkspaceDark.svg`, `/resharper/RiderDotMemorySvg/OpenWorkspaceRiderDark.svg`, `/resharper/RiderDotMemorySvg/OpenWorkspaceRiderLight.svg`
+  - `actions/run/profile-attach`: `/resharper/RiderDotMemorySvg/RunningProcess.svg`, `/resharper/RiderDotMemorySvg/RunningProcessActive.svg`, `/resharper/RiderDotMemorySvg/RunningProcessActiveRiderDark.svg`, `/resharper/RiderDotMemorySvg/RunningProcessActiveRiderLight.svg`, `/resharper/RiderDotMemorySvg/RunningProcessDark.svg`, `/resharper/RiderDotMemorySvg/RunningProcessActiveDark.svg`, `/resharper/RiderDotMemorySvg/RunningProcessRiderDark.svg`, `/resharper/RiderDotMemorySvg/RunningProcessRiderLight.svg`
+  - `actions/selection/select-none`: `/resharper/RiderDotMemorySvg/UnselectallDark.svg`, `/resharper/RiderDotMemorySvg/UnselectallRiderDark.svg`
+  - `actions/symbols/eye`: `/resharper/RiderDotMemorySvg/SwitchSubsystemsKindIcon.svg`
+  - `actions/symbols/information`: `/resharper/RiderDotMemorySvg/ShowInfoDarcula.svg`, `/resharper/RiderDotMemorySvg/ShowInfoIdeaLight.svg`, `/resharper/RiderDotMemorySvg/ShowInfoRiderDark.svg`, `/resharper/RiderDotMemorySvg/ShowInfoRiderLight.svg`
+  - `actions/symbols/warning`: `/resharper/RiderDotMemorySvg/WarningDark.svg`, `/resharper/RiderDotMemorySvg/WarningLight.svg`
+  - `actions/window/view-list-text`: `/resharper/RiderDotMemorySvg/OpenAnalysisIconRiderLight.svg`
+  - `actions/window/view-right`: `/resharper/RiderDotMemorySvg/PreviewDetailsDark.svg`, `/resharper/RiderDotMemorySvg/PreviewDetailsRiderDark.svg`, `/resharper/RiderDotMemorySvg/PreviewDetailsRiderLight.svg`
+  - `devices/dram`: `/resharper/RiderDotMemorySvg/TrafficDarcula.svg`, `/resharper/RiderDotMemorySvg/TrafficIdeaLight.svg`, `/resharper/RiderDotMemorySvg/TrafficRiderDark.svg`, `/resharper/RiderDotMemorySvg/TrafficRiderLight.svg`
+  - `devices/dram-eye`: `/resharper/RiderDotMemorySvg/ViewMemoryAllocations.svg`, `/resharper/RiderDotMemorySvg/ViewMemoryAllocationsDark.svg`, `/resharper/RiderDotMemorySvg/ViewMemoryAllocationsRiderDark.svg`, `/resharper/RiderDotMemorySvg/ViewMemoryAllocationsRiderLight.svg`
+  - `mime/core-dump`: `/resharper/RiderDotMemorySvg/OpenProcessDump.svg`, `/resharper/RiderDotMemorySvg/OpenProcessDumpDark.svg`, `/resharper/RiderDotMemorySvg/OpenProcessDumpRiderDark.svg`, `/resharper/RiderDotMemorySvg/OpenProcessDumpRiderLight.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new design; compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D90, dotMemory, dotTrace and dotCover 9 of 10: 5 icons, 48 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
