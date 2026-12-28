@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D60, ReSharper common, inspections and services 10 of 11: 6 icons, 54 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D60"
+- **New designs, 3:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/system/todo-edit`, `todo-error`, `todo-information`.
+- **From the sister as they are, 3:** `status/task/task-process-0`, `task-process-1`, `task-process-2`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each sign, blurred; to the lower left, under the pencil to the lower right, where it shows.
+- **Choices:** ReSharper's progress rings are the pies of the sister, in quarters: step 0 empty, 1 and 2 a quarter, 3 and 4 half. `ProgressIndefinite` has no amount, so it is the turning dots of `/process/step_1`. A suggestion is the pencil with a wavy line of the IDE's own style suggestion, a hint the bulb. In structural search an identifier is the tag, a statement the keyword line, a type the class, a pattern the chessboard and the catalogue the folder of templates.
+- **Left out:** `StructuralSearch/SeverityNone`, which is blank on purpose.
+- **Mapped:**
+  - `actions/code/bulb`: `/resharper/SolutionAnalysis/SolutionAnalysisHint.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysisHint.svg`, `/resharper/StructuralSearch/SeverityHint.svg`
+  - `actions/code/class`: `/resharper/StructuralSearch/Type.svg`, `/resharper/expui/StructuralSearch/Type.svg`
+  - `actions/code/keyword`: `/resharper/StructuralSearch/Statement.svg`, `/resharper/expui/StructuralSearch/Statement.svg`
+  - `actions/edit/delete`: `/resharper/StructuralSearch/RemovePattern.svg`, `/resharper/StructuralSearch/RemovePlaceholder.svg`
+  - `actions/edit/edit`: `/resharper/StructuralSearch/EditPlaceholder.svg`, `/resharper/StructuralSearchServices/EditPattern.svg`
+  - `actions/edit/search`: `/resharper/StructuralSearch/PerformStructuralSearch.svg`
+  - `actions/pim/view-task`: `/resharper/TodoItems/ToDoItemsPage.svg`, `/resharper/expui/TodoItems/ToDoItemsPage.svg`, `/resharper/TodoItems/ToDoItemsToolWindow.svg`
+  - `actions/player/pause`: `/resharper/SolutionAnalysis/SolutionAnalysisPause.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysisPause.svg`
+  - `actions/player/start`: `/resharper/SolutionAnalysis/SolutionAnalysisContinue.svg`
+  - `actions/refresh/refresh`: `/resharper/SolutionAnalysis/SolutionAnalysisRefresh.svg`
+  - `actions/symbols/add`: `/resharper/StructuralSearch/AddPattern.svg`, `/resharper/StructuralSearch/AddPlaceholder.svg`
+  - `actions/symbols/cancel-off`: `/resharper/SolutionAnalysis/SolutionAnalysisNA.svg`
+  - `actions/symbols/error`: `/resharper/SolutionAnalysis/SolutionAnalysisError.svg`, `/resharper/StructuralSearch/SeverityError.svg`
+  - `actions/symbols/eye`: `/resharper/SolutionAnalysis/UnignoreErrors.svg`, `/resharper/expui/SolutionAnalysis/UnignoreErrors.svg`
+  - `actions/symbols/warning`: `/resharper/SolutionAnalysis/SolutionAnalysisWarning.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysisWarning.svg`, `/resharper/StructuralSearch/SeverityWarning.svg`
+  - `actions/system/todo-edit`: `/resharper/TodoItems/TodoEdit.svg`
+  - `actions/system/todo-error`: `/resharper/TodoItems/TodoError.svg`
+  - `actions/system/todo-important`: `/resharper/TodoItems/TodoWarning.svg`
+  - `actions/system/todo-information`: `/resharper/TodoItems/TodoInfo.svg`
+  - `actions/system/todo-question`: `/resharper/TodoItems/TodoQuestion.svg`
+  - `actions/tag/tag`: `/resharper/StructuralSearch/Identifier.svg`, `/resharper/expui/StructuralSearch/Identifier.svg`
+  - `actions/text/style-suggestion`: `/resharper/SolutionAnalysis/SolutionAnalysisSuggestion.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysisSuggestion.svg`, `/resharper/StructuralSearch/SeveritySuggestion.svg`
+  - `actions/window/tree-node-collapse`: `/resharper/SystemModuleFolding/SystemModuleFolding.svg`
+  - `mime/document-placeholder`: `/resharper/StructuralSearch/StructuralSearchPlaceholder.svg`
+  - `objects/chessboard`: `/resharper/StructuralSearch/Pattern.svg`
+  - `objects/flask`: `/resharper/SolutionAnalysis/SolutionAnalysisToolWindow.svg`
+  - `objects/tools`: `/resharper/SolutionAnalysis/SolutionAnalysisOptions.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysisOptions.svg`, `/resharper/TodoItems/TodoOptions.svg`
+  - `places/folder-templates`: `/resharper/StructuralSearch/PatternsCatalogue.svg`, `/resharper/expui/StructuralSearch/PatternsCatalogue.svg`
+  - `status/process/process-working-1`: `/resharper/Common/ProgressIndefinite.svg`
+  - `status/task/task-process-0`: `/resharper/TreeProgress/Progress0.svg`
+  - `status/task/task-process-1`: `/resharper/TreeProgress/Progress1.svg`, `/resharper/TreeProgress/Progress2.svg`
+  - `status/task/task-process-2`: `/resharper/TreeProgress/Progress3.svg`, `/resharper/TreeProgress/Progress4.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all 6 icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — six class icons: no shadow under the lines — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

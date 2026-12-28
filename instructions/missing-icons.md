@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1231 icons for 5637 IDE paths. The number of D designs is an upper limit: many
+Already done: 1237 icons for 5691 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -79,7 +79,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
-| Blank icons of ReSharper, empty on purpose | 3 |
+| Blank icons of ReSharper, empty on purpose | 4 |
 | Empty frame that ReSharper draws around its bulb | 1 |
 | Moving ring segments that ReSharper draws over its analysis icon | 32 |
 | Logos of OpenRouter and Pi | 2 |
@@ -172,7 +172,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D57 (done) | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
 | D58 (done) | ReSharper: common, inspections and services (8 of 11) | 41 | 111 |
 | D59 (done) | ReSharper: common, inspections and services (9 of 11) | 12 | 61 |
-| D60 | ReSharper: common, inspections and services (10 of 11) | 42 | 55 |
+| D60 (done) | ReSharper: common, inspections and services (10 of 11) | 41 | 54 |
 | D61 | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
 | D62 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
 | D63 | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
@@ -2599,48 +2599,47 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D60: ReSharper: common, inspections and services (10 of 11)
 
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisContinue.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisError.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisHint.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisHint.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisNA.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisOptions.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisOptions.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisPause.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisPause.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisRefresh.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisSuggestion.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisSuggestion.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisToolWindow.svg`
-- [ ] `/resharper/SolutionAnalysis/SolutionAnalysisWarning.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisWarning.svg`
-- [ ] `/resharper/SolutionAnalysis/UnignoreErrors.svg`; also: `/resharper/expui/SolutionAnalysis/UnignoreErrors.svg`
-- [ ] `/resharper/StructuralSearch/AddPattern.svg`
-- [ ] `/resharper/StructuralSearch/AddPlaceholder.svg`
-- [ ] `/resharper/StructuralSearch/EditPlaceholder.svg`
-- [ ] `/resharper/StructuralSearch/Identifier.svg`; also: `/resharper/expui/StructuralSearch/Identifier.svg`
-- [ ] `/resharper/StructuralSearch/Pattern.svg`
-- [ ] `/resharper/StructuralSearch/PatternsCatalogue.svg`; also: `/resharper/expui/StructuralSearch/PatternsCatalogue.svg`
-- [ ] `/resharper/StructuralSearch/PerformStructuralSearch.svg`
-- [ ] `/resharper/StructuralSearch/RemovePattern.svg`; also: `/resharper/StructuralSearch/RemovePlaceholder.svg`
-- [ ] `/resharper/StructuralSearch/SeverityError.svg`
-- [ ] `/resharper/StructuralSearch/SeverityHint.svg`
-- [ ] `/resharper/StructuralSearch/SeverityNone.svg`
-- [ ] `/resharper/StructuralSearch/SeveritySuggestion.svg`
-- [ ] `/resharper/StructuralSearch/SeverityWarning.svg`
-- [ ] `/resharper/StructuralSearch/Statement.svg`; also: `/resharper/expui/StructuralSearch/Statement.svg`
-- [ ] `/resharper/StructuralSearch/StructuralSearchPlaceholder.svg`
-- [ ] `/resharper/StructuralSearch/Type.svg`; also: `/resharper/expui/StructuralSearch/Type.svg`
-- [ ] `/resharper/StructuralSearchServices/EditPattern.svg`
-- [ ] `/resharper/SystemModuleFolding/SystemModuleFolding.svg`
-- [ ] `/resharper/TodoItems/TodoEdit.svg`
-- [ ] `/resharper/TodoItems/TodoError.svg`
-- [ ] `/resharper/TodoItems/TodoInfo.svg`
-- [ ] `/resharper/TodoItems/ToDoItemsPage.svg`; also: `/resharper/expui/TodoItems/ToDoItemsPage.svg`
-- [ ] `/resharper/TodoItems/ToDoItemsToolWindow.svg`
-- [ ] `/resharper/TodoItems/TodoOptions.svg`
-- [ ] `/resharper/TodoItems/TodoQuestion.svg`
-- [ ] `/resharper/TodoItems/TodoWarning.svg`
-- [ ] `/resharper/TreeProgress/Progress0.svg`
-- [ ] `/resharper/TreeProgress/Progress1.svg`; also: `/resharper/Common/ProgressIndefinite.svg`
-- [ ] `/resharper/TreeProgress/Progress2.svg`
-- [ ] `/resharper/TreeProgress/Progress3.svg`
-- [ ] `/resharper/TreeProgress/Progress4.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisContinue.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisError.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisHint.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisHint.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisNA.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisOptions.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisOptions.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisPause.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisPause.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisRefresh.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisSuggestion.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisSuggestion.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisToolWindow.svg`
+- [x] `/resharper/SolutionAnalysis/SolutionAnalysisWarning.svg`; also: `/resharper/expui/SolutionAnalysis/SolutionAnalysisWarning.svg`
+- [x] `/resharper/SolutionAnalysis/UnignoreErrors.svg`; also: `/resharper/expui/SolutionAnalysis/UnignoreErrors.svg`
+- [x] `/resharper/StructuralSearch/AddPattern.svg`
+- [x] `/resharper/StructuralSearch/AddPlaceholder.svg`
+- [x] `/resharper/StructuralSearch/EditPlaceholder.svg`
+- [x] `/resharper/StructuralSearch/Identifier.svg`; also: `/resharper/expui/StructuralSearch/Identifier.svg`
+- [x] `/resharper/StructuralSearch/Pattern.svg`
+- [x] `/resharper/StructuralSearch/PatternsCatalogue.svg`; also: `/resharper/expui/StructuralSearch/PatternsCatalogue.svg`
+- [x] `/resharper/StructuralSearch/PerformStructuralSearch.svg`
+- [x] `/resharper/StructuralSearch/RemovePattern.svg`; also: `/resharper/StructuralSearch/RemovePlaceholder.svg`
+- [x] `/resharper/StructuralSearch/SeverityError.svg`
+- [x] `/resharper/StructuralSearch/SeverityHint.svg`
+- [x] `/resharper/StructuralSearch/SeveritySuggestion.svg`
+- [x] `/resharper/StructuralSearch/SeverityWarning.svg`
+- [x] `/resharper/StructuralSearch/Statement.svg`; also: `/resharper/expui/StructuralSearch/Statement.svg`
+- [x] `/resharper/StructuralSearch/StructuralSearchPlaceholder.svg`
+- [x] `/resharper/StructuralSearch/Type.svg`; also: `/resharper/expui/StructuralSearch/Type.svg`
+- [x] `/resharper/StructuralSearchServices/EditPattern.svg`
+- [x] `/resharper/SystemModuleFolding/SystemModuleFolding.svg`
+- [x] `/resharper/TodoItems/TodoEdit.svg`
+- [x] `/resharper/TodoItems/TodoError.svg`
+- [x] `/resharper/TodoItems/TodoInfo.svg`
+- [x] `/resharper/TodoItems/ToDoItemsPage.svg`; also: `/resharper/expui/TodoItems/ToDoItemsPage.svg`
+- [x] `/resharper/TodoItems/ToDoItemsToolWindow.svg`
+- [x] `/resharper/TodoItems/TodoOptions.svg`
+- [x] `/resharper/TodoItems/TodoQuestion.svg`
+- [x] `/resharper/TodoItems/TodoWarning.svg`
+- [x] `/resharper/TreeProgress/Progress0.svg`
+- [x] `/resharper/TreeProgress/Progress1.svg`; also: `/resharper/Common/ProgressIndefinite.svg`
+- [x] `/resharper/TreeProgress/Progress2.svg`
+- [x] `/resharper/TreeProgress/Progress3.svg`
+- [x] `/resharper/TreeProgress/Progress4.svg`
 
 ## D61: ReSharper: common, inspections and services (11 of 11)
 
