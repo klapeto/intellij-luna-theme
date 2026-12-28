@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/media-flash-sd-mmc.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="whole-blur" x="-0.1824" y="-0.1231" width="1.3648" height="1.2462">
+   <feGaussianBlur stdDeviation="0.7695" />
+  </filter>
+  <linearGradient id="whole24-linearGradient28">
+   <stop style="stop-color:#999999;stop-opacity:1" offset="0" id="whole24-stop28" />
+   <stop style="stop-color:#cccccc;stop-opacity:1" offset="1" id="whole24-stop29" />
+  </linearGradient>
+  <linearGradient id="whole24-linearGradient13">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="whole24-stop13" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="whole24-stop14" />
+  </linearGradient>
+  <linearGradient id="whole24-linearGradient11">
+   <stop style="stop-color:#343434;stop-opacity:1" offset="0" id="whole24-stop11" />
+   <stop style="stop-color:#656565;stop-opacity:1" offset="1" id="whole24-stop12" />
+  </linearGradient>
+  <linearGradient xlink:href="#whole24-linearGradient11" id="whole24-linearGradient12" x1="11.5" y1="5.5" x2="37.5" y2="36" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#whole24-linearGradient13" id="whole24-linearGradient14" x1="15" y1="7.5" x2="33.5" y2="18" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#whole24-linearGradient28" id="whole24-linearGradient29" x1="10" y1="44" x2="10" y2="4" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="whole-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#whole-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.32383,0.32383) translate(-23.7600,-23.1600)">
+   <g>
+    <path d="m 32,0.5 -23,3 v 41 l 1,1 28.5,-8 V 4.5 L 34,1.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.32383,0.32383) translate(-23.7600,-23.1600)">
+   <g id="whole24-layer1">
+    <path id="whole24-path15" style="fill:#b1b1b1;fill-opacity:1;fill-rule:evenodd;stroke:#7b7b7b;stroke-width:1.5;stroke-dasharray:none;stroke-opacity:1" d="m 32,0.5 -23,3 v 41 l 1,1 28.5,-8 V 4.5 L 34,1.5 Z" />
+    <path style="fill:url(#whole24-linearGradient29);fill-rule:evenodd;stroke:none;stroke-width:0.5" d="m 34,1.5 -2,-1 -23,3 v 41 l 1,1 28.5,-41 z" id="whole24-path3" />
+    <path style="fill:url(#whole24-linearGradient12);fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-opacity:1" d="m 10,4.5 v 41 l 28.5,-8 v -33 l -5,-3 z" id="whole24-path2" />
+    <path style="fill:url(#whole24-linearGradient14);fill-rule:evenodd;stroke:none;stroke-width:0.5" d="M 14,23 34.5,18.5 V 3.5 L 14,6.5 Z" id="whole24-path4" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#ffff99;stroke-width:1;stroke-dasharray:none;stroke-opacity:1" d="m 15,14.5 c 1,-0.770502 2.260746,-1.824936 5,-2 2.739254,-0.175064 4.630281,1.687435 7.5,1.5 2.869719,-0.187435 5.17059,-1.83441 6,-2.5" id="whole24-path5" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#ffff99;stroke-width:1;stroke-dasharray:none;stroke-opacity:1" d="m 15,17 c 1,-0.770502 2.260746,-1.824936 5,-2 2.739254,-0.175064 4.630281,1.687435 7.5,1.5 2.869719,-0.187435 5.17059,-1.83441 6,-2.5" id="whole24-path5-2" />
+    <path style="fill:none;fill-rule:evenodd;stroke:#ffff99;stroke-width:1;stroke-dasharray:none;stroke-opacity:1" d="m 15,19.5 c 1,-0.770502 2.260746,-1.824936 5,-2 2.739254,-0.175064 4.630281,1.687435 7.5,1.5 2.869719,-0.187435 5.17059,-1.83441 6,-2.5" id="whole24-path5-7" />
+    <path id="whole24-path6" style="fill:#ff3300;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-dasharray:none;stroke-opacity:1" d="M 33.5 27.5 L 15.5 32 L 15.564453 43.9375 L 33.5 38.904297 L 33.5 27.5 z " />
+    <path style="fill:#ffff00;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-opacity:1" d="M 27,37 26.979944,39.819351 16,43 v -3 z" id="whole24-path8" />
+    <path style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#003399;stroke-width:1;stroke-dasharray:none;stroke-opacity:1" d="m 28.5,33 v 3.5 L 16,40 v -3.5 z" id="whole24-path7" />
+    <ellipse style="fill:#333333;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-opacity:1" id="whole24-path9" cx="31" cy="23.5" rx="3" ry="3.2536232" />
+    <path style="fill:#333333;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-opacity:1" d="M 25.5,27.5 V 22 l -11,2.5 V 30 Z" id="whole24-path10" />
+    <path id="whole24-path14" style="color:#000000;fill:#3a3a3a;fill-rule:evenodd;-inkscape-stroke:none" d="M 34 26.859375 L 15 31.609375 L 15 44.095703 L 16 43.816406 L 16 32.390625 L 33 28.140625 L 33 39.042969 L 34 38.763672 L 34 26.859375 z " />
+   </g>
+  </g>
+ </g>
+</svg>

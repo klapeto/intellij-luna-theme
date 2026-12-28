@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1673 icons for 8294 IDE paths. The number of D designs is an upper limit: many
+Already done: 1689 icons for 8326 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -245,7 +245,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D105 (done) | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
 | D106 (done) | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
 | D107 (done) | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
-| D108 | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
+| D108 (done) | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
 | D109 | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
 | D110 | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
 | D111 | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
@@ -4425,38 +4425,38 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D108: Android Studio: devices and emulator (2 of 3)
 
-- [ ] `/studio/icons/device-configuration/screen-width.svg`
-- [ ] `/studio/icons/device-configuration/smallest-screen-size.svg`
-- [ ] `/studio/icons/device-configuration/text-input.svg`
-- [ ] `/studio/icons/device-configuration/touch-screen.svg`
-- [ ] `/studio/icons/device-configuration/ui-mode.svg`
-- [ ] `/studio/icons/device-configuration/version.svg`
-- [ ] `/studio/icons/device-explorer/database-folder.svg`
-- [ ] `/studio/icons/device-explorer/device-lab-settings.svg`
-- [ ] `/studio/icons/device-explorer/device-paired.svg`
-- [ ] `/studio/icons/device-explorer/firebase-device-desktop.svg`
-- [ ] `/studio/icons/device-explorer/gc-device-desktop.svg`
-- [ ] `/studio/icons/device-explorer/multiple-devices.svg`
-- [ ] `/studio/icons/device-explorer/oem-lab-device-desktop.svg`
-- [ ] `/studio/icons/device-explorer/physical-device-headset.svg`
-- [ ] `/studio/icons/device-explorer/physical-device-things.svg`
-- [ ] `/studio/icons/device-explorer/sd-card-folder.svg`
-- [ ] `/studio/icons/device-explorer/shared-prefs.svg`
-- [ ] `/studio/icons/device-explorer/virtual-device-car.svg`
-- [ ] `/studio/icons/device-explorer/virtual-device-desktop.svg`
-- [ ] `/studio/icons/device-explorer/virtual-device-glass.svg`
-- [ ] `/studio/icons/device-explorer/virtual-device-headset.svg`
-- [ ] `/studio/icons/device-explorer/virtual-device-tv.svg`
-- [ ] `/studio/icons/device-explorer/virtual-device-wear.svg`
-- [ ] `/studio/icons/emulator/menu/mode-desktop.svg`
-- [ ] `/studio/icons/emulator/menu/mode-tablet.svg`
-- [ ] `/studio/icons/emulator/menu/posture-closed.svg`
-- [ ] `/studio/icons/emulator/menu/posture-dual-display.svg`
-- [ ] `/studio/icons/emulator/menu/posture-flipped.svg`
-- [ ] `/studio/icons/emulator/menu/posture-half-folded.svg`
-- [ ] `/studio/icons/emulator/menu/posture-rear-display.svg`
-- [ ] `/studio/icons/emulator/menu/posture-tent.svg`
-- [ ] `/studio/icons/emulator/snapshots/invalid-snapshot-decorator.svg`
+- [x] `/studio/icons/device-configuration/screen-width.svg`
+- [x] `/studio/icons/device-configuration/smallest-screen-size.svg`
+- [x] `/studio/icons/device-configuration/text-input.svg`
+- [x] `/studio/icons/device-configuration/touch-screen.svg`
+- [x] `/studio/icons/device-configuration/ui-mode.svg`
+- [x] `/studio/icons/device-configuration/version.svg`
+- [x] `/studio/icons/device-explorer/database-folder.svg`
+- [x] `/studio/icons/device-explorer/device-lab-settings.svg`
+- [x] `/studio/icons/device-explorer/device-paired.svg`
+- [x] `/studio/icons/device-explorer/firebase-device-desktop.svg`
+- [x] `/studio/icons/device-explorer/gc-device-desktop.svg`
+- [x] `/studio/icons/device-explorer/multiple-devices.svg`
+- [x] `/studio/icons/device-explorer/oem-lab-device-desktop.svg`
+- [x] `/studio/icons/device-explorer/physical-device-headset.svg`
+- [x] `/studio/icons/device-explorer/physical-device-things.svg`
+- [x] `/studio/icons/device-explorer/sd-card-folder.svg`
+- [x] `/studio/icons/device-explorer/shared-prefs.svg`
+- [x] `/studio/icons/device-explorer/virtual-device-car.svg`
+- [x] `/studio/icons/device-explorer/virtual-device-desktop.svg`
+- [x] `/studio/icons/device-explorer/virtual-device-glass.svg`
+- [x] `/studio/icons/device-explorer/virtual-device-headset.svg`
+- [x] `/studio/icons/device-explorer/virtual-device-tv.svg`
+- [x] `/studio/icons/device-explorer/virtual-device-wear.svg`
+- [x] `/studio/icons/emulator/menu/mode-desktop.svg`
+- [x] `/studio/icons/emulator/menu/mode-tablet.svg`
+- [x] `/studio/icons/emulator/menu/posture-closed.svg`
+- [x] `/studio/icons/emulator/menu/posture-dual-display.svg`
+- [x] `/studio/icons/emulator/menu/posture-flipped.svg`
+- [x] `/studio/icons/emulator/menu/posture-half-folded.svg`
+- [x] `/studio/icons/emulator/menu/posture-rear-display.svg`
+- [x] `/studio/icons/emulator/menu/posture-tent.svg`
+- [x] `/studio/icons/emulator/snapshots/invalid-snapshot-decorator.svg`
 
 ## D109: Android Studio: devices and emulator (3 of 3)
 

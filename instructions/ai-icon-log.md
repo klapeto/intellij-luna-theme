@@ -31,6 +31,49 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D108, Android Studio devices 2 of 3: 16 icons, 32 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D108"
+- **New designs, 14:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/car-monitor`, `laptop-monitor`, `video-television-monitor`, `smartwatch-monitor`, `glasses-monitor`, `vr-headset`, `vr-headset-monitor`, `laptop-cloud`, `foldable-half-folded`, `foldable-flipped`, `foldable-dual-display`, `foldable-rear-display`, `foldable-tent`, `network/cloud-gear`.
+- **From the sister, 2:** `devices/input-dialpad`, `devices/media-flash-sd-mmc` (it has no `.16.svg`, so it is scaled from the master).
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred internal shadow to the lower left under the monitor, the cloud and the gear in front.
+- **Choices:** a virtual device has a small monitor in front, like the screen in the IDE's icons. The older `virtual-cellphone` shows the phone inside the monitor; that is not readable for the other devices at 16 px. Remote computers have the cloud, as in D107, and no logo.
+- **Mapped:**
+  - `actions/layout/fit-content`: `/studio/icons/device-configuration/smallest-screen-size.svg`
+  - `actions/object/object-width`: `/studio/icons/device-configuration/screen-width.svg`
+  - `actions/user/user`: `/studio/icons/device-explorer/shared-prefs.svg`
+  - `devices/car-monitor`: `/studio/icons/device-explorer/virtual-device-car.svg`
+  - `devices/cellphone-link`: `/studio/icons/device-explorer/device-paired.svg`
+  - `devices/cpu`: `/studio/icons/device-explorer/physical-device-things.svg`
+  - `devices/foldable-dual-display`: `/studio/icons/emulator/menu/posture-dual-display.svg`
+  - `devices/foldable-flipped`: `/studio/icons/emulator/menu/posture-flipped.svg`
+  - `devices/foldable-half-folded`: `/studio/icons/emulator/menu/posture-half-folded.svg`
+  - `devices/foldable-rear-display`: `/studio/icons/emulator/menu/posture-rear-display.svg`
+  - `devices/foldable-tent`: `/studio/icons/emulator/menu/posture-tent.svg`
+  - `devices/glasses-monitor`: `/studio/icons/device-explorer/virtual-device-glass.svg`
+  - `devices/hardware`: `/studio/icons/device-configuration/ui-mode.svg`
+  - `devices/input-dialpad`: `/studio/icons/device-configuration/text-input.svg`
+  - `devices/input-touchscreen`: `/studio/icons/device-configuration/touch-screen.svg`
+  - `devices/laptop`: `/studio/icons/emulator/menu/mode-desktop.svg`
+  - `devices/laptop-cloud`: `/studio/icons/device-explorer/firebase-device-desktop.svg`, `/studio/icons/device-explorer/gc-device-desktop.svg`, `/studio/icons/device-explorer/oem-lab-device-desktop.svg`
+  - `devices/laptop-monitor`: `/studio/icons/device-explorer/virtual-device-desktop.svg`
+  - `devices/media-flash-sd-mmc`: `/studio/icons/device-explorer/sd-card-folder.svg`
+  - `devices/phone-apple-iphone`: `/studio/icons/emulator/menu/posture-closed.svg`
+  - `devices/smartwatch-monitor`: `/studio/icons/device-explorer/virtual-device-wear.svg`
+  - `devices/tablet`: `/studio/icons/emulator/menu/mode-tablet.svg`
+  - `devices/tablet-cellphone`: `/studio/icons/device-explorer/multiple-devices.svg`
+  - `devices/video-television-monitor`: `/studio/icons/device-explorer/virtual-device-tv.svg`
+  - `devices/vr-headset`: `/studio/icons/device-explorer/physical-device-headset.svg`
+  - `devices/vr-headset-monitor`: `/studio/icons/device-explorer/virtual-device-headset.svg`
+  - `emblems/error-mark`: `/studio/icons/emulator/snapshots/invalid-snapshot-decorator.svg`
+  - `network/cloud-gear`: `/studio/icons/device-explorer/device-lab-settings.svg`
+  - `objects/android`: `/studio/icons/device-configuration/version.svg`
+  - `objects/database`: `/studio/icons/device-explorer/database-folder.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D107, Android Studio devices 1 of 3: 18 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
