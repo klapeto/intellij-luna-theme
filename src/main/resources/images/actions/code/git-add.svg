@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/git-add.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4900" />
+  </filter>
+  <linearGradient xlink:href="#back10-git3-linearGradient1117-6" id="back10-git3-linearGradient1218" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,10.130371,-2.1490354)" />
+  <linearGradient xlink:href="#back10-git3-linearGradient1125-6" id="back10-git3-linearGradient1226" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,10.130371,-2.1490354)" />
+  <linearGradient id="back10-git3-linearGradient1125-6">
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="0" id="back10-git3-stop1121-7" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="back10-git3-stop1123-5" />
+  </linearGradient>
+  <linearGradient id="back10-git3-linearGradient1117-6">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="back10-git3-stop1113-2" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="back10-git3-stop1115-9" />
+  </linearGradient>
+  <linearGradient id="back10-git3-linearGradient1172-2">
+   <stop id="back10-git3-stop1168-7" offset="0" style="stop-color:#0083d7;stop-opacity:1" />
+   <stop id="back10-git3-stop1170-0" offset="1" style="stop-color:#b4e2ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back10-git3-linearGradient1166-3">
+   <stop id="back10-git3-stop1162-6" offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop id="back10-git3-stop1164-0" offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back10-git3-linearGradient1211-6">
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="0" id="back10-git3-stop1207-2" />
+   <stop style="stop-color:#ffff00;stop-opacity:1" offset="1" id="back10-git3-stop1209-6" />
+  </linearGradient>
+  <linearGradient id="back10-git3-linearGradient1217-1">
+   <stop style="stop-color:#996600;stop-opacity:1" offset="0" id="back10-git3-stop1213-8" />
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="1" id="back10-git3-stop1215-7" />
+  </linearGradient>
+  <linearGradient xlink:href="#back10-git3-linearGradient1211-6" id="back10-git3-linearGradient1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,11.544586,6.3362464)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#back10-git3-linearGradient1217-1" id="back10-git3-linearGradient2" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,11.544586,6.3362464)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient xlink:href="#back10-git3-linearGradient1172-2" id="back10-git3-linearGradient3" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,4.4735171,3.5078188)" x1="8.4128761" y1="143.38161" x2="8.4128761" y2="121.259" />
+  <linearGradient xlink:href="#back10-git3-linearGradient1166-3" id="back10-git3-linearGradient4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.12514175,0,0,0.12514175,4.4735171,3.5078188)" x1="0.66918129" y1="147.55653" x2="1.2367043" y2="118.30983" />
+  <linearGradient id="front11-add4-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="front11-add4-stop853" />
+   <stop id="front11-add4-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="front11-add4-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="front11-add4-radialGradient920" xlink:href="#front11-add4-linearGradient855" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
+     <g transform="translate(-91.93755,-88.636871)">
+      <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back10-git">
+   <g transform="translate(6.0455,6.2500) scale(0.85227,0.85227) translate(-7.5733,-7.3333)">
+    <g id="back10-git3-layer1" transform="translate(-12.567709)">
+     <path style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 25.019217,9.8524882 13.567709,0.5" id="back10-git3-path1868" />
+     <path style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 17.067709,12.889005 V 4.1109953" id="back10-git3-path2427" />
+     <rect ry="2.3333337" rx="2.3333337" transform="rotate(-45)" y="12.678795" x="7.2604852" height="4.6666675" width="4.6666675" id="back10-git3-rect1134" style="fill:url(#back10-git3-linearGradient1226);fill-rule:evenodd;stroke:url(#back10-git3-linearGradient1218);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <rect ry="2.3333337" rx="2.3333337" transform="rotate(-45)" y="18.335649" x="1.6036309" height="4.6666675" width="4.6666675" id="back10-git3-rect1134-7" style="fill:url(#back10-git3-linearGradient3);fill-rule:evenodd;stroke:url(#back10-git3-linearGradient4);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+     <rect ry="2.3333337" rx="2.3333337" transform="rotate(-45)" y="21.164076" x="8.6746988" height="4.6666675" width="4.6666675" id="back10-git3-rect1134-9" style="fill:url(#back10-git3-linearGradient1);fill-rule:evenodd;stroke:url(#back10-git3-linearGradient2);stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front11-add">
+   <g transform="translate(11.0000,11.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="front11-add4-layer1">
+     <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#front11-add4-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front11-add4-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

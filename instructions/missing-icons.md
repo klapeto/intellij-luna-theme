@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 934 icons for 3772 IDE paths. The number of D designs is an upper limit: many
+Already done: 943 icons for 3809 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
 | Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
 | Logos of Qodana, Redoc and Swagger | 3 |
 | Logo of OpenRewrite | 1 |
@@ -131,7 +132,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D29 (done) | Terminal, web, markup and built-in tools (3 of 5) | 38 | 50 |
 | D30 (done) | Terminal, web, markup and built-in tools (4 of 5) | 36 | 55 |
 | D31 (done) | Terminal, web, markup and built-in tools (5 of 5) | 34 | 47 |
-| D32 | AI Assistant and Air (1 of 5) | 40 | 45 |
+| D32 (done) | AI Assistant and Air (1 of 5) | 34 | 37 |
 | D33 | AI Assistant and Air (2 of 5) | 41 | 51 |
 | D34 | AI Assistant and Air (3 of 5) | 40 | 51 |
 | D35 | AI Assistant and Air (4 of 5) | 41 | 50 |
@@ -1406,46 +1407,40 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D32: AI Assistant and Air (1 of 5)
 
-- [ ] `/icons/acp.svg`
-- [ ] `/icons/addProject.svg`
-- [ ] `/icons/addToGit.svg`
-- [ ] `/icons/addToQueueButtonAccent.svg`
-- [ ] `/icons/addToQueueButtonDisabled.svg`
-- [ ] `/icons/addToQueueMenuItem.svg`
-- [ ] `/icons/agent.svg`
-- [ ] `/icons/agentSetup/agentSetup.svg`
-- [ ] `/icons/agentSetup/clients/cursor.svg`
-- [ ] `/icons/agentSetup/clients/githubCopilot.svg`
-- [ ] `/icons/agentSetup/clients/vscode.svg`
-- [ ] `/icons/agentSetup/clients/windsurf.svg`
-- [ ] `/icons/aiAssistantBlocked.svg`
-- [ ] `/icons/air.svg`; also: `/icons/agentSetup/clients/air.svg`, `/icons/air@20x20.svg`
-- [ ] `/icons/expui/applyCode.svg`
-- [ ] `/icons/assistantResponse.svg`
-- [ ] `/icons/attachSchema.svg`
-- [ ] `/icons/branch.svg`; sister: actions/code/branch
-- [ ] `/icons/bypassPermissionsWarning.svg`
-- [ ] `/icons/chatToolWindowClosed.svg` (20×20)
-- [ ] `/icons/chatToolWindowOpened.svg` (20×20)
-- [ ] `/icons/chevronAccent.svg`
-- [ ] `/icons/chevronDisabled.svg`
-- [ ] `/icons/claudeGray.svg`
-- [ ] `/icons/cloud.svg`; sister: network/cloud
-- [ ] `/icons/codeNoteComment.svg`
-- [ ] `/icons/contextCompaction.svg`
-- [ ] `/icons/dataWrangler.svg`
-- [ ] `/icons/desktop_mac.svg`
-- [ ] `/icons/desktop_windows.svg`
-- [ ] `/icons/expui/dismiss.svg`; same name: `/resharper/AIChat/Dismiss12.svg`
-- [ ] `/icons/doneState.svg` (20×20)
-- [ ] `/icons/ecoMode.svg`
-- [ ] `/icons/embeds/audio.svg`
-- [ ] `/icons/embeds/csv.svg`
-- [ ] `/icons/embeds/video.svg`
-- [ ] `/icons/featureDocs.svg`; also: `/icons/login/featureDocs.svg`, `/icons/expui/login/featureDocs.svg`
-- [ ] `/icons/fixQueryProblems.svg`
-- [ ] `/icons/folders/folderDimmed.svg`
-- [ ] `/icons/folders/folderOpenedDimmed.svg`
+- [x] `/icons/acp.svg`
+- [x] `/icons/addProject.svg`
+- [x] `/icons/addToGit.svg`
+- [x] `/icons/addToQueueButtonAccent.svg`
+- [x] `/icons/addToQueueButtonDisabled.svg`
+- [x] `/icons/addToQueueMenuItem.svg`
+- [x] `/icons/agent.svg`
+- [x] `/icons/agentSetup/agentSetup.svg`
+- [x] `/icons/aiAssistantBlocked.svg`
+- [x] `/icons/expui/applyCode.svg`
+- [x] `/icons/assistantResponse.svg`
+- [x] `/icons/attachSchema.svg`
+- [x] `/icons/branch.svg`; sister: actions/code/branch
+- [x] `/icons/bypassPermissionsWarning.svg`
+- [x] `/icons/chatToolWindowClosed.svg` (20×20)
+- [x] `/icons/chatToolWindowOpened.svg` (20×20)
+- [x] `/icons/chevronAccent.svg`
+- [x] `/icons/chevronDisabled.svg`
+- [x] `/icons/cloud.svg`; sister: network/cloud
+- [x] `/icons/codeNoteComment.svg`
+- [x] `/icons/contextCompaction.svg`
+- [x] `/icons/dataWrangler.svg`
+- [x] `/icons/desktop_mac.svg`
+- [x] `/icons/desktop_windows.svg`
+- [x] `/icons/expui/dismiss.svg`; same name: `/resharper/AIChat/Dismiss12.svg`
+- [x] `/icons/doneState.svg` (20×20)
+- [x] `/icons/ecoMode.svg`
+- [x] `/icons/embeds/audio.svg`
+- [x] `/icons/embeds/csv.svg`
+- [x] `/icons/embeds/video.svg`
+- [x] `/icons/featureDocs.svg`; also: `/icons/login/featureDocs.svg`, `/icons/expui/login/featureDocs.svg`
+- [x] `/icons/fixQueryProblems.svg`
+- [x] `/icons/folders/folderDimmed.svg`
+- [x] `/icons/folders/folderOpenedDimmed.svg`
 
 ## D33: AI Assistant and Air (2 of 5)
 

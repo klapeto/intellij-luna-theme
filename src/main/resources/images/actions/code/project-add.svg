@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/project-add.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1372" y="-0.1583" width="1.2744" height="1.3166">
+   <feGaussianBlur stdDeviation="0.8575" />
+  </filter>
+  <linearGradient id="back1-project7-linearGradient1069">
+   <stop stop-color="#343467" offset="0" id="back1-project7-stop1065" style="stop-color:#333366;stop-opacity:1" />
+   <stop stop-color="#99cbfe" offset="1" id="back1-project7-stop1067" />
+  </linearGradient>
+  <linearGradient id="back1-project7-linearGradient1643">
+   <stop stop-color="#ccccf2" offset="0" id="back1-project7-stop2" />
+   <stop stop-color="#ccf" offset="1" id="back1-project7-stop4" />
+  </linearGradient>
+  <linearGradient id="back1-project7-linearGradient1633">
+   <stop stop-color="#9fa0ff" offset="0" id="back1-project7-stop7" />
+   <stop stop-color="#cbcaff" offset="1" id="back1-project7-stop9" />
+  </linearGradient>
+  <linearGradient id="back1-project7-linearGradient861">
+   <stop stop-color="#9cf" offset="0" id="back1-project7-stop17" />
+   <stop stop-color="#fff" offset="1" id="back1-project7-stop19" />
+  </linearGradient>
+  <linearGradient id="back1-project7-linearGradient2219" x1="7.1350493" x2="-18.714693" y1="-3.594207" y2="-3.594207" gradientTransform="matrix(0.54159149,0,0,0.54159149,10.635718,3.946592)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#333367" offset="0" id="back1-project7-stop36" />
+   <stop stop-color="#039" offset="1" id="back1-project7-stop38" />
+  </linearGradient>
+  <linearGradient id="back1-project7-linearGradient2227" x1="-14.492869" x2="9.5104618" y1="-2.3897865" y2="-2.3897865" gradientTransform="matrix(0.54159149,0,0,0.54159149,9.3492148,3.794288)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#0082d6" offset="0" id="back1-project7-stop41" />
+   <stop stop-color="#00359a" offset="1" id="back1-project7-stop43" />
+  </linearGradient>
+  <linearGradient id="back1-project7-linearGradient2235" x1="7.578917" x2="-17.347172" y1="23.684523" y2="4.2975645" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.8952491,1.6724339)" gradientUnits="userSpaceOnUse" xlink:href="#back1-project7-linearGradient1069" />
+  <linearGradient id="back1-project7-linearGradient2243" x1="7.6646309" x2="-14.491892" y1="17.954004" gradientTransform="matrix(0.54160123,0,0,0.54160123,9.3488265,3.7760896)" gradientUnits="userSpaceOnUse" xlink:href="#back1-project7-linearGradient861" y2="1.3366114" />
+  <linearGradient id="back1-project7-linearGradient1848-0-9-5" x1="8.6536722" x2="8.6536722" y1="1.1441739" y2="13.073792" gradientTransform="matrix(0.67059983,0,0,0.67059983,7.696849,3.7327172)" gradientUnits="userSpaceOnUse" xlink:href="#back1-project7-linearGradient1633" />
+  <linearGradient id="back1-project7-linearGradient1850-2-8-9" x1="0.13229001" x2="16.961781" y1="11.316" y2="11.315971" gradientTransform="matrix(0.67059983,0,0,0.67059983,1.1254325,5.9115117)" gradientUnits="userSpaceOnUse" xlink:href="#back1-project7-linearGradient1643" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 0.5 1 A 0.5 0.5 0 0 0 -5.036e-05 1.5 L -5.036e-05 3.5 L -5.036e-05 14.5 A 0.5 0.5 0 0 0 0.5 15 L 14.499 15 A 0.5 0.5 0 0 0 14.999 14.5 L 14.999 3.5 L 14.999 1.5 A 0.5 0.5 0 0 0 14.499 1 L 0.5 1 z " transform="translate(6.4221,7.0000) scale(0.85551,0.85551) translate(-7.5067,-8.0000)" />
+  </clipPath>
+  <linearGradient id="front2-add9-linearGradient855">
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="0" id="front2-add9-stop853" />
+   <stop id="front2-add9-stop924" offset="0.36911553" style="stop-color:#99ff66;stop-opacity:1" />
+   <stop style="stop-color:#009900;stop-opacity:1" offset="1" id="front2-add9-stop851" />
+  </linearGradient>
+  <radialGradient gradientTransform="matrix(-0.02181737,6.9874125,-6.9655578,-0.02174898,727.27302,-565.41201)" gradientUnits="userSpaceOnUse" r="1.5875" fy="90.472618" fx="94.334854" cy="90.472618" cx="94.334854" id="front2-add9-radialGradient920" xlink:href="#front2-add9-linearGradient855" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.4221,7.0000) scale(0.85551,0.85551) translate(-7.5067,-8.0000)">
+     <path d="m 14.5,3.5 v 11 h -14 v -11 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     <path d="m 0.5,1.5 h 14 v 2 h -14 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0000,10.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
+     <g transform="translate(-91.93755,-88.636871)">
+      <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-project">
+   <g transform="translate(6.4221,7.0000) scale(0.85551,0.85551) translate(-7.5067,-8.0000)">
+    <path d="m 14.5,3.5 v 11 h -14 v -11 z" fill="url(#back1-project7-linearGradient2243)" stroke="url(#back1-project7-linearGradient2235)" stroke-linecap="round" stroke-linejoin="round" id="back1-project7-path77" style="fill:url(#back1-project7-linearGradient2243);stroke:url(#back1-project7-linearGradient2235);stroke-width:1;stroke-dasharray:none" />
+    <path d="m 13.5,4 v 9" fill="none" stroke="url(#back1-project7-linearGradient1848-0-9-5)" id="back1-project7-path79" style="stroke:url(#back1-project7-linearGradient1848-0-9-5);stroke-width:1;stroke-dasharray:none" />
+    <path d="M 13,13.5 H 1" fill="none" stroke="url(#back1-project7-linearGradient1850-2-8-9)" id="back1-project7-path81" style="stroke:url(#back1-project7-linearGradient1850-2-8-9);stroke-width:1;stroke-dasharray:none" />
+    <path d="m 0.5,1.5 h 14 v 2 h -14 z" fill="url(#back1-project7-linearGradient2227)" stroke="url(#back1-project7-linearGradient2219)" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.357139" id="back1-project7-path85" style="fill:url(#back1-project7-linearGradient2227);stroke:url(#back1-project7-linearGradient2219);stroke-width:1;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 97.937 90.637 L 97.937 94.636 L 93.938 94.636 L 93.938 98.638 L 97.937 98.638 L 97.937 102.637 L 101.939 102.634 L 101.939 98.638 L 105.938 98.638 L 105.938 94.636 L 101.939 94.636 L 101.939 90.637 L 97.937 90.637 z " transform="translate(0.5,0.4) translate(11.0000,10.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000) translate(-91.93755,-88.636871)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front2-add">
+   <g transform="translate(11.0000,10.0000) scale(0.66667,0.66667) translate(-8.0000,-8.0000)">
+    <g transform="translate(-91.93755,-88.636871)" id="front2-add9-layer1">
+     <path d="m 98.437754,91.136871 2e-4,3.999512 -4.000404,8.95e-4 v 2.999593 l 4.000404,-8.95e-4 -4.04e-4,4.000894 2.9996,-0.001 4e-4,-3.999404 4,4.05e-4 v -2.999593 l -4,-4.07e-4 -2e-4,-4 z" style="fill:url(#front2-add9-radialGradient920);fill-opacity:1;stroke:#006600;stroke-width:1;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front2-add9-rect849" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

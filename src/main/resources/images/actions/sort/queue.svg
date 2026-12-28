@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/sort/queue.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="whole-blur" x="-0.1617" y="-0.1347" width="1.3234" height="1.2695">
+   <feGaussianBlur stdDeviation="0.8422" />
+  </filter>
+  <linearGradient id="whole9-linearGradient1236">
+   <stop style="stop-color:#384b94;stop-opacity:1" offset="0" id="whole9-stop1232" />
+   <stop style="stop-color:#1070cf;stop-opacity:1" offset="1" id="whole9-stop1234" />
+  </linearGradient>
+  <linearGradient id="whole9-linearGradient1230">
+   <stop id="whole9-stop1226" offset="0" style="stop-color:#65a6e7;stop-opacity:1" />
+   <stop id="whole9-stop1228" offset="1" style="stop-color:#aee3fd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(0.93712744,0,0,1.0007239,84.233577,-20.010515)" gradientUnits="userSpaceOnUse" y2="64.074196" x2="29.212692" y1="96.885063" x1="158.7334" id="whole9-linearGradient3213-36-7-7" xlink:href="#whole9-linearGradient1230" />
+  <linearGradient gradientTransform="matrix(0.93712744,0,0,1.0007239,84.233577,-20.010515)" gradientUnits="userSpaceOnUse" y2="67.848541" x2="31.564651" y1="94.267807" x1="153.9518" id="whole9-linearGradient3205-2-0-8" xlink:href="#whole9-linearGradient1236" />
+  <linearGradient xlink:href="#whole9-linearGradient1230" id="whole9-linearGradient3213-36-7-6-75" x1="158.7334" y1="96.885063" x2="29.212692" y2="64.074196" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.93712744,0,0,1.0007239,84.233577,46.085465)" />
+  <linearGradient xlink:href="#whole9-linearGradient1236" id="whole9-linearGradient3205-2-0-5-3" x1="153.9518" y1="94.267807" x2="31.564651" y2="67.848541" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.93712744,0,0,1.0007239,84.233577,46.085465)" />
+  <linearGradient gradientTransform="matrix(0.93712744,0,0,1.0007239,84.233577,112.18144)" gradientUnits="userSpaceOnUse" y2="64.074196" x2="29.212692" y1="96.885063" x1="158.7334" id="whole9-linearGradient3213-36-7-6-7-8" xlink:href="#whole9-linearGradient1230" />
+  <linearGradient gradientTransform="matrix(0.93712744,0,0,1.0007239,84.233577,112.18144)" gradientUnits="userSpaceOnUse" y2="67.848541" x2="31.564651" y1="94.267807" x1="153.9518" id="whole9-linearGradient3205-2-0-5-2-8" xlink:href="#whole9-linearGradient1236" />
+ </defs>
+ <g id="whole-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#whole-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.05859,0.05859) translate(-132.6933,-128.0000)">
+   <g transform="translate(-0.28891813,-37.434339)">
+    <rect rx="6.6095982" ry="6.6095982" width="132.19196" height="40.935112" x="105" y="40" style="fill:#000000;stroke:#000000;stroke-width:5.1203;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <rect rx="6.6095982" ry="6.6095982" width="132.19196" height="40.935112" x="105" y="172.19196" style="fill:#000000;stroke:#000000;stroke-width:5.1203;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <rect y="106.09598" x="105" height="40.935112" width="132.19196" ry="6.6095982" rx="6.6095982" style="fill:#000000;stroke:#000000;stroke-width:5.1203;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+   <path d="m 27.130272,13.690189 c 0,0 9.778168,146.655221 89.190068,148.090451 v -39.33656 l 62.93848,66.87213 -62.93848,66.87214 V 216.8518 C 10.606153,216.20296 27.130272,13.690189 27.130272,13.690189 Z" style="fill:#000000;stroke-width:16.4188px;stroke-linejoin:miter;stroke-linecap:butt" />
+  </g>
+ </g>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.05859,0.05859) translate(-132.6933,-128.0000)">
+   <g transform="translate(-0.28891813,-37.434339)" id="whole9-g2235">
+    <rect rx="6.6095982" ry="6.6095982" style="fill:url(#whole9-linearGradient3213-36-7-7);fill-opacity:1;fill-rule:evenodd;stroke:url(#whole9-linearGradient3205-2-0-8);stroke-width:5.1203;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="whole9-rect3197-8-7-3" width="132.19196" height="40.935112" x="105" y="40" />
+    <rect rx="6.6095982" ry="6.6095982" style="fill:url(#whole9-linearGradient3213-36-7-6-7-8);fill-opacity:1;fill-rule:evenodd;stroke:url(#whole9-linearGradient3205-2-0-5-2-8);stroke-width:5.1203;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="whole9-rect3197-8-7-8-2-1" width="132.19196" height="40.935112" x="105" y="172.19196" />
+    <rect y="106.09598" x="105" height="40.935112" width="132.19196" id="whole9-rect3197-8-7-8-9" style="fill:url(#whole9-linearGradient3213-36-7-6-75);fill-opacity:1;fill-rule:evenodd;stroke:url(#whole9-linearGradient3205-2-0-5-3);stroke-width:5.1203;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:11.1;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" ry="6.6095982" rx="6.6095982" />
+   </g>
+   <path style="fill:#019901;fill-opacity:1;stroke:none;stroke-width:16.4188px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 27.130272,13.690189 c 0,0 9.778168,146.655221 89.190068,148.090451 v -39.33656 l 62.93848,66.87213 -62.93848,66.87214 V 216.8518 C 10.606153,216.20296 27.130272,13.690189 27.130272,13.690189 Z" id="whole9-path880" />
+  </g>
+ </g>
+</svg>

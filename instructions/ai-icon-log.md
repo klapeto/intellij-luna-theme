@@ -31,6 +31,45 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D32, AI Assistant 1 of 5: 9 icons, 37 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D32"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/robot`, `objects/leaf`, `actions/code/git-add`, `project-add`, `actions/comment/comment-lock`, `actions/text/text-compact`, `mime/schema-add`.
+- **Pictures the sister already had, 2:** `actions/sort/queue`, `actions/text/format-indent-less`.
+- **Based on:** each SVG names its source. `queue` has no 16 px drawing in the sister, so it was laid out here from the large one.
+- **Shadows:** none under lines and the git nodes. Blurred internal shadow under the plus and the lock, crisp blue on the schema page.
+- **Choices:** the assistant is the chat balloon, as before, blocked with a lock. An agent is a robot. The protocol ACP shows the plug, like MCP. Mac and Windows desktop share the monitor. Normal, highlighted and disabled versions share one picture, also the two dimmed folders. Data Wrangler shows the table without its letter.
+- **Left out:** the logos of Air, Claude, Cursor, GitHub Copilot, VS Code and Windsurf, 8 paths.
+- **Mapped:**
+  - `actions/code/bulb-wand`: `/icons/fixQueryProblems.svg`
+  - `actions/code/git-add`: `/icons/addToGit.svg`
+  - `actions/code/project-add`: `/icons/addProject.svg`
+  - `actions/comment/comment-lock`: `/icons/aiAssistantBlocked.svg`
+  - `actions/im/chat`: `/icons/assistantResponse.svg`, `/icons/chatToolWindowClosed.svg`, `/icons/chatToolWindowOpened.svg`, `/icons/codeNoteComment.svg`
+  - `actions/navigation/down-right`: `/icons/branch.svg`
+  - `actions/navigation/expand`: `/icons/chevronAccent.svg`, `/icons/chevronDisabled.svg`
+  - `actions/network/connected`: `/icons/acp.svg`
+  - `actions/player/waveform`: `/icons/embeds/audio.svg`
+  - `actions/sort/queue`: `/icons/addToQueueButtonAccent.svg`, `/icons/addToQueueButtonDisabled.svg`, `/icons/addToQueueMenuItem.svg`
+  - `actions/table/table`: `/icons/dataWrangler.svg`, `/icons/embeds/csv.svg`
+  - `actions/text/format-indent-less`: `/icons/expui/applyCode.svg`
+  - `actions/text/text-compact`: `/icons/contextCompaction.svg`
+  - `actions/view/view-hidden`: `/icons/expui/dismiss.svg`
+  - `devices/camera-video`: `/icons/embeds/video.svg`
+  - `devices/monitor`: `/icons/desktop_mac.svg`, `/icons/desktop_windows.svg`
+  - `emblems/checkmark`: `/icons/doneState.svg`
+  - `mime/document`: `/icons/featureDocs.svg`, `/icons/login/featureDocs.svg`, `/icons/expui/login/featureDocs.svg`
+  - `mime/schema-add`: `/icons/attachSchema.svg`
+  - `network/cloud`: `/icons/cloud.svg`
+  - `objects/leaf`: `/icons/ecoMode.svg`
+  - `objects/robot`: `/icons/agent.svg`, `/icons/agentSetup/agentSetup.svg`
+  - `places/folder-grey`: `/icons/folders/folderDimmed.svg`, `/icons/folders/folderOpenedDimmed.svg`
+  - `status/security/security-medium`: `/icons/bypassPermissionsWarning.svg`
+  - `actions/navigation/exit`: `/resharper/AIChat/Dismiss12.svg`, a cross in the IDE, although `dismiss` elsewhere is a crossed-out eye
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D31, file transfer, XML and callouts: 8 icons, 47 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/robot.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back7-metal" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#c8cede;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8088a8;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back7-visor" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#003399;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="back7-knob" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="7" y="2" width="1" height="2.5" rx="0" style="fill:#000000" />
+   <path d="M6.0 1.5 a1.5 1.5 0 1 0 3.0 0 a1.5 1.5 0 1 0 -3.0 0 z" style="fill:#000000;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0" y="6" width="2" height="4" rx="0.5" style="fill:#000000" />
+   <rect x="13" y="6" width="2" height="4" rx="0.5" style="fill:#000000" />
+   <path d="M3.5 14.5 V14 Q3.5 12.5 5 12.5 H10 Q11.5 12.5 11.5 14 V14.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1.5" y="4.5" width="12" height="7" rx="1.5" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back7-robot">
+   <rect x="7" y="2" width="1" height="2.5" rx="0" style="fill:#4a5070" />
+   <path d="M6.0 1.5 a1.5 1.5 0 1 0 3.0 0 a1.5 1.5 0 1 0 -3.0 0 z" style="fill:url(#back7-knob);stroke:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0" y="6" width="2" height="4" rx="0.5" style="fill:#4a5070" />
+   <rect x="13" y="6" width="2" height="4" rx="0.5" style="fill:#4a5070" />
+   <path d="M3.5 14.5 V14 Q3.5 12.5 5 12.5 H10 Q11.5 12.5 11.5 14 V14.5 z" style="fill:url(#back7-metal);stroke:#4a5070;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1.5" y="4.5" width="12" height="7" rx="1.5" style="fill:url(#back7-metal);stroke:#4a5070;stroke-width:1" />
+   <rect x="3" y="6" width="9" height="4" rx="1" style="fill:url(#back7-visor)" />
+   <rect x="4" y="7" width="2" height="2" rx="0.4" style="fill:#ffee66" />
+   <rect x="9" y="7" width="2" height="2" rx="0.4" style="fill:#ffee66" />
+  </g>
+ </g>
+</svg>
