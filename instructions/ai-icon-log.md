@@ -31,6 +31,17 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — refresh-arrows and its two variants: no shadow on the arrows — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "the refresh arrows need the same shadow treatment as with localization letters"
+- **Changed:** `actions/refresh/refresh-arrows`, `refresh-arrows-warning`, `refresh-arrows-error`. The green arrows have no shadow any more; it filled the gap between them. The signs keep their outer shadow, but cast none on the arrows.
+- **Based on:** the two variants were changed in the sister first, see its log of the same day. `refresh-arrows` comes from the maintainer's `actions/refresh/refresh`, which was not changed.
+- **Not changed:** icons where the arrows are a small sign on a solid object, such as `refresh`, `method-recursive` and `emblems/refresh-mark`; there the shadow separates them from it.
+- **Mapped:** no change.
+- **Verification:** compared before and after at 16 and 32 px; side by side with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D59, ReSharper common, inspections and services 9 of 11: 4 icons, 61 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

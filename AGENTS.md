@@ -122,7 +122,7 @@ There are two kinds. Don't mix them up:
 the icon** (sister rules, section 7.3). At 16 px that means icons made of:
 
 - thin lines, dashes or line arrows, and rows of text lines (`step-out`, `text-wrap`)
-- flat letters and signs (`regex`, `grammar-inspection`, `character-set`)
+- flat letters and signs (`regex`, `grammar-inspection`, `character-set`, `refresh-arrows`)
 - small nodes joined by black lines (`git`, `merge`)
 
 Treat a family alike: all icons in `actions/step/` have none. Solid objects (a
