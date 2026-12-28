@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/network/cloud-error.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1445" y="-0.1496" width="1.2889" height="1.2993">
+   <feGaussianBlur stdDeviation="0.8728" />
+  </filter>
+  <linearGradient id="back7-cloud19-linearGradient95909">
+   <stop style="stop-color:#c6c8c7;stop-opacity:1" offset="0" id="back7-cloud19-stop95905" />
+   <stop style="stop-color:#8c8c8c;stop-opacity:1;" offset="1" id="back7-cloud19-stop95907" />
+  </linearGradient>
+  <linearGradient id="back7-cloud19-linearGradient82462">
+   <stop style="stop-color:#e7e8eb;stop-opacity:1" offset="0" id="back7-cloud19-stop82456" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:1" offset="0.40000001" id="back7-cloud19-stop82458" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:0.02971155" offset="1" id="back7-cloud19-stop82460" />
+  </linearGradient>
+  <linearGradient id="back7-cloud19-linearGradient51552">
+   <stop style="stop-color:#e7e8eb;stop-opacity:1" offset="0" id="back7-cloud19-stop51546" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:1" offset="0.52030897" id="back7-cloud19-stop51548" />
+   <stop style="stop-color:#e4e7e9;stop-opacity:0.02971155" offset="1" id="back7-cloud19-stop51550" />
+  </linearGradient>
+  <linearGradient id="back7-cloud19-linearGradient35988">
+   <stop style="stop-color:#edeef3;stop-opacity:0.03074069" offset="0" id="back7-cloud19-stop35984" />
+   <stop style="stop-color:#d8dadd;stop-opacity:0.33944157" offset="0.50000155" id="back7-cloud19-stop46258" />
+   <stop style="stop-color:#c4c7c7;stop-opacity:1" offset="1" id="back7-cloud19-stop35986" />
+  </linearGradient>
+  <radialGradient xlink:href="#back7-cloud19-linearGradient35988" id="back7-cloud19-radialGradient35990" cx="-132.21642" cy="170.82607" fx="-132.21642" fy="170.82607" r="9.4543056" gradientTransform="matrix(-0.03684655,0.34203388,-0.82495504,-0.08887057,3.8356972,230.45155)" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#back7-cloud19-linearGradient51552" id="back7-cloud19-radialGradient46681" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.07212281,0.56290708,-0.50447349,-0.06463597,-54.609334,259.00527)" cx="-147.12257" cy="170.57724" fx="-147.12257" fy="170.57724" r="9.4543056" />
+  <radialGradient xlink:href="#back7-cloud19-linearGradient82462" id="back7-cloud19-radialGradient82264" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-0.12607325,-0.18133952,0.71657331,-0.49818559,-249.21411,216.53399)" cx="-146.41907" cy="152.64612" fx="-146.41907" fy="152.64612" r="9.4543056" />
+  <linearGradient xlink:href="#back7-cloud19-linearGradient95909" id="back7-cloud19-linearGradient95911" x1="-138.14404" y1="168.90457" x2="-125.18527" y2="173.68549" gradientUnits="userSpaceOnUse" />
+  <filter style="color-interpolation-filters:sRGB" id="back7-cloud19-filter1" x="-0.14475684" y="-0.22066098" width="1.2888126" height="1.441037">
+   <feGaussianBlur stdDeviation="0.9602756" id="back7-cloud19-feGaussianBlur1" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M -128.27 161.885 C -128.376 161.883 -128.48 161.884 -128.585 161.89 C -130.961 162.04 -133.041 164.338 -132.709 166.716 C -134.969 167.084 -137.028 168.542 -137.478 170.391 C -137.716 171.366 -137.433 172.438 -136.509 173.269 C -135.586 174.101 -134.07 174.733 -131.78 175.085 C -130.619 175.264 -128.794 175.312 -126.932 174.815 C -125.128 174.333 -123.304 173.281 -122.11 171.366 C -120.155 170.661 -118.913 169.848 -118.274 168.956 C -117.623 168.048 -117.664 167.001 -118.248 166.259 C -118.831 165.516 -119.85 165.032 -121.103 164.85 C -122.225 164.687 -123.557 164.826 -124.95 165.252 C -124.934 165.047 -124.801 164.863 -124.828 164.655 C -124.922 163.917 -125.334 163.192 -126.108 162.624 C -126.789 162.124 -127.532 161.898 -128.27 161.885 z " transform="translate(7.4500,5.5818) scale(0.28830,0.28830) translate(-23.7600,-24.0800) translate(-12.567709) matrix(2.3278959,0,0,2.3278959,332.79137,-368.35825)" />
+  </clipPath>
+  <linearGradient id="front8-error20-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="front8-error20-stop1047" />
+   <stop id="front8-error20-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="front8-error20-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="front8-error20-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#front8-error20-linearGradient1053" id="front8-error20-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.4500,5.5818) scale(0.28830,0.28830) translate(-23.7600,-24.0800)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(2.3278959,0,0,2.3278959,332.79137,-368.35825)" style="stroke-width:0.874271;stroke-dasharray:none">
+       <path d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" style="fill:#000000;stroke-width:0.874271;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" style="fill:none;stroke:#000000;stroke-width:0.874271;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+       <circle cx="135.4584" cy="119.19077" r="100.98163" style="fill:#000000;stroke-width:25.196;stroke-linecap:round;fill-rule:evenodd" />
+       <clipPath>
+        <use xlink:href="#front8-error20-path855" style="fill:#000000" />
+       </clipPath>
+       <path d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" style="fill:#000000;stroke-width:190.545;stroke-linecap:round;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back7-cloud">
+   <g transform="translate(7.4500,5.5818) scale(0.28830,0.28830) translate(-23.7600,-24.0800)">
+    <g transform="translate(-12.567709)" id="back7-cloud19-layer1">
+     <g id="back7-cloud19-g95436" transform="matrix(2.3278959,0,0,2.3278959,332.79137,-368.35825)" style="stroke-width:0.874271;stroke-miterlimit:4;stroke-dasharray:none">
+      <path style="opacity:1;fill:#edeef3;fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="back7-cloud19-path35944" />
+      <path style="opacity:1;fill:url(#back7-cloud19-radialGradient35990);fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="back7-cloud19-path35982" />
+      <path style="opacity:1;fill:url(#back7-cloud19-radialGradient46681);fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="back7-cloud19-path46660" />
+      <path style="opacity:1;fill:url(#back7-cloud19-radialGradient82264);fill-opacity:1;stroke:none;stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="back7-cloud19-path82243" />
+      <path style="opacity:1;fill:none;fill-opacity:1;stroke:url(#back7-cloud19-linearGradient95911);stroke-width:0.874271;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;filter:url(#back7-cloud19-filter1)" d="m -125.28069,165.77459 c 6.03442,-2.16722 10.82283,2.43596 2.93248,5.22343 -2.23951,3.83676 -7.15982,3.99436 -9.36553,3.65516 -8.96028,-1.37794 -5.07644,-7.16663 -0.61105,-7.63299 -0.79802,-2.93462 3.17975,-6.08667 5.95903,-4.04441 2.77928,2.04226 -0.29239,5.54751 -1.77264,6.02917" id="back7-cloud19-path1293" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 133.564 -0.001 A 121 121 0 0 0 12.567 120.996 A 121 121 0 0 0 133.564 241.993 A 121 121 0 0 0 254.561 120.996 A 121 121 0 0 0 133.564 -0.001 z " transform="translate(0.5,0.4) translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200) translate(-12.567709) matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front8-error">
+   <g transform="translate(10.7500,10.7500) scale(0.18872,0.18872) translate(-22.5200,-22.5200)">
+    <g id="front8-error20-layer1" transform="translate(-12.567709)">
+     <g id="front8-error20-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+      <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="front8-error20-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+      <clipPath id="front8-error20-shadow-clip1">
+       <use xlink:href="#front8-error20-path855" />
+      </clipPath>
+      <g clip-path="url(#front8-error20-shadow-clip1)" />
+      <path id="front8-error20-path884-4" style="fill:url(#front8-error20-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

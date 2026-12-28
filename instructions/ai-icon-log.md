@@ -31,6 +31,44 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D30, security levels, timers and text style: 9 icons, 55 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D30"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `status/security/security-info`, `security-unknown`, `actions/run/profile-stop`, `actions/text/style-error`, `style-warning`, `style-suggestion`, `network/cloud-error`.
+- **Pictures the sister already had, 2:** `status/security/security-medium`, `security-low`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under the squiggles. Blurred internal shadow under the sign of the new ones; the two older shields have none in the sister either.
+- **Choices:** severity shields show a sign instead of the letters H, M and L: red cross for high, warning sign for medium, "i" for low, check mark for safe, question mark for unchecked. The outlined ones look the same as the filled ones. Starting a timer shares `profile`. PostCSS shows the CSS page and Pug, like Jade, the HTML page.
+- **Left out:** the logos of Qodana, Redoc and Swagger, 3 paths.
+- **Mapped:**
+  - `actions/code/method-overridden`: `/icons/partiallyOverridden.svg`
+  - `actions/code/method-overriding`: `/icons/partiallyOverriding.svg`
+  - `actions/code/property`: `/icons/property.svg`, `/icons.css/property.svg`, `/icons/css/property.svg`
+  - `actions/favourites/favourites`: `/icons/relevantProposal.svg`, `/icons/expui/relevantProposal.svg`
+  - `actions/file/document-analyze`: `/icons/sarif.svg`, `/icons/newui/sarif.svg`
+  - `actions/file/store-document`: `/icons/savedContext.svg`
+  - `actions/navigation/move-down`: `/icons/proposalDown.svg`, `/icons/expui/proposalDown.svg`
+  - `actions/navigation/move-up`: `/icons/proposalUp.svg`, `/icons/expui/proposalUp.svg`
+  - `actions/run/profile`: `/icons/startTimer.svg`, `/icons/expui/startTimer.svg`
+  - `actions/run/profile-stop`: `/icons/stopTimer.svg`, `/icons/expui/stopTimer.svg`
+  - `actions/selection/text-in-selection`: `/icons/searchInBlock.svg`
+  - `actions/text/hash-sign`: `/icons/sharp.svg`
+  - `actions/text/style-error`: `/icons/styleError.svg`
+  - `actions/text/style-suggestion`: `/icons/StyleSuggestion.svg`, `/icons/styleSuggestion.svg`
+  - `actions/text/style-warning`: `/icons/styleWarning.svg`
+  - `apps/remote-desktop`: `/icons/remoteDevelopment.svg`, `/icons/remoteDevelopment_20.svg`
+  - `mime/css`: `/icons/postcss.svg`
+  - `mime/html`: `/icons/pug.svg`
+  - `network/cloud-error`: `/icons/stroke/GrazieCloudError.svg`
+  - `status/security/security-high`: `/icons/expui/severity-empty/safeAllTreeOutline.svg`, `/icons/expui/severity/safeAll.svg`, `/icons/expui/severity/safeAllTree.svg`, `/icons/expui/status/noIssuesFound.svg`
+  - `status/security/security-info`: `/icons/severity-empty/lowall_tree_outline.svg`, `/icons/expui/severity-empty/lowAllTreeOutline.svg`, `/icons/severity/lowall.svg`, `/icons/expui/severity/lowAll.svg`, `/icons/severity/lowall_tree.svg`, `/icons/expui/severity/lowAllTree.svg`
+  - `status/security/security-low`: `/icons/severity-empty/highall_tree_outline.svg`, `/icons/expui/severity-empty/highAllTreeOutline.svg`, `/icons/severity/highall.svg`, `/icons/expui/severity/highAll.svg`, `/icons/severity/highall_tree.svg`, `/icons/expui/severity/highAllTree.svg`, `/icons/expui/status/issuesFound.svg`
+  - `status/security/security-medium`: `/icons/severity-empty/medall_tree_outline.svg`, `/icons/expui/severity-empty/mediumAllTreeOutline.svg`, `/icons/severity/medall.svg`, `/icons/expui/severity/mediumAll.svg`, `/icons/severity/medall_tree.svg`, `/icons/expui/severity/mediumAllTree.svg`
+  - `status/security/security-unknown`: `/icons/expui/severity-empty/uncheckedAllTreeOutline.svg`, `/icons/expui/severity/uncheckedAll.svg`, `/icons/expui/severity/uncheckedAllTree.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D29, severities, alerts, links and templates: 11 icons, 50 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

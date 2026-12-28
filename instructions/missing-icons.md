@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 917 icons for 3670 IDE paths. The number of D designs is an upper limit: many
+Already done: 926 icons for 3725 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of Qodana, Redoc and Swagger | 3 |
 | Logo of OpenRewrite | 1 |
 | Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
 | Logos of tSQLt and utPLSQL | 2 |
@@ -127,7 +128,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D27 (done) | Terminal, web, markup and built-in tools (1 of 5) | 34 | 51 |
 | D28 (done) | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
 | D29 (done) | Terminal, web, markup and built-in tools (3 of 5) | 38 | 50 |
-| D30 | Terminal, web, markup and built-in tools (4 of 5) | 39 | 58 |
+| D30 (done) | Terminal, web, markup and built-in tools (4 of 5) | 36 | 55 |
 | D31 | Terminal, web, markup and built-in tools (5 of 5) | 39 | 53 |
 | D32 | AI Assistant and Air (1 of 5) | 40 | 45 |
 | D33 | AI Assistant and Air (2 of 5) | 41 | 51 |
@@ -1328,45 +1329,42 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D30: Terminal, web, markup and built-in tools (4 of 5)
 
-- [ ] `/icons/partiallyOverridden.svg` (12×12)
-- [ ] `/icons/partiallyOverriding.svg` (12×12)
-- [ ] `/icons/postcss.svg`
-- [ ] `/icons/property.svg`; same name: `/icons.css/property.svg`, `/icons/css/property.svg`
-- [ ] `/icons/proposalDown.svg`; also: `/icons/expui/proposalDown.svg`
-- [ ] `/icons/proposalUp.svg`; also: `/icons/expui/proposalUp.svg`
-- [ ] `/icons/pug.svg`
-- [ ] `/icons/qodana.svg`
-- [ ] `/icons/redoc.svg`
-- [ ] `/icons/relevantProposal.svg`; also: `/icons/expui/relevantProposal.svg`
-- [ ] `/icons/remoteDevelopment.svg`; same name: `/icons/remoteDevelopment_20.svg`
-- [ ] `/icons/sarif.svg`; also: `/icons/newui/sarif.svg`
-- [ ] `/icons/savedContext.svg`
-- [ ] `/icons/searchInBlock.svg`
-- [ ] `/icons/severity-empty/highall_tree_outline.svg` (16×17); also: `/icons/expui/severity-empty/highAllTreeOutline.svg`
-- [ ] `/icons/severity-empty/lowall_tree_outline.svg` (16×17); also: `/icons/expui/severity-empty/lowAllTreeOutline.svg`
-- [ ] `/icons/severity-empty/medall_tree_outline.svg` (16×17); also: `/icons/expui/severity-empty/mediumAllTreeOutline.svg`
-- [ ] `/icons/expui/severity-empty/safeAllTreeOutline.svg`
-- [ ] `/icons/expui/severity-empty/uncheckedAllTreeOutline.svg`
-- [ ] `/icons/severity/highall.svg` (23×23); also: `/icons/expui/severity/highAll.svg`
-- [ ] `/icons/severity/highall_tree.svg`; also: `/icons/expui/severity/highAllTree.svg`
-- [ ] `/icons/severity/lowall.svg` (23×23); also: `/icons/expui/severity/lowAll.svg`
-- [ ] `/icons/severity/lowall_tree.svg`; also: `/icons/expui/severity/lowAllTree.svg`
-- [ ] `/icons/severity/medall.svg` (23×23); also: `/icons/expui/severity/mediumAll.svg`
-- [ ] `/icons/severity/medall_tree.svg`; also: `/icons/expui/severity/mediumAllTree.svg`
-- [ ] `/icons/expui/severity/safeAll.svg` (24×24)
-- [ ] `/icons/expui/severity/safeAllTree.svg`
-- [ ] `/icons/expui/severity/uncheckedAll.svg` (24×24)
-- [ ] `/icons/expui/severity/uncheckedAllTree.svg`
-- [ ] `/icons/sharp.svg` (14×14)
-- [ ] `/icons/startTimer.svg`; also: `/icons/expui/startTimer.svg`
-- [ ] `/icons/expui/status/issuesFound.svg`
-- [ ] `/icons/expui/status/noIssuesFound.svg`
-- [ ] `/icons/stopTimer.svg`; also: `/icons/expui/stopTimer.svg`
-- [ ] `/icons/stroke/GrazieCloudError.svg`
-- [ ] `/icons/styleError.svg`
-- [ ] `/icons/StyleSuggestion.svg`; also: `/icons/styleSuggestion.svg`
-- [ ] `/icons/styleWarning.svg`
-- [ ] `/icons/swagger.svg`
+- [x] `/icons/partiallyOverridden.svg` (12×12)
+- [x] `/icons/partiallyOverriding.svg` (12×12)
+- [x] `/icons/postcss.svg`
+- [x] `/icons/property.svg`; same name: `/icons.css/property.svg`, `/icons/css/property.svg`
+- [x] `/icons/proposalDown.svg`; also: `/icons/expui/proposalDown.svg`
+- [x] `/icons/proposalUp.svg`; also: `/icons/expui/proposalUp.svg`
+- [x] `/icons/pug.svg`
+- [x] `/icons/relevantProposal.svg`; also: `/icons/expui/relevantProposal.svg`
+- [x] `/icons/remoteDevelopment.svg`; same name: `/icons/remoteDevelopment_20.svg`
+- [x] `/icons/sarif.svg`; also: `/icons/newui/sarif.svg`
+- [x] `/icons/savedContext.svg`
+- [x] `/icons/searchInBlock.svg`
+- [x] `/icons/severity-empty/highall_tree_outline.svg` (16×17); also: `/icons/expui/severity-empty/highAllTreeOutline.svg`
+- [x] `/icons/severity-empty/lowall_tree_outline.svg` (16×17); also: `/icons/expui/severity-empty/lowAllTreeOutline.svg`
+- [x] `/icons/severity-empty/medall_tree_outline.svg` (16×17); also: `/icons/expui/severity-empty/mediumAllTreeOutline.svg`
+- [x] `/icons/expui/severity-empty/safeAllTreeOutline.svg`
+- [x] `/icons/expui/severity-empty/uncheckedAllTreeOutline.svg`
+- [x] `/icons/severity/highall.svg` (23×23); also: `/icons/expui/severity/highAll.svg`
+- [x] `/icons/severity/highall_tree.svg`; also: `/icons/expui/severity/highAllTree.svg`
+- [x] `/icons/severity/lowall.svg` (23×23); also: `/icons/expui/severity/lowAll.svg`
+- [x] `/icons/severity/lowall_tree.svg`; also: `/icons/expui/severity/lowAllTree.svg`
+- [x] `/icons/severity/medall.svg` (23×23); also: `/icons/expui/severity/mediumAll.svg`
+- [x] `/icons/severity/medall_tree.svg`; also: `/icons/expui/severity/mediumAllTree.svg`
+- [x] `/icons/expui/severity/safeAll.svg` (24×24)
+- [x] `/icons/expui/severity/safeAllTree.svg`
+- [x] `/icons/expui/severity/uncheckedAll.svg` (24×24)
+- [x] `/icons/expui/severity/uncheckedAllTree.svg`
+- [x] `/icons/sharp.svg` (14×14)
+- [x] `/icons/startTimer.svg`; also: `/icons/expui/startTimer.svg`
+- [x] `/icons/expui/status/issuesFound.svg`
+- [x] `/icons/expui/status/noIssuesFound.svg`
+- [x] `/icons/stopTimer.svg`; also: `/icons/expui/stopTimer.svg`
+- [x] `/icons/stroke/GrazieCloudError.svg`
+- [x] `/icons/styleError.svg`
+- [x] `/icons/StyleSuggestion.svg`; also: `/icons/styleSuggestion.svg`
+- [x] `/icons/styleWarning.svg`
 
 ## D31: Terminal, web, markup and built-in tools (5 of 5)
 
