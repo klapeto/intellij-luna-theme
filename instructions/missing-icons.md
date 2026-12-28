@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1205 icons for 5276 IDE paths. The number of D designs is an upper limit: many
+Already done: 1210 icons for 5330 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -165,7 +165,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D52 (done) | ReSharper: common, inspections and services (2 of 11) | 40 | 61 |
 | D53 (done) | ReSharper: common, inspections and services (3 of 11) | 42 | 54 |
 | D54 (done) | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
-| D55 | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
+| D55 (done) | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
 | D56 | ReSharper: common, inspections and services (6 of 11) | 42 | 75 |
 | D57 | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
 | D58 | ReSharper: common, inspections and services (8 of 11) | 42 | 112 |
@@ -2407,49 +2407,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D55: ReSharper: common, inspections and services (5 of 11)
 
-- [ ] `/resharper/FeaturesEnvironmentOptions/NamingConvention.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/NamingConvention.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/Persistence.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/Quickfixes.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/StringFormat.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/TypeMembersLayout.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/TypeMembersLayout.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/UsingDirectives.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/UsingDirectives.svg`
-- [ ] `/resharper/FeaturesEnvironmentOptions/ValueAnalysis.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/ValueAnalysis.svg`
-- [ ] `/resharper/FeaturesFinding/FindNullableWarningSuppressions.svg`; also: `/resharper/expui/FeaturesFinding/FindNullableWarningSuppressions.svg`
-- [ ] `/resharper/FeaturesFinding/SearchOptionsPage.svg`; also: `/resharper/expui/FeaturesFinding/SearchOptionsPage.svg`
-- [ ] `/resharper/FeaturesInspections/AllMembers.svg`
-- [ ] `/resharper/FeaturesInspections/AnonymousBookmark.svg`
-- [ ] `/resharper/FeaturesInspections/AnonymousBookmarkNew.svg`
-- [ ] `/resharper/FeaturesInspections/AnonymousBookmarkNewGray.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark0.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark1.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark2.svg`; also: `/resharper/DotTraceCore/UseSecondSnapshot.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark3.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark4.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark5.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark6.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark7.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark8.svg`
-- [ ] `/resharper/FeaturesInspections/Bookmark9.svg`
-- [ ] `/resharper/FeaturesInspections/Embedded.svg`
-- [ ] `/resharper/FeaturesInspections/Enregion.svg`
-- [ ] `/resharper/FeaturesInspections/ExcludeLibraryElement.svg`; also: `/resharper/expui/FeaturesInspections/ExcludeLibraryElement.svg`
-- [ ] `/resharper/FeaturesInspections/FileStructureToolWindow.svg`
-- [ ] `/resharper/FeaturesInspections/Final.svg`
-- [ ] `/resharper/FeaturesInspections/ImplHierarchy.svg`; also: `/resharper/expui/FeaturesInspections/ImplHierarchy.svg`
-- [ ] `/resharper/FeaturesInspections/InlineCollapse.svg`
-- [ ] `/resharper/FeaturesInspections/InlineDelete.svg`
-- [ ] `/resharper/FeaturesInspections/InlineExpand.svg`
-- [ ] `/resharper/FeaturesInspections/Invocation.svg`; also: `/resharper/expui/FeaturesInspections/Invocation.svg`
-- [ ] `/resharper/FeaturesInspections/LeafInterface.svg`; also: `/resharper/expui/FeaturesInspections/LeafInterface.svg`
-- [ ] `/resharper/FeaturesInspections/Local.svg`
-- [ ] `/resharper/FeaturesInspections/Outarg.svg`
-- [ ] `/resharper/FeaturesInspections/Outpar.svg`
-- [ ] `/resharper/FeaturesInspections/RaiserAccessor.svg`
-- [ ] `/resharper/FeaturesInspections/RemoveAllUnusedReferences.svg`
-- [ ] `/resharper/FeaturesInspections/RemoveSelectedReference.svg`
-- [ ] `/resharper/FeaturesInspections/Screw.svg`
-- [ ] `/resharper/FeaturesInspections/ShowUnusedReferences.svg`
-- [ ] `/resharper/FeaturesInspections/ToggleMembers.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/NamingConvention.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/NamingConvention.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/Persistence.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/Quickfixes.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/StringFormat.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/TypeMembersLayout.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/TypeMembersLayout.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/UsingDirectives.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/UsingDirectives.svg`
+- [x] `/resharper/FeaturesEnvironmentOptions/ValueAnalysis.svg`; also: `/resharper/expui/FeaturesEnvironmentOptions/ValueAnalysis.svg`
+- [x] `/resharper/FeaturesFinding/FindNullableWarningSuppressions.svg`; also: `/resharper/expui/FeaturesFinding/FindNullableWarningSuppressions.svg`
+- [x] `/resharper/FeaturesFinding/SearchOptionsPage.svg`; also: `/resharper/expui/FeaturesFinding/SearchOptionsPage.svg`
+- [x] `/resharper/FeaturesInspections/AllMembers.svg`
+- [x] `/resharper/FeaturesInspections/AnonymousBookmark.svg`
+- [x] `/resharper/FeaturesInspections/AnonymousBookmarkNew.svg`
+- [x] `/resharper/FeaturesInspections/AnonymousBookmarkNewGray.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark0.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark1.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark2.svg`; also: `/resharper/DotTraceCore/UseSecondSnapshot.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark3.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark4.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark5.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark6.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark7.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark8.svg`
+- [x] `/resharper/FeaturesInspections/Bookmark9.svg`
+- [x] `/resharper/FeaturesInspections/Embedded.svg`
+- [x] `/resharper/FeaturesInspections/Enregion.svg`
+- [x] `/resharper/FeaturesInspections/ExcludeLibraryElement.svg`; also: `/resharper/expui/FeaturesInspections/ExcludeLibraryElement.svg`
+- [x] `/resharper/FeaturesInspections/FileStructureToolWindow.svg`
+- [x] `/resharper/FeaturesInspections/Final.svg`
+- [x] `/resharper/FeaturesInspections/ImplHierarchy.svg`; also: `/resharper/expui/FeaturesInspections/ImplHierarchy.svg`
+- [x] `/resharper/FeaturesInspections/InlineCollapse.svg`
+- [x] `/resharper/FeaturesInspections/InlineDelete.svg`
+- [x] `/resharper/FeaturesInspections/InlineExpand.svg`
+- [x] `/resharper/FeaturesInspections/Invocation.svg`; also: `/resharper/expui/FeaturesInspections/Invocation.svg`
+- [x] `/resharper/FeaturesInspections/LeafInterface.svg`; also: `/resharper/expui/FeaturesInspections/LeafInterface.svg`
+- [x] `/resharper/FeaturesInspections/Local.svg`
+- [x] `/resharper/FeaturesInspections/Outarg.svg`
+- [x] `/resharper/FeaturesInspections/Outpar.svg`
+- [x] `/resharper/FeaturesInspections/RaiserAccessor.svg`
+- [x] `/resharper/FeaturesInspections/RemoveAllUnusedReferences.svg`
+- [x] `/resharper/FeaturesInspections/RemoveSelectedReference.svg`
+- [x] `/resharper/FeaturesInspections/Screw.svg`
+- [x] `/resharper/FeaturesInspections/ShowUnusedReferences.svg`
+- [x] `/resharper/FeaturesInspections/ToggleMembers.svg`
 
 ## D56: ReSharper: common, inspections and services (6 of 11)
 

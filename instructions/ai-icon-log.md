@@ -31,6 +31,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D55, ReSharper common, inspections and services 5 of 11: 5 icons, 54 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D55"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/save/save-transfer`, `actions/edit/search-warning`, `actions/favourites/favourites-add-off`, `actions/network/link-show`, `mime/library-remove`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, to the lower left; crisp on the page of `library-remove`, blurred elsewhere. None in `link-show`, where the parts lie apart, and none in `favourites-add-off`, whose source has none.
+- **Choices:** the numbered bookmarks are the number keys, as in the IDE's own bookmarks. An "out" parameter or argument is the variable that is written. Removing all unused references and only the selected one share the broken link. "Final" is the pin, as in the IDE's mark for final members. The screw is the tools, "local" the target of the IDE's local scope. "Toggle members", a dashed placeholder in ReSharper, is the variable in a dashed frame.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/code/bulb`: `/resharper/FeaturesEnvironmentOptions/Quickfixes.svg`
+  - `actions/code/class-table`: `/resharper/FeaturesEnvironmentOptions/TypeMembersLayout.svg`, `/resharper/expui/FeaturesEnvironmentOptions/TypeMembersLayout.svg`
+  - `actions/code/code-context-shortcut`: `/resharper/FeaturesEnvironmentOptions/UsingDirectives.svg`, `/resharper/expui/FeaturesEnvironmentOptions/UsingDirectives.svg`
+  - `actions/code/event`: `/resharper/FeaturesInspections/RaiserAccessor.svg`
+  - `actions/code/function`: `/resharper/FeaturesInspections/Invocation.svg`, `/resharper/expui/FeaturesInspections/Invocation.svg`
+  - `actions/code/hierarchy`: `/resharper/FeaturesInspections/ImplHierarchy.svg`, `/resharper/expui/FeaturesInspections/ImplHierarchy.svg`
+  - `actions/code/interface`: `/resharper/FeaturesInspections/LeafInterface.svg`, `/resharper/expui/FeaturesInspections/LeafInterface.svg`
+  - `actions/code/mustache`: `/resharper/FeaturesEnvironmentOptions/StringFormat.svg`
+  - `actions/code/struct`: `/resharper/FeaturesInspections/FileStructureToolWindow.svg`
+  - `actions/code/variable-frame`: `/resharper/FeaturesInspections/ToggleMembers.svg`
+  - `actions/code/variable-info`: `/resharper/FeaturesEnvironmentOptions/ValueAnalysis.svg`, `/resharper/expui/FeaturesEnvironmentOptions/ValueAnalysis.svg`
+  - `actions/code/variable-write`: `/resharper/FeaturesInspections/Outarg.svg`, `/resharper/FeaturesInspections/Outpar.svg`
+  - `actions/code/variables`: `/resharper/FeaturesInspections/AllMembers.svg`
+  - `actions/edit/rename`: `/resharper/FeaturesEnvironmentOptions/NamingConvention.svg`, `/resharper/expui/FeaturesEnvironmentOptions/NamingConvention.svg`
+  - `actions/edit/search`: `/resharper/FeaturesFinding/SearchOptionsPage.svg`, `/resharper/expui/FeaturesFinding/SearchOptionsPage.svg`
+  - `actions/edit/search-warning`: `/resharper/FeaturesFinding/FindNullableWarningSuppressions.svg`, `/resharper/expui/FeaturesFinding/FindNullableWarningSuppressions.svg`
+  - `actions/favourites/favourites`: `/resharper/FeaturesInspections/AnonymousBookmark.svg`
+  - `actions/favourites/favourites-add`: `/resharper/FeaturesInspections/AnonymousBookmarkNew.svg`
+  - `actions/favourites/favourites-add-off`: `/resharper/FeaturesInspections/AnonymousBookmarkNewGray.svg`
+  - `actions/file/document-nested`: `/resharper/FeaturesInspections/Embedded.svg`
+  - `actions/navigation/pan-down`: `/resharper/FeaturesInspections/InlineExpand.svg`
+  - `actions/navigation/pan-up`: `/resharper/FeaturesInspections/InlineCollapse.svg`
+  - `actions/network/link-show`: `/resharper/FeaturesInspections/ShowUnusedReferences.svg`
+  - `actions/network/remove-link`: `/resharper/FeaturesInspections/RemoveAllUnusedReferences.svg`, `/resharper/FeaturesInspections/RemoveSelectedReference.svg`
+  - `actions/save/save-transfer`: `/resharper/FeaturesEnvironmentOptions/Persistence.svg`
+  - `actions/symbols/remove`: `/resharper/FeaturesInspections/InlineDelete.svg`
+  - `actions/tools/pin`: `/resharper/FeaturesInspections/Final.svg`
+  - `actions/window/view-groups`: `/resharper/FeaturesInspections/Enregion.svg`
+  - `mime/library-remove`: `/resharper/FeaturesInspections/ExcludeLibraryElement.svg`, `/resharper/expui/FeaturesInspections/ExcludeLibraryElement.svg`
+  - `objects/key-0`: `/resharper/FeaturesInspections/Bookmark0.svg`
+  - `objects/key-1`: `/resharper/FeaturesInspections/Bookmark1.svg`
+  - `objects/key-2`: `/resharper/FeaturesInspections/Bookmark2.svg`, `/resharper/DotTraceCore/UseSecondSnapshot.svg`
+  - `objects/key-3`: `/resharper/FeaturesInspections/Bookmark3.svg`
+  - `objects/key-4`: `/resharper/FeaturesInspections/Bookmark4.svg`
+  - `objects/key-5`: `/resharper/FeaturesInspections/Bookmark5.svg`
+  - `objects/key-6`: `/resharper/FeaturesInspections/Bookmark6.svg`
+  - `objects/key-7`: `/resharper/FeaturesInspections/Bookmark7.svg`
+  - `objects/key-8`: `/resharper/FeaturesInspections/Bookmark8.svg`
+  - `objects/key-9`: `/resharper/FeaturesInspections/Bookmark9.svg`
+  - `objects/scope`: `/resharper/FeaturesInspections/Local.svg`
+  - `objects/tools`: `/resharper/FeaturesInspections/Screw.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D54, ReSharper common, inspections and services 4 of 11: 2 icons, 54 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
