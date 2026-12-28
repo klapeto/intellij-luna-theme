@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, top-right -->
+<!-- Source: KDE-plasma-luna icons-svg/emblems/upgrade.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1384" y="-0.1567" width="1.2769" height="1.3134">
+   <feGaussianBlur stdDeviation="0.4326" />
+  </filter>
+  <linearGradient gradientTransform="matrix(0,-1.9984681,1.9984681,0,-3.5539836,-7.31808)" gradientUnits="userSpaceOnUse" y2="11.835844" x2="-4.74788" y1="11.835844" x1="-10.257325" id="mark14-linearGradient1048" xlink:href="#mark14-linearGradient1046" />
+  <linearGradient id="mark14-linearGradient1046">
+   <stop id="mark14-stop1042" offset="0" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop id="mark14-stop1044" offset="1" style="stop-color:#99ff66;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(11.2500,3.3181) scale(0.51417,0.51417) translate(-7.5067,-7.4400)">
+   <g transform="translate(-12.567709)">
+    <path d="m 17.067709,13.5 v -6 h -3.351006 l 6.351006,-6 6.351006,6 h -3.351006 v 6 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(11.2500,3.3181) scale(0.51417,0.51417) translate(-7.5067,-7.4400)">
+   <g id="mark14-layer1" transform="translate(-12.567709)">
+    <path style="fill:url(#mark14-linearGradient1048);fill-opacity:1;stroke:#009900;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 17.067709,13.5 v -6 h -3.351006 l 6.351006,-6 6.351006,6 h -3.351006 v 6 z" id="mark14-path1040" />
+   </g>
+  </g>
+ </g>
+</svg>

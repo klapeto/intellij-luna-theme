@@ -74,6 +74,7 @@ LEFT_OUT = [
     ('Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider', r'^/(rider/(expui/)?(templates/Template(GRPC|ReactJS|Redux)|toolwindows/toolWindowUnreal|unreal/(newClass|connectionStatus)|wizard/resharper)|transferSettings/resharper|resharper/Cpp/Unreal)\.svg$'),
     ('Blank icon of ReSharper, empty on purpose', r'^/resharper/PsiServices/Empty\.svg$'),
     ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
+    ('Empty frame that ReSharper draws around its bulb', r'^/resharper/Bulb/BulbFrame\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
     ('Logos of JetBrains and ReSharper in Rider', r'^/resharper/(AIChat/(JBLogo16|ReSharper16x16)|Common/ReSharperLogo|Services/ReSharperServices16x16)\.svg$'),
     ('Logos of Noesis, .NET Aspire, Odin and Unity', r'^/(expui/)?(icons/(Logo/(expui/)?Noesis|(expui/)?(service|runConfig)Aspire)|rider/(expui/)?templates/TemplateAspire|resharper/(expui/)?(Logo/Unity|PsiSymbols/UnityHint|UnityGutter/(UnityLogo|Odin)|UnityFileType/FileUnity|Toolbar/UnityToolbar(Connected|Disconnected)?))(@20x20)?\.svg$'),

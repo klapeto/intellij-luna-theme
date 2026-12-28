@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D51, ReSharper common, inspections and services 1 of 11: 11 icons, 63 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D51"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/function-wand`, `bulb-cancel`, `actions/navigation/up-left`, `down-right-double`, `actions/sort/sort-by-type`, `objects/balls`, `wand-off`.
+- **Corner marks, 4:** `emblems/add-mark-top`, `cross-mark-top`, `star-mark-top`, `up-mark-top`, at the upper right, where ReSharper has them.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred. None in `sort-by-type`, `balls` and `up-left`, where nothing lies on top.
+- **Choices:** ReSharper's spiral is the logo of the AI Assistant; the same drawing already showed the wand elsewhere, so these do too, and the grey wand when it is off. The bulbs with ReSharper's logo are the plain ones. Generated members have the wand, as generated code. A code vision entry shows what it leads to: an API the plugin box, IL code the page with ones and zeros, the size the pie chart, instances three balls. LINQ, a word in ReSharper, is the table with the magnifier; "abort" the red cross, as "kill process".
+- **Left out:** the empty frame that ReSharper draws around its bulb, 1 path.
+- **Changed mappings:** `/icons/previous/aiAssistantDisabled.svg` and its `expui` twin showed the grey balloon, although the enabled one shows the wand; now `objects/wand-off`.
+- **Mapped:**
+  - `actions/code/bulb`: `/resharper/Bulb/YellowBulb.svg`, `/resharper/expui/Bulb/YellowBulb.svg`, `/resharper/Bulb/YellowBulbVS.svg`, `/resharper/expui/Bulb/YellowBulbVS.svg`
+  - `actions/code/bulb-cancel`: `/resharper/Bulb/DisableBulb.svg`, `/resharper/expui/Bulb/DisableBulb.svg`
+  - `actions/code/bulb-error`: `/resharper/Bulb/RedBulb.svg`, `/resharper/expui/Bulb/RedBulb.svg`, `/resharper/Bulb/RedBulbVS.svg`, `/resharper/expui/Bulb/RedBulbVS.svg`
+  - `actions/code/bulb-off`: `/resharper/Bulb/GhostBulb.svg`, `/resharper/expui/Bulb/GhostBulb.svg`
+  - `actions/code/code-typedef`: `/resharper/CodeInsights/InsightInferredType.svg`
+  - `actions/code/extension-method`: `/resharper/CodeInsights/InsightExtension.svg`
+  - `actions/code/function-wand`: `/resharper/AlteringFeatu/GeneratedMembers.svg`, `/resharper/expui/AlteringFeatu/GeneratedMembers.svg`, `/resharper/FeaturesEnvironmentOptions/GeneratedCode.svg`, `/resharper/expui/FeaturesEnvironmentOptions/GeneratedCode.svg`
+  - `actions/code/method-implemented`: `/resharper/CodeInsights/InsightImplementation.svg`
+  - `actions/navigation/down-right`: `/resharper/CallHierarchy/CalledArrow.svg`, `/resharper/expui/CallHierarchy/CalledArrow.svg`
+  - `actions/navigation/down-right-double`: `/resharper/CallHierarchy/CalledVirtualArrow.svg`
+  - `actions/navigation/external-link`: `/resharper/CodeInsights/InsightReference.svg`
+  - `actions/navigation/pan-start`: `/resharper/AlteringFeatu/IconTriangle.svg`
+  - `actions/navigation/up-left`: `/resharper/CallHierarchy/CalledByArrow.svg`, `/resharper/expui/CallHierarchy/CalledByArrow.svg`
+  - `actions/sort/sort-alphabetically`: `/resharper/AlteringFeatu/DisplayAlphabetic.svg`
+  - `actions/sort/sort-by-type`: `/resharper/AlteringFeatu/DisplayByType.svg`
+  - `actions/symbols/add`: `/resharper/Common/AddMissing.svg`, `/resharper/expui/Common/AddMissing.svg`
+  - `actions/symbols/question`: `/resharper/CodeInsights/InsightIssue.svg`
+  - `actions/symbols/remove`: `/resharper/Common/Abort.svg`, `/resharper/UnitTesting/Kill.svg`
+  - `actions/table/table-search`: `/resharper/CallHierarchy/Linq.svg`
+  - `actions/user/user`: `/resharper/CodeInsights/InsightUser.svg`
+  - `emblems/add-mark-top`: `/resharper/CallHierarchy/Add.svg`
+  - `emblems/cross-mark-top`: `/resharper/CallHierarchy/CallHierarchyRemove.svg`
+  - `emblems/read-mark`: `/resharper/CallHierarchy/Read.svg`, `/resharper/expui/CallHierarchy/Read.svg`
+  - `emblems/read-write-mark`: `/resharper/CallHierarchy/ReadWrite.svg`, `/resharper/expui/CallHierarchy/ReadWrite.svg`
+  - `emblems/star-mark-top`: `/resharper/CallHierarchy/Initializer.svg`
+  - `emblems/up-mark-top`: `/resharper/CallHierarchy/Raise.svg`
+  - `mime/binary`: `/resharper/CodeInsights/InsightIL.svg`
+  - `mime/document-tag`: `/resharper/AlteringFeatu/FileHeaderText.svg`, `/resharper/expui/AlteringFeatu/FileHeaderText.svg`
+  - `objects/balls`: `/resharper/CodeInsights/InsightInstances.svg`
+  - `objects/chart/pie`: `/resharper/CodeInsights/InsightSize.svg`
+  - `objects/compass`: `/resharper/CodeInsights/InsightNavigate.svg`
+  - `objects/hourglass`: `/resharper/CodeInsights/InsightWait.svg`
+  - `objects/plugin`: `/resharper/CodeInsights/InsightApi.svg`
+  - `objects/tools`: `/resharper/Bulb/ContextAction.svg`, `/icons/ContextAction(RiderDay).svg`, `/resharper/expui/Bulb/ContextAction.svg`, `/resharper/Bulb/OptionsVS.svg`, `/resharper/Bulb/ContextActionVS.svg`, `/resharper/expui/Bulb/OptionsVS.svg`, `/resharper/expui/Bulb/ContextActionVS.svg`
+  - `objects/wand`: `/resharper/Common/AIMain12.svg`, `/resharper/Common/AIMain16.svg`, `/resharper/Common/AIMenus12.svg`, `/resharper/Common/AIStatus16.svg`
+  - `objects/wand-off`: `/resharper/Common/AIMain12Disabled.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no other earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D50, ReSharper symbols, projects and files 8 of 8: 13 icons, 80 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1176 icons for 5044 IDE paths. The number of D designs is an upper limit: many
+Already done: 1187 icons for 5107 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -79,6 +79,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icon of ReSharper, empty on purpose | 1 |
+| Empty frame that ReSharper draws around its bulb | 1 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -160,7 +161,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D48 (done) | ReSharper: symbols, projects and files (6 of 8) | 43 | 62 |
 | D49 (done) | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
 | D50 (done) | ReSharper: symbols, projects and files (8 of 8) | 43 | 80 |
-| D51 | ReSharper: common, inspections and services (1 of 11) | 42 | 64 |
+| D51 (done) | ReSharper: common, inspections and services (1 of 11) | 41 | 63 |
 | D52 | ReSharper: common, inspections and services (2 of 11) | 42 | 64 |
 | D53 | ReSharper: common, inspections and services (3 of 11) | 43 | 55 |
 | D54 | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
@@ -2229,48 +2230,47 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D51: ReSharper: common, inspections and services (1 of 11)
 
-- [ ] `/resharper/AlteringFeatu/DisplayAlphabetic.svg`
-- [ ] `/resharper/AlteringFeatu/DisplayByType.svg`
-- [ ] `/resharper/AlteringFeatu/FileHeaderText.svg`; also: `/resharper/expui/AlteringFeatu/FileHeaderText.svg`
-- [ ] `/resharper/AlteringFeatu/GeneratedMembers.svg`; also: `/resharper/expui/AlteringFeatu/GeneratedMembers.svg`, `/resharper/FeaturesEnvironmentOptions/GeneratedCode.svg`, `/resharper/expui/FeaturesEnvironmentOptions/GeneratedCode.svg`
-- [ ] `/resharper/AlteringFeatu/IconTriangle.svg`
-- [ ] `/resharper/Bulb/BulbFrame.svg`
-- [ ] `/resharper/Bulb/ContextAction.svg`; also: `/icons/ContextAction(RiderDay).svg`, `/resharper/expui/Bulb/ContextAction.svg`
-- [ ] `/resharper/Bulb/DisableBulb.svg`; also: `/resharper/expui/Bulb/DisableBulb.svg`
-- [ ] `/resharper/Bulb/GhostBulb.svg`; also: `/resharper/expui/Bulb/GhostBulb.svg`
-- [ ] `/resharper/Bulb/OptionsVS.svg`; also: `/resharper/Bulb/ContextActionVS.svg`, `/resharper/expui/Bulb/OptionsVS.svg`, `/resharper/expui/Bulb/ContextActionVS.svg`
-- [ ] `/resharper/Bulb/RedBulb.svg`; also: `/resharper/expui/Bulb/RedBulb.svg`
-- [ ] `/resharper/Bulb/RedBulbVS.svg`; also: `/resharper/expui/Bulb/RedBulbVS.svg`
-- [ ] `/resharper/Bulb/YellowBulb.svg`; also: `/resharper/expui/Bulb/YellowBulb.svg`
-- [ ] `/resharper/Bulb/YellowBulbVS.svg`; also: `/resharper/expui/Bulb/YellowBulbVS.svg`
-- [ ] `/resharper/CallHierarchy/Add.svg` **[overlay]**; sister: actions/symbols/add
-- [ ] `/resharper/CallHierarchy/CalledArrow.svg`; also: `/resharper/expui/CallHierarchy/CalledArrow.svg`
-- [ ] `/resharper/CallHierarchy/CalledByArrow.svg`; also: `/resharper/expui/CallHierarchy/CalledByArrow.svg`
-- [ ] `/resharper/CallHierarchy/CalledVirtualArrow.svg`
-- [ ] `/resharper/CallHierarchy/CallHierarchyRemove.svg`
-- [ ] `/resharper/CallHierarchy/Initializer.svg`
-- [ ] `/resharper/CallHierarchy/Linq.svg`
-- [ ] `/resharper/CallHierarchy/Raise.svg`
-- [ ] `/resharper/CallHierarchy/Read.svg` **[overlay]**; also: `/resharper/expui/CallHierarchy/Read.svg`
-- [ ] `/resharper/CallHierarchy/ReadWrite.svg` **[overlay]**; also: `/resharper/expui/CallHierarchy/ReadWrite.svg`
-- [ ] `/resharper/CodeInsights/InsightApi.svg`
-- [ ] `/resharper/CodeInsights/InsightExtension.svg`
-- [ ] `/resharper/CodeInsights/InsightIL.svg`
-- [ ] `/resharper/CodeInsights/InsightImplementation.svg`
-- [ ] `/resharper/CodeInsights/InsightInferredType.svg`
-- [ ] `/resharper/CodeInsights/InsightInstances.svg`
-- [ ] `/resharper/CodeInsights/InsightIssue.svg`
-- [ ] `/resharper/CodeInsights/InsightNavigate.svg`
-- [ ] `/resharper/CodeInsights/InsightReference.svg`
-- [ ] `/resharper/CodeInsights/InsightSize.svg`
-- [ ] `/resharper/CodeInsights/InsightUser.svg`
-- [ ] `/resharper/CodeInsights/InsightWait.svg`
-- [ ] `/resharper/Common/Abort.svg`; also: `/resharper/UnitTesting/Kill.svg`
-- [ ] `/resharper/Common/AddMissing.svg`; also: `/resharper/expui/Common/AddMissing.svg`
-- [ ] `/resharper/Common/AIMain12.svg` (12×12); same name: `/resharper/Common/AIMain16.svg`
-- [ ] `/resharper/Common/AIMain12Disabled.svg` (12×12)
-- [ ] `/resharper/Common/AIMenus12.svg` (12×12)
-- [ ] `/resharper/Common/AIStatus16.svg`
+- [x] `/resharper/AlteringFeatu/DisplayAlphabetic.svg`
+- [x] `/resharper/AlteringFeatu/DisplayByType.svg`
+- [x] `/resharper/AlteringFeatu/FileHeaderText.svg`; also: `/resharper/expui/AlteringFeatu/FileHeaderText.svg`
+- [x] `/resharper/AlteringFeatu/GeneratedMembers.svg`; also: `/resharper/expui/AlteringFeatu/GeneratedMembers.svg`, `/resharper/FeaturesEnvironmentOptions/GeneratedCode.svg`, `/resharper/expui/FeaturesEnvironmentOptions/GeneratedCode.svg`
+- [x] `/resharper/AlteringFeatu/IconTriangle.svg`
+- [x] `/resharper/Bulb/ContextAction.svg`; also: `/icons/ContextAction(RiderDay).svg`, `/resharper/expui/Bulb/ContextAction.svg`
+- [x] `/resharper/Bulb/DisableBulb.svg`; also: `/resharper/expui/Bulb/DisableBulb.svg`
+- [x] `/resharper/Bulb/GhostBulb.svg`; also: `/resharper/expui/Bulb/GhostBulb.svg`
+- [x] `/resharper/Bulb/OptionsVS.svg`; also: `/resharper/Bulb/ContextActionVS.svg`, `/resharper/expui/Bulb/OptionsVS.svg`, `/resharper/expui/Bulb/ContextActionVS.svg`
+- [x] `/resharper/Bulb/RedBulb.svg`; also: `/resharper/expui/Bulb/RedBulb.svg`
+- [x] `/resharper/Bulb/RedBulbVS.svg`; also: `/resharper/expui/Bulb/RedBulbVS.svg`
+- [x] `/resharper/Bulb/YellowBulb.svg`; also: `/resharper/expui/Bulb/YellowBulb.svg`
+- [x] `/resharper/Bulb/YellowBulbVS.svg`; also: `/resharper/expui/Bulb/YellowBulbVS.svg`
+- [x] `/resharper/CallHierarchy/Add.svg` **[overlay]**; sister: actions/symbols/add
+- [x] `/resharper/CallHierarchy/CalledArrow.svg`; also: `/resharper/expui/CallHierarchy/CalledArrow.svg`
+- [x] `/resharper/CallHierarchy/CalledByArrow.svg`; also: `/resharper/expui/CallHierarchy/CalledByArrow.svg`
+- [x] `/resharper/CallHierarchy/CalledVirtualArrow.svg`
+- [x] `/resharper/CallHierarchy/CallHierarchyRemove.svg`
+- [x] `/resharper/CallHierarchy/Initializer.svg`
+- [x] `/resharper/CallHierarchy/Linq.svg`
+- [x] `/resharper/CallHierarchy/Raise.svg`
+- [x] `/resharper/CallHierarchy/Read.svg` **[overlay]**; also: `/resharper/expui/CallHierarchy/Read.svg`
+- [x] `/resharper/CallHierarchy/ReadWrite.svg` **[overlay]**; also: `/resharper/expui/CallHierarchy/ReadWrite.svg`
+- [x] `/resharper/CodeInsights/InsightApi.svg`
+- [x] `/resharper/CodeInsights/InsightExtension.svg`
+- [x] `/resharper/CodeInsights/InsightIL.svg`
+- [x] `/resharper/CodeInsights/InsightImplementation.svg`
+- [x] `/resharper/CodeInsights/InsightInferredType.svg`
+- [x] `/resharper/CodeInsights/InsightInstances.svg`
+- [x] `/resharper/CodeInsights/InsightIssue.svg`
+- [x] `/resharper/CodeInsights/InsightNavigate.svg`
+- [x] `/resharper/CodeInsights/InsightReference.svg`
+- [x] `/resharper/CodeInsights/InsightSize.svg`
+- [x] `/resharper/CodeInsights/InsightUser.svg`
+- [x] `/resharper/CodeInsights/InsightWait.svg`
+- [x] `/resharper/Common/Abort.svg`; also: `/resharper/UnitTesting/Kill.svg`
+- [x] `/resharper/Common/AddMissing.svg`; also: `/resharper/expui/Common/AddMissing.svg`
+- [x] `/resharper/Common/AIMain12.svg` (12×12); same name: `/resharper/Common/AIMain16.svg`
+- [x] `/resharper/Common/AIMain12Disabled.svg` (12×12)
+- [x] `/resharper/Common/AIMenus12.svg` (12×12)
+- [x] `/resharper/Common/AIStatus16.svg`
 
 ## D52: ReSharper: common, inspections and services (2 of 11)
 
