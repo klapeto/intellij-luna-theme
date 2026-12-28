@@ -64,6 +64,7 @@ LEFT_OUT = [
     ('Logo of DataGrip', r'^/icons/datagrip\.svg$'),
     ('Logos of tSQLt and utPLSQL', r'^/icons/(tSQLt|utPLSQL)\.svg$'),
     ('Logos of AsyncAPI, Claude Code, Codex and Junie', r'^/icons/(agents/(claude-code|codex|junie)|agentSetup/clients/(claude|codex|junie)|asyncAPI)\.svg$'),
+    ('Logo of OpenRewrite', r'^/icons/openRewrite\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]

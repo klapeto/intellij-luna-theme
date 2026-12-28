@@ -31,6 +31,55 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D29, severities, alerts, links and templates: 11 icons, 50 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D29"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/symbols/error-outdated`, `checkmark-outdated`, `actions/comment/comment-important`, `actions/code/property-overriding`, `actions/network/link-check`, `mime/mustache-file`.
+- **Pictures the sister already had, 5:** `emblems/critical`, `actions/network/remove-link`, `mime/text-x-hex`, `status/user/user-online`, `user-offline`. `critical` has no 16 px drawing there and was laid out here. The braces of `code-context` were already here as `actions/code/brackets`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under the chains, where it fills the gaps. Blurred internal shadow under the clock, the exclamation mark, the arrow and the signs of the two users, as in the sister.
+- **Choices:** Grazie shows the grammar check, not its logo. Severity: high is the warning sign, moderate the yellow exclamation mark, low the information sign, as is the "note" alert. Templates in Jade show the HTML page, Less files the CSS page, Mermaid diagrams the schema file, protobuf files the interface file, a mixin the function. "Go to implementation" shows the implemented method.
+- **Left out:** the logo of OpenRewrite, 1 path.
+- **Mapped:**
+  - `actions/code/bulb`: `/icons/markdown/extensions/github/alerts/alert-tip.svg`
+  - `actions/code/class`: `/icons/innerclass.svg`, `/icons/expui/innerClass.svg`
+  - `actions/code/brackets`: `/icons/node.svg`, `/icons/newui/node.svg`
+  - `actions/code/function`: `/icons/mixin.svg`, `/org/jetbrains/plugins/sass/mixin.svg`
+  - `actions/code/keyword`: `/icons/ini_list_of_directives.svg`
+  - `actions/code/method-implemented`: `/icons/goToImplementation.svg`
+  - `actions/code/property-overriding`: `/icons/overrideProperty.svg`
+  - `actions/code/struct`: `/icons/newui/protoMessage.svg`
+  - `actions/comment/comment-important`: `/icons/markdown/extensions/github/alerts/alert-important.svg`
+  - `actions/file/diff`: `/icons/openapiDiff.svg`
+  - `actions/flag/flag-yellow`: `/icons/option.svg`
+  - `actions/network/link-check`: `/icons/linkedProject.svg`
+  - `actions/network/remove-link`: `/icons/notLinkedProject.svg`
+  - `actions/symbols/cancel`: `/icons/invalid.svg`
+  - `actions/symbols/checkmark-outdated`: `/icons/inspectionKts/okOutdated.svg`
+  - `actions/symbols/error-outdated`: `/icons/inspectionKts/errorOutdated.svg`
+  - `actions/symbols/note`: `/icons/low.svg`, `/icons/markdown/extensions/github/alerts/alert-note.svg`
+  - `actions/symbols/warning`: `/icons/high.svg`, `/icons/severityWarning.svg`, `/icons/markdown/extensions/github/alerts/alert-warning.svg`
+  - `actions/system/notification-progress-inactive`: `/icons/other.svg`
+  - `actions/text/grammar-inspection`: `/icons/Grazie.svg`, `/icons/stroke/Grazie.svg`, `/icons/GrazieCloudProcessing.svg`, `/icons/stroke/GrazieCloudProcessing.svg`
+  - `actions/window/window-globe`: `/icons/ideBrowser.svg`
+  - `emblems/checkmark`: `/icons/inspectionKts/ok.svg`, `/tips/images/app.expui.general.inspections.inspectionsOK.svg`
+  - `emblems/critical`: `/icons/markdown/extensions/github/alerts/alert-caution.svg`
+  - `emblems/important`: `/icons/moderate.svg`, `/icons/severityNote.svg`
+  - `mime/css`: `/icons/less.svg`, `/icons/expui/less.svg`
+  - `mime/file`: `/icons/otherFile.svg`
+  - `mime/html`: `/icons/jade.svg`
+  - `mime/image-file`: `/icons/imageGutter.svg`
+  - `mime/interface-file`: `/icons/newui/protoFile.svg`
+  - `mime/mustache-file`: `/icons/handlebars_icon.svg`, `/icons/expui/handlebars.svg`
+  - `mime/schema`: `/icons/MermaidFileType.svg`
+  - `mime/text-x-hex`: `/icons/hexSerial.svg`
+  - `preferences/preferences-system-linux`: `/icons/linux_16.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/linux.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/linux.svg`
+  - `status/user/user-offline`: `/icons/notLoggedUser.svg`
+  - `status/user/user-online`: `/icons/loggedUser.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D28, Markdown editing, templates and devices: 22 icons, 64 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

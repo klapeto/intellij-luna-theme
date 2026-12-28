@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 906 icons for 3620 IDE paths. The number of D designs is an upper limit: many
+Already done: 917 icons for 3670 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logo of OpenRewrite | 1 |
 | Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
 | Logos of tSQLt and utPLSQL | 2 |
 | Logo of DataGrip | 1 |
@@ -125,7 +126,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D26 (done) | Databases (4 of 4) | 41 | 80 |
 | D27 (done) | Terminal, web, markup and built-in tools (1 of 5) | 34 | 51 |
 | D28 (done) | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
-| D29 | Terminal, web, markup and built-in tools (3 of 5) | 39 | 51 |
+| D29 (done) | Terminal, web, markup and built-in tools (3 of 5) | 38 | 50 |
 | D30 | Terminal, web, markup and built-in tools (4 of 5) | 39 | 58 |
 | D31 | Terminal, web, markup and built-in tools (5 of 5) | 39 | 53 |
 | D32 | AI Assistant and Air (1 of 5) | 40 | 45 |
@@ -1286,45 +1287,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D29: Terminal, web, markup and built-in tools (3 of 5)
 
-- [ ] `/icons/goToImplementation.svg` (12×12)
-- [ ] `/icons/Grazie.svg`; same name: `/icons/stroke/Grazie.svg`
-- [ ] `/icons/GrazieCloudProcessing.svg`; same name: `/icons/stroke/GrazieCloudProcessing.svg`
-- [ ] `/icons/handlebars_icon.svg`; also: `/icons/expui/handlebars.svg`
-- [ ] `/icons/hexSerial.svg`
-- [ ] `/icons/high.svg`; also: `/icons/severityWarning.svg`
-- [ ] `/icons/ideBrowser.svg`
-- [ ] `/icons/imageGutter.svg` (12×12)
-- [ ] `/icons/ini_list_of_directives.svg`
-- [ ] `/icons/innerclass.svg`; also: `/icons/expui/innerClass.svg`
-- [ ] `/icons/inspectionKts/errorOutdated.svg`
-- [ ] `/icons/inspectionKts/ok.svg`; also: `/tips/images/app.expui.general.inspections.inspectionsOK.svg`
-- [ ] `/icons/inspectionKts/okOutdated.svg`
-- [ ] `/icons/invalid.svg` (14×14)
-- [ ] `/icons/jade.svg`
-- [ ] `/icons/less.svg`; also: `/icons/expui/less.svg`
-- [ ] `/icons/linkedProject.svg`
-- [ ] `/icons/linux_16.svg`; also: `/org/jetbrains/kotlin/idea/icons/wizard/linux.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/linux.svg`
-- [ ] `/icons/loggedUser.svg`
-- [ ] `/icons/low.svg`
-- [ ] `/icons/markdown/extensions/github/alerts/alert-caution.svg`
-- [ ] `/icons/markdown/extensions/github/alerts/alert-important.svg`
-- [ ] `/icons/markdown/extensions/github/alerts/alert-note.svg`
-- [ ] `/icons/markdown/extensions/github/alerts/alert-tip.svg`
-- [ ] `/icons/markdown/extensions/github/alerts/alert-warning.svg`
-- [ ] `/icons/MermaidFileType.svg`
-- [ ] `/icons/mixin.svg`; also: `/org/jetbrains/plugins/sass/mixin.svg`
-- [ ] `/icons/moderate.svg`; also: `/icons/severityNote.svg`
-- [ ] `/icons/newui/protoFile.svg`
-- [ ] `/icons/newui/protoMessage.svg`
-- [ ] `/icons/node.svg`; also: `/icons/newui/node.svg`; sister: actions/object/node
-- [ ] `/icons/notLinkedProject.svg`
-- [ ] `/icons/notLoggedUser.svg`
-- [ ] `/icons/openapiDiff.svg`
-- [ ] `/icons/openRewrite.svg`
-- [ ] `/icons/option.svg`
-- [ ] `/icons/other.svg`
-- [ ] `/icons/otherFile.svg`
-- [ ] `/icons/overrideProperty.svg` (14×14)
+- [x] `/icons/goToImplementation.svg` (12×12)
+- [x] `/icons/Grazie.svg`; same name: `/icons/stroke/Grazie.svg`
+- [x] `/icons/GrazieCloudProcessing.svg`; same name: `/icons/stroke/GrazieCloudProcessing.svg`
+- [x] `/icons/handlebars_icon.svg`; also: `/icons/expui/handlebars.svg`
+- [x] `/icons/hexSerial.svg`
+- [x] `/icons/high.svg`; also: `/icons/severityWarning.svg`
+- [x] `/icons/ideBrowser.svg`
+- [x] `/icons/imageGutter.svg` (12×12)
+- [x] `/icons/ini_list_of_directives.svg`
+- [x] `/icons/innerclass.svg`; also: `/icons/expui/innerClass.svg`
+- [x] `/icons/inspectionKts/errorOutdated.svg`
+- [x] `/icons/inspectionKts/ok.svg`; also: `/tips/images/app.expui.general.inspections.inspectionsOK.svg`
+- [x] `/icons/inspectionKts/okOutdated.svg`
+- [x] `/icons/invalid.svg` (14×14)
+- [x] `/icons/jade.svg`
+- [x] `/icons/less.svg`; also: `/icons/expui/less.svg`
+- [x] `/icons/linkedProject.svg`
+- [x] `/icons/linux_16.svg`; also: `/org/jetbrains/kotlin/idea/icons/wizard/linux.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/linux.svg`
+- [x] `/icons/loggedUser.svg`
+- [x] `/icons/low.svg`
+- [x] `/icons/markdown/extensions/github/alerts/alert-caution.svg`
+- [x] `/icons/markdown/extensions/github/alerts/alert-important.svg`
+- [x] `/icons/markdown/extensions/github/alerts/alert-note.svg`
+- [x] `/icons/markdown/extensions/github/alerts/alert-tip.svg`
+- [x] `/icons/markdown/extensions/github/alerts/alert-warning.svg`
+- [x] `/icons/MermaidFileType.svg`
+- [x] `/icons/mixin.svg`; also: `/org/jetbrains/plugins/sass/mixin.svg`
+- [x] `/icons/moderate.svg`; also: `/icons/severityNote.svg`
+- [x] `/icons/newui/protoFile.svg`
+- [x] `/icons/newui/protoMessage.svg`
+- [x] `/icons/node.svg`; also: `/icons/newui/node.svg`; sister: actions/object/node
+- [x] `/icons/notLinkedProject.svg`
+- [x] `/icons/notLoggedUser.svg`
+- [x] `/icons/openapiDiff.svg`
+- [x] `/icons/option.svg`
+- [x] `/icons/other.svg`
+- [x] `/icons/otherFile.svg`
+- [x] `/icons/overrideProperty.svg` (14×14)
 
 ## D30: Terminal, web, markup and built-in tools (4 of 5)
 
