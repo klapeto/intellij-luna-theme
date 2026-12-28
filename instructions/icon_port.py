@@ -306,7 +306,8 @@ class Port:
             def walk(e, tr, st):
                 tr = f'{tr} {e.get("transform") or ""}'.strip()
                 st = {**st, **{k: v for k, v in ip._style(e).items() if k not in ('display', 'opacity')}}
-                if e.tag.split('}')[-1] in ip.SHAPES:
+                point = re.fullmatch(r'\s*[Mm][\s\d.,-]*[Zz]?\s*', e.get('d') or '-')   # an empty path stops the union
+                if e.tag.split('}')[-1] in ip.SHAPES and not point:
                     c = copy.deepcopy(e)
                     c.set('transform', tr)
                     ip._set_style(c, st)

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/uml/exception-violet.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1761" y="-0.1262" width="1.3521" height="1.2523">
+   <feGaussianBlur stdDeviation="0.7886" />
+  </filter>
+  <linearGradient id="back20-exception44-bolt-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9999ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.6000,-7.5067)">
+    <g>
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M30 1 L8 25.6 H20.4 L15 45 L38.6 18.6 H25.4 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-exception">
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.6000,-7.5067)">
+    <g id="back20-exception44-bolt">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M30 1 L8 25.6 H20.4 L15 45 L38.6 18.6 H25.4 z" style="fill:url(#back20-exception44-bolt-yl);stroke:#333366;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/debug/next-statement-both.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back17-hollow41-arrow84-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffff99;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 51.918 4.707 A 3.3 3.3 0 0 0 50.678 4.973 A 3.3 3.3 0 0 0 48.694 8.002 L 48.694 28.694 L 3.998 28.694 A 3.3 3.3 0 0 0 0.703 32.006 L 0.703 68.004 A 3.3 3.3 0 0 0 3.998 71.299 L 48.694 71.299 L 48.694 92.008 A 3.3 3.3 0 0 0 54.256 94.417 L 99.253 52.414 A 3.3 3.3 0 0 0 99.253 47.596 L 54.256 5.593 A 3.3 3.3 0 0 0 51.918 4.707 z " transform="translate(9.5000,9.9965) scale(0.73009,0.73009) translate(-7.5333,-7.4933) translate(7.5000,7.5000) scale(0.15101,0.15101) translate(-50.3333,-50.0000)" />
+  </clipPath>
+  <linearGradient id="front18-arrow38-arrow39-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(9.5000,9.9965) scale(0.73009,0.73009) translate(-7.5333,-7.4933)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15101,0.15101) translate(-50.3333,-50.0000)">
+       <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:#000000;stroke:#000000;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(5.5000,5.0018) scale(0.73268,0.73268) translate(-7.5067,-7.4933)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15152,0.15152) translate(-50.5000,-50.0000)">
+       <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back17-hollow">
+   <g transform="translate(9.5000,9.9965) scale(0.73009,0.73009) translate(-7.5333,-7.4933)">
+    <g id="back17-hollow41-arrow">
+     <g transform="translate(7.5000,7.5000) scale(0.15101,0.15101) translate(-50.3333,-50.0000)">
+      <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:url(#back17-hollow41-arrow84-a);stroke:#cc9900;stroke-width:6.6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 51.934 5.006 A 3 3 0 0 0 50.808 5.253 A 3 3 0 0 0 48.996 7.997 L 48.996 29.004 L 3.993 29.004 A 3 3 0 0 0 1.002 31.994 L 1.002 68.008 A 3 3 0 0 0 3.993 70.999 L 48.996 70.999 L 48.996 92.005 A 3 3 0 0 0 54.045 94.187 L 99.049 52.192 A 3 3 0 0 0 99.049 47.811 L 54.045 5.798 A 3 3 0 0 0 51.934 5.006 z " transform="translate(0.5,0.4) translate(5.5000,5.0018) scale(0.73268,0.73268) translate(-7.5067,-7.4933) translate(7.5000,7.5000) scale(0.15152,0.15152) translate(-50.5000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front18-arrow">
+   <g transform="translate(5.5000,5.0018) scale(0.73268,0.73268) translate(-7.5067,-7.4933)">
+    <g id="front18-arrow38-arrow">
+     <g transform="translate(7.5000,7.5000) scale(0.15152,0.15152) translate(-50.5000,-50.0000)">
+      <path d="M4 32 H52 V8 L97 50 L52 92 V68 H4 z" style="fill:url(#front18-arrow38-arrow39-a);stroke:#996600;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

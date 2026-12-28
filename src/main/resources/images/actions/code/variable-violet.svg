@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/variable-violet.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1837" y="-0.1225" width="1.3675" height="1.2450">
+   <feGaussianBlur stdDeviation="0.7656" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.36058,0.36058) translate(-24.0000,-24.0000)">
+    <g transform="translate(-12.567709)">
+     <g transform="matrix(-0.21039073,0,0,0.21039073,79.353525,-4.457604)">
+      <path d="m 140.91072,92.891924 53.92407,-53.924073 70.98169,71.531939 -53.37383,48.97186 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      <path d="M 212.44265,159.47165 140.91072,92.891924 v 70.431446 l 71.53193,68.23046 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      <path d="m 212.44265,159.47165 53.37383,-48.97186 v 71.53193 l -53.37383,49.52211 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-variable">
+   <g transform="translate(7.5000,7.5000) scale(0.36058,0.36058) translate(-24.0000,-24.0000)">
+    <g id="back21-variable48-layer1" transform="translate(-12.567709)">
+     <g id="back21-variable48-g1867" transform="matrix(-0.21039073,0,0,0.21039073,79.353525,-4.457604)">
+      <path id="back21-variable48-path1781" d="m 140.91072,92.891924 53.92407,-53.924073 70.98169,71.531939 -53.37383,48.97186 z" style="fill:#ccccff;fill-opacity:1;stroke:#9999ff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back21-variable48-path1779" d="M 212.44265,159.47165 140.91072,92.891924 v 70.431446 l 71.53193,68.23046 z" style="fill:#333366;fill-opacity:1;stroke:#333366;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back21-variable48-path1777" d="m 212.44265,159.47165 53.37383,-48.97186 v 71.53193 l -53.37383,49.52211 z" style="fill:#6666cc;fill-opacity:1;stroke:#666699;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

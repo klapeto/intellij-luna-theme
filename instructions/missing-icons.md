@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1006 icons for 4151 IDE paths. The number of D designs is an upper limit: many
+Already done: 1028 icons for 4220 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -142,8 +142,8 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D35 (done) | AI Assistant and Air (4 of 5) | 41 | 50 |
 | D36 (done) | AI Assistant and Air (5 of 5) | 39 | 48 |
 | D37 (done) | Rider (1 of 6) | 35 | 85 |
-| D38 | Rider (2 of 6) | 40 | 69 |
-| D39 | Rider (3 of 6) | 42 | 69 |
+| D38 (done) | Rider (2 of 6) | 40 | 69 |
+| D39 (done) | Rider (3 of 6) | 42 | 69 |
 | D40 | Rider (4 of 6) | 41 | 84 |
 | D41 | Rider (5 of 6) | 41 | 83 |
 | D42 | Rider (6 of 6) | 41 | 87 |
@@ -1650,91 +1650,91 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D38: Rider (2 of 6)
 
-- [ ] `/resharper/UnityObjectType/UsageAnimationClip.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimationClip.svg`
-- [ ] `/resharper/UnityObjectType/UsageAnimatorState.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimatorState.svg`
-- [ ] `/resharper/UnityObjectType/UsageAnimatorStateMachine.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimatorStateMachine.svg`
-- [ ] `/resharper/YamlFileType/FileYaml.svg`; also: `/expui/resharper/YamlFileType/FileYaml.svg`
-- [ ] `/rider/actions/cancelCompile.svg`; also: `/rider/expui/actions/cancelCompile.svg`, `/rider/expui/actions/cancelCompile@20x20.svg`
-- [ ] `/rider/actions/compileLive.svg`; also: `/rider/expui/actions/compileLive.svg`, `/rider/expui/actions/compileLive@20x20.svg`
-- [ ] `/rider/actions/compileSelected.svg`; also: `/rider/expui/actions/compileSelected.svg`
-- [ ] `/rider/actions/compileStartup.svg`; also: `/rider/expui/actions/compileStartup.svg`
-- [ ] `/rider/actions/groupByKind.svg`; also: `/rider/expui/actions/groupByKind.svg`, `/resharper/ServicesNavigation/Kind.svg`, `/resharper/expui/ServicesNavigation/Kind.svg`
-- [ ] `/rider/actions/menu-openSolution.svg`
-- [ ] `/rider/actions/showLog.svg`; also: `/rider/expui/actions/showLog.svg`
-- [ ] `/rider/actions/solutionAnalysis.svg`; same name: `/resharper/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis@20x20.svg`
-- [ ] `/rider/actions/solutionAnalysisOff.svg`; also: `/rider/expui/actions/solutionAnalysisOff.svg`
-- [ ] `/rider/actions/solutionAnalysisOn.svg`; also: `/rider/expui/actions/solutionAnalysisOn.svg`
-- [ ] `/rider/android/avd_manager.svg`
-- [ ] `/rider/android/sdk_manager.svg`
-- [ ] `/rider/codelens/insightGenericLens.svg`
-- [ ] `/rider/codelens/insightHotkey0.svg`
-- [ ] `/rider/codelens/insightHotkey1.svg`
-- [ ] `/rider/codelens/insightHotkey2.svg`
-- [ ] `/rider/codelens/insightHotkey3.svg`
-- [ ] `/rider/codelens/insightHotkey4.svg`
-- [ ] `/rider/codelens/insightHotkey5.svg`
-- [ ] `/rider/codelens/insightHotkey6.svg`
-- [ ] `/rider/codelens/insightHotkey7.svg`
-- [ ] `/rider/codelens/insightHotkey8.svg`
-- [ ] `/rider/codelens/insightHotkey9.svg`
-- [ ] `/rider/codelens/insightMore.svg`
-- [ ] `/rider/codeStyle/configurableLayer.svg` (11×11); also: `/rider/expui/codeStyle/configurableLayer.svg`
-- [ ] `/rider/codeStyle/configurableProject.svg` (11×11); also: `/rider/expui/codeStyle/configurableProject.svg`
-- [ ] `/rider/commandLineArgs/addArgument.svg`; also: `/rider/expui/commandLineArgs/addArgument.svg`
-- [ ] `/rider/commandLineArgs/addValue.svg`; also: `/rider/expui/commandLineArgs/addValue.svg`
-- [ ] `/rider/databaseProjectToolWindow.svg` (13×13); also: `/rider/expui/databaseProjectToolWindow.svg`, `/rider/expui/databaseProjectToolWindow@20x20.svg`
-- [ ] `/rider/debugger/db_add_breakpoint.svg` (12×12)
-- [ ] `/rider/debugger/db_cant_add_breakpoint.svg` (12×12)
-- [ ] `/rider/debugger/debugger.svg`
-- [ ] `/rider/debugger/evaluateWithBreakpoints.svg`; also: `/rider/expui/debugger/evaluateWithBreakpoints.svg`
-- [ ] `/rider/debugger/external.svg`
-- [ ] `/rider/debugger/followupStatement.svg`
-- [ ] `/rider/debugger/frameAsync.svg` (19×12); also: `/rider/expui/debugger/frameAsync.svg`
+- [x] `/resharper/UnityObjectType/UsageAnimationClip.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimationClip.svg`
+- [x] `/resharper/UnityObjectType/UsageAnimatorState.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimatorState.svg`
+- [x] `/resharper/UnityObjectType/UsageAnimatorStateMachine.svg`; also: `/expui/resharper/UnityObjectType/UsageAnimatorStateMachine.svg`
+- [x] `/resharper/YamlFileType/FileYaml.svg`; also: `/expui/resharper/YamlFileType/FileYaml.svg`
+- [x] `/rider/actions/cancelCompile.svg`; also: `/rider/expui/actions/cancelCompile.svg`, `/rider/expui/actions/cancelCompile@20x20.svg`
+- [x] `/rider/actions/compileLive.svg`; also: `/rider/expui/actions/compileLive.svg`, `/rider/expui/actions/compileLive@20x20.svg`
+- [x] `/rider/actions/compileSelected.svg`; also: `/rider/expui/actions/compileSelected.svg`
+- [x] `/rider/actions/compileStartup.svg`; also: `/rider/expui/actions/compileStartup.svg`
+- [x] `/rider/actions/groupByKind.svg`; also: `/rider/expui/actions/groupByKind.svg`, `/resharper/ServicesNavigation/Kind.svg`, `/resharper/expui/ServicesNavigation/Kind.svg`
+- [x] `/rider/actions/menu-openSolution.svg`
+- [x] `/rider/actions/showLog.svg`; also: `/rider/expui/actions/showLog.svg`
+- [x] `/rider/actions/solutionAnalysis.svg`; same name: `/resharper/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/resharper/expui/SolutionAnalysis/SolutionAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis.svg`, `/rider/expui/toolwindows/toolWindowSolutionWideAnalysis@20x20.svg`
+- [x] `/rider/actions/solutionAnalysisOff.svg`; also: `/rider/expui/actions/solutionAnalysisOff.svg`
+- [x] `/rider/actions/solutionAnalysisOn.svg`; also: `/rider/expui/actions/solutionAnalysisOn.svg`
+- [x] `/rider/android/avd_manager.svg`
+- [x] `/rider/android/sdk_manager.svg`
+- [x] `/rider/codelens/insightGenericLens.svg`
+- [x] `/rider/codelens/insightHotkey0.svg`
+- [x] `/rider/codelens/insightHotkey1.svg`
+- [x] `/rider/codelens/insightHotkey2.svg`
+- [x] `/rider/codelens/insightHotkey3.svg`
+- [x] `/rider/codelens/insightHotkey4.svg`
+- [x] `/rider/codelens/insightHotkey5.svg`
+- [x] `/rider/codelens/insightHotkey6.svg`
+- [x] `/rider/codelens/insightHotkey7.svg`
+- [x] `/rider/codelens/insightHotkey8.svg`
+- [x] `/rider/codelens/insightHotkey9.svg`
+- [x] `/rider/codelens/insightMore.svg`
+- [x] `/rider/codeStyle/configurableLayer.svg` (11×11); also: `/rider/expui/codeStyle/configurableLayer.svg`
+- [x] `/rider/codeStyle/configurableProject.svg` (11×11); also: `/rider/expui/codeStyle/configurableProject.svg`
+- [x] `/rider/commandLineArgs/addArgument.svg`; also: `/rider/expui/commandLineArgs/addArgument.svg`
+- [x] `/rider/commandLineArgs/addValue.svg`; also: `/rider/expui/commandLineArgs/addValue.svg`
+- [x] `/rider/databaseProjectToolWindow.svg` (13×13); also: `/rider/expui/databaseProjectToolWindow.svg`, `/rider/expui/databaseProjectToolWindow@20x20.svg`
+- [x] `/rider/debugger/db_add_breakpoint.svg` (12×12)
+- [x] `/rider/debugger/db_cant_add_breakpoint.svg` (12×12)
+- [x] `/rider/debugger/debugger.svg`
+- [x] `/rider/debugger/evaluateWithBreakpoints.svg`; also: `/rider/expui/debugger/evaluateWithBreakpoints.svg`
+- [x] `/rider/debugger/external.svg`
+- [x] `/rider/debugger/followupStatement.svg`
+- [x] `/rider/debugger/frameAsync.svg` (19×12); also: `/rider/expui/debugger/frameAsync.svg`
 
 ## D39: Rider (3 of 6)
 
-- [ ] `/rider/debugger/frameAsyncEnumerable.svg` (19×12); also: `/rider/expui/debugger/frameAsyncEnumerable.svg`
-- [ ] `/rider/debugger/frameBreakpoint.svg` (19×12); also: `/rider/expui/debugger/frameBreakpoint.svg`
-- [ ] `/rider/debugger/frameEnumerable.svg` (19×12); also: `/rider/expui/debugger/frameEnumerable.svg`
-- [ ] `/rider/debugger/frameException.svg` (19×12); also: `/rider/expui/debugger/frameException.svg`
-- [ ] `/rider/debugger/frameExternal.svg` (19×12); also: `/rider/expui/debugger/frameExternal.svg`
-- [ ] `/rider/debugger/frameLambda.svg` (19×12); also: `/rider/expui/debugger/frameLambda.svg`
-- [ ] `/rider/debugger/frameNative.svg` (19×12); also: `/rider/expui/debugger/frameNative.svg`
-- [ ] `/rider/debugger/frameRegular.svg` (19×12); also: `/rider/expui/debugger/frameRegular.svg`
-- [ ] `/rider/debugger/hotReload.svg`; also: `/rider/expui/debugger/hotReload.svg`
-- [ ] `/rider/debugger/Immediate.svg`
-- [ ] `/rider/debugger/muteOtherBreakpoints.svg`; also: `/rider/expui/debugger/muteOtherBreakpoints.svg`
-- [ ] `/rider/debugger/nextAndFollowupStatement.svg`
-- [ ] `/rider/debugger/nextStatement.svg`; also: `/rider/expui/debugger/nextStatement.svg`
-- [ ] `/rider/debugger/parallelStacks.svg`; also: `/rider/expui/debugger/parallelStacks.svg`
-- [ ] `/rider/debugger/predictedException.svg`
-- [ ] `/rider/debugger/predictedExceptionInline.svg` (12×12)
-- [ ] `/rider/debugger/predictedFlow.svg`
-- [ ] `/rider/debugger/predictiveDebugger.svg`; also: `/resharper/Debugger/PredictiveDebugger.svg`, `/rider/expui/debugger/predictiveDebugger.svg`, `/resharper/expui/Debugger/PredictiveDebugger.svg`
-- [ ] `/rider/debugger/RevealOff_Flag1.svg`
-- [ ] `/rider/debugger/RevealOff_Flag2.svg`
-- [ ] `/rider/debugger/RevealOff_Key.svg`
-- [ ] `/rider/debugger/RevealOff_Star.svg`
-- [ ] `/rider/debugger/RevealOn_Flag1.svg`
-- [ ] `/rider/debugger/RevealOn_Flag2.svg`
-- [ ] `/rider/debugger/RevealOn_Key.svg`
-- [ ] `/rider/debugger/RevealOn_Star.svg`
-- [ ] `/rider/debugger/SyntheticsGroup.svg`
-- [ ] `/rider/debugger/SyntheticVariable.svg`
-- [ ] `/rider/debugger/taskActive.svg`; also: `/rider/expui/debugger/taskActive.svg`
-- [ ] `/rider/debugger/taskAwaiting.svg`; also: `/rider/expui/debugger/taskAwaiting.svg`
-- [ ] `/rider/debugger/taskBlocked.svg`; also: `/rider/expui/debugger/taskBlocked.svg`
-- [ ] `/rider/debugger/taskDeadlocked.svg`; also: `/rider/expui/debugger/taskDeadlocked.svg`
-- [ ] `/rider/debugger/tasks.svg`; also: `/rider/expui/debugger/tasks.svg`
-- [ ] `/rider/debugger/typeGroup.svg`
-- [ ] `/rider/debugger/typeVariable.svg`
-- [ ] `/rider/designer/winforms-component.svg`
-- [ ] `/rider/designer/winforms-usercontrol.svg`
-- [ ] `/rider/Diagramming/aggregation.svg`; also: `/rider/expui/Diagramming/aggregation.svg`; sister: actions/uml/aggregation
-- [ ] `/rider/Diagramming/inheritance.svg`; also: `/rider/expui/Diagramming/inheritance.svg`
-- [ ] `/rider/Diagramming/injection.svg`; also: `/rider/expui/Diagramming/injection.svg`
-- [ ] `/rider/Diagramming/MetricDisplay.svg`; also: `/resharper/Diagramming/MetricDisplay.svg`, `/rider/expui/Diagramming/MetricDisplay.svg`, `/resharper/expui/Diagramming/MetricDisplay.svg`
-- [ ] `/rider/Diagramming/returnType.svg`; also: `/rider/expui/Diagramming/returnType.svg`
+- [x] `/rider/debugger/frameAsyncEnumerable.svg` (19×12); also: `/rider/expui/debugger/frameAsyncEnumerable.svg`
+- [x] `/rider/debugger/frameBreakpoint.svg` (19×12); also: `/rider/expui/debugger/frameBreakpoint.svg`
+- [x] `/rider/debugger/frameEnumerable.svg` (19×12); also: `/rider/expui/debugger/frameEnumerable.svg`
+- [x] `/rider/debugger/frameException.svg` (19×12); also: `/rider/expui/debugger/frameException.svg`
+- [x] `/rider/debugger/frameExternal.svg` (19×12); also: `/rider/expui/debugger/frameExternal.svg`
+- [x] `/rider/debugger/frameLambda.svg` (19×12); also: `/rider/expui/debugger/frameLambda.svg`
+- [x] `/rider/debugger/frameNative.svg` (19×12); also: `/rider/expui/debugger/frameNative.svg`
+- [x] `/rider/debugger/frameRegular.svg` (19×12); also: `/rider/expui/debugger/frameRegular.svg`
+- [x] `/rider/debugger/hotReload.svg`; also: `/rider/expui/debugger/hotReload.svg`
+- [x] `/rider/debugger/Immediate.svg`
+- [x] `/rider/debugger/muteOtherBreakpoints.svg`; also: `/rider/expui/debugger/muteOtherBreakpoints.svg`
+- [x] `/rider/debugger/nextAndFollowupStatement.svg`
+- [x] `/rider/debugger/nextStatement.svg`; also: `/rider/expui/debugger/nextStatement.svg`
+- [x] `/rider/debugger/parallelStacks.svg`; also: `/rider/expui/debugger/parallelStacks.svg`
+- [x] `/rider/debugger/predictedException.svg`
+- [x] `/rider/debugger/predictedExceptionInline.svg` (12×12)
+- [x] `/rider/debugger/predictedFlow.svg`
+- [x] `/rider/debugger/predictiveDebugger.svg`; also: `/resharper/Debugger/PredictiveDebugger.svg`, `/rider/expui/debugger/predictiveDebugger.svg`, `/resharper/expui/Debugger/PredictiveDebugger.svg`
+- [x] `/rider/debugger/RevealOff_Flag1.svg`
+- [x] `/rider/debugger/RevealOff_Flag2.svg`
+- [x] `/rider/debugger/RevealOff_Key.svg`
+- [x] `/rider/debugger/RevealOff_Star.svg`
+- [x] `/rider/debugger/RevealOn_Flag1.svg`
+- [x] `/rider/debugger/RevealOn_Flag2.svg`
+- [x] `/rider/debugger/RevealOn_Key.svg`
+- [x] `/rider/debugger/RevealOn_Star.svg`
+- [x] `/rider/debugger/SyntheticsGroup.svg`
+- [x] `/rider/debugger/SyntheticVariable.svg`
+- [x] `/rider/debugger/taskActive.svg`; also: `/rider/expui/debugger/taskActive.svg`
+- [x] `/rider/debugger/taskAwaiting.svg`; also: `/rider/expui/debugger/taskAwaiting.svg`
+- [x] `/rider/debugger/taskBlocked.svg`; also: `/rider/expui/debugger/taskBlocked.svg`
+- [x] `/rider/debugger/taskDeadlocked.svg`; also: `/rider/expui/debugger/taskDeadlocked.svg`
+- [x] `/rider/debugger/tasks.svg`; also: `/rider/expui/debugger/tasks.svg`
+- [x] `/rider/debugger/typeGroup.svg`
+- [x] `/rider/debugger/typeVariable.svg`
+- [x] `/rider/designer/winforms-component.svg`
+- [x] `/rider/designer/winforms-usercontrol.svg`
+- [x] `/rider/Diagramming/aggregation.svg`; also: `/rider/expui/Diagramming/aggregation.svg`; sister: actions/uml/aggregation
+- [x] `/rider/Diagramming/inheritance.svg`; also: `/rider/expui/Diagramming/inheritance.svg`
+- [x] `/rider/Diagramming/injection.svg`; also: `/rider/expui/Diagramming/injection.svg`
+- [x] `/rider/Diagramming/MetricDisplay.svg`; also: `/resharper/Diagramming/MetricDisplay.svg`, `/rider/expui/Diagramming/MetricDisplay.svg`, `/resharper/expui/Diagramming/MetricDisplay.svg`
+- [x] `/rider/Diagramming/returnType.svg`; also: `/rider/expui/Diagramming/returnType.svg`
 
 ## D40: Rider (4 of 6)
 

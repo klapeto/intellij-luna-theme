@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/flag/pennant-blue.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1600" y="-0.1360" width="1.3199" height="1.2719">
+   <feGaussianBlur stdDeviation="0.8498" />
+  </filter>
+  <linearGradient id="back25-pennant58-f" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#99c2ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4d94ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back25-pennant58-p" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9999b3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-53.6667,-50.0000)">
+    <path d="M24 12 L94 34 L24 58 z" style="fill:#000000;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M14 8 h10 v90 h-10 z" style="fill:#000000;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="19" cy="7" r="6" style="fill:#000000;stroke:#000000;stroke-width:3.3333" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back25-pennant">
+   <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-53.6667,-50.0000)">
+    <path d="M24 12 L94 34 L24 58 z" style="fill:url(#back25-pennant58-f);stroke:#003399;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M28 18 L78 33" style="fill:none;stroke:#99c2ff;stroke-width:3.3;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M14 8 h10 v90 h-10 z" style="fill:url(#back25-pennant58-p);stroke:#333366;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="19" cy="7" r="6" style="fill:#ffcc00;stroke:#996600;stroke-width:3.3333" />
+   </g>
+  </g>
+ </g>
+</svg>

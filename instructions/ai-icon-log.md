@@ -31,6 +31,62 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D39, Rider 3 of 6: 22 icons, 69 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D39"
+- **New designs, 19:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/stack-frame-breakpoint`, `stack-frame-exception`, `stack-frame-external`, `stack-frame-chip`, `stack-frames`, `code-context-hourglass`, `variable-violet`, `class-return`, `actions/debug/breakpoint-multiple-mute`, `next-statement-both`, `next-statement-violet`, `bug-undo-redo`, `actions/uml/exception-violet`, `actions/flag/flag-grey`, `pennant-blue`, `pennant-grey`, `actions/window/window-user`, `objects/gear-run`, `syringe`.
+- **Pictures the sister already had, 3:** `actions/flag/flag-blue`, `actions/uml/aggregation`, and `status/apps/flameshot-tray` as `objects/flame`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the blurred internal shadow under each object in front, to the side where it shows; none under the hourglass, which lies on thin braces. The braces and `aggregation` have no outer shadow.
+- **Script:** `icon_port.py` skips empty paths, as in the sister's `code-context`; they made the outline of an object fail.
+- **Choices:** what the debugger predicts or makes up itself is violet, as in the IDE. Stack frames keep the three bars with a mark: a breakpoint, a lightning bolt for an exception, the link arrow for external code, a chip for native code. An iterator frame is the braces, an async iterator the braces with an hourglass, a lambda the anonymous method. A blocked task is the "no" sign, a deadlocked one the lock. A type variable is the class. The metric is the numbered ball.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/code/anonymous-method`: `/rider/debugger/frameLambda.svg`, `/rider/expui/debugger/frameLambda.svg`
+  - `actions/code/brackets`: `/rider/debugger/frameEnumerable.svg`, `/rider/expui/debugger/frameEnumerable.svg`
+  - `actions/code/class`: `/rider/debugger/typeVariable.svg`
+  - `actions/code/class-return`: `/rider/Diagramming/returnType.svg`, `/rider/expui/Diagramming/returnType.svg`
+  - `actions/code/code-context-hourglass`: `/rider/debugger/frameAsyncEnumerable.svg`, `/rider/expui/debugger/frameAsyncEnumerable.svg`
+  - `actions/code/group-by-class`: `/rider/debugger/typeGroup.svg`
+  - `actions/code/hierarchy`: `/rider/Diagramming/inheritance.svg`, `/rider/expui/Diagramming/inheritance.svg`
+  - `actions/code/module`: `/rider/designer/winforms-component.svg`
+  - `actions/code/stack-frame`: `/rider/debugger/frameRegular.svg`, `/rider/expui/debugger/frameRegular.svg`
+  - `actions/code/stack-frame-breakpoint`: `/rider/debugger/frameBreakpoint.svg`, `/rider/expui/debugger/frameBreakpoint.svg`
+  - `actions/code/stack-frame-chip`: `/rider/debugger/frameNative.svg`, `/rider/expui/debugger/frameNative.svg`
+  - `actions/code/stack-frame-exception`: `/rider/debugger/frameException.svg`, `/rider/expui/debugger/frameException.svg`
+  - `actions/code/stack-frame-external`: `/rider/debugger/frameExternal.svg`, `/rider/expui/debugger/frameExternal.svg`
+  - `actions/code/stack-frames`: `/rider/debugger/parallelStacks.svg`, `/rider/expui/debugger/parallelStacks.svg`
+  - `actions/code/variable-violet`: `/rider/debugger/SyntheticVariable.svg`
+  - `actions/debug/breakpoint-multiple-mute`: `/rider/debugger/muteOtherBreakpoints.svg`, `/rider/expui/debugger/muteOtherBreakpoints.svg`
+  - `actions/debug/bug-undo-redo`: `/rider/debugger/predictiveDebugger.svg`, `/resharper/Debugger/PredictiveDebugger.svg`, `/rider/expui/debugger/predictiveDebugger.svg`, `/resharper/expui/Debugger/PredictiveDebugger.svg`
+  - `actions/debug/next-statement`: `/rider/debugger/nextStatement.svg`, `/rider/expui/debugger/nextStatement.svg`
+  - `actions/debug/next-statement-both`: `/rider/debugger/nextAndFollowupStatement.svg`
+  - `actions/debug/next-statement-violet`: `/rider/debugger/predictedFlow.svg`
+  - `actions/draw/draw-number`: `/rider/Diagramming/MetricDisplay.svg`, `/resharper/Diagramming/MetricDisplay.svg`, `/rider/expui/Diagramming/MetricDisplay.svg`, `/resharper/expui/Diagramming/MetricDisplay.svg`
+  - `actions/favourites/favourites`: `/rider/debugger/RevealOn_Star.svg`
+  - `actions/favourites/rating-off`: `/rider/debugger/RevealOff_Star.svg`
+  - `actions/flag/flag-blue`: `/rider/debugger/RevealOn_Flag1.svg`
+  - `actions/flag/flag-grey`: `/rider/debugger/RevealOff_Flag1.svg`
+  - `actions/flag/pennant-blue`: `/rider/debugger/RevealOn_Flag2.svg`
+  - `actions/flag/pennant-grey`: `/rider/debugger/RevealOff_Flag2.svg`
+  - `actions/run/run`: `/rider/debugger/taskActive.svg`, `/rider/expui/debugger/taskActive.svg`
+  - `actions/security/lock`: `/rider/debugger/taskDeadlocked.svg`, `/rider/expui/debugger/taskDeadlocked.svg`
+  - `actions/symbols/cancel`: `/rider/debugger/taskBlocked.svg`, `/rider/expui/debugger/taskBlocked.svg`
+  - `actions/uml/aggregation`: `/rider/Diagramming/aggregation.svg`, `/rider/expui/Diagramming/aggregation.svg`
+  - `actions/uml/exception-violet`: `/rider/debugger/predictedException.svg`, `/rider/debugger/predictedExceptionInline.svg`
+  - `actions/window/window-user`: `/rider/designer/winforms-usercontrol.svg`
+  - `apps/console`: `/rider/debugger/Immediate.svg`
+  - `objects/flame`: `/rider/debugger/hotReload.svg`, `/rider/expui/debugger/hotReload.svg`
+  - `objects/flask`: `/rider/debugger/SyntheticsGroup.svg`
+  - `objects/gear-run`: `/rider/debugger/tasks.svg`, `/rider/expui/debugger/tasks.svg`
+  - `objects/hourglass`: `/rider/debugger/taskAwaiting.svg`, `/rider/expui/debugger/taskAwaiting.svg`
+  - `objects/key`: `/rider/debugger/RevealOn_Key.svg`
+  - `objects/key-grey`: `/rider/debugger/RevealOff_Key.svg`
+  - `objects/syringe`: `/rider/Diagramming/injection.svg`, `/rider/expui/Diagramming/injection.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D38, Rider 2 of 6: 26 icons, 69 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
