@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D61, ReSharper common, inspections and services 11 of 11: 9 icons, 90 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D61"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/run/run-cross`, `run-question`, `run-cancel`, `actions/test/unit-test-run`, `unit-test-hourglass`, `unit-test-link`.
+- **From the sister as they are, 2:** `status/task/task-process-3`, `task-process-4`.
+- **Corner mark, 1:** `emblems/question-mark-top` from `actions/symbols/question`, at the upper right as in the IDE.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each sign, blurred, to the lower left.
+- **Choices:** a finished test is the run arrow with a sign, because it can be run again from there: check mark, error, warning (broken), question (inconclusive), cross (aborted), "no" sign (ignored). An aborted state is the red cross, as in `Common/Abort`, because the sister's rules forbid hands. The progress pies go on in quarters: step 5 half, 6 to 8 three quarters, 9 full. The test frameworks (MSTest, NUnit, xUnit, JsUnit, VSTest) share the green test cube, as JUnit and Google Test do. `VsShortcutOptionsPage` has the same picture as MSTest in ReSharper, but is about Visual Studio, so it shows that icon.
+- **Left out:** nothing.
+- **Mapped:**
+  - `actions/navigation/go-bottom`: `/resharper/UnitTesting/ScrollToBottom.svg`, `/resharper/expui/UnitTesting/ScrollToBottom.svg`
+  - `actions/run/run-all`: `/resharper/UnitTesting/RunAll.svg`, `/resharper/expui/UnitTesting/RunAll.svg`
+  - `actions/run/run-cancel`: `/resharper/UnitTesting/TestMethodIgnored.svg`, `/resharper/UnitTesting/TestFixtureIgnored.svg`, `/resharper/expui/UnitTesting/TestMethodIgnored.svg`, `/resharper/expui/UnitTesting/TestFixtureIgnored.svg`
+  - `actions/run/run-cross`: `/resharper/UnitTesting/RunAborted.svg`, `/resharper/expui/UnitTesting/RunAborted.svg`, `/resharper/UnitTesting/TestMethodAborted.svg`, `/resharper/UnitTesting/TestFixtureAborted.svg`, `/resharper/expui/UnitTesting/TestMethodAborted.svg`, `/resharper/expui/UnitTesting/TestFixtureAborted.svg`
+  - `actions/run/run-error`: `/resharper/UnitTesting/RunBrokenError.svg`, `/resharper/expui/UnitTesting/RunBrokenError.svg`, `/resharper/UnitTesting/TestMethodFail.svg`, `/resharper/UnitTesting/TestFixtureFail.svg`, `/resharper/expui/UnitTesting/TestMethodFail.svg`, `/resharper/expui/UnitTesting/TestFixtureFail.svg`
+  - `actions/run/run-question`: `/resharper/UnitTesting/RunInconclusive.svg`, `/resharper/expui/UnitTesting/RunInconclusive.svg`
+  - `actions/run/run-success`: `/resharper/UnitTesting/TestMethodSuccess.svg`, `/resharper/UnitTesting/TestFixtureSuccess.svg`, `/resharper/expui/UnitTesting/TestMethodSuccess.svg`, `/resharper/expui/UnitTesting/TestFixtureSuccess.svg`
+  - `actions/run/run-warning`: `/resharper/UnitTesting/RunBroken.svg`, `/resharper/expui/UnitTesting/RunBroken.svg`, `/resharper/UnitTesting/TestMethodBroken.svg`, `/resharper/expui/UnitTesting/TestMethodBroken.svg`
+  - `actions/security/lock`: `/resharper/UnitTesting/LockSession.svg`, `/resharper/expui/UnitTesting/LockSession.svg`
+  - `actions/symbols/error`: `/resharper/UnitTesting/StatusBrokenError.svg`, `/resharper/expui/UnitTesting/StatusBrokenError.svg`
+  - `actions/symbols/error-hourglass`: `/resharper/UnitTesting/RunningError.svg`, `/resharper/expui/UnitTesting/RunningError.svg`
+  - `actions/symbols/question`: `/resharper/UnitTesting/StatusInconclusive.svg`, `/resharper/expui/UnitTesting/StatusInconclusive.svg`
+  - `actions/symbols/remove`: `/resharper/UnitTesting/StatusAborted.svg`, `/resharper/expui/UnitTesting/StatusAborted.svg`
+  - `actions/symbols/warning`: `/resharper/UnitTesting/StatusBroken.svg`, `/resharper/expui/UnitTesting/StatusBroken.svg`
+  - `actions/tag/tag`: `/resharper/UnitTesting/Category.svg`, `/resharper/expui/UnitTesting/Category.svg`
+  - `actions/test/unit-test`: `/resharper/UnitTesting/Mstest.svg`, `/resharper/expui/UnitTesting/Mstest.svg`, `/resharper/UnitTesting/TestMethod.svg`, `/resharper/expui/UnitTesting/TestMethod.svg`, `/resharper/UnitTesting/UnitTestingOptionsPage.svg`, `/resharper/expui/UnitTesting/UnitTestingOptionsPage.svg`, `/resharper/UnitTestingJavaScript/Jsunit.svg`, `/resharper/UnitTestingNunit/Nunit.svg`, `/resharper/expui/UnitTestingNunit/Nunit.svg`, `/resharper/UnitTestingXunit/Xunit.svg`, `/resharper/expui/UnitTestingXunit/Xunit.svg`, `/resharper/VsTest/VsTest.svg`, `/resharper/UnitTestingVsTest/VsTest.svg`, `/resharper/expui/UnitTestingVsTest/VsTest.svg`
+  - `actions/test/unit-test-hourglass`: `/resharper/UnitTesting/RunningTest.svg`, `/resharper/expui/UnitTesting/RunningTest.svg`
+  - `actions/test/unit-test-link`: `/resharper/UnitTesting/TestLinker.svg`, `/resharper/expui/UnitTesting/TestLinker.svg`
+  - `actions/test/unit-test-run`: `/resharper/UnitTesting/UnitTestRunner.svg`, `/resharper/expui/UnitTesting/UnitTestRunner.svg`, `/resharper/UnitTestingFeature/UnitTestRunner.svg`
+  - `actions/test/unit-tests`: `/resharper/UnitTesting/Session.svg`, `/resharper/expui/UnitTesting/Session.svg`, `/resharper/UnitTesting/TestFixtureToolWindow.svg`, `/resharper/expui/UnitTesting/TestFixtureToolWindow.svg`, `/resharper/UnitTesting/UnitSession.svg`, `/resharper/UnitTestingFeature/UnitSession.svg`
+  - `actions/text/format-justify-fill`: `/resharper/UnitTestingFeature/Verbose.svg`
+  - `apps/visual-studio`: `/resharper/VsOptionPages/VsShortcutOptionsPage.svg`, `/resharper/expui/VsOptionPages/VsShortcutOptionsPage.svg`
+  - `emblems/checkmark`: `/resharper/UnitTesting/StatusSuccessPassive.svg`, `/resharper/expui/UnitTesting/StatusSuccessPassive.svg`
+  - `emblems/critical`: `/resharper/UnitTestingFeature/Fatal.svg`
+  - `emblems/question-mark-top`: `/resharper/UnitTesting/Outdated.svg`, `/resharper/expui/UnitTesting/Outdated.svg`
+  - `objects/hourglass`: `/resharper/UnitTesting/TestPending.svg`, `/resharper/expui/UnitTesting/TestPending.svg`
+  - `objects/paw`: `/resharper/UnitTesting/TrackRun.svg`, `/resharper/expui/UnitTesting/TrackRun.svg`
+  - `objects/tools`: `/resharper/UnitTesting/BuildPolicy.svg`, `/resharper/expui/UnitTesting/BuildPolicy.svg`
+  - `status/task/task-process-2`: `/resharper/TreeProgress/Progress5.svg`
+  - `status/task/task-process-3`: `/resharper/TreeProgress/Progress6.svg`, `/resharper/TreeProgress/Progress7.svg`, `/resharper/TreeProgress/Progress8.svg`
+  - `status/task/task-process-4`: `/resharper/TreeProgress/Progress9.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D60, ReSharper common, inspections and services 10 of 11: 6 icons, 54 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

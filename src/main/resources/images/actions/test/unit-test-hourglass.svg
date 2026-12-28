@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/unit-test-hourglass.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 141.384 80.113 A 6.859 6.859 0 0 1 146.216 81.885 L 210.636 139.809 L 260.965 102.07 A 6.859 6.859 0 0 1 265.742 100.728 A 6.859 6.859 0 0 1 271.943 107.546 L 271.943 182.998 A 6.859 6.859 0 0 1 269.205 188.474 L 214.34 229.622 A 6.859 6.859 0 0 1 213.83 229.971 A 6.859 6.859 0 0 1 213.455 230.186 A 6.859 6.859 0 0 1 213.32 230.266 A 6.859 6.859 0 0 1 212.569 230.588 A 6.859 6.859 0 0 1 211.764 230.83 A 6.859 6.859 0 0 1 211.146 230.937 A 6.859 6.859 0 0 1 210.824 230.991 A 6.859 6.859 0 0 1 210.77 230.991 A 6.859 6.859 0 0 1 208.462 230.749 A 6.859 6.859 0 0 1 207.657 230.481 A 6.859 6.859 0 0 1 207.174 230.293 A 6.859 6.859 0 0 1 207.147 230.266 A 6.859 6.859 0 0 1 206.583 229.944 A 6.859 6.859 0 0 1 206.315 229.783 A 6.859 6.859 0 0 1 205.644 229.246 L 205.59 229.193 L 137.036 167.51 A 6.859 6.859 0 0 1 134.781 162.41 L 134.781 86.985 A 6.859 6.859 0 0 1 141.384 80.113 z " transform="translate(5.0038,7.0000) scale(0.99810,0.99810) translate(-8.0000,-7.2533) translate(-12.567709) matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" />
+  </clipPath>
+  <linearGradient id="front10-hourglass20-wood" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front10-hourglass20-glass" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.0038,7.0000) scale(0.99810,0.99810) translate(-8.0000,-7.2533)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" style="stroke-width:13.7169;stroke-dasharray:none">
+       <path d="m 141.63764,86.977204 54.86752,-41.150637 68.58439,61.725953 -52.6469,51.91913 z" style="fill:#000000;stroke:#000000;stroke-width:13.7169;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m 210.22204,148.70316 -68.5844,-61.725956 v 75.442836 l 68.5844,61.72596 z" style="fill:#000000;stroke:#000000;stroke-width:13.7169;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m 210.22204,148.70316 54.86751,-41.15064 v 75.44284 L 210.22204,224.146 Z" style="fill:#000000;stroke:#000000;stroke-width:13.7169;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.5329,11.0000) scale(0.53286,0.53286) translate(-7.4933,-7.5067)">
+     <g>
+      <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+      <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-test">
+   <g transform="translate(5.0038,7.0000) scale(0.99810,0.99810) translate(-8.0000,-7.2533)">
+    <g id="back9-test23-layer1" transform="translate(-12.567709)">
+     <g id="back9-test23-g1867" transform="matrix(-0.07290288,0,0,0.07290288,35.393501,-2.5908886)" style="stroke-width:13.7169;stroke-dasharray:none">
+      <path id="back9-test23-path1781" d="m 141.63764,86.977204 54.86752,-41.150637 68.58439,61.725953 -52.6469,51.91913 z" style="fill:#99ff66;fill-opacity:1;stroke:#66cc33;stroke-width:13.7169;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back9-test23-path1779" d="m 210.22204,148.70316 -68.5844,-61.725956 v 75.442836 l 68.5844,61.72596 z" style="fill:#006600;fill-opacity:1;stroke:#2a4b2a;stroke-width:13.7169;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path id="back9-test23-path1777" d="m 210.22204,148.70316 54.86751,-41.15064 v 75.44284 L 210.22204,224.146 Z" style="fill:#66cc33;fill-opacity:1;stroke:#009900;stroke-width:13.7169;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 2.098 3.784e-05 C 1.498 3.784e-05 0.999 0.499 0.999 1.1 L 0.999 1.899 C 0.999 2.499 1.498 2.998 2.098 2.998 L 3 2.998 L 3 3.999 C 3 4.624 3.248 5.159 3.583 5.568 C 3.917 5.977 4.332 6.282 4.723 6.543 C 5.114 6.803 5.485 7.02 5.723 7.206 C 5.932 7.369 5.988 7.476 5.998 7.499 C 5.998 7.499 5.962 7.607 5.723 7.793 C 5.485 7.978 5.114 8.199 4.723 8.46 C 4.332 8.72 3.917 9.026 3.583 9.435 C 3.248 9.844 3 10.375 3 11 L 3 12 L 2.098 12 C 1.498 12 0.999 12.499 0.999 13.1 L 0.999 13.899 C 0.999 14.5 1.498 14.999 2.098 14.999 L 12.9 14.999 C 13.501 14.999 14 14.5 14 13.899 L 14 13.1 C 14 12.499 13.501 12 12.9 12 L 11.999 12 L 11.999 11 C 11.999 10.375 11.754 9.844 11.419 9.435 C 11.085 9.026 10.667 8.72 10.276 8.46 C 9.885 8.199 9.514 7.978 9.275 7.793 C 9.036 7.607 9 7.499 9 7.499 L 9 7.496 C 9.011 7.473 9.066 7.369 9.275 7.206 C 9.514 7.02 9.885 6.803 10.276 6.543 C 10.667 6.282 11.085 5.977 11.419 5.568 C 11.754 5.159 11.999 4.624 11.999 3.999 L 11.999 2.998 L 12.9 2.998 C 13.501 2.998 14 2.499 14 1.899 L 14 1.1 C 14 0.499 13.501 3.784e-05 12.9 3.784e-05 L 2.098 3.784e-05 z " transform="translate(-0.5,0.4) translate(11.5329,11.0000) scale(0.53286,0.53286) translate(-7.4933,-7.5067)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front10-hourglass">
+   <g transform="translate(11.5329,11.0000) scale(0.53286,0.53286) translate(-7.4933,-7.5067)">
+    <g id="front10-hourglass20-hourglass">
+     <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:url(#front10-hourglass20-glass);stroke:#336699;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#ffcc00" />
+     <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:url(#front10-hourglass20-wood);stroke:#662200;stroke-width:1" />
+     <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:url(#front10-hourglass20-wood);stroke:#662200;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

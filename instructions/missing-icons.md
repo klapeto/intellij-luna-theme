@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1237 icons for 5691 IDE paths. The number of D designs is an upper limit: many
+Already done: 1246 icons for 5781 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -173,7 +173,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D58 (done) | ReSharper: common, inspections and services (8 of 11) | 41 | 111 |
 | D59 (done) | ReSharper: common, inspections and services (9 of 11) | 12 | 61 |
 | D60 (done) | ReSharper: common, inspections and services (10 of 11) | 41 | 54 |
-| D61 | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
+| D61 (done) | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
 | D62 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
 | D63 | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
 | D64 | Docker, Kubernetes and cloud (3 of 3) | 31 | 49 |
@@ -2643,49 +2643,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D61: ReSharper: common, inspections and services (11 of 11)
 
-- [ ] `/resharper/TreeProgress/Progress5.svg`
-- [ ] `/resharper/TreeProgress/Progress6.svg`
-- [ ] `/resharper/TreeProgress/Progress7.svg`
-- [ ] `/resharper/TreeProgress/Progress8.svg`
-- [ ] `/resharper/TreeProgress/Progress9.svg`
-- [ ] `/resharper/UnitTesting/BuildPolicy.svg`; also: `/resharper/expui/UnitTesting/BuildPolicy.svg`
-- [ ] `/resharper/UnitTesting/Category.svg`; also: `/resharper/expui/UnitTesting/Category.svg`
-- [ ] `/resharper/UnitTesting/LockSession.svg`; also: `/resharper/expui/UnitTesting/LockSession.svg`
-- [ ] `/resharper/UnitTesting/Mstest.svg`; also: `/resharper/expui/UnitTesting/Mstest.svg`, `/resharper/VsOptionPages/VsShortcutOptionsPage.svg`, `/resharper/expui/VsOptionPages/VsShortcutOptionsPage.svg`
-- [ ] `/resharper/UnitTesting/Outdated.svg`; also: `/resharper/expui/UnitTesting/Outdated.svg`
-- [ ] `/resharper/UnitTesting/RunAborted.svg`; also: `/resharper/expui/UnitTesting/RunAborted.svg`
-- [ ] `/resharper/UnitTesting/RunAll.svg`; also: `/resharper/expui/UnitTesting/RunAll.svg`
-- [ ] `/resharper/UnitTesting/RunBroken.svg`; also: `/resharper/expui/UnitTesting/RunBroken.svg`
-- [ ] `/resharper/UnitTesting/RunBrokenError.svg`; also: `/resharper/expui/UnitTesting/RunBrokenError.svg`
-- [ ] `/resharper/UnitTesting/RunInconclusive.svg`; also: `/resharper/expui/UnitTesting/RunInconclusive.svg`
-- [ ] `/resharper/UnitTesting/RunningError.svg`; also: `/resharper/expui/UnitTesting/RunningError.svg`
-- [ ] `/resharper/UnitTesting/RunningTest.svg`; also: `/resharper/expui/UnitTesting/RunningTest.svg`
-- [ ] `/resharper/UnitTesting/ScrollToBottom.svg`; also: `/resharper/expui/UnitTesting/ScrollToBottom.svg`
-- [ ] `/resharper/UnitTesting/Session.svg`; also: `/resharper/expui/UnitTesting/Session.svg`
-- [ ] `/resharper/UnitTesting/StatusAborted.svg`; also: `/resharper/expui/UnitTesting/StatusAborted.svg`
-- [ ] `/resharper/UnitTesting/StatusBroken.svg`; also: `/resharper/expui/UnitTesting/StatusBroken.svg`
-- [ ] `/resharper/UnitTesting/StatusBrokenError.svg`; also: `/resharper/expui/UnitTesting/StatusBrokenError.svg`
-- [ ] `/resharper/UnitTesting/StatusInconclusive.svg`; also: `/resharper/expui/UnitTesting/StatusInconclusive.svg`
-- [ ] `/resharper/UnitTesting/StatusSuccessPassive.svg`; also: `/resharper/expui/UnitTesting/StatusSuccessPassive.svg`
-- [ ] `/resharper/UnitTesting/TestFixtureToolWindow.svg`; also: `/resharper/expui/UnitTesting/TestFixtureToolWindow.svg`
-- [ ] `/resharper/UnitTesting/TestLinker.svg`; also: `/resharper/expui/UnitTesting/TestLinker.svg`
-- [ ] `/resharper/UnitTesting/TestMethod.svg`; also: `/resharper/expui/UnitTesting/TestMethod.svg`
-- [ ] `/resharper/UnitTesting/TestMethodAborted.svg`; also: `/resharper/UnitTesting/TestFixtureAborted.svg`, `/resharper/expui/UnitTesting/TestMethodAborted.svg`, `/resharper/expui/UnitTesting/TestFixtureAborted.svg`
-- [ ] `/resharper/UnitTesting/TestMethodBroken.svg`; also: `/resharper/expui/UnitTesting/TestMethodBroken.svg`
-- [ ] `/resharper/UnitTesting/TestMethodFail.svg`; also: `/resharper/UnitTesting/TestFixtureFail.svg`, `/resharper/expui/UnitTesting/TestMethodFail.svg`, `/resharper/expui/UnitTesting/TestFixtureFail.svg`
-- [ ] `/resharper/UnitTesting/TestMethodIgnored.svg`; also: `/resharper/UnitTesting/TestFixtureIgnored.svg`, `/resharper/expui/UnitTesting/TestMethodIgnored.svg`, `/resharper/expui/UnitTesting/TestFixtureIgnored.svg`
-- [ ] `/resharper/UnitTesting/TestMethodSuccess.svg`; also: `/resharper/UnitTesting/TestFixtureSuccess.svg`, `/resharper/expui/UnitTesting/TestMethodSuccess.svg`, `/resharper/expui/UnitTesting/TestFixtureSuccess.svg`
-- [ ] `/resharper/UnitTesting/TestPending.svg`; also: `/resharper/expui/UnitTesting/TestPending.svg`
-- [ ] `/resharper/UnitTesting/TrackRun.svg`; also: `/resharper/expui/UnitTesting/TrackRun.svg`
-- [ ] `/resharper/UnitTesting/UnitSession.svg`; also: `/resharper/UnitTestingFeature/UnitSession.svg`
-- [ ] `/resharper/UnitTesting/UnitTestingOptionsPage.svg`; also: `/resharper/expui/UnitTesting/UnitTestingOptionsPage.svg`
-- [ ] `/resharper/UnitTesting/UnitTestRunner.svg`; also: `/resharper/expui/UnitTesting/UnitTestRunner.svg`; same name: `/resharper/UnitTestingFeature/UnitTestRunner.svg`
-- [ ] `/resharper/UnitTestingFeature/Fatal.svg`
-- [ ] `/resharper/UnitTestingFeature/Verbose.svg`
-- [ ] `/resharper/UnitTestingJavaScript/Jsunit.svg`
-- [ ] `/resharper/UnitTestingNunit/Nunit.svg`; also: `/resharper/expui/UnitTestingNunit/Nunit.svg`
-- [ ] `/resharper/UnitTestingXunit/Xunit.svg`; also: `/resharper/expui/UnitTestingXunit/Xunit.svg`
-- [ ] `/resharper/VsTest/VsTest.svg`; same name: `/resharper/UnitTestingVsTest/VsTest.svg`, `/resharper/expui/UnitTestingVsTest/VsTest.svg`
+- [x] `/resharper/TreeProgress/Progress5.svg`
+- [x] `/resharper/TreeProgress/Progress6.svg`
+- [x] `/resharper/TreeProgress/Progress7.svg`
+- [x] `/resharper/TreeProgress/Progress8.svg`
+- [x] `/resharper/TreeProgress/Progress9.svg`
+- [x] `/resharper/UnitTesting/BuildPolicy.svg`; also: `/resharper/expui/UnitTesting/BuildPolicy.svg`
+- [x] `/resharper/UnitTesting/Category.svg`; also: `/resharper/expui/UnitTesting/Category.svg`
+- [x] `/resharper/UnitTesting/LockSession.svg`; also: `/resharper/expui/UnitTesting/LockSession.svg`
+- [x] `/resharper/UnitTesting/Mstest.svg`; also: `/resharper/expui/UnitTesting/Mstest.svg`, `/resharper/VsOptionPages/VsShortcutOptionsPage.svg`, `/resharper/expui/VsOptionPages/VsShortcutOptionsPage.svg`
+- [x] `/resharper/UnitTesting/Outdated.svg`; also: `/resharper/expui/UnitTesting/Outdated.svg`
+- [x] `/resharper/UnitTesting/RunAborted.svg`; also: `/resharper/expui/UnitTesting/RunAborted.svg`
+- [x] `/resharper/UnitTesting/RunAll.svg`; also: `/resharper/expui/UnitTesting/RunAll.svg`
+- [x] `/resharper/UnitTesting/RunBroken.svg`; also: `/resharper/expui/UnitTesting/RunBroken.svg`
+- [x] `/resharper/UnitTesting/RunBrokenError.svg`; also: `/resharper/expui/UnitTesting/RunBrokenError.svg`
+- [x] `/resharper/UnitTesting/RunInconclusive.svg`; also: `/resharper/expui/UnitTesting/RunInconclusive.svg`
+- [x] `/resharper/UnitTesting/RunningError.svg`; also: `/resharper/expui/UnitTesting/RunningError.svg`
+- [x] `/resharper/UnitTesting/RunningTest.svg`; also: `/resharper/expui/UnitTesting/RunningTest.svg`
+- [x] `/resharper/UnitTesting/ScrollToBottom.svg`; also: `/resharper/expui/UnitTesting/ScrollToBottom.svg`
+- [x] `/resharper/UnitTesting/Session.svg`; also: `/resharper/expui/UnitTesting/Session.svg`
+- [x] `/resharper/UnitTesting/StatusAborted.svg`; also: `/resharper/expui/UnitTesting/StatusAborted.svg`
+- [x] `/resharper/UnitTesting/StatusBroken.svg`; also: `/resharper/expui/UnitTesting/StatusBroken.svg`
+- [x] `/resharper/UnitTesting/StatusBrokenError.svg`; also: `/resharper/expui/UnitTesting/StatusBrokenError.svg`
+- [x] `/resharper/UnitTesting/StatusInconclusive.svg`; also: `/resharper/expui/UnitTesting/StatusInconclusive.svg`
+- [x] `/resharper/UnitTesting/StatusSuccessPassive.svg`; also: `/resharper/expui/UnitTesting/StatusSuccessPassive.svg`
+- [x] `/resharper/UnitTesting/TestFixtureToolWindow.svg`; also: `/resharper/expui/UnitTesting/TestFixtureToolWindow.svg`
+- [x] `/resharper/UnitTesting/TestLinker.svg`; also: `/resharper/expui/UnitTesting/TestLinker.svg`
+- [x] `/resharper/UnitTesting/TestMethod.svg`; also: `/resharper/expui/UnitTesting/TestMethod.svg`
+- [x] `/resharper/UnitTesting/TestMethodAborted.svg`; also: `/resharper/UnitTesting/TestFixtureAborted.svg`, `/resharper/expui/UnitTesting/TestMethodAborted.svg`, `/resharper/expui/UnitTesting/TestFixtureAborted.svg`
+- [x] `/resharper/UnitTesting/TestMethodBroken.svg`; also: `/resharper/expui/UnitTesting/TestMethodBroken.svg`
+- [x] `/resharper/UnitTesting/TestMethodFail.svg`; also: `/resharper/UnitTesting/TestFixtureFail.svg`, `/resharper/expui/UnitTesting/TestMethodFail.svg`, `/resharper/expui/UnitTesting/TestFixtureFail.svg`
+- [x] `/resharper/UnitTesting/TestMethodIgnored.svg`; also: `/resharper/UnitTesting/TestFixtureIgnored.svg`, `/resharper/expui/UnitTesting/TestMethodIgnored.svg`, `/resharper/expui/UnitTesting/TestFixtureIgnored.svg`
+- [x] `/resharper/UnitTesting/TestMethodSuccess.svg`; also: `/resharper/UnitTesting/TestFixtureSuccess.svg`, `/resharper/expui/UnitTesting/TestMethodSuccess.svg`, `/resharper/expui/UnitTesting/TestFixtureSuccess.svg`
+- [x] `/resharper/UnitTesting/TestPending.svg`; also: `/resharper/expui/UnitTesting/TestPending.svg`
+- [x] `/resharper/UnitTesting/TrackRun.svg`; also: `/resharper/expui/UnitTesting/TrackRun.svg`
+- [x] `/resharper/UnitTesting/UnitSession.svg`; also: `/resharper/UnitTestingFeature/UnitSession.svg`
+- [x] `/resharper/UnitTesting/UnitTestingOptionsPage.svg`; also: `/resharper/expui/UnitTesting/UnitTestingOptionsPage.svg`
+- [x] `/resharper/UnitTesting/UnitTestRunner.svg`; also: `/resharper/expui/UnitTesting/UnitTestRunner.svg`; same name: `/resharper/UnitTestingFeature/UnitTestRunner.svg`
+- [x] `/resharper/UnitTestingFeature/Fatal.svg`
+- [x] `/resharper/UnitTestingFeature/Verbose.svg`
+- [x] `/resharper/UnitTestingJavaScript/Jsunit.svg`
+- [x] `/resharper/UnitTestingNunit/Nunit.svg`; also: `/resharper/expui/UnitTestingNunit/Nunit.svg`
+- [x] `/resharper/UnitTestingXunit/Xunit.svg`; also: `/resharper/expui/UnitTestingXunit/Xunit.svg`
+- [x] `/resharper/VsTest/VsTest.svg`; same name: `/resharper/UnitTestingVsTest/VsTest.svg`, `/resharper/expui/UnitTestingVsTest/VsTest.svg`
 
 ## D62: Docker, Kubernetes and cloud (1 of 3)
 
