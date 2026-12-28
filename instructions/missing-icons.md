@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1494 icons for 7407 IDE paths. The number of D designs is an upper limit: many
+Already done: 1500 icons for 7455 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,8 +72,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 12 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
-| Logos of Noesis, .NET Aspire, Odin and Unity | 30 |
-| Logos of JetBrains and ReSharper in Rider | 6 |
+| Logos of Noesis, .NET Aspire, Odin and Unity | 34 |
+| Logos of JetBrains and ReSharper in Rider | 7 |
 | Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper | 7 |
 | Logo of dotUltimate | 3 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
@@ -95,9 +95,9 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Colours of dotTrace's charts, for their legends | 6 |
 | Logo of Mono | 5 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
-| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
+| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
 | Colour swatches that ReSharper tints itself | 2 |
-| Blank icons of ReSharper, empty on purpose | 5 |
+| Blank icons of ReSharper, empty on purpose | 6 |
 | Empty frame that ReSharper draws around its bulb | 1 |
 | Moving ring segments that ReSharper draws over its analysis icon | 32 |
 | Logos of OpenRouter and Pi | 2 |
@@ -227,7 +227,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D90 (done) | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
 | D91 (done) | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
 | D92 (done) | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
-| D93 | ReSharper: options, Visual Studio and product UI (2 of 5) | 38 | 55 |
+| D93 (done) | ReSharper: options, Visual Studio and product UI (2 of 5) | 33 | 48 |
 | D94 | ReSharper: options, Visual Studio and product UI (3 of 5) | 38 | 41 |
 | D95 | ReSharper: options, Visual Studio and product UI (4 of 5) | 38 | 40 |
 | D96 | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
@@ -3814,44 +3814,39 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D93: ReSharper: options, Visual Studio and product UI (2 of 5)
 
-- [ ] `/resharper/DockPlacement/DockingTopHalf.svg`
-- [ ] `/resharper/DockPlacement/DockingToRight.svg`
-- [ ] `/resharper/DockPlacement/DockingToTop.svg`
-- [ ] `/resharper/EntityFramework/EntityFramework.svg`; also: `/resharper/expui/EntityFramework/EntityFramework.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionBlank.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionDownlodCounter.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionInstall.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionLastPublished.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionLink.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionTags.svg`
-- [ ] `/resharper/ExtensionManager/ExtensionViewInformation.svg`
-- [ ] `/resharper/FeatureAltering/NullChecking.svg`; also: `/resharper/expui/FeatureAltering/NullChecking.svg`
-- [ ] `/resharper/HomeMode/GeneralGrey32.svg`
-- [ ] `/resharper/HomeMode/UnrealEngineWhite40.svg`
-- [ ] `/resharper/Ide/ExportText.svg`; also: `/resharper/expui/Ide/ExportText.svg`
-- [ ] `/resharper/Ide/ExportXml.svg`; also: `/resharper/Ide/XmlDocument.svg`, `/resharper/expui/Ide/ExportXml.svg`, `/resharper/expui/Ide/XmlDocument.svg`
-- [ ] `/resharper/Ide/HtmlDocument.svg`; also: `/resharper/expui/Ide/HtmlDocument.svg`
-- [ ] `/resharper/Ide/InternalPage.svg`; also: `/resharper/expui/Ide/InternalPage.svg`
-- [ ] `/resharper/Ide/PreviewToggle.svg`; also: `/resharper/expui/Ide/PreviewToggle.svg`
-- [ ] `/resharper/Ide/SearchResults.svg`; also: `/resharper/expui/Ide/SearchResults.svg`
-- [ ] `/resharper/Ide/TextDocument.svg`; also: `/resharper/expui/Ide/TextDocument.svg`
-- [ ] `/resharper/Ide/UsageAll.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowAll.svg`
-- [ ] `/resharper/InsightUnity/InsightHot.svg`
-- [ ] `/resharper/InsightUnity/InsightOdin.svg`; also: `/resharper/expui/InsightUnity/InsightOdin.svg`
-- [ ] `/resharper/InsightUnity/InsightUnity.svg`; also: `/resharper/expui/InsightUnity/InsightUnity.svg`
-- [ ] `/resharper/Options/ConnectionSettings.svg`; also: `/resharper/expui/Options/ConnectionSettings.svg`
-- [ ] `/resharper/Options/CopyBetweenLayers.svg`
-- [ ] `/resharper/Options/CopySettingsLarge.svg`
-- [ ] `/resharper/Options/EditLayer.svg`; also: `/resharper/expui/Options/EditLayer.svg`
-- [ ] `/resharper/Options/EnvironmentGeneral.svg`
-- [ ] `/resharper/Options/ExportLayerLarge.svg`
-- [ ] `/resharper/Options/ExtensionManager.svg`; also: `/resharper/expui/Options/ExtensionManager.svg`
-- [ ] `/resharper/Options/ImportExportLayer.svg`
-- [ ] `/resharper/Options/ImportExportLayer3.svg`
-- [ ] `/resharper/Options/ImportLayerLarge.svg`
-- [ ] `/resharper/Options/LayerThisComputer.svg`
-- [ ] `/resharper/Options/MountLayer.svg`
-- [ ] `/resharper/Options/Plugins.svg`
+- [x] `/resharper/DockPlacement/DockingTopHalf.svg`
+- [x] `/resharper/DockPlacement/DockingToRight.svg`
+- [x] `/resharper/DockPlacement/DockingToTop.svg`
+- [x] `/resharper/EntityFramework/EntityFramework.svg`; also: `/resharper/expui/EntityFramework/EntityFramework.svg`
+- [x] `/resharper/ExtensionManager/ExtensionDownlodCounter.svg`
+- [x] `/resharper/ExtensionManager/ExtensionInstall.svg`
+- [x] `/resharper/ExtensionManager/ExtensionLastPublished.svg`
+- [x] `/resharper/ExtensionManager/ExtensionLink.svg`
+- [x] `/resharper/ExtensionManager/ExtensionTags.svg`
+- [x] `/resharper/ExtensionManager/ExtensionViewInformation.svg`
+- [x] `/resharper/FeatureAltering/NullChecking.svg`; also: `/resharper/expui/FeatureAltering/NullChecking.svg`
+- [x] `/resharper/HomeMode/GeneralGrey32.svg`
+- [x] `/resharper/Ide/ExportText.svg`; also: `/resharper/expui/Ide/ExportText.svg`
+- [x] `/resharper/Ide/ExportXml.svg`; also: `/resharper/Ide/XmlDocument.svg`, `/resharper/expui/Ide/ExportXml.svg`, `/resharper/expui/Ide/XmlDocument.svg`
+- [x] `/resharper/Ide/HtmlDocument.svg`; also: `/resharper/expui/Ide/HtmlDocument.svg`
+- [x] `/resharper/Ide/InternalPage.svg`; also: `/resharper/expui/Ide/InternalPage.svg`
+- [x] `/resharper/Ide/PreviewToggle.svg`; also: `/resharper/expui/Ide/PreviewToggle.svg`
+- [x] `/resharper/Ide/SearchResults.svg`; also: `/resharper/expui/Ide/SearchResults.svg`
+- [x] `/resharper/Ide/TextDocument.svg`; also: `/resharper/expui/Ide/TextDocument.svg`
+- [x] `/resharper/Ide/UsageAll.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowAll.svg`
+- [x] `/resharper/InsightUnity/InsightHot.svg`
+- [x] `/resharper/Options/ConnectionSettings.svg`; also: `/resharper/expui/Options/ConnectionSettings.svg`
+- [x] `/resharper/Options/CopyBetweenLayers.svg`
+- [x] `/resharper/Options/CopySettingsLarge.svg`
+- [x] `/resharper/Options/EditLayer.svg`; also: `/resharper/expui/Options/EditLayer.svg`
+- [x] `/resharper/Options/ExportLayerLarge.svg`
+- [x] `/resharper/Options/ExtensionManager.svg`; also: `/resharper/expui/Options/ExtensionManager.svg`
+- [x] `/resharper/Options/ImportExportLayer.svg`
+- [x] `/resharper/Options/ImportExportLayer3.svg`
+- [x] `/resharper/Options/ImportLayerLarge.svg`
+- [x] `/resharper/Options/LayerThisComputer.svg`
+- [x] `/resharper/Options/MountLayer.svg`
+- [x] `/resharper/Options/Plugins.svg`
 
 ## D94: ReSharper: options, Visual Studio and product UI (3 of 5)
 

@@ -31,6 +31,48 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D93, ReSharper: options, Visual Studio and product UI 2 of 5: 6 icons, 48 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D93"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/window/window-dock-top-half`, `window-dock-right` and `window-dock-top`, which complete the docking icons of D92; `actions/window/window-check`; `actions/user/user-download`; `mime/document-star`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the checkmark and the arrow, sharp under the star on the page, all to the lower left.
+- **Choices:** the download counter of an extension is a user with an arrow, blue because a green one was lost on the green shirt. Extensions are the plugin's blocks; installing one is the blocks with the download arrow. Null checking is the shield with a checkmark. Connection settings are the globe with the plug. Entity Framework, whose IDE icon is a database with "EF", is the database with the class tiles. Import and export of settings layers are the usual import and export icons; adding a layer shows the layers with a plus.
+- **Left out:** the logos of Unity and Odin (4 paths), Unreal Engine (1) and ReSharper (1), and `ExtensionBlank` (1), which is empty on purpose.
+- **Mapped:**
+  - `actions/edit/copy`: `/resharper/Options/CopyBetweenLayers.svg`, `/resharper/Options/CopySettingsLarge.svg`
+  - `actions/edit/insert-link`: `/resharper/ExtensionManager/ExtensionLink.svg`
+  - `actions/file/document-analyze`: `/resharper/Ide/SearchResults.svg`, `/resharper/expui/Ide/SearchResults.svg`
+  - `actions/file/export`: `/resharper/Options/ExportLayerLarge.svg`
+  - `actions/folder/import`: `/resharper/Options/ImportLayerLarge.svg`
+  - `actions/navigation/arrows-in-out`: `/resharper/Options/ImportExportLayer.svg`, `/resharper/Options/ImportExportLayer3.svg`
+  - `actions/network/connected`: `/resharper/Options/ConnectionSettings.svg`, `/resharper/expui/Options/ConnectionSettings.svg`
+  - `actions/tag/tag`: `/resharper/ExtensionManager/ExtensionTags.svg`
+  - `actions/tools/configure`: `/resharper/Options/EditLayer.svg`, `/resharper/expui/Options/EditLayer.svg`
+  - `actions/user/user-download`: `/resharper/ExtensionManager/ExtensionDownlodCounter.svg`
+  - `actions/window/dialog-layers-add`: `/resharper/Options/MountLayer.svg`
+  - `actions/window/editor-preview`: `/resharper/Ide/PreviewToggle.svg`, `/resharper/expui/Ide/PreviewToggle.svg`
+  - `actions/window/window-check`: `/resharper/HomeMode/GeneralGrey32.svg`
+  - `actions/window/window-dock-right`: `/resharper/DockPlacement/DockingToRight.svg`
+  - `actions/window/window-dock-top`: `/resharper/DockPlacement/DockingToTop.svg`
+  - `actions/window/window-dock-top-half`: `/resharper/DockPlacement/DockingTopHalf.svg`
+  - `devices/monitor`: `/resharper/Options/LayerThisComputer.svg`
+  - `mime/document-star`: `/resharper/Ide/UsageAll.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowAll.svg`
+  - `mime/html`: `/resharper/Ide/HtmlDocument.svg`, `/resharper/expui/Ide/HtmlDocument.svg`
+  - `mime/text-file`: `/resharper/Ide/ExportText.svg`, `/resharper/expui/Ide/ExportText.svg`, `/resharper/Ide/TextDocument.svg`, `/resharper/expui/Ide/TextDocument.svg`
+  - `mime/xml`: `/resharper/Ide/ExportXml.svg`, `/resharper/Ide/XmlDocument.svg`, `/resharper/expui/Ide/ExportXml.svg`, `/resharper/expui/Ide/XmlDocument.svg`
+  - `objects/book`: `/resharper/ExtensionManager/ExtensionViewInformation.svg`
+  - `objects/calendar`: `/resharper/ExtensionManager/ExtensionLastPublished.svg`
+  - `objects/database-class`: `/resharper/EntityFramework/EntityFramework.svg`, `/resharper/expui/EntityFramework/EntityFramework.svg`
+  - `objects/flame`: `/resharper/InsightUnity/InsightHot.svg`
+  - `objects/plugin`: `/resharper/Options/ExtensionManager.svg`, `/resharper/expui/Options/ExtensionManager.svg`, `/resharper/Options/Plugins.svg`
+  - `objects/plugin-download`: `/resharper/ExtensionManager/ExtensionInstall.svg`
+  - `objects/tools`: `/resharper/Ide/InternalPage.svg`, `/resharper/expui/Ide/InternalPage.svg`
+  - `status/security/security-high`: `/resharper/FeatureAltering/NullChecking.svg`, `/resharper/expui/FeatureAltering/NullChecking.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D92, ReSharper: options, Visual Studio and product UI 1 of 5: 11 icons, 49 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
