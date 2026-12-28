@@ -78,6 +78,7 @@ LEFT_OUT = [
     ('Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring',
      r'^/(icons/(micronautLogo|microprofile|newui/micronaut(Logo|Inlay)|projectReactor|quarkus(Inlay)?|(expui/)?spring|(newui/)?spring-promo)|resources/jboss|images/(mavenIgnored|toolWindowMaven|executeMavenGoal|expui/(build/mavenGoal|toolwindow/maven(@20x20)?|fileTypes/mavenIgnored)))\.svg$'),
     ('Logo of Spring for Spring Boot and inlay hints', r'^/icons/(inlaySpring|SpringBoot|SpringInitializr|expui/springBoot|gutter/springBoot)\.svg$'),
+    ('Logo of Flyway', r'^/icons/flyway\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

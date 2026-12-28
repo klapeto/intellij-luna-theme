@@ -31,6 +31,44 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D79, JPA 1 of 2: 17 icons, 50 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D79"
+- **New designs, 14:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/changelog-add`, `-move` and `-star`; `actions/database/database-index-add` and `-delete`, `relation-many-to-many` and `-many-to-one`; `actions/table/check-constraint-add`, `-delete` and `-edit`, `table-delete`, `table-number-add` and `-delete`; `objects/database-camera`.
+- **Already in the sister, 3:** `mime/text-x-changelog`, `actions/edit/insert-table`, `actions/edit/edit-table-delete-column`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under each sign in front, to the lower left; sharp and page-coloured on the change log pages. No outer shadow under the letters of the constraints and the lines of the relations.
+- **Choices:** a table, column, index, sequence and constraint look as in the database tools, with a plus for "create" and a cross for "drop". Liquibase's change log is the page with green and red signs, its main one has a star; adding a change set looks like adding a change log. Comparing is the database with two arrows, updating the one with an arrow up, a snapshot the one with a camera. The relations are the lines of a database diagram. Query files of JPA are the page with a database.
+- **Left out:** the logo of Flyway (1 path).
+- **Mapped:**
+  - `actions/database/database-add`: `/icons/initLiquibaseChangelog.svg`, `/icons/newui/initLiquibaseChangelog.svg`
+  - `actions/database/database-changes`: `/icons/diffLiquibaseChangelog.svg`, `/icons/newui/diffLiquibaseChangelog.svg`
+  - `actions/database/database-index-add`: `/icons/createIndex.svg`, `/icons/newui/createIndex.svg`
+  - `actions/database/database-index-delete`: `/icons/dropIndex.svg`, `/icons/newui/dropIndex.svg`
+  - `actions/database/relation-many-to-many`: `/icons/newui/relations/manyToMany.svg`
+  - `actions/database/relation-many-to-one`: `/icons/newui/relations/manyToOne.svg`
+  - `actions/edit/edit-table-delete-column`: `/icons/dropColumn.svg`, `/icons/newui/dropColumn.svg`
+  - `actions/edit/edit-table-insert-column-right`: `/icons/createColumn.svg`, `/icons/newui/createColumn.svg`
+  - `actions/edit/insert-table`: `/icons/createTable.svg`, `/icons/newui/createTable.svg`
+  - `actions/folder/import`: `/icons/include.svg`, `/icons/newui/include.svg`
+  - `actions/table/check-constraint-add`: `/icons/createConstraint.svg`, `/icons/newui/createConstraint.svg`
+  - `actions/table/check-constraint-delete`: `/icons/dropConstraint.svg`, `/icons/newui/dropConstraint.svg`
+  - `actions/table/check-constraint-edit`: `/icons/newui/renameConstraint.svg`
+  - `actions/table/table-delete`: `/icons/dropTable.svg`, `/icons/newui/dropTable.svg`
+  - `actions/table/table-number-add`: `/icons/createSequence.svg`, `/icons/newui/createSequence.svg`
+  - `actions/table/table-number-delete`: `/icons/dropSequence.svg`, `/icons/newui/dropSequence.svg`
+  - `mime/changelog-add`: `/icons/addChangelog.svg`, `/icons/newui/addChangelog.svg`, `/icons/addChangeset.svg`, `/icons/newui/addChangeset.svg`
+  - `mime/changelog-move`: `/icons/moveToAnotherChangelog.svg`, `/icons/newui/moveToAnotherChangelog.svg`
+  - `mime/changelog-star`: `/icons/mainChangelog.svg`, `/icons/newui/mainChangelog.svg`
+  - `mime/database-file`: `/icons/EJB_QL.svg`, `/icons/JPA_QL.svg`, `/icons/Hibernate_QL.svg`, `/icons/EclispeLink_QL.svg`, `/icons/newui/jpaQueryFile.svg`
+  - `mime/text-x-changelog`: `/icons/changeset.svg`, `/icons/newui/changeset.svg`
+  - `objects/database-camera`: `/icons/liquibaseSnapshot.svg`, `/icons/newui/liquibaseSnapshot.svg`
+  - `objects/database-publish`: `/icons/liquibaseUpdate.svg`, `/icons/newui/liquibaseUpdate.svg`
+  - `objects/database-script`: `/icons/ddlScripts.svg`, `/icons/newui/ddlScripts.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D78, Spring: 3 icons, 32 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

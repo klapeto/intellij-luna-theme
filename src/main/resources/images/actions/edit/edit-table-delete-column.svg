@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/edit/edit-table-delete-column.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back30-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back30-r" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffcccc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff6666;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 0 0 L 0 13 L 13 13 L 13 0 L 0 0 z " />
+  </clipPath>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="0.5" y="0.5" width="12" height="12" rx="0" style="fill:#000000;stroke-width:0" />
+    <rect x="4.5" y="0.5" width="4.0" height="12.0" rx="0" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+    <rect x="0.5" y="0.5" width="12" height="12" rx="0" style="fill:none;stroke:#000000;stroke-width:1" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0290,11.0000) scale(0.03397,0.03397) translate(-122.8800,-125.0133)">
+     <g transform="translate(-91.93755,-88.636871)">
+      <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)">
+       <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)">
+        <path d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" style="fill:#000000;stroke-width:0.264583px;stroke-linejoin:miter;stroke-linecap:butt" />
+        <path d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" style="fill:#000000;stroke-width:0.264583px;stroke-linejoin:miter;stroke-linecap:butt" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back30-table">
+   <rect x="0.5" y="0.5" width="12" height="12" rx="0" style="fill:url(#back30-a);stroke:none;stroke-width:0" />
+   <path d="M4.5 0.5 V12.5 M8.5 0.5 V12.5" style="fill:none;stroke:#3399ff;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+   <path d="M0.5 4.5 H12.5 M0.5 8.5 H12.5" style="fill:none;stroke:#3399ff;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round;stroke-linecap:butt" />
+   <rect x="4.5" y="0.5" width="4.0" height="12.0" rx="0" style="fill:url(#back30-r);stroke:#990000;stroke-width:0.8" />
+   <rect x="0.5" y="0.5" width="12" height="12" rx="0" style="fill:none;stroke:#0066cc;stroke-width:1" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 108.07 89.88 C 107.438 89.872 106.831 90.513 107.633 91.414 C 107.931 91.75 109.517 93.408 111.364 95.205 C 110.02 96.355 108.768 97.573 107.743 98.954 C 106.825 100.191 109.004 100.344 109.137 100.013 C 109.685 98.642 110.84 97.217 112.119 95.933 C 113.703 97.446 115.373 98.946 116.531 99.745 C 117.107 100.142 118.054 99.882 116.897 98.906 C 115.447 97.682 114.116 96.397 112.933 95.15 C 114.254 93.924 115.598 92.882 116.465 92.23 C 117.121 91.738 116.398 91.174 115.84 91.623 C 114.664 92.568 113.449 93.489 112.278 94.445 C 110.83 92.867 109.632 91.386 108.74 90.212 C 108.569 89.986 108.317 89.883 108.07 89.88 z " transform="translate(-0.5,0.4) translate(11.0290,11.0000) scale(0.03397,0.03397) translate(-122.8800,-125.0133) translate(-91.93755,-88.636871) matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478) matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front31-cross">
+   <g transform="translate(11.0290,11.0000) scale(0.03397,0.03397) translate(-122.8800,-125.0133)">
+    <g id="front31-cross46-layer1" transform="translate(-91.93755,-88.636871)">
+     <g transform="matrix(3.7882556,0,0,3.7882556,-250.10023,-239.89478)" id="front31-cross46-g903">
+      <g transform="matrix(6.0450751,0,0,6.0450751,-556.39257,-454.69143)" id="front31-cross46-g887">
+       <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 116.89755,98.905633 c 1.15707,0.97636 0.20884,1.235957 -0.36722,0.838765 -2.73123,-1.883167 -8.31026,-7.667944 -8.89799,-8.329206 -1.11491,-1.254407 0.49862,-2.006363 1.10785,-1.204199 1.71819,2.262336 4.57011,5.66767 8.15736,8.69464 z" id="front31-cross46-path883" />
+       <path style="fill:#d82000;fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 109.13547,100.01395 c 1.21708,-3.042704 5.42396,-6.349996 7.33047,-7.783505 0.65518,-0.492626 -0.0685,-1.055612 -0.62653,-0.607046 -2.86749,2.305139 -5.97055,4.467639 -8.09533,7.33124 -0.91818,1.237451 1.25909,1.390041 1.39139,1.059311 z" id="front31-cross46-path885" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

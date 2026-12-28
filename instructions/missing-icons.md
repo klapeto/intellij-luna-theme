@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1399 icons for 6700 IDE paths. The number of D designs is an upper limit: many
+Already done: 1416 icons for 6750 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -87,6 +87,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
 | Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
 | Logo of Spring for Spring Boot and inlay hints | 5 |
+| Logo of Flyway | 1 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -205,7 +206,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D76 (done) | Java and build tools (2 of 3) | 36 | 78 |
 | D77 (done) | Java and build tools (3 of 3) | 33 | 81 |
 | D78 (done) | Spring | 20 | 32 |
-| D79 | JPA (1 of 2) | 26 | 51 |
+| D79 (done) | JPA (1 of 2) | 25 | 50 |
 | D80 | JPA (2 of 2) | 26 | 57 |
 | D81 | Unity, Godot and game development | 39 | 75 |
 | D82 | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
@@ -3256,32 +3257,31 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D79: JPA (1 of 2)
 
-- [ ] `/icons/addChangelog.svg`; also: `/icons/newui/addChangelog.svg`
-- [ ] `/icons/addChangeset.svg`; also: `/icons/newui/addChangeset.svg`
-- [ ] `/icons/changeset.svg`; also: `/icons/newui/changeset.svg`
-- [ ] `/icons/createColumn.svg`; also: `/icons/newui/createColumn.svg`
-- [ ] `/icons/createConstraint.svg`; also: `/icons/newui/createConstraint.svg`
-- [ ] `/icons/createIndex.svg`; also: `/icons/newui/createIndex.svg`
-- [ ] `/icons/createSequence.svg`; also: `/icons/newui/createSequence.svg`
-- [ ] `/icons/createTable.svg`; also: `/icons/newui/createTable.svg`
-- [ ] `/icons/ddlScripts.svg`; also: `/icons/newui/ddlScripts.svg`
-- [ ] `/icons/diffLiquibaseChangelog.svg`; also: `/icons/newui/diffLiquibaseChangelog.svg`
-- [ ] `/icons/dropColumn.svg`; also: `/icons/newui/dropColumn.svg`
-- [ ] `/icons/dropConstraint.svg`; also: `/icons/newui/dropConstraint.svg`
-- [ ] `/icons/dropIndex.svg`; also: `/icons/newui/dropIndex.svg`
-- [ ] `/icons/dropSequence.svg`; also: `/icons/newui/dropSequence.svg`
-- [ ] `/icons/dropTable.svg`; also: `/icons/newui/dropTable.svg`
-- [ ] `/icons/EJB_QL.svg`; also: `/icons/JPA_QL.svg`, `/icons/Hibernate_QL.svg`, `/icons/EclispeLink_QL.svg`, `/icons/newui/jpaQueryFile.svg`
-- [ ] `/icons/flyway.svg`
-- [ ] `/icons/include.svg`; also: `/icons/newui/include.svg`
-- [ ] `/icons/initLiquibaseChangelog.svg`; also: `/icons/newui/initLiquibaseChangelog.svg`
-- [ ] `/icons/liquibaseSnapshot.svg`; also: `/icons/newui/liquibaseSnapshot.svg`
-- [ ] `/icons/liquibaseUpdate.svg`; also: `/icons/newui/liquibaseUpdate.svg`
-- [ ] `/icons/mainChangelog.svg`; also: `/icons/newui/mainChangelog.svg`
-- [ ] `/icons/moveToAnotherChangelog.svg`; also: `/icons/newui/moveToAnotherChangelog.svg`
-- [ ] `/icons/newui/relations/manyToMany.svg`
-- [ ] `/icons/newui/relations/manyToOne.svg`
-- [ ] `/icons/newui/renameConstraint.svg`
+- [x] `/icons/addChangelog.svg`; also: `/icons/newui/addChangelog.svg`
+- [x] `/icons/addChangeset.svg`; also: `/icons/newui/addChangeset.svg`
+- [x] `/icons/changeset.svg`; also: `/icons/newui/changeset.svg`
+- [x] `/icons/createColumn.svg`; also: `/icons/newui/createColumn.svg`
+- [x] `/icons/createConstraint.svg`; also: `/icons/newui/createConstraint.svg`
+- [x] `/icons/createIndex.svg`; also: `/icons/newui/createIndex.svg`
+- [x] `/icons/createSequence.svg`; also: `/icons/newui/createSequence.svg`
+- [x] `/icons/createTable.svg`; also: `/icons/newui/createTable.svg`
+- [x] `/icons/ddlScripts.svg`; also: `/icons/newui/ddlScripts.svg`
+- [x] `/icons/diffLiquibaseChangelog.svg`; also: `/icons/newui/diffLiquibaseChangelog.svg`
+- [x] `/icons/dropColumn.svg`; also: `/icons/newui/dropColumn.svg`
+- [x] `/icons/dropConstraint.svg`; also: `/icons/newui/dropConstraint.svg`
+- [x] `/icons/dropIndex.svg`; also: `/icons/newui/dropIndex.svg`
+- [x] `/icons/dropSequence.svg`; also: `/icons/newui/dropSequence.svg`
+- [x] `/icons/dropTable.svg`; also: `/icons/newui/dropTable.svg`
+- [x] `/icons/EJB_QL.svg`; also: `/icons/JPA_QL.svg`, `/icons/Hibernate_QL.svg`, `/icons/EclispeLink_QL.svg`, `/icons/newui/jpaQueryFile.svg`
+- [x] `/icons/include.svg`; also: `/icons/newui/include.svg`
+- [x] `/icons/initLiquibaseChangelog.svg`; also: `/icons/newui/initLiquibaseChangelog.svg`
+- [x] `/icons/liquibaseSnapshot.svg`; also: `/icons/newui/liquibaseSnapshot.svg`
+- [x] `/icons/liquibaseUpdate.svg`; also: `/icons/newui/liquibaseUpdate.svg`
+- [x] `/icons/mainChangelog.svg`; also: `/icons/newui/mainChangelog.svg`
+- [x] `/icons/moveToAnotherChangelog.svg`; also: `/icons/newui/moveToAnotherChangelog.svg`
+- [x] `/icons/newui/relations/manyToMany.svg`
+- [x] `/icons/newui/relations/manyToOne.svg`
+- [x] `/icons/newui/renameConstraint.svg`
 
 ## D80: JPA (2 of 2)
 
