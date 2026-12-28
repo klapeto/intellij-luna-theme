@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/completion-popup.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1440" y="-0.1502" width="1.2879" height="1.3003">
+   <feGaussianBlur stdDeviation="0.9073" />
+  </filter>
+  <linearGradient id="back7-completion23-linearGradient1343">
+   <stop id="back7-completion23-stop1339" offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop id="back7-completion23-stop1341" offset="1" style="stop-color:#80bdfb;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1663">
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="0" id="back7-completion23-stop1659" />
+   <stop style="stop-color:#dddddd;stop-opacity:1" offset="1" id="back7-completion23-stop1661" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1653">
+   <stop style="stop-color:#cccccc;stop-opacity:1" offset="0" id="back7-completion23-stop1649" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back7-completion23-stop1651" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1643">
+   <stop style="stop-color:#ccccf2;stop-opacity:1" offset="0" id="back7-completion23-stop1639" />
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="1" id="back7-completion23-stop1641" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1633">
+   <stop style="stop-color:#9fa0ff;stop-opacity:1" offset="0" id="back7-completion23-stop1629" />
+   <stop style="stop-color:#cbcaff;stop-opacity:1" offset="1" id="back7-completion23-stop1631" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1623">
+   <stop style="stop-color:#dddddd;stop-opacity:1" offset="0" id="back7-completion23-stop1619" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="back7-completion23-stop1621" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1613">
+   <stop id="back7-completion23-stop1609" offset="0" style="stop-color:#6983b6;stop-opacity:1" />
+   <stop id="back7-completion23-stop1611" offset="1" style="stop-color:#7ca0d3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1601">
+   <stop style="stop-color:#0096fc;stop-opacity:1" offset="0" id="back7-completion23-stop1597" />
+   <stop style="stop-color:#0068ce;stop-opacity:1" offset="1" id="back7-completion23-stop1599" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1576">
+   <stop style="stop-color:#9bceff;stop-opacity:1" offset="0" id="back7-completion23-stop1572" />
+   <stop style="stop-color:#c9fcff;stop-opacity:1" offset="1" id="back7-completion23-stop1574" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient1562">
+   <stop style="stop-color:#2da8ff;stop-opacity:1" offset="0" id="back7-completion23-stop1558" />
+   <stop style="stop-color:#74c0ff;stop-opacity:1" offset="1" id="back7-completion23-stop1560" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient869">
+   <stop style="stop-color:#343467;stop-opacity:1" offset="0" id="back7-completion23-stop865" />
+   <stop style="stop-color:#99cbfe;stop-opacity:1" offset="1" id="back7-completion23-stop867" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient861">
+   <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="back7-completion23-stop857" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back7-completion23-stop859" />
+  </linearGradient>
+  <linearGradient xlink:href="#back7-completion23-linearGradient861" id="back7-completion23-linearGradient1832" gradientUnits="userSpaceOnUse" gradientTransform="translate(-88.177861,-83.54759)" x1="111.4612" y1="95.321548" x2="102.62605" y2="83.838333" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient869" id="back7-completion23-linearGradient1834" gradientUnits="userSpaceOnUse" gradientTransform="translate(-88.177861,-83.54759)" x1="111.3289" y1="95.189255" x2="102.62605" y2="83.838333" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1562" id="back7-completion23-linearGradient1836" gradientUnits="userSpaceOnUse" x1="8.7312498" y1="1.984375" x2="7.5419135" y2="0.69042891" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1576" id="back7-completion23-linearGradient1838" gradientUnits="userSpaceOnUse" x1="7.276042" y1="1.8520833" x2="7.276042" y2="0.26458335" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1601" id="back7-completion23-linearGradient1840" gradientUnits="userSpaceOnUse" x1="7.4083338" y1="1.984375" x2="8.9958334" y2="1.984375" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1613" id="back7-completion23-linearGradient1842" gradientUnits="userSpaceOnUse" x1="7.0114584" y1="2.1166666" x2="7.0114584" y2="0" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1623" id="back7-completion23-linearGradient1846" gradientUnits="userSpaceOnUse" x1="7.1437502" y1="2.5135417" x2="8.7312498" y2="2.5135417" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1633" id="back7-completion23-linearGradient1848" gradientUnits="userSpaceOnUse" x1="8.8635416" y1="2.6458335" x2="8.8635416" y2="11.377084" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1643" id="back7-completion23-linearGradient1850" gradientUnits="userSpaceOnUse" x1="0.26458332" y1="11.509375" x2="8.7312498" y2="11.509375" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1653" id="back7-completion23-linearGradient1852" gradientUnits="userSpaceOnUse" x1="0.39687502" y1="11.377084" x2="0.39687502" y2="0.26458335" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1663" id="back7-completion23-linearGradient1854" gradientUnits="userSpaceOnUse" x1="0.52916664" y1="0.39687499" x2="6.8791666" y2="0.39687499" gradientTransform="translate(14.155209)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1393-2" x1="15.345834" y1="3.5718751" x2="22.225" y2="3.5718751" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1385-2" x1="15.345834" y1="4.3656249" x2="22.225" y2="4.3656249" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1377-7" x1="15.345834" y1="5.1593752" x2="22.225" y2="5.1593752" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1369-0" x1="15.345834" y1="5.953125" x2="22.225" y2="5.953125" gradientUnits="userSpaceOnUse" gradientTransform="matrix(19.578472,0,0,20.188662,-229.94688,79.826219)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1289" gradientUnits="userSpaceOnUse" x1="15.345834" y1="3.5718751" x2="22.225" y2="3.5718751" gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1291" gradientUnits="userSpaceOnUse" x1="15.345834" y1="4.3656249" x2="22.225" y2="4.3656249" gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1293" gradientUnits="userSpaceOnUse" x1="15.345834" y1="5.1593752" x2="22.225" y2="5.1593752" gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,31.814367)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1369" gradientUnits="userSpaceOnUse" x1="15.345834" y1="3.5718751" x2="22.225" y2="3.5718751" gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,15.814367)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient1343" id="back7-completion23-linearGradient1371" gradientUnits="userSpaceOnUse" x1="15.345834" y1="4.3656249" x2="22.225" y2="4.3656249" gradientTransform="matrix(19.578472,0,0,20.188662,-229.88027,15.814367)" />
+  <linearGradient id="back7-completion23-linearGradient48487">
+   <stop style="stop-color:#343467;stop-opacity:1" offset="0" id="back7-completion23-stop48483" />
+   <stop style="stop-color:#99cbfe;stop-opacity:1" offset="1" id="back7-completion23-stop48485" />
+  </linearGradient>
+  <linearGradient id="back7-completion23-linearGradient39568">
+   <stop style="stop-color:#a0d0ff;stop-opacity:1" offset="0" id="back7-completion23-stop39564" />
+   <stop style="stop-color:#fafcff;stop-opacity:1" offset="1" id="back7-completion23-stop39566" />
+  </linearGradient>
+  <linearGradient xlink:href="#back7-completion23-linearGradient39568" id="back7-completion23-linearGradient39570" x1="69.780106" y1="78.661827" x2="64.607841" y2="73.45443" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18.333331,0,0,18.333331,-1146.6572,-1288.5742)" />
+  <linearGradient xlink:href="#back7-completion23-linearGradient48487" id="back7-completion23-linearGradient48489" x1="70.067711" y1="78.5" x2="64.567711" y2="73" gradientUnits="userSpaceOnUse" gradientTransform="matrix(18.333331,0,0,18.333331,-1146.6572,-1288.5742)" />
+  <filter style="color-interpolation-filters:sRGB" id="back7-completion23-filter30930" x="-0.047999999" y="-0.047999999" width="1.096" height="1.096">
+   <feGaussianBlur stdDeviation="2.3" id="back7-completion23-feGaussianBlur30932" />
+  </filter>
+  <linearGradient id="front-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="front-on">
+   <path d="M 134.196 -1.892 C 95.131 -1.892 64.252 9.417 43.087 28.064 C 21.923 46.711 10.709 72.686 10.709 101.034 C 10.709 150.365 49.395 192.407 117.239 202.01 C 120.65 207.028 126.52 215.968 134.137 224.58 C 142.382 233.904 152.37 242.891 164.211 243.842 A 4.538 4.538 0 0 0 169.056 238.82 L 164.684 197.165 C 214.723 184.484 252.247 148.068 252.247 101.448 C 252.247 70.027 240.792 43.861 220.164 25.878 C 199.537 7.896 170.01 -1.892 134.196 -1.892 z " transform="translate(-0.5,0.5) translate(11.0712,11.0000) scale(0.53381,0.53381) translate(-7.4933,-7.4933) translate(7.5000,7.5000) scale(0.32895,0.32895) translate(-22.4000,-22.8000) translate(-12.567709) matrix(0.18825122,0,0,0.18825122,10.202519,3.6752535e-4)" />
+  </clipPath>
+  <linearGradient id="front8-balloon20-balloon48-linearGradient1177">
+   <stop style="stop-color:#bbbbc9;stop-opacity:1" offset="0" id="front8-balloon20-balloon48-stop1172" />
+   <stop style="stop-color:#f5f5ff;stop-opacity:1" offset="1" id="front8-balloon20-balloon48-stop1175" />
+  </linearGradient>
+  <linearGradient id="front8-balloon20-balloon48-linearGradient1125">
+   <stop style="stop-color:#5e5e6c;stop-opacity:1" offset="0" id="front8-balloon20-balloon48-stop1121" />
+   <stop style="stop-color:#ddddeb;stop-opacity:1" offset="1" id="front8-balloon20-balloon48-stop1123" />
+  </linearGradient>
+  <linearGradient id="front8-balloon20-balloon48-linearGradient1117">
+   <stop style="stop-color:#9393a1;stop-opacity:1" offset="0" id="front8-balloon20-balloon48-stop1112" />
+   <stop id="front8-balloon20-balloon48-stop1148" offset="0.18502942" style="stop-color:#9292a0;stop-opacity:1" />
+   <stop id="front8-balloon20-balloon48-stop4329" offset="0.59251469" style="stop-color:#c1c1cf;stop-opacity:1" />
+   <stop id="front8-balloon20-balloon48-stop4459" offset="0.79625738" style="stop-color:#e0e0ee;stop-opacity:1" />
+   <stop style="stop-color:#f3f3ff;stop-opacity:1" offset="1" id="front8-balloon20-balloon48-stop1115" />
+  </linearGradient>
+  <linearGradient xlink:href="#front8-balloon20-balloon48-linearGradient1117" id="front8-balloon20-balloon48-linearGradient1119" x1="37.567711" y1="44.317711" x2="37.567711" y2="0.66145837" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.3107787,0,0,5.3107787,-53.230177,1.1357152)" />
+  <linearGradient xlink:href="#front8-balloon20-balloon48-linearGradient1125" id="front8-balloon20-balloon48-linearGradient1127" x1="35.520763" y1="35.902958" x2="25.317261" y2="4.5996146" gradientUnits="userSpaceOnUse" gradientTransform="matrix(5.3107787,0,0,5.3107787,-53.233753,1.1357152)" />
+  <linearGradient xlink:href="#front8-balloon20-balloon48-linearGradient1177" id="front8-balloon20-balloon48-linearGradient1179" x1="38.726906" y1="40.900723" x2="38.726906" y2="6.0420032" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.41299994,0.44599992)" />
+  <filter style="color-interpolation-filters:sRGB" id="front8-balloon20-balloon48-filter1229" x="-0.077207629" width="1.1544153" y="-0.072915107" height="1.1458302">
+   <feGaussianBlur stdDeviation="1.2078025" id="front8-balloon20-balloon48-feGaussianBlur1231" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,7.5000) scale(0.05727,0.05727) translate(-126.2933,-119.8933)">
+     <g transform="translate(-12.567709)">
+      <g transform="translate(11.063437)">
+       <g transform="translate(32.604102)">
+        <g transform="matrix(20.144742,0,0,20.144742,-263.26436,8.3591683e-4)">
+         <path d="m 14.287501,0.1322915 h 7.011458 l 1.984375,2.1166669 v 9.5249996 h -8.995833 z" style="fill:#000000;stroke-width:0.264583;stroke-linejoin:round;stroke-dasharray:none" />
+         <path d="m 14.287501,0.1322915 h 7.011458 l 1.984375,1.9843752 v 9.6572913 h -8.995833 z" style="fill:none;stroke:#000000;stroke-width:0.264666;stroke-linejoin:round;stroke-dasharray:none" />
+        </g>
+       </g>
+      </g>
+      <clipPath>
+       <use xlink:href="#back7-completion23-rect1498-0" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" style="fill:#000000" />
+       <use xlink:href="#back7-completion23-path1548-1" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" style="fill:#000000" />
+       <use xlink:href="#back7-completion23-path1605-0" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" style="fill:#000000" />
+       <use xlink:href="#back7-completion23-path1593-1" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" style="fill:#000000" />
+       <use xlink:href="#back7-completion23-path1657-4" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" style="fill:#000000" />
+       <use xlink:href="#back7-completion23-rect928" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" style="fill:#000000" />
+      </clipPath>
+      <g>
+       <rect width="109.99998" height="109.99998" x="27.917343" y="49.758869" style="fill:#000000;stroke:#000000;stroke-width:5.2383;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.0712,11.0000) scale(0.53381,0.53381) translate(-7.4933,-7.4933)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.32895,0.32895) translate(-22.4000,-22.8000)">
+       <g transform="translate(-12.567709)">
+        <g transform="matrix(0.18825122,0,0,0.18825122,10.202519,3.6752535e-4)">
+         <path d="m 247.63695,101.20325 c 0,45.34491 -37.35877,81.18198 -87.85632,92.56277 l 4.78645,45.54153 c -19.67201,1.40514 -36.22494,-35.20328 -44.66709,-41.47412 -54.13312,-9.23234 -104.67638,-41.49464 -104.67638,-96.81788 0,-61.711982 53.28001,-98.3600543 119.00424,-98.3600543 69.41208,0 113.4091,44.2249963 113.4091,98.5477543 z" style="fill:#000000;stroke-width:5.31078;stroke-linejoin:round;stroke-linecap:round" />
+         <path d="m 247.70906,101.41969 c 0,45.34491 -37.43446,80.96554 -87.93201,92.34633 l 4.78645,45.54153 C 145.38333,237.76707 126.54866,207.43664 119.89641,197.83343 52.303619,189.01451 15.220034,148.49222 15.220034,101.01555 c 0,-54.32276 42.618691,-98.3600543 119.004236,-98.3600543 69.98173,0 113.48479,38.0927203 113.48479,98.7641943 z" style="fill:none;stroke:#000000;stroke-width:9.0754;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back7-completion">
+   <g transform="translate(6.5000,7.5000) scale(0.05727,0.05727) translate(-126.2933,-119.8933)">
+    <g id="back7-completion23-layer1" transform="translate(-12.567709)">
+     <g id="back7-completion23-g1511" transform="translate(11.063437)">
+      <g id="back7-completion23-g1194" transform="translate(32.604102)">
+       <g transform="matrix(20.144742,0,0,20.144742,-263.26436,8.3591683e-4)" id="back7-completion23-g943">
+        <path id="back7-completion23-rect1498-0" style="fill:url(#back7-completion23-linearGradient1832);fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" d="m 14.287501,0.1322915 h 7.011458 l 1.984375,2.1166669 v 9.5249996 h -8.995833 z" />
+        <path style="fill:url(#back7-completion23-linearGradient1836);fill-opacity:1;stroke:none;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 21.166667,0.13229167 V 2.2489584 L 23.283334,2.1166667 21.431251,0.13229167 Z" id="back7-completion23-path1548-1" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1838);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 21.431251,2.1166666 V 0.26458333" id="back7-completion23-path1570-0" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1840);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 23.151042,1.9843751 H 21.166667" id="back7-completion23-path1595-5" />
+        <path style="fill:#000000;fill-opacity:0;stroke:#667eb1;stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 21.034376,2.2489584 h 2.38125" id="back7-completion23-path1605-0" />
+        <path id="back7-completion23-path1593-1" d="M 21.166667,0 V 2.1166667" style="fill:#7494c7;fill-opacity:1;stroke:url(#back7-completion23-linearGradient1842);stroke-width:0.264583;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1846);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 21.298959,2.5135417 h 1.852083" id="back7-completion23-path1617-8" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1848);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 23.018751,2.3812501 V 11.377083" id="back7-completion23-path1627-5" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1850);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 22.886459,11.509375 H 14.419792" id="back7-completion23-path1637-0" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1852);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M 14.552084,11.377083 V 0.26458333" id="back7-completion23-path1647-6" />
+        <path style="fill:#e8ebee;fill-opacity:1;stroke:url(#back7-completion23-linearGradient1854);stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 21.034376,0.396875 h -6.35" id="back7-completion23-path1657-4" />
+        <path d="m 14.287501,0.1322915 h 7.011458 l 1.984375,1.9843752 v 9.6572913 h -8.995833 z" style="fill:none;fill-opacity:1;stroke:url(#back7-completion23-linearGradient1834);stroke-width:0.264666;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:normal" id="back7-completion23-path1566-2" />
+        <rect y="1.8520833" x="21.29896" height="0.26458329" width="0.26458311" id="back7-completion23-rect928" style="fill:#4db3ff;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       </g>
+       <g transform="translate(-22.679859)" id="back7-completion23-g1394">
+        <path id="back7-completion23-path908-36" d="M 70.501101,151.9376 H 205.18468" style="fill:none;stroke:url(#back7-completion23-linearGradient1393-2);stroke-width:7.89042;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1385-2);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.501101,167.96235 H 205.18468" id="back7-completion23-path908-3-0" />
+        <path id="back7-completion23-path908-3-6-6" d="M 70.501101,183.9871 H 205.18468" style="fill:none;stroke:url(#back7-completion23-linearGradient1377-7);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1369-0);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.501101,200.01185 H 135.18468" id="back7-completion23-path908-3-6-0-2" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1289);stroke-width:7.89042;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.567711,103.92575 H 205.25129" id="back7-completion23-path908-36-5" />
+        <path id="back7-completion23-path908-3-0-3" d="M 70.567711,119.9505 H 205.25129" style="fill:none;stroke:url(#back7-completion23-linearGradient1291);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1293);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.567711,135.97525 H 205.25129" id="back7-completion23-path908-3-6-6-5" />
+        <path style="fill:none;stroke:url(#back7-completion23-linearGradient1369);stroke-width:7.89042;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 70.567711,87.925746 H 205.25129" id="back7-completion23-path908-36-2" />
+        <path id="back7-completion23-path908-3-0-7" d="M 70.567711,103.9505 H 205.25129" style="fill:none;stroke:url(#back7-completion23-linearGradient1371);stroke-width:7.89036;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       </g>
+      </g>
+     </g>
+     <clipPath id="back7-completion23-shadow-clip1">
+      <use xlink:href="#back7-completion23-rect1498-0" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" />
+      <use xlink:href="#back7-completion23-path1548-1" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" />
+      <use xlink:href="#back7-completion23-path1605-0" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" />
+      <use xlink:href="#back7-completion23-path1593-1" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" />
+      <use xlink:href="#back7-completion23-path1657-4" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" />
+      <use xlink:href="#back7-completion23-rect928" transform="matrix(20.14474 0 0 20.14474 -219.5968 0.0008359168)" />
+     </clipPath>
+     <g clip-path="url(#back7-completion23-shadow-clip1)">
+      <path id="back7-completion23-path30841" style="color:#000000;fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;-inkscape-stroke:none;filter:url(#back7-completion23-filter30930)" d="m 32.917709,51.26 a 2.50025,2.50025 0 0 0 -2.5,2.5 v 110 a 2.50025,2.50025 0 0 0 2.5,2.5 H 142.91771 a 2.50025,2.50025 0 0 0 2.5,-2.5 v -110 a 2.50025,2.50025 0 0 0 -2.5,-2.5 z" />
+     </g>
+     <g id="back7-completion23-g30783">
+      <rect style="fill:url(#back7-completion23-linearGradient39570);fill-opacity:1;fill-rule:evenodd;stroke:url(#back7-completion23-linearGradient48489);stroke-width:5.2383;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back7-completion23-rect1445" width="109.99998" height="109.99998" x="27.917343" y="49.758869" />
+      <path style="fill:#80bdfb;fill-opacity:1;stroke:#80bdfb;stroke-width:5.2383;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 53.416153,104.28363 H 108.41614" id="back7-completion23-path56402-3" />
+      <path style="fill:#80bdfb;fill-opacity:1;stroke:#80bdfb;stroke-width:5.2383;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 53.416153,137.83086 H 108.41614" id="back7-completion23-path56402-3-6" />
+      <path style="fill:#80bdfb;fill-opacity:1;stroke:#80bdfb;stroke-width:5.2383;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 53.416153,121.05725 H 108.41614" id="back7-completion23-path56402-3-2" />
+      <path style="fill:#80bdfb;fill-opacity:1;stroke:#80bdfb;stroke-width:5.2383;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 53.416153,70.736402 H 108.41614" id="back7-completion23-path56402" />
+      <path style="fill:#80bdfb;fill-opacity:1;stroke:#80bdfb;stroke-width:5.2383;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 53.416153,87.510019 H 108.41615" id="back7-completion23-path1823" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner">
+  <g clip-path="url(#front-on)">
+   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" fill="url(#front-soft)" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front8-balloon">
+   <g transform="translate(11.0712,11.0000) scale(0.53381,0.53381) translate(-7.4933,-7.4933)">
+    <g id="front8-balloon20-balloon">
+     <g transform="translate(7.5000,7.5000) scale(0.32895,0.32895) translate(-22.4000,-22.8000)">
+      <g transform="translate(-12.567709)" id="front8-balloon20-balloon48-layer1">
+       <g id="front8-balloon20-balloon48-g83696" transform="matrix(0.18825122,0,0,0.18825122,10.202519,3.6752535e-4)">
+        <path d="m 247.63695,101.20325 c 0,45.34491 -37.35877,81.18198 -87.85632,92.56277 l 4.78645,45.54153 c -19.67201,1.40514 -36.22494,-35.20328 -44.66709,-41.47412 -54.13312,-9.23234 -104.67638,-41.49464 -104.67638,-96.81788 0,-61.711982 53.28001,-98.3600543 119.00424,-98.3600543 69.41208,0 113.4091,44.2249963 113.4091,98.5477543 z" style="fill:url(#front8-balloon20-balloon48-linearGradient1119);fill-opacity:1;stroke:none;stroke-width:5.31078;stroke-linecap:round;stroke-linejoin:round" id="front8-balloon20-balloon48-path1108" />
+        <path d="m 39.854293,33.412529 c -0.277699,1.634681 -0.356409,9.945228 -0.356409,9.945228 0,0 -3.36426,-7.437228 -3.840375,-9.204364 -10.59307,0 -18.84177,-6.167719 -18.84177,-14.842807 0,-8.675088 8.230757,-15.7076371 18.823827,-15.7076371 10.59307,-5e-7 18.720728,7.0325481 18.720728,15.7076371 0,7.424495 -6.051994,12.462496 -14.506001,14.101943 z" style="fill:url(#front8-balloon20-balloon48-linearGradient1179);fill-opacity:1;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;filter:url(#front8-balloon20-balloon48-filter1229)" id="front8-balloon20-balloon48-path1129" transform="matrix(5.3107787,0,0,5.3107787,-55.423528,-1.2328917)" />
+        <path id="front8-balloon20-balloon48-path1145" style="fill:none;fill-opacity:1;stroke:url(#front8-balloon20-balloon48-linearGradient1127);stroke-width:9.0754;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" d="m 247.70906,101.41969 c 0,45.34491 -37.43446,80.96554 -87.93201,92.34633 l 4.78645,45.54153 C 145.38333,237.76707 126.54866,207.43664 119.89641,197.83343 52.303619,189.01451 15.220034,148.49222 15.220034,101.01555 c 0,-54.32276 42.618691,-98.3600543 119.004236,-98.3600543 69.98173,0 113.48479,38.0927203 113.48479,98.7641943 z" />
+        <path d="m 133.84685,17.89786 c -48.746021,0 -86.350264,28.350058 -96.280964,65.809551 14.939869,-32.36805 51.957053,-55.882959 96.280964,-55.882959 45.47702,-2e-6 84.775,24.188704 98.15961,57.878574 C 223.17938,46.992602 183.67609,17.897858 133.84685,17.89786 Z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:5.31078;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" id="front8-balloon20-balloon48-path1233" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

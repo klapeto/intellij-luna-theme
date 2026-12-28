@@ -31,6 +31,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D56, ReSharper common, inspections and services 6 of 11: 8 icons, 66 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D56"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/completion-edit`, `completion-key`, `completion-popup`, `completion-tools`, `actions/localization/character-set-cancel`.
+- **Already in the sister, 3:** `actions/text/format-justify-fill`, `format-text-direction-rtl`, `tools-check-spelling`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, to the lower left; crisp on the pages, blurred on the letters. The three text icons have no shadow, because they are lines and letters.
+- **Choices:** options of code completion are the completion pages with a sign. "Explicit capture" is the tag, "single line" the line break, "ignore whitespace" the space bar, ECMAScript the JavaScript page. "Subexpression" has the same picture as "right to left" in ReSharper, but means an expression, so it is the calculator, as for "evaluate expression". "Base" is the hierarchy upwards.
+- **Left out:** the logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit, 7 paths, and of ReSharper, 2 paths.
+- **Mapped:**
+  - `actions/build/build`: `/resharper/RegExp/Compiled.svg`, `/resharper/CommonFeaturesOptions/BuildScripts.svg`
+  - `actions/code/bulb`: `/resharper/FeaturesIntellisense/IntellisensePage.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoEnableHeuristics.svg`, `/resharper/expui/FeaturesIntellisense/IntellisensePage.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoEnableHeuristics.svg`
+  - `actions/code/completion-edit`: `/resharper/FeaturesIntellisense/CompletionAppearance.svg`, `/resharper/expui/FeaturesIntellisense/CompletionAppearance.svg`
+  - `actions/code/completion-key`: `/resharper/FeaturesIntellisense/IntellisenseCompletingCharsPage.svg`, `/resharper/expui/FeaturesIntellisense/IntellisenseCompletingCharsPage.svg`
+  - `actions/code/completion-popup`: `/resharper/FeaturesIntellisense/IntellisenseAutopopupPage.svg`, `/resharper/expui/FeaturesIntellisense/IntellisenseAutopopupPage.svg`
+  - `actions/code/completion-tools`: `/resharper/FeaturesIntellisense/CodeCompletionPage.svg`, `/resharper/expui/FeaturesIntellisense/CodeCompletionPage.svg`
+  - `actions/code/hierarchy-up`: `/resharper/Services/Base.svg`
+  - `actions/code/method-overridden`: `/resharper/FeaturesInspections/VirtualMembers.svg`
+  - `actions/code/package`: `/resharper/FeaturesIntellisense/NuGetIntelliSenseItem.svg`
+  - `actions/code/variable-info`: `/resharper/FeaturesIntellisense/ParameterInfoPage.svg`, `/resharper/expui/FeaturesIntellisense/ParameterInfoPage.svg`
+  - `actions/debug/bug`: `/resharper/RunMarkers/DebugThis.svg`, `/resharper/expui/RunMarkers/DebugThis.svg`
+  - `actions/edit/edit`: `/resharper/FeaturesIntellisense/EditorOptionsPage.svg`, `/resharper/expui/FeaturesIntellisense/EditorOptionsPage.svg`
+  - `actions/edit/newline`: `/resharper/RegExp/SingleLine.svg`
+  - `actions/file/diff`: `/resharper/LocalHistory/DiffVS.svg`
+  - `actions/file/document-analyze`: `/resharper/Ide/SearchResultsWindow.svg`, `/resharper/UnitTestingFeature/Trace.svg`
+  - `actions/file/document-multiple`: `/resharper/FeaturesInternal/CodeBehindToolWindow.svg`
+  - `actions/localization/character-set-cancel`: `/resharper/RegExp/CultureInvariant.svg`, `/resharper/Services118n/CultureInvariant.svg`, `/resharper/expui/Services118n/CultureInvariant.svg`
+  - `actions/run/run`: `/resharper/RunMarkers/RunThis.svg`, `/resharper/UnitTesting/RunTest.svg`, `/resharper/expui/RunMarkers/RunThis.svg`, `/resharper/expui/UnitTesting/RunTest.svg`
+  - `actions/symbols/add`: `/resharper/RefactoringsInplace/AddedParameter.svg`
+  - `actions/symbols/cancel-off`: `/resharper/FeaturesInspections/Unsupported.svg`
+  - `actions/symbols/information`: `/resharper/QuickFixesCss/QuickFixeInfo.svg`
+  - `actions/symbols/remove`: `/resharper/RefactoringsInplace/RemovedParameter.svg`
+  - `actions/tag/tag`: `/resharper/RegExp/ExplicitCapture.svg`
+  - `actions/text/format-justify-fill`: `/resharper/RegExp/Multiline.svg`, `/resharper/expui/RegExp/Multiline.svg`
+  - `actions/text/format-text-direction-rtl`: `/resharper/RegExp/RightToLeft.svg`
+  - `actions/text/grammar-inspection`: `/resharper/GrammarAndSpelling/Grammar.svg`, `/resharper/expui/GrammarAndSpelling/Grammar.svg`
+  - `actions/text/match-case`: `/resharper/RegExp/IgnoreCase.svg`
+  - `actions/text/tools-check-spelling`: `/resharper/ReSpeller/ReSpellerIcon.svg`, `/resharper/expui/ReSpeller/ReSpellerIcon.svg`, `/resharper/GrammarAndSpelling/ReSpellerIcon.svg`, `/resharper/expui/GrammarAndSpelling/ReSpellerIcon.svg`
+  - `actions/window/window-pane-left-tabs`: `/resharper/IntentionsAsp/MasterPage.svg`
+  - `apps/calculator`: `/resharper/Refactorings/Subexpression.svg`
+  - `devices/keyboard-spacebar`: `/resharper/RegExp/IgnorePatternWhitespace.svg`
+  - `mime/css`: `/resharper/FeaturesWebOptions/CssOptionPage.svg`
+  - `mime/js-source-file`: `/resharper/RegExp/EcmaCompliance.svg`
+  - `mime/json`: `/resharper/FeaturesWebOptions/JsonOptionPage.svg`, `/resharper/expui/FeaturesWebOptions/JsonOptionPage.svg`
+  - `network/browser`: `/resharper/FeaturesWebOptions/AspNetOptionPage.svg`, `/resharper/expui/FeaturesWebOptions/AspNetOptionPage.svg`
+  - `objects/flask`: `/resharper/Services/AnalyzeThis.svg`
+  - `objects/tools`: `/resharper/GrammarAndSpelling/SpellingGeneral.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoBuildPolicy.svg`, `/resharper/FeaturesIntellisense/IntellisenseGeneral.svg`, `/resharper/expui/GrammarAndSpelling/SpellingGeneral.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoBuildPolicy.svg`, `/resharper/expui/FeaturesIntellisense/IntellisenseGeneral.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D55, ReSharper common, inspections and services 5 of 11: 5 icons, 54 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

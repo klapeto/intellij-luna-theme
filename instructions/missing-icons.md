@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1210 icons for 5330 IDE paths. The number of D designs is an upper limit: many
+Already done: 1218 icons for 5396 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -73,7 +73,8 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
 | Logos of Noesis, .NET Aspire, Odin and Unity | 30 |
-| Logos of JetBrains and ReSharper in Rider | 4 |
+| Logos of JetBrains and ReSharper in Rider | 6 |
+| Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper | 7 |
 | Logo of dotUltimate | 3 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
@@ -166,7 +167,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D53 (done) | ReSharper: common, inspections and services (3 of 11) | 42 | 54 |
 | D54 (done) | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
 | D55 (done) | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
-| D56 | ReSharper: common, inspections and services (6 of 11) | 42 | 75 |
+| D56 (done) | ReSharper: common, inspections and services (6 of 11) | 36 | 66 |
 | D57 | ReSharper: common, inspections and services (7 of 11) | 43 | 69 |
 | D58 | ReSharper: common, inspections and services (8 of 11) | 42 | 112 |
 | D59 | ReSharper: common, inspections and services (9 of 11) | 43 | 92 |
@@ -2453,48 +2454,42 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D56: ReSharper: common, inspections and services (6 of 11)
 
-- [ ] `/resharper/FeaturesInspections/Unsupported.svg`
-- [ ] `/resharper/FeaturesInspections/VirtualMembers.svg`
-- [ ] `/resharper/FeaturesIntellisense/CodeCompletionPage.svg`; also: `/resharper/expui/FeaturesIntellisense/CodeCompletionPage.svg`
-- [ ] `/resharper/FeaturesIntellisense/CompletionAppearance.svg`; also: `/resharper/expui/FeaturesIntellisense/CompletionAppearance.svg`
-- [ ] `/resharper/FeaturesIntellisense/EditorOptionsPage.svg`; also: `/resharper/expui/FeaturesIntellisense/EditorOptionsPage.svg`
-- [ ] `/resharper/FeaturesIntellisense/IntellisenseAutopopupPage.svg`; also: `/resharper/expui/FeaturesIntellisense/IntellisenseAutopopupPage.svg`
-- [ ] `/resharper/FeaturesIntellisense/IntellisenseCompletingCharsPage.svg`; also: `/resharper/expui/FeaturesIntellisense/IntellisenseCompletingCharsPage.svg`
-- [ ] `/resharper/FeaturesIntellisense/IntellisensePage.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoEnableHeuristics.svg`, `/resharper/expui/FeaturesIntellisense/IntellisensePage.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoEnableHeuristics.svg`
-- [ ] `/resharper/FeaturesIntellisense/NuGetIntelliSenseItem.svg`
-- [ ] `/resharper/FeaturesIntellisense/ParameterInfoPage.svg`; also: `/resharper/expui/FeaturesIntellisense/ParameterInfoPage.svg`
-- [ ] `/resharper/FeaturesInternal/CodeBehindToolWindow.svg`
-- [ ] `/resharper/FeaturesInternal/QuickStartToolWindow.svg`; also: `/resharper/FeaturesInternal/TypeBrowserToolWindow.svg`
-- [ ] `/resharper/FeaturesWebOptions/AspNetOptionPage.svg`; also: `/resharper/expui/FeaturesWebOptions/AspNetOptionPage.svg`
-- [ ] `/resharper/FeaturesWebOptions/CssOptionPage.svg`
-- [ ] `/resharper/FeaturesWebOptions/JsonOptionPage.svg`; also: `/resharper/expui/FeaturesWebOptions/JsonOptionPage.svg`
-- [ ] `/resharper/GrammarAndSpelling/Grammar.svg`; also: `/resharper/expui/GrammarAndSpelling/Grammar.svg`
-- [ ] `/resharper/GrammarAndSpelling/SpellingGeneral.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoBuildPolicy.svg`, `/resharper/FeaturesIntellisense/IntellisenseGeneral.svg`, `/resharper/expui/GrammarAndSpelling/SpellingGeneral.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoBuildPolicy.svg`, `/resharper/expui/FeaturesIntellisense/IntellisenseGeneral.svg`
-- [ ] `/resharper/Ide/SearchResultsWindow.svg`; also: `/resharper/UnitTestingFeature/Trace.svg`
-- [ ] `/resharper/IntentionsAsp/MasterPage.svg`
-- [ ] `/resharper/JavaScript/Jasmine.svg`; same name: `/resharper/UnitTestingJavaScript/Jasmine.svg`
-- [ ] `/resharper/JavaScript/Mocha.svg`
-- [ ] `/resharper/JavaScript/NodeJS.svg`
-- [ ] `/resharper/JavaScript/PhantomJS.svg`
-- [ ] `/resharper/JavaScript/Qunit.svg`; same name: `/resharper/UnitTestingJavaScript/Qunit.svg`
-- [ ] `/resharper/LocalHistory/DiffVS.svg`
-- [ ] `/resharper/QuickFixesCss/QuickFixeInfo.svg`
-- [ ] `/resharper/RefactoringsInplace/AddedParameter.svg`
-- [ ] `/resharper/RefactoringsInplace/RemovedParameter.svg`
-- [ ] `/resharper/RegExp/Compiled.svg`; also: `/resharper/CommonFeaturesOptions/BuildScripts.svg`
-- [ ] `/resharper/RegExp/CultureInvariant.svg`; same name: `/resharper/Services118n/CultureInvariant.svg`, `/resharper/expui/Services118n/CultureInvariant.svg`
-- [ ] `/resharper/RegExp/EcmaCompliance.svg`
-- [ ] `/resharper/RegExp/ExplicitCapture.svg`
-- [ ] `/resharper/RegExp/IgnoreCase.svg`
-- [ ] `/resharper/RegExp/IgnorePatternWhitespace.svg`
-- [ ] `/resharper/RegExp/Multiline.svg`; also: `/resharper/expui/RegExp/Multiline.svg`
-- [ ] `/resharper/RegExp/RightToLeft.svg`; also: `/resharper/Refactorings/Subexpression.svg`
-- [ ] `/resharper/RegExp/SingleLine.svg`
-- [ ] `/resharper/ReSpeller/ReSpellerIcon.svg`; also: `/resharper/expui/ReSpeller/ReSpellerIcon.svg`, `/resharper/GrammarAndSpelling/ReSpellerIcon.svg`, `/resharper/expui/GrammarAndSpelling/ReSpellerIcon.svg`
-- [ ] `/resharper/RunMarkers/DebugThis.svg`; also: `/resharper/expui/RunMarkers/DebugThis.svg`
-- [ ] `/resharper/RunMarkers/RunThis.svg`; also: `/resharper/UnitTesting/RunTest.svg`, `/resharper/expui/RunMarkers/RunThis.svg`, `/resharper/expui/UnitTesting/RunTest.svg`
-- [ ] `/resharper/Services/AnalyzeThis.svg`
-- [ ] `/resharper/Services/Base.svg`; sister: actions/code/base
+- [x] `/resharper/FeaturesInspections/Unsupported.svg`
+- [x] `/resharper/FeaturesInspections/VirtualMembers.svg`
+- [x] `/resharper/FeaturesIntellisense/CodeCompletionPage.svg`; also: `/resharper/expui/FeaturesIntellisense/CodeCompletionPage.svg`
+- [x] `/resharper/FeaturesIntellisense/CompletionAppearance.svg`; also: `/resharper/expui/FeaturesIntellisense/CompletionAppearance.svg`
+- [x] `/resharper/FeaturesIntellisense/EditorOptionsPage.svg`; also: `/resharper/expui/FeaturesIntellisense/EditorOptionsPage.svg`
+- [x] `/resharper/FeaturesIntellisense/IntellisenseAutopopupPage.svg`; also: `/resharper/expui/FeaturesIntellisense/IntellisenseAutopopupPage.svg`
+- [x] `/resharper/FeaturesIntellisense/IntellisenseCompletingCharsPage.svg`; also: `/resharper/expui/FeaturesIntellisense/IntellisenseCompletingCharsPage.svg`
+- [x] `/resharper/FeaturesIntellisense/IntellisensePage.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoEnableHeuristics.svg`, `/resharper/expui/FeaturesIntellisense/IntellisensePage.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoEnableHeuristics.svg`
+- [x] `/resharper/FeaturesIntellisense/NuGetIntelliSenseItem.svg`
+- [x] `/resharper/FeaturesIntellisense/ParameterInfoPage.svg`; also: `/resharper/expui/FeaturesIntellisense/ParameterInfoPage.svg`
+- [x] `/resharper/FeaturesInternal/CodeBehindToolWindow.svg`
+- [x] `/resharper/FeaturesWebOptions/AspNetOptionPage.svg`; also: `/resharper/expui/FeaturesWebOptions/AspNetOptionPage.svg`
+- [x] `/resharper/FeaturesWebOptions/CssOptionPage.svg`
+- [x] `/resharper/FeaturesWebOptions/JsonOptionPage.svg`; also: `/resharper/expui/FeaturesWebOptions/JsonOptionPage.svg`
+- [x] `/resharper/GrammarAndSpelling/Grammar.svg`; also: `/resharper/expui/GrammarAndSpelling/Grammar.svg`
+- [x] `/resharper/GrammarAndSpelling/SpellingGeneral.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoBuildPolicy.svg`, `/resharper/FeaturesIntellisense/IntellisenseGeneral.svg`, `/resharper/expui/GrammarAndSpelling/SpellingGeneral.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoBuildPolicy.svg`, `/resharper/expui/FeaturesIntellisense/IntellisenseGeneral.svg`
+- [x] `/resharper/Ide/SearchResultsWindow.svg`; also: `/resharper/UnitTestingFeature/Trace.svg`
+- [x] `/resharper/IntentionsAsp/MasterPage.svg`
+- [x] `/resharper/LocalHistory/DiffVS.svg`
+- [x] `/resharper/QuickFixesCss/QuickFixeInfo.svg`
+- [x] `/resharper/RefactoringsInplace/AddedParameter.svg`
+- [x] `/resharper/RefactoringsInplace/RemovedParameter.svg`
+- [x] `/resharper/RegExp/Compiled.svg`; also: `/resharper/CommonFeaturesOptions/BuildScripts.svg`
+- [x] `/resharper/RegExp/CultureInvariant.svg`; same name: `/resharper/Services118n/CultureInvariant.svg`, `/resharper/expui/Services118n/CultureInvariant.svg`
+- [x] `/resharper/RegExp/EcmaCompliance.svg`
+- [x] `/resharper/RegExp/ExplicitCapture.svg`
+- [x] `/resharper/RegExp/IgnoreCase.svg`
+- [x] `/resharper/RegExp/IgnorePatternWhitespace.svg`
+- [x] `/resharper/RegExp/Multiline.svg`; also: `/resharper/expui/RegExp/Multiline.svg`
+- [x] `/resharper/RegExp/RightToLeft.svg`; also: `/resharper/Refactorings/Subexpression.svg`
+- [x] `/resharper/RegExp/SingleLine.svg`
+- [x] `/resharper/ReSpeller/ReSpellerIcon.svg`; also: `/resharper/expui/ReSpeller/ReSpellerIcon.svg`, `/resharper/GrammarAndSpelling/ReSpellerIcon.svg`, `/resharper/expui/GrammarAndSpelling/ReSpellerIcon.svg`
+- [x] `/resharper/RunMarkers/DebugThis.svg`; also: `/resharper/expui/RunMarkers/DebugThis.svg`
+- [x] `/resharper/RunMarkers/RunThis.svg`; also: `/resharper/UnitTesting/RunTest.svg`, `/resharper/expui/RunMarkers/RunThis.svg`, `/resharper/expui/UnitTesting/RunTest.svg`
+- [x] `/resharper/Services/AnalyzeThis.svg`
+- [x] `/resharper/Services/Base.svg`; sister: actions/code/base
 
 ## D57: ReSharper: common, inspections and services (7 of 11)
 

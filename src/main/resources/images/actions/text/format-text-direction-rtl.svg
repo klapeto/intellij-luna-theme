@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/text/format-text-direction-rtl.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back12-b" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#2da8ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back12-pilcrow">
+   <path d="m 457.03125,-607.91016 v 733.88672 h -68.35938 v -733.88672 h -65.91796 v 733.88672 h -68.35938 v -392.08984 q -94.72656,-3.41797 -150.8789,-55.66406 -56.152349,-52.73438 -56.152349,-143.06641 0,-90.82031 55.175779,-140.13672 55.17578,-49.80469 156.73828,-49.80469 h 238.28125 v 35.64454 z" transform="matrix(0.016437,0,0,0.016437,6.821,11.846)" style="fill:#000000;stroke:none" />
+  </g>
+  <g id="back12-arrow">
+   <g transform="rotate(-90 3.6 7.5)">
+    <path d="M3.6 4.2 L6.800000000000001 7.7 H4.8 V10.8 H2.4000000000000004 V7.7 H0.3999999999999999 z" style="fill:url(#back12-b);stroke:#003399;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>
