@@ -31,6 +31,18 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — js-source-file, ts-source-file: 2 icons, 27 mappings changed — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Make JS/TS"
+- **New designs, 2:** `mime/js-source-file`, `mime/ts-source-file`, made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`.
+- **Why:** JavaScript and TypeScript both showed `mime/script-file`, like shell scripts.
+- **Mapped, instead of `mime/script-file`:**
+  - `mime/js-source-file`: `/fileTypes/javaScript.svg`, `/expui/fileTypes/javaScript.svg`, `/icons/JavaScript_debug_configuration.svg`, `/icons/expui/javaScriptDebugConfiguration.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/js.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/js.svg`, `/icons/fileTypes/jsx.svg`, `/icons/expui/fileTypes/jsx.svg`, `/resharper/FeaturesWebOptions/JsOptionPage.svg`, `/resharper/FeaturesWebOptions/Js2OptionPage.svg`, `/resharper/LiveTemplatesJavaScripts/ScopeJS.svg`, `/resharper/expui/FeaturesWebOptions/JsOptionPage.svg`, `/resharper/expui/FeaturesWebOptions/Js2OptionPage.svg`, `/resharper/expui/LiveTemplatesJavaScripts/ScopeJS.svg`, `/resharper/PsiJavaScript/EcmaScript.svg`, `/resharper/PsiJavaScript/Js.svg`, `/resharper/expui/PsiJavaScript/Js.svg`
+  - `mime/ts-source-file`: `/expui/fileTypes/typeScript.svg`, `/icons/fileTypes/TypeScriptFile.svg`, `/icons/expui/fileTypes/typeScript.svg`, `/icons/fileTypes/TSX.svg`, `/icons/expui/fileTypes/tsx.svg`, `/resharper/FeaturesWebOptions/TsOptionPage.svg`, `/resharper/expui/FeaturesWebOptions/TsOptionPage.svg`, `/resharper/LiveTemplatesJavaScripts/ScopeTypeScript.svg`, `/resharper/expui/LiveTemplatesJavaScripts/ScopeTypeScript.svg`, `/resharper/PsiJavaScript/TypeScript.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no other mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D48, ReSharper symbols, projects and files 6 of 8: 6 icons, 62 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
