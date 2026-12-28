@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1187 icons for 5107 IDE paths. The number of D designs is an upper limit: many
+Already done: 1194 icons for 5168 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -78,10 +78,10 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
-| Blank icon of ReSharper, empty on purpose | 1 |
+| Blank icons of ReSharper, empty on purpose | 2 |
 | Empty frame that ReSharper draws around its bulb | 1 |
 | Logos of OpenRouter and Pi | 2 |
-| Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
+| Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
 | Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
 | Logos of Qodana, Redoc and Swagger | 3 |
@@ -162,7 +162,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D49 (done) | ReSharper: symbols, projects and files (7 of 8) | 43 | 90 |
 | D50 (done) | ReSharper: symbols, projects and files (8 of 8) | 43 | 80 |
 | D51 (done) | ReSharper: common, inspections and services (1 of 11) | 41 | 63 |
-| D52 | ReSharper: common, inspections and services (2 of 11) | 42 | 64 |
+| D52 (done) | ReSharper: common, inspections and services (2 of 11) | 40 | 61 |
 | D53 | ReSharper: common, inspections and services (3 of 11) | 43 | 55 |
 | D54 | ReSharper: common, inspections and services (4 of 11) | 42 | 54 |
 | D55 | ReSharper: common, inspections and services (5 of 11) | 43 | 54 |
@@ -2274,48 +2274,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D52: ReSharper: common, inspections and services (2 of 11)
 
-- [ ] `/resharper/Common/Appearance.svg`; also: `/resharper/expui/Common/Appearance.svg`
-- [ ] `/resharper/Common/Backward.svg`
-- [ ] `/resharper/Common/BulbYellow.svg`
-- [ ] `/resharper/Common/Cleanup.svg`; also: `/resharper/expui/Common/Cleanup.svg`
-- [ ] `/resharper/Common/ClearSearch.svg`; also: `/resharper/expui/Common/ClearSearch.svg`
-- [ ] `/resharper/Common/CloseTabStripItem.svg`; also: `/resharper/DotTraceCore/PlainListGroupByNone.svg`
-- [ ] `/resharper/Common/Clr.svg`
-- [ ] `/resharper/Common/CollapseAll.svg`; also: `/resharper/expui/Common/CollapseAll.svg`
-- [ ] `/resharper/Common/ColorSelection16x16.svg`
-- [ ] `/resharper/Common/Components.svg`; also: `/resharper/expui/Common/Components.svg`
-- [ ] `/resharper/Common/CQRS.svg`; also: `/resharper/expui/Common/CQRS.svg`
-- [ ] `/resharper/Common/CreateBookmark.svg`
-- [ ] `/resharper/Common/CreateUnitTest.svg`
-- [ ] `/resharper/Common/Debug.svg`; also: `/resharper/expui/Common/Debug.svg`
-- [ ] `/resharper/Common/DotCoverExecute.svg`
-- [ ] `/resharper/Common/DotMemoryExecute.svg`
-- [ ] `/resharper/Common/DotTraceExecute.svg`
-- [ ] `/resharper/Common/Duplicate.svg`; also: `/resharper/expui/Common/Duplicate.svg`
-- [ ] `/resharper/Common/Edit0.svg`
-- [ ] `/resharper/Common/ErrorLarge.svg`
-- [ ] `/resharper/Common/ErrorOff.svg`
-- [ ] `/resharper/Common/ErrorOn.svg`
-- [ ] `/resharper/Common/ErrorRead.svg`
-- [ ] `/resharper/Common/ErrorSubmit.svg`
-- [ ] `/resharper/Common/ExpandableMenuItemTailGlyph.svg`; also: `/resharper/expui/Common/ExpandableMenuItemTailGlyph.svg`
-- [ ] `/resharper/Common/ExpandAll.svg`; also: `/resharper/expui/Common/ExpandAll.svg`; sister: actions/navigation/expand-all
-- [ ] `/resharper/Common/FindWindow.svg`; also: `/resharper/expui/Common/FindWindow.svg`
-- [ ] `/resharper/Common/FlagChecked.svg`; also: `/resharper/expui/Common/FlagChecked.svg`
-- [ ] `/resharper/Common/FlagUnchecked.svg`; also: `/resharper/expui/Common/FlagUnchecked.svg`
-- [ ] `/resharper/Common/GraphML.svg`
-- [ ] `/resharper/Common/Hourglass.svg`; also: `/resharper/expui/Common/Hourglass.svg`
-- [ ] `/resharper/Common/Ignore.svg`; also: `/resharper/expui/Common/Ignore.svg`, `/resharper/UnitTesting/StatusIgnored.svg`, `/resharper/expui/UnitTesting/StatusIgnored.svg`
-- [ ] `/resharper/Common/Inline.svg`; also: `/resharper/expui/Common/Inline.svg`
-- [ ] `/resharper/Common/Junie.svg`; also: `/resharper/expui/Common/Junie.svg`
-- [ ] `/resharper/Common/MenuItemCheck.svg`; also: `/resharper/expui/Common/MenuItemCheck.svg`
-- [ ] `/resharper/Common/MessageCritical.svg`
-- [ ] `/resharper/Common/MessageInfo.svg`
-- [ ] `/resharper/Common/MessageWarning.svg`
-- [ ] `/resharper/Common/Modified.svg`; also: `/resharper/expui/Common/Modified.svg`; sister: emblems/modified
-- [ ] `/resharper/Common/MultiChat.svg`
-- [ ] `/resharper/Common/NativeModule.svg`
-- [ ] `/resharper/Common/NativeProcess.svg`
+- [x] `/resharper/Common/Appearance.svg`; also: `/resharper/expui/Common/Appearance.svg`
+- [x] `/resharper/Common/Backward.svg`
+- [x] `/resharper/Common/BulbYellow.svg`
+- [x] `/resharper/Common/Cleanup.svg`; also: `/resharper/expui/Common/Cleanup.svg`
+- [x] `/resharper/Common/ClearSearch.svg`; also: `/resharper/expui/Common/ClearSearch.svg`
+- [x] `/resharper/Common/CloseTabStripItem.svg`; also: `/resharper/DotTraceCore/PlainListGroupByNone.svg`
+- [x] `/resharper/Common/Clr.svg`
+- [x] `/resharper/Common/CollapseAll.svg`; also: `/resharper/expui/Common/CollapseAll.svg`
+- [x] `/resharper/Common/ColorSelection16x16.svg`
+- [x] `/resharper/Common/Components.svg`; also: `/resharper/expui/Common/Components.svg`
+- [x] `/resharper/Common/CQRS.svg`; also: `/resharper/expui/Common/CQRS.svg`
+- [x] `/resharper/Common/CreateBookmark.svg`
+- [x] `/resharper/Common/CreateUnitTest.svg`
+- [x] `/resharper/Common/Debug.svg`; also: `/resharper/expui/Common/Debug.svg`
+- [x] `/resharper/Common/DotCoverExecute.svg`
+- [x] `/resharper/Common/DotMemoryExecute.svg`
+- [x] `/resharper/Common/DotTraceExecute.svg`
+- [x] `/resharper/Common/Duplicate.svg`; also: `/resharper/expui/Common/Duplicate.svg`
+- [x] `/resharper/Common/Edit0.svg`
+- [x] `/resharper/Common/ErrorLarge.svg`
+- [x] `/resharper/Common/ErrorOn.svg`
+- [x] `/resharper/Common/ErrorRead.svg`
+- [x] `/resharper/Common/ErrorSubmit.svg`
+- [x] `/resharper/Common/ExpandableMenuItemTailGlyph.svg`; also: `/resharper/expui/Common/ExpandableMenuItemTailGlyph.svg`
+- [x] `/resharper/Common/ExpandAll.svg`; also: `/resharper/expui/Common/ExpandAll.svg`; sister: actions/navigation/expand-all
+- [x] `/resharper/Common/FindWindow.svg`; also: `/resharper/expui/Common/FindWindow.svg`
+- [x] `/resharper/Common/FlagChecked.svg`; also: `/resharper/expui/Common/FlagChecked.svg`
+- [x] `/resharper/Common/FlagUnchecked.svg`; also: `/resharper/expui/Common/FlagUnchecked.svg`
+- [x] `/resharper/Common/GraphML.svg`
+- [x] `/resharper/Common/Hourglass.svg`; also: `/resharper/expui/Common/Hourglass.svg`
+- [x] `/resharper/Common/Ignore.svg`; also: `/resharper/expui/Common/Ignore.svg`, `/resharper/UnitTesting/StatusIgnored.svg`, `/resharper/expui/UnitTesting/StatusIgnored.svg`
+- [x] `/resharper/Common/Inline.svg`; also: `/resharper/expui/Common/Inline.svg`
+- [x] `/resharper/Common/MenuItemCheck.svg`; also: `/resharper/expui/Common/MenuItemCheck.svg`
+- [x] `/resharper/Common/MessageCritical.svg`
+- [x] `/resharper/Common/MessageInfo.svg`
+- [x] `/resharper/Common/MessageWarning.svg`
+- [x] `/resharper/Common/Modified.svg`; also: `/resharper/expui/Common/Modified.svg`; sister: emblems/modified
+- [x] `/resharper/Common/MultiChat.svg`
+- [x] `/resharper/Common/NativeModule.svg`
+- [x] `/resharper/Common/NativeProcess.svg`
 
 ## D53: ReSharper: common, inspections and services (3 of 11)
 

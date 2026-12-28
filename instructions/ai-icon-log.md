@@ -31,6 +31,59 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D52, ReSharper common, inspections and services 2 of 11: 6 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D52"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/module-chip`, `actions/test/unit-test-add` (there `actions/code/unit-test-add`), `actions/symbols/critical-off`, `critical-upload`, `objects/gear-chip`.
+- **Already in the sister, 1:** `actions/alignment/distribute-graph`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left. `distribute-graph` consists of small nodes joined by lines and has no outer shadow.
+- **Choices:** the three programs dotCover, dotMemory and dotTrace show what they do: run with coverage, memory profiling, profiling. An error report is the red "!", grey when read, with an arrow when sent. The CLR is the .NET window, CQRS the database with two arrows, code cleanup the broom, "inline" the arrow down to a line, a bookmark the star. Messages are the notification balloons.
+- **Left out:** the logo of Junie, 2 paths, and a blank icon, 1 path.
+- **Mapped:**
+  - `actions/alignment/distribute-graph`: `/resharper/Common/GraphML.svg`
+  - `actions/code/bulb`: `/resharper/Common/BulbYellow.svg`
+  - `actions/code/module`: `/resharper/Common/Components.svg`, `/resharper/expui/Common/Components.svg`
+  - `actions/code/module-chip`: `/resharper/Common/NativeModule.svg`
+  - `actions/comment/comments`: `/resharper/Common/MultiChat.svg`
+  - `actions/database/database-changes`: `/resharper/Common/CQRS.svg`, `/resharper/expui/Common/CQRS.svg`
+  - `actions/debug/bug`: `/resharper/Common/Debug.svg`, `/resharper/expui/Common/Debug.svg`
+  - `actions/draw/color-picker`: `/resharper/Common/ColorSelection16x16.svg`
+  - `actions/edit/clean`: `/resharper/Common/Cleanup.svg`, `/resharper/expui/Common/Cleanup.svg`
+  - `actions/edit/edit`: `/resharper/Common/Edit0.svg`
+  - `actions/edit/search`: `/resharper/Common/FindWindow.svg`, `/resharper/expui/Common/FindWindow.svg`
+  - `actions/favourites/favourites-add`: `/resharper/Common/CreateBookmark.svg`
+  - `actions/file/document-multiple`: `/resharper/Common/Duplicate.svg`, `/resharper/expui/Common/Duplicate.svg`
+  - `actions/layout/checkbox`: `/resharper/Common/FlagChecked.svg`, `/resharper/expui/Common/FlagChecked.svg`
+  - `actions/layout/checkbox-empty`: `/resharper/Common/FlagUnchecked.svg`, `/resharper/expui/Common/FlagUnchecked.svg`
+  - `actions/navigation/collapse`: `/resharper/Common/CollapseAll.svg`, `/resharper/expui/Common/CollapseAll.svg`
+  - `actions/navigation/exit`: `/resharper/Common/ClearSearch.svg`, `/resharper/expui/Common/ClearSearch.svg`, `/resharper/Common/CloseTabStripItem.svg`, `/resharper/DotTraceCore/PlainListGroupByNone.svg`
+  - `actions/navigation/expand-all`: `/resharper/Common/ExpandAll.svg`, `/resharper/expui/Common/ExpandAll.svg`
+  - `actions/navigation/go-bottom`: `/resharper/Common/Inline.svg`, `/resharper/expui/Common/Inline.svg`
+  - `actions/navigation/move-back`: `/resharper/Common/Backward.svg`
+  - `actions/navigation/pan-end`: `/resharper/Common/ExpandableMenuItemTailGlyph.svg`, `/resharper/expui/Common/ExpandableMenuItemTailGlyph.svg`
+  - `actions/notification/notification-error`: `/resharper/Common/MessageCritical.svg`
+  - `actions/notification/notification-info`: `/resharper/Common/MessageInfo.svg`
+  - `actions/notification/notification-warning`: `/resharper/Common/MessageWarning.svg`
+  - `actions/run/memory-profile`: `/resharper/Common/DotMemoryExecute.svg`
+  - `actions/run/profile`: `/resharper/Common/DotTraceExecute.svg`
+  - `actions/run/run-with-coverage`: `/resharper/Common/DotCoverExecute.svg`
+  - `actions/symbols/asterisk`: `/resharper/Common/Modified.svg`, `/resharper/expui/Common/Modified.svg`
+  - `actions/symbols/critical-off`: `/resharper/Common/ErrorRead.svg`
+  - `actions/symbols/critical-upload`: `/resharper/Common/ErrorSubmit.svg`
+  - `actions/symbols/error`: `/resharper/Common/ErrorLarge.svg`
+  - `actions/test/unit-test-add`: `/resharper/Common/CreateUnitTest.svg`
+  - `actions/view/view-hidden`: `/resharper/Common/Ignore.svg`, `/resharper/expui/Common/Ignore.svg`, `/resharper/UnitTesting/StatusIgnored.svg`, `/resharper/expui/UnitTesting/StatusIgnored.svg`
+  - `apps/color-chooser`: `/resharper/Common/Appearance.svg`, `/resharper/expui/Common/Appearance.svg`
+  - `apps/dotnet`: `/resharper/Common/Clr.svg`
+  - `emblems/checkmark`: `/resharper/Common/MenuItemCheck.svg`, `/resharper/expui/Common/MenuItemCheck.svg`
+  - `emblems/critical`: `/resharper/Common/ErrorOn.svg`
+  - `objects/gear-chip`: `/resharper/Common/NativeProcess.svg`
+  - `objects/hourglass`: `/resharper/Common/Hourglass.svg`, `/resharper/expui/Common/Hourglass.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D51, ReSharper common, inspections and services 1 of 11: 11 icons, 63 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
