@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1314 icons for 6148 IDE paths. The number of D designs is an upper limit: many
+Already done: 1321 icons for 6173 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -78,6 +78,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of dotUltimate | 3 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
 | Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React | 13 |
+| Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -187,7 +188,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D67 (done) | C, C++ and embedded (3 of 3) | 21 | 59 |
 | D68 (done) | JavaScript, TypeScript and Node.js (1 of 3) | 22 | 31 |
 | D69 (done) | JavaScript, TypeScript and Node.js (2 of 3) | 21 | 32 |
-| D70 | JavaScript, TypeScript and Node.js (3 of 3) | 32 | 36 |
+| D70 (done) | JavaScript, TypeScript and Node.js (3 of 3) | 22 | 25 |
 | D71 | Python and notebooks (1 of 2) | 39 | 56 |
 | D72 | Python and notebooks (2 of 2) | 39 | 61 |
 | D73 | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 44 | 80 |
@@ -2927,38 +2928,28 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D70: JavaScript, TypeScript and Node.js (3 of 3)
 
-- [ ] `/icons/nextJsGen.svg`
-- [ ] `/icons/nodejs/express.svg`
-- [ ] `/icons/nodejs/nodejs.svg`
-- [ ] `/icons/expui/nodejs/nodeunit.svg`
-- [ ] `/icons/nodejs/packageJson.svg`
-- [ ] `/icons/nodejs/pnpm.svg`
-- [ ] `/icons/nodejs/yarn.svg`; also: `/icons/expui/nodejs/yarn.svg`
-- [ ] `/icons/nuxt.svg`
-- [ ] `/icons/playwright.svg`
-- [ ] `/icons/polygon.svg`
-- [ ] `/icons/preview.svg`; sister: actions/view/preview
-- [ ] `/icons/protractor/protractor.svg`
-- [ ] `/icons/react/conditionalStatement.svg`
-- [ ] `/icons/react/hook.svg`
-- [ ] `/icons/rectangle.svg`
-- [ ] `/icons/row.svg`
-- [ ] `/icons/section.svg`
-- [ ] `/icons/slot.svg`
-- [ ] `/icons/testing/testRunnerWatch.svg`
-- [ ] `/icons/testing/vitest/vitest.svg`
-- [ ] `/icons/text.svg`
-- [ ] `/icons/expui/typeEngine.svg`
-- [ ] `/icons/expui/typeEngineDisabled.svg`
-- [ ] `/icons/typescript/CompileTypeScript.svg`; also: `/icons/expui/typescript/compileTypeScript.svg`
-- [ ] `/icons/typescript/TypeScript_Compiler.svg` (13×13); also: `/icons/expui/typescript/toolWindowTypeScript.svg`, `/icons/expui/typescript/toolWindowTypeScript@20x20.svg`
-- [ ] `/icons/typescript/TypeScriptServiceBasedTypeEngine.svg`
-- [ ] `/icons/typescript/TypeScriptServiceBasedTypeEngineOff.svg`
-- [ ] `/icons/typescript/TypeScriptStatusBar.svg`
-- [ ] `/icons/TypeScriptVue.svg`
-- [ ] `/icons/TypeScriptVueStatusBar.svg`
-- [ ] `/icons/vector.svg`
-- [ ] `/icons/vite.svg`
+- [x] `/icons/expui/nodejs/nodeunit.svg`
+- [x] `/icons/nodejs/packageJson.svg`
+- [x] `/icons/polygon.svg`
+- [x] `/icons/preview.svg`; sister: actions/view/preview
+- [x] `/icons/react/conditionalStatement.svg`
+- [x] `/icons/react/hook.svg`
+- [x] `/icons/rectangle.svg`
+- [x] `/icons/row.svg`
+- [x] `/icons/section.svg`
+- [x] `/icons/slot.svg`
+- [x] `/icons/testing/testRunnerWatch.svg`
+- [x] `/icons/text.svg`
+- [x] `/icons/expui/typeEngine.svg`
+- [x] `/icons/expui/typeEngineDisabled.svg`
+- [x] `/icons/typescript/CompileTypeScript.svg`; also: `/icons/expui/typescript/compileTypeScript.svg`
+- [x] `/icons/typescript/TypeScript_Compiler.svg` (13×13); also: `/icons/expui/typescript/toolWindowTypeScript.svg`, `/icons/expui/typescript/toolWindowTypeScript@20x20.svg`
+- [x] `/icons/typescript/TypeScriptServiceBasedTypeEngine.svg`
+- [x] `/icons/typescript/TypeScriptServiceBasedTypeEngineOff.svg`
+- [x] `/icons/typescript/TypeScriptStatusBar.svg`
+- [x] `/icons/TypeScriptVue.svg`
+- [x] `/icons/TypeScriptVueStatusBar.svg`
+- [x] `/icons/vector.svg`
 
 ## D71: Python and notebooks (1 of 2)
 

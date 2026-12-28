@@ -62,6 +62,8 @@ LEFT_OUT = [
      r'^/(com/jetbrains/nodejs/icons/(mocha|v8(_ToolWin)?)|icons/(angular2|bun|buildTools/(grunt/grunt(_toolwindow)?|gulp(16|_toolwindow))))\.svg$'),
     ('Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React',
      r'^/(icons/(cucumberJS|cypress(@20x20)?|figma(-colorful)?(@20x20)?|flowjs/Flow16|htmx|karma2|logos/(Foundation|jsx_16|twitter-bootstrap-logo))|org/jetbrains/kotlin/idea/icons/wizard/react)\.svg$'),
+    ('Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn',
+     r'^/icons/(nextJsGen|nuxt|playwright|vite|protractor/protractor|testing/vitest/vitest|(expui/)?nodejs/(express|nodejs|pnpm|yarn))\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/hook.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1673" y="-0.1311" width="1.3347" height="1.2622">
+   <feGaussianBlur stdDeviation="0.8192" />
+  </filter>
+  <linearGradient id="back1-hook2-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ccccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8080b3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(0.15789,0.15789) translate(-44.7500,-47.5000)">
+    <path d="M59 24 V61 A17 17 0 0 1 25 61 V54 L40 60 L10 24 V61 A32 32 0 0 0 74 61 V24 z" style="fill:#000000;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M53.5 15 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0 z M61.0 15 a5.5 5.5 0 1 0 11.0 0 a5.5 5.5 0 1 0 -11.0 0 z" style="fill:#000000;stroke:#000000;stroke-width:4;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-hook">
+   <g transform="translate(7.5000,7.5000) scale(0.15789,0.15789) translate(-44.7500,-47.5000)">
+    <path d="M59 24 V61 A17 17 0 0 1 25 61 V54 L40 60 L10 24 V61 A32 32 0 0 0 74 61 V24 z" style="fill:url(#back1-hook2-a);stroke:#333366;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M53.5 15 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0 z M61.0 15 a5.5 5.5 0 1 0 11.0 0 a5.5 5.5 0 1 0 -11.0 0 z" style="fill:url(#back1-hook2-a);fill-rule:evenodd;stroke:#333366;stroke-width:4" />
+   </g>
+  </g>
+ </g>
+</svg>

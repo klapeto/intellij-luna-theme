@@ -31,6 +31,37 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D70, JavaScript, TypeScript and Node.js 3 of 3: 7 icons, 25 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D70"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/hook`, `mime/json-package`, `actions/test/unit-test-watch`, `mime/ts-source-file-gear`, `mime/ts-source-file-gear-off`.
+- **Pictures the sister already had, 2:** `actions/draw/draw-polygon`, `actions/window/view-list-icons`.
+- **Based on:** each SVG names its source.
+- **Shadows:** internal shadows to the lower left: sharp and page-coloured on the pages, blurred under the eye. On the grey page of `ts-source-file-gear-off` its colour is computed from the grey page gradient by the same rule (`#b0b0c8` instead of `#5ca3ff`), set by hand after `icon_port.py`.
+- **Choices:** the TypeScript type engine is the TypeScript page with a gear, switched off in grey. The TypeScript status and tool window icons, also those for Vue, are the plain TypeScript page. Compiling TypeScript is the build icon, like every compile action. Figma's rectangle, polygon, vector and text are the drawing tools, its section a group of objects, its row a grid of icons, its slot the page with a placeholder. A React conditional statement is the arrow that splits in two. nodeunit has the test cube, like the other test frameworks.
+- **Left out:** the logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn (11 paths).
+- **Mapped:**
+  - `actions/build/build`: `/icons/typescript/CompileTypeScript.svg`, `/icons/expui/typescript/compileTypeScript.svg`
+  - `actions/draw/draw-path`: `/icons/vector.svg`
+  - `actions/draw/draw-polygon`: `/icons/polygon.svg`
+  - `actions/draw/draw-rectangle`: `/icons/rectangle.svg`
+  - `actions/draw/draw-text`: `/icons/text.svg`
+  - `actions/object/object-group`: `/icons/section.svg`
+  - `actions/test/unit-test`: `/icons/expui/nodejs/nodeunit.svg`
+  - `actions/test/unit-test-watch`: `/icons/testing/testRunnerWatch.svg`
+  - `actions/vcs/split`: `/icons/react/conditionalStatement.svg`
+  - `actions/view/preview`: `/icons/preview.svg`
+  - `actions/window/view-list-icons`: `/icons/row.svg`
+  - `mime/document-placeholder`: `/icons/slot.svg`
+  - `mime/json-package`: `/icons/nodejs/packageJson.svg`
+  - `mime/ts-source-file`: `/icons/typescript/TypeScript_Compiler.svg`, `/icons/expui/typescript/toolWindowTypeScript.svg`, `/icons/expui/typescript/toolWindowTypeScript@20x20.svg`, `/icons/typescript/TypeScriptStatusBar.svg`, `/icons/TypeScriptVue.svg`, `/icons/TypeScriptVueStatusBar.svg`
+  - `mime/ts-source-file-gear`: `/icons/expui/typeEngine.svg`, `/icons/typescript/TypeScriptServiceBasedTypeEngine.svg`
+  - `mime/ts-source-file-gear-off`: `/icons/expui/typeEngineDisabled.svg`, `/icons/typescript/TypeScriptServiceBasedTypeEngineOff.svg`
+  - `objects/hook`: `/icons/react/hook.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all seven compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D69, JavaScript, TypeScript and Node.js 2 of 3: 3 icons, 32 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
