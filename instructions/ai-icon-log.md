@@ -31,6 +31,45 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D17, comparing and merging, check boxes, comments: 17 icons, 44 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D17"
+- **New designs, 16:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/navigation/arrow-double-left`, `arrow-double-right`, `arrow-double-both`, `down-left`, `actions/window/compare-3-*` (3), `compare-4-*` (6), `actions/layout/checkbox-empty`, `checkbox-partial`, `actions/symbols/approved-edit`.
+- **Picture the sister already had:** `actions/player/smiley-add`. The comment balloon is `actions/im/chat`, which was already here.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under the tick of `approved-edit`. Blurred internal shadow under the plus of `smiley-add`.
+- **Choices:** changes taken from the left are green arrows to the right, those from the right blue arrows to the left. In the compare icons the two compared panes are blue. "Resolve simple conflicts" is the `wand`, the unified view one `window`, "amend commit" the tick with a pencil. Subversion's "common" revision keeps the plus of the IDE.
+- **Left out:** the logo of Azure DevOps, 4 paths.
+- **Mapped:**
+  - `actions/im/chat`: `/icons/comment.svg`, `/icons/expui/comment.svg`, `/icons/review/commentUnresolved.svg`
+  - `actions/layout/checkbox`: `/diff/gutterCheckBoxSelected.svg`
+  - `actions/layout/checkbox-empty`: `/diff/gutterCheckBox.svg`
+  - `actions/layout/checkbox-partial`: `/diff/gutterCheckBoxIndeterminate.svg`
+  - `actions/navigation/arrow-double-both`: `/diff/applyNotConflicts.svg`, `/expui/diff/applyNotConflicts.svg`
+  - `actions/navigation/arrow-double-left`: `/diff/applyNotConflictsRight.svg`, `/expui/diff/applyNotConflictsRight.svg`
+  - `actions/navigation/arrow-double-right`: `/diff/applyNotConflictsLeft.svg`, `/expui/diff/applyNotConflictsLeft.svg`
+  - `actions/navigation/down-left`: `/diff/arrowLeftDown.svg`
+  - `actions/navigation/move-back`: `/diff/arrow.svg`
+  - `actions/navigation/pan-horizontal`: `/diff/arrowLeftRight.svg`, `/expui/diff/arrowLeftRight.svg`
+  - `actions/player/smiley-add`: `/icons/addEmoji.svg`, `/icons/expui/addEmoji.svg`, `/icons/addEmojiHovered.svg`
+  - `actions/symbols/add`: `/icons/Common.svg`
+  - `actions/symbols/approved-edit`: `/icons/AmendInline.svg`
+  - `actions/symbols/commit`: `/icons/CommitInline.svg`
+  - `actions/window/compare-3-left-middle`: `/diff/compare3LeftMiddle.svg`, `/expui/diff/compare3LeftMiddle.svg`
+  - `actions/window/compare-3-left-right`: `/diff/compare3LeftRight.svg`, `/expui/diff/compare3LeftRight.svg`
+  - `actions/window/compare-3-middle-right`: `/diff/compare3MiddleRight.svg`, `/expui/diff/compare3MiddleRight.svg`
+  - `actions/window/compare-4-left-bottom`: `/diff/compare4LeftBottom.svg`, `/expui/diff/compare4LeftBottom.svg`
+  - `actions/window/compare-4-left-middle`: `/diff/compare4LeftMiddle.svg`, `/expui/diff/compare4LeftMiddle.svg`
+  - `actions/window/compare-4-left-right`: `/diff/compare4LeftRight.svg`, `/expui/diff/compare4LeftRight.svg`
+  - `actions/window/compare-4-middle-bottom`: `/diff/compare4MiddleBottom.svg`, `/expui/diff/compare4MiddleBottom.svg`
+  - `actions/window/compare-4-middle-right`: `/diff/compare4MiddleRight.svg`, `/expui/diff/compare4MiddleRight.svg`
+  - `actions/window/compare-4-right-bottom`: `/diff/compare4RightBottom.svg`, `/expui/diff/compare4RightBottom.svg`
+  - `actions/window/window`: `/expui/diff/unified.svg`
+  - `objects/wand`: `/diff/magicResolve.svg`, `/diff/magicResolveToolbar.svg`, `/expui/diff/magicResolveToolbar.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the IDE draws the check boxes and arrows beside the changes at 12 px, ours are 16 px.
+
 ### 2026-12-28 — D16, test states, run configurations and debugger: 16 icons, 76 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

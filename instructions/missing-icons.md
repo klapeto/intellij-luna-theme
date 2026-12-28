@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 654 icons for 2907 IDE paths. The number of D designs is an upper limit: many
+Already done: 672 icons for 2951 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logo of Azure DevOps | 4 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
@@ -104,7 +105,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D14 (done) | Run, debug, test and profile (1 of 3) | 37 | 68 |
 | D15 (done) | Run, debug, test and profile (2 of 3) | 36 | 67 |
 | D16 (done) | Run, debug, test and profile (3 of 3) | 35 | 76 |
-| D17 | Version control, diff and review (1 of 3) | 30 | 48 |
+| D17 (done) | Version control, diff and review (1 of 3) | 27 | 44 |
 | D18 | Version control, diff and review (2 of 3) | 31 | 33 |
 | D19 | Version control, diff and review (3 of 3) | 31 | 41 |
 | D20 | File types and languages (1 of 2) | 32 | 64 |
@@ -829,36 +830,33 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D17: Version control, diff and review (1 of 3)
 
-- [ ] `/diff/applyNotConflicts.svg`; also: `/expui/diff/applyNotConflicts.svg`
-- [ ] `/diff/applyNotConflictsLeft.svg`; also: `/expui/diff/applyNotConflictsLeft.svg`
-- [ ] `/diff/applyNotConflictsRight.svg`; also: `/expui/diff/applyNotConflictsRight.svg`
-- [ ] `/diff/arrow.svg` (12×12); sister: actions/selection/arrow
-- [ ] `/diff/arrowLeftDown.svg` (12×12)
-- [ ] `/diff/arrowLeftRight.svg`; also: `/expui/diff/arrowLeftRight.svg`
-- [ ] `/diff/compare3LeftMiddle.svg`; also: `/expui/diff/compare3LeftMiddle.svg`
-- [ ] `/diff/compare3LeftRight.svg`; also: `/expui/diff/compare3LeftRight.svg`
-- [ ] `/diff/compare3MiddleRight.svg`; also: `/expui/diff/compare3MiddleRight.svg`
-- [ ] `/diff/compare4LeftBottom.svg`; also: `/expui/diff/compare4LeftBottom.svg`
-- [ ] `/diff/compare4LeftMiddle.svg`; also: `/expui/diff/compare4LeftMiddle.svg`
-- [ ] `/diff/compare4LeftRight.svg`; also: `/expui/diff/compare4LeftRight.svg`
-- [ ] `/diff/compare4MiddleBottom.svg`; also: `/expui/diff/compare4MiddleBottom.svg`
-- [ ] `/diff/compare4MiddleRight.svg`; also: `/expui/diff/compare4MiddleRight.svg`
-- [ ] `/diff/compare4RightBottom.svg`; also: `/expui/diff/compare4RightBottom.svg`
-- [ ] `/diff/gutterCheckBox.svg` (12×12)
-- [ ] `/diff/gutterCheckBoxIndeterminate.svg` (12×12)
-- [ ] `/diff/gutterCheckBoxSelected.svg` (12×12)
-- [ ] `/diff/magicResolve.svg` (12×12)
-- [ ] `/diff/magicResolveToolbar.svg`; also: `/expui/diff/magicResolveToolbar.svg`
-- [ ] `/expui/diff/unified.svg`
-- [ ] `/icons/addEmoji.svg`; also: `/icons/expui/addEmoji.svg`
-- [ ] `/icons/addEmojiHovered.svg`
-- [ ] `/icons/AmendInline.svg`
-- [ ] `/icons/AzureDevOps.svg`
-- [ ] `/icons/AzureDevOpsToolWindow.svg`; also: `/icons/AzureDevOpsToolWindow@20x20.svg`
-- [ ] `/icons/AzureDevOpsWarning.svg`
-- [ ] `/icons/comment.svg`; also: `/icons/expui/comment.svg`, `/icons/review/commentUnresolved.svg`; sister: actions/comment/comment
-- [ ] `/icons/CommitInline.svg`
-- [ ] `/icons/Common.svg`
+- [x] `/diff/applyNotConflicts.svg`; also: `/expui/diff/applyNotConflicts.svg`
+- [x] `/diff/applyNotConflictsLeft.svg`; also: `/expui/diff/applyNotConflictsLeft.svg`
+- [x] `/diff/applyNotConflictsRight.svg`; also: `/expui/diff/applyNotConflictsRight.svg`
+- [x] `/diff/arrow.svg` (12×12); sister: actions/selection/arrow
+- [x] `/diff/arrowLeftDown.svg` (12×12)
+- [x] `/diff/arrowLeftRight.svg`; also: `/expui/diff/arrowLeftRight.svg`
+- [x] `/diff/compare3LeftMiddle.svg`; also: `/expui/diff/compare3LeftMiddle.svg`
+- [x] `/diff/compare3LeftRight.svg`; also: `/expui/diff/compare3LeftRight.svg`
+- [x] `/diff/compare3MiddleRight.svg`; also: `/expui/diff/compare3MiddleRight.svg`
+- [x] `/diff/compare4LeftBottom.svg`; also: `/expui/diff/compare4LeftBottom.svg`
+- [x] `/diff/compare4LeftMiddle.svg`; also: `/expui/diff/compare4LeftMiddle.svg`
+- [x] `/diff/compare4LeftRight.svg`; also: `/expui/diff/compare4LeftRight.svg`
+- [x] `/diff/compare4MiddleBottom.svg`; also: `/expui/diff/compare4MiddleBottom.svg`
+- [x] `/diff/compare4MiddleRight.svg`; also: `/expui/diff/compare4MiddleRight.svg`
+- [x] `/diff/compare4RightBottom.svg`; also: `/expui/diff/compare4RightBottom.svg`
+- [x] `/diff/gutterCheckBox.svg` (12×12)
+- [x] `/diff/gutterCheckBoxIndeterminate.svg` (12×12)
+- [x] `/diff/gutterCheckBoxSelected.svg` (12×12)
+- [x] `/diff/magicResolve.svg` (12×12)
+- [x] `/diff/magicResolveToolbar.svg`; also: `/expui/diff/magicResolveToolbar.svg`
+- [x] `/expui/diff/unified.svg`
+- [x] `/icons/addEmoji.svg`; also: `/icons/expui/addEmoji.svg`
+- [x] `/icons/addEmojiHovered.svg`
+- [x] `/icons/AmendInline.svg`
+- [x] `/icons/comment.svg`; also: `/icons/expui/comment.svg`, `/icons/review/commentUnresolved.svg`; sister: actions/comment/comment
+- [x] `/icons/CommitInline.svg`
+- [x] `/icons/Common.svg`
 
 ## D18: Version control, diff and review (2 of 3)
 
