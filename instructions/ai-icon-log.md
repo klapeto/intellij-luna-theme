@@ -31,6 +31,41 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D35, AI Assistant 4 of 5: 50 mappings — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D35"
+- **New icons:** none; every picture was already here, so nothing changed in KDE-plasma-luna.
+- **Choices:** the chat window of Rider. Normal, hovered, pressed and disabled versions share one picture. The logo of the assistant is the chat balloon, liked and disliked messages the heart and the broken heart, as before. Feedback shows the balloon with the pencil, like the IDE's other feedback icon.
+- **Mapped:**
+  - `actions/code/xml-node`: `/resharper/AIChat/CodeInput24.svg`
+  - `actions/comment/edit-comment`: `/resharper/AIChat/FeedbackDropdownMenu16.svg`
+  - `actions/edit/copy`: `/resharper/AIChat/CopyAIMessages16.svg`, `/resharper/AIChat/CopyDropdownMenu16.svg`, `/resharper/AIChat/CopyUserMessages16.svg`, `/resharper/AIChat/CopyHeaderDropdown16.svg`, `/resharper/AIChat/CopySnippet12.svg`
+  - `actions/edit/delete`: `/resharper/AIChat/DeleteAIMessages16.svg`, `/resharper/AIChat/DeleteDropdownMenu16.svg`, `/resharper/AIChat/DeleteUserMessages16.svg`
+  - `actions/edit/edit`: `/resharper/AIChat/EditAIInputMessages20.svg`, `/resharper/AIChat/EditFull16.svg`, `/resharper/AIChat/EditAIMessages16.svg`, `/resharper/AIChat/EditDropdownMenu16.svg`
+  - `actions/favourites/dislike`: `/resharper/AIChat/AIMessagesDisliked16.svg`
+  - `actions/favourites/dislike-off`: `/resharper/AIChat/DislikeAIMessages16.svg`
+  - `actions/favourites/like-liked`: `/resharper/AIChat/AIMessagesLiked16.svg`
+  - `actions/file/export`: `/resharper/AIChat/ExportPrompts20.svg`
+  - `actions/im/chat`: `/resharper/AIChat/AIWelcome72.svg`
+  - `actions/navigation/collapse`: `/resharper/AIChat/ChevroneUpPrompts12.svg`, `/resharper/AIChat/ChevronUpHeaderSearch20.svg`
+  - `actions/navigation/exit`: `/resharper/AIChat/AskAIClose.svg`, `/resharper/AIChat/CancelFull16.svg`, `/resharper/AIChat/CancelHeaderSearch20.svg`, `/resharper/AIChat/DismissDisabledIcons12.svg`, `/resharper/AIChat/DismissHoverIcons12.svg`, `/resharper/AIChat/DismissPressedIcons12.svg`, `/resharper/AIChat/DismissRestIcons12.svg`
+  - `actions/navigation/expand`: `/resharper/AIChat/ChevronDownHeaderSearch20.svg`, `/resharper/AIChat/ChevroneDownPrompts12.svg`
+  - `actions/navigation/external-link`: `/resharper/AIChat/ExternalOther16.svg`, `/resharper/Common/ExternalOther16.svg`
+  - `actions/navigation/go-bottom`: `/resharper/AIChat/BottomInput24.svg`
+  - `actions/navigation/pan-end`: `/resharper/AIChat/AskAIChevronRightDisabled.svg`, `/resharper/AIChat/AskAIChevronRightEnabled.svg`
+  - `actions/navigation/pan-start`: `/resharper/AIChat/AskAIChevronLeftDisabled.svg`, `/resharper/AIChat/AskAIChevronLeftEnabled.svg`
+  - `actions/refresh/refresh`: `/resharper/AIChat/AskAIRegenerateDisabled.svg`, `/resharper/AIChat/AskAIRegenerateEnabled.svg`
+  - `actions/text/font-size`: `/resharper/AIChat/FontSizeOther16.svg`
+  - `actions/window/view-fullscreen`: `/resharper/AIChat/FullSnippet12.svg`
+  - `apps/console`: `/resharper/AIChat/BraveMode.svg`, `/resharper/expui/AIChat/BraveMode.svg`
+  - `emblems/checkmark`: `/resharper/AIChat/CheckmarkHoverIcons12.svg`, `/resharper/AIChat/CheckmarkOther16.svg`, `/resharper/AIChat/CheckmarkPressedIcons12.svg`, `/resharper/AIChat/CheckmarkRestIcons12.svg`
+  - `mime/file`: `/resharper/AIChat/FileUserMessages16.svg`
+  - `status/mail/mail-attachment`: `/resharper/AIChat/AttachUserMessages16.svg`
+  - `status/process/process-working-1`: `/resharper/AIChat/AskAILoader.svg`
+- **Verification:** each IDE picture looked at beside its icon; all targets exist; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D34, AI Assistant 3 of 5: 6 icons, 49 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
