@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D81, Unity, Godot and game development: 16 icons, 67 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D81"
+- **New designs, 16:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/debug/pausepoint-yellow`, `-yellow-valid`, `-disabled`, `-dependent`, `-grey`, `-grey-disabled` and `-grey-dependent`; `actions/edit/filter-run` and `filter-refresh`; `devices/camera-photo-cancel`, `-check`, `-hourglass`, `-question` and `-star`; `places/folder-axes` and `folder-cube`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under each sign in front, to the lower left; to the lower right under the ball of the dependent pausepoints, which sits in the upper left.
+- **Choices:** pausepoints use the colours and signs of the breakpoints, as two bars; an invalid one is the same grey sign as an invalid breakpoint. Where Unity's cube only marks the program, the icon shows the action: attach is the bug with an arrow, refresh the normal refresh, edit and play mode the game controller. Assets are a folder with a cube, gizmos one with axes. Read-only folders are locked, unloaded ones grey, streaming assets the folder with a run arrow. Embedded and local packages share the package folder. Memory snapshots are the camera with a sign. USS is the CSS page, UXML the page of a form designer. "Before play" and "before refresh" are filters of the log.
+- **Left out:** the logos of Godot, Pico and Unity (8 paths).
+- **Mapped:**
+  - `actions/code/module`: `/unityIcons/Explorer/UnityModule.svg`, `/expui/unityIcons/Explorer/UnityModule.svg`
+  - `actions/debug/bug-attach`: `/unityIcons/actions/attachToUnityProcess.svg`, `/expui/unityIcons/actions/attachToUnityProcess.svg`, `/expui/unityIcons/actions/attachToUnityProcess@20x20.svg`
+  - `actions/debug/pausepoint-dependent`: `/unityIcons/debugger/db_dep_line_pausepoint.svg`
+  - `actions/debug/pausepoint-disabled`: `/unityIcons/debugger/db_disabled_pausepoint.svg`
+  - `actions/debug/pausepoint-grey`: `/unityIcons/debugger/db_muted_pausepoint.svg`
+  - `actions/debug/pausepoint-grey-dependent`: `/unityIcons/debugger/db_muted_dep_pausepoint.svg`
+  - `actions/debug/pausepoint-grey-disabled`: `/unityIcons/debugger/db_muted_disabled_pausepoint.svg`
+  - `actions/debug/pausepoint-yellow`: `/unityIcons/debugger/db_no_suspend_pausepoint.svg`
+  - `actions/debug/pausepoint-yellow-valid`: `/unityIcons/debugger/db_verified_no_suspend_pausepoint.svg`
+  - `actions/edit/filter-refresh`: `/unityIcons/logView/filterBeforeRefresh.svg`, `/expui/unityIcons/logView/filterBeforeRefresh.svg`
+  - `actions/edit/filter-run`: `/unityIcons/logView/filterBeforePlay.svg`, `/expui/unityIcons/logView/filterBeforePlay.svg`
+  - `actions/player/skip-forward`: `/unityIcons/actions/step.svg`, `/expui/unityIcons/actions/step.svg`, `/expui/unityIcons/actions/step@20x20.svg`
+  - `actions/refresh/refresh`: `/unityIcons/actions/refreshInUnity.svg`, `/expui/unityIcons/actions/refreshInUnity.svg`, `/expui/unityIcons/actions/refreshInUnity@20x20.svg`
+  - `actions/symbols/cancel-off`: `/unityIcons/debugger/db_invalid_pausepoint.svg`
+  - `devices/camera-photo-cancel`: `/unityIcons/profiler/snapshotStatusDisabled.svg`, `/expui/unityIcons/profiler/snapshotStatusDisabled.svg`
+  - `devices/camera-photo-check`: `/unityIcons/profiler/snapshotStatusUpToDate.svg`, `/expui/unityIcons/profiler/snapshotStatusUpToDate.svg`
+  - `devices/camera-photo-hourglass`: `/unityIcons/profiler/snapshotStatusFetchInProgress.svg`, `/expui/unityIcons/profiler/snapshotStatusFetchInProgress.svg`
+  - `devices/camera-photo-question`: `/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`, `/expui/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`
+  - `devices/camera-photo-star`: `/unityIcons/profiler/snapshotStatusHasNewData.svg`, `/expui/unityIcons/profiler/snapshotStatusHasNewData.svg`
+  - `devices/game-controller`: `/unityIcons/common/unityEditMode.svg`, `/expui/unityIcons/common/unityEditMode.svg`, `/expui/unityIcons/common/unityEditMode@20x20.svg`
+  - `devices/game-controller-start`: `/unityIcons/common/unityPlayMode.svg`, `/expui/unityIcons/common/unityPlayMode.svg`, `/expui/unityIcons/common/unityPlayMode@20x20.svg`
+  - `mime/application-x-designer`: `/unityIcons/fileTypes/uxml.svg`, `/expui/unityIcons/fileTypes/uxml.svg`
+  - `mime/css`: `/unityIcons/fileTypes/uss.svg`, `/expui/unityIcons/fileTypes/uss.svg`
+  - `places/folder-axes`: `/unityIcons/Explorer/FolderGizmos.svg`, `/expui/unityIcons/Explorer/FolderGizmos.svg`
+  - `places/folder-cube`: `/unityIcons/Explorer/FolderAssets.svg`, `/expui/unityIcons/Explorer/FolderAssets.svg`, `/unityIcons/Explorer/FolderAssetsAlt.svg`, `/expui/unityIcons/Explorer/FolderAssetsAlt.svg`
+  - `places/folder-edit`: `/unityIcons/Explorer/FolderEditor.svg`, `/expui/unityIcons/Explorer/FolderEditor.svg`
+  - `places/folder-extension`: `/unityIcons/Explorer/FolderPlugins.svg`, `/expui/unityIcons/Explorer/FolderPlugins.svg`
+  - `places/folder-grey`: `/unityIcons/Explorer/FolderUnloaded.svg`, `/expui/unityIcons/Explorer/FolderUnloaded.svg`
+  - `places/folder-locked`: `/unityIcons/Explorer/FolderReadOnly.svg`, `/expui/unityIcons/Explorer/FolderReadOnly.svg`
+  - `places/folder-module`: `/unityIcons/Explorer/FolderModules.svg`, `/expui/unityIcons/Explorer/FolderModules.svg`
+  - `places/folder-run`: `/unityIcons/Explorer/FolderStreamingAssets.svg`, `/expui/unityIcons/Explorer/FolderStreamingAssets.svg`
+  - `places/package-folder`: `/unityIcons/Explorer/FolderPackageEmbedded.svg`, `/expui/unityIcons/Explorer/FolderPackageEmbedded.svg`, `/unityIcons/Explorer/FolderPackageLocal.svg`, `/expui/unityIcons/Explorer/FolderPackageLocal.svg`
+  - `places/resources-folder`: `/unityIcons/Explorer/FolderEditorResources.svg`, `/expui/unityIcons/Explorer/FolderEditorResources.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D80, JPA 2 of 2: 9 icons, 57 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

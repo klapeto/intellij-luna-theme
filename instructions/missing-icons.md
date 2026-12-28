@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1425 icons for 6807 IDE paths. The number of D designs is an upper limit: many
+Already done: 1441 icons for 6874 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -88,6 +88,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
 | Logo of Spring for Spring Boot and inlay hints | 5 |
 | Logo of Flyway | 1 |
+| Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -208,7 +209,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D78 (done) | Spring | 20 | 32 |
 | D79 (done) | JPA (1 of 2) | 25 | 50 |
 | D80 (done) | JPA (2 of 2) | 26 | 57 |
-| D81 | Unity, Godot and game development | 39 | 75 |
+| D81 (done) | Unity, Godot and game development | 35 | 67 |
 | D82 | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
 | D83 | dotMemory, dotTrace and dotCover (2 of 10) | 43 | 61 |
 | D84 | dotMemory, dotTrace and dotCover (3 of 10) | 43 | 57 |
@@ -3314,45 +3315,41 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D81: Unity, Godot and game development
 
-- [ ] `/resharper/Icons/TemplateGodot.svg`
-- [ ] `/unityIcons/actions/attachToUnityProcess.svg`; also: `/expui/unityIcons/actions/attachToUnityProcess.svg`, `/expui/unityIcons/actions/attachToUnityProcess@20x20.svg`
-- [ ] `/unityIcons/actions/refreshInUnity.svg`; also: `/expui/unityIcons/actions/refreshInUnity.svg`, `/expui/unityIcons/actions/refreshInUnity@20x20.svg`
-- [ ] `/unityIcons/actions/step.svg`; also: `/expui/unityIcons/actions/step.svg`, `/expui/unityIcons/actions/step@20x20.svg`; sister: apps/step
-- [ ] `/unityIcons/common/unityEditMode.svg`; also: `/expui/unityIcons/common/unityEditMode.svg`, `/expui/unityIcons/common/unityEditMode@20x20.svg`
-- [ ] `/unityIcons/common/unityPlayMode.svg`; also: `/expui/unityIcons/common/unityPlayMode.svg`, `/expui/unityIcons/common/unityPlayMode@20x20.svg`
-- [ ] `/unityIcons/common/unityToolWindow.svg` (13×13); also: `/expui/unityIcons/common/unityToolWindow.svg`, `/expui/unityIcons/common/unityToolWindow@20x20.svg`
-- [ ] `/unityIcons/debugger/db_dep_line_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_disabled_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_invalid_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_muted_dep_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_muted_disabled_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_muted_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_no_suspend_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/debugger/db_verified_no_suspend_pausepoint.svg` (12×12)
-- [ ] `/unityIcons/devices/pico.svg`; also: `/expui/unityIcons/devices/pico.svg`
-- [ ] `/unityIcons/Explorer/FolderAssets.svg`; also: `/expui/unityIcons/Explorer/FolderAssets.svg`
-- [ ] `/unityIcons/Explorer/FolderAssetsAlt.svg`; also: `/expui/unityIcons/Explorer/FolderAssetsAlt.svg`
-- [ ] `/unityIcons/Explorer/FolderEditor.svg`; also: `/expui/unityIcons/Explorer/FolderEditor.svg`
-- [ ] `/unityIcons/Explorer/FolderEditorResources.svg`; also: `/expui/unityIcons/Explorer/FolderEditorResources.svg`
-- [ ] `/unityIcons/Explorer/FolderGizmos.svg`; also: `/expui/unityIcons/Explorer/FolderGizmos.svg`
-- [ ] `/unityIcons/Explorer/FolderModules.svg`; also: `/expui/unityIcons/Explorer/FolderModules.svg`
-- [ ] `/unityIcons/Explorer/FolderPackageEmbedded.svg`; also: `/expui/unityIcons/Explorer/FolderPackageEmbedded.svg`
-- [ ] `/unityIcons/Explorer/FolderPackageLocal.svg` (16×16.007); also: `/expui/unityIcons/Explorer/FolderPackageLocal.svg`
-- [ ] `/unityIcons/Explorer/FolderPlugins.svg`; also: `/expui/unityIcons/Explorer/FolderPlugins.svg`
-- [ ] `/unityIcons/Explorer/FolderReadOnly.svg`; also: `/expui/unityIcons/Explorer/FolderReadOnly.svg`
-- [ ] `/unityIcons/Explorer/FolderStreamingAssets.svg`; also: `/expui/unityIcons/Explorer/FolderStreamingAssets.svg`
-- [ ] `/unityIcons/Explorer/FolderUnloaded.svg`; also: `/expui/unityIcons/Explorer/FolderUnloaded.svg`
-- [ ] `/unityIcons/Explorer/UnityAssets.svg`; also: `/expui/unityIcons/Explorer/UnityAssets.svg`
-- [ ] `/unityIcons/Explorer/UnityModule.svg`; also: `/expui/unityIcons/Explorer/UnityModule.svg`
-- [ ] `/unityIcons/fileTypes/uss.svg`; also: `/expui/unityIcons/fileTypes/uss.svg`
-- [ ] `/unityIcons/fileTypes/uxml.svg`; also: `/expui/unityIcons/fileTypes/uxml.svg`
-- [ ] `/unityIcons/logView/filterBeforePlay.svg`; also: `/expui/unityIcons/logView/filterBeforePlay.svg`
-- [ ] `/unityIcons/logView/filterBeforeRefresh.svg`; also: `/expui/unityIcons/logView/filterBeforeRefresh.svg`
-- [ ] `/unityIcons/profiler/snapshotStatusDisabled.svg`; also: `/expui/unityIcons/profiler/snapshotStatusDisabled.svg`
-- [ ] `/unityIcons/profiler/snapshotStatusFetchInProgress.svg`; also: `/expui/unityIcons/profiler/snapshotStatusFetchInProgress.svg`
-- [ ] `/unityIcons/profiler/snapshotStatusHasNewData.svg`; also: `/expui/unityIcons/profiler/snapshotStatusHasNewData.svg`
-- [ ] `/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`; also: `/expui/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`
-- [ ] `/unityIcons/profiler/snapshotStatusUpToDate.svg`; also: `/expui/unityIcons/profiler/snapshotStatusUpToDate.svg`
+- [x] `/unityIcons/actions/attachToUnityProcess.svg`; also: `/expui/unityIcons/actions/attachToUnityProcess.svg`, `/expui/unityIcons/actions/attachToUnityProcess@20x20.svg`
+- [x] `/unityIcons/actions/refreshInUnity.svg`; also: `/expui/unityIcons/actions/refreshInUnity.svg`, `/expui/unityIcons/actions/refreshInUnity@20x20.svg`
+- [x] `/unityIcons/actions/step.svg`; also: `/expui/unityIcons/actions/step.svg`, `/expui/unityIcons/actions/step@20x20.svg`; sister: apps/step
+- [x] `/unityIcons/common/unityEditMode.svg`; also: `/expui/unityIcons/common/unityEditMode.svg`, `/expui/unityIcons/common/unityEditMode@20x20.svg`
+- [x] `/unityIcons/common/unityPlayMode.svg`; also: `/expui/unityIcons/common/unityPlayMode.svg`, `/expui/unityIcons/common/unityPlayMode@20x20.svg`
+- [x] `/unityIcons/debugger/db_dep_line_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_disabled_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_invalid_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_muted_dep_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_muted_disabled_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_muted_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_no_suspend_pausepoint.svg` (12×12)
+- [x] `/unityIcons/debugger/db_verified_no_suspend_pausepoint.svg` (12×12)
+- [x] `/unityIcons/Explorer/FolderAssets.svg`; also: `/expui/unityIcons/Explorer/FolderAssets.svg`
+- [x] `/unityIcons/Explorer/FolderAssetsAlt.svg`; also: `/expui/unityIcons/Explorer/FolderAssetsAlt.svg`
+- [x] `/unityIcons/Explorer/FolderEditor.svg`; also: `/expui/unityIcons/Explorer/FolderEditor.svg`
+- [x] `/unityIcons/Explorer/FolderEditorResources.svg`; also: `/expui/unityIcons/Explorer/FolderEditorResources.svg`
+- [x] `/unityIcons/Explorer/FolderGizmos.svg`; also: `/expui/unityIcons/Explorer/FolderGizmos.svg`
+- [x] `/unityIcons/Explorer/FolderModules.svg`; also: `/expui/unityIcons/Explorer/FolderModules.svg`
+- [x] `/unityIcons/Explorer/FolderPackageEmbedded.svg`; also: `/expui/unityIcons/Explorer/FolderPackageEmbedded.svg`
+- [x] `/unityIcons/Explorer/FolderPackageLocal.svg` (16×16.007); also: `/expui/unityIcons/Explorer/FolderPackageLocal.svg`
+- [x] `/unityIcons/Explorer/FolderPlugins.svg`; also: `/expui/unityIcons/Explorer/FolderPlugins.svg`
+- [x] `/unityIcons/Explorer/FolderReadOnly.svg`; also: `/expui/unityIcons/Explorer/FolderReadOnly.svg`
+- [x] `/unityIcons/Explorer/FolderStreamingAssets.svg`; also: `/expui/unityIcons/Explorer/FolderStreamingAssets.svg`
+- [x] `/unityIcons/Explorer/FolderUnloaded.svg`; also: `/expui/unityIcons/Explorer/FolderUnloaded.svg`
+- [x] `/unityIcons/Explorer/UnityModule.svg`; also: `/expui/unityIcons/Explorer/UnityModule.svg`
+- [x] `/unityIcons/fileTypes/uss.svg`; also: `/expui/unityIcons/fileTypes/uss.svg`
+- [x] `/unityIcons/fileTypes/uxml.svg`; also: `/expui/unityIcons/fileTypes/uxml.svg`
+- [x] `/unityIcons/logView/filterBeforePlay.svg`; also: `/expui/unityIcons/logView/filterBeforePlay.svg`
+- [x] `/unityIcons/logView/filterBeforeRefresh.svg`; also: `/expui/unityIcons/logView/filterBeforeRefresh.svg`
+- [x] `/unityIcons/profiler/snapshotStatusDisabled.svg`; also: `/expui/unityIcons/profiler/snapshotStatusDisabled.svg`
+- [x] `/unityIcons/profiler/snapshotStatusFetchInProgress.svg`; also: `/expui/unityIcons/profiler/snapshotStatusFetchInProgress.svg`
+- [x] `/unityIcons/profiler/snapshotStatusHasNewData.svg`; also: `/expui/unityIcons/profiler/snapshotStatusHasNewData.svg`
+- [x] `/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`; also: `/expui/unityIcons/profiler/snapshotStatusNoDataAvailable.svg`
+- [x] `/unityIcons/profiler/snapshotStatusUpToDate.svg`; also: `/expui/unityIcons/profiler/snapshotStatusUpToDate.svg`
 
 ## D82: dotMemory, dotTrace and dotCover (1 of 10)
 
