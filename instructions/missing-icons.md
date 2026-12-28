@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1057 icons for 4372 IDE paths. The number of D designs is an upper limit: many
+Already done: 1063 icons for 4448 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -76,6 +76,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of JetBrains and ReSharper in Rider | 4 |
 | Logos of Claude and VS Code on folders, and dotUltimate | 7 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
+| Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 11 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -148,7 +149,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D39 (done) | Rider (3 of 6) | 42 | 69 |
 | D40 (done) | Rider (4 of 6) | 38 | 77 |
 | D41 (done) | Rider (5 of 6) | 37 | 75 |
-| D42 | Rider (6 of 6) | 41 | 87 |
+| D42 (done) | Rider (6 of 6) | 35 | 76 |
 | D43 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
 | D44 | ReSharper: symbols, projects and files (2 of 8) | 44 | 62 |
 | D45 | ReSharper: symbols, projects and files (3 of 8) | 43 | 61 |
@@ -1821,47 +1822,41 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D42: Rider (6 of 6)
 
-- [ ] `/rider/templates/TemplateConsoleApp.svg`; also: `/rider/expui/templates/TemplateConsoleApp.svg`
-- [ ] `/rider/templates/TemplateCustom.svg`; also: `/rider/expui/templates/TemplateCustom.svg`
-- [ ] `/rider/templates/TemplateDesktop.svg`; also: `/rider/expui/templates/TemplateDesktop.svg`
-- [ ] `/rider/templates/TemplateEndpoint.svg`; also: `/rider/expui/templates/TemplateEndpoint.svg`
-- [ ] `/rider/templates/TemplateGRPC.svg`; also: `/rider/expui/templates/TemplateGRPC.svg`
-- [ ] `/rider/templates/TemplateMobile.svg`; also: `/rider/expui/templates/TemplateMobile.svg`
-- [ ] `/rider/templates/TemplateNativeCPP.svg`; also: `/rider/expui/templates/TemplateNativeCPP.svg`
-- [ ] `/rider/templates/TemplateProject.svg`; also: `/rider/expui/templates/TemplateProject.svg`
-- [ ] `/rider/templates/TemplateRazor.svg`; also: `/rider/expui/templates/TemplateRazor.svg`
-- [ ] `/rider/templates/TemplateReactJS.svg`; also: `/rider/expui/templates/TemplateReactJS.svg`
-- [ ] `/rider/templates/TemplateRedux.svg`; also: `/rider/expui/templates/TemplateRedux.svg`
-- [ ] `/rider/templates/TemplateRoslynAnalyzer.svg`; also: `/rider/expui/templates/TemplateRoslynAnalyzer.svg`
-- [ ] `/rider/templates/TemplateRoslynGenerator.svg`; also: `/rider/expui/templates/TemplateRoslynGenerator.svg`
-- [ ] `/rider/templates/TemplateSolution.svg`; also: `/rider/expui/templates/TemplateSolution.svg`
-- [ ] `/rider/templates/TemplateUnitTests.svg`; also: `/rider/expui/templates/TemplateUnitTests.svg`
-- [ ] `/rider/templates/TemplateWebApp.svg`; also: `/resharper/PsiMicroservices/Endpoint.svg`, `/rider/expui/templates/TemplateWebApp.svg`, `/resharper/expui/PsiMicroservices/Endpoint.svg`
-- [ ] `/rider/templates/TemplateWithAI.svg`; also: `/rider/expui/templates/TemplateWithAI.svg`
-- [ ] `/rider/templates/TemplateWorkerService.svg`; also: `/rider/expui/templates/TemplateWorkerService.svg`
-- [ ] `/rider/templates/uwpApp.svg`; also: `/rider/expui/templates/uwpApp.svg`, `/rider/templates/TemplateWPFApp.svg`, `/rider/expui/templates/TemplateWPFApp.svg`
-- [ ] `/rider/templates/wpfApp.svg`; also: `/rider/expui/templates/wpfApp.svg`
-- [ ] `/rider/toolbar/duplicate.svg`
-- [ ] `/rider/toolbar/grouping.svg`
-- [ ] `/rider/toolbar/nestedFile.svg`
-- [ ] `/rider/toolbar/splitBottom.svg`
-- [ ] `/rider/toolbar/splitRight.svg`
-- [ ] `/rider/toolwindows/toolWindowAssemblyExplorer.svg` (13×13); also: `/rider/expui/toolwindows/toolWindowAssemblyExplorer.svg`, `/rider/expui/toolwindows/toolWindowAssemblyExplorer@20x20.svg`
-- [ ] `/rider/toolwindows/toolWindowDPA.svg` (13×13); also: `/rider/expui/toolwindows/toolWindowDPA.svg`, `/rider/expui/toolwindows/toolWindowDPA@20x20.svg`
-- [ ] `/rider/toolwindows/toolwindowEFCore.svg` (13×13); also: `/rider/expui/toolwindows/toolwindowEFCore.svg`, `/rider/expui/toolwindows/toolwindowEFCore@20x20.svg`
-- [ ] `/rider/toolwindows/toolWindowSolutionExplorer.svg` (13×13)
-- [ ] `/rider/toolwindows/toolWindowStacktrace.svg` (13×13); also: `/rider/expui/toolwindows/toolWindowStacktrace.svg`, `/rider/expui/toolwindows/toolWindowStacktrace@20x20.svg`
-- [ ] `/rider/toolwindows/toolWindowUnreal.svg` (13×13)
-- [ ] `/rider/toolwindows/toolwindowUnrealBuildTool.svg` (13×13); also: `/rider/expui/toolwindows/toolwindowUnrealBuildTool.svg`, `/rider/expui/toolwindows/toolwindowUnrealBuildTool@20x20.svg`
-- [ ] `/rider/toolwindows/toolWindowWPFPreview.svg` (13×13)
-- [ ] `/rider/unitTesting/abbreviatePackageNames.svg`; also: `/rider/expui/unitTesting/abbreviatePackageNames.svg`
-- [ ] `/rider/unitTesting/reRun.svg`; also: `/resharper/UnitTesting/Rerun.svg`, `/rider/expui/unitTesting/reRun.svg`, `/resharper/expui/UnitTesting/Rerun.svg`
-- [ ] `/rider/unitTesting/RunFailedTests.svg`; also: `/rider/expui/unitTesting/RunFailedTests.svg`
-- [ ] `/rider/unreal/newClass.svg`; also: `/rider/unreal/connectionStatus.svg`
-- [ ] `/rider/welcome/csharpSingleFileApp.svg` (24×24); also: `/rider/expui/welcome/csharpSingleFileApp.svg`; same name: `/rider/fileTypes/csharpSingleFileApp.svg`, `/rider/expui/fileTypes/csharpSingleFileApp.svg`
-- [ ] `/rider/welcome/debug.svg` (24×24); also: `/rider/expui/welcome/debug.svg`
-- [ ] `/rider/welcome/profile.svg` (24×24); also: `/rider/expui/welcome/profile.svg`
-- [ ] `/rider/wizard/resharper.svg` (20×20); also: `/transferSettings/resharper.svg`
+- [x] `/rider/templates/TemplateConsoleApp.svg`; also: `/rider/expui/templates/TemplateConsoleApp.svg`
+- [x] `/rider/templates/TemplateCustom.svg`; also: `/rider/expui/templates/TemplateCustom.svg`
+- [x] `/rider/templates/TemplateDesktop.svg`; also: `/rider/expui/templates/TemplateDesktop.svg`
+- [x] `/rider/templates/TemplateEndpoint.svg`; also: `/rider/expui/templates/TemplateEndpoint.svg`
+- [x] `/rider/templates/TemplateMobile.svg`; also: `/rider/expui/templates/TemplateMobile.svg`
+- [x] `/rider/templates/TemplateNativeCPP.svg`; also: `/rider/expui/templates/TemplateNativeCPP.svg`
+- [x] `/rider/templates/TemplateProject.svg`; also: `/rider/expui/templates/TemplateProject.svg`
+- [x] `/rider/templates/TemplateRazor.svg`; also: `/rider/expui/templates/TemplateRazor.svg`
+- [x] `/rider/templates/TemplateRoslynAnalyzer.svg`; also: `/rider/expui/templates/TemplateRoslynAnalyzer.svg`
+- [x] `/rider/templates/TemplateRoslynGenerator.svg`; also: `/rider/expui/templates/TemplateRoslynGenerator.svg`
+- [x] `/rider/templates/TemplateSolution.svg`; also: `/rider/expui/templates/TemplateSolution.svg`
+- [x] `/rider/templates/TemplateUnitTests.svg`; also: `/rider/expui/templates/TemplateUnitTests.svg`
+- [x] `/rider/templates/TemplateWebApp.svg`; also: `/resharper/PsiMicroservices/Endpoint.svg`, `/rider/expui/templates/TemplateWebApp.svg`, `/resharper/expui/PsiMicroservices/Endpoint.svg`
+- [x] `/rider/templates/TemplateWithAI.svg`; also: `/rider/expui/templates/TemplateWithAI.svg`
+- [x] `/rider/templates/TemplateWorkerService.svg`; also: `/rider/expui/templates/TemplateWorkerService.svg`
+- [x] `/rider/templates/uwpApp.svg`; also: `/rider/expui/templates/uwpApp.svg`, `/rider/templates/TemplateWPFApp.svg`, `/rider/expui/templates/TemplateWPFApp.svg`
+- [x] `/rider/templates/wpfApp.svg`; also: `/rider/expui/templates/wpfApp.svg`
+- [x] `/rider/toolbar/duplicate.svg`
+- [x] `/rider/toolbar/grouping.svg`
+- [x] `/rider/toolbar/nestedFile.svg`
+- [x] `/rider/toolbar/splitBottom.svg`
+- [x] `/rider/toolbar/splitRight.svg`
+- [x] `/rider/toolwindows/toolWindowAssemblyExplorer.svg` (13×13); also: `/rider/expui/toolwindows/toolWindowAssemblyExplorer.svg`, `/rider/expui/toolwindows/toolWindowAssemblyExplorer@20x20.svg`
+- [x] `/rider/toolwindows/toolWindowDPA.svg` (13×13); also: `/rider/expui/toolwindows/toolWindowDPA.svg`, `/rider/expui/toolwindows/toolWindowDPA@20x20.svg`
+- [x] `/rider/toolwindows/toolwindowEFCore.svg` (13×13); also: `/rider/expui/toolwindows/toolwindowEFCore.svg`, `/rider/expui/toolwindows/toolwindowEFCore@20x20.svg`
+- [x] `/rider/toolwindows/toolWindowSolutionExplorer.svg` (13×13)
+- [x] `/rider/toolwindows/toolWindowStacktrace.svg` (13×13); also: `/rider/expui/toolwindows/toolWindowStacktrace.svg`, `/rider/expui/toolwindows/toolWindowStacktrace@20x20.svg`
+- [x] `/rider/toolwindows/toolwindowUnrealBuildTool.svg` (13×13); also: `/rider/expui/toolwindows/toolwindowUnrealBuildTool.svg`, `/rider/expui/toolwindows/toolwindowUnrealBuildTool@20x20.svg`
+- [x] `/rider/toolwindows/toolWindowWPFPreview.svg` (13×13)
+- [x] `/rider/unitTesting/abbreviatePackageNames.svg`; also: `/rider/expui/unitTesting/abbreviatePackageNames.svg`
+- [x] `/rider/unitTesting/reRun.svg`; also: `/resharper/UnitTesting/Rerun.svg`, `/rider/expui/unitTesting/reRun.svg`, `/resharper/expui/UnitTesting/Rerun.svg`
+- [x] `/rider/unitTesting/RunFailedTests.svg`; also: `/rider/expui/unitTesting/RunFailedTests.svg`
+- [x] `/rider/welcome/csharpSingleFileApp.svg` (24×24); also: `/rider/expui/welcome/csharpSingleFileApp.svg`; same name: `/rider/fileTypes/csharpSingleFileApp.svg`, `/rider/expui/fileTypes/csharpSingleFileApp.svg`
+- [x] `/rider/welcome/debug.svg` (24×24); also: `/rider/expui/welcome/debug.svg`
+- [x] `/rider/welcome/profile.svg` (24×24); also: `/rider/expui/welcome/profile.svg`
 
 ## D43: ReSharper: symbols, projects and files (1 of 8)
 

@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D42, Rider 6 of 6: 6 icons, 76 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D42"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/lambda-wand`, `actions/file/document-nested`, `mime/cs-script-file`, `objects/database-class`.
+- **Pictures the sister already had, 2:** `actions/window/window-duplicate`, `actions/object/object-group`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, where it shows: crisp on the two pages, blurred elsewhere. `object-group` has no outer shadow, because it is mostly a dashed frame.
+- **Choices:** the project templates show what they make: the console, the monitor for a desktop program, the phone, the globe for a web program, the gear for a worker service, the wand for one with AI. The Roslyn analyzer is the lambda, the generator the lambda with the wand. EF Core is the database with a class. WPF is the four shapes. The Unreal build tool is the build icon. Rerunning failed tests uses `rerun-error`, as elsewhere.
+- **Left out:** the logos of gRPC, React, Redux, ReSharper and Unreal Engine, 11 paths.
+- **Mapped:**
+  - `actions/build/build`: `/rider/toolwindows/toolwindowUnrealBuildTool.svg`, `/rider/expui/toolwindows/toolwindowUnrealBuildTool.svg`, `/rider/expui/toolwindows/toolwindowUnrealBuildTool@20x20.svg`
+  - `actions/code/lambda`: `/rider/templates/TemplateRoslynAnalyzer.svg`, `/rider/expui/templates/TemplateRoslynAnalyzer.svg`
+  - `actions/code/lambda-wand`: `/rider/templates/TemplateRoslynGenerator.svg`, `/rider/expui/templates/TemplateRoslynGenerator.svg`
+  - `actions/code/package-abbreviate`: `/rider/unitTesting/abbreviatePackageNames.svg`, `/rider/expui/unitTesting/abbreviatePackageNames.svg`
+  - `actions/code/project`: `/rider/templates/TemplateProject.svg`, `/rider/expui/templates/TemplateProject.svg`
+  - `actions/code/solution`: `/rider/templates/TemplateSolution.svg`, `/rider/expui/templates/TemplateSolution.svg`, `/rider/toolwindows/toolWindowSolutionExplorer.svg`
+  - `actions/code/stack-frame`: `/rider/toolwindows/toolWindowStacktrace.svg`, `/rider/expui/toolwindows/toolWindowStacktrace.svg`, `/rider/expui/toolwindows/toolWindowStacktrace@20x20.svg`
+  - `actions/debug/bug`: `/rider/welcome/debug.svg`, `/rider/expui/welcome/debug.svg`
+  - `actions/draw/shapes`: `/rider/templates/wpfApp.svg`, `/rider/expui/templates/wpfApp.svg`, `/rider/toolwindows/toolWindowWPFPreview.svg`
+  - `actions/file/document-nested`: `/rider/toolbar/nestedFile.svg`
+  - `actions/object/object-group`: `/rider/toolbar/grouping.svg`
+  - `actions/run/profile`: `/rider/toolwindows/toolWindowDPA.svg`, `/rider/expui/toolwindows/toolWindowDPA.svg`, `/rider/expui/toolwindows/toolWindowDPA@20x20.svg`, `/rider/welcome/profile.svg`, `/rider/expui/welcome/profile.svg`
+  - `actions/run/rerun`: `/rider/unitTesting/reRun.svg`, `/resharper/UnitTesting/Rerun.svg`, `/rider/expui/unitTesting/reRun.svg`, `/resharper/expui/UnitTesting/Rerun.svg`
+  - `actions/run/rerun-error`: `/rider/unitTesting/RunFailedTests.svg`, `/rider/expui/unitTesting/RunFailedTests.svg`
+  - `actions/test/unit-test`: `/rider/templates/TemplateUnitTests.svg`, `/rider/expui/templates/TemplateUnitTests.svg`
+  - `actions/tools/configure`: `/rider/templates/TemplateWorkerService.svg`, `/rider/expui/templates/TemplateWorkerService.svg`
+  - `actions/window/split-vertically`: `/rider/toolbar/splitBottom.svg`
+  - `actions/window/view-right-new`: `/rider/toolbar/splitRight.svg`
+  - `actions/window/window-duplicate`: `/rider/toolbar/duplicate.svg`
+  - `actions/window/window-user`: `/rider/templates/TemplateCustom.svg`, `/rider/expui/templates/TemplateCustom.svg`
+  - `apps/console`: `/rider/templates/TemplateConsoleApp.svg`, `/rider/expui/templates/TemplateConsoleApp.svg`
+  - `apps/windows`: `/rider/templates/uwpApp.svg`, `/rider/expui/templates/uwpApp.svg`, `/rider/templates/TemplateWPFApp.svg`, `/rider/expui/templates/TemplateWPFApp.svg`
+  - `devices/cellphone`: `/rider/templates/TemplateMobile.svg`, `/rider/expui/templates/TemplateMobile.svg`
+  - `devices/monitor`: `/rider/templates/TemplateDesktop.svg`, `/rider/expui/templates/TemplateDesktop.svg`
+  - `mime/assembly-file`: `/rider/toolwindows/toolWindowAssemblyExplorer.svg`, `/rider/expui/toolwindows/toolWindowAssemblyExplorer.svg`, `/rider/expui/toolwindows/toolWindowAssemblyExplorer@20x20.svg`
+  - `mime/cpp`: `/rider/templates/TemplateNativeCPP.svg`, `/rider/expui/templates/TemplateNativeCPP.svg`
+  - `mime/cs-script-file`: `/rider/welcome/csharpSingleFileApp.svg`, `/rider/expui/welcome/csharpSingleFileApp.svg`, `/rider/fileTypes/csharpSingleFileApp.svg`, `/rider/expui/fileTypes/csharpSingleFileApp.svg`
+  - `mime/razor-file`: `/rider/templates/TemplateRazor.svg`, `/rider/expui/templates/TemplateRazor.svg`
+  - `network/globe`: `/rider/templates/TemplateWebApp.svg`, `/resharper/PsiMicroservices/Endpoint.svg`, `/rider/expui/templates/TemplateWebApp.svg`, `/resharper/expui/PsiMicroservices/Endpoint.svg`
+  - `network/web-server`: `/rider/templates/TemplateEndpoint.svg`, `/rider/expui/templates/TemplateEndpoint.svg`
+  - `objects/database-class`: `/rider/toolwindows/toolwindowEFCore.svg`, `/rider/expui/toolwindows/toolwindowEFCore.svg`, `/rider/expui/toolwindows/toolwindowEFCore@20x20.svg`
+  - `objects/wand`: `/rider/templates/TemplateWithAI.svg`, `/rider/expui/templates/TemplateWithAI.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D41, Rider 5 of 6: 15 icons, 75 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
