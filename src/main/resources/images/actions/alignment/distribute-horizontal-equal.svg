@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/alignment/distribute-horizontal-equal.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1464" y="-0.1476" width="1.2928" height="1.2953">
+   <feGaussianBlur stdDeviation="0.8996" />
+  </filter>
+  <linearGradient id="back22-objects-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back22-objects-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M1.533 19.933 H16.867 V38.333 H1.533 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M29.133 19.933 H44.467 V38.333 H29.133 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M16.867 1.533 V45.693" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" />
+    <path d="M29.133 1.533 V45.693" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" />
+    <g transform="rotate(90 8 6.7)">
+     <path d="M8 0.0 L13.6 6.2 H10.3 V13.4 H5.7 V6.2 H2.4000000000000004 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="rotate(-90 38 6.7)">
+     <path d="M38 0.0 L43.6 6.2 H40.3 V13.4 H35.7 V6.2 H32.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-objects">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M1.533 19.933 H16.867 V38.333 H1.533 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M29.133 19.933 H44.467 V38.333 H29.133 z" style="fill:url(#back22-objects-yl);stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M16.867 1.533 V45.693" style="fill:none;stroke:#0066cc;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" />
+    <path d="M29.133 1.533 V45.693" style="fill:none;stroke:#0066cc;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" />
+    <g transform="rotate(90 8 6.7)">
+     <path d="M8 0.0 L13.6 6.2 H10.3 V13.4 H5.7 V6.2 H2.4000000000000004 z" style="fill:url(#back22-objects-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="rotate(-90 38 6.7)">
+     <path d="M38 0.0 L43.6 6.2 H40.3 V13.4 H35.7 V6.2 H32.4 z" style="fill:url(#back22-objects-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

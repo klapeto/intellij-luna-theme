@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/page-2sides.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1335" y="-0.1635" width="1.2671" height="1.3270">
+   <feGaussianBlur stdDeviation="0.8345" />
+  </filter>
+  <linearGradient id="back19-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back19-d" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#b4d9ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#74a8e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.3,0.3)">
+    <path d="M0.16 1.49 L7.20 2.58 V12.91 L0.16 11.82 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M7.20 2.58 L14.24 1.49 V11.82 L7.20 12.91 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back19-pages">
+   <g transform="translate(0.3,0.3)">
+    <path d="M0.16 1.49 L7.20 2.58 V12.91 L0.16 11.82 z" style="fill:url(#back19-a);stroke:#333399;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M1.57 4.60 L5.79 5.26 M1.57 6.87 L5.79 7.53 M1.57 9.14 L5.79 9.80" style="fill:none;stroke:#3e7fd6;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M7.20 2.58 L14.24 1.49 V11.82 L7.20 12.91 z" style="fill:url(#back19-d);stroke:#333399;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M8.61 5.26 L12.83 4.60 M8.61 7.53 L12.83 6.87 M8.61 9.80 L12.83 9.14" style="fill:none;stroke:#3e7fd6;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

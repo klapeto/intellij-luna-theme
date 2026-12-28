@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/alignment/distribute-vertical.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1743" y="-0.1271" width="1.3487" height="1.2541">
+   <feGaussianBlur stdDeviation="0.7809" />
+  </filter>
+  <linearGradient id="back23-objects-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back23-objects-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M7.667 1.533 H38.333 V13.8 H7.667 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M7.667 32.2 H38.333 V44.467 H7.667 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M23.00 15.20 L16.60 21.20 L20.40 21.20 L20.40 24.80 L16.60 24.80 L23.00 30.80 L29.40 24.80 L25.60 24.80 L25.60 21.20 L29.40 21.20 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-objects">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M7.667 1.533 H38.333 V13.8 H7.667 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M7.667 32.2 H38.333 V44.467 H7.667 z" style="fill:url(#back23-objects-yl);stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <path d="M23.00 15.20 L16.60 21.20 L20.40 21.20 L20.40 24.80 L16.60 24.80 L23.00 30.80 L29.40 24.80 L25.60 24.80 L25.60 21.20 L29.40 21.20 z" style="fill:url(#back23-objects-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

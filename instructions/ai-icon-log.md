@@ -31,6 +31,63 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D104, Android Studio editors 3 of 5: 25 icons, 47 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D104"
+- **New designs, 11:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/slider`, `slider-ticks` and `clock-check`, `actions/window/window-stack` and `window-question`, `actions/table/table-row`, `actions/text/text-fields-framed`, `actions/draw/draw-brush-check`, `actions/symbols/cancel-tools`, `actions/view/eye-off-tools`, `actions/menu/separator-vertical`.
+- **From the sister, 14:** `actions/window/window-focus`, `actions/text/text-field-framed` and `format-text-color`, `actions/player/video-symbolic`, `actions/navigation/page-2sides`, `actions/draw/draw-brush`, `actions/alignment/distribute-horizontal`, `distribute-vertical`, both with `-margin` and `-equal`, `align-horizontal-left-to-anchor` and `align-horizontal-right-to-anchor`.
+- **Drawn at 16 px here:** the two `-to-anchor` icons have no `.16.svg`, and scaled from the master their lines were blurred; they are drawn again with the same lines on whole pixels, 15 px high.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under `separator-vertical`, `format-text-color`, the `-to-anchor` icons, the frame of `window-focus` and the ticks of `slider-ticks`; blurred internal shadow to the lower left under the objects in front.
+- **Choices:** text alignment uses the same lines as the other alignment icons, as in the sister, where `format-justify-*` are aliases of them. A property set for the preview only has the tools as its mark, where the IDE has a wrench.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-center`: `/studio/icons/layout-editor/properties/text-align-center.svg`
+  - `actions/alignment/align-horizontal-left`: `/studio/icons/layout-editor/properties/text-align-left.svg`
+  - `actions/alignment/align-horizontal-left-to-anchor`: `/studio/icons/layout-editor/properties/text-align-layout-left.svg`
+  - `actions/alignment/align-horizontal-right-to-anchor`: `/studio/icons/layout-editor/properties/text-align-layout-right.svg`
+  - `actions/alignment/distribute-horizontal`: `/studio/icons/layout-editor/palette/space.svg`, `/studio/icons/layout-editor/properties/spread-horizontal.svg`
+  - `actions/alignment/distribute-horizontal-equal`: `/studio/icons/layout-editor/properties/packed-horizontal.svg`
+  - `actions/alignment/distribute-horizontal-margin`: `/studio/icons/layout-editor/properties/spread-inside-horizontal.svg`
+  - `actions/alignment/distribute-vertical`: `/studio/icons/layout-editor/properties/spread-vertical.svg`
+  - `actions/alignment/distribute-vertical-equal`: `/studio/icons/layout-editor/properties/packed-vertical.svg`
+  - `actions/alignment/distribute-vertical-margin`: `/studio/icons/layout-editor/properties/spread-inside-vertical.svg`
+  - `actions/draw/draw-brush`: `/studio/icons/layout-editor/properties/design-property.svg`
+  - `actions/draw/draw-brush-check`: `/studio/icons/layout-editor/properties/design-property-enabled.svg`
+  - `actions/draw/paint-gradient-linear`: `/studio/icons/layout-editor/palette/surface-view.svg`
+  - `actions/favourites/favourites`: `/studio/icons/layout-editor/properties/favorites.svg`
+  - `actions/flag/flag-blue`: `/studio/icons/layout-editor/properties/flag.svg`
+  - `actions/layout/button`: `/studio/icons/layout-editor/palette/toggle-button.svg`
+  - `actions/menu/separator-vertical`: `/studio/icons/layout-editor/palette/vertical-divider.svg`
+  - `actions/navigation/move-forward`: `/studio/icons/layout-editor/properties/modify-nav.svg`
+  - `actions/navigation/page-2sides`: `/studio/icons/layout-editor/palette/view-pager.svg`
+  - `actions/player/video-symbolic`: `/studio/icons/layout-editor/palette/video-view.svg`
+  - `actions/symbols/add`: `/studio/icons/layout-editor/properties/add-connection.svg`
+  - `actions/symbols/cancel`: `/studio/icons/layout-editor/properties/gone.svg`, `/studio/icons/layout-editor/extras/visibility-gone-inline.svg`
+  - `actions/symbols/cancel-tools`: `/studio/icons/layout-editor/properties/gone-tools-attribute.svg`
+  - `actions/tab/tab`: `/studio/icons/layout-editor/palette/tab-host.svg`, `/studio/icons/layout-editor/palette/tab-item.svg`, `/studio/icons/layout-editor/palette/tab-widget.svg`
+  - `actions/table/table-row`: `/studio/icons/layout-editor/palette/table-row.svg`
+  - `actions/text/format-text-color`: `/studio/icons/layout-editor/properties/modify-text.svg`
+  - `actions/text/text-field-framed`: `/studio/icons/layout-editor/palette/text-view.svg`
+  - `actions/text/text-fields-framed`: `/studio/icons/layout-editor/palette/text-switcher.svg`
+  - `actions/video/kdenlive-slide`: `/studio/icons/layout-editor/palette/view-flipper.svg`
+  - `actions/view/eye-off-tools`: `/studio/icons/layout-editor/properties/invisible-tools-attribute.svg`
+  - `actions/window/view-restore`: `/studio/icons/layout-editor/palette/view-switcher.svg`
+  - `actions/window/window-focus`: `/studio/icons/layout-editor/palette/request-focus.svg`
+  - `actions/window/window-pane-left`: `/studio/icons/layout-editor/palette/relative-layout.svg`
+  - `actions/window/window-question`: `/studio/icons/layout-editor/palette/unknown-view.svg`
+  - `actions/window/window-scrollbar-right`: `/studio/icons/layout-editor/palette/scroll-view.svg`
+  - `actions/window/window-stack`: `/studio/icons/layout-editor/palette/stack-view.svg`
+  - `mime/document-placeholder`: `/studio/icons/layout-editor/palette/view-stub.svg`
+  - `network/browser`: `/studio/icons/layout-editor/palette/web-view.svg`
+  - `objects/clock-check`: `/studio/icons/layout-editor/palette/time-picker.svg`
+  - `objects/slider`: `/studio/icons/layout-editor/palette/seek-bar.svg`
+  - `objects/slider-ticks`: `/studio/icons/layout-editor/palette/seek-bar-discrete.svg`
+  - `preferences/application-theme`: `/studio/icons/layout-editor/properties/modify-theme.svg`
+  - `preferences/preferences-desktop-animations`: `/studio/icons/layout-editor/palette/view-animator.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** `design-property`, `design-property-enabled` and `flag` are 12 or 14 px in the IDE, the icons here 16 px.
+
 ### 2026-12-29 — D103, Android Studio editors 2 of 5: 20 icons, 47 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

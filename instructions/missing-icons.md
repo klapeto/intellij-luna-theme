@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1596 icons for 8093 IDE paths. The number of D designs is an upper limit: many
+Already done: 1621 icons for 8140 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -241,7 +241,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D101 (done) | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
 | D102 (done) | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
 | D103 (done) | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
-| D104 | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
+| D104 (done) | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
 | D105 | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
 | D106 | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
 | D107 | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
@@ -4248,51 +4248,51 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D104: Android Studio: layout, navigation and Compose editors (3 of 5)
 
-- [ ] `/studio/icons/layout-editor/palette/relative-layout.svg`
-- [ ] `/studio/icons/layout-editor/palette/request-focus.svg`
-- [ ] `/studio/icons/layout-editor/palette/scroll-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/seek-bar-discrete.svg`
-- [ ] `/studio/icons/layout-editor/palette/seek-bar.svg`
-- [ ] `/studio/icons/layout-editor/palette/space.svg`
-- [ ] `/studio/icons/layout-editor/palette/stack-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/surface-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/tab-host.svg`
-- [ ] `/studio/icons/layout-editor/palette/tab-item.svg`; also: `/studio/icons/layout-editor/palette/tab-widget.svg`
-- [ ] `/studio/icons/layout-editor/palette/table-row.svg`
-- [ ] `/studio/icons/layout-editor/palette/text-switcher.svg`
-- [ ] `/studio/icons/layout-editor/palette/text-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/time-picker.svg`
-- [ ] `/studio/icons/layout-editor/palette/toggle-button.svg`
-- [ ] `/studio/icons/layout-editor/palette/unknown-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/vertical-divider.svg`
-- [ ] `/studio/icons/layout-editor/palette/video-view.svg`
-- [ ] `/studio/icons/layout-editor/palette/view-animator.svg`
-- [ ] `/studio/icons/layout-editor/palette/view-flipper.svg`
-- [ ] `/studio/icons/layout-editor/palette/view-pager.svg`
-- [ ] `/studio/icons/layout-editor/palette/view-stub.svg`
-- [ ] `/studio/icons/layout-editor/palette/view-switcher.svg`
-- [ ] `/studio/icons/layout-editor/palette/web-view.svg`
-- [ ] `/studio/icons/layout-editor/properties/add-connection.svg`
-- [ ] `/studio/icons/layout-editor/properties/design-property-enabled.svg` (12×12)
-- [ ] `/studio/icons/layout-editor/properties/design-property.svg` (12×12)
-- [ ] `/studio/icons/layout-editor/properties/favorites.svg`
-- [ ] `/studio/icons/layout-editor/properties/flag.svg` (14×14)
-- [ ] `/studio/icons/layout-editor/properties/gone-tools-attribute.svg`
-- [ ] `/studio/icons/layout-editor/properties/gone.svg`; also: `/studio/icons/layout-editor/extras/visibility-gone-inline.svg`
-- [ ] `/studio/icons/layout-editor/properties/invisible-tools-attribute.svg`
-- [ ] `/studio/icons/layout-editor/properties/modify-nav.svg`
-- [ ] `/studio/icons/layout-editor/properties/modify-text.svg`
-- [ ] `/studio/icons/layout-editor/properties/modify-theme.svg`
-- [ ] `/studio/icons/layout-editor/properties/packed-horizontal.svg`
-- [ ] `/studio/icons/layout-editor/properties/packed-vertical.svg`
-- [ ] `/studio/icons/layout-editor/properties/spread-horizontal.svg`
-- [ ] `/studio/icons/layout-editor/properties/spread-inside-horizontal.svg`
-- [ ] `/studio/icons/layout-editor/properties/spread-inside-vertical.svg`
-- [ ] `/studio/icons/layout-editor/properties/spread-vertical.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-align-center.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-align-layout-left.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-align-layout-right.svg`
-- [ ] `/studio/icons/layout-editor/properties/text-align-left.svg`
+- [x] `/studio/icons/layout-editor/palette/relative-layout.svg`
+- [x] `/studio/icons/layout-editor/palette/request-focus.svg`
+- [x] `/studio/icons/layout-editor/palette/scroll-view.svg`
+- [x] `/studio/icons/layout-editor/palette/seek-bar-discrete.svg`
+- [x] `/studio/icons/layout-editor/palette/seek-bar.svg`
+- [x] `/studio/icons/layout-editor/palette/space.svg`
+- [x] `/studio/icons/layout-editor/palette/stack-view.svg`
+- [x] `/studio/icons/layout-editor/palette/surface-view.svg`
+- [x] `/studio/icons/layout-editor/palette/tab-host.svg`
+- [x] `/studio/icons/layout-editor/palette/tab-item.svg`; also: `/studio/icons/layout-editor/palette/tab-widget.svg`
+- [x] `/studio/icons/layout-editor/palette/table-row.svg`
+- [x] `/studio/icons/layout-editor/palette/text-switcher.svg`
+- [x] `/studio/icons/layout-editor/palette/text-view.svg`
+- [x] `/studio/icons/layout-editor/palette/time-picker.svg`
+- [x] `/studio/icons/layout-editor/palette/toggle-button.svg`
+- [x] `/studio/icons/layout-editor/palette/unknown-view.svg`
+- [x] `/studio/icons/layout-editor/palette/vertical-divider.svg`
+- [x] `/studio/icons/layout-editor/palette/video-view.svg`
+- [x] `/studio/icons/layout-editor/palette/view-animator.svg`
+- [x] `/studio/icons/layout-editor/palette/view-flipper.svg`
+- [x] `/studio/icons/layout-editor/palette/view-pager.svg`
+- [x] `/studio/icons/layout-editor/palette/view-stub.svg`
+- [x] `/studio/icons/layout-editor/palette/view-switcher.svg`
+- [x] `/studio/icons/layout-editor/palette/web-view.svg`
+- [x] `/studio/icons/layout-editor/properties/add-connection.svg`
+- [x] `/studio/icons/layout-editor/properties/design-property-enabled.svg` (12×12)
+- [x] `/studio/icons/layout-editor/properties/design-property.svg` (12×12)
+- [x] `/studio/icons/layout-editor/properties/favorites.svg`
+- [x] `/studio/icons/layout-editor/properties/flag.svg` (14×14)
+- [x] `/studio/icons/layout-editor/properties/gone-tools-attribute.svg`
+- [x] `/studio/icons/layout-editor/properties/gone.svg`; also: `/studio/icons/layout-editor/extras/visibility-gone-inline.svg`
+- [x] `/studio/icons/layout-editor/properties/invisible-tools-attribute.svg`
+- [x] `/studio/icons/layout-editor/properties/modify-nav.svg`
+- [x] `/studio/icons/layout-editor/properties/modify-text.svg`
+- [x] `/studio/icons/layout-editor/properties/modify-theme.svg`
+- [x] `/studio/icons/layout-editor/properties/packed-horizontal.svg`
+- [x] `/studio/icons/layout-editor/properties/packed-vertical.svg`
+- [x] `/studio/icons/layout-editor/properties/spread-horizontal.svg`
+- [x] `/studio/icons/layout-editor/properties/spread-inside-horizontal.svg`
+- [x] `/studio/icons/layout-editor/properties/spread-inside-vertical.svg`
+- [x] `/studio/icons/layout-editor/properties/spread-vertical.svg`
+- [x] `/studio/icons/layout-editor/properties/text-align-center.svg`
+- [x] `/studio/icons/layout-editor/properties/text-align-layout-left.svg`
+- [x] `/studio/icons/layout-editor/properties/text-align-layout-right.svg`
+- [x] `/studio/icons/layout-editor/properties/text-align-left.svg`
 
 ## D105: Android Studio: layout, navigation and Compose editors (4 of 5)
 
