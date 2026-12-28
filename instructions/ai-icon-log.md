@@ -31,6 +31,47 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D94, ReSharper: options, Visual Studio and product UI 3 of 5: 6 icons, 36 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D94"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `mime/document-error`, `document-warning`, `document-console` and `document-output`; `actions/window/dialog-layers-configure`; `objects/snail`.
+- **Based on:** each SVG names its source.
+- **Shadows:** sharp under the signs on the pages, blurred under the gear, all to the lower left.
+- **Choices:** the filters of the build log are pages with a sign; warnings and errors together are the existing double sign, because two signs on a page can't be read at 16 px. Building a selection is the build icon with a checkmark, as in Rider; running is the build icon with a run arrow if it builds first, else the run arrow. A running build with errors is the error sign, matching the warning sign of a build with warnings. The masks of skipped files are add, edit and delete, without the IDE's theatre mask. The two icons in `Special` mark missing icons for developers.
+- **Left out:** the logos of Qodana and JetBrains AI (2 paths), and the legend samples of ReSharper's live charts (3), which must match the charts.
+- **Mapped:**
+  - `actions/build/build`: `/resharper/SolBuilderDuo/SolBuilderDuoBuild.svg`, `/resharper/expui/SolBuilderDuo/SolBuilderDuoBuild.svg`
+  - `actions/build/build-cancel`: `/resharper/SolBuilderDuo/SolBuilderDuoCancel.svg`
+  - `actions/build/build-check`: `/resharper/SolBuilderDuo/SolBuilderDuoBuildSelection.svg`
+  - `actions/build/build-start`: `/resharper/SolBuilderDuo/SolBuilderDuoRun.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoRunSelection.svg`
+  - `actions/build/rebuild`: `/resharper/SolBuilderDuo/SolBuilderDuoRebuild.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoRebuildSelection.svg`
+  - `actions/build/run-build-clean`: `/resharper/SolBuilderDuo/SolBuilderDuoClean.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoCleanSelection.svg`
+  - `actions/edit/delete`: `/resharper/SkipItemsDialog/SkipItemsRemoveMask.svg`
+  - `actions/edit/edit`: `/resharper/SkipItemsDialog/SkipItemsEditMask.svg`
+  - `actions/edit/reset`: `/resharper/Options/ResetLayerLarge.svg`
+  - `actions/run/rerun`: `/resharper/SolBuilderDuo/SolBuilderDuoRepeat.svg`
+  - `actions/run/run`: `/resharper/SolBuilderDuo/SolBuilderDuoDebugDontBuild.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoDebugSelection.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoRunDontBuild.svg`
+  - `actions/symbols/add`: `/resharper/SkipItemsDialog/SkipItemsAddMask.svg`
+  - `actions/symbols/cancel`: `/resharper/Special/InvalidIcon.svg`
+  - `actions/symbols/error`: `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuildError.svg`
+  - `actions/symbols/error-warning`: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowWarningsAndErrors.svg`
+  - `actions/window/dialog-layers-configure`: `/resharper/Options/SettingsLayersLarge.svg`
+  - `apps/visual-studio`: `/resharper/SolBuilderDuo/VsShortcutOptionsPage.svg`
+  - `emblems/checkmark`: `/resharper/SolBuilderDuo/SolBuilderDuoBuildStatusUpToDate.svg`
+  - `mime/document`: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowService.svg`
+  - `mime/document-console`: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowConsole.svg`
+  - `mime/document-error`: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowErrors.svg`, `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowErrorsOnly.svg`
+  - `mime/document-output`: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowOutput.svg`
+  - `mime/document-placeholder`: `/resharper/Special/Placeholder.svg`
+  - `mime/document-warning`: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowWarnings.svg`
+  - `objects/ball-green`: `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuild.svg`
+  - `objects/snail`: `/resharper/Options/Snail.svg`
+  - `objects/update`: `/resharper/Options/Updates.svg`, `/resharper/expui/Options/Updates.svg`
+  - `objects/wand`: `/resharper/ReSharperAiui/ReSharperAI16.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D93, ReSharper: options, Visual Studio and product UI 2 of 5: 6 icons, 48 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

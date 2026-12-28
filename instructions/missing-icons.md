@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1500 icons for 7455 IDE paths. The number of D designs is an upper limit: many
+Already done: 1506 icons for 7491 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -73,7 +73,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
 | Logos of Noesis, .NET Aspire, Odin and Unity | 34 |
-| Logos of JetBrains and ReSharper in Rider | 7 |
+| Logos of JetBrains and ReSharper in Rider | 8 |
 | Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper | 7 |
 | Logo of dotUltimate | 3 |
 | Logos of Angular, Apple and Blazor in Rider | 8 |
@@ -93,6 +93,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Colours of dotMemory's charts, for their legends | 40 |
 | Logo of dotTrace | 1 |
 | Colours of dotTrace's charts, for their legends | 6 |
+| Legend samples of ReSharper's live charts | 3 |
 | Logo of Mono | 5 |
 | Logos of Silverlight, Unity and Unreal Engine in the profilers | 9 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
@@ -104,7 +105,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
 | Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
-| Logos of Qodana, Redoc and Swagger | 3 |
+| Logos of Qodana, Redoc and Swagger | 4 |
 | Logo of OpenRewrite | 1 |
 | Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
 | Logos of tSQLt and utPLSQL | 2 |
@@ -228,7 +229,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D91 (done) | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
 | D92 (done) | ReSharper: options, Visual Studio and product UI (1 of 5) | 38 | 49 |
 | D93 (done) | ReSharper: options, Visual Studio and product UI (2 of 5) | 33 | 48 |
-| D94 | ReSharper: options, Visual Studio and product UI (3 of 5) | 38 | 41 |
+| D94 (done) | ReSharper: options, Visual Studio and product UI (3 of 5) | 33 | 36 |
 | D95 | ReSharper: options, Visual Studio and product UI (4 of 5) | 38 | 40 |
 | D96 | ReSharper: options, Visual Studio and product UI (5 of 5) | 39 | 48 |
 | D97 | Other platform icons (1 of 2) | 27 | 44 |
@@ -3850,44 +3851,39 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D94: ReSharper: options, Visual Studio and product UI (3 of 5)
 
-- [ ] `/resharper/Options/ResetLayerLarge.svg`
-- [ ] `/resharper/Options/SettingsLayersLarge.svg`
-- [ ] `/resharper/Options/Snail.svg`
-- [ ] `/resharper/Options/Updates.svg`; also: `/resharper/expui/Options/Updates.svg`; sister: apps/updates
-- [ ] `/resharper/Qodana/Qodana.svg`
-- [ ] `/resharper/RealtimeChart/ConfiguratorLegendCpu.svg`
-- [ ] `/resharper/RealtimeChart/ConfiguratorLegendMemory.svg`
-- [ ] `/resharper/RealtimeChart/ConfiguratorLegendSS.svg`
-- [ ] `/resharper/ReSharperAiui/AILogo16.svg`
-- [ ] `/resharper/ReSharperAiui/ReSharperAI16.svg`
-- [ ] `/resharper/SkipItemsDialog/SkipItemsAddMask.svg`
-- [ ] `/resharper/SkipItemsDialog/SkipItemsEditMask.svg`
-- [ ] `/resharper/SkipItemsDialog/SkipItemsRemoveMask.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoBuild.svg`; also: `/resharper/expui/SolBuilderDuo/SolBuilderDuoBuild.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoBuildSelection.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoBuildStatusUpToDate.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoCancel.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoClean.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoCleanSelection.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoDebugDontBuild.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoDebugSelection.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowConsole.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowErrors.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowErrorsOnly.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowOutput.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowService.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowWarnings.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowWarningsAndErrors.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRebuild.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRebuildSelection.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRepeat.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRun.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRunDontBuild.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuild.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuildError.svg`
-- [ ] `/resharper/SolBuilderDuo/SolBuilderDuoRunSelection.svg`
-- [ ] `/resharper/SolBuilderDuo/VsShortcutOptionsPage.svg`
-- [ ] `/resharper/Special/InvalidIcon.svg`
-- [ ] `/resharper/Special/Placeholder.svg`
+- [x] `/resharper/Options/ResetLayerLarge.svg`
+- [x] `/resharper/Options/SettingsLayersLarge.svg`
+- [x] `/resharper/Options/Snail.svg`
+- [x] `/resharper/Options/Updates.svg`; also: `/resharper/expui/Options/Updates.svg`; sister: apps/updates
+- [x] `/resharper/ReSharperAiui/ReSharperAI16.svg`
+- [x] `/resharper/SkipItemsDialog/SkipItemsAddMask.svg`
+- [x] `/resharper/SkipItemsDialog/SkipItemsEditMask.svg`
+- [x] `/resharper/SkipItemsDialog/SkipItemsRemoveMask.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoBuild.svg`; also: `/resharper/expui/SolBuilderDuo/SolBuilderDuoBuild.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoBuildSelection.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoBuildStatusUpToDate.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoCancel.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoClean.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoCleanSelection.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoDebugDontBuild.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoDebugSelection.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowConsole.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowErrors.svg`; also: `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowErrorsOnly.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowOutput.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowService.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowWarnings.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoEventsViewFilterShowWarningsAndErrors.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRebuild.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRebuildSelection.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRepeat.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRun.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRunDontBuild.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuild.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRunningBuildError.svg`
+- [x] `/resharper/SolBuilderDuo/SolBuilderDuoRunSelection.svg`
+- [x] `/resharper/SolBuilderDuo/VsShortcutOptionsPage.svg`
+- [x] `/resharper/Special/InvalidIcon.svg`
+- [x] `/resharper/Special/Placeholder.svg`
 
 ## D95: ReSharper: options, Visual Studio and product UI (4 of 5)
 
