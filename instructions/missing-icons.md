@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 926 icons for 3725 IDE paths. The number of D designs is an upper limit: many
+Already done: 934 icons for 3772 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logos of Tailwind CSS, JetBrains Toolbox (large) and JetBrains Client | 6 |
 | Logos of Qodana, Redoc and Swagger | 3 |
 | Logo of OpenRewrite | 1 |
 | Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
@@ -129,7 +130,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D28 (done) | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
 | D29 (done) | Terminal, web, markup and built-in tools (3 of 5) | 38 | 50 |
 | D30 (done) | Terminal, web, markup and built-in tools (4 of 5) | 36 | 55 |
-| D31 | Terminal, web, markup and built-in tools (5 of 5) | 39 | 53 |
+| D31 (done) | Terminal, web, markup and built-in tools (5 of 5) | 34 | 47 |
 | D32 | AI Assistant and Air (1 of 5) | 40 | 45 |
 | D33 | AI Assistant and Air (2 of 5) | 41 | 51 |
 | D34 | AI Assistant and Air (3 of 5) | 40 | 51 |
@@ -1368,45 +1369,40 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D31: Terminal, web, markup and built-in tools (5 of 5)
 
-- [ ] `/icons/tailwind_16.svg`
-- [ ] `/icons/tailwindClass.svg`
-- [ ] `/icons/tailwindDirective.svg`
-- [ ] `/icons/template.svg`
-- [ ] `/icons/toolbox_logo_large.svg` (24×24)
-- [ ] `/icons/toolboxWelcome.svg` (20×20)
-- [ ] `/icons/toolwindow.svg`; also: `/icons/toolwindow@20x20.svg`; same name: `/icons.css/toolwindow.svg`, `/icons/css/toolwindow.svg`
-- [ ] `/icons/velocity.svg`; also: `/icons/newui/velocity.svg`
-- [ ] `/icons/xmlProperties.svg`
-- [ ] `/icons/xpath.svg`; also: `/icons/expui/xpath.svg`
-- [ ] `/icons/xslt-filetype-overlay.svg`
-- [ ] `/icons/xslt.svg`
-- [ ] `/images/adm-abstract.svg` (24×24)
-- [ ] `/images/adm-bug.svg` (24×24)
-- [ ] `/images/adm-danger.svg` (24×24)
-- [ ] `/images/adm-example.svg`
-- [ ] `/images/adm-fail.svg` (24×24)
-- [ ] `/images/adm-faq.svg` (24×24)
-- [ ] `/images/adm-info.svg` (24×24)
-- [ ] `/images/adm-note.svg` (24×24)
-- [ ] `/images/adm-quote.svg` (24×24)
-- [ ] `/images/adm-success.svg` (24×24)
-- [ ] `/images/adm-tip.svg` (24×24)
-- [ ] `/images/adm-warning.svg` (24×24)
-- [ ] `/images/changePermissions.svg`
-- [ ] `/images/fileTransfer.svg`; also: `/images/expui/fileTransfer.svg`
-- [ ] `/images/ftp.svg`; also: `/images/expui/ftp.svg`
-- [ ] `/images/ftps.svg`; also: `/images/expui/ftps.svg`
-- [ ] `/images/local.svg`; also: `/images/expui/local.svg`
-- [ ] `/images/mounted.svg`; also: `/images/expui/mounted.svg`; sister: actions/devices/mounted
-- [ ] `/images/sftp.svg`; also: `/images/expui/sftp.svg`
-- [ ] `/images/webdav.svg`; also: `/images/expui/webdav.svg`
-- [ ] `/img/pluginIcon.svg`
-- [ ] `/JetBrainsClient_16.svg`; same name: `/icons/jetBrainsClient.svg`
-- [ ] `/JetBrainsClient_16_EAP.svg`
-- [ ] `/org/intellij/images/icons/normalizeImage.svg`
-- [ ] `/org/intellij/images/icons/rotate.svg`
-- [ ] `/org/intellij/images/icons/ThumbnailToolWindow.svg` (13×13)
-- [ ] `/org/jetbrains/plugins/sass/sass.svg`; also: `/org/jetbrains/plugins/sass/expui/sass.svg`
+- [x] `/icons/tailwindClass.svg`
+- [x] `/icons/tailwindDirective.svg`
+- [x] `/icons/template.svg`
+- [x] `/icons/toolwindow.svg`; also: `/icons/toolwindow@20x20.svg`; same name: `/icons.css/toolwindow.svg`, `/icons/css/toolwindow.svg`
+- [x] `/icons/velocity.svg`; also: `/icons/newui/velocity.svg`
+- [x] `/icons/xmlProperties.svg`
+- [x] `/icons/xpath.svg`; also: `/icons/expui/xpath.svg`
+- [x] `/icons/xslt-filetype-overlay.svg`
+- [x] `/icons/xslt.svg`
+- [x] `/images/adm-abstract.svg` (24×24)
+- [x] `/images/adm-bug.svg` (24×24)
+- [x] `/images/adm-danger.svg` (24×24)
+- [x] `/images/adm-example.svg`
+- [x] `/images/adm-fail.svg` (24×24)
+- [x] `/images/adm-faq.svg` (24×24)
+- [x] `/images/adm-info.svg` (24×24)
+- [x] `/images/adm-note.svg` (24×24)
+- [x] `/images/adm-quote.svg` (24×24)
+- [x] `/images/adm-success.svg` (24×24)
+- [x] `/images/adm-tip.svg` (24×24)
+- [x] `/images/adm-warning.svg` (24×24)
+- [x] `/images/changePermissions.svg`
+- [x] `/images/fileTransfer.svg`; also: `/images/expui/fileTransfer.svg`
+- [x] `/images/ftp.svg`; also: `/images/expui/ftp.svg`
+- [x] `/images/ftps.svg`; also: `/images/expui/ftps.svg`
+- [x] `/images/local.svg`; also: `/images/expui/local.svg`
+- [x] `/images/mounted.svg`; also: `/images/expui/mounted.svg`; sister: actions/devices/mounted
+- [x] `/images/sftp.svg`; also: `/images/expui/sftp.svg`
+- [x] `/images/webdav.svg`; also: `/images/expui/webdav.svg`
+- [x] `/img/pluginIcon.svg`
+- [x] `/org/intellij/images/icons/normalizeImage.svg`
+- [x] `/org/intellij/images/icons/rotate.svg`
+- [x] `/org/intellij/images/icons/ThumbnailToolWindow.svg` (13×13)
+- [x] `/org/jetbrains/plugins/sass/sass.svg`; also: `/org/jetbrains/plugins/sass/expui/sass.svg`
 
 ## D32: AI Assistant and Air (1 of 5)
 

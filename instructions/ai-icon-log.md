@@ -31,6 +31,51 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D31, file transfer, XML and callouts: 8 icons, 47 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D31"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `network/server-lock`, `server-key`, `cloud-folder`, `mime/xslt-file`, `xpath-file`.
+- **Pictures the sister already had, 3:** `preferences/preferences-system-network-server-ftp`, `places/folder-network`, `actions/text/format-text-blockquote`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none for the quote, which is lines. Blurred internal shadow under an object in front, crisp blue on the file pages.
+- **Choices:** the IDE writes the protocol on the page; here FTP is a server with a folder, FTPS one with a lock, SFTP one with a key, WebDAV a cloud with a folder. Sass shows the CSS page, Velocity and template the template page. Callouts (AsciiDoc and similar) use the usual signs; danger is the lightning bolt as in the IDE, a tip the bulb instead of a flame.
+- **Left out:** the logos of Tailwind CSS, JetBrains Toolbox and JetBrains Client, 6 paths. The Tailwind class and directive show the general class and annotation.
+- **Mapped:**
+  - `actions/code/annotation`: `/icons/tailwindDirective.svg`
+  - `actions/code/bulb`: `/images/adm-tip.svg`
+  - `actions/code/class`: `/icons/tailwindClass.svg`
+  - `actions/debug/bug`: `/images/adm-bug.svg`
+  - `actions/edit/edit`: `/images/adm-note.svg`
+  - `actions/layout/fit-content`: `/org/intellij/images/icons/normalizeImage.svg`
+  - `actions/network/transfer`: `/images/fileTransfer.svg`, `/images/expui/fileTransfer.svg`
+  - `actions/symbols/error`: `/images/adm-fail.svg`
+  - `actions/symbols/note`: `/images/adm-info.svg`
+  - `actions/symbols/question`: `/images/adm-faq.svg`
+  - `actions/symbols/warning`: `/images/adm-warning.svg`
+  - `actions/text/format-list-ordered`: `/images/adm-example.svg`
+  - `actions/text/format-text-blockquote`: `/images/adm-quote.svg`
+  - `actions/transform/rotate-right`: `/org/intellij/images/icons/rotate.svg`
+  - `actions/uml/exception`: `/images/adm-danger.svg`
+  - `apps/learn`: `/img/pluginIcon.svg`
+  - `emblems/checkmark`: `/images/adm-success.svg`
+  - `mime/css`: `/icons/toolwindow.svg`, `/icons/toolwindow@20x20.svg`, `/icons.css/toolwindow.svg`, `/icons/css/toolwindow.svg`, `/org/jetbrains/plugins/sass/sass.svg`, `/org/jetbrains/plugins/sass/expui/sass.svg`
+  - `mime/image-file`: `/org/intellij/images/icons/ThumbnailToolWindow.svg`
+  - `mime/mustache-file`: `/icons/template.svg`, `/icons/velocity.svg`, `/icons/newui/velocity.svg`
+  - `mime/text-file`: `/images/adm-abstract.svg`
+  - `mime/xml`: `/icons/xmlProperties.svg`
+  - `mime/xpath-file`: `/icons/xpath.svg`, `/icons/expui/xpath.svg`
+  - `mime/xslt-file`: `/icons/xslt-filetype-overlay.svg`, `/icons/xslt.svg`
+  - `network/cloud-folder`: `/images/webdav.svg`, `/images/expui/webdav.svg`
+  - `network/server-key`: `/images/sftp.svg`, `/images/expui/sftp.svg`
+  - `network/server-lock`: `/images/ftps.svg`, `/images/expui/ftps.svg`
+  - `objects/key`: `/images/changePermissions.svg`
+  - `places/folder-network`: `/images/mounted.svg`, `/images/expui/mounted.svg`
+  - `places/home`: `/images/local.svg`, `/images/expui/local.svg`
+  - `preferences/preferences-system-network-server-ftp`: `/images/ftp.svg`, `/images/expui/ftp.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D30, security levels, timers and text style: 9 icons, 55 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
