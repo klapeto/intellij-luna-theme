@@ -31,6 +31,36 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D69, JavaScript, TypeScript and Node.js 2 of 3: 3 icons, 32 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D69"
+- **Pictures the sister already had, 3:** `actions/draw/draw-ellipse`, `actions/draw/draw-line`, `devices/camera-photo`. No new designs, nothing changed in the sister.
+- **Based on:** each SVG names its source. The camera has no `.16.svg` in the sister, so its 16 px version was drawn here from the 48 px master.
+- **Shadows:** none on `draw-line`, which is only a line.
+- **Choices:** the classes, enums, interfaces, modules and aliases of JavaScript and TypeScript show the same pictures as in every other language, also a class backed by XML. Figma's component is the module and its instance a single cube; its frame is the crop frame. The connection states are the plug, the unplugged plug and the hourglass. MCP has the plug, like `/icons/tools/mcp.svg`. Compact library files are the page with ones and zeros.
+- **Left out:** the logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React (13 paths).
+- **Mapped:**
+  - `actions/code/class`: `/icons/classes/typeScriptClass.svg`, `/icons/expui/classes/typeScriptClass.svg`, `/icons/classes/XmlBackedClass.svg`, `/icons/expui/classes/xmlBackedClass.svg`
+  - `actions/code/code-typedef`: `/icons/classes/typeScript_alias.svg`, `/icons/expui/classes/typeScriptAlias.svg`
+  - `actions/code/enum`: `/icons/classes/typescript_Enum.svg`, `/icons/expui/classes/typeScriptEnum.svg`
+  - `actions/code/interface`: `/icons/classes/javaScriptInterface.svg`, `/icons/expui/classes/javaScriptInterface.svg`, `/icons/classes/typescript_Interface.svg`, `/icons/expui/classes/typeScriptInterface.svg`
+  - `actions/code/module`: `/icons/classes/javaScriptModule.svg`, `/icons/expui/classes/javaScriptModule.svg`, `/icons/classes/typescript_Module.svg`, `/icons/expui/classes/typeScriptModule.svg`, `/icons/component.svg`
+  - `actions/code/property-array`: `/icons/members/typeScript_index_signature.svg`, `/icons/expui/members/typeScriptIndexSignature.svg`
+  - `actions/draw/draw-ellipse`: `/icons/ellipse.svg`
+  - `actions/draw/draw-line`: `/icons/line.svg`
+  - `actions/network/connected`: `/icons/mcp.svg`
+  - `actions/network/disconnect`: `/icons/disconnected.svg`
+  - `actions/transform/transform-crop`: `/icons/frame.svg`
+  - `devices/camera-photo`: `/icons/jest/snapshotGutter.svg`
+  - `mime/binary`: `/icons/library/jsCompact.svg`, `/icons/expui/library/jsCompact.svg`
+  - `mime/document`: `/icons/language/tsDoc.svg`
+  - `mime/library`: `/icons/library/jsLibrary.svg`, `/icons/expui/library/jsLibrary.svg`
+  - `objects/cube`: `/icons/instance.svg`
+  - `objects/hourglass`: `/icons/connecting.svg`
+- **Verification:** all three compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D68, JavaScript, TypeScript and Node.js 1 of 3: 2 icons, 31 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
