@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/gem.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1409" y="-0.1537" width="1.2817" height="1.3074">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3.5 1 L4.5 5 H0.3 z" style="fill:#000000" />
+   <path d="M3.5 1 H7.5 L4.5 5 z" style="fill:#000000" />
+   <path d="M7.5 1 L10.5 5 H4.5 z" style="fill:#000000" />
+   <path d="M7.5 1 H11.5 L10.5 5 z" style="fill:#000000" />
+   <path d="M11.5 1 L14.7 5 H10.5 z" style="fill:#000000" />
+   <path d="M0.3 5 H4.5 L7.5 14 z" style="fill:#000000" />
+   <path d="M4.5 5 H10.5 L7.5 14 z" style="fill:#000000" />
+   <path d="M10.5 5 H14.7 L7.5 14 z" style="fill:#000000" />
+   <path d="M3.5 1 H11.5 L14.7 5 L7.5 14 L0.3 5 z" style="fill:none;stroke:#000000;stroke-width:0.6;stroke-linejoin:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-gem">
+   <path d="M3.5 1 L4.5 5 H0.3 z" style="fill:#cce5ff" />
+   <path d="M3.5 1 H7.5 L4.5 5 z" style="fill:#ffffff" />
+   <path d="M7.5 1 L10.5 5 H4.5 z" style="fill:#99ccff" />
+   <path d="M7.5 1 H11.5 L10.5 5 z" style="fill:#cce5ff" />
+   <path d="M11.5 1 L14.7 5 H10.5 z" style="fill:#3399ff" />
+   <path d="M0.3 5 H4.5 L7.5 14 z" style="fill:#99ccff" />
+   <path d="M4.5 5 H10.5 L7.5 14 z" style="fill:#3399ff" />
+   <path d="M10.5 5 H14.7 L7.5 14 z" style="fill:#0066cc" />
+   <path d="M3.5 1 H11.5 L14.7 5 L7.5 14 L0.3 5 z" style="fill:none;stroke:#003399;stroke-width:0.6;stroke-linejoin:round" />
+  </g>
+ </g>
+</svg>

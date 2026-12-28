@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1540 icons for 7903 IDE paths. The number of D designs is an upper limit: many
+Already done: 1549 icons for 7940 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -237,7 +237,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D97 (done) | Other platform icons (1 of 2) | 23 | 40 |
 | D98 (done) | Other platform icons (2 of 2) | 23 | 45 |
 | D99 (done) | Android Studio: main window, common icons and wizards (1 of 3) | 33 | 59 |
-| D100 | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
+| D100 (done) | Android Studio: main window, common icons and wizards (2 of 3) | 33 | 37 |
 | D101 | Android Studio: main window, common icons and wizards (3 of 3) | 34 | 49 |
 | D102 | Android Studio: layout, navigation and Compose editors (1 of 5) | 44 | 57 |
 | D103 | Android Studio: layout, navigation and Compose editors (2 of 5) | 44 | 47 |
@@ -4081,39 +4081,39 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D100: Android Studio: main window, common icons and wizards (2 of 3)
 
-- [ ] `/studio/icons/common/property-unbound-focus.svg` (14×20)
-- [ ] `/studio/icons/common/property-unbound-large.svg` (14×24)
-- [ ] `/studio/icons/common/property-unbound.svg` (14×20)
-- [ ] `/studio/icons/common/reorder.svg`
-- [ ] `/studio/icons/common/success-inline.svg`
-- [ ] `/studio/icons/common/typo-stack.svg`
-- [ ] `/studio/icons/common/warning-stack.svg`
-- [ ] `/studio/icons/common/weak-warning-stack.svg`
-- [ ] `/studio/icons/common/zoom-actual.svg`
-- [ ] `/studio/icons/common/zoom-fit-view.svg`
-- [ ] `/studio/icons/common/zoom-select.svg`
-- [ ] `/studio/icons/gutter-icons/app-quality-insights.svg` (14×14); same name: `/studio/icons/shell/tool-windows/app-quality-insights.svg`, `/studio/icons/shell/tool-windows/app-quality-insights@20x20.svg`
-- [ ] `/studio/icons/gutter-icons/composable-function.svg` (14×14)
-- [ ] `/studio/icons/gutter-icons/issue.svg` (14×14)
-- [ ] `/studio/icons/gutter-icons/resource-picker.svg` (14×14)
-- [ ] `/studio/icons/gutter-icons/run-on-device.svg` (14×14)
-- [ ] `/studio/icons/misc/build-type.svg`
-- [ ] `/studio/icons/misc/dependency-consumer.svg`; same name: `/studio/icons/gutter-icons/dependency-consumer.svg`
-- [ ] `/studio/icons/misc/dependency-provider.svg`; same name: `/studio/icons/gutter-icons/dependency-provider.svg`
-- [ ] `/studio/icons/misc/gradle-variable.svg`
-- [ ] `/studio/icons/misc/product-flavor-dimension.svg`
-- [ ] `/studio/icons/misc/product-flavor.svg`
-- [ ] `/studio/icons/misc/project-system-variant.svg`
-- [ ] `/studio/icons/misc/signing-config.svg`
-- [ ] `/studio/icons/misc/tutorial-indicator.svg` (18×18)
-- [ ] `/studio/icons/shell/filetree/activity.svg`
-- [ ] `/studio/icons/shell/filetree/android-file.svg`
-- [ ] `/studio/icons/shell/filetree/android-module.svg`
-- [ ] `/studio/icons/shell/filetree/android-test-root.svg`
-- [ ] `/studio/icons/shell/filetree/feature-module.svg`
-- [ ] `/studio/icons/shell/filetree/instant-apps.svg`
-- [ ] `/studio/icons/shell/filetree/library-module.svg`
-- [ ] `/studio/icons/shell/filetree/manifest-file.svg`
+- [x] `/studio/icons/common/property-unbound-focus.svg` (14×20)
+- [x] `/studio/icons/common/property-unbound-large.svg` (14×24)
+- [x] `/studio/icons/common/property-unbound.svg` (14×20)
+- [x] `/studio/icons/common/reorder.svg`
+- [x] `/studio/icons/common/success-inline.svg`
+- [x] `/studio/icons/common/typo-stack.svg`
+- [x] `/studio/icons/common/warning-stack.svg`
+- [x] `/studio/icons/common/weak-warning-stack.svg`
+- [x] `/studio/icons/common/zoom-actual.svg`
+- [x] `/studio/icons/common/zoom-fit-view.svg`
+- [x] `/studio/icons/common/zoom-select.svg`
+- [x] `/studio/icons/gutter-icons/app-quality-insights.svg` (14×14); same name: `/studio/icons/shell/tool-windows/app-quality-insights.svg`, `/studio/icons/shell/tool-windows/app-quality-insights@20x20.svg`
+- [x] `/studio/icons/gutter-icons/composable-function.svg` (14×14)
+- [x] `/studio/icons/gutter-icons/issue.svg` (14×14)
+- [x] `/studio/icons/gutter-icons/resource-picker.svg` (14×14)
+- [x] `/studio/icons/gutter-icons/run-on-device.svg` (14×14)
+- [x] `/studio/icons/misc/build-type.svg`
+- [x] `/studio/icons/misc/dependency-consumer.svg`; same name: `/studio/icons/gutter-icons/dependency-consumer.svg`
+- [x] `/studio/icons/misc/dependency-provider.svg`; same name: `/studio/icons/gutter-icons/dependency-provider.svg`
+- [x] `/studio/icons/misc/gradle-variable.svg`
+- [x] `/studio/icons/misc/product-flavor-dimension.svg`
+- [x] `/studio/icons/misc/product-flavor.svg`
+- [x] `/studio/icons/misc/project-system-variant.svg`
+- [x] `/studio/icons/misc/signing-config.svg`
+- [x] `/studio/icons/misc/tutorial-indicator.svg` (18×18)
+- [x] `/studio/icons/shell/filetree/activity.svg`
+- [x] `/studio/icons/shell/filetree/android-file.svg`
+- [x] `/studio/icons/shell/filetree/android-module.svg`
+- [x] `/studio/icons/shell/filetree/android-test-root.svg`
+- [x] `/studio/icons/shell/filetree/feature-module.svg`
+- [x] `/studio/icons/shell/filetree/instant-apps.svg`
+- [x] `/studio/icons/shell/filetree/library-module.svg`
+- [x] `/studio/icons/shell/filetree/manifest-file.svg`
 
 ## D101: Android Studio: main window, common icons and wizards (3 of 3)
 

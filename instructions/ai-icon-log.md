@@ -31,6 +31,47 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D100, Android Studio main window 2 of 3: 9 icons, 37 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D100"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/layout/pill-empty`, `tiles-one` and `tiles-two`, `actions/symbols/warning-multiple`, `objects/gem`, `devices/cellphone-run`, `mime/document-android`, `places/folder-event` and `folder-plugin`.
+- **Based on:** each SVG names its source.
+- **Shadows:** sharp on the page of `document-android`, blurred under the other objects in front, all to the lower left.
+- **Choices:** weak warnings and typos use the pictures they have elsewhere in the theme. Zooming to fit and to the selection share one picture, as in the sister. A composable function is the cube, an issue from the app's users the bug. Build type and build variant are the build icon, a product flavour the four tiles with one green, its dimension the tiles with two. Instant apps are the folder with lightning, feature modules the folder with a plug-in.
+- **Mapped:**
+  - `actions/build/build`: `/studio/icons/misc/build-type.svg`, `/studio/icons/misc/project-system-variant.svg`
+  - `actions/code/hierarchy`: `/studio/icons/misc/dependency-consumer.svg`, `/studio/icons/gutter-icons/dependency-consumer.svg`
+  - `actions/code/hierarchy-up`: `/studio/icons/misc/dependency-provider.svg`, `/studio/icons/gutter-icons/dependency-provider.svg`
+  - `actions/code/variable`: `/studio/icons/misc/gradle-variable.svg`
+  - `actions/debug/bug`: `/studio/icons/gutter-icons/issue.svg`
+  - `actions/layout/fit-content`: `/studio/icons/common/zoom-fit-view.svg`, `/studio/icons/common/zoom-select.svg`
+  - `actions/layout/pill-empty`: `/studio/icons/common/property-unbound-large.svg`, `/studio/icons/common/property-unbound.svg`
+  - `actions/layout/pill-empty-focus`: `/studio/icons/common/property-unbound-focus.svg`
+  - `actions/layout/tiles-one`: `/studio/icons/misc/product-flavor.svg`
+  - `actions/layout/tiles-two`: `/studio/icons/misc/product-flavor-dimension.svg`
+  - `actions/player/start`: `/studio/icons/misc/tutorial-indicator.svg`
+  - `actions/sort/sort`: `/studio/icons/common/reorder.svg`
+  - `actions/symbols/warning-multiple`: `/studio/icons/common/warning-stack.svg`, `/studio/icons/common/weak-warning-stack.svg`
+  - `actions/text/grammar-inspection`: `/studio/icons/common/typo-stack.svg`
+  - `actions/view/preview`: `/studio/icons/gutter-icons/resource-picker.svg`
+  - `actions/window/window`: `/studio/icons/shell/filetree/activity.svg`
+  - `actions/zoom/zoom-original`: `/studio/icons/common/zoom-actual.svg`
+  - `devices/cellphone-run`: `/studio/icons/gutter-icons/run-on-device.svg`
+  - `emblems/checkmark`: `/studio/icons/common/success-inline.svg`
+  - `mime/config-file`: `/studio/icons/shell/filetree/manifest-file.svg`
+  - `mime/document-android`: `/studio/icons/shell/filetree/android-file.svg`
+  - `objects/cube`: `/studio/icons/gutter-icons/composable-function.svg`
+  - `objects/gem`: `/studio/icons/gutter-icons/app-quality-insights.svg`, `/studio/icons/shell/tool-windows/app-quality-insights.svg`, `/studio/icons/shell/tool-windows/app-quality-insights@20x20.svg`
+  - `objects/key-grey`: `/studio/icons/misc/signing-config.svg`
+  - `places/folder-android`: `/studio/icons/shell/filetree/android-module.svg`
+  - `places/folder-event`: `/studio/icons/shell/filetree/instant-apps.svg`
+  - `places/folder-green`: `/studio/icons/shell/filetree/android-test-root.svg`
+  - `places/folder-plugin`: `/studio/icons/shell/filetree/feature-module.svg`
+  - `places/library-folder`: `/studio/icons/shell/filetree/library-module.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D99, Android Studio main window 1 of 3: 14 icons, 59 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
