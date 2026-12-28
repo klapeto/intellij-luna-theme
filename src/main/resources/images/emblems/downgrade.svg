@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/emblems/downgrade.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1388" y="-0.1563" width="1.2775" height="1.3126">
+   <feGaussianBlur stdDeviation="0.8384" />
+  </filter>
+  <linearGradient gradientTransform="matrix(0,1.9984681,1.9984681,0,-3.5539836,22.177197)" gradientUnits="userSpaceOnUse" y2="11.835844" x2="-4.74788" y1="11.835844" x1="-10.257325" id="back18-linearGradient1048" xlink:href="#back18-linearGradient1046" />
+  <linearGradient id="back18-linearGradient1046">
+   <stop id="back18-stop1042" offset="0" style="stop-color:#ff794b;stop-opacity:1" />
+   <stop id="back18-stop1044" offset="1" style="stop-color:#ff3300;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="translate(-12.567709)">
+   <path d="m 17.067709,1.3591168 v 6 h -3.351006 l 6.351006,6.0000002 6.351006,-6.0000002 h -3.351006 v -6 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-layer1" transform="translate(-12.567709)">
+   <path style="fill:url(#back18-linearGradient1048);fill-opacity:1;stroke:#990000;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 17.067709,1.3591168 v 6 h -3.351006 l 6.351006,6.0000002 6.351006,-6.0000002 h -3.351006 v -6 z" id="back18-path1040" />
+  </g>
+ </g>
+</svg>

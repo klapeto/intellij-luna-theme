@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1028 icons for 4220 IDE paths. The number of D designs is an upper limit: many
+Already done: 1042 icons for 4297 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -74,6 +74,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of OpenAPI | 4 |
 | Logos of Noesis, .NET Aspire and Unity | 28 |
 | Logos of JetBrains and ReSharper in Rider | 4 |
+| Logos of Claude and VS Code on folders, and dotUltimate | 7 |
 | Logos of OpenRouter and Pi | 2 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 10 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
@@ -144,7 +145,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D37 (done) | Rider (1 of 6) | 35 | 85 |
 | D38 (done) | Rider (2 of 6) | 40 | 69 |
 | D39 (done) | Rider (3 of 6) | 42 | 69 |
-| D40 | Rider (4 of 6) | 41 | 84 |
+| D40 (done) | Rider (4 of 6) | 38 | 77 |
 | D41 | Rider (5 of 6) | 41 | 83 |
 | D42 | Rider (6 of 6) | 41 | 87 |
 | D43 | ReSharper: symbols, projects and files (1 of 8) | 43 | 75 |
@@ -1738,47 +1739,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D40: Rider (4 of 6)
 
-- [ ] `/rider/Diagramming/TransitiveEdges.svg`; also: `/resharper/Diagramming/TransitiveEdges.svg`, `/rider/expui/Diagramming/TransitiveEdges.svg`, `/resharper/expui/Diagramming/TransitiveEdges.svg`
-- [ ] `/rider/Diagramming/usages.svg`; also: `/rider/expui/Diagramming/usages.svg`, `/resharper/PsiFeaturesUnsorted/FindDependentCode.svg`, `/resharper/expui/PsiFeaturesUnsorted/FindDependentCode.svg`
-- [ ] `/rider/fileTemplates/apiController.svg`; also: `/rider/fileTemplates/scaffoldedItem.svg`
-- [ ] `/rider/fileTemplates/apiControllerRW.svg`
-- [ ] `/rider/fileTemplates/apiControllerView.svg`
-- [ ] `/rider/fileTemplates/identity.svg`
-- [ ] `/rider/fileTemplates/mvcArea.svg`
-- [ ] `/rider/fileTemplates/mvcController.svg`
-- [ ] `/rider/fileTemplates/mvcControllerRW.svg`
-- [ ] `/rider/fileTemplates/mvcControllerView.svg`
-- [ ] `/rider/fileTemplates/mvcView.svg`
-- [ ] `/rider/fileTemplates/razorView.svg`
-- [ ] `/rider/fileTypes/axml.svg`; also: `/rider/expui/fileTypes/axml.svg`
-- [ ] `/rider/fileTypes/cpp.svg`; also: `/icons/cppLanguages/cpp.svg`, `/rider/expui/fileTypes/cpp.svg`, `/icons/cppLanguages/expui/cpp.svg`; same name: `/rider/runConfigurations/cpp.svg`, `/rider/expui/runConfigurations/cpp.svg`
-- [ ] `/rider/fileTypes/folderGit.svg`; also: `/unityIcons/Explorer/FolderGit.svg`, `/rider/expui/fileTypes/folderGit.svg`, `/expui/unityIcons/Explorer/FolderGit.svg`; sister: places/folder-git
-- [ ] `/rider/fileTypes/folderVSCode.svg`; also: `/rider/expui/fileTypes/folderVSCode.svg`
-- [ ] `/rider/fileTypes/solutionFiltered.svg`; also: `/rider/expui/fileTypes/solutionFiltered.svg`
-- [ ] `/rider/gdScript/completion.svg`; also: `/rider/expui/gdScript/completion.svg`; sister: actions/code/completion
-- [ ] `/rider/gdScript/refactor.svg`; also: `/rider/expui/gdScript/refactor.svg`
-- [ ] `/rider/general/CollateIndicator.svg`
-- [ ] `/rider/general/dependencies.svg`; also: `/rider/expui/general/dependencies.svg`
-- [ ] `/rider/general/dotUltimate.svg`; also: `/rider/expui/general/dotUltimate.svg`, `/rider/expui/general/dotUltimate@20x20.svg`
-- [ ] `/rider/general/inspectionsUnknown.svg`
-- [ ] `/rider/general/noDevice.svg`; also: `/rider/expui/general/noDevice.svg`, `/rider/expui/general/noDevice@20x20.svg`
-- [ ] `/rider/graph/fitSelected.svg`; also: `/icons/parallelStacks/fitSelected.svg`
-- [ ] `/rider/inspections/issueGroupCategory.svg`; also: `/rider/expui/inspections/issueGroupCategory.svg`
-- [ ] `/rider/inspections/issueGroupFile.svg`; also: `/rider/expui/inspections/issueGroupFile.svg`
-- [ ] `/rider/inspections/issueGroupSolutionFolder.svg`; also: `/rider/expui/inspections/issueGroupSolutionFolder.svg`
-- [ ] `/rider/inspections/issueGroupType.svg`; also: `/rider/expui/inspections/issueGroupType.svg`
-- [ ] `/rider/inspections/TargetFramework.svg`; also: `/rider/expui/inspections/TargetFramework.svg`
-- [ ] `/rider/ios/RemoteAgent.svg`; also: `/rider/expui/ios/RemoteAgent.svg`
-- [ ] `/rider/ios/RemoteAgentOff.svg`; also: `/rider/expui/ios/RemoteAgentOff.svg`
-- [ ] `/rider/nodes/FolderClaude.svg`; also: `/rider/expui/nodes/FolderClaude.svg`
-- [ ] `/rider/nodes/FolderFilter.svg`; also: `/rider/expui/nodes/FolderFilter.svg`
-- [ ] `/rider/nuget/downgrade.svg`; sister: emblems/downgrade
-- [ ] `/rider/nuget/upgrade.svg`; also: `/rider/expui/nuget/upgrade.svg`, `/rider/nuget/upgradeAvailable.svg`, `/rider/expui/nuget/upgradeAvailable.svg`; sister: emblems/upgrade
-- [ ] `/rider/pencils/Pencils.svg`; also: `/rider/expui/pencils/Pencils.svg`
-- [ ] `/rider/pencils/Pencils0Pressed.svg`; also: `/rider/expui/pencils/Pencils0Pressed.svg`
-- [ ] `/rider/pencils/Pencils0Regular.svg`; also: `/rider/expui/pencils/Pencils0Regular.svg`
-- [ ] `/rider/pencils/Pencils1Pressed.svg`; also: `/rider/expui/pencils/Pencils1Pressed.svg`
-- [ ] `/rider/pencils/Pencils1Regular.svg`; also: `/rider/expui/pencils/Pencils1Regular.svg`
+- [x] `/rider/Diagramming/TransitiveEdges.svg`; also: `/resharper/Diagramming/TransitiveEdges.svg`, `/rider/expui/Diagramming/TransitiveEdges.svg`, `/resharper/expui/Diagramming/TransitiveEdges.svg`
+- [x] `/rider/Diagramming/usages.svg`; also: `/rider/expui/Diagramming/usages.svg`, `/resharper/PsiFeaturesUnsorted/FindDependentCode.svg`, `/resharper/expui/PsiFeaturesUnsorted/FindDependentCode.svg`
+- [x] `/rider/fileTemplates/apiController.svg`; also: `/rider/fileTemplates/scaffoldedItem.svg`
+- [x] `/rider/fileTemplates/apiControllerRW.svg`
+- [x] `/rider/fileTemplates/apiControllerView.svg`
+- [x] `/rider/fileTemplates/identity.svg`
+- [x] `/rider/fileTemplates/mvcArea.svg`
+- [x] `/rider/fileTemplates/mvcController.svg`
+- [x] `/rider/fileTemplates/mvcControllerRW.svg`
+- [x] `/rider/fileTemplates/mvcControllerView.svg`
+- [x] `/rider/fileTemplates/mvcView.svg`
+- [x] `/rider/fileTemplates/razorView.svg`
+- [x] `/rider/fileTypes/axml.svg`; also: `/rider/expui/fileTypes/axml.svg`
+- [x] `/rider/fileTypes/cpp.svg`; also: `/icons/cppLanguages/cpp.svg`, `/rider/expui/fileTypes/cpp.svg`, `/icons/cppLanguages/expui/cpp.svg`; same name: `/rider/runConfigurations/cpp.svg`, `/rider/expui/runConfigurations/cpp.svg`
+- [x] `/rider/fileTypes/folderGit.svg`; also: `/unityIcons/Explorer/FolderGit.svg`, `/rider/expui/fileTypes/folderGit.svg`, `/expui/unityIcons/Explorer/FolderGit.svg`; sister: places/folder-git
+- [x] `/rider/fileTypes/solutionFiltered.svg`; also: `/rider/expui/fileTypes/solutionFiltered.svg`
+- [x] `/rider/gdScript/completion.svg`; also: `/rider/expui/gdScript/completion.svg`; sister: actions/code/completion
+- [x] `/rider/gdScript/refactor.svg`; also: `/rider/expui/gdScript/refactor.svg`
+- [x] `/rider/general/CollateIndicator.svg`
+- [x] `/rider/general/dependencies.svg`; also: `/rider/expui/general/dependencies.svg`
+- [x] `/rider/general/inspectionsUnknown.svg`
+- [x] `/rider/general/noDevice.svg`; also: `/rider/expui/general/noDevice.svg`, `/rider/expui/general/noDevice@20x20.svg`
+- [x] `/rider/graph/fitSelected.svg`; also: `/icons/parallelStacks/fitSelected.svg`
+- [x] `/rider/inspections/issueGroupCategory.svg`; also: `/rider/expui/inspections/issueGroupCategory.svg`
+- [x] `/rider/inspections/issueGroupFile.svg`; also: `/rider/expui/inspections/issueGroupFile.svg`
+- [x] `/rider/inspections/issueGroupSolutionFolder.svg`; also: `/rider/expui/inspections/issueGroupSolutionFolder.svg`
+- [x] `/rider/inspections/issueGroupType.svg`; also: `/rider/expui/inspections/issueGroupType.svg`
+- [x] `/rider/inspections/TargetFramework.svg`; also: `/rider/expui/inspections/TargetFramework.svg`
+- [x] `/rider/ios/RemoteAgent.svg`; also: `/rider/expui/ios/RemoteAgent.svg`
+- [x] `/rider/ios/RemoteAgentOff.svg`; also: `/rider/expui/ios/RemoteAgentOff.svg`
+- [x] `/rider/nodes/FolderFilter.svg`; also: `/rider/expui/nodes/FolderFilter.svg`
+- [x] `/rider/nuget/downgrade.svg`; sister: emblems/downgrade
+- [x] `/rider/nuget/upgrade.svg`; also: `/rider/expui/nuget/upgrade.svg`, `/rider/nuget/upgradeAvailable.svg`, `/rider/expui/nuget/upgradeAvailable.svg`; sister: emblems/upgrade
+- [x] `/rider/pencils/Pencils.svg`; also: `/rider/expui/pencils/Pencils.svg`
+- [x] `/rider/pencils/Pencils0Pressed.svg`; also: `/rider/expui/pencils/Pencils0Pressed.svg`
+- [x] `/rider/pencils/Pencils0Regular.svg`; also: `/rider/expui/pencils/Pencils0Regular.svg`
+- [x] `/rider/pencils/Pencils1Pressed.svg`; also: `/rider/expui/pencils/Pencils1Pressed.svg`
+- [x] `/rider/pencils/Pencils1Regular.svg`; also: `/rider/expui/pencils/Pencils1Regular.svg`
 
 ## D41: Rider (5 of 6)
 

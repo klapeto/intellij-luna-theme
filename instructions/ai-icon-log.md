@@ -31,6 +31,54 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D40, Rider 4 of 6: 14 icons, 77 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D40"
+- **New designs, 10:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/class-transfer`, `class-document`, `class-key`, `solution-filter`, `apps/remote-desktop-off`, `places/folder-filter`, `objects/pencils`, `pencils-off`, `pencils-selected`, `pencils-selected-off`.
+- **Pictures the sister already had, 4:** `mime/class-file`, `emblems/upgrade`, `emblems/downgrade`, and `actions/uml/association`, which has no 16 px drawing there and was scaled from its master.
+- **Based on:** each SVG names its source.
+- **Shadows:** the blurred internal shadow under each object in front, to the lower left, where it shows; the crisp one on the page of `class-file`, in place of the sister's soft-light one, which the IDE can't draw.
+- **Choices:** a controller is the class, with the up and down arrows for read and write, a page for its views, a key for identity. An MVC area is the framed class. Transitive edges are the curve between two points, usages two linked balls. The unknown inspection state is the question mark, no device the crossed-out phone, a target framework the gears. The two problem groups with "!" share `folder-important`. The pencils are grey when off and coloured when on.
+- **Left out:** the logos of Claude and VS Code on folders, and of dotUltimate, 7 paths.
+- **Mapped:**
+  - `actions/code/class`: `/rider/fileTemplates/apiController.svg`, `/rider/fileTemplates/scaffoldedItem.svg`, `/rider/fileTemplates/mvcController.svg`
+  - `actions/code/class-document`: `/rider/fileTemplates/apiControllerView.svg`, `/rider/fileTemplates/mvcControllerView.svg`
+  - `actions/code/class-key`: `/rider/fileTemplates/identity.svg`
+  - `actions/code/class-transfer`: `/rider/fileTemplates/apiControllerRW.svg`, `/rider/fileTemplates/mvcControllerRW.svg`
+  - `actions/code/completion`: `/rider/gdScript/completion.svg`, `/rider/expui/gdScript/completion.svg`
+  - `actions/code/dependency-analyzer`: `/rider/general/dependencies.svg`, `/rider/expui/general/dependencies.svg`
+  - `actions/code/group-by-class`: `/rider/fileTemplates/mvcArea.svg`
+  - `actions/code/refactor-code`: `/rider/gdScript/refactor.svg`, `/rider/expui/gdScript/refactor.svg`
+  - `actions/code/solution-filter`: `/rider/fileTypes/solutionFiltered.svg`, `/rider/expui/fileTypes/solutionFiltered.svg`
+  - `actions/draw/curve-connector`: `/rider/Diagramming/TransitiveEdges.svg`, `/resharper/Diagramming/TransitiveEdges.svg`, `/rider/expui/Diagramming/TransitiveEdges.svg`, `/resharper/expui/Diagramming/TransitiveEdges.svg`
+  - `actions/file/document-multiple`: `/rider/general/CollateIndicator.svg`
+  - `actions/misc/crosshairs`: `/rider/graph/fitSelected.svg`, `/icons/parallelStacks/fitSelected.svg`
+  - `actions/symbols/question`: `/rider/general/inspectionsUnknown.svg`
+  - `actions/tools/configure`: `/rider/pencils/Pencils.svg`, `/rider/expui/pencils/Pencils.svg`
+  - `actions/uml/association`: `/rider/Diagramming/usages.svg`, `/rider/expui/Diagramming/usages.svg`, `/resharper/PsiFeaturesUnsorted/FindDependentCode.svg`, `/resharper/expui/PsiFeaturesUnsorted/FindDependentCode.svg`
+  - `apps/remote-desktop`: `/rider/ios/RemoteAgent.svg`, `/rider/expui/ios/RemoteAgent.svg`
+  - `apps/remote-desktop-off`: `/rider/ios/RemoteAgentOff.svg`, `/rider/expui/ios/RemoteAgentOff.svg`
+  - `devices/cellphone-off`: `/rider/general/noDevice.svg`, `/rider/expui/general/noDevice.svg`, `/rider/expui/general/noDevice@20x20.svg`
+  - `emblems/downgrade`: `/rider/nuget/downgrade.svg`
+  - `emblems/upgrade`: `/rider/nuget/upgrade.svg`, `/rider/expui/nuget/upgrade.svg`, `/rider/nuget/upgradeAvailable.svg`, `/rider/expui/nuget/upgradeAvailable.svg`
+  - `mime/class-file`: `/rider/fileTemplates/mvcView.svg`
+  - `mime/cpp`: `/rider/fileTypes/cpp.svg`, `/icons/cppLanguages/cpp.svg`, `/rider/expui/fileTypes/cpp.svg`, `/icons/cppLanguages/expui/cpp.svg`, `/rider/runConfigurations/cpp.svg`, `/rider/expui/runConfigurations/cpp.svg`
+  - `mime/file`: `/rider/inspections/issueGroupFile.svg`, `/rider/expui/inspections/issueGroupFile.svg`
+  - `mime/razor-file`: `/rider/fileTemplates/razorView.svg`
+  - `mime/xml`: `/rider/fileTypes/axml.svg`, `/rider/expui/fileTypes/axml.svg`
+  - `objects/gears`: `/rider/inspections/TargetFramework.svg`, `/rider/expui/inspections/TargetFramework.svg`
+  - `objects/pencils`: `/rider/pencils/Pencils0Pressed.svg`, `/rider/expui/pencils/Pencils0Pressed.svg`
+  - `objects/pencils-off`: `/rider/pencils/Pencils0Regular.svg`, `/rider/expui/pencils/Pencils0Regular.svg`
+  - `objects/pencils-selected`: `/rider/pencils/Pencils1Pressed.svg`, `/rider/expui/pencils/Pencils1Pressed.svg`
+  - `objects/pencils-selected-off`: `/rider/pencils/Pencils1Regular.svg`, `/rider/expui/pencils/Pencils1Regular.svg`
+  - `places/folder-filter`: `/rider/nodes/FolderFilter.svg`, `/rider/expui/nodes/FolderFilter.svg`
+  - `places/folder-git`: `/rider/fileTypes/folderGit.svg`, `/unityIcons/Explorer/FolderGit.svg`, `/rider/expui/fileTypes/folderGit.svg`, `/expui/unityIcons/Explorer/FolderGit.svg`
+  - `places/folder-important`: `/rider/inspections/issueGroupCategory.svg`, `/rider/expui/inspections/issueGroupCategory.svg`, `/rider/inspections/issueGroupType.svg`, `/rider/expui/inspections/issueGroupType.svg`
+  - `places/folder-project`: `/rider/inspections/issueGroupSolutionFolder.svg`, `/rider/expui/inspections/issueGroupSolutionFolder.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D39, Rider 3 of 6: 22 icons, 69 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

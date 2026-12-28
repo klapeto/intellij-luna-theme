@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/uml/association.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="nodes-blur" x="-0.0986" y="-0.2886" width="1.1972" height="1.5772">
+   <feGaussianBlur stdDeviation="0.6163" />
+  </filter>
+  <linearGradient id="nodes21-linearGradient7">
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="0" id="nodes21-stop6" />
+   <stop style="stop-color:#666699;stop-opacity:1" offset="1" id="nodes21-stop7" />
+  </linearGradient>
+  <linearGradient id="nodes21-linearGradient5">
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="nodes21-stop4" />
+   <stop style="stop-color:#003399;stop-opacity:1" offset="1" id="nodes21-stop5" />
+  </linearGradient>
+  <linearGradient id="nodes21-linearGradient3">
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="0" id="nodes21-stop1" />
+   <stop id="nodes21-stop2" offset="0.5" style="stop-color:#0099ff;stop-opacity:1" />
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="1" id="nodes21-stop3" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(1.9028657,0,0,1.9028657,-273.35245,-272.09705)" xlink:href="#nodes21-linearGradient5" id="nodes21-linearGradient980" x1="151.61974" y1="153.6647" x2="156.42662" y2="158.32126" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#nodes21-linearGradient3" id="nodes21-radialGradient990" cx="153.03362" cy="154.3755" fx="153.03362" fy="154.3755" r="4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.4915036,1.4725769,-1.3369103,1.3540933,-4.2180785,-411.64167)" />
+  <linearGradient gradientTransform="matrix(1.9028657,0,0,1.9028657,-273.07303,-272.34705)" xlink:href="#nodes21-linearGradient7" id="nodes21-linearGradient1158" x1="155.0677" y1="156" x2="166.16594" y2="156" gradientUnits="userSpaceOnUse" />
+  <radialGradient xlink:href="#nodes21-linearGradient3" id="nodes21-radialGradient990-2" cx="153.03362" cy="154.3755" fx="153.03362" fy="154.3755" r="4" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.4915036,1.4725769,-1.3369103,1.3540933,24.281915,-411.64167)" />
+  <linearGradient xlink:href="#nodes21-linearGradient5" id="nodes21-linearGradient8" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.9028657,0,0,1.9028657,-244.85245,-272.09705)" x1="151.61974" y1="153.6647" x2="156.42662" y2="158.32126" />
+ </defs>
+ <g id="nodes-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#nodes-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.34851,0.34851) translate(-21.5200,-24.7200)">
+   <g transform="translate(-12.567709)">
+    <path d="m 22,22.5 v 4 h 21.90625 v -4 z" style="fill:#000000" />
+    <circle cy="24.75" cx="19.817709" r="6.5" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    <circle cy="24.75" cx="48.317711" r="6.5" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="nodes">
+  <g transform="translate(7.5000,7.5000) scale(0.34851,0.34851) translate(-21.5200,-24.7200)">
+   <g id="nodes21-layer1" transform="translate(-12.567709)">
+    <path style="color:#000000;fill:url(#nodes21-linearGradient1158);stroke:none;stroke-opacity:1;-inkscape-stroke:none" d="m 22,22.5 v 4 h 21.90625 v -4 z" id="nodes21-path968" />
+    <circle cy="24.75" cx="19.817709" id="nodes21-path972" style="fill:url(#nodes21-radialGradient990);fill-opacity:1;fill-rule:evenodd;stroke:url(#nodes21-linearGradient980);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" r="6.5" />
+    <circle cy="24.75" cx="48.317711" id="nodes21-path972-9" style="fill:url(#nodes21-radialGradient990-2);fill-opacity:1;fill-rule:evenodd;stroke:url(#nodes21-linearGradient8);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" r="6.5" />
+   </g>
+  </g>
+ </g>
+</svg>
