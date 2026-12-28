@@ -31,6 +31,17 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — six class icons: no shadow under the lines — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "fix the class lines"
+- **Changed:** `actions/code/class-document`, `class-key`, `class-nested`, `class-reference`, `class-return`, `class-transfer`. The thin black lines have no outer shadow any more, as in the other class icons and as the rule for lines beside solid objects says. The tiles and the signs keep theirs.
+- **Based on:** their `.16.svg` files in the sister, where the lines were marked first, see its log of the same day.
+- **Not changed:** `xml-node-class` and `database-class`, where the class is a small sign on a solid object.
+- **Mapped:** no change.
+- **Verification:** compared before and after at 16 and 32 px; side by side with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider. `icon_port.py` prints `HIDDEN SHADOW` for `class-return`; the side of its internal shadow is that of the sister's drawing and was not changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — refresh-arrows and its two variants: no shadow on the arrows — modified
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
