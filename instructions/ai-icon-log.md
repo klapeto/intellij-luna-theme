@@ -31,6 +31,50 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D107, Android Studio devices 1 of 3: 18 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D107"
+- **New designs, 10:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/car-cloud`, `cellphone-cloud`, `video-television-cloud`, `smartwatch-cloud`, `auth-sim-globe` and `glasses`, `objects/clock-run` and `hourglass-warning`, `actions/alignment/escape-direction-all-eye`, `actions/view/aspect-ratio`.
+- **From the sister, 8:** `devices/usb-drive`, `network-wireless-hotspot` and `auth-sim`, `actions/alignment/escape-direction-all`, `actions/window/view-grid`, `actions/draw/draw-rectangle-rounded`, `actions/transform/transform-scale`, `status/rotation/rotation-allowed`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under `network-wireless-hotspot`, which has none at 16 px in the sister, and under the refresh arrows of `rotation-allowed`; blurred internal shadow to the lower left under the objects in front.
+- **Choices:** the IDE marks remote devices with a cloud, or with the logo of Firebase or Google Cloud; logos are left out, so all have the cloud. AI glasses and XR headsets in the cloud are drawn as phones in the IDE, and here too.
+- **Mapped:**
+  - `actions/alignment/escape-direction-all`: `/studio/icons/device-configuration/navigation-method.svg`
+  - `actions/alignment/escape-direction-all-eye`: `/studio/icons/device-configuration/navigation-state.svg`
+  - `actions/debug/breakpoint`: `/studio/icons/avd/status-decorator-offline.svg`
+  - `actions/draw/draw-rectangle-rounded`: `/studio/icons/device-configuration/screen-roundness.svg`
+  - `actions/draw/tool-measure`: `/studio/icons/device-configuration/dimension.svg`
+  - `actions/network/connect`: `/icons/tool-calls/connection.svg`, `/studio/icons/avd/connection-generic.svg`, `/icons/agents-core/tool-calls/connection.svg`
+  - `actions/object/object-height`: `/studio/icons/device-configuration/screen-height.svg`
+  - `actions/text/format-text-direction-rtl`: `/studio/icons/device-configuration/layout-direction.svg`
+  - `actions/transform/transform-scale`: `/studio/icons/device-configuration/screen-size.svg`
+  - `actions/view/aspect-ratio`: `/studio/icons/device-configuration/screen-ratio.svg`
+  - `actions/window/view-grid`: `/studio/icons/device-configuration/density.svg`
+  - `devices/auth-sim`: `/studio/icons/device-configuration/network-code.svg`
+  - `devices/auth-sim-globe`: `/studio/icons/device-configuration/country-code.svg`
+  - `devices/car-cloud`: `/oem-labs-assets-offline/google/car.svg`, `/studio/icons/device-explorer/firebase-device-car.svg`, `/oem-labs-assets-offline/unknown/car.svg`, `/studio/icons/device-explorer/oem-lab-device-car.svg`, `/oem-labs-assets-offline/google_cloud/car.svg`, `/studio/icons/device-explorer/gc-device-car.svg`
+  - `devices/cellphone-cloud`: `/oem-labs-assets-offline/google/phone.svg`, `/studio/icons/device-explorer/firebase-device-phone.svg`, `/oem-labs-assets-offline/unknown/phone.svg`, `/oem-labs-assets-offline/google/ai_glasses.svg`, `/oem-labs-assets-offline/google/xr_headset.svg`, `/oem-labs-assets-offline/unknown/ai_glasses.svg`, `/oem-labs-assets-offline/unknown/xr_headset.svg`, `/oem-labs-assets-offline/google_cloud/ai_glasses.svg`, `/oem-labs-assets-offline/google_cloud/xr_headset.svg`, `/studio/icons/device-explorer/oem-lab-device-phone.svg`, `/oem-labs-assets-offline/google_cloud/phone.svg`, `/studio/icons/device-explorer/gc-device-phone.svg`
+  - `devices/glasses`: `/studio/icons/avd/device-glass.svg`, `/studio/icons/device-explorer/physical-device-glass.svg`
+  - `devices/laptop`: `/studio/icons/avd/device-desktop.svg`
+  - `devices/monitor-blocked`: `/studio/icons/avd/stop-mirror.svg`
+  - `devices/monitor-cellphone`: `/studio/icons/avd/start-mirror.svg`
+  - `devices/network-wireless-hotspot`: `/studio/icons/avd/connection-wifi.svg`
+  - `devices/smartwatch-cloud`: `/oem-labs-assets-offline/google/wear.svg`, `/studio/icons/device-explorer/firebase-device-wear.svg`, `/oem-labs-assets-offline/unknown/wear.svg`, `/studio/icons/device-explorer/oem-lab-device-wear.svg`, `/oem-labs-assets-offline/google_cloud/wear.svg`, `/studio/icons/device-explorer/gc-device-wear.svg`
+  - `devices/tablet`: `/studio/icons/avd/device-tablet.svg`
+  - `devices/tablet-cellphone`: `/studio/icons/avd/device-mobile.svg`
+  - `devices/usb-drive`: `/studio/icons/avd/connection-usb.svg`
+  - `devices/video-television-cloud`: `/oem-labs-assets-offline/google/tv.svg`, `/studio/icons/device-explorer/firebase-device-tv.svg`, `/oem-labs-assets-offline/unknown/tv.svg`, `/studio/icons/device-explorer/oem-lab-device-tv.svg`, `/oem-labs-assets-offline/google_cloud/tv.svg`, `/studio/icons/device-explorer/gc-device-tv.svg`
+  - `objects/ball-axes`: `/icons/device-pose.svg`, `/studio/icons/emulator/menu/virtual_sensors.svg`
+  - `objects/ball-green`: `/studio/icons/avd/status-decorator-online.svg`
+  - `objects/clock-run`: `/studio/icons/avd/start-reservation.svg`
+  - `objects/hourglass`: `/studio/icons/avd/status-available-moderate.svg`
+  - `objects/hourglass-warning`: `/studio/icons/avd/status-available-low.svg`
+  - `status/rotation/rotation-allowed`: `/studio/icons/device-configuration/orientation.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D106, Android Studio editors 5 of 5: 13 icons, 49 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

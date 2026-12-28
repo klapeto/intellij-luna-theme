@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/auth-sim.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1824" y="-0.1231" width="1.3648" height="1.2462">
+   <feGaussianBlur stdDeviation="0.7695" />
+  </filter>
+  <linearGradient id="back21-linearGradient28">
+   <stop style="stop-color:#6666cc;stop-opacity:1" offset="0" id="back21-stop28" />
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="1" id="back21-stop29" />
+  </linearGradient>
+  <linearGradient id="back21-linearGradient13">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back21-stop13" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back21-stop14" />
+  </linearGradient>
+  <linearGradient id="back21-linearGradient11">
+   <stop style="stop-color:#9999ff;stop-opacity:1" offset="0" id="back21-stop11" />
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="1" id="back21-stop12" />
+  </linearGradient>
+  <linearGradient xlink:href="#back21-linearGradient11" id="back21-linearGradient12" x1="11.5" y1="5.5" x2="37.5" y2="36" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back21-linearGradient13" id="back21-linearGradient14" x1="15" y1="7.5" x2="33.475052" y2="24.943363" gradientUnits="userSpaceOnUse" gradientTransform="translate(-1.0000004,9.9999999)" />
+  <linearGradient xlink:href="#back21-linearGradient28" id="back21-linearGradient29" x1="10" y1="44" x2="10" y2="4" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="matrix(0.32164255,0,0,0.32164255,-0.10393821,0.09124225)">
+    <path d="m 32,0.5 -23,3 v 41 l 1,1 28.5,-8 V 4.5 L 34,1.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.52002;stroke-dasharray:none;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-layer1">
+   <g id="back21-g39" transform="matrix(0.32164255,0,0,0.32164255,-0.10393821,0.09124225)">
+    <path id="back21-path15" style="fill:#b1b1b1;fill-opacity:1;fill-rule:evenodd;stroke:#7b7b7b;stroke-width:1.52002;stroke-dasharray:none;stroke-opacity:1" d="m 32,0.5 -23,3 v 41 l 1,1 28.5,-8 V 4.5 L 34,1.5 Z" />
+    <path style="fill:url(#back21-linearGradient29);fill-rule:evenodd;stroke:none;stroke-width:0.5" d="m 34,1.5 -2,-1 -23,3 v 41 l 1,1 28.5,-41 z" id="back21-path3" />
+    <path style="fill:url(#back21-linearGradient12);fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-opacity:1" d="m 10,4.5 v 41 l 28.5,-8 v -33 l -5,-3 z" id="back21-path2" />
+    <path style="fill:url(#back21-linearGradient14);fill-rule:evenodd;stroke:#ff9933;stroke-width:1.01335;stroke-dasharray:none;stroke-opacity:1" d="M 13,41.220037 33.5,36 V 17.597379 L 29.748162,13.329012 13,16.5 Z" id="back21-path4" />
+    <path id="back21-path32" style="color:#000000;fill:#ff9933;fill-rule:evenodd;-inkscape-stroke:none" d="m 28.25,13.611328 -1.5,0.285156 v 6.517578 l -6.75,1.6875 v -6.927734 l -1.5,0.285156 v 7.017578 L 17.160156,22.8125 13,26.138672 v 1.921875 L 17.839844,24.1875 29.394531,21.298828 33.5,23.580078 V 21.865234 L 29.605469,19.701172 28.25,20.039062 Z M 33.5,25.554688 29.832031,29.636719 18.185547,32.476562 13,30.146484 v 1.644532 l 5.041016,2.263672 1.451172,-0.353516 L 19.5,39.5 h 0.255859 L 21,39.183594 20.992188,33.335938 27.25,31.810547 v 5.78125 l 1.5,-0.382813 V 31.444507 L 30.636719,30.984375 33.5,27.798828 Z" />
+   </g>
+  </g>
+ </g>
+</svg>

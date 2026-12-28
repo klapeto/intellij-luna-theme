@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/view/aspect-ratio.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1323" y="-0.1654" width="1.2646" height="1.3308">
+   <feGaussianBlur stdDeviation="0.8269" />
+  </filter>
+  <linearGradient id="back18-sc" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0.5" y="1.5" width="14" height="11" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-screen">
+   <rect x="0.5" y="1.5" width="14" height="11" style="fill:url(#back18-sc);stroke:#0066cc;stroke-width:1" />
+   <path d="M3 4 h1 v3 h-1 z M4 6 h1 v1 h-1 z M5 4 h1 v5 h-1 z M7 5 h1 v1 h-1 z M7 7 h1 v1 h-1 z M9 4 h3 v1 h-3 z M11 5 h1 v3 h-1 z M9.998999999999999 6 h1.001 v1 h-1.001 z M9 8 h3 v1 h-3 z" style="fill:#000000;stroke:none" />
+  </g>
+ </g>
+</svg>

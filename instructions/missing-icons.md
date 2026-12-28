@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1655 icons for 8233 IDE paths. The number of D designs is an upper limit: many
+Already done: 1673 icons for 8294 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -244,7 +244,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D104 (done) | Android Studio: layout, navigation and Compose editors (3 of 5) | 45 | 47 |
 | D105 (done) | Android Studio: layout, navigation and Compose editors (4 of 5) | 44 | 44 |
 | D106 (done) | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
-| D107 | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
+| D107 (done) | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
 | D108 | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
 | D109 | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
 | D110 | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
@@ -4391,37 +4391,37 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D107: Android Studio: devices and emulator (1 of 3)
 
-- [ ] `/icons/device-pose.svg`; also: `/studio/icons/emulator/menu/virtual_sensors.svg`
-- [ ] `/icons/tool-calls/connection.svg`; also: `/studio/icons/avd/connection-generic.svg`, `/icons/agents-core/tool-calls/connection.svg`
-- [ ] `/oem-labs-assets-offline/google/car.svg`; also: `/studio/icons/device-explorer/firebase-device-car.svg`; same name: `/oem-labs-assets-offline/unknown/car.svg`, `/studio/icons/device-explorer/oem-lab-device-car.svg`, `/oem-labs-assets-offline/google_cloud/car.svg`, `/studio/icons/device-explorer/gc-device-car.svg`; sister: applets/car
-- [ ] `/oem-labs-assets-offline/google/phone.svg`; also: `/studio/icons/device-explorer/firebase-device-phone.svg`; same name: `/oem-labs-assets-offline/unknown/phone.svg`, `/oem-labs-assets-offline/google/ai_glasses.svg`, `/oem-labs-assets-offline/google/xr_headset.svg`, `/oem-labs-assets-offline/unknown/ai_glasses.svg`, `/oem-labs-assets-offline/unknown/xr_headset.svg`, `/oem-labs-assets-offline/google_cloud/ai_glasses.svg`, `/oem-labs-assets-offline/google_cloud/xr_headset.svg`, `/studio/icons/device-explorer/oem-lab-device-phone.svg`, `/oem-labs-assets-offline/google_cloud/phone.svg`, `/studio/icons/device-explorer/gc-device-phone.svg`
-- [ ] `/oem-labs-assets-offline/google/tv.svg`; also: `/studio/icons/device-explorer/firebase-device-tv.svg`; same name: `/oem-labs-assets-offline/unknown/tv.svg`, `/studio/icons/device-explorer/oem-lab-device-tv.svg`, `/oem-labs-assets-offline/google_cloud/tv.svg`, `/studio/icons/device-explorer/gc-device-tv.svg`
-- [ ] `/oem-labs-assets-offline/google/wear.svg`; also: `/studio/icons/device-explorer/firebase-device-wear.svg`; same name: `/oem-labs-assets-offline/unknown/wear.svg`, `/studio/icons/device-explorer/oem-lab-device-wear.svg`, `/oem-labs-assets-offline/google_cloud/wear.svg`, `/studio/icons/device-explorer/gc-device-wear.svg`
-- [ ] `/studio/icons/avd/connection-usb.svg`
-- [ ] `/studio/icons/avd/connection-wifi.svg`
-- [ ] `/studio/icons/avd/device-desktop.svg`
-- [ ] `/studio/icons/avd/device-glass.svg`; also: `/studio/icons/device-explorer/physical-device-glass.svg`
-- [ ] `/studio/icons/avd/device-mobile.svg`
-- [ ] `/studio/icons/avd/device-tablet.svg`
-- [ ] `/studio/icons/avd/start-mirror.svg`
-- [ ] `/studio/icons/avd/start-reservation.svg`
-- [ ] `/studio/icons/avd/status-available-low.svg`
-- [ ] `/studio/icons/avd/status-available-moderate.svg`
-- [ ] `/studio/icons/avd/status-decorator-offline.svg`
-- [ ] `/studio/icons/avd/status-decorator-online.svg`
-- [ ] `/studio/icons/avd/stop-mirror.svg`
-- [ ] `/studio/icons/device-configuration/country-code.svg`
-- [ ] `/studio/icons/device-configuration/density.svg`
-- [ ] `/studio/icons/device-configuration/dimension.svg`
-- [ ] `/studio/icons/device-configuration/layout-direction.svg`
-- [ ] `/studio/icons/device-configuration/navigation-method.svg`
-- [ ] `/studio/icons/device-configuration/navigation-state.svg`
-- [ ] `/studio/icons/device-configuration/network-code.svg`
-- [ ] `/studio/icons/device-configuration/orientation.svg`
-- [ ] `/studio/icons/device-configuration/screen-height.svg`
-- [ ] `/studio/icons/device-configuration/screen-ratio.svg`
-- [ ] `/studio/icons/device-configuration/screen-roundness.svg`
-- [ ] `/studio/icons/device-configuration/screen-size.svg`
+- [x] `/icons/device-pose.svg`; also: `/studio/icons/emulator/menu/virtual_sensors.svg`
+- [x] `/icons/tool-calls/connection.svg`; also: `/studio/icons/avd/connection-generic.svg`, `/icons/agents-core/tool-calls/connection.svg`
+- [x] `/oem-labs-assets-offline/google/car.svg`; also: `/studio/icons/device-explorer/firebase-device-car.svg`; same name: `/oem-labs-assets-offline/unknown/car.svg`, `/studio/icons/device-explorer/oem-lab-device-car.svg`, `/oem-labs-assets-offline/google_cloud/car.svg`, `/studio/icons/device-explorer/gc-device-car.svg`; sister: applets/car
+- [x] `/oem-labs-assets-offline/google/phone.svg`; also: `/studio/icons/device-explorer/firebase-device-phone.svg`; same name: `/oem-labs-assets-offline/unknown/phone.svg`, `/oem-labs-assets-offline/google/ai_glasses.svg`, `/oem-labs-assets-offline/google/xr_headset.svg`, `/oem-labs-assets-offline/unknown/ai_glasses.svg`, `/oem-labs-assets-offline/unknown/xr_headset.svg`, `/oem-labs-assets-offline/google_cloud/ai_glasses.svg`, `/oem-labs-assets-offline/google_cloud/xr_headset.svg`, `/studio/icons/device-explorer/oem-lab-device-phone.svg`, `/oem-labs-assets-offline/google_cloud/phone.svg`, `/studio/icons/device-explorer/gc-device-phone.svg`
+- [x] `/oem-labs-assets-offline/google/tv.svg`; also: `/studio/icons/device-explorer/firebase-device-tv.svg`; same name: `/oem-labs-assets-offline/unknown/tv.svg`, `/studio/icons/device-explorer/oem-lab-device-tv.svg`, `/oem-labs-assets-offline/google_cloud/tv.svg`, `/studio/icons/device-explorer/gc-device-tv.svg`
+- [x] `/oem-labs-assets-offline/google/wear.svg`; also: `/studio/icons/device-explorer/firebase-device-wear.svg`; same name: `/oem-labs-assets-offline/unknown/wear.svg`, `/studio/icons/device-explorer/oem-lab-device-wear.svg`, `/oem-labs-assets-offline/google_cloud/wear.svg`, `/studio/icons/device-explorer/gc-device-wear.svg`
+- [x] `/studio/icons/avd/connection-usb.svg`
+- [x] `/studio/icons/avd/connection-wifi.svg`
+- [x] `/studio/icons/avd/device-desktop.svg`
+- [x] `/studio/icons/avd/device-glass.svg`; also: `/studio/icons/device-explorer/physical-device-glass.svg`
+- [x] `/studio/icons/avd/device-mobile.svg`
+- [x] `/studio/icons/avd/device-tablet.svg`
+- [x] `/studio/icons/avd/start-mirror.svg`
+- [x] `/studio/icons/avd/start-reservation.svg`
+- [x] `/studio/icons/avd/status-available-low.svg`
+- [x] `/studio/icons/avd/status-available-moderate.svg`
+- [x] `/studio/icons/avd/status-decorator-offline.svg`
+- [x] `/studio/icons/avd/status-decorator-online.svg`
+- [x] `/studio/icons/avd/stop-mirror.svg`
+- [x] `/studio/icons/device-configuration/country-code.svg`
+- [x] `/studio/icons/device-configuration/density.svg`
+- [x] `/studio/icons/device-configuration/dimension.svg`
+- [x] `/studio/icons/device-configuration/layout-direction.svg`
+- [x] `/studio/icons/device-configuration/navigation-method.svg`
+- [x] `/studio/icons/device-configuration/navigation-state.svg`
+- [x] `/studio/icons/device-configuration/network-code.svg`
+- [x] `/studio/icons/device-configuration/orientation.svg`
+- [x] `/studio/icons/device-configuration/screen-height.svg`
+- [x] `/studio/icons/device-configuration/screen-ratio.svg`
+- [x] `/studio/icons/device-configuration/screen-roundness.svg`
+- [x] `/studio/icons/device-configuration/screen-size.svg`
 
 ## D108: Android Studio: devices and emulator (2 of 3)
 

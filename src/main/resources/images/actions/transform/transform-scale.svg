@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/transform/transform-scale.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back25-shape-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M4.6 4.6 H41.4 V41.4 H4.6 z" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:6.13 3.07" />
+    <rect x="1.533" y="1.533" width="6.13" height="6.13" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <rect x="38.333" y="1.533" width="6.13" height="6.13" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <rect x="1.533" y="38.333" width="6.13" height="6.13" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <rect x="38.333" y="38.333" width="6.13" height="6.13" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+    <path d="M10.733 19.933 H26.067 V35.267 H10.733 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <g transform="rotate(45 31.2 14.8)">
+     <path d="M31.2 6.300000000000001 L38.2 14.3 H34.2 V23.3 H28.2 V14.3 H24.2 z" style="fill:#000000;stroke:#000000;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back25-shape">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M4.6 4.6 H41.4 V41.4 H4.6 z" style="stroke-dasharray:6.13 3.07;fill:none;stroke:#666666;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:butt" />
+    <rect x="1.533" y="1.533" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <rect x="38.333" y="1.533" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <rect x="1.533" y="38.333" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <rect x="38.333" y="38.333" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <path d="M10.733 19.933 H26.067 V35.267 H10.733 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <g transform="rotate(45 31.2 14.8)">
+     <path d="M31.2 6.300000000000001 L38.2 14.3 H34.2 V23.3 H28.2 V14.3 H24.2 z" style="fill:url(#back25-shape-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
