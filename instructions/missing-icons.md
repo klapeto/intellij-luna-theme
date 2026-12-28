@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 816 icons for 3346 IDE paths. The number of D designs is an upper limit: many
+Already done: 845 icons for 3425 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -119,7 +119,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D22 (done) | Code With Me | 35 | 62 |
 | D23 (done) | Databases (1 of 4) | 41 | 79 |
 | D24 (done) | Databases (2 of 4) | 43 | 69 |
-| D25 | Databases (3 of 4) | 42 | 79 |
+| D25 (done) | Databases (3 of 4) | 42 | 79 |
 | D26 | Databases (4 of 4) | 43 | 82 |
 | D27 | Terminal, web, markup and built-in tools (1 of 5) | 38 | 58 |
 | D28 | Terminal, web, markup and built-in tools (2 of 5) | 39 | 64 |
@@ -1116,48 +1116,48 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D25: Databases (3 of 4)
 
-- [ ] `/icons/level1_declared.svg`; also: `/icons/expui/levelOneDeclared.svg`
-- [ ] `/icons/level1_details.svg`; also: `/icons/expui/levelOneDetails.svg`
-- [ ] `/icons/level1_inherited.svg`; also: `/icons/expui/levelOneInherited.svg`
-- [ ] `/icons/level2.svg` (12×16)
-- [ ] `/icons/level2_declared.svg`; also: `/icons/expui/levelTwoDeclared.svg`
-- [ ] `/icons/level2_details.svg`; also: `/icons/expui/levelTwoDetails.svg`
-- [ ] `/icons/level2_inherited.svg`; also: `/icons/expui/levelTwoInherited.svg`
-- [ ] `/icons/level3.svg` (12×16)
-- [ ] `/icons/level3_declared.svg`; also: `/icons/expui/levelThreeDeclared.svg`
-- [ ] `/icons/level3_details.svg`; also: `/icons/expui/levelThreeDetails.svg`
-- [ ] `/icons/level3_inherited.svg`; also: `/icons/expui/levelThreeInherited.svg`
-- [ ] `/icons/levelAuto.svg`; also: `/icons/expui/levelAuto.svg`
-- [ ] `/icons/levelAutoInherited.svg`; also: `/icons/expui/levelAutoInherited.svg`
-- [ ] `/icons/levelZeroDetails.svg`
-- [ ] `/icons/listKey.svg`; also: `/icons/expui/listKey.svg`
-- [ ] `/icons/locked.svg` **[overlay]**; also: `/icons/expui/locked.svg`
-- [ ] `/icons/lockUltimate.svg`; also: `/icons/expui/lockUltimate.svg`
-- [ ] `/icons/expui/logOverlap.svg`
-- [ ] `/icons/macro.svg`; also: `/icons/expui/macro.svg`
-- [ ] `/icons/manageDataSources.svg`; also: `/icons/expui/manageDataSources.svg`
-- [ ] `/icons/materializedLog.svg`; also: `/icons/expui/materializedLog.svg`
-- [ ] `/icons/materializedView.svg`; also: `/icons/expui/materializedView.svg`
-- [ ] `/icons/mongoFieldGoldKey.svg`; also: `/icons/expui/mongoFieldGoldKey.svg`
-- [ ] `/icons/expui/objectTypeAttribute.svg`
-- [ ] `/icons/operator.svg`; also: `/icons/expui/operator.svg`
-- [ ] `/icons/operatorClass.svg`; also: `/icons/expui/operatorClass.svg`
-- [ ] `/icons/operatorFamily.svg`; also: `/icons/expui/operatorFamily.svg`
-- [ ] `/icons/expui/partionTable.svg`
-- [ ] `/icons/partition.svg`; also: `/icons/expui/partition.svg`
-- [ ] `/icons/expui/postgresCast.svg`
-- [ ] `/icons/previewChanges.svg`; also: `/icons/expui/previewChanges.svg`
-- [ ] `/icons/procedure.svg`; also: `/icons/expui/procedure.svg`, `/icons/codeAssistantPropertyOptional.svg`, `/icons/expui/codeAssistantPropertyOptional.svg`
-- [ ] `/icons/procedureRun.svg`; also: `/icons/expui/procedureRun.svg`
-- [ ] `/icons/procGroup.svg`; also: `/icons/expui/procedureGroup.svg`
-- [ ] `/icons/projection.svg`; also: `/icons/expui/projection.svg`
-- [ ] `/icons/refreshMaterializedView.svg`; also: `/icons/expui/refreshMaterializedView.svg`
-- [ ] `/icons/remoteChanges.svg`; also: `/icons/expui/cloudService.svg`, `/icons/expui/remoteChanges.svg`
-- [ ] `/icons/role.svg`; also: `/icons/expui/role.svg`, `/icons/newui/role.svg`
-- [ ] `/icons/expui/roleWarehouseSwitcher.svg`
-- [ ] `/icons/routine.svg`; also: `/icons/expui/routine.svg`
-- [ ] `/icons/runDatabaseScript.svg`; also: `/icons/expui/runDatabaseScript.svg`
-- [ ] `/icons/runHistoryBlue.svg`
+- [x] `/icons/level1_declared.svg`; also: `/icons/expui/levelOneDeclared.svg`
+- [x] `/icons/level1_details.svg`; also: `/icons/expui/levelOneDetails.svg`
+- [x] `/icons/level1_inherited.svg`; also: `/icons/expui/levelOneInherited.svg`
+- [x] `/icons/level2.svg` (12×16)
+- [x] `/icons/level2_declared.svg`; also: `/icons/expui/levelTwoDeclared.svg`
+- [x] `/icons/level2_details.svg`; also: `/icons/expui/levelTwoDetails.svg`
+- [x] `/icons/level2_inherited.svg`; also: `/icons/expui/levelTwoInherited.svg`
+- [x] `/icons/level3.svg` (12×16)
+- [x] `/icons/level3_declared.svg`; also: `/icons/expui/levelThreeDeclared.svg`
+- [x] `/icons/level3_details.svg`; also: `/icons/expui/levelThreeDetails.svg`
+- [x] `/icons/level3_inherited.svg`; also: `/icons/expui/levelThreeInherited.svg`
+- [x] `/icons/levelAuto.svg`; also: `/icons/expui/levelAuto.svg`
+- [x] `/icons/levelAutoInherited.svg`; also: `/icons/expui/levelAutoInherited.svg`
+- [x] `/icons/levelZeroDetails.svg`
+- [x] `/icons/listKey.svg`; also: `/icons/expui/listKey.svg`
+- [x] `/icons/locked.svg` **[overlay]**; also: `/icons/expui/locked.svg`
+- [x] `/icons/lockUltimate.svg`; also: `/icons/expui/lockUltimate.svg`
+- [x] `/icons/expui/logOverlap.svg`
+- [x] `/icons/macro.svg`; also: `/icons/expui/macro.svg`
+- [x] `/icons/manageDataSources.svg`; also: `/icons/expui/manageDataSources.svg`
+- [x] `/icons/materializedLog.svg`; also: `/icons/expui/materializedLog.svg`
+- [x] `/icons/materializedView.svg`; also: `/icons/expui/materializedView.svg`
+- [x] `/icons/mongoFieldGoldKey.svg`; also: `/icons/expui/mongoFieldGoldKey.svg`
+- [x] `/icons/expui/objectTypeAttribute.svg`
+- [x] `/icons/operator.svg`; also: `/icons/expui/operator.svg`
+- [x] `/icons/operatorClass.svg`; also: `/icons/expui/operatorClass.svg`
+- [x] `/icons/operatorFamily.svg`; also: `/icons/expui/operatorFamily.svg`
+- [x] `/icons/expui/partionTable.svg`
+- [x] `/icons/partition.svg`; also: `/icons/expui/partition.svg`
+- [x] `/icons/expui/postgresCast.svg`
+- [x] `/icons/previewChanges.svg`; also: `/icons/expui/previewChanges.svg`
+- [x] `/icons/procedure.svg`; also: `/icons/expui/procedure.svg`, `/icons/codeAssistantPropertyOptional.svg`, `/icons/expui/codeAssistantPropertyOptional.svg`
+- [x] `/icons/procedureRun.svg`; also: `/icons/expui/procedureRun.svg`
+- [x] `/icons/procGroup.svg`; also: `/icons/expui/procedureGroup.svg`
+- [x] `/icons/projection.svg`; also: `/icons/expui/projection.svg`
+- [x] `/icons/refreshMaterializedView.svg`; also: `/icons/expui/refreshMaterializedView.svg`
+- [x] `/icons/remoteChanges.svg`; also: `/icons/expui/cloudService.svg`, `/icons/expui/remoteChanges.svg`
+- [x] `/icons/role.svg`; also: `/icons/expui/role.svg`, `/icons/newui/role.svg`
+- [x] `/icons/expui/roleWarehouseSwitcher.svg`
+- [x] `/icons/routine.svg`; also: `/icons/expui/routine.svg`
+- [x] `/icons/runDatabaseScript.svg`; also: `/icons/expui/runDatabaseScript.svg`
+- [x] `/icons/runHistoryBlue.svg`
 
 ## D26: Databases (4 of 4)
 

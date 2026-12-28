@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/table/table-partition.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back7-table29-linearGradient34105">
+   <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="back7-table29-stop34101" />
+   <stop style="stop-color:#b4e2ff;stop-opacity:1" offset="1" id="back7-table29-stop34103" />
+  </linearGradient>
+  <linearGradient id="back7-table29-linearGradient20111">
+   <stop style="stop-color:#0083d7;stop-opacity:1" offset="0" id="back7-table29-stop20107" />
+   <stop style="stop-color:#003399;stop-opacity:1" offset="1" id="back7-table29-stop20109" />
+  </linearGradient>
+  <linearGradient id="back7-table29-linearGradient13415">
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="0" id="back7-table29-stop13411" />
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="1" id="back7-table29-stop13413" />
+  </linearGradient>
+  <linearGradient id="back7-table29-linearGradient1388">
+   <stop style="stop-color:#0099ff;stop-opacity:1" offset="0" id="back7-table29-stop1384" />
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="1" id="back7-table29-stop1386" />
+  </linearGradient>
+  <linearGradient xlink:href="#back7-table29-linearGradient1388" id="back7-table29-linearGradient1390" x1="19.567709" y1="7" x2="32.443821" y2="6.9972224" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back7-table29-linearGradient13415" id="back7-table29-linearGradient13417" x1="20.567709" y1="6.5" x2="32.342709" y2="6.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back7-table29-linearGradient20111" id="back7-table29-linearGradient20113" x1="19.857172" y1="8.863759" x2="32.443821" y2="16.130278" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back7-table29-linearGradient34105" id="back7-table29-linearGradient34107" x1="21.174728" y1="8.4245739" x2="31.994652" y2="16.130278" gradientUnits="userSpaceOnUse" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 19.527 5.022 L 19.527 8.315 L 19.527 16.221 L 32.484 16.221 L 32.484 6.777 L 32.484 5.022 L 19.527 5.022 z " transform="translate(6.5000,5.6200) scale(0.87996,0.87996) translate(-7.4933,-7.5067) translate(-12.567709) matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" />
+  </clipPath>
+  <linearGradient id="front8-chart30-linearGradient80612">
+   <stop style="stop-color:#4a44b5;stop-opacity:1;" offset="0" id="front8-chart30-stop80608" />
+   <stop style="stop-color:#6160c5;stop-opacity:1" offset="1" id="front8-chart30-stop80610" />
+  </linearGradient>
+  <linearGradient id="front8-chart30-linearGradient46400">
+   <stop style="stop-color:#6666cc;stop-opacity:1" offset="0" id="front8-chart30-stop46396" />
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="1" id="front8-chart30-stop46398" />
+  </linearGradient>
+  <linearGradient id="front8-chart30-linearGradient24015">
+   <stop style="stop-color:#d5dff5;stop-opacity:1" offset="0" id="front8-chart30-stop24011" />
+   <stop style="stop-color:#a4a6fd;stop-opacity:1" offset="0.5" id="front8-chart30-stop24125" />
+   <stop style="stop-color:#5555b3;stop-opacity:1" offset="1" id="front8-chart30-stop24013" />
+  </linearGradient>
+  <linearGradient id="front8-chart30-linearGradient2623">
+   <stop style="stop-color:#0066cc;stop-opacity:1" offset="0" id="front8-chart30-stop2619" />
+   <stop style="stop-color:#99ccff;stop-opacity:1" offset="1" id="front8-chart30-stop2621" />
+  </linearGradient>
+  <linearGradient xlink:href="#front8-chart30-linearGradient2623" id="front8-chart30-linearGradient2625" x1="-88.432289" y1="5" x2="-88.432289" y2="18" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front8-chart30-linearGradient24015" id="front8-chart30-linearGradient24017" x1="-103.93326" y1="32" x2="-64.932289" y2="32" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front8-chart30-linearGradient46400" id="front8-chart30-linearGradient46402" x1="84.432289" y1="7.3047762" x2="84.432289" y2="37.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front8-chart30-linearGradient80612" id="front8-chart30-linearGradient80614" x1="-93.10762" y1="35.094875" x2="-93.10762" y2="9.6877928" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,5.6200) scale(0.87996,0.87996) translate(-7.4933,-7.5067)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="stroke-width:0.65877773;stroke-dasharray:none">
+       <rect width="12.297184" x="19.857172" y="7.1070185" height="8.7837029" style="fill:#000000;stroke:#000000;stroke-width:0.65877773;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+       <rect width="12.297184" height="2.6351111" x="19.857172" y="5.3502779" style="fill:#000000;stroke:#000000;stroke-width:0.65877773;stroke-linejoin:miter;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.5000,11.0675) scale(0.59947,0.59947) translate(-7.5067,-7.5467)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.33333333,0,0,0.33333333,48.878483,-0.24281169)">
+       <g>
+        <g>
+         <path d="M -92.103516,6.5117188 -97,22 h -19.5 v 4 c -0.10745,8.835903 8.73045,16 19.5,16 10.769553,0 19.5,-7.163444 19.5,-16 v -4 h -0.002 A 19.5,16 0 0 0 -92.103516,6.5117188 Z" transform="translate(12.567709)" style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back7-table">
+   <g transform="translate(6.5000,5.6200) scale(0.87996,0.87996) translate(-7.4933,-7.5067)">
+    <g transform="translate(-12.567709)" id="back7-table29-layer1">
+     <g id="back7-table29-g34295" transform="matrix(1.138472,0,0,1.138472,-9.5391255,-4.5911417)" style="stroke-width:0.65877773;stroke-miterlimit:4;stroke-dasharray:none">
+      <rect style="fill:url(#back7-table29-linearGradient34107);fill-opacity:1;fill-rule:evenodd;stroke:url(#back7-table29-linearGradient20113);stroke-width:0.65877773;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back7-table29-rect931" width="12.297184" x="19.857172" y="7.1070185" height="8.7837029" />
+      <rect style="fill:url(#back7-table29-linearGradient13417);fill-opacity:1;fill-rule:evenodd;stroke:url(#back7-table29-linearGradient1390);stroke-width:0.65877773;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back7-table29-rect1302" width="12.297184" height="2.6351111" x="19.857172" y="5.3502779" />
+     </g>
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 16.067709,5 v 8" id="back7-table29-path34456-3" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 20.067709,5 v 8" id="back7-table29-path34456-3-6" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 24.067709,5 v 8" id="back7-table29-path34456-3-2" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,7.5 h 13" id="back7-table29-path34456-3-5" />
+     <path style="fill:none;stroke:#0083d7;stroke-width:0.75;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.567709,10.5 h 13" id="back7-table29-path34456-3-5-3" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M -100.817 3.727 C -106.994 3.742 -112.149 5.94 -115.762 8.985 C -119.375 12.03 -121.5 15.92 -121.5 19.502 L -121.5 23.001 A 1 1 0 0 0 -120.503 23.998 L -117.502 23.998 L -117.502 25.992 C -117.618 35.501 -108.209 43 -96.996 43 C -85.783 43 -76.499 35.497 -76.499 26.002 L -76.499 22.004 L -76.499 21.995 C -76.499 14.157 -82.926 7.444 -91.894 5.535 A 1 1 0 0 0 -93.057 6.209 L -97.729 20.998 L -99.361 20.998 L -96.038 9.787 A 1 1 0 0 0 -95.999 9.503 L -95.999 4.997 A 1 1 0 0 0 -96.859 4.01 C -98.218 3.816 -99.539 3.723 -100.817 3.727 z " transform="translate(0.5,0.4) translate(10.5000,11.0675) scale(0.59947,0.59947) translate(-7.5067,-7.5467) translate(-12.567709) matrix(0.33333333,0,0,0.33333333,48.878483,-0.24281169) translate(12.567709)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front8-chart">
+   <g transform="translate(10.5000,11.0675) scale(0.59947,0.59947) translate(-7.5067,-7.5467)">
+    <g id="front8-chart30-layer1" transform="translate(-12.567709)">
+     <g id="front8-chart30-g110276" transform="matrix(0.33333333,0,0,0.33333333,48.878483,-0.24281169)">
+      <g id="front8-chart30-g101553">
+       <path id="front8-chart30-path90437" style="fill:#005fc5;fill-opacity:1;stroke:#003399;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M -100.81445,4.7285156 C -112.69748,4.758606 -120.5,13.15625 -120.5,19.5 V 23 H -101 L -97,9.5 V 5 c -1.3125,-0.1875 -2.585175,-0.2745972 -3.81445,-0.2714844 z" transform="translate(12.567709)" />
+       <g id="front8-chart30-g63182">
+        <path style="opacity:1;fill:#0066cc;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -107.93229,19.5 V 23 h 19.499999 l 4,-13.5 V 5 Z" id="front8-chart30-path2271" />
+        <path style="opacity:1;fill:url(#front8-chart30-linearGradient2625);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -107.93229,19.5 h 18.999999 l 4.5,-14.5 c -14,-2 -23.499999,7.5 -23.499999,14.5 z" id="front8-chart30-path2103" />
+       </g>
+      </g>
+      <g id="front8-chart30-g101560">
+       <g id="front8-chart30-g63285">
+        <path id="front8-chart30-path63840" style="fill:#6c6cd2;fill-opacity:1;fill-rule:evenodd;stroke:url(#front8-chart30-linearGradient80614);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="M -92.103516,6.5117188 -97,22 h -19.5 v 4 c -0.10745,8.835903 8.73045,16 19.5,16 10.769553,0 19.5,-7.163444 19.5,-16 v -4 h -0.002 A 19.5,16 0 0 0 -92.103516,6.5117188 Z" transform="translate(12.567709)" />
+        <g id="front8-chart30-g63789">
+         <path id="front8-chart30-ellipse1454" style="opacity:1;fill:url(#front8-chart30-linearGradient24017);fill-opacity:1;fill-rule:evenodd;stroke-width:11.472;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m -64.932291,26 c 0,8.836556 -8.730447,16 -19.5,16 -10.769553,0 -19.607449,-7.164097 -19.499999,-16 v -4 h 38.999999 z" />
+         <path id="front8-chart30-path1117" style="opacity:1;fill:url(#front8-chart30-linearGradient46402);fill-rule:evenodd;stroke-width:11.472;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" transform="scale(-1,1)" d="M 103.93229,22 A 19.5,16 0 0 1 86.080041,37.942776 19.5,16 0 0 1 65.21076,24.694333 19.5,16 0 0 1 79.536094,6.5125673 L 84.432289,22 Z" />
+        </g>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

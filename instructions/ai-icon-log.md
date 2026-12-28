@@ -31,6 +31,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D25, databases: 29 icons, 79 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D25"
+- **New designs, 28:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: 10 `status/level/level-*`, `actions/code/array-key`, `code-context-key`, `operator`, `operator-class`, `operator-family`, `procedure`, `type-cast`, `actions/table/table-camera`, `table-camera-refresh`, `table-partition`, `table-projection`, `actions/view/view-upload`, `actions/user/user-key`, `mime/document-camera`, `objects/database-tools`, `database-run`, `factory-user`, `places/folder-function`.
+- **Corner mark, 1:** `emblems/document-mark`, at the upper left like the IDE's, for overlapping logs.
+- **Based on:** each SVG names its source.
+- **Gauges:** the fill is the level (empty, a little, half, full), three dots mean automatic. Blue is declared, yellow details, grey inherited or plain, so grey stands for both.
+- **Shadows:** none under brackets, braces and the lines of `operator-class`. Blurred internal shadow under an object in front, crisp blue on the page of `document-camera`.
+- **Choices:** materialized is a camera, because it is a snapshot; a macro is the `script`, a role a user with a key, a warehouse the factory. A routine shows the normal method cube and "run procedure" the same picture as "run function". `codeAssistantPropertyOptional` shares the IDE's picture of a procedure but means a property, so it shows `property`.
+- **Mapped:**
+  - `actions/clock/history`: `/icons/runHistoryBlue.svg`
+  - `actions/code/array-key`: `/icons/listKey.svg`, `/icons/expui/listKey.svg`
+  - `actions/code/code-context-key`: `/icons/mongoFieldGoldKey.svg`, `/icons/expui/mongoFieldGoldKey.svg`
+  - `actions/code/function`: `/icons/routine.svg`, `/icons/expui/routine.svg`
+  - `actions/code/function-run`: `/icons/procedureRun.svg`, `/icons/expui/procedureRun.svg`
+  - `actions/code/operator`: `/icons/operator.svg`, `/icons/expui/operator.svg`
+  - `actions/code/operator-class`: `/icons/operatorClass.svg`, `/icons/expui/operatorClass.svg`
+  - `actions/code/operator-family`: `/icons/operatorFamily.svg`, `/icons/expui/operatorFamily.svg`
+  - `actions/code/procedure`: `/icons/procedure.svg`, `/icons/expui/procedure.svg`
+  - `actions/code/property`: `/icons/codeAssistantPropertyOptional.svg`, `/icons/expui/codeAssistantPropertyOptional.svg`
+  - `actions/code/type-cast`: `/icons/expui/postgresCast.svg`
+  - `actions/code/variable`: `/icons/expui/objectTypeAttribute.svg`
+  - `actions/security/lock`: `/icons/lockUltimate.svg`, `/icons/expui/lockUltimate.svg`
+  - `actions/table/table-camera`: `/icons/materializedView.svg`, `/icons/expui/materializedView.svg`
+  - `actions/table/table-camera-refresh`: `/icons/refreshMaterializedView.svg`, `/icons/expui/refreshMaterializedView.svg`
+  - `actions/table/table-partition`: `/icons/expui/partionTable.svg`
+  - `actions/table/table-projection`: `/icons/projection.svg`, `/icons/expui/projection.svg`
+  - `actions/user/user-key`: `/icons/role.svg`, `/icons/expui/role.svg`, `/icons/newui/role.svg`
+  - `actions/view/view-upload`: `/icons/previewChanges.svg`, `/icons/expui/previewChanges.svg`
+  - `emblems/document-mark`: `/icons/expui/logOverlap.svg`
+  - `emblems/lock-mark`: `/icons/locked.svg`, `/icons/expui/locked.svg`
+  - `mime/document-camera`: `/icons/materializedLog.svg`, `/icons/expui/materializedLog.svg`
+  - `network/cloud`: `/icons/remoteChanges.svg`, `/icons/expui/cloudService.svg`, `/icons/expui/remoteChanges.svg`
+  - `objects/chart/pie`: `/icons/partition.svg`, `/icons/expui/partition.svg`
+  - `objects/database-run`: `/icons/runDatabaseScript.svg`, `/icons/expui/runDatabaseScript.svg`
+  - `objects/database-tools`: `/icons/manageDataSources.svg`, `/icons/expui/manageDataSources.svg`
+  - `objects/factory-user`: `/icons/expui/roleWarehouseSwitcher.svg`
+  - `objects/script`: `/icons/macro.svg`, `/icons/expui/macro.svg`
+  - `places/folder-function`: `/icons/procGroup.svg`, `/icons/expui/procedureGroup.svg`
+  - `status/level/level-auto`: `/icons/levelAuto.svg`, `/icons/expui/levelAuto.svg`, `/icons/levelAutoInherited.svg`, `/icons/expui/levelAutoInherited.svg`
+  - `status/level/level-empty-red`: `/icons/levelZeroDetails.svg`
+  - `status/level/level-full`: `/icons/level3.svg`, `/icons/level3_inherited.svg`, `/icons/expui/levelThreeInherited.svg`
+  - `status/level/level-full-blue`: `/icons/level3_declared.svg`, `/icons/expui/levelThreeDeclared.svg`
+  - `status/level/level-full-yellow`: `/icons/level3_details.svg`, `/icons/expui/levelThreeDetails.svg`
+  - `status/level/level-half`: `/icons/level2.svg`, `/icons/level2_inherited.svg`, `/icons/expui/levelTwoInherited.svg`
+  - `status/level/level-half-blue`: `/icons/level2_declared.svg`, `/icons/expui/levelTwoDeclared.svg`
+  - `status/level/level-half-yellow`: `/icons/level2_details.svg`, `/icons/expui/levelTwoDetails.svg`
+  - `status/level/level-low`: `/icons/level1_inherited.svg`, `/icons/expui/levelOneInherited.svg`
+  - `status/level/level-low-blue`: `/icons/level1_declared.svg`, `/icons/expui/levelOneDeclared.svg`
+  - `status/level/level-low-yellow`: `/icons/level1_details.svg`, `/icons/expui/levelOneDetails.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D24, databases: 35 icons, 69 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
