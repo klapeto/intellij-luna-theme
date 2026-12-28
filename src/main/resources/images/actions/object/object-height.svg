@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/object/object-height.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back17-height-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#66c2ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0080e6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back17-height">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="5.5" y="0" width="35" height="3" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+    <rect x="5.5" y="43" width="35" height="3" rx="0" style="fill:#000000;stroke:none;stroke-width:0" />
+    <path d="M13.8 16.867 H32.2 V29.133 H13.8 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <g transform="rotate(0 23 9.7)">
+     <path d="M23 4.199999999999999 L31 10.799999999999999 H26 V15.2 H20 V10.799999999999999 H15 z" style="fill:url(#back17-height-h);stroke:#003399;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+    <g transform="rotate(180 23 36.3)">
+     <path d="M23 30.799999999999997 L31 37.4 H26 V41.8 H20 V37.4 H15 z" style="fill:url(#back17-height-h);stroke:#003399;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D106, Android Studio editors 5 of 5: 13 icons, 49 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D106"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/network/chain-vertical`, `chain-left`, `chain-right`, `chain-vertical-up`, `chain-vertical-down` and `chain-vertical-remove`, `actions/object/object-width-wrap` and `object-height-wrap`, `actions/tools/tools-off`.
+- **From the sister, 4:** `actions/object/object-height`, `actions/navigation/panel-fit-height`, `actions/transform/transform-browse`, `actions/draw/tool-measure`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under `object-height`, `panel-fit-height` and the two `-wrap` icons, like `object-width` in D105; blurred internal shadow to the lower left under the arrows and the cross.
+- **Choices:** a horizontal orientation shows columns and a vertical one rows, like the linear layouts of the palette, because that is how the children are laid out; the IDE's own two pictures are the other way round. The IDE draws tools on and off alike; here "off" is grey. The selected pan tool looks like the normal one.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-center`: `/studio/icons/layout-editor/toolbar/horizontal-center-aligned-constraint.svg`, `/studio/icons/layout-editor/toolbar/horizontal-center-aligned.svg`
+  - `actions/alignment/align-horizontal-right`: `/studio/icons/layout-editor/toolbar/right-aligned-constraint.svg`
+  - `actions/alignment/align-vertical-center`: `/studio/icons/layout-editor/toolbar/vertical-center-aligned-constraint.svg`, `/studio/icons/layout-editor/toolbar/vertical-center-aligned.svg`
+  - `actions/alignment/align-vertical-top`: `/studio/icons/layout-editor/toolbar/top-aligned-constraint.svg`, `/studio/icons/layout-editor/toolbar/top-aligned.svg`
+  - `actions/alignment/distribute-graph`: `/studio/icons/nav-editor/toolbar/auto-arrange.svg`
+  - `actions/draw/tool-measure`: `/studio/icons/layout-editor/toolbar/margin.svg`
+  - `actions/layout/fit-content`: `/studio/icons/layout-editor/toolbar/expand-to-fit.svg`
+  - `actions/layout/tiles-two`: `/studio/icons/layout-editor/toolbar/variants.svg`
+  - `actions/navigation/down-right`: `/studio/icons/nav-editor/tree/include-graph.svg`
+  - `actions/navigation/move-back`: `/studio/icons/nav-editor/properties/source.svg`
+  - `actions/navigation/move-forward`: `/studio/icons/nav-editor/toolbar/action.svg`, `/studio/icons/nav-editor/properties/action.svg`
+  - `actions/navigation/panel-fit-height`: `/studio/icons/layout-editor/toolbar/expand-vertical.svg`
+  - `actions/navigation/up-left`: `/studio/icons/nav-editor/properties/pop-action.svg`
+  - `actions/network/chain`: `/studio/icons/layout-editor/toolbar/insert-horiz-chain.svg`, `/studio/icons/nav-editor/toolbar/deeplink.svg`, `/studio/icons/nav-editor/properties/deeplink.svg`
+  - `actions/network/chain-left`: `/studio/icons/layout-editor/toolbar/move-left-horiz-chain.svg`
+  - `actions/network/chain-right`: `/studio/icons/layout-editor/toolbar/move-right-horiz-chain.svg`
+  - `actions/network/chain-vertical`: `/studio/icons/layout-editor/toolbar/insert-vert-chain.svg`
+  - `actions/network/chain-vertical-down`: `/studio/icons/layout-editor/toolbar/move-down-vert-chain.svg`
+  - `actions/network/chain-vertical-remove`: `/studio/icons/layout-editor/toolbar/remove-from-vert-chain.svg`
+  - `actions/network/chain-vertical-up`: `/studio/icons/layout-editor/toolbar/move-up-vert-chain.svg`
+  - `actions/network/remove-link`: `/studio/icons/layout-editor/toolbar/remove-from-horiz-chain.svg`
+  - `actions/object/object-columns`: `/studio/icons/layout-editor/toolbar/orient-horizontal.svg`
+  - `actions/object/object-height`: `/studio/icons/layout-editor/toolbar/match-parent-height.svg`
+  - `actions/object/object-height-wrap`: `/studio/icons/layout-editor/toolbar/wrap-height.svg`
+  - `actions/object/object-rows`: `/studio/icons/layout-editor/toolbar/orient-vertical.svg`
+  - `actions/object/object-width`: `/studio/icons/layout-editor/toolbar/match-parent-width.svg`
+  - `actions/object/object-width-wrap`: `/studio/icons/layout-editor/toolbar/wrap-width.svg`
+  - `actions/tools/tools-off`: `/studio/icons/layout-editor/toolbar/tools-attribute-off.svg`
+  - `actions/transform/transform-browse`: `/studio/icons/layout-editor/toolbar/pan-tool-selected.svg`, `/studio/icons/layout-editor/toolbar/pan-tool.svg`
+  - `actions/window/dialog-layers`: `/studio/icons/layout-editor/toolbar/view-mode.svg`
+  - `actions/window/window`: `/studio/icons/layout-editor/toolbar/normal-render.svg`, `/studio/icons/nav-editor/tree/activity.svg`
+  - `actions/window/window-focus`: `/studio/icons/layout-editor/toolbar/viewport-render.svg`
+  - `actions/window/window-new`: `/studio/icons/nav-editor/toolbar/add-destination.svg`
+  - `actions/window/window-pane-top`: `/studio/icons/nav-editor/tree/fragment.svg`, `/studio/icons/layout-editor/palette/fragment.svg`
+  - `actions/window/window-stack`: `/studio/icons/nav-editor/tree/nested-graph.svg`, `/studio/icons/nav-editor/toolbar/nested-graph.svg`
+  - `objects/tools`: `/studio/icons/layout-editor/toolbar/tools-attribute-on.svg`
+  - `objects/wand`: `/studio/icons/layout-editor/toolbar/infer-constraints.svg`
+  - `places/home`: `/studio/icons/nav-editor/toolbar/assign-start.svg`
+  - `preferences/application-theme`: `/studio/icons/layout-editor/toolbar/theme-button.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D105, Android Studio editors 4 of 5: 21 icons, 44 mappings, 4 icons corrected — new, mapping, edit
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
