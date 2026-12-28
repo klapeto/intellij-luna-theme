@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 672 icons for 2951 IDE paths. The number of D designs is an upper limit: many
+Already done: 692 icons for 2983 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logo of Perforce | 1 |
 | Logo of Azure DevOps | 4 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
@@ -106,7 +107,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D15 (done) | Run, debug, test and profile (2 of 3) | 36 | 67 |
 | D16 (done) | Run, debug, test and profile (3 of 3) | 35 | 76 |
 | D17 (done) | Version control, diff and review (1 of 3) | 27 | 44 |
-| D18 | Version control, diff and review (2 of 3) | 31 | 33 |
+| D18 (done) | Version control, diff and review (2 of 3) | 30 | 32 |
 | D19 | Version control, diff and review (3 of 3) | 31 | 41 |
 | D20 | File types and languages (1 of 2) | 32 | 64 |
 | D21 | File types and languages (2 of 2) | 33 | 82 |
@@ -860,37 +861,36 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D18: Version control, diff and review (2 of 3)
 
-- [ ] `/icons/conflictc.svg`
-- [ ] `/icons/conflictcp.svg`
-- [ ] `/icons/conflictct.svg`
-- [ ] `/icons/conflictctp.svg`
-- [ ] `/icons/conflictp.svg`
-- [ ] `/icons/conflictt.svg`
-- [ ] `/icons/conflicttp.svg`
-- [ ] `/icons/deleteHovered.svg`
-- [ ] `/icons/incoming.svg`
-- [ ] `/icons/incomingLayer.svg`
-- [ ] `/icons/incomingOutgoing.svg`
-- [ ] `/icons/incomingOutgoingLayer.svg`
-- [ ] `/icons/Integrated.svg`
-- [ ] `/icons/MarkAsMerged.svg`
-- [ ] `/icons/MarkAsNotMerged.svg`
-- [ ] `/icons/new/incomingUpdate.svg`
-- [ ] `/icons/new/outgoingPush.svg`
-- [ ] `/icons/new/resolveContinue.svg`
-- [ ] `/icons/new/skipCommit.svg`
-- [ ] `/icons/Notintegrated.svg`
-- [ ] `/icons/outgoing.svg`
-- [ ] `/icons/outgoingLayer.svg`
-- [ ] `/icons/perforceP4.svg`
-- [ ] `/icons/previewDetailsLeft.svg`
-- [ ] `/icons/process/dots_1.svg`
-- [ ] `/icons/process/dots_2.svg`
-- [ ] `/icons/process/dots_3.svg`
-- [ ] `/icons/process/dots_4.svg`
-- [ ] `/icons/process/dots_5.svg`
-- [ ] `/icons/pullRequestClosed.svg`; also: `/icons/expui/pullRequestClosed.svg`
-- [ ] `/icons/pullRequestOpen.svg`; also: `/icons/expui/pullRequestOpen.svg`
+- [x] `/icons/conflictc.svg`
+- [x] `/icons/conflictcp.svg`
+- [x] `/icons/conflictct.svg`
+- [x] `/icons/conflictctp.svg`
+- [x] `/icons/conflictp.svg`
+- [x] `/icons/conflictt.svg`
+- [x] `/icons/conflicttp.svg`
+- [x] `/icons/deleteHovered.svg`
+- [x] `/icons/incoming.svg`
+- [x] `/icons/incomingLayer.svg`
+- [x] `/icons/incomingOutgoing.svg`
+- [x] `/icons/incomingOutgoingLayer.svg`
+- [x] `/icons/Integrated.svg`
+- [x] `/icons/MarkAsMerged.svg`
+- [x] `/icons/MarkAsNotMerged.svg`
+- [x] `/icons/new/incomingUpdate.svg`
+- [x] `/icons/new/outgoingPush.svg`
+- [x] `/icons/new/resolveContinue.svg`
+- [x] `/icons/new/skipCommit.svg`
+- [x] `/icons/Notintegrated.svg`
+- [x] `/icons/outgoing.svg`
+- [x] `/icons/outgoingLayer.svg`
+- [x] `/icons/previewDetailsLeft.svg`
+- [x] `/icons/process/dots_1.svg`
+- [x] `/icons/process/dots_2.svg`
+- [x] `/icons/process/dots_3.svg`
+- [x] `/icons/process/dots_4.svg`
+- [x] `/icons/process/dots_5.svg`
+- [x] `/icons/pullRequestClosed.svg`; also: `/icons/expui/pullRequestClosed.svg`
+- [x] `/icons/pullRequestOpen.svg`; also: `/icons/expui/pullRequestOpen.svg`
 
 ## D19: Version control, diff and review (3 of 3)
 

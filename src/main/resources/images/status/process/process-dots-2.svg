@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/status/process/process-dots-2.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <radialGradient id="back21-b0" cx="0.35" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#8ca3e8;stop-opacity:1" />
+   <stop offset="0.75" style="stop-color:#0033cc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0033cc;stop-opacity:1" />
+  </radialGradient>
+  <radialGradient id="back21-b1" cx="0.35" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#dde8f9;stop-opacity:1" />
+   <stop offset="0.75" style="stop-color:#b3ccf2;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3ccf2;stop-opacity:1" />
+  </radialGradient>
+  <radialGradient id="back21-b2" cx="0.35" cy="0.3" r="0.75">
+   <stop offset="0" style="stop-color:#dde8f9;stop-opacity:1" />
+   <stop offset="0.75" style="stop-color:#b3ccf2;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3ccf2;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back">
+  <g id="back21-balls">
+   <circle cx="2" cy="7.5" r="2" style="fill:url(#back21-b0);stroke:none" />
+   <circle cx="7.5" cy="7.5" r="2" style="fill:url(#back21-b1);stroke:none" />
+   <circle cx="13" cy="7.5" r="2" style="fill:url(#back21-b2);stroke:none" />
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, bottom-right -->
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/arrows-in-out.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="mark-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4670" />
+  </filter>
+  <linearGradient id="mark27-in5-arrow10-a" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="mark27-out6-a" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="mark-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#mark-blur)">
+  <g transform="translate(11.2500,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">
+   <g>
+    <g transform="translate(4.5000,4.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15734,0.15734) translate(-49.6667,-50.3333)">
+       <path d="M12 96 H64 A11 11 0 0 0 64 74 H42 L92 24 A11 11 0 0 0 76 8 L26 58 V36 A11 11 0 0 0 4 36 V88 A8 8 0 0 0 12 96 z" style="fill:#000000;stroke:#000000;stroke-width:6.3669;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <g transform="translate(10.5000,10.5000) scale(0.09153,0.09153) translate(-50.3333,-49.6667)">
+     <path d="M88 4 H36 A11 11 0 0 0 36 26 H58 L8 76 A11 11 0 0 0 24 92 L74 42 V64 A11 11 0 0 0 96 64 V12 A8 8 0 0 0 88 4 z" style="fill:#000000;stroke:#000000;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="mark">
+  <g transform="translate(11.2500,11.2500) scale(0.49956,0.49956) translate(-7.5067,-7.5067)">
+   <g id="mark27-in">
+    <g transform="translate(4.5000,4.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
+     <g id="mark27-in5-arrow">
+      <g transform="translate(7.5000,7.5000) scale(0.15734,0.15734) translate(-49.6667,-50.3333)">
+       <path d="M12 96 H64 A11 11 0 0 0 64 74 H42 L92 24 A11 11 0 0 0 76 8 L26 58 V36 A11 11 0 0 0 4 36 V88 A8 8 0 0 0 12 96 z" style="fill:url(#mark27-in5-arrow10-a);stroke:#003399;stroke-width:6.3669;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="mark27-out">
+    <g transform="translate(10.5000,10.5000) scale(0.09153,0.09153) translate(-50.3333,-49.6667)">
+     <path d="M88 4 H36 A11 11 0 0 0 36 26 H58 L8 76 A11 11 0 0 0 24 92 L74 42 V64 A11 11 0 0 0 96 64 V12 A8 8 0 0 0 88 4 z" style="fill:url(#mark27-out6-a);stroke:#006600;stroke-width:7;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

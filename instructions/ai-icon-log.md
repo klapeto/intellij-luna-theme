@@ -31,6 +31,48 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D18, conflicts, incoming and outgoing changes, merging: 20 icons, 32 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D18"
+- **New designs, 17:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/vcs/conflict-*` (7), `merge-check`, `merge-cancel`, `pull-request-closed`, `actions/navigation/up-right`, `arrows-in-out`, `status/process/process-dots-1` to `-5`.
+- **Corner marks, 3:** `emblems/down-left-mark`, `up-right-mark`, `arrows-in-out-mark`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under the nodes of `merge-check`, `merge-cancel` and `pull-request-closed` nor under the progress balls, as in the sister at 16 px. Internal shadow under the warning sign: crisp blue on the page of `conflict-content`, blurred on the gear and the boxes.
+- **Choices:** a conflict in Subversion shows what is in conflict instead of the letters C, P and T: a page for the content, a gear for the properties, boxes for the tree. Incoming is the blue arrow down, outgoing the green one up; the layers have them as corner marks where the IDE has dots. An integrated revision has `checkmark`, one not integrated the minus. An open pull request has the plain `pull-request`. Continue is `arrow-double-right`, "skip commit" `skip-forward`.
+- **Left out:** the logo of Perforce, 1 path.
+- **Mapped:**
+  - `actions/edit/delete`: `/icons/deleteHovered.svg`
+  - `actions/navigation/arrow-double-right`: `/icons/new/resolveContinue.svg`
+  - `actions/navigation/arrows-in-out`: `/icons/incomingOutgoing.svg`
+  - `actions/navigation/down-left`: `/icons/incoming.svg`, `/icons/new/incomingUpdate.svg`
+  - `actions/navigation/up-right`: `/icons/new/outgoingPush.svg`, `/icons/outgoing.svg`
+  - `actions/player/skip-forward`: `/icons/new/skipCommit.svg`
+  - `actions/symbols/remove-inline`: `/icons/Notintegrated.svg`
+  - `actions/vcs/conflict-all`: `/icons/conflictctp.svg`
+  - `actions/vcs/conflict-content`: `/icons/conflictc.svg`
+  - `actions/vcs/conflict-content-property`: `/icons/conflictcp.svg`
+  - `actions/vcs/conflict-content-tree`: `/icons/conflictct.svg`
+  - `actions/vcs/conflict-property`: `/icons/conflictp.svg`
+  - `actions/vcs/conflict-property-tree`: `/icons/conflicttp.svg`
+  - `actions/vcs/conflict-tree`: `/icons/conflictt.svg`
+  - `actions/vcs/merge-cancel`: `/icons/MarkAsNotMerged.svg`
+  - `actions/vcs/merge-check`: `/icons/MarkAsMerged.svg`
+  - `actions/vcs/pull-request`: `/icons/pullRequestOpen.svg`, `/icons/expui/pullRequestOpen.svg`
+  - `actions/vcs/pull-request-closed`: `/icons/pullRequestClosed.svg`, `/icons/expui/pullRequestClosed.svg`
+  - `actions/window/window-pane-left`: `/icons/previewDetailsLeft.svg`
+  - `emblems/arrows-in-out-mark`: `/icons/incomingOutgoingLayer.svg`
+  - `emblems/checkmark`: `/icons/Integrated.svg`
+  - `emblems/down-left-mark`: `/icons/incomingLayer.svg`
+  - `emblems/up-right-mark`: `/icons/outgoingLayer.svg`
+  - `status/process/process-dots-1`: `/icons/process/dots_1.svg`
+  - `status/process/process-dots-2`: `/icons/process/dots_2.svg`
+  - `status/process/process-dots-3`: `/icons/process/dots_3.svg`
+  - `status/process/process-dots-4`: `/icons/process/dots_4.svg`
+  - `status/process/process-dots-5`: `/icons/process/dots_5.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D17, comparing and merging, check boxes, comments: 17 icons, 44 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
