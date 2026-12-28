@@ -31,6 +31,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D74, Go, Rust, Kotlin and other languages 2 of 2: 3 icons, 77 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D74"
+- **New designs, 3:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/function-pause`, `mime/rust-refresh`, `apps/window-mac`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the pause button, sharp and page-coloured under the green arrows, both to the lower left. The gear of the Rust page brought the sister's soft-light shadow with it, which the IDE would draw solid black; it was replaced by hand with the page-coloured one of `mime/rust`.
+- **Choices:** Cargo's targets show what they are: a program, a library, a test, the build, the speedometer for a benchmark and the blackboard for an example. Kotlin's symbols have the same pictures as in every other language, without its sign. `expect` is the declaration that is implemented elsewhere, `actual` the one that implements it. An object is the violet cube. All suspend functions and calls are the function with a pause button. Kotlin's platforms are the devices, the Windows flag, the Mac window and the Java page; "native" is the processor.
+- **Left out:** the logos of Cucumber and Node.js (4 paths).
+- **Mapped:**
+  - `actions/build/build`: `/icons/rustBuild.svg`, `/icons/expui/rustBuild.svg`, `/icons/targetCustomBuild.svg`, `/icons/expui/targetCustomBuild.svg`
+  - `actions/code/annotation`: `/org/jetbrains/kotlin/idea/icons/annotationKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/expui/annotationKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/dslMarkerAnnotation.svg`
+  - `actions/code/code-typedef`: `/org/jetbrains/kotlin/idea/icons/typeAlias.svg`, `/org/jetbrains/kotlin/idea/icons/expui/typeAlias.svg`
+  - `actions/code/constructor`: `/org/jetbrains/kotlin/idea/icons/classInitializerKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/expui/classInitializerKotlin.svg`
+  - `actions/code/function-pause`: `/org/jetbrains/kotlin/idea/icons/suspendCall.svg`, `/org/jetbrains/kotlin/idea/icons/expui/suspendDeclaration.svg`, `/org/jetbrains/kotlin/idea/icons/expui/suspendFunction.svg`, `/org/jetbrains/kotlin/idea/icons/expui/suspendMethod.svg`
+  - `actions/code/lambda`: `/org/jetbrains/kotlin/idea/icons/lambda.svg`, `/org/jetbrains/kotlin/idea/icons/expui/lambda.svg`
+  - `actions/code/method-abstract`: `/org/jetbrains/kotlin/idea/icons/abstract_extension_function.svg`, `/org/jetbrains/kotlin/idea/icons/expui/abstractExtensionFunction.svg`
+  - `actions/code/method-implemented`: `/org/jetbrains/kotlin/idea/icons/expect.svg`, `/org/jetbrains/kotlin/idea/icons/expui/expect.svg`
+  - `actions/code/method-implementing`: `/org/jetbrains/kotlin/idea/icons/actual.svg`, `/org/jetbrains/kotlin/idea/icons/expui/actual.svg`
+  - `actions/code/package`: `/icons/wasmPack.svg`, `/icons/expui/wasmPack.svg`
+  - `actions/code/variable`: `/org/jetbrains/kotlin/idea/icons/field_variable.svg`, `/org/jetbrains/kotlin/idea/icons/expui/fieldVariable.svg`
+  - `actions/test/unit-test`: `/icons/targetTest.svg`, `/icons/expui/targetTest.svg`
+  - `actions/window/view-list-tree`: `/org/jetbrains/kotlin/idea/icons/fir.svg`
+  - `apps/application`: `/icons/targetBin.svg`, `/icons/expui/targetBin.svg`
+  - `apps/console`: `/icons/rustRepl.svg`, `/icons/expui/rustRepl.svg`
+  - `apps/learn`: `/icons/targetExample.svg`, `/icons/expui/targetExample.svg`
+  - `apps/window-mac`: `/org/jetbrains/kotlin/idea/icons/wizard/macOS.svg`
+  - `apps/windows`: `/org/jetbrains/kotlin/idea/icons/wizard/windows.svg`
+  - `devices/cellphone`: `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformMobile.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformMobile.svg`
+  - `devices/cellphone-android`: `/org/jetbrains/kotlin/idea/icons/wizard/android.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/android.svg`
+  - `devices/cpu`: `/org/jetbrains/kotlin/idea/icons/kotlin_native.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlinNative.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/native.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/native.svg`
+  - `devices/monitor-cellphone`: `/org/jetbrains/kotlin/idea/icons/wizard/multiplatform.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatform.svg`
+  - `devices/phone-apple-iphone`: `/org/jetbrains/kotlin/idea/icons/wizard/ios.svg`
+  - `mime/java-file`: `/org/jetbrains/kotlin/idea/icons/wizard/jvm.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/jvm.svg`
+  - `mime/kotlin`: `/org/jetbrains/kotlin/idea/icons/kotlin13.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlinToolWindow.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlinToolWindow@20x20.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_js.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlinJs.svg`, `/org/jetbrains/kotlin/idea/icons/kotlin_multiplatform_project.svg`
+  - `mime/library`: `/icons/targetLib.svg`, `/icons/expui/targetLib.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformLibrary.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformLibrary.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformMobileLibrary.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformMobileLibrary.svg`
+  - `mime/rust-refresh`: `/icons/rustReload.svg`, `/icons/expui/rustReload.svg`
+  - `mime/text-refresh`: `/org/jetbrains/kotlin/idea/icons/loadScriptConfiguration.svg`, `/org/jetbrains/kotlin/idea/icons/expui/loadScriptConfiguration.svg`
+  - `objects/book`: `/icons/rustDocs.svg`, `/icons/expui/rustDocs.svg`
+  - `objects/cube`: `/org/jetbrains/kotlin/idea/icons/objectKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg`
+  - `objects/scope`: `/icons/targets.svg`, `/icons/expui/targets.svg`
+  - `objects/speedometer`: `/icons/targetBench.svg`, `/icons/expui/targetBench.svg`
+  - `places/package-folder`: `/icons/vendor.svg`, `/icons/expui/vendor.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all three compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D73, Go, Rust, Groovy and other languages 1 of 2: 11 icons, 75 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

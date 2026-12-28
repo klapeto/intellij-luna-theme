@@ -70,6 +70,8 @@ LEFT_OUT = [
      r'^/(icons/logo|icons/com/intellij/python/pyproject/expui/model/preview/uv|images/intellij/python/(hatch/common/expui/logo|black/common/expui/black|community/impl/(conda/common/expui/anaconda|pipenv/common/expui/pipenv)|pyright/common/expui/(based)?pyright|ruff/common/expui/ruff|uv/common/expui/uv))\.svg$'),
     ('Logos of Actix, Axum, dep and Google App Engine',
      r'^/icons/(actixRS|axum|dep|(expui/)?appEngine)\.svg$'),
+    ("Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard",
+     r'^/org/jetbrains/(plugins/cucumber/icons/(newui/)?cucumber|kotlin/idea/icons/(expui/)?wizard/nodejs)\.svg$'),
     ('Logos of Tomcat and Vagrant', r'^/(runConfigurations/tomcat|icons/vagrant)\.svg$'),
     ('Logo of Azure DevOps', r'^/icons/AzureDevOps(ToolWindow|Warning)?(@20x20)?\.svg$'),
     ('Logo of Perforce', r'^/icons/perforceP4\.svg$'),

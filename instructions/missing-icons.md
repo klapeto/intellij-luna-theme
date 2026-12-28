@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1348 icons for 6341 IDE paths. The number of D designs is an upper limit: many
+Already done: 1351 icons for 6418 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -82,6 +82,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
 | Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
 | Logos of Actix, Axum, dep and Google App Engine | 5 |
+| Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 12 |
 | Colour swatches that ReSharper tints itself | 2 |
 | Blank icons of ReSharper, empty on purpose | 4 |
@@ -195,7 +196,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D71 (done) | Python and notebooks (1 of 2) | 29 | 42 |
 | D72 (done) | Python and notebooks (2 of 2) | 31 | 51 |
 | D73 (done) | Go, Rust, Kotlin, Groovy and other languages (1 of 2) | 40 | 75 |
-| D74 | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 45 | 81 |
+| D74 (done) | Go, Rust, Kotlin, Groovy and other languages (2 of 2) | 43 | 77 |
 | D75 | Java and build tools (1 of 3) | 41 | 95 |
 | D76 | Java and build tools (2 of 3) | 41 | 89 |
 | D77 | Java and build tools (3 of 3) | 42 | 100 |
@@ -3065,51 +3066,49 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D74: Go, Rust, Kotlin, Groovy and other languages (2 of 2)
 
-- [ ] `/icons/rustBuild.svg`; also: `/icons/expui/rustBuild.svg`
-- [ ] `/icons/rustDocs.svg`; also: `/icons/expui/rustDocs.svg`
-- [ ] `/icons/rustReload.svg`; also: `/icons/expui/rustReload.svg`
-- [ ] `/icons/rustRepl.svg`; also: `/icons/expui/rustRepl.svg`
-- [ ] `/icons/targetBench.svg`; also: `/icons/expui/targetBench.svg`
-- [ ] `/icons/targetBin.svg`; also: `/icons/expui/targetBin.svg`
-- [ ] `/icons/targetCustomBuild.svg`; also: `/icons/expui/targetCustomBuild.svg`
-- [ ] `/icons/targetExample.svg`; also: `/icons/expui/targetExample.svg`
-- [ ] `/icons/targetLib.svg`; also: `/icons/expui/targetLib.svg`
-- [ ] `/icons/targets.svg`; also: `/icons/expui/targets.svg`
-- [ ] `/icons/targetTest.svg`; also: `/icons/expui/targetTest.svg`
-- [ ] `/icons/vendor.svg`; also: `/icons/expui/vendor.svg`
-- [ ] `/icons/wasmPack.svg`; also: `/icons/expui/wasmPack.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/abstract_extension_function.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/abstractExtensionFunction.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/actual.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/actual.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/annotationKotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/annotationKotlin.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/classInitializerKotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/classInitializerKotlin.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/dslMarkerAnnotation.svg` (12×12)
-- [ ] `/org/jetbrains/kotlin/idea/icons/expect.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/expect.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/field_variable.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/fieldVariable.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/fir.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/kotlin13.svg` (13×13); also: `/org/jetbrains/kotlin/idea/icons/expui/kotlinToolWindow.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlinToolWindow@20x20.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/kotlin_js.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/kotlinJs.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/kotlin_multiplatform_project.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/kotlin_native.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/kotlinNative.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/lambda.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/lambda.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/loadScriptConfiguration.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/loadScriptConfiguration.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/objectKotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/suspendCall.svg` (12×12)
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/suspendDeclaration.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/suspendFunction.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/suspendMethod.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/typeAlias.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/typeAlias.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/android.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/android.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/ios.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/jvm.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/jvm.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/macOS.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatform.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatform.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformLibrary.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformLibrary.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformMobile.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformMobile.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformMobileLibrary.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformMobileLibrary.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/native.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/native.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/nodejs.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/nodejs.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/wizard/windows.svg`; sister: logos/windows
-- [ ] `/org/jetbrains/plugins/cucumber/icons/cucumber.svg`; also: `/org/jetbrains/plugins/cucumber/icons/newui/cucumber.svg`
+- [x] `/icons/rustBuild.svg`; also: `/icons/expui/rustBuild.svg`
+- [x] `/icons/rustDocs.svg`; also: `/icons/expui/rustDocs.svg`
+- [x] `/icons/rustReload.svg`; also: `/icons/expui/rustReload.svg`
+- [x] `/icons/rustRepl.svg`; also: `/icons/expui/rustRepl.svg`
+- [x] `/icons/targetBench.svg`; also: `/icons/expui/targetBench.svg`
+- [x] `/icons/targetBin.svg`; also: `/icons/expui/targetBin.svg`
+- [x] `/icons/targetCustomBuild.svg`; also: `/icons/expui/targetCustomBuild.svg`
+- [x] `/icons/targetExample.svg`; also: `/icons/expui/targetExample.svg`
+- [x] `/icons/targetLib.svg`; also: `/icons/expui/targetLib.svg`
+- [x] `/icons/targets.svg`; also: `/icons/expui/targets.svg`
+- [x] `/icons/targetTest.svg`; also: `/icons/expui/targetTest.svg`
+- [x] `/icons/vendor.svg`; also: `/icons/expui/vendor.svg`
+- [x] `/icons/wasmPack.svg`; also: `/icons/expui/wasmPack.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/abstract_extension_function.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/abstractExtensionFunction.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/actual.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/actual.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/annotationKotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/annotationKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/classInitializerKotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/classInitializerKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/dslMarkerAnnotation.svg` (12×12)
+- [x] `/org/jetbrains/kotlin/idea/icons/expect.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/expect.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/field_variable.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/fieldVariable.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/fir.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/kotlin13.svg` (13×13); also: `/org/jetbrains/kotlin/idea/icons/expui/kotlinToolWindow.svg`, `/org/jetbrains/kotlin/idea/icons/expui/kotlinToolWindow@20x20.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/kotlin_js.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/kotlinJs.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/kotlin_multiplatform_project.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/kotlin_native.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/kotlinNative.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/lambda.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/lambda.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/loadScriptConfiguration.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/loadScriptConfiguration.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/objectKotlin.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/objectKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/suspendCall.svg` (12×12)
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/suspendDeclaration.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/suspendFunction.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/suspendMethod.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/typeAlias.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/typeAlias.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/android.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/android.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/ios.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/jvm.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/jvm.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/macOS.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatform.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatform.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformLibrary.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformLibrary.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformMobile.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformMobile.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/multiplatformMobileLibrary.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/multiplatformMobileLibrary.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/native.svg`; also: `/org/jetbrains/kotlin/idea/icons/expui/wizard/native.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/wizard/windows.svg`; sister: logos/windows
 
 ## D75: Java and build tools (1 of 3)
 
