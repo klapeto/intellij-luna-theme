@@ -31,6 +31,44 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D80, JPA 2 of 2: 9 icons, 57 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D80"
+- **New designs, 9:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/table/table-edit`, `table-column-edit`, `table-column-clock` and `table-number-edit`; `actions/database/database-index-edit`, `relation-one-to-many` and `relation-one-to-one`; `actions/code/function-edit`; `objects/databases`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under each object in front, to the lower left; to the lower right under the pencil of `table-edit` and `table-column-edit`, where the left side would be hidden. No shadow under the lines of the relations.
+- **Choices:** "rename" is the same icon as "create" and "drop" with a pencil. A transient attribute is the column with a clock. The relations "to many" and "to one" start at one. References from and to an entity are the round arrows to a bar. A repository is the coffee bean with a table, autowiring the bean with an arrow, as elsewhere. Spring Data's methods show what they do, without the leaf: number, cross, magnifier, floppy disk, database with green arrows. Contexts are two databases, labels the tag.
+- **Mapped:**
+  - `actions/code/function`: `/icons/newui/spring_data/customRepositoryMethod.svg`
+  - `actions/code/function-edit`: `/icons/newui/spring_data/modifyingRepositoryMethod.svg`
+  - `actions/code/function-search`: `/icons/spring_data/queryMethod.svg`, `/icons/newui/spring_data/queryMethod.svg`
+  - `actions/database/database-index-edit`: `/icons/renameIndex.svg`, `/icons/newui/renameIndex.svg`
+  - `actions/database/relation-one-to-many`: `/icons/relations/toMany.svg`, `/icons/newui/relations/toMany.svg`, `/icons/newui/relations/oneToMany.svg`
+  - `actions/database/relation-one-to-one`: `/icons/relations/toOne.svg`, `/icons/newui/relations/toOne.svg`, `/icons/newui/relations/oneToOne.svg`
+  - `actions/edit/delete`: `/icons/spring_data/delete.svg`, `/icons/newui/spring_data/delete.svg`
+  - `actions/edit/search`: `/icons/spring_data/findInstance.svg`, `/icons/newui/spring_data/findInstance.svg`
+  - `actions/edit/undo`: `/icons/restoreFromIgnore.svg`, `/icons/newui/restoreFromIgnore.svg`
+  - `actions/navigation/go-first`: `/icons/relations/referenceBy.svg`, `/icons/newui/relations/referenceBy.svg`
+  - `actions/navigation/go-last`: `/icons/relations/referenceTo.svg`, `/icons/newui/relations/referenceTo.svg`
+  - `actions/save/save`: `/icons/spring_data/save.svg`, `/icons/newui/spring_data/save.svg`
+  - `actions/table/table-column-clock`: `/icons/newui/spring_data/transientEntityAttribute.svg`
+  - `actions/table/table-column-edit`: `/icons/renameColumn.svg`, `/icons/newui/renameColumn.svg`
+  - `actions/table/table-edit`: `/icons/renameTable.svg`, `/icons/newui/renameTable.svg`
+  - `actions/table/table-number`: `/icons/spring_data/count.svg`, `/icons/newui/spring_data/count.svg`
+  - `actions/table/table-number-edit`: `/icons/renameSequence.svg`, `/icons/newui/renameSequence.svg`
+  - `actions/table/table-projection`: `/icons/spring_data/projection.svg`, `/icons/newui/spring_data/projection.svg`
+  - `actions/table/table-search`: `/icons/spring_data/findCollection.svg`, `/icons/newui/spring_data/findCollection.svg`
+  - `actions/tag/tag`: `/icons/setLabel.svg`, `/icons/newui/setLabel.svg`
+  - `mime/database-file`: `/icons/sqlFile.svg`, `/icons/newui/sqlFile.svg`
+  - `objects/coffee-bean-right`: `/icons/spring_data/autowire.svg`, `/icons/showAutowiredDependencies.svg`, `/icons/newui/spring_data/autowire.svg`, `/icons/expui/showAutowiredDependencies.svg`
+  - `objects/coffee-bean-table`: `/icons/repository.svg`, `/icons/repositoryBean.svg`, `/icons/newui/repository.svg`, `/icons/expui/repositoryBean.svg`, `/icons/spring_data/repository.svg`, `/icons/newui/spring_data/repository.svg`
+  - `objects/database-class`: `/icons/relations/embedded.svg`, `/icons/newui/relations/embedded.svg`
+  - `objects/database-refresh`: `/icons/spring_data/update.svg`, `/icons/newui/spring_data/update.svg`
+  - `objects/databases`: `/icons/setContext.svg`, `/icons/newui/setContext.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D79, JPA 1 of 2: 17 icons, 50 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

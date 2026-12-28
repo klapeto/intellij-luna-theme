@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1416 icons for 6750 IDE paths. The number of D designs is an upper limit: many
+Already done: 1425 icons for 6807 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -207,7 +207,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D77 (done) | Java and build tools (3 of 3) | 33 | 81 |
 | D78 (done) | Spring | 20 | 32 |
 | D79 (done) | JPA (1 of 2) | 25 | 50 |
-| D80 | JPA (2 of 2) | 26 | 57 |
+| D80 (done) | JPA (2 of 2) | 26 | 57 |
 | D81 | Unity, Godot and game development | 39 | 75 |
 | D82 | dotMemory, dotTrace and dotCover (1 of 10) | 42 | 57 |
 | D83 | dotMemory, dotTrace and dotCover (2 of 10) | 43 | 61 |
@@ -3285,32 +3285,32 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D80: JPA (2 of 2)
 
-- [ ] `/icons/newui/spring_data/customRepositoryMethod.svg`
-- [ ] `/icons/newui/spring_data/modifyingRepositoryMethod.svg`
-- [ ] `/icons/newui/spring_data/transientEntityAttribute.svg`
-- [ ] `/icons/relations/embedded.svg`; also: `/icons/newui/relations/embedded.svg`
-- [ ] `/icons/relations/referenceBy.svg`; also: `/icons/newui/relations/referenceBy.svg`
-- [ ] `/icons/relations/referenceTo.svg`; also: `/icons/newui/relations/referenceTo.svg`
-- [ ] `/icons/relations/toMany.svg`; also: `/icons/newui/relations/toMany.svg`, `/icons/newui/relations/oneToMany.svg`
-- [ ] `/icons/relations/toOne.svg`; also: `/icons/newui/relations/toOne.svg`, `/icons/newui/relations/oneToOne.svg`
-- [ ] `/icons/renameColumn.svg`; also: `/icons/newui/renameColumn.svg`
-- [ ] `/icons/renameIndex.svg`; also: `/icons/newui/renameIndex.svg`
-- [ ] `/icons/renameSequence.svg`; also: `/icons/newui/renameSequence.svg`
-- [ ] `/icons/renameTable.svg`; also: `/icons/newui/renameTable.svg`
-- [ ] `/icons/repository.svg`; also: `/icons/repositoryBean.svg`, `/icons/newui/repository.svg`, `/icons/expui/repositoryBean.svg`, `/icons/spring_data/repository.svg`, `/icons/newui/spring_data/repository.svg`
-- [ ] `/icons/restoreFromIgnore.svg`; also: `/icons/newui/restoreFromIgnore.svg`
-- [ ] `/icons/setContext.svg`; also: `/icons/newui/setContext.svg`
-- [ ] `/icons/setLabel.svg`; also: `/icons/newui/setLabel.svg`
-- [ ] `/icons/spring_data/autowire.svg`; also: `/icons/showAutowiredDependencies.svg`, `/icons/newui/spring_data/autowire.svg`, `/icons/expui/showAutowiredDependencies.svg`
-- [ ] `/icons/spring_data/count.svg`; also: `/icons/newui/spring_data/count.svg`
-- [ ] `/icons/spring_data/delete.svg`; also: `/icons/newui/spring_data/delete.svg`; sister: actions/edit/delete
-- [ ] `/icons/spring_data/findCollection.svg`; also: `/icons/newui/spring_data/findCollection.svg`
-- [ ] `/icons/spring_data/findInstance.svg`; also: `/icons/newui/spring_data/findInstance.svg`
-- [ ] `/icons/spring_data/projection.svg`; also: `/icons/newui/spring_data/projection.svg`
-- [ ] `/icons/spring_data/queryMethod.svg`; also: `/icons/newui/spring_data/queryMethod.svg`
-- [ ] `/icons/spring_data/save.svg`; also: `/icons/newui/spring_data/save.svg`; sister: actions/save/save
-- [ ] `/icons/spring_data/update.svg`; also: `/icons/newui/spring_data/update.svg`
-- [ ] `/icons/sqlFile.svg`; also: `/icons/newui/sqlFile.svg`
+- [x] `/icons/newui/spring_data/customRepositoryMethod.svg`
+- [x] `/icons/newui/spring_data/modifyingRepositoryMethod.svg`
+- [x] `/icons/newui/spring_data/transientEntityAttribute.svg`
+- [x] `/icons/relations/embedded.svg`; also: `/icons/newui/relations/embedded.svg`
+- [x] `/icons/relations/referenceBy.svg`; also: `/icons/newui/relations/referenceBy.svg`
+- [x] `/icons/relations/referenceTo.svg`; also: `/icons/newui/relations/referenceTo.svg`
+- [x] `/icons/relations/toMany.svg`; also: `/icons/newui/relations/toMany.svg`, `/icons/newui/relations/oneToMany.svg`
+- [x] `/icons/relations/toOne.svg`; also: `/icons/newui/relations/toOne.svg`, `/icons/newui/relations/oneToOne.svg`
+- [x] `/icons/renameColumn.svg`; also: `/icons/newui/renameColumn.svg`
+- [x] `/icons/renameIndex.svg`; also: `/icons/newui/renameIndex.svg`
+- [x] `/icons/renameSequence.svg`; also: `/icons/newui/renameSequence.svg`
+- [x] `/icons/renameTable.svg`; also: `/icons/newui/renameTable.svg`
+- [x] `/icons/repository.svg`; also: `/icons/repositoryBean.svg`, `/icons/newui/repository.svg`, `/icons/expui/repositoryBean.svg`, `/icons/spring_data/repository.svg`, `/icons/newui/spring_data/repository.svg`
+- [x] `/icons/restoreFromIgnore.svg`; also: `/icons/newui/restoreFromIgnore.svg`
+- [x] `/icons/setContext.svg`; also: `/icons/newui/setContext.svg`
+- [x] `/icons/setLabel.svg`; also: `/icons/newui/setLabel.svg`
+- [x] `/icons/spring_data/autowire.svg`; also: `/icons/showAutowiredDependencies.svg`, `/icons/newui/spring_data/autowire.svg`, `/icons/expui/showAutowiredDependencies.svg`
+- [x] `/icons/spring_data/count.svg`; also: `/icons/newui/spring_data/count.svg`
+- [x] `/icons/spring_data/delete.svg`; also: `/icons/newui/spring_data/delete.svg`; sister: actions/edit/delete
+- [x] `/icons/spring_data/findCollection.svg`; also: `/icons/newui/spring_data/findCollection.svg`
+- [x] `/icons/spring_data/findInstance.svg`; also: `/icons/newui/spring_data/findInstance.svg`
+- [x] `/icons/spring_data/projection.svg`; also: `/icons/newui/spring_data/projection.svg`
+- [x] `/icons/spring_data/queryMethod.svg`; also: `/icons/newui/spring_data/queryMethod.svg`
+- [x] `/icons/spring_data/save.svg`; also: `/icons/newui/spring_data/save.svg`; sister: actions/save/save
+- [x] `/icons/spring_data/update.svg`; also: `/icons/newui/spring_data/update.svg`
+- [x] `/icons/sqlFile.svg`; also: `/icons/newui/sqlFile.svg`
 
 ## D81: Unity, Godot and game development
 
