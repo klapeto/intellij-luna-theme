@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1470 icons for 7165 IDE paths. The number of D designs is an upper limit: many
+Already done: 1477 icons for 7223 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -90,6 +90,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Flyway | 1 |
 | Logos of Godot, Pico and Unity for Unity development | 8 |
 | Logos of dotCover and dotMemory | 4 |
+| Colours of dotMemory's charts, for their legends | 28 |
 | Logo of dotTrace | 1 |
 | Colours of dotTrace's charts, for their legends | 6 |
 | Logo of Mono | 5 |
@@ -221,7 +222,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D85 (done) | dotMemory, dotTrace and dotCover (4 of 10) | 32 | 33 |
 | D86 (done) | dotMemory, dotTrace and dotCover (5 of 10) | 36 | 44 |
 | D87 (done) | dotMemory, dotTrace and dotCover (6 of 10) | 42 | 47 |
-| D88 | dotMemory, dotTrace and dotCover (7 of 10) | 43 | 86 |
+| D88 (done) | dotMemory, dotTrace and dotCover (7 of 10) | 29 | 58 |
 | D89 | dotMemory, dotTrace and dotCover (8 of 10) | 43 | 50 |
 | D90 | dotMemory, dotTrace and dotCover (9 of 10) | 43 | 48 |
 | D91 | dotMemory, dotTrace and dotCover (10 of 10) | 43 | 49 |
@@ -3608,49 +3609,35 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D88: dotMemory, dotTrace and dotCover (7 of 10)
 
-- [ ] `/resharper/DotTraceLegacy/ShowHideZeroPercent.svg`
-- [ ] `/resharper/DpaCore/AspControllerActionDuration.svg`; also: `/resharper/expui/DpaCore/AspControllerActionDuration.svg`
-- [ ] `/resharper/DpaCore/AspHandlerDuration.svg`; also: `/resharper/expui/DpaCore/AspHandlerDuration.svg`
-- [ ] `/resharper/DpaCore/AspViewComponentDuration.svg`; also: `/resharper/expui/DpaCore/AspViewComponentDuration.svg`
-- [ ] `/resharper/DpaCore/DPALogo.svg`
-- [ ] `/resharper/DpaCore/DpaOff.svg`; also: `/resharper/expui/DpaCore/DpaOff.svg`
-- [ ] `/resharper/DpaCore/DpaProgress1.svg`; also: `/resharper/DpaCore/DpaProgress2.svg`, `/resharper/DpaCore/DpaProgress3.svg`, `/resharper/DpaCore/DpaProgress4.svg`, `/resharper/DpaCore/DpaProgress5.svg`, `/resharper/DpaCore/DpaProgress6.svg`, `/resharper/expui/DpaCore/DpaProgress1.svg`, `/resharper/expui/DpaCore/DpaProgress2.svg`, `/resharper/expui/DpaCore/DpaProgress3.svg`, `/resharper/expui/DpaCore/DpaProgress4.svg`, `/resharper/expui/DpaCore/DpaProgress5.svg`, `/resharper/expui/DpaCore/DpaProgress6.svg`
-- [ ] `/resharper/DpaCore/DpaWarning.svg`; also: `/resharper/expui/DpaCore/DpaWarning.svg`
-- [ ] `/resharper/DpaCore/Loh.svg`; also: `/resharper/expui/DpaCore/Loh.svg`
-- [ ] `/resharper/DpaCore/ScrollDown.svg`; also: `/resharper/expui/DpaCore/ScrollDown.svg`
-- [ ] `/resharper/DpaCore/ScrollMiddle.svg`; also: `/resharper/expui/DpaCore/ScrollMiddle.svg`
-- [ ] `/resharper/DpaCore/ScrollUp.svg`; also: `/resharper/expui/DpaCore/ScrollUp.svg`
-- [ ] `/resharper/DpaCore/Soh.svg`; also: `/resharper/expui/DpaCore/Soh.svg`
-- [ ] `/resharper/DpaCore/SqlCommandCount.svg`; also: `/resharper/expui/DpaCore/SqlCommandCount.svg`
-- [ ] `/resharper/DpaCore/SqlCommandDuration.svg`; also: `/resharper/expui/DpaCore/SqlCommandDuration.svg`
-- [ ] `/resharper/DpaCore/SqlConnectionCount.svg`; also: `/resharper/expui/DpaCore/SqlConnectionCount.svg`
-- [ ] `/resharper/DpaCore/SqlRecordCount.svg`; also: `/resharper/expui/DpaCore/SqlRecordCount.svg`
-- [ ] `/resharper/DpaCore/ToolWindowIcon.svg` (13×13); also: `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/resharper/DpaCore/ToolWindowIcon@20x20.svg`, `/resharper/expui/DpaCore/ToolWindowIcon@20x20.svg`
-- [ ] `/resharper/MessageBox/CloseNotification.svg`; also: `/resharper/DotProfiler/CloseNotification.svg`
-- [ ] `/resharper/RiderDotMemorySvg/AddToFavourite.svg`
-- [ ] `/resharper/RiderDotMemorySvg/AddToFavouriteDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/AddToFavouriteRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/AddToFavouriteRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ArrayIndicatorDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ArrayIndicatorLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ArrowDownDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ArrowDownLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/AssemblyDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/AssemblyLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartAllocatedInLoh.svg`; also: `/resharper/RiderDotMemorySvg/ChartAllocatedInLohRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartAllocatedInLohDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartAllocatedInLohRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartFullAllocations.svg`; also: `/resharper/RiderDotMemorySvg/ChartFullAllocationsRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartFullAllocationsDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartFullAllocationsRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartGCTime.svg`; also: `/resharper/RiderDotMemorySvg/ChartGCTimeRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartGCTimeDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartGCTimeRiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen0.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen0RiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen0Dark.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen0RiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen1.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen1RiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen1Dark.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen1RiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen2.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen2RiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartHeapGen2Dark.svg`; also: `/resharper/RiderDotMemorySvg/ChartHeapGen2RiderDark.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartLOHandPoh.svg`; also: `/resharper/RiderDotMemorySvg/ChartLOHandPohRiderLight.svg`
-- [ ] `/resharper/RiderDotMemorySvg/ChartLOHandPohDark.svg`; also: `/resharper/RiderDotMemorySvg/ChartLOHandPohRiderDark.svg`
+- [x] `/resharper/DotTraceLegacy/ShowHideZeroPercent.svg`
+- [x] `/resharper/DpaCore/AspControllerActionDuration.svg`; also: `/resharper/expui/DpaCore/AspControllerActionDuration.svg`
+- [x] `/resharper/DpaCore/AspHandlerDuration.svg`; also: `/resharper/expui/DpaCore/AspHandlerDuration.svg`
+- [x] `/resharper/DpaCore/AspViewComponentDuration.svg`; also: `/resharper/expui/DpaCore/AspViewComponentDuration.svg`
+- [x] `/resharper/DpaCore/DPALogo.svg`
+- [x] `/resharper/DpaCore/DpaOff.svg`; also: `/resharper/expui/DpaCore/DpaOff.svg`
+- [x] `/resharper/DpaCore/DpaProgress1.svg`; also: `/resharper/DpaCore/DpaProgress2.svg`, `/resharper/DpaCore/DpaProgress3.svg`, `/resharper/DpaCore/DpaProgress4.svg`, `/resharper/DpaCore/DpaProgress5.svg`, `/resharper/DpaCore/DpaProgress6.svg`, `/resharper/expui/DpaCore/DpaProgress1.svg`, `/resharper/expui/DpaCore/DpaProgress2.svg`, `/resharper/expui/DpaCore/DpaProgress3.svg`, `/resharper/expui/DpaCore/DpaProgress4.svg`, `/resharper/expui/DpaCore/DpaProgress5.svg`, `/resharper/expui/DpaCore/DpaProgress6.svg`
+- [x] `/resharper/DpaCore/DpaWarning.svg`; also: `/resharper/expui/DpaCore/DpaWarning.svg`
+- [x] `/resharper/DpaCore/Loh.svg`; also: `/resharper/expui/DpaCore/Loh.svg`
+- [x] `/resharper/DpaCore/ScrollDown.svg`; also: `/resharper/expui/DpaCore/ScrollDown.svg`
+- [x] `/resharper/DpaCore/ScrollMiddle.svg`; also: `/resharper/expui/DpaCore/ScrollMiddle.svg`
+- [x] `/resharper/DpaCore/ScrollUp.svg`; also: `/resharper/expui/DpaCore/ScrollUp.svg`
+- [x] `/resharper/DpaCore/Soh.svg`; also: `/resharper/expui/DpaCore/Soh.svg`
+- [x] `/resharper/DpaCore/SqlCommandCount.svg`; also: `/resharper/expui/DpaCore/SqlCommandCount.svg`
+- [x] `/resharper/DpaCore/SqlCommandDuration.svg`; also: `/resharper/expui/DpaCore/SqlCommandDuration.svg`
+- [x] `/resharper/DpaCore/SqlConnectionCount.svg`; also: `/resharper/expui/DpaCore/SqlConnectionCount.svg`
+- [x] `/resharper/DpaCore/SqlRecordCount.svg`; also: `/resharper/expui/DpaCore/SqlRecordCount.svg`
+- [x] `/resharper/DpaCore/ToolWindowIcon.svg` (13×13); also: `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/resharper/DpaCore/ToolWindowIcon@20x20.svg`, `/resharper/expui/DpaCore/ToolWindowIcon@20x20.svg`
+- [x] `/resharper/MessageBox/CloseNotification.svg`; also: `/resharper/DotProfiler/CloseNotification.svg`
+- [x] `/resharper/RiderDotMemorySvg/AddToFavourite.svg`
+- [x] `/resharper/RiderDotMemorySvg/AddToFavouriteDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/AddToFavouriteRiderDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/AddToFavouriteRiderLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ArrayIndicatorDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ArrayIndicatorLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/ArrowDownDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/ArrowDownLight.svg`
+- [x] `/resharper/RiderDotMemorySvg/AssemblyDark.svg`
+- [x] `/resharper/RiderDotMemorySvg/AssemblyLight.svg`
 
 ## D89: dotMemory, dotTrace and dotCover (8 of 10)
 

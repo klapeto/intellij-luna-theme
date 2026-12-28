@@ -31,6 +31,42 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D88, dotMemory, dotTrace and dotCover 7 of 10: 7 icons, 58 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D88"
+- **New designs, 4:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/graphs/graph-line-search`, `graph-line-hourglass`, `graph-line-off` and `objects/database-clock`.
+- **From the sister as they are, 3:** `actions/finance/percent`, `actions/text/format-align-vertical-center`, `actions/window/view-restore`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred under the object in front, to the lower left. The black line of `format-align-vertical-center` has no outer shadow, its arrows do.
+- **Choices:** Dynamic Program Analysis is the line chart with a magnifier, after the IDE's logo for it; while it works, with an hourglass, and switched off, in grey. The IDE animates the hourglass in six pictures; here all six are the same. The heap for large objects is the window with arrows pointing out, the one for small objects a window with arrows pointing in.
+- **Left out:** plain colour samples for the legends of dotMemory's charts, which must match the colours of the charts (28 paths).
+- **Mapped:**
+  - `actions/code/array`: `/resharper/RiderDotMemorySvg/ArrayIndicatorDark.svg`, `/resharper/RiderDotMemorySvg/ArrayIndicatorLight.svg`
+  - `actions/code/module`: `/resharper/DpaCore/AspViewComponentDuration.svg`, `/resharper/expui/DpaCore/AspViewComponentDuration.svg`
+  - `actions/favourites/rating-off`: `/resharper/RiderDotMemorySvg/AddToFavourite.svg`, `/resharper/RiderDotMemorySvg/AddToFavouriteDark.svg`, `/resharper/RiderDotMemorySvg/AddToFavouriteRiderDark.svg`, `/resharper/RiderDotMemorySvg/AddToFavouriteRiderLight.svg`
+  - `actions/finance/percent`: `/resharper/DotTraceLegacy/ShowHideZeroPercent.svg`
+  - `actions/graphs/graph-line-hourglass`: `/resharper/DpaCore/DpaProgress1.svg`, `/resharper/DpaCore/DpaProgress2.svg`, `/resharper/DpaCore/DpaProgress3.svg`, `/resharper/DpaCore/DpaProgress4.svg`, `/resharper/DpaCore/DpaProgress5.svg`, `/resharper/DpaCore/DpaProgress6.svg`, `/resharper/expui/DpaCore/DpaProgress1.svg`, `/resharper/expui/DpaCore/DpaProgress2.svg`, `/resharper/expui/DpaCore/DpaProgress3.svg`, `/resharper/expui/DpaCore/DpaProgress4.svg`, `/resharper/expui/DpaCore/DpaProgress5.svg`, `/resharper/expui/DpaCore/DpaProgress6.svg`
+  - `actions/graphs/graph-line-off`: `/resharper/DpaCore/DpaOff.svg`, `/resharper/expui/DpaCore/DpaOff.svg`
+  - `actions/graphs/graph-line-search`: `/resharper/DpaCore/DPALogo.svg`, `/resharper/DpaCore/ToolWindowIcon.svg`, `/resharper/expui/DpaCore/ToolWindowIcon.svg`, `/resharper/DpaCore/ToolWindowIcon@20x20.svg`, `/resharper/expui/DpaCore/ToolWindowIcon@20x20.svg`
+  - `actions/navigation/exit`: `/resharper/MessageBox/CloseNotification.svg`, `/resharper/DotProfiler/CloseNotification.svg`
+  - `actions/navigation/go-bottom`: `/resharper/DpaCore/ScrollDown.svg`, `/resharper/expui/DpaCore/ScrollDown.svg`
+  - `actions/navigation/go-top`: `/resharper/DpaCore/ScrollUp.svg`, `/resharper/expui/DpaCore/ScrollUp.svg`
+  - `actions/navigation/pan-down`: `/resharper/RiderDotMemorySvg/ArrowDownDark.svg`, `/resharper/RiderDotMemorySvg/ArrowDownLight.svg`
+  - `actions/symbols/warning`: `/resharper/DpaCore/DpaWarning.svg`, `/resharper/expui/DpaCore/DpaWarning.svg`
+  - `actions/table/table-number`: `/resharper/DpaCore/SqlRecordCount.svg`, `/resharper/expui/DpaCore/SqlRecordCount.svg`
+  - `actions/text/format-align-vertical-center`: `/resharper/DpaCore/ScrollMiddle.svg`, `/resharper/expui/DpaCore/ScrollMiddle.svg`
+  - `actions/window/view-fullscreen`: `/resharper/DpaCore/Loh.svg`, `/resharper/expui/DpaCore/Loh.svg`
+  - `actions/window/view-restore`: `/resharper/DpaCore/Soh.svg`, `/resharper/expui/DpaCore/Soh.svg`
+  - `actions/window/window`: `/resharper/DpaCore/AspHandlerDuration.svg`, `/resharper/expui/DpaCore/AspHandlerDuration.svg`
+  - `mime/assembly-file`: `/resharper/RiderDotMemorySvg/AssemblyDark.svg`, `/resharper/RiderDotMemorySvg/AssemblyLight.svg`
+  - `objects/database-clock`: `/resharper/DpaCore/SqlCommandDuration.svg`, `/resharper/expui/DpaCore/SqlCommandDuration.svg`
+  - `objects/database-link`: `/resharper/DpaCore/SqlConnectionCount.svg`, `/resharper/expui/DpaCore/SqlConnectionCount.svg`
+  - `objects/database-run`: `/resharper/DpaCore/SqlCommandCount.svg`, `/resharper/expui/DpaCore/SqlCommandCount.svg`
+  - `objects/scope`: `/resharper/DpaCore/AspControllerActionDuration.svg`, `/resharper/expui/DpaCore/AspControllerActionDuration.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D87, dotMemory, dotTrace and dotCover 6 of 10: 3 icons, 47 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

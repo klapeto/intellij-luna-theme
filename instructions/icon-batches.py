@@ -80,6 +80,7 @@ LEFT_OUT = [
     ('Logo of Spring for Spring Boot and inlay hints', r'^/icons/(inlaySpring|SpringBoot|SpringInitializr|expui/springBoot|gutter/springBoot)\.svg$'),
     ('Logos of Godot, Pico and Unity for Unity development', r'^/resharper/Icons/TemplateGodot\.svg$|^(/expui)?/unityIcons/(common/unityToolWindow|devices/pico|Explorer/UnityAssets)(@20x20)?\.svg$'),
     ('Logos of Silverlight, Unity and Unreal Engine in the profilers', r'^/resharper/DotProfilerAppKind/((Remote)?(Silverlight(App|Min)|UnityAppMin)|UnrealEngine(2|Min)?)\.svg$'),
+    ('Colours of dotMemory\'s charts, for their legends', r'^/resharper/RiderDotMemorySvg/Chart(AllocatedInLoh|FullAllocations|GCTime|HeapGen[0-2]|LOHandPoh)(Rider(Light|Dark)|Dark)?\.svg$'),
     ('Logo of dotTrace', r'^/resharper/DotTraceCore/DotTrace16\.svg$'),
     ('Colours of dotTrace\'s charts, for their legends', r'^/resharper/DotTraceCore/Legend(BlockingGc|CpuUtilization|Current|Ready|UiFreeze|Waiting)\.svg$'),
     ('Logo of Mono', r'^/resharper/(expui/)?DotProfilerAppKind/(Remote)?MonoApp(Min)?\.svg$'),

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/graphs/graph-line-hourglass.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back3-chart13-linearGradient34105">
+   <stop style="stop-color:#fcfdfd;stop-opacity:1" offset="0" id="back3-chart13-stop34101" />
+   <stop style="stop-color:#abd5ff;stop-opacity:1" offset="1" id="back3-chart13-stop34103" />
+  </linearGradient>
+  <linearGradient id="back3-chart13-linearGradient20111">
+   <stop style="stop-color:#71b8ff;stop-opacity:1" offset="0" id="back3-chart13-stop20107" />
+   <stop style="stop-color:#004890;stop-opacity:1" offset="1" id="back3-chart13-stop20109" />
+  </linearGradient>
+  <linearGradient xlink:href="#back3-chart13-linearGradient20111" id="back3-chart13-linearGradient20113" x1="19.701408" y1="7.858849" x2="30.69928" y2="19.679127" gradientUnits="userSpaceOnUse" gradientTransform="matrix(17.810761,0,0,17.810761,-332.94808,-129.2449)" />
+  <linearGradient xlink:href="#back3-chart13-linearGradient34105" id="back3-chart13-linearGradient34107" x1="20.302391" y1="8.0833445" x2="31.484051" y2="19.258547" gradientUnits="userSpaceOnUse" gradientTransform="matrix(17.810761,0,0,17.810761,-332.94808,-129.2449)" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 15.554 -2.005 A 5 5 0 0 0 10.563 2.986 L 10.563 222.987 A 5 5 0 0 0 15.554 228.011 L 235.555 228.011 A 5 5 0 0 0 240.579 222.987 L 240.579 2.986 A 5 5 0 0 0 235.555 -2.005 L 15.554 -2.005 z " transform="translate(6.7500,6.7500) scale(0.05870,0.05870) translate(-114.9867,-114.9867) translate(-12.567709) translate(2,2)" />
+  </clipPath>
+  <linearGradient id="front4-hourglass10-wood" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc66;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cc6600;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#803300;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front4-hourglass10-glass" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cce6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.7500,6.7500) scale(0.05870,0.05870) translate(-114.9867,-114.9867)">
+     <g transform="translate(-12.567709)">
+      <g transform="translate(2,2)" style="stroke-width:10;stroke-dasharray:none">
+       <rect width="220" x="15.567709" y="3" height="220" style="fill:#000000;stroke-width:10;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+       <rect width="220" x="15.567709" y="3" height="220" style="fill:none;stroke:#000000;stroke-width:10;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.5000,10.9621) scale(0.53791,0.53791) translate(-7.4933,-7.5067)">
+     <g>
+      <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+      <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-chart">
+   <g transform="translate(6.7500,6.7500) scale(0.05870,0.05870) translate(-114.9867,-114.9867)">
+    <g id="back3-chart13-layer1" transform="translate(-12.567709)">
+     <g id="back3-chart13-g9055" transform="translate(2,2)" style="stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none">
+      <rect style="fill:url(#back3-chart13-linearGradient34107);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back3-chart13-rect931" width="220" x="15.567709" y="3" height="220" />
+      <g id="back3-chart13-g5428" style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,186.33334 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-7" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,149.66667 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-9" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,113 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-2" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,76.333336 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-0" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,39.666668 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-23" />
+      </g>
+      <g id="back3-chart13-g5428-7" transform="rotate(90,125.56771,113)" style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,186.33334 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-7-2" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,149.66667 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-9-8" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,113 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-2-9" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,76.333336 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-0-7" />
+       <path style="fill:none;fill-opacity:1;stroke:#8daaff;stroke-width:10;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 15.567709,39.666668 H 236.06771" id="back3-chart13-path42816-6-27-0-7-8-23-3" />
+      </g>
+      <rect style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#back3-chart13-linearGradient20113);stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back3-chart13-rect5820" width="220" x="15.567709" y="3" height="220" />
+      <path style="fill:none;stroke:#e80000;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 24.080449,170.30179 81.157283,110.50259 98.907141,155.30212 142.88908,87.440699 166.56272,136.54207 218.531,63.322157" id="back3-chart13-path6023" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 2.101 -0.001 C 1.501 -0.001 1.001 0.499 1.001 1.1 L 1.001 1.902 C 1.001 2.503 1.501 2.999 2.101 2.999 L 3.002 2.999 L 3.002 4.001 C 3.002 4.626 3.248 5.157 3.583 5.566 C 3.917 5.974 4.332 6.282 4.723 6.542 C 5.114 6.803 5.486 7.021 5.725 7.207 C 5.964 7.392 6.001 7.501 6.001 7.501 L 5.997 7.505 C 5.987 7.528 5.934 7.629 5.725 7.791 C 5.486 7.977 5.114 8.199 4.723 8.459 C 4.332 8.72 3.917 9.024 3.583 9.433 C 3.248 9.841 3.002 10.376 3.002 11.001 L 3.002 12 L 2.101 12 C 1.501 12 1.001 12.499 1.001 13.1 L 1.001 13.899 C 1.001 14.499 1.501 14.999 2.101 14.999 L 12.9 14.999 C 13.501 14.999 14 14.499 14 13.899 L 14 13.1 C 14 12.499 13.501 12 12.9 12 L 11.999 12 L 11.999 11.001 C 11.999 10.376 11.753 9.841 11.418 9.433 C 11.084 9.024 10.669 8.72 10.278 8.459 C 9.887 8.199 9.515 7.977 9.276 7.791 C 9.067 7.629 9.01 7.524 9 7.501 C 9 7.501 9.037 7.392 9.276 7.207 C 9.515 7.021 9.887 6.803 10.278 6.542 C 10.669 6.282 11.084 5.974 11.418 5.566 C 11.753 5.157 11.999 4.626 11.999 4.001 L 11.999 2.999 L 12.9 2.999 C 13.501 2.999 14 2.503 14 1.902 L 14 1.1 C 14 0.499 13.501 -0.001 12.9 -0.001 L 2.101 -0.001 z " transform="translate(-0.5,0.4) translate(11.5000,10.9621) scale(0.53791,0.53791) translate(-7.4933,-7.5067)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front4-hourglass">
+   <g transform="translate(11.5000,10.9621) scale(0.53791,0.53791) translate(-7.4933,-7.5067)">
+    <g id="front4-hourglass10-hourglass">
+     <path d="M3.5 2.5 H11.5 V4 C11.5 6 8.5 6.5 8.5 7.5 C8.5 8.5 11.5 9 11.5 11 V12.5 H3.5 V11 C3.5 9 6.5 8.5 6.5 7.5 C6.5 6.5 3.5 6 3.5 4 z" style="fill:url(#front4-hourglass10-glass);stroke:#336699;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M5 4 H10 V5 H9 V6 H8 V10 H9 V11 H11 V12 H4 V11 H6 V10 H7 V6 H6 V5 H5 z" style="fill:#ffcc00" />
+     <rect x="1.5" y="0.5" width="12" height="2" rx="0.6" style="fill:url(#front4-hourglass10-wood);stroke:#662200;stroke-width:1" />
+     <rect x="1.5" y="12.5" width="12" height="2" rx="0.6" style="fill:url(#front4-hourglass10-wood);stroke:#662200;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
