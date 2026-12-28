@@ -31,6 +31,42 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D67, C, C++ and embedded 3 of 3: 7 icons, 59 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D67"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/game-controller-start`, `devices/game-controller-pause`, `devices/game-controller-stop`, `devices/game-controller-skip`, `devices/cpu-refresh`.
+- **Already in the sister, 2:** `mime/text-x-qml`, `mime/qt-resource-file` (in the sister `application-vnd.nokia.xml.qt.resource`).
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front, blurred, to the lower left. On the two Qt pages the sister has soft light, which the IDE draws solid black: here the window and the Qt tile have the crisp page-coloured one, and the Q tile, which also lies on the window, the blurred one.
+- **Corrected after feedback:** the maintainer asked to make "the Qt more visible in the 16x16": the letters of `mime/qt-resource-file` are larger, with even 1 px strokes on whole pixels, on a slightly wider and darker tile. Changed in the sister first.
+- **Choices:** a running Unreal game is the game controller, as for its project, with the player's buttons. Connected and disconnected are the usual plugs, not the engine's logo; its log is the list page. An enum constant, type alias and union look as in ReSharper. `qt.svg` is the form designer page. "Reset MCU" is the chip with refresh arrows. A software framework is the tools, like the framework of D66. A Meson option is the check box.
+- **Left out:** the logos of Meson and PlatformIO (tool windows), Visual C++, QNX, Qt (project type), STM32CubeMX, vcpkg and west (16 paths).
+- **Mapped:**
+  - `actions/code/code-typedef`: `/icons/nodes/typeAlias.svg`, `/icons/codeAssistantType.svg`, `/icons/expui/nodes/typeAlias.svg`, `/icons/expui/codeAssistantType.svg`
+  - `actions/code/enum-member`: `/icons/nodes/enumVariant.svg`, `/icons/codeAssistantEnumConst.svg`, `/icons/expui/nodes/enumVariant.svg`, `/icons/expui/codeAssistantEnumConst.svg`
+  - `actions/code/method-abstract`: `/icons/nodes/abstractMethod.svg`, `/icons/groovy/abstractMethod.svg`, `/icons/expui/nodes/abstractMethod.svg`, `/icons/codeAssistantMemberAbstract.svg`, `/icons/groovy/newui/abstractMethod.svg`, `/icons/expui/codeAssistantMemberAbstract.svg`
+  - `actions/code/module`: `/icons/moduleTarget.svg`
+  - `actions/layout/checkbox`: `/icons/optionCommand.svg`
+  - `actions/network/connected`: `/icons/run/unrealEngineConnected.svg`, `/icons/expui/run/unrealEngineConnected.svg`, `/icons/expui/run/unrealEngineConnected@20x20.svg`
+  - `actions/network/disconnect`: `/icons/run/unrealEngineDisconnected.svg`, `/icons/expui/run/unrealEngineDisconnected.svg`, `/icons/expui/run/unrealEngineDisconnected@20x20.svg`
+  - `actions/path/path-union`: `/icons/nodes/union.svg`, `/icons/expui/nodes/union.svg`, `/icons/codeAssistantUnion.svg`, `/icons/expui/codeAssistantUnion.svg`
+  - `apps/remote-desktop`: `/icons/remoteToolSet.svg`, `/icons/expui/remoteToolSet.svg`
+  - `devices/cpu`: `/icons/showCacheable.svg`, `/icons/OcdRunConfiguration.svg`, `/icons/expui/showCacheable.svg`, `/icons/expui/ocdRunConfiguration.svg`
+  - `devices/cpu-refresh`: `/icons/ResetMcu.svg`, `/icons/expui/resetMcu.svg`
+  - `devices/game-controller`: `/icons/run/unrealStatusOn.svg`, `/icons/expui/run/unrealStatusOn.svg`, `/icons/expui/run/unrealStatusOn@20x20.svg`
+  - `devices/game-controller-pause`: `/icons/run/unrealStatusPause.svg`, `/icons/expui/run/unrealStatusPause.svg`, `/icons/expui/run/unrealStatusPause@20x20.svg`
+  - `devices/game-controller-skip`: `/icons/run/unrealFrameSkip.svg`, `/icons/expui/run/unrealFrameSkip.svg`, `/icons/expui/run/unrealFrameSkip@20x20.svg`
+  - `devices/game-controller-start`: `/icons/run/unrealStatusPlay.svg`, `/icons/expui/run/unrealStatusPlay.svg`, `/icons/expui/run/unrealStatusPlay@20x20.svg`
+  - `devices/game-controller-stop`: `/icons/run/unrealStatusStop.svg`, `/icons/expui/run/unrealStatusStop.svg`, `/icons/expui/run/unrealStatusStop@20x20.svg`
+  - `mime/application-x-designer`: `/icons/qt.svg`, `/icons/expui/qt.svg`
+  - `mime/list-file`: `/icons/toolWindows/toolWindowUnrealLog.svg`, `/icons/expui/toolWindows/toolWindowUnrealLog.svg`, `/icons/expui/toolWindows/toolWindowUnrealLog@20x20.svg`
+  - `mime/qt-resource-file`: `/icons/qrc.svg`, `/icons/expui/qrc.svg`
+  - `mime/text-x-qml`: `/icons/qml.svg`, `/icons/expui/qml.svg`
+  - `objects/tools`: `/icons/softwareFramework.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — mime/makefile — edited
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

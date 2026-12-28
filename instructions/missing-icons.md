@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1302 icons for 6026 IDE paths. The number of D designs is an upper limit: many
+Already done: 1309 icons for 6085 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -99,7 +99,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logo of Azure DevOps | 4 |
 | Logo of Colima | 1 |
 | Logos of Podman and werf | 3 |
-| Logos of Meson, PlatformIO, Cygwin, MinGW and Lauterbach | 8 |
+| Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west | 24 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
@@ -182,7 +182,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D64 (done) | Docker, Kubernetes and cloud (3 of 3) | 29 | 46 |
 | D65 (done) | C, C++ and embedded (1 of 3) | 31 | 58 |
 | D66 (done) | C, C++ and embedded (2 of 3) | 25 | 39 |
-| D67 | C, C++ and embedded (3 of 3) | 31 | 75 |
+| D67 (done) | C, C++ and embedded (3 of 3) | 21 | 59 |
 | D68 | JavaScript, TypeScript and Node.js (1 of 3) | 31 | 40 |
 | D69 | JavaScript, TypeScript and Node.js (2 of 3) | 31 | 45 |
 | D70 | JavaScript, TypeScript and Node.js (3 of 3) | 32 | 36 |
@@ -2852,37 +2852,27 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D67: C, C++ and embedded (3 of 3)
 
-- [ ] `/icons/modPlatformIO.svg`
-- [ ] `/icons/moduleTarget.svg`
-- [ ] `/icons/MSVC.svg`
-- [ ] `/icons/nodes/abstractMethod.svg`; also: `/icons/groovy/abstractMethod.svg`, `/icons/expui/nodes/abstractMethod.svg`, `/icons/codeAssistantMemberAbstract.svg`, `/icons/groovy/newui/abstractMethod.svg`, `/icons/expui/codeAssistantMemberAbstract.svg`
-- [ ] `/icons/nodes/enumVariant.svg`; also: `/icons/codeAssistantEnumConst.svg`, `/icons/expui/nodes/enumVariant.svg`, `/icons/expui/codeAssistantEnumConst.svg`
-- [ ] `/icons/nodes/typeAlias.svg`; also: `/icons/codeAssistantType.svg`, `/icons/expui/nodes/typeAlias.svg`, `/icons/expui/codeAssistantType.svg`
-- [ ] `/icons/nodes/union.svg`; also: `/icons/expui/nodes/union.svg`, `/icons/codeAssistantUnion.svg`, `/icons/expui/codeAssistantUnion.svg`
-- [ ] `/icons/optionCommand.svg`
-- [ ] `/icons/qml.svg`; also: `/icons/expui/qml.svg`
-- [ ] `/icons/qnx.svg`
-- [ ] `/icons/qrc.svg`; also: `/icons/expui/qrc.svg`
-- [ ] `/icons/qt.svg`; also: `/icons/expui/qt.svg`
-- [ ] `/icons/qtCMake.svg`; also: `/icons/expui/qtCMake.svg`
-- [ ] `/icons/remoteToolSet.svg`; also: `/icons/expui/remoteToolSet.svg`
-- [ ] `/icons/ResetMcu.svg`; also: `/icons/expui/resetMcu.svg`
-- [ ] `/icons/run/unrealEngineConnected.svg`; also: `/icons/expui/run/unrealEngineConnected.svg`, `/icons/expui/run/unrealEngineConnected@20x20.svg`
-- [ ] `/icons/run/unrealEngineDisconnected.svg`; also: `/icons/expui/run/unrealEngineDisconnected.svg`, `/icons/expui/run/unrealEngineDisconnected@20x20.svg`
-- [ ] `/icons/run/unrealFrameSkip.svg`; also: `/icons/expui/run/unrealFrameSkip.svg`, `/icons/expui/run/unrealFrameSkip@20x20.svg`
-- [ ] `/icons/run/unrealStatusOn.svg`; also: `/icons/expui/run/unrealStatusOn.svg`, `/icons/expui/run/unrealStatusOn@20x20.svg`
-- [ ] `/icons/run/unrealStatusPause.svg`; also: `/icons/expui/run/unrealStatusPause.svg`, `/icons/expui/run/unrealStatusPause@20x20.svg`
-- [ ] `/icons/run/unrealStatusPlay.svg`; also: `/icons/expui/run/unrealStatusPlay.svg`, `/icons/expui/run/unrealStatusPlay@20x20.svg`
-- [ ] `/icons/run/unrealStatusStop.svg`; also: `/icons/expui/run/unrealStatusStop.svg`, `/icons/expui/run/unrealStatusStop@20x20.svg`
-- [ ] `/icons/showCacheable.svg`; also: `/icons/OcdRunConfiguration.svg`, `/icons/expui/showCacheable.svg`, `/icons/expui/ocdRunConfiguration.svg`
-- [ ] `/icons/softwareFramework.svg`
-- [ ] `/icons/STM32CubeMX.svg`; also: `/icons/expui/STM32CubeMX.svg`
-- [ ] `/icons/toolWindowMeson.svg` (13×13); also: `/icons/expui/toolWindowMeson.svg`, `/icons/expui/toolWindowMeson@20x20.svg`
-- [ ] `/icons/toolWindowPlatformIO.svg`; also: `/icons/toolWindowPlatformIO@20x20.svg`
-- [ ] `/icons/toolWindows/toolWindowUnrealLog.svg` (13×13); also: `/icons/expui/toolWindows/toolWindowUnrealLog.svg`, `/icons/expui/toolWindows/toolWindowUnrealLog@20x20.svg`
-- [ ] `/icons/vcpkg.svg`
-- [ ] `/icons/west.svg`
-- [ ] `/icons/westToolWindow.svg`; also: `/icons/westToolWindow@20x20.svg`
+- [x] `/icons/moduleTarget.svg`
+- [x] `/icons/nodes/abstractMethod.svg`; also: `/icons/groovy/abstractMethod.svg`, `/icons/expui/nodes/abstractMethod.svg`, `/icons/codeAssistantMemberAbstract.svg`, `/icons/groovy/newui/abstractMethod.svg`, `/icons/expui/codeAssistantMemberAbstract.svg`
+- [x] `/icons/nodes/enumVariant.svg`; also: `/icons/codeAssistantEnumConst.svg`, `/icons/expui/nodes/enumVariant.svg`, `/icons/expui/codeAssistantEnumConst.svg`
+- [x] `/icons/nodes/typeAlias.svg`; also: `/icons/codeAssistantType.svg`, `/icons/expui/nodes/typeAlias.svg`, `/icons/expui/codeAssistantType.svg`
+- [x] `/icons/nodes/union.svg`; also: `/icons/expui/nodes/union.svg`, `/icons/codeAssistantUnion.svg`, `/icons/expui/codeAssistantUnion.svg`
+- [x] `/icons/optionCommand.svg`
+- [x] `/icons/qml.svg`; also: `/icons/expui/qml.svg`
+- [x] `/icons/qrc.svg`; also: `/icons/expui/qrc.svg`
+- [x] `/icons/qt.svg`; also: `/icons/expui/qt.svg`
+- [x] `/icons/remoteToolSet.svg`; also: `/icons/expui/remoteToolSet.svg`
+- [x] `/icons/ResetMcu.svg`; also: `/icons/expui/resetMcu.svg`
+- [x] `/icons/run/unrealEngineConnected.svg`; also: `/icons/expui/run/unrealEngineConnected.svg`, `/icons/expui/run/unrealEngineConnected@20x20.svg`
+- [x] `/icons/run/unrealEngineDisconnected.svg`; also: `/icons/expui/run/unrealEngineDisconnected.svg`, `/icons/expui/run/unrealEngineDisconnected@20x20.svg`
+- [x] `/icons/run/unrealFrameSkip.svg`; also: `/icons/expui/run/unrealFrameSkip.svg`, `/icons/expui/run/unrealFrameSkip@20x20.svg`
+- [x] `/icons/run/unrealStatusOn.svg`; also: `/icons/expui/run/unrealStatusOn.svg`, `/icons/expui/run/unrealStatusOn@20x20.svg`
+- [x] `/icons/run/unrealStatusPause.svg`; also: `/icons/expui/run/unrealStatusPause.svg`, `/icons/expui/run/unrealStatusPause@20x20.svg`
+- [x] `/icons/run/unrealStatusPlay.svg`; also: `/icons/expui/run/unrealStatusPlay.svg`, `/icons/expui/run/unrealStatusPlay@20x20.svg`
+- [x] `/icons/run/unrealStatusStop.svg`; also: `/icons/expui/run/unrealStatusStop.svg`, `/icons/expui/run/unrealStatusStop@20x20.svg`
+- [x] `/icons/showCacheable.svg`; also: `/icons/OcdRunConfiguration.svg`, `/icons/expui/showCacheable.svg`, `/icons/expui/ocdRunConfiguration.svg`
+- [x] `/icons/softwareFramework.svg`
+- [x] `/icons/toolWindows/toolWindowUnrealLog.svg` (13×13); also: `/icons/expui/toolWindows/toolWindowUnrealLog.svg`, `/icons/expui/toolWindows/toolWindowUnrealLog@20x20.svg`
 
 ## D68: JavaScript, TypeScript and Node.js (1 of 3)
 
