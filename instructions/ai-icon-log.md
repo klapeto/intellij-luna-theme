@@ -31,6 +31,44 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D62, Docker, Kubernetes and cloud 1 of 3: 14 icons, 61 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D62"
+- **New designs, 14:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/ship-wheel`, `mime/archive-wheel`, `mime/document-wheel`, `places/folder-wheel`, `actions/table/table-wheel`, `actions/table/table-lock`, `actions/network/link-lock`, `status/security/shield-link`, `objects/plugin-pair`, `mime/document-plugin`, `devices/server-disc`, `devices/server-go`, `actions/virtual-machine/virtual-machines-stopped` (in the sister in `status/virtual-machine/`), `objects/database-off`.
+- **Based on:** each SVG names its source.
+- **Shadows:** the internal shadow under each object in front: crisp on the two pages, blurred elsewhere; to the lower left, under the power sign at the left edge to the lower right. None in `link-lock`, where the chain and the lock hardly touch.
+- **Choices:** Docker is the pair of virtual machines, as `Docker.svg` already was, and with the power sign when stopped. Helm is a ship's wheel, the object, not the logo. Its lock files show what is locked, the chart or the links, without the wheel, which would be a third object. A registry is a server with a disc, because images show a disc here. Custom resources are plugins, their definition a page with one. Daemon sets run in the background, like services. Telepresence is remote debugging. `dbmsInvisible` is the faint database shown until the pointer is on it, so it is grey.
+- **Left out:** the logo of Colima.
+- **Mapped:**
+  - `actions/code/event`: `/icons/events.svg`, `/icons/newui/events.svg`
+  - `actions/debug/remote-debug`: `/icons/debugWithTelepresence.svg`, `/icons/newui/debugWithTelepresence.svg`
+  - `actions/network/link-lock`: `/icons/helmRequirementsLock.svg`, `/icons/newui/helmRequirementsLock.svg`
+  - `actions/object/object-group`: `/icons/group.svg`, `/icons/newui/group.svg`
+  - `actions/refresh/refresh-auto`: `/icons/autoRefresh.svg`, `/icons/newui/autoRefresh.svg`
+  - `actions/system/notification-progress-inactive`: `/icons/defined.svg`
+  - `actions/table/table-lock`: `/icons/helmChartLock.svg`, `/icons/newui/helmChartLock.svg`
+  - `actions/table/table-wheel`: `/icons/helmChart.svg`, `/icons/newui/helmChart.svg`
+  - `actions/virtual-machine/virtual-machines`: `/icons/Docker_toolwin.svg`, `/icons/expui/toolWindowDocker.svg`, `/icons/expui/toolWindowDocker@20x20.svg`, `/icons/DockerCompose.svg`, `/icons/DockerComposeFile.svg`, `/icons/expui/dockerCompose.svg`, `/icons/DockerComposeScaledService.svg`, `/icons/expui/dockerComposeScaledServiceUp.svg`
+  - `actions/virtual-machine/virtual-machines-stopped`: `/icons/ContainersList_2_grey.svg`, `/icons/expui/composeProjectStopped.svg`, `/icons/DockerComposeScaledServiceStopped.svg`, `/icons/expui/dockerComposeScaledServiceStopped.svg`, `/icons/DockerComposeServiceStopped.svg`, `/icons/expui/dockerComposeServiceStopped.svg`
+  - `apps/services`: `/icons/daemonSet.svg`, `/icons/newui/daemonSet.svg`, `/icons/daemonSets.svg`, `/icons/newui/daemonSets.svg`
+  - `devices/server-disc`: `/icons/dockerRegistry.svg`, `/icons/expui/dockerRegistry.svg`
+  - `devices/server-go`: `/icons/forwardPorts.svg`, `/icons/newui/forwardPorts.svg`
+  - `mime/archive-wheel`: `/icons/helmArchive.svg`, `/icons/newui/helmArchive.svg`
+  - `mime/config-file`: `/icons/configMap.svg`, `/icons/newui/configMap.svg`
+  - `mime/document-plugin`: `/icons/customResourceDefinition.svg`, `/icons/newui/customResourceDefinition.svg`
+  - `mime/document-wheel`: `/icons/helmNotes.svg`, `/icons/newui/helmNotes.svg`
+  - `objects/clock`: `/icons/cronJobs.svg`, `/icons/newui/cronJobs.svg`
+  - `objects/database-off`: `/icons/expui/dbmsInvisible.svg`, `/icons/newui/dbmsInvisible.svg`
+  - `objects/plugin`: `/icons/customResource.svg`, `/icons/newui/customResource.svg`
+  - `objects/plugin-pair`: `/icons/customResources.svg`, `/icons/newui/customResources.svg`
+  - `objects/ship-wheel`: `/icons/helm.svg`, `/icons/newui/helm.svg`
+  - `places/folder-wheel`: `/icons/helmDirectory.svg`, `/icons/newui/helmDirectory.svg`
+  - `status/security/shield`: `/icons/clusterRole.svg`, `/icons/newui/clusterRole.svg`
+  - `status/security/shield-link`: `/icons/clusterRoleBinding.svg`, `/icons/newui/clusterRoleBinding.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all icons compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D61, ReSharper common, inspections and services 11 of 11: 9 icons, 90 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

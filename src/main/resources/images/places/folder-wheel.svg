@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/places/folder-wheel.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1446" y="-0.1495" width="1.2891" height="1.2990">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back15-folder36-linearGradient1">
+   <stop style="stop-color:#cc9900;stop-opacity:1" offset="0" id="back15-folder36-stop1" />
+   <stop style="stop-color:#996600;stop-opacity:1" offset="1" id="back15-folder36-stop2" />
+  </linearGradient>
+  <linearGradient id="back15-folder36-linearGradient99492">
+   <stop style="stop-color:#d3a03a;stop-opacity:1" offset="0" id="back15-folder36-stop99488" />
+   <stop style="stop-color:#f8c55f;stop-opacity:1" offset="1" id="back15-folder36-stop99490" />
+  </linearGradient>
+  <linearGradient id="back15-folder36-linearGradient70027">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back15-folder36-stop70023" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back15-folder36-stop70025" />
+  </linearGradient>
+  <linearGradient id="back15-folder36-linearGradient17863">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="back15-folder36-stop17859" />
+   <stop style="stop-color:#ffd46e;stop-opacity:1" offset="0.5" id="back15-folder36-stop30484" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="back15-folder36-stop17861" />
+  </linearGradient>
+  <linearGradient xlink:href="#back15-folder36-linearGradient17863" id="back15-folder36-linearGradient17865" x1="-3.932291" y1="12.5" x2="-3.932291" y2="4.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#back15-folder36-linearGradient70027" id="back15-folder36-linearGradient70029" x1="-1.432291" y1="15.5" x2="-1.432291" y2="11.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(22,-3)" />
+  <linearGradient xlink:href="#back15-folder36-linearGradient99492" id="back15-folder36-linearGradient99494" x1="7.067709" y1="12.5" x2="7.067709" y2="8.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(18)" />
+  <linearGradient xlink:href="#back15-folder36-linearGradient1" id="back15-folder36-linearGradient2" x1="18.067709" y1="2.5" x2="26.067709" y2="13.5" gradientUnits="userSpaceOnUse" />
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 14.569 1.999 L 14.569 2.999 L 13.567 2.999 L 13.567 4.001 L 12.567 4.001 L 12.567 5.5 L 12.567 13 L 13.567 13 L 13.567 14 L 16.068 14 L 25.567 14 L 26.567 14 L 26.567 13.5 L 26.569 13.5 L 26.569 13 L 27.569 13 L 27.569 6 L 25.567 6 L 25.567 4.001 L 21.069 4.001 L 20.005 4.001 L 19.567 4.001 L 19.567 2.999 L 18.567 2.999 L 18.567 1.999 L 14.569 1.999 z " transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000) translate(-12.567709)" />
+  </clipPath>
+  <linearGradient id="front16-wheel33-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffcc99;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#cc8033;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#804000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000)">
+     <g transform="translate(-12.567709)">
+      <path d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+      <path d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" style="fill:#000000;stroke-width:0.1;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.5000,10.0000) scale(0.09000,0.09000) translate(-50.0000,-50.0000)">
+     <path d="M82.00 45.00 L98.00 44.00 L98.00 56.00 L82.00 55.00 z M76.16 69.09 L88.18 79.70 L79.70 88.18 L69.09 76.16 z M55.00 82.00 L56.00 98.00 L44.00 98.00 L45.00 82.00 z M30.91 76.16 L20.30 88.18 L11.82 79.70 L23.84 69.09 z M18.00 55.00 L2.00 56.00 L2.00 44.00 L18.00 45.00 z M23.84 30.91 L11.82 20.30 L20.30 11.82 L30.91 23.84 z M45.00 18.00 L44.00 2.00 L56.00 2.00 L55.00 18.00 z M69.09 23.84 L79.70 11.82 L88.18 20.30 L76.16 30.91 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M50.00 47.50 L72.00 47.50 L72.00 52.50 L50.00 52.50 z M51.77 48.23 L67.32 63.79 L63.79 67.32 L48.23 51.77 z M52.50 50.00 L52.50 72.00 L47.50 72.00 L47.50 50.00 z M51.77 51.77 L36.21 67.32 L32.68 63.79 L48.23 48.23 z M50.00 52.50 L28.00 52.50 L28.00 47.50 L50.00 47.50 z M48.23 51.77 L32.68 36.21 L36.21 32.68 L51.77 48.23 z M47.50 50.00 L47.50 28.00 L52.50 28.00 L52.50 50.00 z M48.23 48.23 L63.79 32.68 L67.32 36.21 L51.77 51.77 z" style="fill:#000000;stroke:#000000;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M16 50 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 z M30 50 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0 z" style="fill:#000000;stroke:#000000;stroke-width:5;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-folder">
+   <g transform="translate(6.6200,5.2953) scale(0.87922,0.87922) translate(-7.5067,-8.0000)">
+    <g id="back15-folder36-layer1" transform="translate(-12.567709)">
+     <path id="back15-folder36-path50157" style="fill:url(#back15-folder36-linearGradient17865);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 15.067709,2.5 h 3 l 1.937779,2 h 5.062221 v 9 h -11 l -1,-1 v -8 z" />
+     <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 19.567709,5.5 h 5.5" id="back15-folder36-path50009" />
+     <path id="back15-folder36-rect51881" style="fill:url(#back15-folder36-linearGradient70029);fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m 16.067709,6.5 h 10 c 0.554,0 1,0.446 1,1 v 5 l -1,1 h -10 c -0.554,0 -1,-0.446 -1,-1 v -5 z" />
+     <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 16.067709,7.5 v 6" id="back15-folder36-path90149" />
+     <path style="fill:none;fill-opacity:1;stroke:#ffff99;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 26.067709,7.5 v 6" id="back15-folder36-path90149-3" />
+     <path style="fill:none;stroke:#ffffff;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 15.067709,7.5 h 12" id="back15-folder36-path84301" />
+     <path style="fill:none;stroke:url(#back15-folder36-linearGradient99494);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m 25.067709,6.5 v 7" id="back15-folder36-path99486" />
+     <rect style="fill:#ffe680;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="back15-folder36-rect109807" width="1" height="1" x="24.567709" y="7" />
+     <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back15-folder36-rect1-3-6" width="1" height="1" x="18.567709" y="4" />
+     <rect style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-linecap:butt;stroke-linejoin:miter" id="back15-folder36-rect1-3-6-6" width="1" height="1" x="13.567709" y="4" />
+     <path id="back15-folder36-rect1-3-0" style="fill:#ffffff" d="m 14.567709,3 h 4 v 1 h -4 z" />
+     <path id="back15-folder36-rect1" style="fill:url(#back15-folder36-linearGradient2);stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1" d="m 14.567709,2 v 1 h 4 V 2 Z m 4,1 v 1 h 1 V 3 Z m -3,10 V 7 h -1 v 6 h -1.000004 v 1 h 2.5 9.5 1 v -1 m 0,-6 v 6 h 1 V 6 h -2 V 4 h -4.5 -1.0625 -0.4375 v 1 h 0.4375 1.0625 3.5 v 1 h -9 v 1 m -2,6 V 4.5 4 h -1 V 5.5 13 Z m 0,-9 h 1 V 3 h -1 z" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 44.01 -0.499 A 2.5 2.5 0 0 0 41.493 2.148 L 42.274 14.323 C 37.934 15.263 33.869 16.978 30.252 19.314 L 22.179 10.156 A 2.5 2.5 0 0 0 20.378 9.332 A 2.5 2.5 0 0 0 18.533 10.048 L 10.048 18.533 A 2.5 2.5 0 0 0 10.156 22.179 L 19.314 30.252 C 16.978 33.869 15.263 37.934 14.323 42.274 L 2.148 41.493 A 2.5 2.5 0 0 0 -0.499 44.01 L -0.499 55.99 A 2.5 2.5 0 0 0 2.148 58.507 L 14.323 57.726 C 15.263 62.066 16.978 66.131 19.314 69.748 L 10.156 77.821 A 2.5 2.5 0 0 0 10.048 81.467 L 18.533 89.952 A 2.5 2.5 0 0 0 22.179 89.844 L 30.252 80.686 C 33.869 83.022 37.934 84.737 42.274 85.677 L 41.493 97.852 A 2.5 2.5 0 0 0 44.01 100.499 L 55.99 100.499 A 2.5 2.5 0 0 0 58.507 97.852 L 57.726 85.677 C 62.066 84.737 66.131 83.022 69.748 80.686 L 77.821 89.844 A 2.5 2.5 0 0 0 81.467 89.952 L 89.952 81.467 A 2.5 2.5 0 0 0 89.844 77.821 L 80.686 69.748 C 83.022 66.131 84.737 62.066 85.677 57.726 L 97.852 58.507 A 2.5 2.5 0 0 0 100.499 55.99 L 100.499 44.01 A 2.5 2.5 0 0 0 97.852 41.493 L 85.677 42.274 C 84.737 37.934 83.022 33.869 80.686 30.252 L 89.844 22.179 A 2.5 2.5 0 0 0 89.952 18.533 L 81.467 10.048 A 2.5 2.5 0 0 0 79.622 9.332 A 2.5 2.5 0 0 0 77.821 10.156 L 69.748 19.314 C 66.131 16.978 62.066 15.263 57.726 14.323 L 58.507 2.148 A 2.5 2.5 0 0 0 55.99 -0.499 L 44.01 -0.499 z M 45.747 33.008 L 45.747 39.735 L 40.994 34.983 C 42.455 34.107 44.047 33.429 45.747 33.008 z M 54.253 33.008 C 55.953 33.429 57.545 34.107 59.006 34.983 L 54.253 39.735 L 54.253 33.008 z M 34.983 40.994 L 39.735 45.747 L 33.008 45.747 C 33.429 44.047 34.107 42.455 34.983 40.994 z M 65.017 40.994 C 65.893 42.455 66.571 44.047 66.992 45.747 L 60.265 45.747 L 65.017 40.994 z M 33.008 54.253 L 39.735 54.253 L 34.983 59.006 C 34.107 57.545 33.429 55.953 33.008 54.253 z M 60.265 54.253 L 66.992 54.253 C 66.571 55.953 65.893 57.545 65.017 59.006 L 60.265 54.253 z M 45.747 60.265 L 45.747 66.992 C 44.047 66.571 42.455 65.893 40.994 65.017 L 45.747 60.265 z M 54.253 60.265 L 59.006 65.017 C 57.545 65.893 55.953 66.571 54.253 66.992 L 54.253 60.265 z " transform="translate(-0.5,0.4) translate(10.5000,10.0000) scale(0.09000,0.09000) translate(-50.0000,-50.0000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front16-wheel">
+   <g transform="translate(10.5000,10.0000) scale(0.09000,0.09000) translate(-50.0000,-50.0000)">
+    <path d="M82.00 45.00 L98.00 44.00 L98.00 56.00 L82.00 55.00 z M76.16 69.09 L88.18 79.70 L79.70 88.18 L69.09 76.16 z M55.00 82.00 L56.00 98.00 L44.00 98.00 L45.00 82.00 z M30.91 76.16 L20.30 88.18 L11.82 79.70 L23.84 69.09 z M18.00 55.00 L2.00 56.00 L2.00 44.00 L18.00 45.00 z M23.84 30.91 L11.82 20.30 L20.30 11.82 L30.91 23.84 z M45.00 18.00 L44.00 2.00 L56.00 2.00 L55.00 18.00 z M69.09 23.84 L79.70 11.82 L88.18 20.30 L76.16 30.91 z" style="fill:url(#front16-wheel33-a);stroke:#4d2600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M50.00 47.50 L72.00 47.50 L72.00 52.50 L50.00 52.50 z M51.77 48.23 L67.32 63.79 L63.79 67.32 L48.23 51.77 z M52.50 50.00 L52.50 72.00 L47.50 72.00 L47.50 50.00 z M51.77 51.77 L36.21 67.32 L32.68 63.79 L48.23 48.23 z M50.00 52.50 L28.00 52.50 L28.00 47.50 L50.00 47.50 z M48.23 51.77 L32.68 36.21 L36.21 32.68 L51.77 48.23 z M47.50 50.00 L47.50 28.00 L52.50 28.00 L52.50 50.00 z M48.23 48.23 L63.79 32.68 L67.32 36.21 L51.77 51.77 z" style="fill:url(#front16-wheel33-a);stroke:#4d2600;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M16 50 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0 z M30 50 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0 z" style="fill:url(#front16-wheel33-a);fill-rule:evenodd;stroke:#4d2600;stroke-width:5" />
+    <path d="M42 50 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 z" style="fill:#ffcc00;stroke:#4d2600;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

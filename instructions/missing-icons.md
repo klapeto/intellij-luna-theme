@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 1246 icons for 5781 IDE paths. The number of D designs is an upper limit: many
+Already done: 1260 icons for 5842 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -97,6 +97,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of GitHub and GitLab with a warning, or for a tool window | 5 |
 | Logo of Perforce | 1 |
 | Logo of Azure DevOps | 4 |
+| Logo of Colima | 1 |
 | Logos of Tomcat and Vagrant | 2 |
 | Question mark on a breakpoint, 7 px wide | 2 |
 | Logo of JetBrains Toolbox | 1 |
@@ -174,7 +175,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D59 (done) | ReSharper: common, inspections and services (9 of 11) | 12 | 61 |
 | D60 (done) | ReSharper: common, inspections and services (10 of 11) | 41 | 54 |
 | D61 (done) | ReSharper: common, inspections and services (11 of 11) | 43 | 90 |
-| D62 | Docker, Kubernetes and cloud (1 of 3) | 30 | 62 |
+| D62 (done) | Docker, Kubernetes and cloud (1 of 3) | 29 | 61 |
 | D63 | Docker, Kubernetes and cloud (2 of 3) | 31 | 41 |
 | D64 | Docker, Kubernetes and cloud (3 of 3) | 31 | 49 |
 | D65 | C, C++ and embedded (1 of 3) | 31 | 58 |
@@ -2689,36 +2690,35 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D62: Docker, Kubernetes and cloud (1 of 3)
 
-- [ ] `/icons/autoRefresh.svg`; also: `/icons/newui/autoRefresh.svg`
-- [ ] `/icons/clusterRole.svg`; also: `/icons/newui/clusterRole.svg`
-- [ ] `/icons/clusterRoleBinding.svg`; also: `/icons/newui/clusterRoleBinding.svg`
-- [ ] `/icons/expui/colima.svg`
-- [ ] `/icons/configMap.svg`; also: `/icons/newui/configMap.svg`
-- [ ] `/icons/ContainersList_2_grey.svg`; also: `/icons/expui/composeProjectStopped.svg`
-- [ ] `/icons/cronJobs.svg`; also: `/icons/newui/cronJobs.svg`
-- [ ] `/icons/customResource.svg`; also: `/icons/newui/customResource.svg`
-- [ ] `/icons/customResourceDefinition.svg`; also: `/icons/newui/customResourceDefinition.svg`
-- [ ] `/icons/customResources.svg`; also: `/icons/newui/customResources.svg`
-- [ ] `/icons/daemonSet.svg`; also: `/icons/newui/daemonSet.svg`
-- [ ] `/icons/daemonSets.svg`; also: `/icons/newui/daemonSets.svg`
-- [ ] `/icons/expui/dbmsInvisible.svg`; also: `/icons/newui/dbmsInvisible.svg`
-- [ ] `/icons/debugWithTelepresence.svg`; also: `/icons/newui/debugWithTelepresence.svg`
-- [ ] `/icons/defined.svg`
-- [ ] `/icons/Docker_toolwin.svg` (13×13); also: `/icons/expui/toolWindowDocker.svg`, `/icons/expui/toolWindowDocker@20x20.svg`
-- [ ] `/icons/DockerCompose.svg`; also: `/icons/DockerComposeFile.svg`, `/icons/expui/dockerCompose.svg`, `/icons/DockerComposeScaledService.svg`, `/icons/expui/dockerComposeScaledServiceUp.svg`
-- [ ] `/icons/DockerComposeScaledServiceStopped.svg`; also: `/icons/expui/dockerComposeScaledServiceStopped.svg`
-- [ ] `/icons/DockerComposeServiceStopped.svg`; also: `/icons/expui/dockerComposeServiceStopped.svg`
-- [ ] `/icons/dockerRegistry.svg`; also: `/icons/expui/dockerRegistry.svg`
-- [ ] `/icons/events.svg`; also: `/icons/newui/events.svg`
-- [ ] `/icons/forwardPorts.svg`; also: `/icons/newui/forwardPorts.svg`
-- [ ] `/icons/group.svg`; also: `/icons/newui/group.svg`
-- [ ] `/icons/helm.svg`; also: `/icons/newui/helm.svg`
-- [ ] `/icons/helmArchive.svg`; also: `/icons/newui/helmArchive.svg`
-- [ ] `/icons/helmChart.svg`; also: `/icons/newui/helmChart.svg`
-- [ ] `/icons/helmChartLock.svg`; also: `/icons/newui/helmChartLock.svg`
-- [ ] `/icons/helmDirectory.svg`; also: `/icons/newui/helmDirectory.svg`
-- [ ] `/icons/helmNotes.svg`; also: `/icons/newui/helmNotes.svg`
-- [ ] `/icons/helmRequirementsLock.svg`; also: `/icons/newui/helmRequirementsLock.svg`
+- [x] `/icons/autoRefresh.svg`; also: `/icons/newui/autoRefresh.svg`
+- [x] `/icons/clusterRole.svg`; also: `/icons/newui/clusterRole.svg`
+- [x] `/icons/clusterRoleBinding.svg`; also: `/icons/newui/clusterRoleBinding.svg`
+- [x] `/icons/configMap.svg`; also: `/icons/newui/configMap.svg`
+- [x] `/icons/ContainersList_2_grey.svg`; also: `/icons/expui/composeProjectStopped.svg`
+- [x] `/icons/cronJobs.svg`; also: `/icons/newui/cronJobs.svg`
+- [x] `/icons/customResource.svg`; also: `/icons/newui/customResource.svg`
+- [x] `/icons/customResourceDefinition.svg`; also: `/icons/newui/customResourceDefinition.svg`
+- [x] `/icons/customResources.svg`; also: `/icons/newui/customResources.svg`
+- [x] `/icons/daemonSet.svg`; also: `/icons/newui/daemonSet.svg`
+- [x] `/icons/daemonSets.svg`; also: `/icons/newui/daemonSets.svg`
+- [x] `/icons/expui/dbmsInvisible.svg`; also: `/icons/newui/dbmsInvisible.svg`
+- [x] `/icons/debugWithTelepresence.svg`; also: `/icons/newui/debugWithTelepresence.svg`
+- [x] `/icons/defined.svg`
+- [x] `/icons/Docker_toolwin.svg` (13×13); also: `/icons/expui/toolWindowDocker.svg`, `/icons/expui/toolWindowDocker@20x20.svg`
+- [x] `/icons/DockerCompose.svg`; also: `/icons/DockerComposeFile.svg`, `/icons/expui/dockerCompose.svg`, `/icons/DockerComposeScaledService.svg`, `/icons/expui/dockerComposeScaledServiceUp.svg`
+- [x] `/icons/DockerComposeScaledServiceStopped.svg`; also: `/icons/expui/dockerComposeScaledServiceStopped.svg`
+- [x] `/icons/DockerComposeServiceStopped.svg`; also: `/icons/expui/dockerComposeServiceStopped.svg`
+- [x] `/icons/dockerRegistry.svg`; also: `/icons/expui/dockerRegistry.svg`
+- [x] `/icons/events.svg`; also: `/icons/newui/events.svg`
+- [x] `/icons/forwardPorts.svg`; also: `/icons/newui/forwardPorts.svg`
+- [x] `/icons/group.svg`; also: `/icons/newui/group.svg`
+- [x] `/icons/helm.svg`; also: `/icons/newui/helm.svg`
+- [x] `/icons/helmArchive.svg`; also: `/icons/newui/helmArchive.svg`
+- [x] `/icons/helmChart.svg`; also: `/icons/newui/helmChart.svg`
+- [x] `/icons/helmChartLock.svg`; also: `/icons/newui/helmChartLock.svg`
+- [x] `/icons/helmDirectory.svg`; also: `/icons/newui/helmDirectory.svg`
+- [x] `/icons/helmNotes.svg`; also: `/icons/newui/helmNotes.svg`
+- [x] `/icons/helmRequirementsLock.svg`; also: `/icons/newui/helmRequirementsLock.svg`
 
 ## D63: Docker, Kubernetes and cloud (2 of 3)
 
