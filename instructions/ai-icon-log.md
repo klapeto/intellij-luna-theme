@@ -31,6 +31,63 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-28 — D23, databases: 32 icons, 79 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D23"
+- **New designs, 27:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: 17 `actions/table/column-*`, `table-download`, `actions/code/function-info`, `class-info`, `mime/script-plug`, `objects/database-speed`, `database-plug`, `database-link`, `database-share`, `database-script`, `apps/console-database`.
+- **Pictures the sister already had, 4:** `actions/table/check-constraint`, `places/folder-database`, `objects/bucket`, `actions/network/connect`. The last two have no 16 px drawing there and were laid out here.
+- **Corner mark, 1:** `emblems/script-mark`, for a data source made from DDL scripts.
+- **Based on:** each SVG names its source.
+- **Column icons:** a gold column is a plain one, a green one has an index. A gold key is the primary key, a blue one a foreign key, gold and blue both, grey a virtual one. The grey ball at the lower left means not null.
+- **Shadows:** none under the lines of `class-info`. Blurred internal shadow under an object in front, crisp blue on the page of `script-plug`.
+- **Choices:** a collection is a `bucket`, a collection type `array`, a data structure `hierarchy`, an SQL assembly `library`, clearing outputs `clean`, the body of a package `brackets`, converting audio `waveform`.
+- **Left out:** the logo of DataGrip, 1 path.
+- **Mapped:**
+  - `actions/code/array`: `/icons/collectionType.svg`, `/icons/expui/collectionType.svg`
+  - `actions/code/brackets`: `/icons/body.svg`, `/icons/expui/body.svg`
+  - `actions/code/class-info`: `/icons/class_instance.svg`, `/icons/expui/classInstance.svg`
+  - `actions/code/function-info`: `/icons/access_method.svg`, `/icons/expui/accessMethod.svg`
+  - `actions/code/hierarchy`: `/icons/dataStructure.svg`, `/icons/expui/dataStructure.svg`
+  - `actions/edit/clean`: `/icons/expui/clearOutputs.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/clearOutputs.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/clearOutputs.svg`
+  - `actions/network/connect`: `/icons/connector.svg`, `/icons/expui/connector.svg`
+  - `actions/player/waveform`: `/icons/audioToAudioBlue.svg`
+  - `actions/symbols/add`: `/icons/add-hover.svg`
+  - `actions/table/check-constraint`: `/icons/checkConstraint.svg`, `/icons/expui/checkConstraint.svg`
+  - `actions/table/column-dot`: `/icons/colDot.svg`, `/icons/expui/columnDot.svg`
+  - `actions/table/column-dot-index`: `/icons/colDotIndex.svg`, `/icons/expui/columnDotIndex.svg`
+  - `actions/table/column-filter`: `/icons/columnFilter.svg`, `/icons/expui/columnFilter.svg`
+  - `actions/table/column-index`: `/icons/colIndex.svg`, `/icons/expui/columnIndex.svg`
+  - `actions/table/column-key-blue`: `/icons/colBlueKey.svg`, `/icons/expui/columnBlueKey.svg`
+  - `actions/table/column-key-blue-dot`: `/icons/colBlueKeyDot.svg`, `/icons/expui/columnBlueKeyDot.svg`
+  - `actions/table/column-key-blue-dot-index`: `/icons/colBlueKeyDotIndex.svg`, `/icons/expui/columnBlueKeyDotIndex.svg`
+  - `actions/table/column-key-blue-index`: `/icons/colBlueKeyIndex.svg`, `/icons/expui/columnBlueKeyIndex.svg`
+  - `actions/table/column-key-gold`: `/icons/colGoldKey.svg`, `/icons/expui/columnGoldKey.svg`
+  - `actions/table/column-key-gold-blue`: `/icons/colGoldBlueKey.svg`, `/icons/expui/columnGoldBlueKey.svg`
+  - `actions/table/column-key-gold-blue-dot`: `/icons/colGoldBlueKeyDot.svg`, `/icons/expui/columnGoldBlueKeyDot.svg`
+  - `actions/table/column-key-gold-blue-dot-index`: `/icons/colGoldBlueKeyDotIndex.svg`, `/icons/expui/columnGoldBlueKeyDotIndex.svg`
+  - `actions/table/column-key-gold-blue-index`: `/icons/colGoldBlueKeyIndex.svg`, `/icons/expui/columnGoldBlueKeyIndex.svg`
+  - `actions/table/column-key-gold-dot`: `/icons/colGoldKeyDot.svg`, `/icons/expui/columnGoldKeyDot.svg`
+  - `actions/table/column-key-gold-dot-index`: `/icons/colGoldKeyDotIndex.svg`, `/icons/expui/columnGoldKeyDotIndex.svg`
+  - `actions/table/column-key-gold-index`: `/icons/colGoldKeyIndex.svg`, `/icons/expui/columnGoldKeyIndex.svg`
+  - `actions/table/column-key-grey`: `/icons/colGreyKey.svg`, `/icons/expui/columnGreyKey.svg`
+  - `actions/table/table-download`: `/icons/cellDownload.svg`
+  - `apps/console-database`: `/icons/expui/dbmsOutput.svg`
+  - `emblems/script-mark`: `/icons/ddlDataSourceOverlay.svg`, `/icons/expui/ddlDataSourceOverlay.svg`
+  - `mime/database-file`: `/icons/dataFile.svg`, `/icons/expui/dataFile.svg`
+  - `mime/library`: `/icons/expui/assembly.svg`
+  - `mime/script-plug`: `/icons/adapter_script.svg`, `/icons/expui/adapterScript.svg`
+  - `objects/bucket`: `/icons/collection.svg`, `/icons/expui/collection.svg`
+  - `objects/database`: `/icons/dbmsBlue.svg`
+  - `objects/database-link`: `/icons/databaseLink.svg`, `/icons/foreign_server.svg`, `/icons/expui/databaseLink.svg`, `/icons/expui/foreignServer.svg`
+  - `objects/database-plug`: `/icons/databaseExternal.svg`, `/icons/expui/databaseExternal.svg`
+  - `objects/database-script`: `/icons/ddlDbms.svg`, `/icons/expui/ddlDbms.svg`
+  - `objects/database-share`: `/icons/dataShare.svg`, `/icons/expui/dataShare.svg`
+  - `objects/database-speed`: `/icons/consoleShowPlan.svg`, `/icons/expui/consoleShowPlan.svg`
+  - `places/folder-database`: `/icons/databaseObjGroup.svg`, `/icons/expui/databaseObjectsGroup.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; each icon compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; every target exists; no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-28 — D22, Code With Me: 19 icons, 62 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

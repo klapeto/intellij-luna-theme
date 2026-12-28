@@ -14,7 +14,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, WebStorm 2026.2.0.1, In
 | **D**: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **A**: only mappings, to be checked | 0 | 0 | 0 |
 
-Already done: 749 icons for 3198 IDE paths. The number of D designs is an upper limit: many
+Already done: 781 icons for 3277 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -72,6 +72,7 @@ No IDE path uses these 16 images now. Look here first when a D line needs a pict
 | Logos of Godot and Xcode | 10 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logo of OpenAPI | 4 |
+| Logo of DataGrip | 1 |
 | Logo of Code With Me | 2 |
 | Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
 | Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types | 8 |
@@ -116,7 +117,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D20 (done) | File types and languages (1 of 2) | 27 | 56 |
 | D21 (done) | File types and languages (2 of 2) | 25 | 61 |
 | D22 (done) | Code With Me | 35 | 62 |
-| D23 | Databases (1 of 4) | 42 | 80 |
+| D23 (done) | Databases (1 of 4) | 41 | 79 |
 | D24 | Databases (2 of 4) | 43 | 69 |
 | D25 | Databases (3 of 4) | 42 | 79 |
 | D26 | Databases (4 of 4) | 43 | 82 |
@@ -1025,48 +1026,47 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D23: Databases (1 of 4)
 
-- [ ] `/icons/access_method.svg`; also: `/icons/expui/accessMethod.svg`
-- [ ] `/icons/adapter_script.svg`; also: `/icons/expui/adapterScript.svg`
-- [ ] `/icons/add-hover.svg` (10×10)
-- [ ] `/icons/expui/assembly.svg`
-- [ ] `/icons/audioToAudioBlue.svg`
-- [ ] `/icons/body.svg`; also: `/icons/expui/body.svg`
-- [ ] `/icons/cellDownload.svg`
-- [ ] `/icons/checkConstraint.svg`; also: `/icons/expui/checkConstraint.svg`; sister: actions/table/check-constraint
-- [ ] `/icons/class_instance.svg`; also: `/icons/expui/classInstance.svg`
-- [ ] `/icons/expui/clearOutputs.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/clearOutputs.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/clearOutputs.svg`
-- [ ] `/icons/colBlueKey.svg`; also: `/icons/expui/columnBlueKey.svg`
-- [ ] `/icons/colBlueKeyDot.svg`; also: `/icons/expui/columnBlueKeyDot.svg`
-- [ ] `/icons/colBlueKeyDotIndex.svg`; also: `/icons/expui/columnBlueKeyDotIndex.svg`
-- [ ] `/icons/colBlueKeyIndex.svg`; also: `/icons/expui/columnBlueKeyIndex.svg`
-- [ ] `/icons/colDot.svg`; also: `/icons/expui/columnDot.svg`
-- [ ] `/icons/colDotIndex.svg`; also: `/icons/expui/columnDotIndex.svg`
-- [ ] `/icons/colGoldBlueKey.svg`; also: `/icons/expui/columnGoldBlueKey.svg`
-- [ ] `/icons/colGoldBlueKeyDot.svg`; also: `/icons/expui/columnGoldBlueKeyDot.svg`
-- [ ] `/icons/colGoldBlueKeyDotIndex.svg`; also: `/icons/expui/columnGoldBlueKeyDotIndex.svg`
-- [ ] `/icons/colGoldBlueKeyIndex.svg`; also: `/icons/expui/columnGoldBlueKeyIndex.svg`
-- [ ] `/icons/colGoldKey.svg`; also: `/icons/expui/columnGoldKey.svg`
-- [ ] `/icons/colGoldKeyDot.svg`; also: `/icons/expui/columnGoldKeyDot.svg`
-- [ ] `/icons/colGoldKeyDotIndex.svg`; also: `/icons/expui/columnGoldKeyDotIndex.svg`
-- [ ] `/icons/colGoldKeyIndex.svg`; also: `/icons/expui/columnGoldKeyIndex.svg`
-- [ ] `/icons/colGreyKey.svg`; also: `/icons/expui/columnGreyKey.svg`
-- [ ] `/icons/colIndex.svg`; also: `/icons/expui/columnIndex.svg`
-- [ ] `/icons/collection.svg`; also: `/icons/expui/collection.svg`
-- [ ] `/icons/collectionType.svg`; also: `/icons/expui/collectionType.svg`
-- [ ] `/icons/columnFilter.svg`; also: `/icons/expui/columnFilter.svg`
-- [ ] `/icons/connector.svg`; also: `/icons/expui/connector.svg`
-- [ ] `/icons/consoleShowPlan.svg`; also: `/icons/expui/consoleShowPlan.svg`
-- [ ] `/icons/databaseExternal.svg`; also: `/icons/expui/databaseExternal.svg`
-- [ ] `/icons/databaseLink.svg`; also: `/icons/foreign_server.svg`, `/icons/expui/databaseLink.svg`, `/icons/expui/foreignServer.svg`
-- [ ] `/icons/databaseObjGroup.svg`; also: `/icons/expui/databaseObjectsGroup.svg`
-- [ ] `/icons/dataFile.svg`; also: `/icons/expui/dataFile.svg`
-- [ ] `/icons/datagrip.svg`
-- [ ] `/icons/dataShare.svg`; also: `/icons/expui/dataShare.svg`
-- [ ] `/icons/dataStructure.svg`; also: `/icons/expui/dataStructure.svg`
-- [ ] `/icons/dbmsBlue.svg`
-- [ ] `/icons/expui/dbmsOutput.svg`
-- [ ] `/icons/ddlDataSourceOverlay.svg`; also: `/icons/expui/ddlDataSourceOverlay.svg`
-- [ ] `/icons/ddlDbms.svg`; also: `/icons/expui/ddlDbms.svg`
+- [x] `/icons/access_method.svg`; also: `/icons/expui/accessMethod.svg`
+- [x] `/icons/adapter_script.svg`; also: `/icons/expui/adapterScript.svg`
+- [x] `/icons/add-hover.svg` (10×10)
+- [x] `/icons/expui/assembly.svg`
+- [x] `/icons/audioToAudioBlue.svg`
+- [x] `/icons/body.svg`; also: `/icons/expui/body.svg`
+- [x] `/icons/cellDownload.svg`
+- [x] `/icons/checkConstraint.svg`; also: `/icons/expui/checkConstraint.svg`; sister: actions/table/check-constraint
+- [x] `/icons/class_instance.svg`; also: `/icons/expui/classInstance.svg`
+- [x] `/icons/expui/clearOutputs.svg`; also: `/icons/org.jetbrains.plugins.notebooks.jupyter/clearOutputs.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/clearOutputs.svg`
+- [x] `/icons/colBlueKey.svg`; also: `/icons/expui/columnBlueKey.svg`
+- [x] `/icons/colBlueKeyDot.svg`; also: `/icons/expui/columnBlueKeyDot.svg`
+- [x] `/icons/colBlueKeyDotIndex.svg`; also: `/icons/expui/columnBlueKeyDotIndex.svg`
+- [x] `/icons/colBlueKeyIndex.svg`; also: `/icons/expui/columnBlueKeyIndex.svg`
+- [x] `/icons/colDot.svg`; also: `/icons/expui/columnDot.svg`
+- [x] `/icons/colDotIndex.svg`; also: `/icons/expui/columnDotIndex.svg`
+- [x] `/icons/colGoldBlueKey.svg`; also: `/icons/expui/columnGoldBlueKey.svg`
+- [x] `/icons/colGoldBlueKeyDot.svg`; also: `/icons/expui/columnGoldBlueKeyDot.svg`
+- [x] `/icons/colGoldBlueKeyDotIndex.svg`; also: `/icons/expui/columnGoldBlueKeyDotIndex.svg`
+- [x] `/icons/colGoldBlueKeyIndex.svg`; also: `/icons/expui/columnGoldBlueKeyIndex.svg`
+- [x] `/icons/colGoldKey.svg`; also: `/icons/expui/columnGoldKey.svg`
+- [x] `/icons/colGoldKeyDot.svg`; also: `/icons/expui/columnGoldKeyDot.svg`
+- [x] `/icons/colGoldKeyDotIndex.svg`; also: `/icons/expui/columnGoldKeyDotIndex.svg`
+- [x] `/icons/colGoldKeyIndex.svg`; also: `/icons/expui/columnGoldKeyIndex.svg`
+- [x] `/icons/colGreyKey.svg`; also: `/icons/expui/columnGreyKey.svg`
+- [x] `/icons/colIndex.svg`; also: `/icons/expui/columnIndex.svg`
+- [x] `/icons/collection.svg`; also: `/icons/expui/collection.svg`
+- [x] `/icons/collectionType.svg`; also: `/icons/expui/collectionType.svg`
+- [x] `/icons/columnFilter.svg`; also: `/icons/expui/columnFilter.svg`
+- [x] `/icons/connector.svg`; also: `/icons/expui/connector.svg`
+- [x] `/icons/consoleShowPlan.svg`; also: `/icons/expui/consoleShowPlan.svg`
+- [x] `/icons/databaseExternal.svg`; also: `/icons/expui/databaseExternal.svg`
+- [x] `/icons/databaseLink.svg`; also: `/icons/foreign_server.svg`, `/icons/expui/databaseLink.svg`, `/icons/expui/foreignServer.svg`
+- [x] `/icons/databaseObjGroup.svg`; also: `/icons/expui/databaseObjectsGroup.svg`
+- [x] `/icons/dataFile.svg`; also: `/icons/expui/dataFile.svg`
+- [x] `/icons/dataShare.svg`; also: `/icons/expui/dataShare.svg`
+- [x] `/icons/dataStructure.svg`; also: `/icons/expui/dataStructure.svg`
+- [x] `/icons/dbmsBlue.svg`
+- [x] `/icons/expui/dbmsOutput.svg`
+- [x] `/icons/ddlDataSourceOverlay.svg`; also: `/icons/expui/ddlDataSourceOverlay.svg`
+- [x] `/icons/ddlDbms.svg`; also: `/icons/expui/ddlDbms.svg`
 
 ## D24: Databases (2 of 4)
 

@@ -61,6 +61,7 @@ LEFT_OUT = [
     ('Logos of Bazel, GraphQL, Jupyter, Swift and Terraform as file types', r'^/(expui/fileTypes/(bazel|graphql|swiftLang|terraform)|(expui/)?fileTypes/jupyter|icons/org\.jetbrains\.plugins\.notebooks\.jupyter/(expui/)?jupyter)\.svg$'),
     ('Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue', r'^/(icons/(expui/)?(cuda|gradle(File)?(@20x20)?|toolWindowGradle|vue|jest/jest)|(icons/)?(expui/)?fileTypes/(cu|closure|eslint|gradle|jestSnapshot|prettier|stylelint|vue)|icons/expui/jest/jest)\.svg$'),
     ('Logo of Code With Me', r'^/(codeWithMe/cwmLogoToolbar|CodeWithMeProduct_20)\.svg$'),
+    ('Logo of DataGrip', r'^/icons/datagrip\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]

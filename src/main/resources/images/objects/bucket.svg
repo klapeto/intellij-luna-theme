@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/bucket.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-28; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="whole-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="whole64-linearGradient1189">
+   <stop style="stop-color:#a5d1fd;stop-opacity:1" offset="0" id="whole64-stop1185" />
+   <stop style="stop-color:#d2f7fe;stop-opacity:1" offset="1" id="whole64-stop1187" />
+  </linearGradient>
+  <linearGradient id="whole64-linearGradient1173">
+   <stop style="stop-color:#67b0ed;stop-opacity:1" offset="0" id="whole64-stop1169" />
+   <stop id="whole64-stop1193" offset="0.62779731" style="stop-color:#aad9ff;stop-opacity:1" />
+   <stop style="stop-color:#deffff;stop-opacity:1" offset="1" id="whole64-stop1171" />
+  </linearGradient>
+  <linearGradient id="whole64-linearGradient1163">
+   <stop style="stop-color:#ccf2ff;stop-opacity:1" offset="0" id="whole64-stop1159" />
+   <stop id="whole64-stop1167" offset="0.5" style="stop-color:#9fd1ff;stop-opacity:1" />
+   <stop style="stop-color:#deffff;stop-opacity:1" offset="1" id="whole64-stop1161" />
+  </linearGradient>
+  <linearGradient id="whole64-linearGradient1145">
+   <stop style="stop-color:#62aeeb;stop-opacity:1" offset="0" id="whole64-stop1141" />
+   <stop style="stop-color:#97cbfe;stop-opacity:1" offset="1" id="whole64-stop1143" />
+  </linearGradient>
+  <linearGradient gradientUnits="userSpaceOnUse" y2="2.5" x2="54.567711" y1="11" x1="31.567709" id="whole64-linearGradient1147-3" xlink:href="#whole64-linearGradient1145" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="0.99360228" x2="52.320591" y1="10.141542" x1="29.20693" id="whole64-linearGradient1183-5" xlink:href="#whole64-linearGradient1145" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="14.448513" x2="37.567711" y1="39" x1="37.567711" id="whole64-linearGradient1175-3" xlink:href="#whole64-linearGradient1173" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="22.5" x2="56.567711" y1="22.621016" x1="14.059734" id="whole64-linearGradient1191-9" xlink:href="#whole64-linearGradient1189" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="39.5" x2="52.567711" y1="39.50658" x1="21.491629" id="whole64-linearGradient1165-7" xlink:href="#whole64-linearGradient1163" />
+ </defs>
+ <g id="whole-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#whole-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.06200,0.06200) translate(-117.1200,-120.9600)">
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(5.2226384,0,0,5.2226384,-58.574836,-0.96622265)" style="stroke-width:0.957371;stroke-dasharray:none">
+     <path d="m 16.067709,11 c 17.5,-0.5 26.096298,-6.298149 31.5,-9 5.5,-2.75 10,-1 9.5,3 l -4.5,9.5 -25,2 z" style="fill:#000000;stroke:#000000;stroke-width:0.957371;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     <path d="m 21.067709,8.5 c 5.5,0 12.851517,4.495707 20.5,4.5 5.590169,0.0031 14,-5 15.5,-8 0.304291,3.6742726 -2.464817,25.246109 -3.464817,31.246109 -4.5,1.5 -31.84915,5.711993 -31.84915,5.711993 -1.5,-4 -6.265545,-20.306692 -6.686033,-27.958102 -0.174491,-3.175118 2,-5.5 6,-5.5 z" style="fill:#000000;stroke:#000000;stroke-width:0.957371;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+     <path d="m 21.567709,41.5 c -0.416667,-2.5 4.331426,-7.434773 11,-8.5 9.675255,-1.545509 20.704009,0.928062 21,3 0.5,3.5 -11,10 -22,10 -5.5,0 -9.671202,-2.527212 -10,-4.5 z" style="fill:#000000;stroke:#000000;stroke-width:0.957371;stroke-linejoin:miter;stroke-linecap:butt;stroke-dasharray:none" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="whole">
+  <g transform="translate(7.5000,7.5000) scale(0.06200,0.06200) translate(-117.1200,-120.9600)">
+   <g id="whole64-layer1" transform="translate(-12.567709)">
+    <g id="whole64-g1198-6" transform="matrix(5.2226384,0,0,5.2226384,-58.574836,-0.96622265)" style="opacity:1;stroke-width:0.957371;stroke-miterlimit:4;stroke-dasharray:none">
+     <path style="opacity:1;fill:url(#whole64-linearGradient1147-3);fill-opacity:1;stroke:url(#whole64-linearGradient1183-5);stroke-width:0.957371;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 16.067709,11 c 17.5,-0.5 26.096298,-6.298149 31.5,-9 5.5,-2.75 10,-1 9.5,3 l -4.5,9.5 -25,2 z" id="whole64-path1129-0" />
+     <path style="opacity:1;fill:url(#whole64-linearGradient1175-3);fill-opacity:1;stroke:url(#whole64-linearGradient1191-9);stroke-width:0.957371;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 21.067709,8.5 c 5.5,0 12.851517,4.495707 20.5,4.5 5.590169,0.0031 14,-5 15.5,-8 0.304291,3.6742726 -2.464817,25.246109 -3.464817,31.246109 -4.5,1.5 -31.84915,5.711993 -31.84915,5.711993 -1.5,-4 -6.265545,-20.306692 -6.686033,-27.958102 -0.174491,-3.175118 2,-5.5 6,-5.5 z" id="whole64-path1127-6" />
+     <path style="opacity:1;fill:url(#whole64-linearGradient1165-7);fill-opacity:1;stroke:#d2f7fe;stroke-width:0.957371;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 21.567709,41.5 c -0.416667,-2.5 4.331426,-7.434773 11,-8.5 9.675255,-1.545509 20.704009,0.928062 21,3 0.5,3.5 -11,10 -22,10 -5.5,0 -9.671202,-2.527212 -10,-4.5 z" id="whole64-path1131-2" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
