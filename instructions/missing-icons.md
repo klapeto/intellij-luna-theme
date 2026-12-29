@@ -9,6 +9,7 @@ those icons with `luna.theme.json`. It does not update itself. D01 to D98 are do
 added on 2026-12-29 with `build --append`: D99 to D115 and A10 to A12. What didn't fit in those went into D116.
 The plugins installed in addition to the bundled ones were added the same day in the same way: D117 to D119, A13 and A14.
 Then what had been left out until then, where a theme can replace it: D120 to D156 and A15 to A21.
+What didn't fit in A13 to A21 was added to D120, D130, D132, D137 and D156.
 
 IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3, WebStorm 2026.2.0.1, IntelliJ IDEA 2025.2, GoLand 2024.3.5, plugins installed in them.
 
@@ -18,14 +19,14 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**, done: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 | **D117 to D119**: new pictures for installed plugins | 98 | 98 | 122 |
-| **A13 and A14**: only mappings for installed plugins, to be checked | 0 | 0 | 90 |
-| **D120**: window buttons, check boxes and other controls. Try one in a running IDE first | 36 | 36 | 94 |
-| **D121 to D130**: logos | 408 | 408 | 597 |
-| **D131 and D132**: analysis rings, promotion and single icons | 71 | 71 | 78 |
-| **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1010 | 1010 | 1034 |
-| **A15 to A21**: only mappings for all of these and for the 12 to 24 px variants, to be checked | 0 | 0 | 369 |
+| **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
+| **D120**: window buttons, check boxes and other controls. Try one in a running IDE first | 62 | 62 | 133 |
+| **D121 to D130**: logos | 424 | 424 | 618 |
+| **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
+| **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1765 icons for 8537 IDE paths. The number of D designs is an upper limit: many
+Already done: 1765 icons for 8928 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -210,9 +211,9 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D117 | Plugin JetBrains AI Assistant (1 of 2) | 38 | 42 |
 | D118 | Plugin JetBrains AI Assistant (2 of 2) | 38 | 51 |
 | D119 | Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before | 22 | 29 |
-| A13 | Known twins (1 of 1) | 0 | 62 |
-| A14 | Same name, to be checked (1 of 1) | 0 | 28 |
-| D120 | Window buttons, check boxes and other controls | 36 | 94 |
+| A13 (done) | Known twins (1 of 1) | 0 | 62 |
+| A14 (done) | Same name, to be checked (1 of 1) | 0 | 27 |
+| D120 | Window buttons, check boxes and other controls | 62 | 133 |
 | D121 | Logos of IDEs and JetBrains products (1 of 2) | 38 | 53 |
 | D122 | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
 | D123 | Logos of tools, languages and services (1 of 8) | 41 | 59 |
@@ -222,14 +223,14 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D127 | Logos of tools, languages and services (5 of 8) | 41 | 53 |
 | D128 | Logos of tools, languages and services (6 of 8) | 42 | 45 |
 | D129 | Logos of tools, languages and services (7 of 8) | 41 | 64 |
-| D130 | Logos of tools, languages and services (8 of 8) | 42 | 62 |
+| D130 | Logos of tools, languages and services (8 of 8) | 58 | 83 |
 | D131 | ReSharper: moving rings of the analysis icon | 32 | 32 |
-| D132 | Promotion, surveys, first steps and single icons | 39 | 46 |
+| D132 | Promotion, surveys, first steps and single icons | 42 | 50 |
 | D133 | Icons of GitHub Actions (1 of 5) | 38 | 38 |
 | D134 | Icons of GitHub Actions (2 of 5) | 39 | 39 |
 | D135 | Icons of GitHub Actions (3 of 5) | 38 | 38 |
 | D136 | Icons of GitHub Actions (4 of 5) | 39 | 39 |
-| D137 | Icons of GitHub Actions (5 of 5) | 39 | 39 |
+| D137 | Icons of GitHub Actions (5 of 5) | 40 | 40 |
 | D138 | Internal tools of the IDE developers | 14 | 14 |
 | D139 | Godot engine node types (1 of 18) | 44 | 47 |
 | D140 | Godot engine node types (2 of 18) | 45 | 45 |
@@ -248,14 +249,15 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D153 | Godot engine node types (15 of 18) | 45 | 45 |
 | D154 | Godot engine node types (16 of 18) | 44 | 44 |
 | D155 | Godot engine node types (17 of 18) | 45 | 45 |
-| D156 | Godot engine node types (18 of 18) | 45 | 53 |
-| A15 | Known twins (1 of 2) | 0 | 47 |
-| A16 | Known twins (2 of 2) | 0 | 43 |
-| A17 | Same name, to be checked (1 of 5) | 0 | 55 |
-| A18 | Same name, to be checked (2 of 5) | 0 | 56 |
-| A19 | Same name, to be checked (3 of 5) | 0 | 55 |
-| A20 | Same name, to be checked (4 of 5) | 0 | 59 |
-| A21 | Same name, to be checked (5 of 5) | 0 | 54 |
+| D156 | Godot engine node types (18 of 18) | 48 | 56 |
+| A15 (done) | Known twins (1 of 2) | 0 | 47 |
+| A16 (done) | Known twins (2 of 2) | 0 | 43 |
+| A17 (done) | Same name, to be checked (1 of 5) | 0 | 42 |
+| A18 (done) | Same name, to be checked (2 of 5) | 0 | 39 |
+| A19 (done) | Same name, to be checked (3 of 5) | 0 | 48 |
+| A20 (done) | Same name, to be checked (4 of 5) | 0 | 38 |
+| A21 (done) | Same name, to be checked (5 of 5) | 0 | 45 |
+
 
 ## D01: Editor, actions and general controls (1 of 5)
 
@@ -4941,81 +4943,80 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## A13: Known twins (1 of 1)
 
-- [ ] `actions/code/brackets` <- `/icons/codeCell.svg`
-- [ ] `actions/code/dependency-analyzer` <- `/icons/targetgroup.svg`
-- [ ] `actions/code/function` <- `/icons/com/jetbrains/pythonCore/python/function.svg`, `/icons/com/jetbrains/pythonCore/python/expui/function.svg`
-- [ ] `actions/code/module` <- `/icons/skills/skills.svg`
-- [ ] `actions/code/package` <- `/icons/com/intellij/python/sdk/ui/expui/pythonPackages.svg`
-- [ ] `actions/code/variable-star` <- `/icons/com/jetbrains/pythonCore/python/debug/specialVar.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/specialVar.svg`
-- [ ] `actions/debug/bug` <- `/icons/com/jetbrains/pythonCore/python/attachDebugger.svg`, `/icons/com/jetbrains/pythonCore/python/expui/attachDebugger.svg`
-- [ ] `actions/edit/edit` <- `/icons/com/intellij/python/pytools/ui/expui/edit.svg`
-- [ ] `actions/favourites/dislike-off` <- `/icons/Dislike.svg`, `/icons/expui/Dislike.svg`
-- [ ] `actions/favourites/like-off` <- `/icons/Like.svg`, `/icons/expui/Like.svg`
-- [ ] `actions/file/document-analyze` <- `/icons/expui/apiDump.svg`
-- [ ] `actions/im/chat` <- `/icons/aiAssistantChat.svg`
-- [ ] `actions/im/chat` <- `/icons/toolwindow/toolWindowAskAI.svg`, `/icons/toolwindow/toolWindowAskAI@20x20.svg`
-- [ ] `actions/mail/mail-send` <- `/icons/chat/send.svg`, `/icons/expui/chat/send.svg`
-- [ ] `actions/navigation/expand` <- `/icons/chevronDown.svg` **[choose]** or: actions/navigation/move-down
-- [ ] `actions/network/upload` <- `/icons/externalAgent.svg`
-- [ ] `actions/run/run` <- `/icons/com/jetbrains/pythonCore/python/executeCurrentStatement.svg`, `/icons/com/jetbrains/pythonCore/python/expui/executeCurrentStatement.svg`
-- [ ] `actions/sort/queue` <- `/icons/commandQueue.svg`
-- [ ] `actions/step/debug-step-into-user` <- `/icons/com/jetbrains/pythonCore/python/debug/stepIntoMyCode.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/stepIntoMyCode.svg`
-- [ ] `actions/symbols/cancel` <- `/icons/adcNotAvailable.svg`
-- [ ] `actions/symbols/eye` <- `/icons/show.svg` **[choose]** or: actions/window/view-groups
-- [ ] `actions/tools/configure` <- `/icons/com/intellij/python/pytools/ui/expui/settings.svg`
-- [ ] `actions/vcs/vcs-pull` <- `/icons/com/intellij/python/pytools/ui/expui/install.svg`
-- [ ] `actions/window/view-right-new` <- `/icons/splitVertically.svg`
-- [ ] `actions/window/window-minimize` <- `/icons/openInToolWindow.svg`
-- [ ] `apps/console` <- `/icons/com/jetbrains/pythonCore/python/ssh.svg`, `/icons/com/jetbrains/pythonCore/python/expui/ssh.svg` **[choose]** or: apps/application, mime/script-file
-- [ ] `apps/notepad-run` <- `/icons/jupyterNotebookRunning.svg`
-- [ ] `emblems/upgrade` <- `/icons/com/intellij/python/pytools/ui/expui/upgrade.svg`
-- [ ] `mime/image-file` <- `/icons/com/jetbrains/pythonCore/python/viewAsImage.svg`, `/icons/com/jetbrains/pythonCore/python/expui/viewAsImage.svg`
-- [ ] `mime/outline-file` <- `/icons/com/intellij/python/community/impl/conda/expui/yaml.svg`
-- [ ] `network/browser` <- `/icons/webSearch/webSearchOff.svg`
-- [ ] `objects/database` <- `/icons/expui/state.svg` **[choose]** or: devices/hard-disk
-- [ ] `objects/database-share` <- `/icons/expui/projectState.svg`
-- [ ] `objects/script` <- `/icons/remoteMapping.svg`, `/icons/expui/remoteMapping.svg`
-- [ ] `places/folder-python` <- `/icons/com/intellij/python/community/impl/pipenv/expui/pythonClosed.svg`
-- [ ] `places/folder-python` <- `/icons/com/intellij/python/venv/expui/virtualEnv.svg`, `/icons/com/jetbrains/pythonCore/python/virtualenv.svg`, `/icons/com/jetbrains/pythonCore/python/expui/virtualEnv.svg`
-- [ ] `places/folder-violet` <- `/icons/com/jetbrains/pythonCore/python/templateRoot.svg`, `/icons/com/jetbrains/pythonCore/python/expui/templateRoot.svg`
-- [ ] `status/mail/mail-attachment` <- `/icons/Attached.svg`, `/icons/expui/Attached.svg`
-- [ ] `status/process/process-working-1` <- `/icons/spinner_gray/step_1.svg`
-- [ ] `status/process/process-working-2` <- `/icons/spinner_gray/step_2.svg`
-- [ ] `status/process/process-working-3` <- `/icons/spinner_gray/step_3.svg`
-- [ ] `status/process/process-working-4` <- `/icons/spinner_gray/step_4.svg`
-- [ ] `status/process/process-working-5` <- `/icons/spinner_gray/step_5.svg`
-- [ ] `status/process/process-working-6` <- `/icons/spinner_gray/step_6.svg`
-- [ ] `status/process/process-working-7` <- `/icons/spinner_gray/step_7.svg`
-- [ ] `status/process/process-working-8` <- `/icons/spinner_gray/step_8.svg`
+- [x] `actions/code/brackets` <- `/icons/codeCell.svg`
+- [x] `actions/code/dependency-analyzer` <- `/icons/targetgroup.svg`
+- [x] `actions/code/function` <- `/icons/com/jetbrains/pythonCore/python/function.svg`, `/icons/com/jetbrains/pythonCore/python/expui/function.svg`
+- [x] `actions/code/module` <- `/icons/skills/skills.svg`
+- [x] `actions/code/package` <- `/icons/com/intellij/python/sdk/ui/expui/pythonPackages.svg`
+- [x] `actions/code/variable-star` <- `/icons/com/jetbrains/pythonCore/python/debug/specialVar.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/specialVar.svg`
+- [x] `actions/debug/bug` <- `/icons/com/jetbrains/pythonCore/python/attachDebugger.svg`, `/icons/com/jetbrains/pythonCore/python/expui/attachDebugger.svg`
+- [x] `actions/edit/edit` <- `/icons/com/intellij/python/pytools/ui/expui/edit.svg`
+- [x] `actions/favourites/dislike-off` <- `/icons/Dislike.svg`, `/icons/expui/Dislike.svg`
+- [x] `actions/favourites/like-off` <- `/icons/Like.svg`, `/icons/expui/Like.svg`
+- [x] `actions/file/document-analyze` <- `/icons/expui/apiDump.svg`
+- [x] `actions/im/chat` <- `/icons/aiAssistantChat.svg`
+- [x] `actions/im/chat` <- `/icons/toolwindow/toolWindowAskAI.svg`, `/icons/toolwindow/toolWindowAskAI@20x20.svg`
+- [x] `actions/mail/mail-send` <- `/icons/chat/send.svg`, `/icons/expui/chat/send.svg`
+- [x] `actions/navigation/expand` <- `/icons/chevronDown.svg`
+- [x] `actions/navigation/external-link` <- `/icons/externalAgent.svg`
+- [x] `actions/run/run` <- `/icons/com/jetbrains/pythonCore/python/executeCurrentStatement.svg`, `/icons/com/jetbrains/pythonCore/python/expui/executeCurrentStatement.svg`
+- [x] `actions/sort/queue` <- `/icons/commandQueue.svg`
+- [x] `actions/step/debug-step-into-user` <- `/icons/com/jetbrains/pythonCore/python/debug/stepIntoMyCode.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/stepIntoMyCode.svg`
+- [x] `actions/symbols/cancel` <- `/icons/adcNotAvailable.svg`
+- [x] `actions/symbols/eye` <- `/icons/show.svg`
+- [x] `actions/tools/configure` <- `/icons/com/intellij/python/pytools/ui/expui/settings.svg`
+- [x] `actions/vcs/vcs-pull` <- `/icons/com/intellij/python/pytools/ui/expui/install.svg`
+- [x] `actions/window/view-right-new` <- `/icons/splitVertically.svg`
+- [x] `actions/window/window-minimize` <- `/icons/openInToolWindow.svg`
+- [x] `apps/console` <- `/icons/com/jetbrains/pythonCore/python/ssh.svg`, `/icons/com/jetbrains/pythonCore/python/expui/ssh.svg`
+- [x] `apps/notepad-run` <- `/icons/jupyterNotebookRunning.svg`
+- [x] `emblems/upgrade` <- `/icons/com/intellij/python/pytools/ui/expui/upgrade.svg`
+- [x] `mime/image-file` <- `/icons/com/jetbrains/pythonCore/python/viewAsImage.svg`, `/icons/com/jetbrains/pythonCore/python/expui/viewAsImage.svg`
+- [x] `mime/outline-file` <- `/icons/com/intellij/python/community/impl/conda/expui/yaml.svg`
+- [x] `network/browser-off` <- `/icons/webSearch/webSearchOff.svg`
+- [x] `objects/database` <- `/icons/expui/state.svg`
+- [x] `objects/database-share` <- `/icons/expui/projectState.svg`
+- [x] `objects/script` <- `/icons/remoteMapping.svg`, `/icons/expui/remoteMapping.svg`
+- [x] `places/folder-python` <- `/icons/com/intellij/python/community/impl/pipenv/expui/pythonClosed.svg`
+- [x] `places/folder-python` <- `/icons/com/intellij/python/venv/expui/virtualEnv.svg`, `/icons/com/jetbrains/pythonCore/python/virtualenv.svg`, `/icons/com/jetbrains/pythonCore/python/expui/virtualEnv.svg`
+- [x] `places/folder-violet` <- `/icons/com/jetbrains/pythonCore/python/templateRoot.svg`, `/icons/com/jetbrains/pythonCore/python/expui/templateRoot.svg`
+- [x] `status/mail/mail-attachment` <- `/icons/Attached.svg`, `/icons/expui/Attached.svg`
+- [x] `status/process/process-working-1` <- `/icons/spinner_gray/step_1.svg`
+- [x] `status/process/process-working-2` <- `/icons/spinner_gray/step_2.svg`
+- [x] `status/process/process-working-3` <- `/icons/spinner_gray/step_3.svg`
+- [x] `status/process/process-working-4` <- `/icons/spinner_gray/step_4.svg`
+- [x] `status/process/process-working-5` <- `/icons/spinner_gray/step_5.svg`
+- [x] `status/process/process-working-6` <- `/icons/spinner_gray/step_6.svg`
+- [x] `status/process/process-working-7` <- `/icons/spinner_gray/step_7.svg`
+- [x] `status/process/process-working-8` <- `/icons/spinner_gray/step_8.svg`
 
 ## A14: Same name, to be checked (1 of 1)
 
-- [ ] `actions/code/git` <- `/icons/vcs.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/icons/edit.svg` **[check]** or: emblems/pencil-mark
-- [ ] `actions/favourites/dislike` <- `/icons/DislikeSelected.svg`, `/icons/expui/DislikeSelected.svg` **[check]**
-- [ ] `actions/favourites/favourites` <- `/icons/bookmarks.svg` **[check]**
-- [ ] `actions/favourites/like-liked` <- `/icons/LikeSelected.svg`, `/icons/expui/LikeSelected.svg` **[check]**
-- [ ] `actions/favourites/like-off` <- `/icons/com.python.community.impl.huggingFace/like.svg` **[check]**
-- [ ] `actions/file/diff` <- `/icons/gutter/diff.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/com/intellij/python/pytools/expui/logo.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/icons/moreVertical.svg` **[check]**
-- [ ] `actions/navigation/move-down` <- `/icons/down.svg` **[check]** or: emblems/down-mark
-- [ ] `actions/navigation/move-forward` <- `/icons/arrowRight.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
-- [ ] `actions/network/download` <- `/icons/com.python.community.impl.huggingFace/download.svg` **[check]**
-- [ ] `actions/refresh/refresh` <- `/icons/refresh.svg` **[check]** or: emblems/refresh-mark
-- [ ] `actions/symbols/add` <- `/icons/nextFile/add.svg` **[check]** or: emblems/add-mark-top
-- [ ] `actions/symbols/note` <- `/icons/aiGroups/priority/low.svg` **[check]**
-- [ ] `actions/symbols/warning` <- `/icons/aiGroups/priority/high.svg` **[check]**
-- [ ] `actions/window/view-list-text` <- `/icons/editorOnly.svg` **[check]**
-- [ ] `devices/smartwatch-1` <- `/studio/icons/emulator/glasses/button-1.svg` **[check]**
-- [ ] `mime/config-file` <- `/icons/gutter/properties.svg` **[check]** or: preferences/preferences, actions/tools/configure
-- [ ] `mime/image-file` <- `/icons/chat/image.svg` **[check]** or: actions/view/preview
-- [ ] `mime/image-file` <- `/icons/dropAnimation/image.svg` **[check]** or: actions/view/preview
-- [ ] `mime/js-source-file` <- `/icons/dropAnimation/javaScript.svg` **[check]**
-- [ ] `mime/kotlin` <- `/icons/dropAnimation/kotlin.svg` **[check]**
-- [ ] `mime/ruby` <- `/icons/chat/model/ruby.svg` **[check]**
-- [ ] `objects/gift` <- `/icons/chat/model/gift.svg` **[check]**
-- [ ] `objects/plugin` <- `/icons/gutter/plugin.svg` **[check]**
+- [x] `actions/code/git` <- `/icons/vcs.svg`
+- [x] `actions/edit/edit` <- `/icons/edit.svg`
+- [x] `actions/favourites/dislike` <- `/icons/DislikeSelected.svg`, `/icons/expui/DislikeSelected.svg`
+- [x] `actions/favourites/favourites` <- `/icons/bookmarks.svg`
+- [x] `actions/favourites/like-liked` <- `/icons/LikeSelected.svg`, `/icons/expui/LikeSelected.svg`
+- [x] `actions/favourites/like-off` <- `/icons/com.python.community.impl.huggingFace/like.svg`
+- [x] `actions/file/diff` <- `/icons/gutter/diff.svg`
+- [x] `objects/tools` <- `/icons/com/intellij/python/pytools/expui/logo.svg`
+- [x] `actions/menu/menu-more` <- `/icons/moreVertical.svg`
+- [x] `actions/navigation/move-down` <- `/icons/down.svg`
+- [x] `actions/navigation/move-forward` <- `/icons/arrowRight.svg`
+- [x] `actions/network/download` <- `/icons/com.python.community.impl.huggingFace/download.svg`
+- [x] `actions/refresh/refresh` <- `/icons/refresh.svg`
+- [x] `actions/symbols/add` <- `/icons/nextFile/add.svg`
+- [x] `actions/navigation/expand` <- `/icons/aiGroups/priority/low.svg`
+- [x] `actions/navigation/collapse` <- `/icons/aiGroups/priority/high.svg`
+- [x] `actions/window/view-list-text` <- `/icons/editorOnly.svg`
+- [x] `mime/config-file` <- `/icons/gutter/properties.svg`
+- [x] `mime/image-file` <- `/icons/chat/image.svg`
+- [x] `mime/image-file` <- `/icons/dropAnimation/image.svg`
+- [x] `mime/js-source-file` <- `/icons/dropAnimation/javaScript.svg`
+- [x] `mime/kotlin` <- `/icons/dropAnimation/kotlin.svg`
+- [x] `objects/gem` <- `/icons/chat/model/ruby.svg`
+- [x] `objects/gift` <- `/icons/chat/model/gift.svg`
+- [x] `objects/plugin` <- `/icons/gutter/plugin.svg`
 
 ## D120: Window buttons, check boxes and other controls
 
@@ -5055,6 +5056,32 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/windows/minimizeSmall.svg`; also: `/expui/windows/minimizeSmall.svg`
 - [ ] `/windows/restoreInactive.svg`; also: `/expui/windows/restoreInactive.svg`, `/icons/expUI/light/restoreInactive.svg`; same name: `/linux/theme/gnome/restoreInactive.svg`
 - [ ] `/windows/restoreSmall.svg`; also: `/expui/windows/restoreSmall.svg`
+- [ ] `/com/intellij/ide/ui/laf/icons/darcula/checkBox.svg` (other picture; from the A batches)
+- [ ] `/com/intellij/ide/ui/laf/icons/intellij/checkBox.svg` (other picture; from the A batches)
+- [ ] `/themes/expUI/icons/dark/checkBox.svg` (other picture; from the A batches)
+- [ ] `/expui/windows/collapse.svg` (other picture; from the A batches)
+- [ ] `/expui/windows/close.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/close.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/closeHover.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/close.svg`; also: `/linux/theme/kde/closeInactive.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/closeHover.svg` (other picture; from the A batches)
+- [ ] `/windows/closeHover.svg` (other picture; from the A batches)
+- [ ] `/windows/closeSmall.svg`; also: `/expui/windows/closeSmall.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/restore.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/restore.svg`; also: `/linux/theme/kde/restoreInactive.svg` (other picture; from the A batches)
+- [ ] `/windows/restore.svg`; also: `/expui/windows/restore.svg`, `/icons/expUI/light/restore.svg` (other picture; from the A batches)
+- [ ] `/windows/help.svg`; also: `/expui/windows/help.svg`, `/windows/helpButton.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/minimize.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/minimizeHover.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/minimize.svg`; also: `/linux/theme/kde/minimizeInactive.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/minimizeHover.svg` (other picture; from the A batches)
+- [ ] `/windows/minimize.svg`; also: `/expui/windows/minimize.svg`, `/icons/expUI/light/minimize.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/maximize.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/gnome/maximizeHover.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/maximize.svg`; also: `/linux/theme/kde/maximizeInactive.svg` (other picture; from the A batches)
+- [ ] `/linux/theme/kde/maximizeHover.svg` (other picture; from the A batches)
+- [ ] `/windows/maximize.svg`; also: `/expui/windows/maximize.svg`, `/icons/expUI/light/maximize.svg` (other picture; from the A batches)
+- [ ] `/com/intellij/ide/ui/laf/icons/darcula/checkmark.svg` (other picture; from the A batches)
 
 ## D121: Logos of IDEs and JetBrains products (1 of 2)
 
@@ -5493,6 +5520,22 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/xml/browsers/safari.svg`
 - [ ] `/xml/browsers/vivaldi.svg`
 - [ ] `/xml/browsers/yandex.svg`
+- [ ] `/icons/ci/space.svg` (logo; from the A batches)
+- [ ] `/icons/agents-core/logo.svg` (logo; from the A batches)
+- [ ] `/icons/com.python.community.impl.huggingFace/logo.svg` (logo; from the A batches)
+- [ ] `/icons/com/intellij/python/hatch/expui/logo.svg`; also: `/images/intellij/python/hatch/common/expui/logo.svg` (logo; from the A batches)
+- [ ] `/icons/logo.svg`; also: `/icons/com/intellij/python/sdk/ui/expui/logo.svg` (logo; from the A batches)
+- [ ] `/ultimate/pycharmPromo.svg`; also: `/icons/com/jetbrains/pythonCore/python/pycharm.svg`, `/icons/com/intellij/python/pyproject/expui/logo.svg` (logo; from the A batches)
+- [ ] `/cursor/Cursor_20.svg` (logo; from the A batches)
+- [ ] `/icons/agentSetup/clients/cursor.svg` (logo; from the A batches)
+- [ ] `/icons/cursor.svg` (logo; from the A batches)
+- [ ] `/icons/flowjs/Flow16.svg` (logo; from the A batches)
+- [ ] `/ideIcons/GO_20.svg` (logo; from the A batches)
+- [ ] `/icons/logos/jsx_16.svg`; also: `/org/jetbrains/kotlin/idea/icons/wizard/react.svg` (logo; from the A batches)
+- [ ] `/icons/ci/azure.svg` (logo; from the A batches)
+- [ ] `/providers/azure.svg` (logo; from the A batches)
+- [ ] `/providers/snowflake.svg` (logo; from the A batches)
+- [ ] `/nodes/toolbox.svg` (logo; from the A batches)
 
 ## D131: ReSharper: moving rings of the analysis icon
 
@@ -5570,6 +5613,9 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/expui/survey/veryDissatisfied.svg` (20×20)
 - [ ] `/expui/survey/verySatisfied.svg` (20×20)
 - [ ] `/ultimate/ideaUltimatePromo.svg`
+- [ ] `/studio/icons/emulator/glasses/button-1.svg` (other picture; from the A batches)
+- [ ] `/modifiers/js.svg` (overlay; from the A batches)
+- [ ] `/modifiers/kotlin.svg`; also: `/icons/kotlinLayer.svg` (overlay; from the A batches)
 
 ## D133: Icons of GitHub Actions (1 of 5)
 
@@ -5778,6 +5824,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/action/youtube.svg` (24×24)
 - [ ] `/icons/action/zap-off.svg` (24×24)
 - [ ] `/icons/action/zap.svg` (24×24)
+- [ ] `/icons/action/command.svg` (other picture; from the A batches)
 
 ## D138: Internal tools of the IDE developers
 
@@ -6652,360 +6699,317 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/icons/godot_editor/ZoomLess.svg`
 - [ ] `/icons/godot_editor/ZoomMore.svg`
 - [ ] `/icons/godot_editor/ZoomReset.svg`
+- [ ] `/icons/godot_editor/Node.svg` (other picture; from the A batches)
+- [ ] `/icons/godot_editor/Projection.svg` (other picture; from the A batches)
+- [ ] `/icons/godot_editor/Shortcut.svg` (other picture; from the A batches)
 
 ## A15: Known twins (1 of 2)
 
-- [ ] `actions/code/brackets` <- `/icons/expui/mongoField@14x14.svg`
-- [ ] `actions/code/class-add` <- `/icons/expui/gutter/introduction@14x14.svg`
-- [ ] `actions/code/class-bean` <- `/icons/expui/gutter/springJavaBean@14x14.svg`
-- [ ] `actions/code/code-context-key` <- `/icons/expui/mongoFieldGoldKey@14x14.svg`
-- [ ] `actions/code/event` <- `/icons/cdi/newui/event@14x14.svg`
-- [ ] `actions/code/function-intercepted` <- `/icons/cdi/newui/interceptors@14x14.svg`
-- [ ] `actions/code/function-pause` <- `/org/jetbrains/kotlin/idea/icons/expui/suspendCall@14x14.svg`
-- [ ] `actions/code/method-abstract` <- `/icons/expui/gutter/abstractAdvice@14x14.svg`
-- [ ] `actions/code/module` <- `/icons/skills@32x32.svg`, `/icons/skills/skills@32x32.svg`
-- [ ] `actions/code/module-java` <- `/icons/javaee/newui/javaeeAppModule@14x14.svg`
-- [ ] `actions/code/module-web` <- `/icons/web/newui/webModule@14x14.svg`
-- [ ] `actions/code/variable` <- `/icons/newui/standardBasic@14x14.svg`, `/icons/newui/attributeBasic@14x14.svg`, `/icons/javaee/newui/persistenceAttribute@14x14.svg`
-- [ ] `actions/code/variable-key` <- `/icons/javaee/newui/persistenceIdRelationship@14x14.svg`
-- [ ] `actions/code/variable-key` <- `/icons/newui/attributeId@14x14.svg`, `/icons/javaee/newui/persistenceId@14x14.svg`
-- [ ] `actions/code/variable-link` <- `/icons/newui/relationship@14x14.svg`, `/icons/javaee/newui/persistenceRelationship@14x14.svg`
-- [ ] `actions/database/relation-many-to-many` <- `/icons/newui/relations/manyToMany@14x14.svg`
-- [ ] `actions/database/relation-many-to-one` <- `/icons/newui/relations/manyToOne@14x14.svg`
-- [ ] `actions/database/relation-one-to-many` <- `/icons/newui/relations/toMany@12x12.svg`, `/icons/newui/relations/oneToMany@14x14.svg`
-- [ ] `actions/database/relation-one-to-one` <- `/icons/newui/relations/toOne@12x12.svg`, `/icons/newui/relations/oneToOne@14x14.svg`
-- [ ] `actions/edit/filter` <- `/icons/newui/selectorGutter@14x14.svg`
-- [ ] `actions/edit/reset` <- `/expui/diff/revert@14x14.svg`
-- [ ] `actions/file/document-swap` <- `/icons/expui/assocFile@14x14.svg`
-- [ ] `actions/layout/checkbox` <- `/expui/diff/gutterCheckBoxSelected@14x14.svg`
-- [ ] `actions/layout/checkbox-empty` <- `/expui/diff/gutterCheckBox@14x14.svg`
-- [ ] `actions/layout/checkbox-partial` <- `/expui/diff/gutterCheckBoxIndeterminate@14x14.svg`
-- [ ] `actions/navigation/arrows-in-out` <- `/icons/expui/gutterMultiArrows@14x14.svg`
-- [ ] `actions/navigation/down-left` <- `/expui/diff/arrowLeftDown@14x14.svg`
-- [ ] `actions/navigation/down-left` <- `/icons/new/changesUpdate@12x12.svg`
-- [ ] `actions/navigation/down-right` <- `/expui/diff/arrowRightDown@14x14.svg`
-- [ ] `actions/navigation/move-back` <- `/expui/diff/arrow@14x14.svg`
-- [ ] `actions/navigation/move-forward` <- `/expui/diff/arrowRight@14x14.svg`
-- [ ] `actions/navigation/up-right` <- `/icons/new/changesPush@12x12.svg`
-- [ ] `actions/network/connected` <- `/icons/expui/acpAgents.svg`
-- [ ] `actions/player/speaker` <- `/icons/cdi/newui/publisher@14x14.svg`
-- [ ] `actions/player/speaker` <- `/icons/expui/gutter/publisher@14x14.svg`
-- [ ] `actions/refresh/refresh-arrows` <- `/icons/newui/helmUpdateGutter@14x14.svg`
-- [ ] `actions/run/run-scheduled` <- `/icons/cdi/newui/scheduledEventRun@14x14.svg`
-- [ ] `actions/symbols/remove` <- `/expui/diff/remove@14x14.svg`
-- [ ] `actions/tag/tag` <- `/icons/newui/labelsGutter@14x14.svg`
-- [ ] `apps/notepad` <- `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterProject@32x32.svg`
+- [x] `actions/code/brackets` <- `/icons/expui/mongoField@14x14.svg`
+- [x] `actions/code/class-add` <- `/icons/expui/gutter/introduction@14x14.svg`
+- [x] `actions/code/class-bean` <- `/icons/expui/gutter/springJavaBean@14x14.svg`
+- [x] `actions/code/code-context-key` <- `/icons/expui/mongoFieldGoldKey@14x14.svg`
+- [x] `actions/code/event` <- `/icons/cdi/newui/event@14x14.svg`
+- [x] `actions/code/function-intercepted` <- `/icons/cdi/newui/interceptors@14x14.svg`
+- [x] `actions/code/function-pause` <- `/org/jetbrains/kotlin/idea/icons/expui/suspendCall@14x14.svg`
+- [x] `actions/code/method-abstract` <- `/icons/expui/gutter/abstractAdvice@14x14.svg`
+- [x] `actions/code/module` <- `/icons/skills@32x32.svg`, `/icons/skills/skills@32x32.svg`
+- [x] `actions/code/module-java` <- `/icons/javaee/newui/javaeeAppModule@14x14.svg`
+- [x] `actions/code/module-web` <- `/icons/web/newui/webModule@14x14.svg`
+- [x] `actions/code/variable` <- `/icons/newui/standardBasic@14x14.svg`, `/icons/newui/attributeBasic@14x14.svg`, `/icons/javaee/newui/persistenceAttribute@14x14.svg`
+- [x] `actions/code/variable-key` <- `/icons/javaee/newui/persistenceIdRelationship@14x14.svg`
+- [x] `actions/code/variable-key` <- `/icons/newui/attributeId@14x14.svg`, `/icons/javaee/newui/persistenceId@14x14.svg`
+- [x] `actions/code/variable-link` <- `/icons/newui/relationship@14x14.svg`, `/icons/javaee/newui/persistenceRelationship@14x14.svg`
+- [x] `actions/database/relation-many-to-many` <- `/icons/newui/relations/manyToMany@14x14.svg`
+- [x] `actions/database/relation-many-to-one` <- `/icons/newui/relations/manyToOne@14x14.svg`
+- [x] `actions/database/relation-one-to-many` <- `/icons/newui/relations/toMany@12x12.svg`, `/icons/newui/relations/oneToMany@14x14.svg`
+- [x] `actions/database/relation-one-to-one` <- `/icons/newui/relations/toOne@12x12.svg`, `/icons/newui/relations/oneToOne@14x14.svg`
+- [x] `actions/edit/filter` <- `/icons/newui/selectorGutter@14x14.svg`
+- [x] `actions/edit/reset` <- `/expui/diff/revert@14x14.svg`
+- [x] `actions/file/document-swap` <- `/icons/expui/assocFile@14x14.svg`
+- [x] `actions/layout/checkbox` <- `/expui/diff/gutterCheckBoxSelected@14x14.svg`
+- [x] `actions/layout/checkbox-empty` <- `/expui/diff/gutterCheckBox@14x14.svg`
+- [x] `actions/layout/checkbox-partial` <- `/expui/diff/gutterCheckBoxIndeterminate@14x14.svg`
+- [x] `actions/navigation/arrows-in-out` <- `/icons/expui/gutterMultiArrows@14x14.svg`
+- [x] `actions/navigation/down-left` <- `/expui/diff/arrowLeftDown@14x14.svg`
+- [x] `actions/navigation/down-left` <- `/icons/new/changesUpdate@12x12.svg`
+- [x] `actions/navigation/down-right` <- `/expui/diff/arrowRightDown@14x14.svg`
+- [x] `actions/navigation/move-back` <- `/expui/diff/arrow@14x14.svg`
+- [x] `actions/navigation/move-forward` <- `/expui/diff/arrowRight@14x14.svg`
+- [x] `actions/navigation/up-right` <- `/icons/new/changesPush@12x12.svg`
+- [x] `actions/network/connected` <- `/icons/expui/acpAgents.svg`
+- [x] `actions/player/speaker` <- `/icons/cdi/newui/publisher@14x14.svg`
+- [x] `actions/player/speaker` <- `/icons/expui/gutter/publisher@14x14.svg`
+- [x] `actions/refresh/refresh-arrows` <- `/icons/newui/helmUpdateGutter@14x14.svg`
+- [x] `actions/run/run-scheduled` <- `/icons/cdi/newui/scheduledEventRun@14x14.svg`
+- [x] `actions/symbols/remove` <- `/expui/diff/remove@14x14.svg`
+- [x] `actions/tag/tag` <- `/icons/newui/labelsGutter@14x14.svg`
+- [x] `apps/notepad` <- `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterProject@32x32.svg`
 
 ## A16: Known twins (2 of 2)
 
-- [ ] `devices/cpu` <- `/icons/cdi/newui/showCacheable@14x14.svg`
-- [ ] `devices/cpu` <- `/icons/expui/gutter/showCacheable@14x14.svg`
-- [ ] `devices/dram` <- `/icons/embedded@16x16.svg`
-- [ ] `emblems/base-class` <- `/icons/newui/mappedSuperclass@14x14.svg`, `/icons/javaee/newui/persistenceMappedSuperclass@14x14.svg`
-- [ ] `emblems/key-mark` <- `/expui/codeWithMe/cwmIconModificator@14x14.svg`
-- [ ] `emblems/plugin-mark` <- `/icons/javaee/newui/embeddedAttributeOverlay@14x14.svg`
-- [ ] `mime/schema` <- `/icons/expui/gutter/springDiagrams@14x14.svg`
-- [ ] `mime/xml-bean` <- `/icons/expui/gutter/springConfig@14x14.svg`
-- [ ] `objects/clock` <- `/icons/cdi/newui/scheduledEvent@14x14.svg`
-- [ ] `objects/coffee-bean` <- `/icons/cdi/newui/bean@14x14.svg`
-- [ ] `objects/coffee-bean` <- `/icons/expui/gutter/springBean@14x14.svg`
-- [ ] `objects/coffee-bean-check` <- `/resources/icons/expui/gutter/beanValidator@14x14.svg`
-- [ ] `objects/coffee-bean-down` <- `/icons/expui/gutter/parentBeanGutter@14x14.svg`
-- [ ] `objects/coffee-bean-factory` <- `/icons/cdi/newui/beanFactory@14x14.svg`
-- [ ] `objects/coffee-bean-factory` <- `/icons/expui/gutter/factoryMethodBean@14x14.svg`
-- [ ] `objects/coffee-bean-function` <- `/icons/cdi/newui/beanMethod@14x14.svg`
-- [ ] `objects/coffee-bean-function` <- `/icons/expui/gutter/springBeanMethod@14x14.svg`
-- [ ] `objects/coffee-bean-gear` <- `/icons/cdi/newui/beanInfrastructure@14x14.svg`
-- [ ] `objects/coffee-bean-gear` <- `/icons/expui/gutter/infrastructureBean@14x14.svg`
-- [ ] `objects/coffee-bean-globe` <- `/icons/cdi/newui/cdi@14x14.svg`
-- [ ] `objects/coffee-bean-globe` <- `/icons/expui/gutter/requestMapping@14x14.svg`
-- [ ] `objects/coffee-bean-globe` <- `/icons/web/newui/requestMapping@14x14.svg`
-- [ ] `objects/coffee-bean-headphones` <- `/icons/cdi/newui/listener@14x14.svg`
-- [ ] `objects/coffee-bean-headphones` <- `/icons/expui/gutter/listener@14x14.svg`
-- [ ] `objects/coffee-bean-left` <- `/icons/cdi/newui/showAutowiredCandidates@14x14.svg`
-- [ ] `objects/coffee-bean-left` <- `/icons/expui/gutter/showAutowiredCandidates@14x14.svg`
-- [ ] `objects/coffee-bean-right` <- `/icons/cdi/newui/showAutowiredDependencies@14x14.svg`
-- [ ] `objects/coffee-bean-right` <- `/icons/expui/gutter/showAutowiredDependencies@14x14.svg`
-- [ ] `objects/coffee-bean-search` <- `/icons/cdi/newui/configurationScan@14x14.svg`
-- [ ] `objects/coffee-bean-search` <- `/icons/expui/gutter/springScan@14x14.svg`
-- [ ] `objects/coffee-bean-transfer` <- `/icons/cdi/newui/deployments@14x14.svg`
-- [ ] `objects/coffee-bean-variable` <- `/icons/cdi/newui/beanProperty@14x14.svg`
-- [ ] `objects/coffee-bean-variable` <- `/icons/expui/gutter/springProperty@14x14.svg`
-- [ ] `objects/database-class` <- `/icons/javaee/newui/jpaFacet@14x14.svg`
-- [ ] `objects/database-class` <- `/icons/newui/embeddable@14x14.svg`, `/icons/javaee/newui/persistenceEmbeddable@14x14.svg`
-- [ ] `objects/database-class` <- `/icons/relations/embedded@12x12.svg`, `/icons/newui/relations/embedded@14x14.svg`
-- [ ] `objects/database-table` <- `/icons/javaee/newui/persistenceEntity@14x14.svg`
-- [ ] `objects/wand` <- `/expui/diff/magicResolve@14x14.svg`
-- [ ] `objects/wand` <- `/icons/previous/aiAssistant@28x28.svg`
-- [ ] `places/mail-folder-inbox` <- `/icons/newui/gutter/messageQueueReceiver@14x14.svg`
+- [x] `devices/cpu` <- `/icons/cdi/newui/showCacheable@14x14.svg`
+- [x] `devices/cpu` <- `/icons/expui/gutter/showCacheable@14x14.svg`
+- [x] `devices/dram` <- `/icons/embedded@16x16.svg`
+- [x] `emblems/base-class` <- `/icons/newui/mappedSuperclass@14x14.svg`, `/icons/javaee/newui/persistenceMappedSuperclass@14x14.svg`
+- [x] `emblems/key-mark` <- `/expui/codeWithMe/cwmIconModificator@14x14.svg`
+- [x] `emblems/plugin-mark` <- `/icons/javaee/newui/embeddedAttributeOverlay@14x14.svg`
+- [x] `mime/schema` <- `/icons/expui/gutter/springDiagrams@14x14.svg`
+- [x] `mime/xml-bean` <- `/icons/expui/gutter/springConfig@14x14.svg`
+- [x] `objects/clock` <- `/icons/cdi/newui/scheduledEvent@14x14.svg`
+- [x] `objects/coffee-bean` <- `/icons/cdi/newui/bean@14x14.svg`
+- [x] `objects/coffee-bean` <- `/icons/expui/gutter/springBean@14x14.svg`
+- [x] `objects/coffee-bean-check` <- `/resources/icons/expui/gutter/beanValidator@14x14.svg`
+- [x] `objects/coffee-bean-down` <- `/icons/expui/gutter/parentBeanGutter@14x14.svg`
+- [x] `objects/coffee-bean-factory` <- `/icons/cdi/newui/beanFactory@14x14.svg`
+- [x] `objects/coffee-bean-factory` <- `/icons/expui/gutter/factoryMethodBean@14x14.svg`
+- [x] `objects/coffee-bean-function` <- `/icons/cdi/newui/beanMethod@14x14.svg`
+- [x] `objects/coffee-bean-function` <- `/icons/expui/gutter/springBeanMethod@14x14.svg`
+- [x] `objects/coffee-bean-gear` <- `/icons/cdi/newui/beanInfrastructure@14x14.svg`
+- [x] `objects/coffee-bean-gear` <- `/icons/expui/gutter/infrastructureBean@14x14.svg`
+- [x] `objects/coffee-bean-globe` <- `/icons/cdi/newui/cdi@14x14.svg`
+- [x] `objects/coffee-bean-globe` <- `/icons/expui/gutter/requestMapping@14x14.svg`
+- [x] `objects/coffee-bean-globe` <- `/icons/web/newui/requestMapping@14x14.svg`
+- [x] `objects/coffee-bean-headphones` <- `/icons/cdi/newui/listener@14x14.svg`
+- [x] `objects/coffee-bean-headphones` <- `/icons/expui/gutter/listener@14x14.svg`
+- [x] `objects/coffee-bean-left` <- `/icons/cdi/newui/showAutowiredCandidates@14x14.svg`
+- [x] `objects/coffee-bean-left` <- `/icons/expui/gutter/showAutowiredCandidates@14x14.svg`
+- [x] `objects/coffee-bean-right` <- `/icons/cdi/newui/showAutowiredDependencies@14x14.svg`
+- [x] `objects/coffee-bean-right` <- `/icons/expui/gutter/showAutowiredDependencies@14x14.svg`
+- [x] `objects/coffee-bean-search` <- `/icons/cdi/newui/configurationScan@14x14.svg`
+- [x] `objects/coffee-bean-search` <- `/icons/expui/gutter/springScan@14x14.svg`
+- [x] `objects/coffee-bean-transfer` <- `/icons/cdi/newui/deployments@14x14.svg`
+- [x] `objects/coffee-bean-variable` <- `/icons/cdi/newui/beanProperty@14x14.svg`
+- [x] `objects/coffee-bean-variable` <- `/icons/expui/gutter/springProperty@14x14.svg`
+- [x] `objects/database-class` <- `/icons/javaee/newui/jpaFacet@14x14.svg`
+- [x] `objects/database-class` <- `/icons/newui/embeddable@14x14.svg`, `/icons/javaee/newui/persistenceEmbeddable@14x14.svg`
+- [x] `objects/database-class` <- `/icons/relations/embedded@12x12.svg`, `/icons/newui/relations/embedded@14x14.svg`
+- [x] `objects/database-table` <- `/icons/javaee/newui/persistenceEntity@14x14.svg`
+- [x] `objects/wand` <- `/expui/diff/magicResolve@14x14.svg`
+- [x] `objects/wand` <- `/icons/previous/aiAssistant@28x28.svg`
+- [x] `places/mail-folder-inbox` <- `/icons/newui/gutter/messageQueueReceiver@14x14.svg`
 
 ## A17: Same name, to be checked (1 of 5)
 
-- [ ] `actions/alignment/align-horizontal-left` <- `/icons/godot_editor/String.svg` **[check]** or: actions/text/format-text-blockquote
-- [ ] `actions/alignment/distribute-horizontal` <- `/icons/ci/space.svg` **[check]**
-- [ ] `actions/clock/history` <- `/icons/godot_editor/History.svg` **[check]**
-- [ ] `actions/code/array` <- `/com/intellij/internal/inspector/icons/list.svg` **[check]** or: emblems/list-mark
-- [ ] `actions/code/array` <- `/icons/action/list.svg` **[check]** or: emblems/list-mark
-- [ ] `actions/code/array` <- `/icons/godot_editor/Array.svg` **[check]**
-- [ ] `actions/code/brackets` <- `/icons/godot_editor/Node.svg` **[check]**
-- [ ] `actions/code/brackets` <- `/icons/godot_editor/Object.svg` **[check]**
-- [ ] `actions/code/code-typedef` <- `/icons/action/type.svg` **[check]** or: actions/code/class
-- [ ] `actions/code/enum` <- `/icons/godot_editor/Enum.svg` **[check]**
-- [ ] `actions/code/package` <- `/icons/action/package.svg` **[check]** or: emblems/package-mark
-- [ ] `actions/code/text-box` <- `/com/intellij/internal/inspector/icons/textField.svg` **[check]**
-- [ ] `actions/code/watch` <- `/icons/action/watch.svg` **[check]** or: emblems/watch-mark
-- [ ] `actions/comment/comment-add` <- `/diff/addComment@14x14.svg` **[check]**
-- [ ] `actions/debug/breakpoint` <- `/icons/godot_editor/Breakpoint.svg` **[check]**
-- [ ] `actions/debug/bug` <- `/icons/godot_editor/Debug.svg` **[check]** or: emblems/bug-mark
-- [ ] `actions/debug/bug` <- `/icons/godot_editor/Issue.svg` **[check]** or: objects/explosion
-- [ ] `actions/draw/color-picker` <- `/icons/godot_editor/ColorPicker.svg` **[check]**
-- [ ] `actions/draw/draw-line` <- `/icons/godot_editor/Line.svg` **[check]**
-- [ ] `actions/draw/draw-rectangle` <- `/icons/godot_editor/Rectangle.svg` **[check]**
-- [ ] `actions/draw/grid` <- `/icons/action/grid.svg` **[check]**
-- [ ] `actions/draw/grid` <- `/icons/godot_editor/Grid.svg` **[check]**
-- [ ] `actions/draw/grid` <- `/icons/godot_editor/GridLayout.svg` **[check]**
-- [ ] `actions/edit/copy` <- `/icons/action/copy.svg` **[check]**
-- [ ] `actions/edit/delete` <- `/icons/action/delete.svg` **[check]**
-- [ ] `actions/edit/edit` <- `/icons/action/edit.svg` **[check]** or: emblems/pencil-mark
-- [ ] `actions/edit/edit` <- `/icons/godot_editor/Edit.svg` **[check]** or: emblems/pencil-mark
-- [ ] `actions/edit/filter` <- `/icons/action/filter.svg` **[check]**
-- [ ] `actions/edit/insert-link` <- `/icons/action/link.svg` **[check]** or: actions/navigation/pan-end, actions/network/chain
-- [ ] `actions/edit/rename` <- `/icons/godot_editor/Rename.svg` **[check]**
-- [ ] `actions/edit/search` <- `/icons/action/search.svg` **[check]** or: emblems/search-mark
-- [ ] `actions/edit/search` <- `/icons/godot_editor/Search.svg` **[check]** or: emblems/search-mark
-- [ ] `actions/favourites/favourites` <- `/icons/action/bookmark.svg` **[check]** or: emblems/book-mark
-- [ ] `actions/favourites/favourites` <- `/icons/action/star.svg` **[check]** or: emblems/star-mark
-- [ ] `actions/favourites/favourites` <- `/icons/godot_editor/Favorites.svg` **[check]**
-- [ ] `actions/favourites/rating-off` <- `/icons/godot_editor/NonFavorite.svg` **[check]**
-- [ ] `actions/file/diff` <- `/icons/expui/gutter/diff@14x14.svg` **[check]**
-- [ ] `actions/file/document-multiple` <- `/icons/godot_editor/Duplicate.svg` **[check]** or: actions/window/window-duplicate
-- [ ] `actions/finance/percent` <- `/icons/action/percent.svg` **[check]**
-- [ ] `actions/flag/flag-blue` <- `/icons/action/flag.svg` **[check]**
-- [ ] `actions/folder/folder-move` <- `/icons/action/move.svg` **[check]**
-- [ ] `actions/folder/folder-share` <- `/icons/action/share.svg` **[check]** or: emblems/shared-mark
-- [ ] `actions/im/chat` <- `/icons/agents-core/logo.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/com.python.community.impl.huggingFace/logo.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/com/intellij/python/hatch/expui/logo.svg`, `/images/intellij/python/hatch/common/expui/logo.svg` **[check]**
-- [ ] `actions/im/chat` <- `/icons/logo.svg`, `/icons/com/intellij/python/sdk/ui/expui/logo.svg` **[check]**
-- [ ] `actions/im/chat` <- `/ultimate/pycharmPromo.svg`, `/icons/com/jetbrains/pythonCore/python/pycharm.svg`, `/icons/com/intellij/python/pyproject/expui/logo.svg` **[check]**
-- [ ] `actions/layout/button` <- `/com/intellij/internal/inspector/icons/button.svg` **[check]**
-- [ ] `actions/layout/button` <- `/icons/godot_editor/Button.svg` **[check]**
-- [ ] `actions/layout/checkbox` <- `/com/intellij/ide/ui/laf/icons/darcula/checkBox.svg` **[check]**
-- [ ] `actions/layout/checkbox` <- `/com/intellij/ide/ui/laf/icons/intellij/checkBox.svg` **[check]**
+- [x] `actions/alignment/align-horizontal-left` <- `/icons/godot_editor/String.svg`
+- [x] `actions/clock/history` <- `/icons/godot_editor/History.svg`
+- [x] `actions/text/format-list-unordered` <- `/com/intellij/internal/inspector/icons/list.svg`
+- [x] `actions/text/format-list-unordered` <- `/icons/action/list.svg`
+- [x] `actions/code/array` <- `/icons/godot_editor/Array.svg`
+- [x] `objects/cube` <- `/icons/godot_editor/Object.svg`
+- [x] `mime/font-file` <- `/icons/action/type.svg`
+- [x] `actions/code/enum` <- `/icons/godot_editor/Enum.svg`
+- [x] `actions/code/package` <- `/icons/action/package.svg`
+- [x] `actions/code/text-box` <- `/com/intellij/internal/inspector/icons/textField.svg`
+- [x] `devices/smartwatch` <- `/icons/action/watch.svg`
+- [x] `actions/comment/comment-add` <- `/diff/addComment@14x14.svg`
+- [x] `actions/debug/breakpoint` <- `/icons/godot_editor/Breakpoint.svg`
+- [x] `actions/debug/bug` <- `/icons/godot_editor/Debug.svg`
+- [x] `emblems/important` <- `/icons/godot_editor/Issue.svg`
+- [x] `actions/draw/color-picker` <- `/icons/godot_editor/ColorPicker.svg`
+- [x] `actions/draw/draw-line` <- `/icons/godot_editor/Line.svg`
+- [x] `actions/draw/draw-rectangle` <- `/icons/godot_editor/Rectangle.svg`
+- [x] `actions/window/view-list-icons` <- `/icons/action/grid.svg`
+- [x] `actions/draw/grid` <- `/icons/godot_editor/Grid.svg`
+- [x] `actions/draw/grid` <- `/icons/godot_editor/GridLayout.svg`
+- [x] `actions/edit/copy` <- `/icons/action/copy.svg`
+- [x] `actions/edit/delete` <- `/icons/action/delete.svg`
+- [x] `actions/edit/edit` <- `/icons/action/edit.svg`
+- [x] `actions/edit/edit` <- `/icons/godot_editor/Edit.svg`
+- [x] `actions/edit/filter` <- `/icons/action/filter.svg`
+- [x] `actions/network/chain` <- `/icons/action/link.svg`
+- [x] `actions/edit/rename` <- `/icons/godot_editor/Rename.svg`
+- [x] `actions/edit/search` <- `/icons/action/search.svg`
+- [x] `actions/edit/search` <- `/icons/godot_editor/Search.svg`
+- [x] `actions/favourites/favourites` <- `/icons/action/bookmark.svg`
+- [x] `actions/favourites/favourites` <- `/icons/action/star.svg`
+- [x] `actions/favourites/favourites` <- `/icons/godot_editor/Favorites.svg`
+- [x] `actions/favourites/rating-off` <- `/icons/godot_editor/NonFavorite.svg`
+- [x] `actions/file/diff` <- `/icons/expui/gutter/diff@14x14.svg`
+- [x] `actions/file/document-multiple` <- `/icons/godot_editor/Duplicate.svg`
+- [x] `actions/finance/percent` <- `/icons/action/percent.svg`
+- [x] `actions/flag/flag-blue` <- `/icons/action/flag.svg`
+- [x] `actions/navigation/handle-move` <- `/icons/action/move.svg`
+- [x] `actions/folder/folder-share` <- `/icons/action/share.svg`
+- [x] `actions/layout/button` <- `/com/intellij/internal/inspector/icons/button.svg`
+- [x] `actions/layout/button` <- `/icons/godot_editor/Button.svg`
 
 ## A18: Same name, to be checked (2 of 5)
 
-- [ ] `actions/layout/checkbox` <- `/com/intellij/internal/inspector/icons/checkBox.svg` **[check]**
-- [ ] `actions/layout/checkbox` <- `/icons/godot_editor/CheckBox.svg` **[check]**
-- [ ] `actions/layout/checkbox` <- `/themes/expUI/icons/dark/checkBox.svg` **[check]**
-- [ ] `actions/layout/radio-button` <- `/com/intellij/internal/inspector/icons/radioButton.svg` **[check]**
-- [ ] `actions/mail/mail-send` <- `/icons/action/send.svg` **[check]**
-- [ ] `actions/menu/dropdown` <- `/com/intellij/internal/inspector/icons/spinner.svg` **[check]** or: status/process/process-working-1
-- [ ] `actions/menu/menu-more` <- `/icons/action/menu.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/icons/action/more-horizontal.svg` **[check]**
-- [ ] `actions/menu/menu-more` <- `/icons/action/more-vertical.svg` **[check]**
-- [ ] `actions/menu/separator` <- `/com/intellij/internal/inspector/icons/separator.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/expui/windows/collapse.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/icons/action/arrow-up.svg` **[check]** or: actions/navigation/move-up
-- [ ] `actions/navigation/collapse` <- `/icons/action/chevron-up.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/icons/godot_editor/ArrowUp.svg` **[check]** or: actions/navigation/move-up
-- [ ] `actions/navigation/collapse` <- `/icons/godot_editor/Collapse.svg` **[check]**
-- [ ] `actions/navigation/collapse` <- `/icons/godot_editor/CollapseTree.svg` **[check]**
-- [ ] `actions/navigation/down-right` <- `/icons/action/arrow-down-right.svg` **[check]**
-- [ ] `actions/navigation/enter` <- `/icons/action/log-in.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/expui/windows/close.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/icons/godot_editor/Close.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/linux/theme/gnome/close.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/linux/theme/gnome/closeHover.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/linux/theme/kde/close.svg`, `/linux/theme/kde/closeInactive.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/linux/theme/kde/closeHover.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/windows/closeHover.svg` **[check]**
-- [ ] `actions/navigation/exit` <- `/windows/closeSmall.svg`, `/expui/windows/closeSmall.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/icons/action/arrow-down.svg` **[check]** or: actions/navigation/move-down
-- [ ] `actions/navigation/expand` <- `/icons/action/chevron-down.svg` **[check]**
-- [ ] `actions/navigation/expand` <- `/icons/godot_editor/ArrowDown.svg` **[check]** or: actions/navigation/move-down
-- [ ] `actions/navigation/expand-all` <- `/icons/godot_editor/ExpandTree.svg` **[check]**
-- [ ] `actions/navigation/external-link` <- `/icons/action/external-link.svg` **[check]**
-- [ ] `actions/navigation/external-link` <- `/icons/godot_editor/ExternalLink.svg` **[check]**
-- [ ] `actions/navigation/move-back` <- `/icons/action/arrow-left.svg` **[check]** or: actions/navigation/pan-start
-- [ ] `actions/navigation/move-back` <- `/icons/godot_editor/ArrowLeft.svg` **[check]** or: actions/navigation/pan-start
-- [ ] `actions/navigation/move-back` <- `/icons/godot_editor/Back.svg` **[check]**
-- [ ] `actions/navigation/move-down` <- `/icons/godot_editor/MoveDown.svg` **[check]**
-- [ ] `actions/navigation/move-forward` <- `/icons/action/arrow-right.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
-- [ ] `actions/navigation/move-forward` <- `/icons/godot_editor/ArrowRight.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
-- [ ] `actions/navigation/move-forward` <- `/icons/godot_editor/Forward.svg` **[check]**
-- [ ] `actions/navigation/move-up` <- `/icons/godot_editor/MoveUp.svg` **[check]**
-- [ ] `actions/navigation/pan-end` <- `/icons/action/chevron-right.svg` **[check]**
-- [ ] `actions/navigation/pan-start` <- `/icons/action/chevron-left.svg` **[check]**
-- [ ] `actions/network/download` <- `/icons/action/download.svg` **[check]**
-- [ ] `actions/network/download` <- `/linux/theme/gnome/restore.svg` **[check]**
-- [ ] `actions/network/download` <- `/linux/theme/kde/restore.svg`, `/linux/theme/kde/restoreInactive.svg` **[check]**
-- [ ] `actions/network/download` <- `/windows/restore.svg`, `/expui/windows/restore.svg`, `/icons/expUI/light/restore.svg` **[check]**
-- [ ] `actions/network/upload` <- `/icons/action/upload.svg` **[check]**
-- [ ] `actions/object/object-group` <- `/icons/godot_editor/Group.svg` **[check]** or: emblems/group-mark
-- [ ] `actions/player/pause` <- `/icons/action/pause.svg` **[check]**
-- [ ] `actions/player/pause` <- `/icons/godot_editor/Pause.svg` **[check]**
-- [ ] `actions/player/repeat` <- `/icons/action/repeat.svg` **[check]**
+- [x] `actions/layout/checkbox` <- `/com/intellij/internal/inspector/icons/checkBox.svg`
+- [x] `actions/layout/checkbox` <- `/icons/godot_editor/CheckBox.svg`
+- [x] `actions/layout/radio-button` <- `/com/intellij/internal/inspector/icons/radioButton.svg`
+- [x] `actions/mail/mail-send` <- `/icons/action/send.svg`
+- [x] `actions/layout/spin-button` <- `/com/intellij/internal/inspector/icons/spinner.svg`
+- [x] `actions/menu/menu-more` <- `/icons/action/menu.svg`
+- [x] `actions/menu/menu-more` <- `/icons/action/more-horizontal.svg`
+- [x] `actions/menu/menu-more` <- `/icons/action/more-vertical.svg`
+- [x] `actions/menu/separator` <- `/com/intellij/internal/inspector/icons/separator.svg`
+- [x] `actions/navigation/move-up` <- `/icons/action/arrow-up.svg`
+- [x] `actions/navigation/collapse` <- `/icons/action/chevron-up.svg`
+- [x] `actions/navigation/move-up` <- `/icons/godot_editor/ArrowUp.svg`
+- [x] `actions/navigation/collapse` <- `/icons/godot_editor/Collapse.svg`
+- [x] `actions/navigation/collapse` <- `/icons/godot_editor/CollapseTree.svg`
+- [x] `actions/navigation/down-right` <- `/icons/action/arrow-down-right.svg`
+- [x] `actions/navigation/enter` <- `/icons/action/log-in.svg`
+- [x] `actions/navigation/exit` <- `/icons/godot_editor/Close.svg`
+- [x] `actions/navigation/move-down` <- `/icons/action/arrow-down.svg`
+- [x] `actions/navigation/expand` <- `/icons/action/chevron-down.svg`
+- [x] `actions/navigation/move-down` <- `/icons/godot_editor/ArrowDown.svg`
+- [x] `actions/navigation/expand-all` <- `/icons/godot_editor/ExpandTree.svg`
+- [x] `actions/navigation/external-link` <- `/icons/action/external-link.svg`
+- [x] `actions/navigation/external-link` <- `/icons/godot_editor/ExternalLink.svg`
+- [x] `actions/navigation/move-back` <- `/icons/action/arrow-left.svg`
+- [x] `actions/navigation/move-back` <- `/icons/godot_editor/ArrowLeft.svg`
+- [x] `actions/navigation/move-back` <- `/icons/godot_editor/Back.svg`
+- [x] `actions/navigation/move-down` <- `/icons/godot_editor/MoveDown.svg`
+- [x] `actions/navigation/move-forward` <- `/icons/action/arrow-right.svg`
+- [x] `actions/navigation/move-forward` <- `/icons/godot_editor/ArrowRight.svg`
+- [x] `actions/navigation/move-forward` <- `/icons/godot_editor/Forward.svg`
+- [x] `actions/navigation/move-up` <- `/icons/godot_editor/MoveUp.svg`
+- [x] `actions/navigation/pan-end` <- `/icons/action/chevron-right.svg`
+- [x] `actions/navigation/pan-start` <- `/icons/action/chevron-left.svg`
+- [x] `actions/network/download` <- `/icons/action/download.svg`
+- [x] `actions/network/upload` <- `/icons/action/upload.svg`
+- [x] `actions/object/object-group` <- `/icons/godot_editor/Group.svg`
+- [x] `actions/player/pause` <- `/icons/action/pause.svg`
+- [x] `actions/player/pause` <- `/icons/godot_editor/Pause.svg`
+- [x] `actions/player/repeat` <- `/icons/action/repeat.svg`
 
 ## A19: Same name, to be checked (3 of 5)
 
-- [ ] `actions/player/repeat` <- `/icons/godot_editor/Loop.svg` **[check]**
-- [ ] `actions/player/skip-forward` <- `/icons/action/skip-forward.svg` **[check]**
-- [ ] `actions/player/speaker` <- `/icons/action/speaker.svg` **[check]**
-- [ ] `actions/player/start` <- `/icons/action/play.svg` **[check]**
-- [ ] `actions/player/start` <- `/icons/godot_editor/Play.svg` **[check]**
-- [ ] `actions/player/stop` <- `/icons/godot_editor/Stop.svg` **[check]** or: emblems/stop-mark
-- [ ] `actions/save/save` <- `/icons/action/save.svg` **[check]** or: actions/save/save-all, emblems/save-mark
-- [ ] `actions/save/save` <- `/icons/godot_editor/Save.svg` **[check]** or: actions/save/save-all, emblems/save-mark
-- [ ] `actions/security/lock` <- `/icons/action/lock.svg` **[check]** or: emblems/private-modifier
-- [ ] `actions/security/lock` <- `/icons/godot_editor/Lock.svg` **[check]** or: emblems/private-modifier
-- [ ] `actions/security/unlock` <- `/icons/action/unlock.svg` **[check]**
-- [ ] `actions/security/unlock` <- `/icons/godot_editor/Unlock.svg` **[check]**
-- [ ] `actions/selection/cursor` <- `/cursor/Cursor_20.svg` **[check]**
-- [ ] `actions/selection/cursor` <- `/icons/agentSetup/clients/cursor.svg` **[check]**
-- [ ] `actions/selection/cursor` <- `/icons/cursor.svg` **[check]**
-- [ ] `actions/snap/snap` <- `/icons/godot_editor/Snap.svg` **[check]**
-- [ ] `actions/sort/sort` <- `/icons/godot_editor/Sort.svg` **[check]**
-- [ ] `actions/symbols/add` <- `/icons/godot_editor/Add.svg` **[check]** or: emblems/add-mark-top
-- [ ] `actions/symbols/cancel` <- `/icons/godot_editor/Clear.svg` **[check]**
-- [ ] `actions/symbols/error` <- `/icons/godot_editor/Error.svg` **[check]**
-- [ ] `actions/symbols/error-warning` <- `/icons/godot_editor/ErrorWarning.svg` **[check]**
-- [ ] `actions/symbols/eye` <- `/icons/action/eye.svg` **[check]**
-- [ ] `actions/symbols/eye-off` <- `/icons/action/eye-off.svg` **[check]**
-- [ ] `actions/symbols/help` <- `/icons/godot_editor/Help.svg` **[check]**
-- [ ] `actions/symbols/help` <- `/windows/help.svg`, `/expui/windows/help.svg`, `/windows/helpButton.svg` **[check]**
-- [ ] `actions/symbols/information` <- `/icons/action/info.svg` **[check]** or: actions/symbols/help
-- [ ] `actions/symbols/information` <- `/icons/godot_editor/Info.svg` **[check]** or: actions/symbols/help
-- [ ] `actions/symbols/new-mark` <- `/icons/godot_editor/New.svg` **[check]**
-- [ ] `actions/symbols/question` <- `/com/intellij/internal/inspector/icons/unknown.svg` **[check]** or: mime/unknown-file
-- [ ] `actions/symbols/remove` <- `/icons/godot_editor/Remove.svg` **[check]** or: actions/symbols/remove-inline, actions/edit/delete
-- [ ] `actions/symbols/warning` <- `/icons/godot_editor/Warning.svg` **[check]**
-- [ ] `actions/system/shutdown` <- `/icons/action/power.svg` **[check]**
-- [ ] `actions/system/system-log-out` <- `/icons/action/log-out.svg` **[check]**
-- [ ] `actions/table/table` <- `/com/intellij/internal/inspector/icons/table.svg` **[check]** or: emblems/table-mark
-- [ ] `actions/table/table` <- `/icons/action/table.svg` **[check]** or: emblems/table-mark
-- [ ] `actions/table/table-projection` <- `/icons/godot_editor/Projection.svg` **[check]**
-- [ ] `actions/text/bold` <- `/icons/action/bold.svg` **[check]**
-- [ ] `actions/text/font-size` <- `/icons/godot_editor/FontSize.svg` **[check]**
-- [ ] `actions/text/format-justify-fill` <- `/icons/godot_editor/MultiLine.svg` **[check]**
-- [ ] `actions/text/italic` <- `/icons/action/italic.svg` **[check]**
-- [ ] `actions/text/match-case` <- `/icons/godot_editor/MatchCase.svg` **[check]**
-- [ ] `actions/tools/configure` <- `/icons/action/settings.svg` **[check]**
-- [ ] `actions/tools/pin` <- `/icons/godot_editor/Pin.svg`, `/icons/godot_editor/PinPressed.svg` **[check]** or: actions/tools/pin-off
-- [ ] `actions/transform/rotate-left` <- `/icons/godot_editor/Reload.svg`, `/icons/godot_editor/RotateLeft.svg` **[check]**
-- [ ] `actions/transform/rotate-right` <- `/icons/godot_editor/RotateRight.svg` **[check]**
-- [ ] `actions/transform/transform-crop` <- `/icons/action/crop.svg` **[check]**
-- [ ] `actions/user/user` <- `/icons/action/user.svg` **[check]**
-- [ ] `actions/user/users` <- `/icons/action/users.svg` **[check]**
-- [ ] `actions/view/view-syntax` <- `/icons/action/code.svg` **[check]** or: emblems/code-mark
-- [ ] `actions/window/view-groups` <- `/icons/godot_editor/Groups.svg` **[check]**
-- [ ] `actions/window/view-list-tree` <- `/com/intellij/internal/inspector/icons/tree.svg` **[check]**
+- [x] `actions/player/repeat` <- `/icons/godot_editor/Loop.svg`
+- [x] `actions/player/skip-forward` <- `/icons/action/skip-forward.svg`
+- [x] `actions/player/speaker` <- `/icons/action/speaker.svg`
+- [x] `actions/player/start` <- `/icons/action/play.svg`
+- [x] `actions/player/start` <- `/icons/godot_editor/Play.svg`
+- [x] `actions/player/stop` <- `/icons/godot_editor/Stop.svg`
+- [x] `actions/save/save` <- `/icons/action/save.svg`
+- [x] `actions/save/save` <- `/icons/godot_editor/Save.svg`
+- [x] `actions/security/lock` <- `/icons/action/lock.svg`
+- [x] `actions/security/lock` <- `/icons/godot_editor/Lock.svg`
+- [x] `actions/security/unlock` <- `/icons/action/unlock.svg`
+- [x] `actions/security/unlock` <- `/icons/godot_editor/Unlock.svg`
+- [x] `actions/snap/snap` <- `/icons/godot_editor/Snap.svg`
+- [x] `actions/sort/sort` <- `/icons/godot_editor/Sort.svg`
+- [x] `actions/symbols/add` <- `/icons/godot_editor/Add.svg`
+- [x] `actions/edit/clean` <- `/icons/godot_editor/Clear.svg`
+- [x] `actions/symbols/error` <- `/icons/godot_editor/Error.svg`
+- [x] `actions/symbols/error-warning` <- `/icons/godot_editor/ErrorWarning.svg`
+- [x] `actions/symbols/eye` <- `/icons/action/eye.svg`
+- [x] `actions/symbols/eye-off` <- `/icons/action/eye-off.svg`
+- [x] `actions/symbols/help` <- `/icons/godot_editor/Help.svg`
+- [x] `actions/symbols/information` <- `/icons/action/info.svg`
+- [x] `actions/symbols/information` <- `/icons/godot_editor/Info.svg`
+- [x] `actions/file/add-file` <- `/icons/godot_editor/New.svg`
+- [x] `actions/symbols/question` <- `/com/intellij/internal/inspector/icons/unknown.svg`
+- [x] `actions/edit/delete` <- `/icons/godot_editor/Remove.svg`
+- [x] `actions/symbols/warning` <- `/icons/godot_editor/Warning.svg`
+- [x] `actions/system/shutdown` <- `/icons/action/power.svg`
+- [x] `actions/system/system-log-out` <- `/icons/action/log-out.svg`
+- [x] `actions/table/table` <- `/com/intellij/internal/inspector/icons/table.svg`
+- [x] `actions/table/table` <- `/icons/action/table.svg`
+- [x] `actions/text/bold` <- `/icons/action/bold.svg`
+- [x] `actions/text/font-size` <- `/icons/godot_editor/FontSize.svg`
+- [x] `actions/text/format-justify-fill` <- `/icons/godot_editor/MultiLine.svg`
+- [x] `actions/text/italic` <- `/icons/action/italic.svg`
+- [x] `actions/text/match-case` <- `/icons/godot_editor/MatchCase.svg`
+- [x] `actions/tools/configure` <- `/icons/action/settings.svg`
+- [x] `actions/tools/pin` <- `/icons/godot_editor/Pin.svg`, `/icons/godot_editor/PinPressed.svg`
+- [x] `actions/refresh/refresh` <- `/icons/godot_editor/Reload.svg`
+- [x] `actions/transform/rotate-left` <- `/icons/godot_editor/RotateLeft.svg`
+- [x] `actions/transform/rotate-right` <- `/icons/godot_editor/RotateRight.svg`
+- [x] `actions/transform/transform-crop` <- `/icons/action/crop.svg`
+- [x] `actions/user/user` <- `/icons/action/user.svg`
+- [x] `actions/user/users` <- `/icons/action/users.svg`
+- [x] `mime/xml` <- `/icons/action/code.svg`
+- [x] `actions/window/view-groups` <- `/icons/godot_editor/Groups.svg`
+- [x] `actions/window/view-list-tree` <- `/com/intellij/internal/inspector/icons/tree.svg`
 
 ## A20: Same name, to be checked (4 of 5)
 
-- [ ] `actions/window/view-list-tree` <- `/icons/godot_editor/Tree.svg` **[check]**
-- [ ] `actions/window/view-restore` <- `/icons/action/minimize.svg` **[check]**
-- [ ] `actions/window/view-restore` <- `/linux/theme/gnome/minimize.svg` **[check]**
-- [ ] `actions/window/view-restore` <- `/linux/theme/gnome/minimizeHover.svg` **[check]**
-- [ ] `actions/window/view-restore` <- `/linux/theme/kde/minimize.svg`, `/linux/theme/kde/minimizeInactive.svg` **[check]**
-- [ ] `actions/window/view-restore` <- `/linux/theme/kde/minimizeHover.svg` **[check]**
-- [ ] `actions/window/view-restore` <- `/windows/minimize.svg`, `/expui/windows/minimize.svg`, `/icons/expUI/light/minimize.svg` **[check]**
-- [ ] `actions/window/window` <- `/icons/action/activity.svg` **[check]**
-- [ ] `actions/window/window` <- `/icons/godot_editor/Window.svg` **[check]**
-- [ ] `actions/window/window-maximize` <- `/icons/action/maximize.svg` **[check]**
-- [ ] `actions/window/window-maximize` <- `/linux/theme/gnome/maximize.svg` **[check]**
-- [ ] `actions/window/window-maximize` <- `/linux/theme/gnome/maximizeHover.svg` **[check]**
-- [ ] `actions/window/window-maximize` <- `/linux/theme/kde/maximize.svg`, `/linux/theme/kde/maximizeInactive.svg` **[check]**
-- [ ] `actions/window/window-maximize` <- `/linux/theme/kde/maximizeHover.svg` **[check]**
-- [ ] `actions/window/window-maximize` <- `/windows/maximize.svg`, `/expui/windows/maximize.svg`, `/icons/expUI/light/maximize.svg` **[check]**
-- [ ] `actions/zoom/zoom-in` <- `/icons/action/zoom-in.svg` **[check]**
-- [ ] `actions/zoom/zoom-out` <- `/icons/action/zoom-out.svg` **[check]**
-- [ ] `apps/console` <- `/icons/action/command.svg` **[check]**
-- [ ] `apps/console` <- `/icons/action/terminal.svg` **[check]**
-- [ ] `apps/visual-studio` <- `/visualStudio/VisualStudio_20.svg` **[check]**
-- [ ] `devices/battery` <- `/icons/action/battery.svg` **[check]**
-- [ ] `devices/camera-photo` <- `/icons/action/camera.svg` **[check]**
-- [ ] `devices/camera-video` <- `/icons/action/video.svg` **[check]**
-- [ ] `devices/cellphone-cloud` <- `/icons/action/phone.svg` **[check]** or: actions/call/call-start
-- [ ] `devices/cpu` <- `/icons/action/cpu.svg` **[check]**
-- [ ] `devices/hard-disk` <- `/icons/action/volume.svg` **[check]**
-- [ ] `devices/keyboard` <- `/icons/godot_editor/Keyboard.svg` **[check]**
-- [ ] `devices/monitor` <- `/icons/action/monitor.svg` **[check]**
-- [ ] `devices/mouse` <- `/icons/godot_editor/Mouse.svg` **[check]**
-- [ ] `devices/phone-apple-iphone` <- `/rider/runConfigurations/xamarinApple.svg`, `/rider/expui/runConfigurations/xamarinApple.svg` **[check]**
-- [ ] `devices/server` <- `/icons/action/server.svg` **[check]**
-- [ ] `devices/tablet` <- `/icons/action/tablet.svg` **[check]**
-- [ ] `devices/video-television-cloud` <- `/icons/action/tv.svg` **[check]**
-- [ ] `emblems/add-mark` <- `/icons/action/plus.svg` **[check]**
-- [ ] `emblems/approved-mark` <- `/icons/action/check.svg` **[check]**
-- [ ] `emblems/checkmark` <- `/com/intellij/ide/ui/laf/icons/darcula/checkmark.svg` **[check]**
-- [ ] `emblems/checkmark` <- `/icons/godot_editor/StatusSuccess.svg` **[check]**
-- [ ] `emblems/key-mark` <- `/icons/action/key.svg` **[check]** or: objects/key
-- [ ] `emblems/key-mark` <- `/icons/godot_editor/Key.svg` **[check]** or: objects/key
-- [ ] `emblems/shortcut` <- `/icons/godot_editor/Shortcut.svg` **[check]**
-- [ ] `emblems/transfer-mark` <- `/icons/flowjs/Flow16.svg` **[check]** or: actions/window/view-list-icons
-- [ ] `mime/archive` <- `/icons/action/archive.svg` **[check]**
-- [ ] `mime/config-file` <- `/icons/expui/gutter/properties@14x14.svg` **[check]** or: preferences/preferences, actions/tools/configure
-- [ ] `mime/document-placeholder` <- `/icons/godot_editor/Slot.svg` **[check]**
-- [ ] `mime/file` <- `/icons/action/file.svg` **[check]**
-- [ ] `mime/file` <- `/icons/godot_editor/File.svg` **[check]**
-- [ ] `mime/font-file` <- `/icons/godot_editor/Font.svg` **[check]**
-- [ ] `mime/font-file` <- `/icons/godot_editor/FontFile.svg` **[check]**
-- [ ] `mime/go` <- `/ideIcons/GO_20.svg` **[check]**
-- [ ] `mime/image-file` <- `/icons/action/image.svg` **[check]** or: actions/view/preview
-- [ ] `mime/image-file` <- `/icons/godot_editor/Environment.svg`, `/icons/godot_editor/PreviewEnvironment.svg` **[check]**
+- [x] `actions/window/view-list-tree` <- `/icons/godot_editor/Tree.svg`
+- [x] `actions/window/view-restore` <- `/icons/action/minimize.svg`
+- [x] `objects/heart-pulse` <- `/icons/action/activity.svg`
+- [x] `actions/window/window` <- `/icons/godot_editor/Window.svg`
+- [x] `actions/window/window-maximize` <- `/icons/action/maximize.svg`
+- [x] `actions/zoom/zoom-in` <- `/icons/action/zoom-in.svg`
+- [x] `actions/zoom/zoom-out` <- `/icons/action/zoom-out.svg`
+- [x] `apps/console` <- `/icons/action/terminal.svg`
+- [x] `apps/visual-studio` <- `/visualStudio/VisualStudio_20.svg`
+- [x] `devices/battery` <- `/icons/action/battery.svg`
+- [x] `devices/camera-photo` <- `/icons/action/camera.svg`
+- [x] `devices/camera-video` <- `/icons/action/video.svg`
+- [x] `actions/call/call-start` <- `/icons/action/phone.svg`
+- [x] `devices/cpu` <- `/icons/action/cpu.svg`
+- [x] `status/audio/sound-medium` <- `/icons/action/volume.svg`
+- [x] `devices/keyboard` <- `/icons/godot_editor/Keyboard.svg`
+- [x] `devices/monitor` <- `/icons/action/monitor.svg`
+- [x] `devices/mouse` <- `/icons/godot_editor/Mouse.svg`
+- [x] `devices/phone-apple-iphone` <- `/rider/runConfigurations/xamarinApple.svg`, `/rider/expui/runConfigurations/xamarinApple.svg`
+- [x] `devices/server` <- `/icons/action/server.svg`
+- [x] `devices/tablet` <- `/icons/action/tablet.svg`
+- [x] `devices/video-television` <- `/icons/action/tv.svg`
+- [x] `actions/symbols/add` <- `/icons/action/plus.svg`
+- [x] `emblems/checkmark` <- `/icons/action/check.svg`
+- [x] `emblems/checkmark` <- `/icons/godot_editor/StatusSuccess.svg`
+- [x] `objects/key` <- `/icons/action/key.svg`
+- [x] `objects/key` <- `/icons/godot_editor/Key.svg`
+- [x] `mime/archive` <- `/icons/action/archive.svg`
+- [x] `mime/config-file` <- `/icons/expui/gutter/properties@14x14.svg`
+- [x] `actions/navigation/enter` <- `/icons/godot_editor/Slot.svg`
+- [x] `mime/file` <- `/icons/action/file.svg`
+- [x] `mime/file` <- `/icons/godot_editor/File.svg`
+- [x] `mime/font-file` <- `/icons/godot_editor/Font.svg`
+- [x] `mime/font-file` <- `/icons/godot_editor/FontFile.svg`
+- [x] `mime/image-file` <- `/icons/action/image.svg`
+- [x] `network/globe` <- `/icons/godot_editor/Environment.svg`, `/icons/godot_editor/PreviewEnvironment.svg`
 
 ## A21: Same name, to be checked (5 of 5)
 
-- [ ] `mime/image-file` <- `/icons/godot_editor/Image.svg` **[check]** or: actions/view/preview
-- [ ] `mime/js-source-file` <- `/icons/logos/jsx_16.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/react.svg` **[check]**
-- [ ] `mime/js-source-file` <- `/modifiers/js.svg` **[check]**
-- [ ] `mime/kotlin` <- `/com/intellij/internal/inspector/icons/kotlin.svg` **[check]**
-- [ ] `mime/kotlin` <- `/modifiers/kotlin.svg`, `/icons/kotlinLayer.svg` **[check]**
-- [ ] `mime/schema` <- `/icons/action/layout.svg` **[check]**
-- [ ] `mime/text-file` <- `/icons/godot_editor/TextFile.svg` **[check]**
-- [ ] `mime/xml` <- `/icons/action/tag.svg` **[check]** or: actions/tag/tag
-- [ ] `network/cloud` <- `/icons/action/cloud.svg` **[check]** or: emblems/cloud-mark
-- [ ] `network/cloud` <- `/icons/ci/azure.svg` **[check]**
-- [ ] `network/cloud` <- `/providers/azure.svg` **[check]**
-- [ ] `network/globe` <- `/icons/action/globe.svg` **[check]**
-- [ ] `network/pair-wireless` <- `/icons/action/cast.svg` **[check]**
-- [ ] `objects/book` <- `/icons/action/book.svg` **[check]**
-- [ ] `objects/bucket` <- `/icons/godot_editor/Bucket.svg` **[check]**
-- [ ] `objects/calendar` <- `/icons/action/calendar.svg` **[check]**
-- [ ] `objects/clock` <- `/icons/action/clock.svg` **[check]** or: emblems/clock-mark
-- [ ] `objects/clock` <- `/icons/godot_editor/Time.svg` **[check]**
-- [ ] `objects/clock` <- `/icons/godot_editor/Timer.svg` **[check]**
-- [ ] `objects/coffee-bean-check` <- `/icons/expui/gutter/autowiredLiveBean@14x14.svg` **[check]**
-- [ ] `objects/coffee-bean-check` <- `/icons/expui/gutter/liveBean@14x14.svg` **[check]**
-- [ ] `objects/compass` <- `/icons/action/compass.svg` **[check]**
-- [ ] `objects/cube` <- `/icons/godot_editor/Instance.svg` **[check]**
-- [ ] `objects/database` <- `/icons/action/database.svg` **[check]**
-- [ ] `objects/database-class` <- `/icons/embedded@24x24.svg` **[check]** or: actions/file/document-nested
-- [ ] `objects/gift` <- `/icons/action/gift.svg` **[check]**
-- [ ] `objects/mail` <- `/icons/action/mail.svg` **[check]**
-- [ ] `objects/plugin` <- `/icons/expui/gutter/plugin@14x14.svg` **[check]**
-- [ ] `objects/scope` <- `/icons/action/target.svg` **[check]**
-- [ ] `objects/script` <- `/icons/godot_editor/Script.svg` **[check]**
-- [ ] `objects/shader` <- `/icons/godot_editor/Shader.svg` **[check]**
-- [ ] `objects/slider` <- `/com/intellij/internal/inspector/icons/slider.svg` **[check]**
-- [ ] `objects/snowflake` <- `/providers/snowflake.svg` **[check]**
-- [ ] `objects/speedometer` <- `/icons/godot_editor/Performance.svg` **[check]**
-- [ ] `objects/tools` <- `/icons/godot_editor/Tools.svg` **[check]**
-- [ ] `objects/tools` <- `/nodes/toolbox.svg` **[check]**
-- [ ] `objects/wand` <- `/com/intellij/internal/inspector/icons/toolbar.svg` **[check]** or: actions/window/window-toolbar
-- [ ] `places/folder` <- `/icons/action/folder.svg` **[check]**
-- [ ] `places/folder` <- `/icons/godot_editor/Folder.svg` **[check]**
-- [ ] `places/home` <- `/icons/action/home.svg` **[check]** or: actions/code/interface-home
-- [ ] `preferences/dictionary` <- `/icons/godot_editor/Dictionary.svg` **[check]**
-- [ ] `status/process/process-working-1` <- `/com/intellij/internal/inspector/icons/progressbar.svg` **[check]** or: objects/progress-bar
-- [ ] `status/process/process-working-1` <- `/icons/godot_editor/ProgressBar.svg` **[check]** or: objects/progress-bar
-- [ ] `status/security/shield` <- `/icons/action/shield.svg` **[check]**
-- [ ] `status/task/task-process-1` <- `/icons/godot_editor/Progress1.svg` **[check]**
-- [ ] `status/task/task-process-1` <- `/icons/godot_editor/Progress2.svg` **[check]**
-- [ ] `status/task/task-process-2` <- `/icons/godot_editor/Progress3.svg` **[check]**
-- [ ] `status/task/task-process-2` <- `/icons/godot_editor/Progress4.svg` **[check]**
-- [ ] `status/task/task-process-2` <- `/icons/godot_editor/Progress5.svg` **[check]**
-- [ ] `status/task/task-process-3` <- `/icons/godot_editor/Progress6.svg` **[check]**
-- [ ] `status/task/task-process-3` <- `/icons/godot_editor/Progress7.svg` **[check]**
-- [ ] `status/task/task-process-3` <- `/icons/godot_editor/Progress8.svg` **[check]**
+- [x] `mime/image-file` <- `/icons/godot_editor/Image.svg`
+- [x] `mime/kotlin` <- `/com/intellij/internal/inspector/icons/kotlin.svg`
+- [x] `actions/window/window-pane-left` <- `/icons/action/layout.svg`
+- [x] `mime/text-file` <- `/icons/godot_editor/TextFile.svg`
+- [x] `actions/tag/tag` <- `/icons/action/tag.svg`
+- [x] `network/cloud` <- `/icons/action/cloud.svg`
+- [x] `network/globe` <- `/icons/action/globe.svg`
+- [x] `network/pair-wireless` <- `/icons/action/cast.svg`
+- [x] `objects/book` <- `/icons/action/book.svg`
+- [x] `objects/bucket` <- `/icons/godot_editor/Bucket.svg`
+- [x] `objects/calendar` <- `/icons/action/calendar.svg`
+- [x] `objects/clock` <- `/icons/action/clock.svg`
+- [x] `objects/stopwatch` <- `/icons/godot_editor/Time.svg`
+- [x] `objects/hourglass` <- `/icons/godot_editor/Timer.svg`
+- [x] `objects/coffee-bean-check` <- `/icons/expui/gutter/autowiredLiveBean@14x14.svg`
+- [x] `objects/coffee-bean-check` <- `/icons/expui/gutter/liveBean@14x14.svg`
+- [x] `objects/compass` <- `/icons/action/compass.svg`
+- [x] `actions/network/chain` <- `/icons/godot_editor/Instance.svg`
+- [x] `objects/database` <- `/icons/action/database.svg`
+- [x] `devices/dram` <- `/icons/embedded@24x24.svg`
+- [x] `objects/gift` <- `/icons/action/gift.svg`
+- [x] `objects/mail` <- `/icons/action/mail.svg`
+- [x] `objects/plugin` <- `/icons/expui/gutter/plugin@14x14.svg`
+- [x] `objects/scope` <- `/icons/action/target.svg`
+- [x] `objects/script` <- `/icons/godot_editor/Script.svg`
+- [x] `objects/shader` <- `/icons/godot_editor/Shader.svg`
+- [x] `objects/slider` <- `/com/intellij/internal/inspector/icons/slider.svg`
+- [x] `objects/speedometer` <- `/icons/godot_editor/Performance.svg`
+- [x] `objects/tools` <- `/icons/godot_editor/Tools.svg`
+- [x] `actions/window/window-toolbar` <- `/com/intellij/internal/inspector/icons/toolbar.svg`
+- [x] `places/folder` <- `/icons/action/folder.svg`
+- [x] `places/folder` <- `/icons/godot_editor/Folder.svg`
+- [x] `places/home` <- `/icons/action/home.svg`
+- [x] `actions/code/brackets` <- `/icons/godot_editor/Dictionary.svg`
+- [x] `objects/progress-bar` <- `/com/intellij/internal/inspector/icons/progressbar.svg`
+- [x] `objects/progress-bar` <- `/icons/godot_editor/ProgressBar.svg`
+- [x] `status/security/shield` <- `/icons/action/shield.svg`
+- [x] `status/process/process-working-1` <- `/icons/godot_editor/Progress1.svg`
+- [x] `status/process/process-working-2` <- `/icons/godot_editor/Progress2.svg`
+- [x] `status/process/process-working-3` <- `/icons/godot_editor/Progress3.svg`
+- [x] `status/process/process-working-4` <- `/icons/godot_editor/Progress4.svg`
+- [x] `status/process/process-working-5` <- `/icons/godot_editor/Progress5.svg`
+- [x] `status/process/process-working-6` <- `/icons/godot_editor/Progress6.svg`
+- [x] `status/process/process-working-7` <- `/icons/godot_editor/Progress7.svg`
+- [x] `status/process/process-working-8` <- `/icons/godot_editor/Progress8.svg`
+

@@ -29,6 +29,260 @@ than deleting a line.
 
 ## Entries
 
+### 2026-12-29 — A13 to A21: 391 paths of plugins, Godot, GitHub Actions and small variants for existing icons — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do all Axx"
+- **How:** every IDE icon was looked at beside the picture suggested for it. 52 lines got a different picture than suggested, because only the name matched or a better picture exists.
+- **Choices:** the 12 to 32 px variants (`@14x14` and so on) get the picture suggested for the same icon in its normal size. Low and high priority are the double arrows down and up, as in the IDE. Web search that is off has the grey browser. Godot's progress steps are the eight steps of the busy circle.
+- **Not mapped, 68 paths:** 44 that need another picture (39 of them window buttons and check boxes, which first have to be tried in a running IDE), 21 logos and 3 small marks laid over other icons. They are in `needs-drawing.json` and were added to D120, D130, D132, D137 and D156.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-left`: `/icons/godot_editor/String.svg`
+  - `actions/call/call-start`: `/icons/action/phone.svg`
+  - `actions/clock/history`: `/icons/godot_editor/History.svg`
+  - `actions/code/array`: `/icons/godot_editor/Array.svg`
+  - `actions/code/brackets`: `/icons/codeCell.svg`, `/icons/expui/mongoField@14x14.svg`, `/icons/godot_editor/Dictionary.svg`
+  - `actions/code/class-add`: `/icons/expui/gutter/introduction@14x14.svg`
+  - `actions/code/class-bean`: `/icons/expui/gutter/springJavaBean@14x14.svg`
+  - `actions/code/code-context-key`: `/icons/expui/mongoFieldGoldKey@14x14.svg`
+  - `actions/code/dependency-analyzer`: `/icons/targetgroup.svg`
+  - `actions/code/enum`: `/icons/godot_editor/Enum.svg`
+  - `actions/code/event`: `/icons/cdi/newui/event@14x14.svg`
+  - `actions/code/function`: `/icons/com/jetbrains/pythonCore/python/function.svg`, `/icons/com/jetbrains/pythonCore/python/expui/function.svg`
+  - `actions/code/function-intercepted`: `/icons/cdi/newui/interceptors@14x14.svg`
+  - `actions/code/function-pause`: `/org/jetbrains/kotlin/idea/icons/expui/suspendCall@14x14.svg`
+  - `actions/code/git`: `/icons/vcs.svg`
+  - `actions/code/method-abstract`: `/icons/expui/gutter/abstractAdvice@14x14.svg`
+  - `actions/code/module`: `/icons/skills/skills.svg`, `/icons/skills@32x32.svg`, `/icons/skills/skills@32x32.svg`
+  - `actions/code/module-java`: `/icons/javaee/newui/javaeeAppModule@14x14.svg`
+  - `actions/code/module-web`: `/icons/web/newui/webModule@14x14.svg`
+  - `actions/code/package`: `/icons/com/intellij/python/sdk/ui/expui/pythonPackages.svg`, `/icons/action/package.svg`
+  - `actions/code/text-box`: `/com/intellij/internal/inspector/icons/textField.svg`
+  - `actions/code/variable`: `/icons/newui/standardBasic@14x14.svg`, `/icons/newui/attributeBasic@14x14.svg`, `/icons/javaee/newui/persistenceAttribute@14x14.svg`
+  - `actions/code/variable-key`: `/icons/javaee/newui/persistenceIdRelationship@14x14.svg`, `/icons/newui/attributeId@14x14.svg`, `/icons/javaee/newui/persistenceId@14x14.svg`
+  - `actions/code/variable-link`: `/icons/newui/relationship@14x14.svg`, `/icons/javaee/newui/persistenceRelationship@14x14.svg`
+  - `actions/code/variable-star`: `/icons/com/jetbrains/pythonCore/python/debug/specialVar.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/specialVar.svg`
+  - `actions/comment/comment-add`: `/diff/addComment@14x14.svg`
+  - `actions/database/relation-many-to-many`: `/icons/newui/relations/manyToMany@14x14.svg`
+  - `actions/database/relation-many-to-one`: `/icons/newui/relations/manyToOne@14x14.svg`
+  - `actions/database/relation-one-to-many`: `/icons/newui/relations/toMany@12x12.svg`, `/icons/newui/relations/oneToMany@14x14.svg`
+  - `actions/database/relation-one-to-one`: `/icons/newui/relations/toOne@12x12.svg`, `/icons/newui/relations/oneToOne@14x14.svg`
+  - `actions/debug/breakpoint`: `/icons/godot_editor/Breakpoint.svg`
+  - `actions/debug/bug`: `/icons/com/jetbrains/pythonCore/python/attachDebugger.svg`, `/icons/com/jetbrains/pythonCore/python/expui/attachDebugger.svg`, `/icons/godot_editor/Debug.svg`
+  - `actions/draw/color-picker`: `/icons/godot_editor/ColorPicker.svg`
+  - `actions/draw/draw-line`: `/icons/godot_editor/Line.svg`
+  - `actions/draw/draw-rectangle`: `/icons/godot_editor/Rectangle.svg`
+  - `actions/draw/grid`: `/icons/godot_editor/Grid.svg`, `/icons/godot_editor/GridLayout.svg`
+  - `actions/edit/clean`: `/icons/godot_editor/Clear.svg`
+  - `actions/edit/copy`: `/icons/action/copy.svg`
+  - `actions/edit/delete`: `/icons/action/delete.svg`, `/icons/godot_editor/Remove.svg`
+  - `actions/edit/edit`: `/icons/com/intellij/python/pytools/ui/expui/edit.svg`, `/icons/edit.svg`, `/icons/action/edit.svg`, `/icons/godot_editor/Edit.svg`
+  - `actions/edit/filter`: `/icons/newui/selectorGutter@14x14.svg`, `/icons/action/filter.svg`
+  - `actions/edit/rename`: `/icons/godot_editor/Rename.svg`
+  - `actions/edit/reset`: `/expui/diff/revert@14x14.svg`
+  - `actions/edit/search`: `/icons/action/search.svg`, `/icons/godot_editor/Search.svg`
+  - `actions/favourites/dislike`: `/icons/DislikeSelected.svg`, `/icons/expui/DislikeSelected.svg`
+  - `actions/favourites/dislike-off`: `/icons/Dislike.svg`, `/icons/expui/Dislike.svg`
+  - `actions/favourites/favourites`: `/icons/bookmarks.svg`, `/icons/action/bookmark.svg`, `/icons/action/star.svg`, `/icons/godot_editor/Favorites.svg`
+  - `actions/favourites/like-liked`: `/icons/LikeSelected.svg`, `/icons/expui/LikeSelected.svg`
+  - `actions/favourites/like-off`: `/icons/Like.svg`, `/icons/expui/Like.svg`, `/icons/com.python.community.impl.huggingFace/like.svg`
+  - `actions/favourites/rating-off`: `/icons/godot_editor/NonFavorite.svg`
+  - `actions/file/add-file`: `/icons/godot_editor/New.svg`
+  - `actions/file/diff`: `/icons/gutter/diff.svg`, `/icons/expui/gutter/diff@14x14.svg`
+  - `actions/file/document-analyze`: `/icons/expui/apiDump.svg`
+  - `actions/file/document-multiple`: `/icons/godot_editor/Duplicate.svg`
+  - `actions/file/document-swap`: `/icons/expui/assocFile@14x14.svg`
+  - `actions/finance/percent`: `/icons/action/percent.svg`
+  - `actions/flag/flag-blue`: `/icons/action/flag.svg`
+  - `actions/folder/folder-share`: `/icons/action/share.svg`
+  - `actions/im/chat`: `/icons/aiAssistantChat.svg`, `/icons/toolwindow/toolWindowAskAI.svg`, `/icons/toolwindow/toolWindowAskAI@20x20.svg`
+  - `actions/layout/button`: `/com/intellij/internal/inspector/icons/button.svg`, `/icons/godot_editor/Button.svg`
+  - `actions/layout/checkbox`: `/expui/diff/gutterCheckBoxSelected@14x14.svg`, `/com/intellij/internal/inspector/icons/checkBox.svg`, `/icons/godot_editor/CheckBox.svg`
+  - `actions/layout/checkbox-empty`: `/expui/diff/gutterCheckBox@14x14.svg`
+  - `actions/layout/checkbox-partial`: `/expui/diff/gutterCheckBoxIndeterminate@14x14.svg`
+  - `actions/layout/radio-button`: `/com/intellij/internal/inspector/icons/radioButton.svg`
+  - `actions/layout/spin-button`: `/com/intellij/internal/inspector/icons/spinner.svg`
+  - `actions/mail/mail-send`: `/icons/chat/send.svg`, `/icons/expui/chat/send.svg`, `/icons/action/send.svg`
+  - `actions/menu/menu-more`: `/icons/moreVertical.svg`, `/icons/action/menu.svg`, `/icons/action/more-horizontal.svg`, `/icons/action/more-vertical.svg`
+  - `actions/menu/separator`: `/com/intellij/internal/inspector/icons/separator.svg`
+  - `actions/navigation/arrows-in-out`: `/icons/expui/gutterMultiArrows@14x14.svg`
+  - `actions/navigation/collapse`: `/icons/aiGroups/priority/high.svg`, `/icons/action/chevron-up.svg`, `/icons/godot_editor/Collapse.svg`, `/icons/godot_editor/CollapseTree.svg`
+  - `actions/navigation/down-left`: `/expui/diff/arrowLeftDown@14x14.svg`, `/icons/new/changesUpdate@12x12.svg`
+  - `actions/navigation/down-right`: `/expui/diff/arrowRightDown@14x14.svg`, `/icons/action/arrow-down-right.svg`
+  - `actions/navigation/enter`: `/icons/action/log-in.svg`, `/icons/godot_editor/Slot.svg`
+  - `actions/navigation/exit`: `/icons/godot_editor/Close.svg`
+  - `actions/navigation/expand`: `/icons/chevronDown.svg`, `/icons/aiGroups/priority/low.svg`, `/icons/action/chevron-down.svg`
+  - `actions/navigation/expand-all`: `/icons/godot_editor/ExpandTree.svg`
+  - `actions/navigation/external-link`: `/icons/externalAgent.svg`, `/icons/action/external-link.svg`, `/icons/godot_editor/ExternalLink.svg`
+  - `actions/navigation/handle-move`: `/icons/action/move.svg`
+  - `actions/navigation/move-back`: `/expui/diff/arrow@14x14.svg`, `/icons/action/arrow-left.svg`, `/icons/godot_editor/ArrowLeft.svg`, `/icons/godot_editor/Back.svg`
+  - `actions/navigation/move-down`: `/icons/down.svg`, `/icons/action/arrow-down.svg`, `/icons/godot_editor/ArrowDown.svg`, `/icons/godot_editor/MoveDown.svg`
+  - `actions/navigation/move-forward`: `/icons/arrowRight.svg`, `/expui/diff/arrowRight@14x14.svg`, `/icons/action/arrow-right.svg`, `/icons/godot_editor/ArrowRight.svg`, `/icons/godot_editor/Forward.svg`
+  - `actions/navigation/move-up`: `/icons/action/arrow-up.svg`, `/icons/godot_editor/ArrowUp.svg`, `/icons/godot_editor/MoveUp.svg`
+  - `actions/navigation/pan-end`: `/icons/action/chevron-right.svg`
+  - `actions/navigation/pan-start`: `/icons/action/chevron-left.svg`
+  - `actions/navigation/up-right`: `/icons/new/changesPush@12x12.svg`
+  - `actions/network/chain`: `/icons/action/link.svg`, `/icons/godot_editor/Instance.svg`
+  - `actions/network/connected`: `/icons/expui/acpAgents.svg`
+  - `actions/network/download`: `/icons/com.python.community.impl.huggingFace/download.svg`, `/icons/action/download.svg`
+  - `actions/network/upload`: `/icons/action/upload.svg`
+  - `actions/object/object-group`: `/icons/godot_editor/Group.svg`
+  - `actions/player/pause`: `/icons/action/pause.svg`, `/icons/godot_editor/Pause.svg`
+  - `actions/player/repeat`: `/icons/action/repeat.svg`, `/icons/godot_editor/Loop.svg`
+  - `actions/player/skip-forward`: `/icons/action/skip-forward.svg`
+  - `actions/player/speaker`: `/icons/cdi/newui/publisher@14x14.svg`, `/icons/expui/gutter/publisher@14x14.svg`, `/icons/action/speaker.svg`
+  - `actions/player/start`: `/icons/action/play.svg`, `/icons/godot_editor/Play.svg`
+  - `actions/player/stop`: `/icons/godot_editor/Stop.svg`
+  - `actions/refresh/refresh`: `/icons/refresh.svg`, `/icons/godot_editor/Reload.svg`
+  - `actions/refresh/refresh-arrows`: `/icons/newui/helmUpdateGutter@14x14.svg`
+  - `actions/run/run`: `/icons/com/jetbrains/pythonCore/python/executeCurrentStatement.svg`, `/icons/com/jetbrains/pythonCore/python/expui/executeCurrentStatement.svg`
+  - `actions/run/run-scheduled`: `/icons/cdi/newui/scheduledEventRun@14x14.svg`
+  - `actions/save/save`: `/icons/action/save.svg`, `/icons/godot_editor/Save.svg`
+  - `actions/security/lock`: `/icons/action/lock.svg`, `/icons/godot_editor/Lock.svg`
+  - `actions/security/unlock`: `/icons/action/unlock.svg`, `/icons/godot_editor/Unlock.svg`
+  - `actions/snap/snap`: `/icons/godot_editor/Snap.svg`
+  - `actions/sort/queue`: `/icons/commandQueue.svg`
+  - `actions/sort/sort`: `/icons/godot_editor/Sort.svg`
+  - `actions/step/debug-step-into-user`: `/icons/com/jetbrains/pythonCore/python/debug/stepIntoMyCode.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/stepIntoMyCode.svg`
+  - `actions/symbols/add`: `/icons/nextFile/add.svg`, `/icons/godot_editor/Add.svg`, `/icons/action/plus.svg`
+  - `actions/symbols/cancel`: `/icons/adcNotAvailable.svg`
+  - `actions/symbols/error`: `/icons/godot_editor/Error.svg`
+  - `actions/symbols/error-warning`: `/icons/godot_editor/ErrorWarning.svg`
+  - `actions/symbols/eye`: `/icons/show.svg`, `/icons/action/eye.svg`
+  - `actions/symbols/eye-off`: `/icons/action/eye-off.svg`
+  - `actions/symbols/help`: `/icons/godot_editor/Help.svg`
+  - `actions/symbols/information`: `/icons/action/info.svg`, `/icons/godot_editor/Info.svg`
+  - `actions/symbols/question`: `/com/intellij/internal/inspector/icons/unknown.svg`
+  - `actions/symbols/remove`: `/expui/diff/remove@14x14.svg`
+  - `actions/symbols/warning`: `/icons/godot_editor/Warning.svg`
+  - `actions/system/shutdown`: `/icons/action/power.svg`
+  - `actions/system/system-log-out`: `/icons/action/log-out.svg`
+  - `actions/table/table`: `/com/intellij/internal/inspector/icons/table.svg`, `/icons/action/table.svg`
+  - `actions/tag/tag`: `/icons/newui/labelsGutter@14x14.svg`, `/icons/action/tag.svg`
+  - `actions/text/bold`: `/icons/action/bold.svg`
+  - `actions/text/font-size`: `/icons/godot_editor/FontSize.svg`
+  - `actions/text/format-justify-fill`: `/icons/godot_editor/MultiLine.svg`
+  - `actions/text/format-list-unordered`: `/com/intellij/internal/inspector/icons/list.svg`, `/icons/action/list.svg`
+  - `actions/text/italic`: `/icons/action/italic.svg`
+  - `actions/text/match-case`: `/icons/godot_editor/MatchCase.svg`
+  - `actions/tools/configure`: `/icons/com/intellij/python/pytools/ui/expui/settings.svg`, `/icons/action/settings.svg`
+  - `actions/tools/pin`: `/icons/godot_editor/Pin.svg`, `/icons/godot_editor/PinPressed.svg`
+  - `actions/transform/rotate-left`: `/icons/godot_editor/RotateLeft.svg`
+  - `actions/transform/rotate-right`: `/icons/godot_editor/RotateRight.svg`
+  - `actions/transform/transform-crop`: `/icons/action/crop.svg`
+  - `actions/user/user`: `/icons/action/user.svg`
+  - `actions/user/users`: `/icons/action/users.svg`
+  - `actions/vcs/vcs-pull`: `/icons/com/intellij/python/pytools/ui/expui/install.svg`
+  - `actions/window/view-groups`: `/icons/godot_editor/Groups.svg`
+  - `actions/window/view-list-icons`: `/icons/action/grid.svg`
+  - `actions/window/view-list-text`: `/icons/editorOnly.svg`
+  - `actions/window/view-list-tree`: `/com/intellij/internal/inspector/icons/tree.svg`, `/icons/godot_editor/Tree.svg`
+  - `actions/window/view-restore`: `/icons/action/minimize.svg`
+  - `actions/window/view-right-new`: `/icons/splitVertically.svg`
+  - `actions/window/window`: `/icons/godot_editor/Window.svg`
+  - `actions/window/window-maximize`: `/icons/action/maximize.svg`
+  - `actions/window/window-minimize`: `/icons/openInToolWindow.svg`
+  - `actions/window/window-pane-left`: `/icons/action/layout.svg`
+  - `actions/window/window-toolbar`: `/com/intellij/internal/inspector/icons/toolbar.svg`
+  - `actions/zoom/zoom-in`: `/icons/action/zoom-in.svg`
+  - `actions/zoom/zoom-out`: `/icons/action/zoom-out.svg`
+  - `apps/console`: `/icons/com/jetbrains/pythonCore/python/ssh.svg`, `/icons/com/jetbrains/pythonCore/python/expui/ssh.svg`, `/icons/action/terminal.svg`
+  - `apps/notepad`: `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyterProject@32x32.svg`
+  - `apps/notepad-run`: `/icons/jupyterNotebookRunning.svg`
+  - `apps/visual-studio`: `/visualStudio/VisualStudio_20.svg`
+  - `devices/battery`: `/icons/action/battery.svg`
+  - `devices/camera-photo`: `/icons/action/camera.svg`
+  - `devices/camera-video`: `/icons/action/video.svg`
+  - `devices/cpu`: `/icons/cdi/newui/showCacheable@14x14.svg`, `/icons/expui/gutter/showCacheable@14x14.svg`, `/icons/action/cpu.svg`
+  - `devices/dram`: `/icons/embedded@16x16.svg`, `/icons/embedded@24x24.svg`
+  - `devices/keyboard`: `/icons/godot_editor/Keyboard.svg`
+  - `devices/monitor`: `/icons/action/monitor.svg`
+  - `devices/mouse`: `/icons/godot_editor/Mouse.svg`
+  - `devices/phone-apple-iphone`: `/rider/runConfigurations/xamarinApple.svg`, `/rider/expui/runConfigurations/xamarinApple.svg`
+  - `devices/server`: `/icons/action/server.svg`
+  - `devices/smartwatch`: `/icons/action/watch.svg`
+  - `devices/tablet`: `/icons/action/tablet.svg`
+  - `devices/video-television`: `/icons/action/tv.svg`
+  - `emblems/base-class`: `/icons/newui/mappedSuperclass@14x14.svg`, `/icons/javaee/newui/persistenceMappedSuperclass@14x14.svg`
+  - `emblems/checkmark`: `/icons/action/check.svg`, `/icons/godot_editor/StatusSuccess.svg`
+  - `emblems/important`: `/icons/godot_editor/Issue.svg`
+  - `emblems/key-mark`: `/expui/codeWithMe/cwmIconModificator@14x14.svg`
+  - `emblems/plugin-mark`: `/icons/javaee/newui/embeddedAttributeOverlay@14x14.svg`
+  - `emblems/upgrade`: `/icons/com/intellij/python/pytools/ui/expui/upgrade.svg`
+  - `mime/archive`: `/icons/action/archive.svg`
+  - `mime/config-file`: `/icons/gutter/properties.svg`, `/icons/expui/gutter/properties@14x14.svg`
+  - `mime/file`: `/icons/action/file.svg`, `/icons/godot_editor/File.svg`
+  - `mime/font-file`: `/icons/action/type.svg`, `/icons/godot_editor/Font.svg`, `/icons/godot_editor/FontFile.svg`
+  - `mime/image-file`: `/icons/com/jetbrains/pythonCore/python/viewAsImage.svg`, `/icons/com/jetbrains/pythonCore/python/expui/viewAsImage.svg`, `/icons/chat/image.svg`, `/icons/dropAnimation/image.svg`, `/icons/action/image.svg`, `/icons/godot_editor/Image.svg`
+  - `mime/js-source-file`: `/icons/dropAnimation/javaScript.svg`
+  - `mime/kotlin`: `/icons/dropAnimation/kotlin.svg`, `/com/intellij/internal/inspector/icons/kotlin.svg`
+  - `mime/outline-file`: `/icons/com/intellij/python/community/impl/conda/expui/yaml.svg`
+  - `mime/schema`: `/icons/expui/gutter/springDiagrams@14x14.svg`
+  - `mime/text-file`: `/icons/godot_editor/TextFile.svg`
+  - `mime/xml`: `/icons/action/code.svg`
+  - `mime/xml-bean`: `/icons/expui/gutter/springConfig@14x14.svg`
+  - `network/browser-off`: `/icons/webSearch/webSearchOff.svg`
+  - `network/cloud`: `/icons/action/cloud.svg`
+  - `network/globe`: `/icons/godot_editor/Environment.svg`, `/icons/godot_editor/PreviewEnvironment.svg`, `/icons/action/globe.svg`
+  - `network/pair-wireless`: `/icons/action/cast.svg`
+  - `objects/book`: `/icons/action/book.svg`
+  - `objects/bucket`: `/icons/godot_editor/Bucket.svg`
+  - `objects/calendar`: `/icons/action/calendar.svg`
+  - `objects/clock`: `/icons/cdi/newui/scheduledEvent@14x14.svg`, `/icons/action/clock.svg`
+  - `objects/coffee-bean`: `/icons/cdi/newui/bean@14x14.svg`, `/icons/expui/gutter/springBean@14x14.svg`
+  - `objects/coffee-bean-check`: `/resources/icons/expui/gutter/beanValidator@14x14.svg`, `/icons/expui/gutter/autowiredLiveBean@14x14.svg`, `/icons/expui/gutter/liveBean@14x14.svg`
+  - `objects/coffee-bean-down`: `/icons/expui/gutter/parentBeanGutter@14x14.svg`
+  - `objects/coffee-bean-factory`: `/icons/cdi/newui/beanFactory@14x14.svg`, `/icons/expui/gutter/factoryMethodBean@14x14.svg`
+  - `objects/coffee-bean-function`: `/icons/cdi/newui/beanMethod@14x14.svg`, `/icons/expui/gutter/springBeanMethod@14x14.svg`
+  - `objects/coffee-bean-gear`: `/icons/cdi/newui/beanInfrastructure@14x14.svg`, `/icons/expui/gutter/infrastructureBean@14x14.svg`
+  - `objects/coffee-bean-globe`: `/icons/cdi/newui/cdi@14x14.svg`, `/icons/expui/gutter/requestMapping@14x14.svg`, `/icons/web/newui/requestMapping@14x14.svg`
+  - `objects/coffee-bean-headphones`: `/icons/cdi/newui/listener@14x14.svg`, `/icons/expui/gutter/listener@14x14.svg`
+  - `objects/coffee-bean-left`: `/icons/cdi/newui/showAutowiredCandidates@14x14.svg`, `/icons/expui/gutter/showAutowiredCandidates@14x14.svg`
+  - `objects/coffee-bean-right`: `/icons/cdi/newui/showAutowiredDependencies@14x14.svg`, `/icons/expui/gutter/showAutowiredDependencies@14x14.svg`
+  - `objects/coffee-bean-search`: `/icons/cdi/newui/configurationScan@14x14.svg`, `/icons/expui/gutter/springScan@14x14.svg`
+  - `objects/coffee-bean-transfer`: `/icons/cdi/newui/deployments@14x14.svg`
+  - `objects/coffee-bean-variable`: `/icons/cdi/newui/beanProperty@14x14.svg`, `/icons/expui/gutter/springProperty@14x14.svg`
+  - `objects/compass`: `/icons/action/compass.svg`
+  - `objects/cube`: `/icons/godot_editor/Object.svg`
+  - `objects/database`: `/icons/expui/state.svg`, `/icons/action/database.svg`
+  - `objects/database-class`: `/icons/javaee/newui/jpaFacet@14x14.svg`, `/icons/newui/embeddable@14x14.svg`, `/icons/javaee/newui/persistenceEmbeddable@14x14.svg`, `/icons/relations/embedded@12x12.svg`, `/icons/newui/relations/embedded@14x14.svg`
+  - `objects/database-share`: `/icons/expui/projectState.svg`
+  - `objects/database-table`: `/icons/javaee/newui/persistenceEntity@14x14.svg`
+  - `objects/gem`: `/icons/chat/model/ruby.svg`
+  - `objects/gift`: `/icons/chat/model/gift.svg`, `/icons/action/gift.svg`
+  - `objects/heart-pulse`: `/icons/action/activity.svg`
+  - `objects/hourglass`: `/icons/godot_editor/Timer.svg`
+  - `objects/key`: `/icons/action/key.svg`, `/icons/godot_editor/Key.svg`
+  - `objects/mail`: `/icons/action/mail.svg`
+  - `objects/plugin`: `/icons/gutter/plugin.svg`, `/icons/expui/gutter/plugin@14x14.svg`
+  - `objects/progress-bar`: `/com/intellij/internal/inspector/icons/progressbar.svg`, `/icons/godot_editor/ProgressBar.svg`
+  - `objects/scope`: `/icons/action/target.svg`
+  - `objects/script`: `/icons/remoteMapping.svg`, `/icons/expui/remoteMapping.svg`, `/icons/godot_editor/Script.svg`
+  - `objects/shader`: `/icons/godot_editor/Shader.svg`
+  - `objects/slider`: `/com/intellij/internal/inspector/icons/slider.svg`
+  - `objects/speedometer`: `/icons/godot_editor/Performance.svg`
+  - `objects/stopwatch`: `/icons/godot_editor/Time.svg`
+  - `objects/tools`: `/icons/com/intellij/python/pytools/expui/logo.svg`, `/icons/godot_editor/Tools.svg`
+  - `objects/wand`: `/expui/diff/magicResolve@14x14.svg`, `/icons/previous/aiAssistant@28x28.svg`
+  - `places/folder`: `/icons/action/folder.svg`, `/icons/godot_editor/Folder.svg`
+  - `places/folder-python`: `/icons/com/intellij/python/community/impl/pipenv/expui/pythonClosed.svg`, `/icons/com/intellij/python/venv/expui/virtualEnv.svg`, `/icons/com/jetbrains/pythonCore/python/virtualenv.svg`, `/icons/com/jetbrains/pythonCore/python/expui/virtualEnv.svg`
+  - `places/folder-violet`: `/icons/com/jetbrains/pythonCore/python/templateRoot.svg`, `/icons/com/jetbrains/pythonCore/python/expui/templateRoot.svg`
+  - `places/home`: `/icons/action/home.svg`
+  - `places/mail-folder-inbox`: `/icons/newui/gutter/messageQueueReceiver@14x14.svg`
+  - `status/audio/sound-medium`: `/icons/action/volume.svg`
+  - `status/mail/mail-attachment`: `/icons/Attached.svg`, `/icons/expui/Attached.svg`
+  - `status/process/process-working-1`: `/icons/spinner_gray/step_1.svg`, `/icons/godot_editor/Progress1.svg`
+  - `status/process/process-working-2`: `/icons/spinner_gray/step_2.svg`, `/icons/godot_editor/Progress2.svg`
+  - `status/process/process-working-3`: `/icons/spinner_gray/step_3.svg`, `/icons/godot_editor/Progress3.svg`
+  - `status/process/process-working-4`: `/icons/spinner_gray/step_4.svg`, `/icons/godot_editor/Progress4.svg`
+  - `status/process/process-working-5`: `/icons/spinner_gray/step_5.svg`, `/icons/godot_editor/Progress5.svg`
+  - `status/process/process-working-6`: `/icons/spinner_gray/step_6.svg`, `/icons/godot_editor/Progress6.svg`
+  - `status/process/process-working-7`: `/icons/spinner_gray/step_7.svg`, `/icons/godot_editor/Progress7.svg`
+  - `status/process/process-working-8`: `/icons/spinner_gray/step_8.svg`, `/icons/godot_editor/Progress8.svg`
+  - `status/security/shield`: `/icons/action/shield.svg`
+- **Verification:** every mapping has its image and no earlier mapping changed; all paths of the nine batches are either mapped or in a D batch. No image was added or changed. Not tried in a running IDE.
+- **Open issues:** whether the IDE asks for the small variants itself or uses the normal icon; the mappings do no harm either way.
+
 <!-- New entries go directly below this line, newest first. -->
 
 ### 2026-12-29 — switch of the palette, Logcat's favourite star — mapping
