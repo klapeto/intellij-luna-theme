@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D152 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D153 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2749 icons for 10693 IDE paths. The number of D designs is an upper limit: many
+Already done: 2780 icons for 10738 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -247,7 +247,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D150 (done) | Godot engine node types (12 of 18) | 45 | 46 |
 | D151 (done) | Godot engine node types (13 of 18) | 44 | 44 |
 | D152 (done) | Godot engine node types (14 of 18) | 45 | 45 |
-| D153 | Godot engine node types (15 of 18) | 45 | 45 |
+| D153 (done) | Godot engine node types (15 of 18) | 45 | 45 |
 | D154 | Godot engine node types (16 of 18) | 44 | 44 |
 | D155 | Godot engine node types (17 of 18) | 45 | 45 |
 | D156 | Godot engine node types (18 of 18) | 48 | 56 |
@@ -6515,51 +6515,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D153: Godot engine node types (15 of 18)
 
-- [ ] `/icons/godot_editor/SnapGrid.svg`
-- [ ] `/icons/godot_editor/SoftBody3D.svg`
-- [ ] `/icons/godot_editor/SphereMesh.svg`
-- [ ] `/icons/godot_editor/SphereOccluder3D.svg`
-- [ ] `/icons/godot_editor/SphereShape3D.svg`
-- [ ] `/icons/godot_editor/SpinBox.svg`
-- [ ] `/icons/godot_editor/SplitContainer.svg`
-- [ ] `/icons/godot_editor/SpotLight3D.svg`
-- [ ] `/icons/godot_editor/SpringArm3D.svg`
-- [ ] `/icons/godot_editor/Sprite2D.svg`
-- [ ] `/icons/godot_editor/Sprite3D.svg`
-- [ ] `/icons/godot_editor/SpriteFrames.svg`
-- [ ] `/icons/godot_editor/SpriteSheet.svg`
-- [ ] `/icons/godot_editor/StandardMaterial3D.svg`
-- [ ] `/icons/godot_editor/StaticBody2D.svg`
-- [ ] `/icons/godot_editor/StaticBody3D.svg`
-- [ ] `/icons/godot_editor/StatusError.svg`
-- [ ] `/icons/godot_editor/StatusWarning.svg`
-- [ ] `/icons/godot_editor/StreamTexture.svg`
-- [ ] `/icons/godot_editor/StringName.svg` (16×12)
-- [ ] `/icons/godot_editor/StyleBoxEmpty.svg`
-- [ ] `/icons/godot_editor/StyleBoxFlat.svg`
-- [ ] `/icons/godot_editor/StyleBoxGrid.svg`
-- [ ] `/icons/godot_editor/StyleBoxGridInvisible.svg`
-- [ ] `/icons/godot_editor/StyleBoxGridVisible.svg`
-- [ ] `/icons/godot_editor/StyleBoxLine.svg`
-- [ ] `/icons/godot_editor/StyleBoxTexture.svg`
-- [ ] `/icons/godot_editor/SubViewport.svg`
-- [ ] `/icons/godot_editor/SubViewportContainer.svg`
-- [ ] `/icons/godot_editor/SyntaxHighlighter.svg`
-- [ ] `/icons/godot_editor/SystemFont.svg`
-- [ ] `/icons/godot_editor/TabBar.svg`
-- [ ] `/icons/godot_editor/TabContainer.svg`
-- [ ] `/icons/godot_editor/Tabs.svg`
-- [ ] `/icons/godot_editor/TerrainMatchCorners.svg`
-- [ ] `/icons/godot_editor/TerrainMatchCornersAndSides.svg`
-- [ ] `/icons/godot_editor/TerrainMatchSides.svg`
-- [ ] `/icons/godot_editor/TestCube.svg`
-- [ ] `/icons/godot_editor/TextEdit.svg`
-- [ ] `/icons/godot_editor/TextMesh.svg`
-- [ ] `/icons/godot_editor/Texture2D.svg`
-- [ ] `/icons/godot_editor/Texture2DArray.svg`
-- [ ] `/icons/godot_editor/Texture3D.svg`
-- [ ] `/icons/godot_editor/TextureArray.svg`
-- [ ] `/icons/godot_editor/TextureButton.svg`
+- [x] `/icons/godot_editor/SnapGrid.svg`
+- [x] `/icons/godot_editor/SoftBody3D.svg`
+- [x] `/icons/godot_editor/SphereMesh.svg`
+- [x] `/icons/godot_editor/SphereOccluder3D.svg`
+- [x] `/icons/godot_editor/SphereShape3D.svg`
+- [x] `/icons/godot_editor/SpinBox.svg`
+- [x] `/icons/godot_editor/SplitContainer.svg`
+- [x] `/icons/godot_editor/SpotLight3D.svg`
+- [x] `/icons/godot_editor/SpringArm3D.svg`
+- [x] `/icons/godot_editor/Sprite2D.svg`
+- [x] `/icons/godot_editor/Sprite3D.svg`
+- [x] `/icons/godot_editor/SpriteFrames.svg`
+- [x] `/icons/godot_editor/SpriteSheet.svg`
+- [x] `/icons/godot_editor/StandardMaterial3D.svg`
+- [x] `/icons/godot_editor/StaticBody2D.svg`
+- [x] `/icons/godot_editor/StaticBody3D.svg`
+- [x] `/icons/godot_editor/StatusError.svg`
+- [x] `/icons/godot_editor/StatusWarning.svg`
+- [x] `/icons/godot_editor/StreamTexture.svg`
+- [x] `/icons/godot_editor/StringName.svg` (16×12)
+- [x] `/icons/godot_editor/StyleBoxEmpty.svg`
+- [x] `/icons/godot_editor/StyleBoxFlat.svg`
+- [x] `/icons/godot_editor/StyleBoxGrid.svg`
+- [x] `/icons/godot_editor/StyleBoxGridInvisible.svg`
+- [x] `/icons/godot_editor/StyleBoxGridVisible.svg`
+- [x] `/icons/godot_editor/StyleBoxLine.svg`
+- [x] `/icons/godot_editor/StyleBoxTexture.svg`
+- [x] `/icons/godot_editor/SubViewport.svg`
+- [x] `/icons/godot_editor/SubViewportContainer.svg`
+- [x] `/icons/godot_editor/SyntaxHighlighter.svg`
+- [x] `/icons/godot_editor/SystemFont.svg`
+- [x] `/icons/godot_editor/TabBar.svg`
+- [x] `/icons/godot_editor/TabContainer.svg`
+- [x] `/icons/godot_editor/Tabs.svg`
+- [x] `/icons/godot_editor/TerrainMatchCorners.svg`
+- [x] `/icons/godot_editor/TerrainMatchCornersAndSides.svg`
+- [x] `/icons/godot_editor/TerrainMatchSides.svg`
+- [x] `/icons/godot_editor/TestCube.svg`
+- [x] `/icons/godot_editor/TextEdit.svg`
+- [x] `/icons/godot_editor/TextMesh.svg`
+- [x] `/icons/godot_editor/Texture2D.svg`
+- [x] `/icons/godot_editor/Texture2DArray.svg`
+- [x] `/icons/godot_editor/Texture3D.svg`
+- [x] `/icons/godot_editor/TextureArray.svg`
+- [x] `/icons/godot_editor/TextureButton.svg`
 
 ## D154: Godot engine node types (16 of 18)
 

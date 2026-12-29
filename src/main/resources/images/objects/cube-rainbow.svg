@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/cube-rainbow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1509" y="-0.1433" width="1.3017" height="1.2866">
+   <feGaussianBlur stdDeviation="0.8958" />
+  </filter>
+  <linearGradient id="back34-t" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="45">
+   <stop offset="0.0000" stop-color="#ff7a59" />
+   <stop offset="0.1429" stop-color="#ff7a59" />
+   <stop offset="0.1429" stop-color="#ffde59" />
+   <stop offset="0.2857" stop-color="#ffde59" />
+   <stop offset="0.2857" stop-color="#9cde7a" />
+   <stop offset="0.4286" stop-color="#9cde7a" />
+   <stop offset="0.4286" stop-color="#7adede" />
+   <stop offset="0.5714" stop-color="#7adede" />
+   <stop offset="0.5714" stop-color="#7abdff" />
+   <stop offset="0.7143" stop-color="#7abdff" />
+   <stop offset="0.7143" stop-color="#bd9cff" />
+   <stop offset="0.8571" stop-color="#bd9cff" />
+   <stop offset="0.8571" stop-color="#ff9cbd" />
+   <stop offset="1.0000" stop-color="#ff9cbd" />
+  </linearGradient>
+  <linearGradient id="back34-l" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="45">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+  <linearGradient id="back34-r" gradientUnits="userSpaceOnUse" x1="0" y1="1" x2="0" y2="45">
+   <stop offset="0.0000" stop-color="#c72800" />
+   <stop offset="0.1429" stop-color="#c72800" />
+   <stop offset="0.1429" stop-color="#c79f00" />
+   <stop offset="0.2857" stop-color="#c79f00" />
+   <stop offset="0.2857" stop-color="#509f28" />
+   <stop offset="0.4286" stop-color="#509f28" />
+   <stop offset="0.4286" stop-color="#289f9f" />
+   <stop offset="0.5714" stop-color="#289f9f" />
+   <stop offset="0.5714" stop-color="#2877c7" />
+   <stop offset="0.7143" stop-color="#2877c7" />
+   <stop offset="0.7143" stop-color="#7750c7" />
+   <stop offset="0.8571" stop-color="#7750c7" />
+   <stop offset="0.8571" stop-color="#c75077" />
+   <stop offset="1.0000" stop-color="#c75077" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M23 1.4 L43.4 11.6 L23 22 L2.6 11.6 z" style="fill:#000000;stroke:#000000;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M2.6 11.6 L23 22 L23 44.6 L2.6 34.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M43.4 11.6 L23 22 L23 44.6 L43.4 34.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back34-art">
+   <g transform="scale(0.32609)">
+    <path d="M23 1.4 L43.4 11.6 L23 22 L2.6 11.6 z" style="fill:url(#back34-t);stroke:#1a1a26;stroke-linejoin:round;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M2.6 11.6 L23 22 L23 44.6 L2.6 34.4 z" style="fill:url(#back34-l);stroke:#1a1a26;stroke-linejoin:round;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M43.4 11.6 L23 22 L23 44.6 L43.4 34.4 z" style="fill:url(#back34-r);stroke:#1a1a26;stroke-linejoin:round;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

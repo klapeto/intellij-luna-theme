@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/map/terrain-corners-sides.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back20-g" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back20-y" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M0.5 0.5 L3.5 0.5 L3.5 3.5 L0.5 3.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.5 0.5 L9.5 0.5 L9.5 3.5 L5.5 3.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.5 0.5 L14.5 3.5 L11.5 3.5 L11.5 0.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.5 5.5 L14.5 9.5 L11.5 9.5 L11.5 5.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.5 14.5 L11.5 14.5 L11.5 11.5 L14.5 11.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.5 14.5 L5.5 14.5 L5.5 11.5 L9.5 11.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.5 14.5 L0.5 11.5 L3.5 11.5 L3.5 14.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.5 9.5 L0.5 5.5 L3.5 5.5 L3.5 9.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-art">
+   <path d="M0.5 0.5 L3.5 0.5 L3.5 3.5 L0.5 3.5 z" style="fill:url(#back20-g);stroke:#006600;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.5 0.5 L9.5 0.5 L9.5 3.5 L5.5 3.5 z" style="fill:url(#back20-y);stroke:#804d00;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.5 0.5 L14.5 3.5 L11.5 3.5 L11.5 0.5 z" style="fill:url(#back20-g);stroke:#006600;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.5 5.5 L14.5 9.5 L11.5 9.5 L11.5 5.5 z" style="fill:url(#back20-y);stroke:#804d00;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M14.5 14.5 L11.5 14.5 L11.5 11.5 L14.5 11.5 z" style="fill:url(#back20-g);stroke:#006600;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.5 14.5 L5.5 14.5 L5.5 11.5 L9.5 11.5 z" style="fill:url(#back20-y);stroke:#804d00;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.5 14.5 L0.5 11.5 L3.5 11.5 L3.5 14.5 z" style="fill:url(#back20-g);stroke:#006600;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.5 9.5 L0.5 5.5 L3.5 5.5 L3.5 9.5 z" style="fill:url(#back20-y);stroke:#804d00;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

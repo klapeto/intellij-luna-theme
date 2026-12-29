@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/style-empty.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1647" y="-0.1327" width="1.3295" height="1.2654">
+   <feGaussianBlur stdDeviation="0.4977" />
+  </filter>
+  <linearGradient id="front7-drop6-v" gradientUnits="userSpaceOnUse" x1="0" y1="6.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(11.4080,10.5000) scale(0.59735,0.59735) translate(-7.5067,-7.5333)">
+     <g>
+      <g transform="scale(0.32609)">
+       <path d="M23 1.4 C25.4 11 40 20 40 30 C40 39 32.6 44.8 23 44.8 C13.4 44.8 6 39 6 30 C6 20 20.6 11 23 1.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-lines" class="no-shadow">
+   <rect x="0" y="0" width="2" height="1" style="fill:#4d4d66" />
+   <rect x="0" y="1" width="1" height="1" style="fill:#4d4d66" />
+   <rect x="4" y="0" width="3" height="1" style="fill:#4d4d66" />
+   <rect x="9" y="0" width="3" height="1" style="fill:#4d4d66" />
+   <rect x="13" y="0" width="2" height="1" style="fill:#4d4d66" />
+   <rect x="14" y="1" width="1" height="1" style="fill:#4d4d66" />
+   <rect x="0" y="4" width="1" height="3" style="fill:#4d4d66" />
+   <rect x="0" y="9" width="1" height="3" style="fill:#4d4d66" />
+   <rect x="14" y="4" width="1" height="2" style="fill:#4d4d66" />
+   <rect x="0" y="13" width="1" height="2" style="fill:#4d4d66" />
+   <rect x="1" y="14" width="1" height="1" style="fill:#4d4d66" />
+   <rect x="4" y="14" width="2" height="1" style="fill:#4d4d66" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front7-drop">
+   <g transform="translate(11.4080,10.5000) scale(0.59735,0.59735) translate(-7.5067,-7.5333)">
+    <g id="front7-drop6-art">
+     <g transform="scale(0.32609)">
+      <path d="M23 1.4 C25.4 11 40 20 40 30 C40 39 32.6 44.8 23 44.8 C13.4 44.8 6 39 6 30 C6 20 20.6 11 23 1.4 z" style="fill:url(#front7-drop6-v);stroke:#330066;stroke-linejoin:round;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <rect x="5" y="8" width="1" height="2" style="fill:#ffffff" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

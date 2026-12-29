@@ -285,6 +285,92 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D153, Godot node types (15 of 18): 31 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D153", a batch
+- **New designs, 31,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/array-image`
+  - `actions/code/name-badge`
+  - `actions/draw/grid-eye-off`
+  - `actions/draw/style-empty`
+  - `actions/draw/style-flat`
+  - `actions/draw/style-image`
+  - `actions/draw/style-line`
+  - `actions/layout/container-tabs`
+  - `actions/layout/container-viewport`
+  - `actions/layout/spin-box`
+  - `actions/layout/tab-bar`
+  - `actions/layout/text-area`
+  - `actions/map/terrain-corners`
+  - `actions/map/terrain-corners-sides`
+  - `actions/map/terrain-sides`
+  - `actions/object/body-static-blue`
+  - `actions/object/body-static-red`
+  - `actions/object/sprite-blue`
+  - `actions/object/sprite-frames`
+  - `actions/object/sprite-red`
+  - `actions/snap/snap-to-grid`
+  - `actions/text/letter-t-gears`
+  - `actions/text/letter-t-yellow`
+  - `actions/window/viewport-nested`
+  - `objects/crescent-yellow`
+  - `objects/cube-rainbow`
+  - `objects/cube-red`
+  - `objects/soft-body-red`
+  - `objects/sphere-mesh`
+  - `objects/spotlight-red`
+  - `objects/spring-arm-red`
+- **Choices:** blue is 2D, red is 3D, yellow a mesh or occluder, green a container, as before. The `StyleBox` icons show a surface with the rainbow drop. `StringName` is a blue badge with "ab". `StreamTexture`, Godot 3's name for `CompressedTexture2D`, shares its picture. `Tabs` and `TabBar`, and `TextureArray` and `Texture2DArray`, share one each. `SplitContainer` shows the picture of `HSplitContainer`, `SpriteSheet` the window with small icons, `StyleBoxGrid` the plain grid.
+- **Shadows:** none for the lines of `snap-to-grid`, `grid-eye-off` and `style-empty` and the brackets of `array-image`; their solid parts keep it. Internal shadow under the front object of `style-flat`, `style-line`, `style-image` and `letter-t-gears`, as in the sister.
+- **Mapped:**
+  - `actions/code/array-image`: `/icons/godot_editor/Texture2DArray.svg`, `/icons/godot_editor/TextureArray.svg`
+  - `actions/code/code-highlight`: `/icons/godot_editor/SyntaxHighlighter.svg`
+  - `actions/code/name-badge`: `/icons/godot_editor/StringName.svg`
+  - `actions/draw/grid`: `/icons/godot_editor/StyleBoxGrid.svg`
+  - `actions/draw/grid-eye`: `/icons/godot_editor/StyleBoxGridVisible.svg`
+  - `actions/draw/grid-eye-off`: `/icons/godot_editor/StyleBoxGridInvisible.svg`
+  - `actions/draw/style-empty`: `/icons/godot_editor/StyleBoxEmpty.svg`
+  - `actions/draw/style-flat`: `/icons/godot_editor/StyleBoxFlat.svg`
+  - `actions/draw/style-image`: `/icons/godot_editor/StyleBoxTexture.svg`
+  - `actions/draw/style-line`: `/icons/godot_editor/StyleBoxLine.svg`
+  - `actions/layout/container-split`: `/icons/godot_editor/SplitContainer.svg`
+  - `actions/layout/container-tabs`: `/icons/godot_editor/TabContainer.svg`
+  - `actions/layout/container-viewport`: `/icons/godot_editor/SubViewportContainer.svg`
+  - `actions/layout/image-button`: `/icons/godot_editor/TextureButton.svg`
+  - `actions/layout/spin-box`: `/icons/godot_editor/SpinBox.svg`
+  - `actions/layout/tab-bar`: `/icons/godot_editor/TabBar.svg`, `/icons/godot_editor/Tabs.svg`
+  - `actions/layout/text-area`: `/icons/godot_editor/TextEdit.svg`
+  - `actions/map/terrain-corners`: `/icons/godot_editor/TerrainMatchCorners.svg`
+  - `actions/map/terrain-corners-sides`: `/icons/godot_editor/TerrainMatchCornersAndSides.svg`
+  - `actions/map/terrain-sides`: `/icons/godot_editor/TerrainMatchSides.svg`
+  - `actions/object/body-static-blue`: `/icons/godot_editor/StaticBody2D.svg`
+  - `actions/object/body-static-red`: `/icons/godot_editor/StaticBody3D.svg`
+  - `actions/object/sprite-blue`: `/icons/godot_editor/Sprite2D.svg`
+  - `actions/object/sprite-frames`: `/icons/godot_editor/SpriteFrames.svg`
+  - `actions/object/sprite-red`: `/icons/godot_editor/Sprite3D.svg`
+  - `actions/snap/snap-to-grid`: `/icons/godot_editor/SnapGrid.svg`
+  - `actions/symbols/error`: `/icons/godot_editor/StatusError.svg`
+  - `actions/symbols/warning`: `/icons/godot_editor/StatusWarning.svg`
+  - `actions/text/letter-t-gears`: `/icons/godot_editor/SystemFont.svg`
+  - `actions/text/letter-t-yellow`: `/icons/godot_editor/TextMesh.svg`
+  - `actions/view/preview`: `/icons/godot_editor/Texture2D.svg`
+  - `actions/window/view-list-icons`: `/icons/godot_editor/SpriteSheet.svg`
+  - `actions/window/viewport-nested`: `/icons/godot_editor/SubViewport.svg`
+  - `mime/image-compressed`: `/icons/godot_editor/StreamTexture.svg`
+  - `objects/ball-blue`: `/icons/godot_editor/SphereShape3D.svg`
+  - `objects/crescent-yellow`: `/icons/godot_editor/SphereOccluder3D.svg`
+  - `objects/cube-image`: `/icons/godot_editor/Texture3D.svg`
+  - `objects/cube-rainbow`: `/icons/godot_editor/StandardMaterial3D.svg`
+  - `objects/cube-red`: `/icons/godot_editor/TestCube.svg`
+  - `objects/soft-body-red`: `/icons/godot_editor/SoftBody3D.svg`
+  - `objects/sphere-mesh`: `/icons/godot_editor/SphereMesh.svg`
+  - `objects/spotlight-red`: `/icons/godot_editor/SpotLight3D.svg`
+  - `objects/spring-arm-red`: `/icons/godot_editor/SpringArm3D.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D152, Godot node types (14 of 18): 37 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

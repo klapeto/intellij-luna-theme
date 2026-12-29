@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/style-line.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1482" y="-0.1458" width="1.2965" height="1.2915">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back12-v" gradientUnits="userSpaceOnUse" x1="0" y1="0.65" x2="0" y2="14.35">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 11.832 -0.07 A 0.5 0.5 0 0 0 11.479 0.084 L 0.389 11.623 A 0.5 0.5 0 0 0 0.396 12.324 L 2.816 14.734 A 0.5 0.5 0 0 0 3.529 14.727 L 14.68 3.188 A 0.5 0.5 0 0 0 14.668 2.48 L 12.188 0.072 A 0.5 0.5 0 0 0 11.832 -0.07 z " />
+  </clipPath>
+  <linearGradient id="front13-drop12-v" gradientUnits="userSpaceOnUse" x1="0" y1="6.00" x2="0" y2="45.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <path d="M0.75 11.969999999999999 L11.84 0.43000000000000005 L14.32 2.8400000000000003 L3.17 14.379999999999999 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.5000,10.6153) scale(0.58204,0.58204) translate(-7.5067,-7.5333)">
+     <g>
+      <g transform="scale(0.32609)">
+       <path d="M23 1.4 C25.4 11 40 20 40 30 C40 39 32.6 44.8 23 44.8 C13.4 44.8 6 39 6 30 C6 20 20.6 11 23 1.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back12-surface">
+   <path d="M0.75 11.969999999999999 L11.84 0.43000000000000005 L14.32 2.8400000000000003 L3.17 14.379999999999999 z" style="fill:url(#back12-v);stroke:#1a1a26;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 23 -0.001 A 1.4 1.4 0 0 0 21.641 1.059 C 20.578 5.311 16.5 9.923 12.524 14.653 C 8.548 19.383 4.6 24.315 4.6 29.996 C 4.6 34.88 6.651 39.019 9.992 41.841 C 13.334 44.662 17.918 46.204 23 46.204 C 28.082 46.204 32.665 44.662 36.007 41.841 C 39.349 39.019 41.399 34.88 41.399 29.996 C 41.399 24.315 37.451 19.383 33.476 14.653 C 29.5 9.923 25.421 5.311 24.358 1.059 A 1.4 1.4 0 0 0 23 -0.001 z " transform="translate(-0.5,0.4) translate(11.5000,10.6153) scale(0.58204,0.58204) translate(-7.5067,-7.5333) scale(0.32609)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front13-drop">
+   <g transform="translate(11.5000,10.6153) scale(0.58204,0.58204) translate(-7.5067,-7.5333)">
+    <g id="front13-drop12-art">
+     <g transform="scale(0.32609)">
+      <path d="M23 1.4 C25.4 11 40 20 40 30 C40 39 32.6 44.8 23 44.8 C13.4 44.8 6 39 6 30 C6 20 20.6 11 23 1.4 z" style="fill:url(#front13-drop12-v);stroke:#330066;stroke-linejoin:round;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <rect x="5" y="8" width="1" height="2" style="fill:#ffffff" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
