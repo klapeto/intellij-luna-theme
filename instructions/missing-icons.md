@@ -18,7 +18,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D01 to D98**, done: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **D99 to D116**, done: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
-| **D117 to D119**: new pictures for installed plugins | 98 | 98 | 122 |
+| **D117 to D119**, D117 done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**: window buttons, check boxes and other controls. Try one in a running IDE first | 62 | 62 | 133 |
 | **D121 to D130**: logos | 424 | 424 | 618 |
@@ -26,7 +26,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1765 icons for 8928 IDE paths. The number of D designs is an upper limit: many
+Already done: 1773 icons for 8970 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -208,7 +208,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | A12 (done) | Same name, to be checked (2 of 2) | 0 | 62 |
 
 
-| D117 | Plugin JetBrains AI Assistant (1 of 2) | 38 | 42 |
+| D117 (done) | Plugin JetBrains AI Assistant (1 of 2) | 38 | 42 |
 | D118 | Plugin JetBrains AI Assistant (2 of 2) | 38 | 51 |
 | D119 | Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before | 22 | 29 |
 | A13 (done) | Known twins (1 of 1) | 0 | 62 |
@@ -4836,44 +4836,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D117: Plugin JetBrains AI Assistant (1 of 2)
 
-- [ ] `/icons/agent-model.svg`
-- [ ] `/icons/aiAssistantHashTag.svg`
-- [ ] `/icons/aiGroups/AIGroupsLogo.svg`
-- [ ] `/icons/aiGroups/priority/mid.svg`
-- [ ] `/icons/AIInsightItem.svg`
-- [ ] `/icons/AIInsightLoader.svg` (14×14); also: `/icons/aiGroups/AIGroupsLoader.svg`
-- [ ] `/icons/AIInsightWidgetDisabled.svg` (12×12)
-- [ ] `/icons/AIInsightWidgetEnabled.svg` (12×12)
-- [ ] `/icons/aiTree.svg`
-- [ ] `/icons/attached.svg` (13×13)
-- [ ] `/icons/brain.svg`; also: `/icons/chat/model/brain.svg`
-- [ ] `/icons/bullet.svg` (20×20)
-- [ ] `/icons/expui/byokIcon.svg` (15×15)
-- [ ] `/icons/chartGeneration.svg`
-- [ ] `/icons/expui/chat/agentMode.svg`
-- [ ] `/icons/chat/context/autoContextOff.svg`
-- [ ] `/icons/chat/context/autoContextOn.svg`
-- [ ] `/icons/chat/context/pickContextOff.svg`; also: `/icons/chat/contextPicker/pickContextOff.svg`
-- [ ] `/icons/chat/context/pickContextOn.svg`; also: `/icons/chat/contextPicker/pickContextOn.svg`
-- [ ] `/icons/chat/context/scissors.svg`
-- [ ] `/icons/chat/mode/beta_purple.svg`
-- [ ] `/icons/chat/mode/downloadAgent.svg`
-- [ ] `/icons/chat/mode/downloadAgentInProgress.svg`
-- [ ] `/icons/chat/model/beta.svg`
-- [ ] `/icons/expui/chat/sendFollowUp.svg`
-- [ ] `/icons/chatResponse.svg` (20×20)
-- [ ] `/icons/convertToComment.svg`
-- [ ] `/icons/copyChat.svg`
-- [ ] `/icons/copyInsight.svg`
-- [ ] `/icons/doneButton.svg`
-- [ ] `/icons/doneStatus.svg`
-- [ ] `/icons/errorState.svg` (20×20)
-- [ ] `/icons/hideInsight.svg`
-- [ ] `/icons/hub/airplane.svg`
-- [ ] `/icons/hub/airplaneDisabled.svg`
-- [ ] `/icons/hub/experimentalFeatures.svg`
-- [ ] `/icons/hub/logoNoLogin.svg` (20×20)
-- [ ] `/icons/hub/toolbarAirplane.svg` (20×20)
+- [x] `/icons/agent-model.svg`
+- [x] `/icons/aiAssistantHashTag.svg`
+- [x] `/icons/aiGroups/AIGroupsLogo.svg`
+- [x] `/icons/aiGroups/priority/mid.svg`
+- [x] `/icons/AIInsightItem.svg`
+- [x] `/icons/AIInsightLoader.svg` (14×14); also: `/icons/aiGroups/AIGroupsLoader.svg`
+- [x] `/icons/AIInsightWidgetDisabled.svg` (12×12)
+- [x] `/icons/AIInsightWidgetEnabled.svg` (12×12)
+- [x] `/icons/aiTree.svg`
+- [x] `/icons/attached.svg` (13×13)
+- [x] `/icons/brain.svg`; also: `/icons/chat/model/brain.svg`
+- [x] `/icons/bullet.svg` (20×20)
+- [x] `/icons/expui/byokIcon.svg` (15×15)
+- [x] `/icons/chartGeneration.svg`
+- [x] `/icons/expui/chat/agentMode.svg`
+- [x] `/icons/chat/context/autoContextOff.svg`
+- [x] `/icons/chat/context/autoContextOn.svg`
+- [x] `/icons/chat/context/pickContextOff.svg`; also: `/icons/chat/contextPicker/pickContextOff.svg`
+- [x] `/icons/chat/context/pickContextOn.svg`; also: `/icons/chat/contextPicker/pickContextOn.svg`
+- [x] `/icons/chat/context/scissors.svg`
+- [x] `/icons/chat/mode/beta_purple.svg`
+- [x] `/icons/chat/mode/downloadAgent.svg`
+- [x] `/icons/chat/mode/downloadAgentInProgress.svg`
+- [x] `/icons/chat/model/beta.svg`
+- [x] `/icons/expui/chat/sendFollowUp.svg`
+- [x] `/icons/chatResponse.svg` (20×20)
+- [x] `/icons/convertToComment.svg`
+- [x] `/icons/copyChat.svg`
+- [x] `/icons/copyInsight.svg`
+- [x] `/icons/doneButton.svg`
+- [x] `/icons/doneStatus.svg`
+- [x] `/icons/errorState.svg` (20×20)
+- [x] `/icons/hideInsight.svg`
+- [x] `/icons/hub/airplane.svg`
+- [x] `/icons/hub/airplaneDisabled.svg`
+- [x] `/icons/hub/experimentalFeatures.svg`
+- [x] `/icons/hub/logoNoLogin.svg` (20×20)
+- [x] `/icons/hub/toolbarAirplane.svg` (20×20)
 
 ## D118: Plugin JetBrains AI Assistant (2 of 2)
 

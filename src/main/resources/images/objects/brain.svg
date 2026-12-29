@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/brain.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1427" y="-0.1516" width="1.2854" height="1.3031">
+   <feGaussianBlur stdDeviation="0.8920" />
+  </filter>
+  <linearGradient id="back1-a" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#ffe6e6;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#ffb3b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e67373;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-b" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffb3b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc6666;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-.1 .14) scale(.965)">
+    <path d="M9 11 L10 14.6 H12 L11.4 11 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+    <ellipse cx="12" cy="11" rx="2.2" ry="1.6" style="fill:#000000;stroke:#000000;stroke-width:.6" />
+    <path d="M3.2 11.4 C1.2 11.5 0 9.6 .8 8 C-.1 6.3 .9 4.3 2.6 4.1 C3 2 5 1 6.6 1.7 C8 .2 10.6 .4 11.4 2 C13.3 1.8 14.8 3.4 14.4 5.1 C15.6 6.4 15.4 8.7 14 9.5 C13.9 11 12.3 12 10.8 11.5 C9.8 12.3 8.2 12.3 7.4 11.7 C6.2 12.4 4 12.4 3.2 11.4 z" style="fill:#000000;stroke:#000000;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-brain">
+   <g transform="translate(-.1 .14) scale(.965)">
+    <path d="M9 11 L10 14.6 H12 L11.4 11 z" style="fill:url(#back1-b);stroke:#993333;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+    <ellipse cx="12" cy="11" rx="2.2" ry="1.6" style="fill:url(#back1-b);stroke:#993333;stroke-width:.6" />
+    <path d="M3.2 11.4 C1.2 11.5 0 9.6 .8 8 C-.1 6.3 .9 4.3 2.6 4.1 C3 2 5 1 6.6 1.7 C8 .2 10.6 .4 11.4 2 C13.3 1.8 14.8 3.4 14.4 5.1 C15.6 6.4 15.4 8.7 14 9.5 C13.9 11 12.3 12 10.8 11.5 C9.8 12.3 8.2 12.3 7.4 11.7 C6.2 12.4 4 12.4 3.2 11.4 z" style="fill:url(#back1-a);stroke:#993333;stroke-width:0.75;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M2.6 4.3 C4 4.3 5 5 4.8 6.5 M6.6 1.9 V3.5 C6.6 4.5 9 4.5 9 6.5 M14.2 5.4 C12.6 5.4 11.5 6 11.5 7.5 M1 8.5 H3.5 M7.4 11.4 V9.5 C7.4 8.6 6.6 8.5 6.4 8.5" style="fill:none;stroke:#993333;stroke-width:0.75;stroke-linecap:round;stroke-linejoin:round" />
+   </g>
+  </g>
+ </g>
+</svg>

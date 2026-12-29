@@ -285,6 +285,51 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D117, AI Assistant plugin 1 of 2: 8 icons, 42 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D117"
+- **New designs, 6:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/brain`, `objects/wand-airplane`, `actions/text/beta`, `actions/graphs/graph-line-wand`, `actions/comment/comment-copy`, `actions/view/eye-focus-off`.
+- **From the sister, 2:** `status/network/network-flightmode-on` and `network-flightmode-off`.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred to the lower left under the wand, the pages and the airplane in the corner. The corner lines of `eye-focus-off` have no outer shadow, as in `eye-focus`.
+- **Choices:** AI is the wand, as elsewhere. An insight is the eye in its frame, grey if off. Medium priority is the equals sign, between the double arrows of low and high. A picked or automatic context is the pointer with the dashed frame. Not signed in is the grey wand, experimental features the flask. The square of `sendFollowUp` got the envelope of "send", after its name.
+- **Mapped:**
+  - `actions/comment/comment-copy`: `/icons/copyChat.svg`
+  - `actions/comment/edit-comment`: `/icons/convertToComment.svg`
+  - `actions/draw/shapes`: `/icons/aiGroups/AIGroupsLogo.svg`
+  - `actions/edit/copy`: `/icons/copyInsight.svg`
+  - `actions/edit/cut`: `/icons/chat/context/scissors.svg`
+  - `actions/graphs/graph-line-wand`: `/icons/chartGeneration.svg`
+  - `actions/mail/mail-send`: `/icons/expui/chat/sendFollowUp.svg`
+  - `actions/navigation/exit`: `/icons/hideInsight.svg`
+  - `actions/network/download`: `/icons/chat/mode/downloadAgent.svg`
+  - `actions/selection/select-all`: `/icons/chat/context/autoContextOn.svg`, `/icons/chat/context/pickContextOn.svg`, `/icons/chat/contextPicker/pickContextOn.svg`
+  - `actions/selection/select-none`: `/icons/chat/context/autoContextOff.svg`, `/icons/chat/context/pickContextOff.svg`, `/icons/chat/contextPicker/pickContextOff.svg`
+  - `actions/symbols/add`: `/icons/attached.svg`
+  - `actions/symbols/equal`: `/icons/aiGroups/priority/mid.svg`
+  - `actions/symbols/error`: `/icons/errorState.svg`
+  - `actions/symbols/question`: `/icons/chatResponse.svg`
+  - `actions/text/beta`: `/icons/chat/mode/beta_purple.svg`, `/icons/chat/model/beta.svg`
+  - `actions/text/hash-sign`: `/icons/aiAssistantHashTag.svg`
+  - `actions/view/eye-focus`: `/icons/AIInsightItem.svg`, `/icons/AIInsightWidgetEnabled.svg`
+  - `actions/view/eye-focus-off`: `/icons/AIInsightWidgetDisabled.svg`
+  - `actions/window/view-list-tree`: `/icons/aiTree.svg`
+  - `emblems/checkmark`: `/icons/doneButton.svg`, `/icons/doneStatus.svg`
+  - `objects/ball-blue`: `/icons/bullet.svg`
+  - `objects/brain`: `/icons/brain.svg`, `/icons/chat/model/brain.svg`
+  - `objects/flask`: `/icons/hub/experimentalFeatures.svg`
+  - `objects/key`: `/icons/expui/byokIcon.svg`
+  - `objects/lightning`: `/icons/expui/chat/agentMode.svg`
+  - `objects/robot`: `/icons/agent-model.svg`
+  - `objects/wand-airplane`: `/icons/hub/toolbarAirplane.svg`
+  - `objects/wand-off`: `/icons/hub/logoNoLogin.svg`
+  - `status/network/network-flightmode-off`: `/icons/hub/airplaneDisabled.svg`
+  - `status/network/network-flightmode-on`: `/icons/hub/airplane.svg`
+  - `status/process/process-working-1`: `/icons/AIInsightLoader.svg`, `/icons/aiGroups/AIGroupsLoader.svg`, `/icons/chat/mode/downloadAgentInProgress.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the done button and the done status look the same, and so do the two kinds of context; in the IDE they differ in colour or frame only.
+
 ### 2026-12-29 — switch of the palette, Logcat's favourite star — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
