@@ -20,13 +20,13 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
-| **D120**: window buttons, check boxes and other controls. Check boxes, radio buttons, tree boxes and menu marks are done; try a window button in a running IDE first | 62 | 62 | 133 |
+| **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1819 icons for 9074 IDE paths. The number of D designs is an upper limit: many
+Already done: 1866 icons for 9146 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -5020,19 +5020,22 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D120: Window buttons, check boxes and other controls
 
+Finished. The lines still open are only for dark and New UI themes (`darcula`, `themes/expUI`), which
+this theme never asks for; their `intellij` twins are mapped.
+
 - [ ] `/com/intellij/ide/ui/laf/icons/darcula/checkmarkDisabled.svg`; same name: `/com/intellij/ide/ui/laf/icons/intellij/checkmarkDisabled.svg`
 - [ ] `/com/intellij/ide/ui/laf/icons/darcula/checkmarkSelected.svg`; same name: `/com/intellij/ide/ui/laf/icons/intellij/checkmarkSelected.svg`
 - [ ] `/com/intellij/ide/ui/laf/icons/darcula/treeCollapsed.svg` (9×11); also: `/com/intellij/ide/ui/laf/icons/darcula/treeCollapsedSelected.svg`; same name: `/com/intellij/ide/ui/laf/icons/intellij/treeCollapsed.svg`
 - [ ] `/com/intellij/ide/ui/laf/icons/darcula/treeExpanded.svg` (11×9); also: `/com/intellij/ide/ui/laf/icons/darcula/treeExpandedSelected.svg`; same name: `/com/intellij/ide/ui/laf/icons/intellij/treeExpanded.svg`
-- [ ] `/com/intellij/ide/ui/laf/icons/intellij/treeCollapsedSelected.svg` (9×11)
-- [ ] `/com/intellij/ide/ui/laf/icons/intellij/treeExpandedSelected.svg` (11×9)
-- [ ] `/icons/ide/menuArrowSelected.svg` (12×12)
-- [ ] `/icons/ide/nextStepInverted.svg` (12×12)
-- [ ] `/linux/theme/kde/closePressed.svg` (20×20); same name: `/linux/theme/gnome/closePressed.svg`
-- [ ] `/linux/theme/kde/maximizePressed.svg` (20×20); same name: `/linux/theme/gnome/maximizePressed.svg`
-- [ ] `/linux/theme/kde/minimizePressed.svg` (20×20); same name: `/linux/theme/gnome/minimizePressed.svg`
-- [ ] `/linux/theme/kde/restoreHover.svg` (20×20); same name: `/linux/theme/gnome/restoreHover.svg`
-- [ ] `/linux/theme/kde/restorePressed.svg` (20×20); same name: `/linux/theme/gnome/restorePressed.svg`
+- [x] `/com/intellij/ide/ui/laf/icons/intellij/treeCollapsedSelected.svg` (9×11)
+- [x] `/com/intellij/ide/ui/laf/icons/intellij/treeExpandedSelected.svg` (11×9)
+- [x] `/icons/ide/menuArrowSelected.svg` (12×12)
+- [x] `/icons/ide/nextStepInverted.svg` (12×12)
+- [x] `/linux/theme/kde/closePressed.svg` (20×20); same name: `/linux/theme/gnome/closePressed.svg`
+- [x] `/linux/theme/kde/maximizePressed.svg` (20×20); same name: `/linux/theme/gnome/maximizePressed.svg`
+- [x] `/linux/theme/kde/minimizePressed.svg` (20×20); same name: `/linux/theme/gnome/minimizePressed.svg`
+- [x] `/linux/theme/kde/restoreHover.svg` (20×20); same name: `/linux/theme/gnome/restoreHover.svg`
+- [x] `/linux/theme/kde/restorePressed.svg` (20×20); same name: `/linux/theme/gnome/restorePressed.svg`
 - [ ] `/themes/expUI/icons/dark/checkBoxDisabled.svg` (24×24); same name: `/com/intellij/ide/ui/laf/icons/darcula/checkBoxDisabled.svg`, `/com/intellij/ide/ui/laf/icons/intellij/checkBoxDisabled.svg`
 - [ ] `/themes/expUI/icons/dark/checkBoxFocused.svg` (24×24); same name: `/com/intellij/ide/ui/laf/icons/darcula/checkBoxFocused.svg`, `/com/intellij/ide/ui/laf/icons/intellij/checkBoxFocused.svg`
 - [ ] `/themes/expUI/icons/dark/checkBoxIndeterminateSelected.svg` (24×24); same name: `/com/intellij/ide/ui/laf/icons/darcula/checkBoxIndeterminateSelected.svg`, `/com/intellij/ide/ui/laf/icons/intellij/checkBoxIndeterminateSelected.svg`
@@ -5047,40 +5050,40 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [ ] `/themes/expUI/icons/dark/radioSelected.svg` (24×24); same name: `/com/intellij/ide/ui/laf/icons/darcula/radioSelected.svg`, `/com/intellij/ide/ui/laf/icons/intellij/radioSelected.svg`
 - [ ] `/themes/expUI/icons/dark/radioSelectedDisabled.svg` (24×24); same name: `/com/intellij/ide/ui/laf/icons/darcula/radioSelectedDisabled.svg`, `/com/intellij/ide/ui/laf/icons/intellij/radioSelectedDisabled.svg`
 - [ ] `/themes/expUI/icons/dark/radioSelectedFocused.svg` (24×24); same name: `/com/intellij/ide/ui/laf/icons/darcula/radioSelectedFocused.svg`, `/com/intellij/ide/ui/laf/icons/intellij/radioSelectedFocused.svg`
-- [ ] `/windows/closeActive.svg`; also: `/expui/windows/closeActive.svg`, `/icons/expUI/light/closeActive.svg`
-- [ ] `/windows/closeInactive.svg`; also: `/expui/windows/closeInactive.svg`, `/icons/expUI/light/closeInactive.svg`; same name: `/linux/theme/gnome/closeInactive.svg`
-- [ ] `/windows/helpInactive.svg`; also: `/expui/windows/helpInactive.svg`, `/windows/helpButtonInactive.svg`
-- [ ] `/windows/maximizeInactive.svg`; also: `/expui/windows/maximizeInactive.svg`, `/icons/expUI/light/maximizeInactive.svg`; same name: `/linux/theme/gnome/maximizeInactive.svg`
-- [ ] `/windows/maximizeSmall.svg`; also: `/expui/windows/maximizeSmall.svg`
-- [ ] `/windows/minimizeInactive.svg`; also: `/expui/windows/minimizeInactive.svg`, `/icons/expUI/light/minimizeInactive.svg`; same name: `/linux/theme/gnome/minimizeInactive.svg`
-- [ ] `/windows/minimizeSmall.svg`; also: `/expui/windows/minimizeSmall.svg`
-- [ ] `/windows/restoreInactive.svg`; also: `/expui/windows/restoreInactive.svg`, `/icons/expUI/light/restoreInactive.svg`; same name: `/linux/theme/gnome/restoreInactive.svg`
-- [ ] `/windows/restoreSmall.svg`; also: `/expui/windows/restoreSmall.svg`
+- [x] `/windows/closeActive.svg`; also: `/expui/windows/closeActive.svg`, `/icons/expUI/light/closeActive.svg`
+- [x] `/windows/closeInactive.svg`; also: `/expui/windows/closeInactive.svg`, `/icons/expUI/light/closeInactive.svg`; same name: `/linux/theme/gnome/closeInactive.svg`
+- [x] `/windows/helpInactive.svg`; also: `/expui/windows/helpInactive.svg`, `/windows/helpButtonInactive.svg`
+- [x] `/windows/maximizeInactive.svg`; also: `/expui/windows/maximizeInactive.svg`, `/icons/expUI/light/maximizeInactive.svg`; same name: `/linux/theme/gnome/maximizeInactive.svg`
+- [x] `/windows/maximizeSmall.svg`; also: `/expui/windows/maximizeSmall.svg`
+- [x] `/windows/minimizeInactive.svg`; also: `/expui/windows/minimizeInactive.svg`, `/icons/expUI/light/minimizeInactive.svg`; same name: `/linux/theme/gnome/minimizeInactive.svg`
+- [x] `/windows/minimizeSmall.svg`; also: `/expui/windows/minimizeSmall.svg`
+- [x] `/windows/restoreInactive.svg`; also: `/expui/windows/restoreInactive.svg`, `/icons/expUI/light/restoreInactive.svg`; same name: `/linux/theme/gnome/restoreInactive.svg`
+- [x] `/windows/restoreSmall.svg`; also: `/expui/windows/restoreSmall.svg`
 - [ ] `/com/intellij/ide/ui/laf/icons/darcula/checkBox.svg` (other picture; from the A batches)
-- [ ] `/com/intellij/ide/ui/laf/icons/intellij/checkBox.svg` (other picture; from the A batches)
+- [x] `/com/intellij/ide/ui/laf/icons/intellij/checkBox.svg` (other picture; from the A batches)
 - [ ] `/themes/expUI/icons/dark/checkBox.svg` (other picture; from the A batches)
-- [ ] `/expui/windows/collapse.svg` (other picture; from the A batches)
-- [ ] `/expui/windows/close.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/close.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/closeHover.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/close.svg`; also: `/linux/theme/kde/closeInactive.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/closeHover.svg` (other picture; from the A batches)
-- [ ] `/windows/closeHover.svg` (other picture; from the A batches)
-- [ ] `/windows/closeSmall.svg`; also: `/expui/windows/closeSmall.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/restore.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/restore.svg`; also: `/linux/theme/kde/restoreInactive.svg` (other picture; from the A batches)
-- [ ] `/windows/restore.svg`; also: `/expui/windows/restore.svg`, `/icons/expUI/light/restore.svg` (other picture; from the A batches)
-- [ ] `/windows/help.svg`; also: `/expui/windows/help.svg`, `/windows/helpButton.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/minimize.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/minimizeHover.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/minimize.svg`; also: `/linux/theme/kde/minimizeInactive.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/minimizeHover.svg` (other picture; from the A batches)
-- [ ] `/windows/minimize.svg`; also: `/expui/windows/minimize.svg`, `/icons/expUI/light/minimize.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/maximize.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/gnome/maximizeHover.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/maximize.svg`; also: `/linux/theme/kde/maximizeInactive.svg` (other picture; from the A batches)
-- [ ] `/linux/theme/kde/maximizeHover.svg` (other picture; from the A batches)
-- [ ] `/windows/maximize.svg`; also: `/expui/windows/maximize.svg`, `/icons/expUI/light/maximize.svg` (other picture; from the A batches)
+- [x] `/expui/windows/collapse.svg` (other picture; from the A batches)
+- [x] `/expui/windows/close.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/close.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/closeHover.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/close.svg`; also: `/linux/theme/kde/closeInactive.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/closeHover.svg` (other picture; from the A batches)
+- [x] `/windows/closeHover.svg` (other picture; from the A batches)
+- [x] `/windows/closeSmall.svg`; also: `/expui/windows/closeSmall.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/restore.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/restore.svg`; also: `/linux/theme/kde/restoreInactive.svg` (other picture; from the A batches)
+- [x] `/windows/restore.svg`; also: `/expui/windows/restore.svg`, `/icons/expUI/light/restore.svg` (other picture; from the A batches)
+- [x] `/windows/help.svg`; also: `/expui/windows/help.svg`, `/windows/helpButton.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/minimize.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/minimizeHover.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/minimize.svg`; also: `/linux/theme/kde/minimizeInactive.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/minimizeHover.svg` (other picture; from the A batches)
+- [x] `/windows/minimize.svg`; also: `/expui/windows/minimize.svg`, `/icons/expUI/light/minimize.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/maximize.svg` (other picture; from the A batches)
+- [x] `/linux/theme/gnome/maximizeHover.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/maximize.svg`; also: `/linux/theme/kde/maximizeInactive.svg` (other picture; from the A batches)
+- [x] `/linux/theme/kde/maximizeHover.svg` (other picture; from the A batches)
+- [x] `/windows/maximize.svg`; also: `/expui/windows/maximize.svg`, `/icons/expUI/light/maximize.svg` (other picture; from the A batches)
 - [ ] `/com/intellij/ide/ui/laf/icons/darcula/checkmark.svg` (other picture; from the A batches)
 
 ## D121: Logos of IDEs and JetBrains products (1 of 2)

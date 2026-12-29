@@ -203,8 +203,8 @@ def image(name):
 
 
 def replaced(name):
-    """Is this image here, brought from the sister?"""
-    return image(name).is_file() and '<!-- Source: KDE-plasma-luna ' in image(name).read_text(encoding='utf-8')
+    """Is this image here, brought from the sister or drawn here as a control?"""
+    return image(name).is_file() and (name.startswith('theme/') or '<!-- Source: KDE-plasma-luna ' in image(name).read_text(encoding='utf-8'))
 
 
 def sister_svg(name):

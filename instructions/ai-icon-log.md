@@ -285,6 +285,17 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D120, window buttons: 47 controls, 72 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "the plus buttons appear ok, the window button is Luna red", after the offer to draw the rest in that case
+- **New, all in `images/theme/`:** `window-close`, `window-minimize`, `window-maximize`, `window-restore`, each with `-hover`, `-pressed` and `-inactive`, on 20 px (no suffix) and 24 px (`-24`); on 16 px (`-16`) the four and `window-help`, each with `-inactive`, `window-close-16-hover` and `window-collapse-16`; the four as `-small`. `window-close` was there already as the test.
+- **Not made in the sister:** controls in the IDE's own sizes, like the check boxes. They follow the sister's `exit`, `window-minimize`, `window-maximize` and `window-restore`.
+- **Look:** Windows XP: blue tile with a white frame, red for close. Lighter under the pointer, darker when pressed, pale in an inactive window. No shadow, signs on whole pixels.
+- **Mapped:** all of D120 under `/linux/theme/kde/`, `/linux/theme/gnome/`, `/windows/`, `/expui/windows/` and `/icons/expUI/light/` (Rider's theme pack).
+- **Verification:** drawn at real size on a Luna blue title bar and with the SVG engine of the installed Rider; canvas sizes equal the IDE's own; the built plugin contains the files and mappings; no earlier mapping changed. Seen in a running IDE by the maintainer: only the red close button.
+- **Open issues:** the GNOME and Windows buttons can't be tried on the maintainer's KDE desktop. On Windows the IDE paints its own background behind the button under the pointer.
+
 ### 2026-12-29 — D120, tree boxes, menu ticks and menu arrows: 7 controls, 11 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -295,7 +306,7 @@ than deleting a line.
 - **Mapped:** `treeCollapsed`, `treeExpanded` and their `Selected` versions (the same boxes, they stay readable on blue), `checkmarkSelected`, `checkmarkDisabled` under `/com/intellij/ide/ui/laf/icons/intellij/`; `menuArrowSelected` and `nextStepInverted` under `/icons/ide/`.
 - **Mapping changed:** `checkmark` from `emblems/checkmark`, `menuArrow` and `nextStep` from `actions/navigation/pan-end`, so that all states of a mark match.
 - **Verification:** compared with the IDE's own at real size on white and on the selection blue; drawn with the SVG engine of the installed Rider; the built plugin contains the files and mappings; no other mapping changed.
-- **Open issues:** not seen in a running IDE yet. Of D120 the window buttons remain, after their test.
+- **Result:** the maintainer saw the plus boxes in a running IDE on 2026-12-29.
 
 ### 2026-12-29 — D120, check boxes and radio buttons, and a test for the window buttons: 15 controls, 15 mappings — new, mapping
 
@@ -310,7 +321,7 @@ than deleting a line.
 - **Not mapped:** the same names under `darcula/` and `themes/expUI/`, which this light theme never asks for.
 - **Verification:** all states compared with the IDE's own at 19 px; drawn with the SVG engine of the installed Rider; the built plugin contains the files and mappings; no earlier mapping changed.
 - **Result:** the maintainer saw the Luna check boxes in a running IDE on 2026-12-29.
-- **Open issues:** whether the close button shows up is not confirmed yet. The rest of D120 (ticks in menus, tree arrows, window buttons) is open.
+- **Open issues:** none. The maintainer has also seen the red close button. The rest of D120 (ticks in menus, tree arrows, window buttons) is open.
 
 ### 2026-12-29 — check-box-selected, a test for batch D120 — new, mapping
 

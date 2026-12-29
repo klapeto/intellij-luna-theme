@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/window/window-maximize.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:#8fb4ff"/><stop offset="0.4" style="stop-color:#3a6fe6"/><stop offset="1" style="stop-color:#1941a5"/></linearGradient>
+ </defs>
+ <g id="button">
+  <rect x="0.5" y="0.5" width="15" height="15" rx="2.5" style="fill:url(#r);stroke:#ffffff;stroke-width:1"/>
+  <path d="M4 4 H12 V12 H4 z M5 6 V11 H11 V6 z" style="fill:#ffffff;fill-rule:evenodd"/>
+ </g>
+</svg>
