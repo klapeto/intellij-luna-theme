@@ -285,6 +285,76 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D144, Godot node types (6 of 18): 23 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D144", a batch
+- **New designs, 22,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/draw/grid-eye`
+  - `actions/draw/image-gradient`
+  - `actions/draw/image-gradient-radial`
+  - `actions/graphs/graph-node-green`
+  - `actions/graphs/graph-nodes-green`
+  - `actions/layout/checkbox-off`
+  - `actions/layout/container-grid`
+  - `actions/selection/frame-nodes-red`
+  - `actions/text/font-variation`
+  - `actions/text/letter-t`
+  - `objects/attractor-box-red`
+  - `objects/attractor-field-red`
+  - `objects/attractor-sphere-red`
+  - `objects/cloud-particles-blue`
+  - `objects/cloud-particles-red`
+  - `objects/collision-box-red`
+  - `objects/collision-height-field-red`
+  - `objects/collision-sdf-red`
+  - `objects/collision-sphere-red`
+  - `objects/joint-axes-red`
+  - `objects/joint-groove-blue`
+  - `objects/ring-green-dot`
+- **Existing sister icon brought here, 1:** `mime/application-x-godot-project`.
+- **Choices:** the colours of D139 to D143. The particle attractors and colliders exist twice in Godot, with and without "3D" in the name, with the same picture; so they have the same picture here. The controls of Godot's own theme (`Gui…`) show the theme's pictures for the same control, at the size of an icon.
+- **Shadows:** none for `letter-t`, `font-variation` and `attractor-field-red`, and none under the lines of `grid-eye` and `graph-nodes-green`. Internal shadows as in the sister: black under the tile of `image-gradient` and `image-gradient-radial`, the squared page colours under the robot of `application-x-godot-project`.
+- **Mapped:**
+  - `actions/draw/grid-eye`: `/icons/godot_editor/GridToggle.svg`
+  - `actions/draw/image-gradient`: `/icons/godot_editor/GradientTexture.svg`, `/icons/godot_editor/GradientTexture1D.svg`
+  - `actions/draw/image-gradient-radial`: `/icons/godot_editor/GradientTexture2D.svg`
+  - `actions/draw/paint-gradient-linear`: `/icons/godot_editor/Gradient.svg`
+  - `actions/graphs/graph-node-green`: `/icons/godot_editor/GraphNode.svg`
+  - `actions/graphs/graph-nodes-green`: `/icons/godot_editor/GraphEdit.svg`
+  - `actions/layout/checkbox`: `/icons/godot_editor/GuiChecked.svg`
+  - `actions/layout/checkbox-off`: `/icons/godot_editor/GuiCheckedDisabled.svg`
+  - `actions/layout/checkbox-partial`: `/icons/godot_editor/GuiIndeterminate.svg`
+  - `actions/layout/container-grid`: `/icons/godot_editor/GridContainer.svg`
+  - `actions/layout/radio-button-empty`: `/icons/godot_editor/GuiGraphNodePort.svg`
+  - `actions/map/map-marker`: `/icons/godot_editor/GridMinimap.svg`
+  - `actions/menu/menu-more`: `/icons/godot_editor/GuiEllipsis.svg`
+  - `actions/navigation/exit`: `/icons/godot_editor/GuiClose.svg`, `/icons/godot_editor/GuiCloseCustomizable.svg`
+  - `actions/navigation/expand`: `/icons/godot_editor/GuiDropdown.svg`
+  - `actions/navigation/pan-end`: `/icons/godot_editor/Forward-sq.svg`
+  - `actions/object/object-group`: `/icons/godot_editor/GroupViewport.svg`
+  - `actions/selection/frame-nodes-red`: `/icons/godot_editor/GeometryInstance3D.svg`
+  - `actions/text/font-variation`: `/icons/godot_editor/FontVariation.svg`
+  - `actions/text/letter-t`: `/icons/godot_editor/FontItem.svg`
+  - `apps/godot`: `/icons/godot_editor/Godot.svg`, `/icons/godot_editor/GodotMonochrome.svg`
+  - `mime/application-x-godot-project`: `/icons/godot_editor/GodotFile.svg`
+  - `objects/attractor-box-red`: `/icons/godot_editor/GPUParticlesAttractorBox.svg`, `/icons/godot_editor/GPUParticlesAttractorBox3D.svg`
+  - `objects/attractor-field-red`: `/icons/godot_editor/GPUParticlesAttractorVectorField.svg`, `/icons/godot_editor/GPUParticlesAttractorVectorField3D.svg`
+  - `objects/attractor-sphere-red`: `/icons/godot_editor/GPUParticlesAttractorSphere.svg`, `/icons/godot_editor/GPUParticlesAttractorSphere3D.svg`
+  - `objects/cloud-particles-blue`: `/icons/godot_editor/GPUParticles2D.svg`
+  - `objects/cloud-particles-red`: `/icons/godot_editor/GPUParticles3D.svg`
+  - `objects/collision-box-red`: `/icons/godot_editor/GPUParticlesCollisionBox.svg`, `/icons/godot_editor/GPUParticlesCollisionBox3D.svg`
+  - `objects/collision-height-field-red`: `/icons/godot_editor/GPUParticlesCollisionHeightField.svg`, `/icons/godot_editor/GPUParticlesCollisionHeightField3D.svg`
+  - `objects/collision-sdf-red`: `/icons/godot_editor/GPUParticlesCollisionSDF.svg`, `/icons/godot_editor/GPUParticlesCollisionSDF3D.svg`
+  - `objects/collision-sphere-red`: `/icons/godot_editor/GPUParticlesCollisionSphere.svg`, `/icons/godot_editor/GPUParticlesCollisionSphere3D.svg`
+  - `objects/joint-axes-red`: `/icons/godot_editor/Generic6DOFJoint3D.svg`
+  - `objects/joint-groove-blue`: `/icons/godot_editor/GrooveJoint2D.svg`
+  - `objects/ring-green-dot`: `/icons/godot_editor/GraphElement.svg`
+  - `objects/slider-ticks`: `/icons/godot_editor/GuiHTick.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D143, Godot node types (5 of 18): 34 icons, 47 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

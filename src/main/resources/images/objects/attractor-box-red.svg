@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/attractor-box-red.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back15-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffd9d1;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0.5" y="0.5" width="14" height="14" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-art">
+   <rect x="0.5" y="0.5" width="14" height="14" style="fill:url(#back15-w);stroke:#800000;stroke-width:1" />
+   <ellipse cx="7.5" cy="7.5" rx="5" ry="2" transform="rotate(0 7.5 7.5)" style="fill:none;stroke:#cc1a00;stroke-width:1.00" />
+   <ellipse cx="7.5" cy="7.5" rx="2" ry="5" transform="rotate(0 7.5 7.5)" style="fill:none;stroke:#cc1a00;stroke-width:1.00" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#800000" />
+  </g>
+ </g>
+</svg>

@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D143 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D144 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2482 icons for 10286 IDE paths. The number of D designs is an upper limit: many
+Already done: 2505 icons for 10331 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -238,7 +238,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D141 (done) | Godot engine node types (3 of 18) | 44 | 46 |
 | D142 (done) | Godot engine node types (4 of 18) | 45 | 48 |
 | D143 (done) | Godot engine node types (5 of 18) | 45 | 47 |
-| D144 | Godot engine node types (6 of 18) | 44 | 45 |
+| D144 (done) | Godot engine node types (6 of 18) | 44 | 45 |
 | D145 | Godot engine node types (7 of 18) | 45 | 45 |
 | D146 | Godot engine node types (8 of 18) | 44 | 46 |
 | D147 | Godot engine node types (9 of 18) | 45 | 45 |
@@ -6087,50 +6087,50 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D144: Godot engine node types (6 of 18)
 
-- [ ] `/icons/godot_editor/FontItem.svg`
-- [ ] `/icons/godot_editor/FontVariation.svg`
-- [ ] `/icons/godot_editor/Forward-sq.svg` (8×8)
-- [ ] `/icons/godot_editor/Generic6DOFJoint3D.svg`
-- [ ] `/icons/godot_editor/GeometryInstance3D.svg`
-- [ ] `/icons/godot_editor/Godot.svg`
-- [ ] `/icons/godot_editor/GodotFile.svg` (13×16)
-- [ ] `/icons/godot_editor/GodotMonochrome.svg`
-- [ ] `/icons/godot_editor/GPUParticles2D.svg`
-- [ ] `/icons/godot_editor/GPUParticles3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesAttractorBox.svg`
-- [ ] `/icons/godot_editor/GPUParticlesAttractorBox3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesAttractorSphere.svg`
-- [ ] `/icons/godot_editor/GPUParticlesAttractorSphere3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesAttractorVectorField.svg`
-- [ ] `/icons/godot_editor/GPUParticlesAttractorVectorField3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionBox.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionBox3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionHeightField.svg`; also: `/icons/godot_editor/GPUParticlesCollisionHeightField3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionSDF.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionSDF3D.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionSphere.svg`
-- [ ] `/icons/godot_editor/GPUParticlesCollisionSphere3D.svg`
-- [ ] `/icons/godot_editor/Gradient.svg`
-- [ ] `/icons/godot_editor/GradientTexture.svg`
-- [ ] `/icons/godot_editor/GradientTexture1D.svg`
-- [ ] `/icons/godot_editor/GradientTexture2D.svg`
-- [ ] `/icons/godot_editor/GraphEdit.svg`
-- [ ] `/icons/godot_editor/GraphElement.svg`
-- [ ] `/icons/godot_editor/GraphNode.svg`
-- [ ] `/icons/godot_editor/GridContainer.svg`
-- [ ] `/icons/godot_editor/GridMinimap.svg`
-- [ ] `/icons/godot_editor/GridToggle.svg`
-- [ ] `/icons/godot_editor/GrooveJoint2D.svg`
-- [ ] `/icons/godot_editor/GroupViewport.svg`
-- [ ] `/icons/godot_editor/GuiChecked.svg`
-- [ ] `/icons/godot_editor/GuiCheckedDisabled.svg`
-- [ ] `/icons/godot_editor/GuiClose.svg`
-- [ ] `/icons/godot_editor/GuiCloseCustomizable.svg`
-- [ ] `/icons/godot_editor/GuiDropdown.svg` (14×14)
-- [ ] `/icons/godot_editor/GuiEllipsis.svg` (14×8)
-- [ ] `/icons/godot_editor/GuiGraphNodePort.svg` (24×24)
-- [ ] `/icons/godot_editor/GuiHTick.svg` (4×16)
-- [ ] `/icons/godot_editor/GuiIndeterminate.svg`
+- [x] `/icons/godot_editor/FontItem.svg`
+- [x] `/icons/godot_editor/FontVariation.svg`
+- [x] `/icons/godot_editor/Forward-sq.svg` (8×8)
+- [x] `/icons/godot_editor/Generic6DOFJoint3D.svg`
+- [x] `/icons/godot_editor/GeometryInstance3D.svg`
+- [x] `/icons/godot_editor/Godot.svg`
+- [x] `/icons/godot_editor/GodotFile.svg` (13×16)
+- [x] `/icons/godot_editor/GodotMonochrome.svg`
+- [x] `/icons/godot_editor/GPUParticles2D.svg`
+- [x] `/icons/godot_editor/GPUParticles3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesAttractorBox.svg`
+- [x] `/icons/godot_editor/GPUParticlesAttractorBox3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesAttractorSphere.svg`
+- [x] `/icons/godot_editor/GPUParticlesAttractorSphere3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesAttractorVectorField.svg`
+- [x] `/icons/godot_editor/GPUParticlesAttractorVectorField3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionBox.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionBox3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionHeightField.svg`; also: `/icons/godot_editor/GPUParticlesCollisionHeightField3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionSDF.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionSDF3D.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionSphere.svg`
+- [x] `/icons/godot_editor/GPUParticlesCollisionSphere3D.svg`
+- [x] `/icons/godot_editor/Gradient.svg`
+- [x] `/icons/godot_editor/GradientTexture.svg`
+- [x] `/icons/godot_editor/GradientTexture1D.svg`
+- [x] `/icons/godot_editor/GradientTexture2D.svg`
+- [x] `/icons/godot_editor/GraphEdit.svg`
+- [x] `/icons/godot_editor/GraphElement.svg`
+- [x] `/icons/godot_editor/GraphNode.svg`
+- [x] `/icons/godot_editor/GridContainer.svg`
+- [x] `/icons/godot_editor/GridMinimap.svg`
+- [x] `/icons/godot_editor/GridToggle.svg`
+- [x] `/icons/godot_editor/GrooveJoint2D.svg`
+- [x] `/icons/godot_editor/GroupViewport.svg`
+- [x] `/icons/godot_editor/GuiChecked.svg`
+- [x] `/icons/godot_editor/GuiCheckedDisabled.svg`
+- [x] `/icons/godot_editor/GuiClose.svg`
+- [x] `/icons/godot_editor/GuiCloseCustomizable.svg`
+- [x] `/icons/godot_editor/GuiDropdown.svg` (14×14)
+- [x] `/icons/godot_editor/GuiEllipsis.svg` (14×8)
+- [x] `/icons/godot_editor/GuiGraphNodePort.svg` (24×24)
+- [x] `/icons/godot_editor/GuiHTick.svg` (4×16)
+- [x] `/icons/godot_editor/GuiIndeterminate.svg`
 
 ## D145: Godot engine node types (7 of 18)
 
