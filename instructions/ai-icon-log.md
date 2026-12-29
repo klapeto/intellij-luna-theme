@@ -31,6 +31,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D111, Android Studio profiler, inspectors, logs and tests 2 of 2: 18 icons, 42 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D111"
+- **New designs, 16:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/code/class-lines`, `member-lines`, `interface-lines`, `function-lines`, `array-lines`, `package-lines`, `thread-lines`, `devices/dram-down`, `dram-raindrop`, `dram-cup`, `actions/photo/raindrop-question`, `raindrop-cancel`, `actions/symbols/checkmark-note`, `objects/cup-record`, `objects/rocket`, `status/level/level-empty`.
+- **From the sister, 2:** `places/trash-empty`, and `devices/battery` (no `.16.svg`, so scaled from the master).
+- **Based on:** each SVG names its source.
+- **Shadows:** none under the black lines of `class-lines`, the brackets and the thread; blurred internal shadow to the lower left under the objects in front.
+- **Choices:** the test results follow the theme's own test icons: an error is the red cross, a failed test the warning sign.
+- **Mapped:**
+  - `actions/code/array-lines`: `/studio/icons/profiler/overlays/array-stack.svg`
+  - `actions/code/class-lines`: `/studio/icons/profiler/overlays/class-stack.svg`
+  - `actions/code/function-lines`: `/studio/icons/profiler/overlays/method-stack.svg`
+  - `actions/code/interface-lines`: `/studio/icons/profiler/overlays/interface-stack.svg`
+  - `actions/code/member-lines`: `/studio/icons/profiler/overlays/field-stack.svg`
+  - `actions/code/package-lines`: `/studio/icons/profiler/overlays/package-stack.svg`
+  - `actions/code/stack-frames`: `/studio/icons/profiler/tasks/callstack-sample.svg`
+  - `actions/code/thread-lines`: `/studio/icons/profiler/overlays/thread-suspended-stack.svg`
+  - `actions/graphs/office-chart-area`: `/studio/icons/profiler/tasks/live-view.svg`
+  - `actions/graphs/office-chart-bar`: `/studio/icons/profiler/sessions/allocations.svg`
+  - `actions/misc/crosshairs`: `/studio/icons/profiler/events/gps.svg`
+  - `actions/navigation/move-back`: `/studio/icons/profiler/events/back-button.svg`
+  - `actions/object/object-width`: `/studio/icons/profiler/toolbar/select-entire-range.svg`
+  - `actions/photo/raindrop-cancel`: `/studio/icons/profiler/memoryleakstask/leak-no.svg`
+  - `actions/photo/raindrop-question`: `/studio/icons/profiler/memoryleakstask/leak-maybe.svg`
+  - `actions/photo/raindrop-single`: `/studio/icons/profiler/memoryleakstask/leak-yes.svg`
+  - `actions/player/pause`: `/studio/icons/profiler/toolbar/pause-live.svg`
+  - `actions/run/profile-function`: `/studio/icons/profiler/tasks/java-kotlin-method-trace.svg`
+  - `actions/symbols/checkmark-note`: `/studio/icons/test/rich-test-result-passed.svg`
+  - `actions/symbols/error-note`: `/studio/icons/test/rich-test-result-error.svg`
+  - `actions/symbols/warning-note`: `/studio/icons/test/rich-test-result-failed.svg`
+  - `actions/window/view-right-new`: `/studio/icons/profiler/toolbar/expand-session.svg`
+  - `devices/battery`: `/studio/icons/profiler/tasks/view-power-consumption.svg`
+  - `devices/cpu`: `/studio/icons/profiler/tasks/system-trace.svg`
+  - `devices/dram`: `/studio/icons/profiler/tasks/native-allocations.svg`
+  - `devices/dram-cup`: `/studio/icons/profiler/tasks/java-kotlin-allocations.svg`
+  - `devices/dram-down`: `/studio/icons/profiler/sessions/heap.svg`, `/studio/icons/profiler/toolbar/heap-dump.svg`, `/studio/icons/profiler/tasks/heap-dump.svg`
+  - `devices/dram-raindrop`: `/studio/icons/profiler/tasks/find-memory-leaks.svg`
+  - `devices/keyboard`: `/studio/icons/profiler/events/keyboard-event.svg`
+  - `objects/clock`: `/studio/icons/profiler/toolbar/capture-clock.svg`
+  - `objects/cup-record`: `/studio/icons/test/record-espresso-test.svg`
+  - `objects/leaf`: `/studio/icons/profiler/tasks/improve-energy-use.svg`
+  - `objects/rocket`: `/studio/icons/profiler/tasks/app-startup-insights.svg`
+  - `objects/speedometer`: `/studio/icons/profiler/tasks/reduce-jank.svg`
+  - `places/trash-empty`: `/studio/icons/profiler/events/garbage-event.svg`, `/studio/icons/profiler/toolbar/force-garbage-collection.svg`
+  - `status/level/level-empty`: `/studio/icons/profiler/events/allocation-tracking-none.svg`
+  - `status/level/level-full`: `/studio/icons/profiler/events/allocation-tracking-full.svg`
+  - `status/level/level-half`: `/studio/icons/profiler/events/allocation-tracking-sampled.svg`
+  - `status/rotation/rotation-allowed`: `/studio/icons/profiler/events/rotate-event.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** the IDE's `profiler/events` icons are 22×22, these are 16×16.
+
 ### 2026-12-29 — D110, Android Studio profiler, inspectors, logs and tests 1 of 2: 12 icons, 40 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

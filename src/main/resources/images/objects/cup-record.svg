@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/cup-record.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back28-cup67-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 10.199 7.45 C 9.402 7.45 8.681 7.563 8.136 7.758 C 7.864 7.855 7.635 7.971 7.459 8.12 C 7.367 8.198 7.286 8.29 7.23 8.393 A 0.315 0.315 0 0 0 6.984 8.7 C 6.984 10.175 7.153 11.396 7.649 12.29 C 7.667 12.323 7.684 12.355 7.703 12.386 C 7.642 12.401 7.582 12.416 7.523 12.432 C 7.134 12.537 6.809 12.661 6.56 12.819 C 6.311 12.977 6.1 13.197 6.1 13.5 C 6.1 13.803 6.311 14.024 6.56 14.182 C 6.809 14.34 7.134 14.464 7.523 14.569 C 8.302 14.777 9.346 14.901 10.499 14.901 C 11.653 14.901 12.698 14.777 13.477 14.569 C 13.866 14.464 14.191 14.34 14.44 14.182 C 14.689 14.024 14.9 13.803 14.9 13.5 C 14.9 13.197 14.689 12.977 14.44 12.819 C 14.191 12.661 13.866 12.537 13.477 12.432 C 13.257 12.373 13.016 12.32 12.758 12.276 C 12.763 12.265 12.77 12.256 12.775 12.246 C 13.917 12.033 14.603 11.351 14.711 10.621 C 14.776 10.179 14.594 9.72 14.197 9.459 C 13.982 9.318 13.717 9.233 13.408 9.211 C 13.413 9.044 13.415 8.874 13.415 8.7 A 0.315 0.315 0 0 0 13.17 8.393 C 13.115 8.29 13.034 8.198 12.941 8.12 C 12.765 7.971 12.536 7.855 12.264 7.758 C 11.719 7.563 10.996 7.45 10.199 7.45 z M 13.375 9.842 C 13.587 9.86 13.744 9.916 13.851 9.986 C 14.054 10.12 14.122 10.296 14.088 10.53 C 14.04 10.853 13.727 11.282 13.077 11.516 C 13.232 11.022 13.327 10.462 13.375 9.842 z " transform="translate(7.0000,5.9215) scale(1.58610,1.58610) translate(-10.4933,-11.1733)" />
+  </clipPath>
+  <linearGradient id="front29-record64-disc81-linearGradient1024">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="front29-record64-disc81-stop1020" />
+   <stop style="stop-color:#ff3300;stop-opacity:1" offset="1" id="front29-record64-disc81-stop1022" />
+  </linearGradient>
+  <linearGradient id="front29-record64-disc81-linearGradient1018">
+   <stop style="stop-color:#990000;stop-opacity:1" offset="0" id="front29-record64-disc81-stop1012" />
+   <stop id="front29-record64-disc81-stop1014" offset="0.69999999" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop style="stop-color:#ff794b;stop-opacity:1" offset="1" id="front29-record64-disc81-stop1016" />
+  </linearGradient>
+  <linearGradient xlink:href="#front29-record64-disc81-linearGradient1018" id="front29-record64-disc81-linearGradient1492-3" x1="-0.98493528" y1="7.7993326" x2="-4.1303921" y2="3.9215407" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.5071635,0,0,2.5071635,26.535408,-7.2596157)" />
+  <linearGradient xlink:href="#front29-record64-disc81-linearGradient1024" id="front29-record64-disc81-linearGradient903-3" x1="28.650116" y1="12.930144" x2="18.283899" y2="1.4135063" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.91081534,0,0,0.91081534,-0.18737169,-0.08645755)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.0000,5.9215) scale(1.58610,1.58610) translate(-10.4933,-11.1733)">
+     <g>
+      <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#000000;stroke:#000000;stroke-width:.6" />
+      <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#000000;stroke-width:0.63048" />
+      <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:#000000;stroke:#000000;stroke-width:0.63048;stroke-linejoin:round" />
+      <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#000000;stroke:#000000;stroke-width:.5" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.7500,11.7500) scale(0.43372,0.43372) translate(-7.4933,-7.4933)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+       <g transform="translate(-12.567709)">
+        <circle cx="20.067709" cy="7.4999995" r="7.1310492" style="fill:#000000;stroke:#000000;stroke-width:0.737901;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back28-cup">
+   <g transform="translate(7.0000,5.9215) scale(1.58610,1.58610) translate(-10.4933,-11.1733)">
+    <g id="back28-cup67-cup">
+     <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#cce6ff;stroke:#003399;stroke-width:.6" />
+     <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#003399;stroke-width:0.63048" />
+     <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:url(#back28-cup67-w);stroke:#003399;stroke-width:0.63048;stroke-linejoin:round" />
+     <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#804000;stroke:#663300;stroke-width:.5" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 20.068 5.383e-06 C 15.93 5.383e-06 12.568 3.362 12.568 7.5 C 12.568 11.638 15.93 15 20.068 15 C 24.205 15 27.568 11.638 27.568 7.5 C 27.568 3.362 24.205 5.383e-06 20.068 5.383e-06 z " transform="translate(-0.5,0.4) translate(11.7500,11.7500) scale(0.43372,0.43372) translate(-7.4933,-7.4933) translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067) translate(-12.567709)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front29-record">
+   <g transform="translate(11.7500,11.7500) scale(0.43372,0.43372) translate(-7.4933,-7.4933)">
+    <g id="front29-record64-disc">
+     <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+      <g id="front29-record64-disc81-layer1" transform="translate(-12.567709)">
+       <path id="front29-record64-disc81-path905" d="M 18.559603,10.858372 V 4.0212724 l 4.099453,3.646453 z" style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.61579;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <circle style="fill:url(#front29-record64-disc81-linearGradient1492-3);fill-opacity:1;stroke:url(#front29-record64-disc81-linearGradient903-3);stroke-width:0.737901;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front29-record64-disc81-path1464-9" cx="20.067709" cy="7.4999995" r="7.1310492" />
+      </g>
+     </g>
+    </g>
+    <g id="front29-record64-glyph">
+     <circle cx="7.5" cy="7.5" r="3.1" style="fill:#ffffff;stroke:none;stroke-width:0" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

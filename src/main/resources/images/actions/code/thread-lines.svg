@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/thread-lines.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.4900" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 21.234 4.963 C 20.223 4.963 19.521 5.606 19.126 6.171 C 18.73 6.736 18.564 7.299 18.564 7.299 A 0.587 0.587 0 0 0 18.956 8.03 A 0.587 0.587 0 0 0 19.687 7.635 C 19.687 7.635 19.811 7.238 20.086 6.845 C 20.361 6.452 20.712 6.137 21.234 6.137 C 21.397 6.137 21.585 6.231 21.841 6.496 C 22.097 6.762 22.374 7.167 22.662 7.599 C 22.949 8.03 23.248 8.485 23.615 8.866 C 23.982 9.247 24.465 9.586 25.068 9.586 C 26.992 9.586 27.894 7.729 27.894 7.729 A 0.587 0.587 0 0 0 27.63 6.941 A 0.587 0.587 0 0 0 26.844 7.205 C 26.844 7.205 26.21 8.415 25.068 8.415 C 24.905 8.415 24.717 8.32 24.461 8.055 C 24.205 7.789 23.926 7.381 23.638 6.95 C 23.351 6.519 23.054 6.062 22.687 5.681 C 22.32 5.299 21.837 4.963 21.234 4.963 z M 15.466 6.462 C 14.455 6.462 13.751 7.107 13.355 7.672 C 12.96 8.237 12.794 8.8 12.794 8.8 A 0.587 0.587 0 0 0 13.188 9.528 A 0.587 0.587 0 0 0 13.919 9.134 C 13.919 9.134 14.04 8.739 14.315 8.346 C 14.591 7.953 14.944 7.638 15.466 7.638 C 15.629 7.638 15.817 7.73 16.073 7.995 C 16.329 8.261 16.606 8.669 16.894 9.1 C 17.181 9.531 17.478 9.986 17.845 10.367 C 18.212 10.748 18.697 11.087 19.3 11.087 C 21.224 11.087 22.123 9.228 22.123 9.228 A 0.587 0.587 0 0 0 21.862 8.442 A 0.587 0.587 0 0 0 21.074 8.706 C 21.074 8.706 20.442 9.913 19.3 9.913 C 19.137 9.913 18.946 9.819 18.69 9.554 C 18.434 9.288 18.157 8.88 17.87 8.449 C 17.582 8.018 17.286 7.563 16.919 7.182 C 16.552 6.8 16.069 6.462 15.466 6.462 z " transform="translate(6.6136,3.7500) scale(0.85227,0.85227) translate(-7.7867,-8.0000) translate(-12.567709) translate(0,-0.025)" />
+  </clipPath>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="7" y="7" width="8" height="2" style="fill:#000000" />
+    <rect x="7" y="10" width="8" height="2" style="fill:#000000" />
+    <rect x="7" y="13" width="8" height="2" style="fill:#000000" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-thread">
+   <g transform="translate(6.6136,3.7500) scale(0.85227,0.85227) translate(-7.7867,-8.0000)">
+    <g transform="translate(-12.567709)" id="back6-thread27-layer1">
+     <g id="back6-thread27-g352" transform="translate(0,-0.025)">
+      <path style="fill:none;stroke:#003399;stroke-width:1.1733;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 13.356953,8.966667 c 0,0 0.575,-1.916667 2.108334,-1.916667 1.533333,0 2.3,3.45 3.833333,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="back6-thread27-path470" />
+      <path style="fill:none;stroke:#ff3300;stroke-width:1.1733;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1" d="m 19.126042,7.466667 c 0,0 0.575,-1.916667 2.108333,-1.916667 1.533334,0 2.3,3.45 3.833334,3.45 1.533333,0 2.3,-1.533333 2.3,-1.533333" id="back6-thread27-path470-6" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 7 7 L 7 9 L 15 9 L 15 7 L 7 7 z M 7 10 L 7 12 L 15 12 L 15 10 L 7 10 z M 7 13 L 7 15 L 15 15 L 15 13 L 7 13 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front7-lines">
+   <rect x="7" y="7" width="8" height="2" style="fill:#ff9900" />
+   <rect x="7" y="10" width="8" height="2" style="fill:#ff9900" />
+   <rect x="7" y="13" width="8" height="2" style="fill:#ff9900" />
+  </g>
+ </g>
+</svg>

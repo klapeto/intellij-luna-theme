@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1718 icons for 8398 IDE paths. The number of D designs is an upper limit: many
+Already done: 1736 icons for 8440 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -248,7 +248,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D108 (done) | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
 | D109 (done) | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
 | D110 (done) | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
-| D111 | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
+| D111 (done) | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
 | D112 | Android Studio: Gemini (1 of 2) | 28 | 31 |
 | D113 | Android Studio: Gemini (2 of 2) | 28 | 30 |
 | D114 | Android Studio: other icons | 18 | 20 |
@@ -4538,47 +4538,47 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D111: Android Studio: profiler, inspectors, logs and tests (2 of 2)
 
-- [ ] `/studio/icons/profiler/events/allocation-tracking-full.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/allocation-tracking-none.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/allocation-tracking-sampled.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/back-button.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/garbage-event.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/gps.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/keyboard-event.svg` (22×22)
-- [ ] `/studio/icons/profiler/events/rotate-event.svg` (22×22)
-- [ ] `/studio/icons/profiler/memoryleakstask/leak-maybe.svg`
-- [ ] `/studio/icons/profiler/memoryleakstask/leak-no.svg`
-- [ ] `/studio/icons/profiler/memoryleakstask/leak-yes.svg`
-- [ ] `/studio/icons/profiler/overlays/array-stack.svg`
-- [ ] `/studio/icons/profiler/overlays/class-stack.svg`
-- [ ] `/studio/icons/profiler/overlays/field-stack.svg`
-- [ ] `/studio/icons/profiler/overlays/interface-stack.svg`
-- [ ] `/studio/icons/profiler/overlays/method-stack.svg`
-- [ ] `/studio/icons/profiler/overlays/package-stack.svg`
-- [ ] `/studio/icons/profiler/overlays/thread-suspended-stack.svg`
-- [ ] `/studio/icons/profiler/sessions/allocations.svg`
-- [ ] `/studio/icons/profiler/sessions/heap.svg`; also: `/studio/icons/profiler/toolbar/heap-dump.svg`
-- [ ] `/studio/icons/profiler/tasks/app-startup-insights.svg`
-- [ ] `/studio/icons/profiler/tasks/callstack-sample.svg`
-- [ ] `/studio/icons/profiler/tasks/find-memory-leaks.svg`
-- [ ] `/studio/icons/profiler/tasks/heap-dump.svg`
-- [ ] `/studio/icons/profiler/tasks/improve-energy-use.svg`
-- [ ] `/studio/icons/profiler/tasks/java-kotlin-allocations.svg`
-- [ ] `/studio/icons/profiler/tasks/java-kotlin-method-trace.svg`
-- [ ] `/studio/icons/profiler/tasks/live-view.svg`
-- [ ] `/studio/icons/profiler/tasks/native-allocations.svg`
-- [ ] `/studio/icons/profiler/tasks/reduce-jank.svg`
-- [ ] `/studio/icons/profiler/tasks/system-trace.svg`
-- [ ] `/studio/icons/profiler/tasks/view-power-consumption.svg`
-- [ ] `/studio/icons/profiler/toolbar/capture-clock.svg`
-- [ ] `/studio/icons/profiler/toolbar/expand-session.svg`
-- [ ] `/studio/icons/profiler/toolbar/force-garbage-collection.svg`
-- [ ] `/studio/icons/profiler/toolbar/pause-live.svg`
-- [ ] `/studio/icons/profiler/toolbar/select-entire-range.svg`
-- [ ] `/studio/icons/test/record-espresso-test.svg`
-- [ ] `/studio/icons/test/rich-test-result-error.svg`
-- [ ] `/studio/icons/test/rich-test-result-failed.svg`
-- [ ] `/studio/icons/test/rich-test-result-passed.svg`
+- [x] `/studio/icons/profiler/events/allocation-tracking-full.svg` (22×22)
+- [x] `/studio/icons/profiler/events/allocation-tracking-none.svg` (22×22)
+- [x] `/studio/icons/profiler/events/allocation-tracking-sampled.svg` (22×22)
+- [x] `/studio/icons/profiler/events/back-button.svg` (22×22)
+- [x] `/studio/icons/profiler/events/garbage-event.svg` (22×22)
+- [x] `/studio/icons/profiler/events/gps.svg` (22×22)
+- [x] `/studio/icons/profiler/events/keyboard-event.svg` (22×22)
+- [x] `/studio/icons/profiler/events/rotate-event.svg` (22×22)
+- [x] `/studio/icons/profiler/memoryleakstask/leak-maybe.svg`
+- [x] `/studio/icons/profiler/memoryleakstask/leak-no.svg`
+- [x] `/studio/icons/profiler/memoryleakstask/leak-yes.svg`
+- [x] `/studio/icons/profiler/overlays/array-stack.svg`
+- [x] `/studio/icons/profiler/overlays/class-stack.svg`
+- [x] `/studio/icons/profiler/overlays/field-stack.svg`
+- [x] `/studio/icons/profiler/overlays/interface-stack.svg`
+- [x] `/studio/icons/profiler/overlays/method-stack.svg`
+- [x] `/studio/icons/profiler/overlays/package-stack.svg`
+- [x] `/studio/icons/profiler/overlays/thread-suspended-stack.svg`
+- [x] `/studio/icons/profiler/sessions/allocations.svg`
+- [x] `/studio/icons/profiler/sessions/heap.svg`; also: `/studio/icons/profiler/toolbar/heap-dump.svg`
+- [x] `/studio/icons/profiler/tasks/app-startup-insights.svg`
+- [x] `/studio/icons/profiler/tasks/callstack-sample.svg`
+- [x] `/studio/icons/profiler/tasks/find-memory-leaks.svg`
+- [x] `/studio/icons/profiler/tasks/heap-dump.svg`
+- [x] `/studio/icons/profiler/tasks/improve-energy-use.svg`
+- [x] `/studio/icons/profiler/tasks/java-kotlin-allocations.svg`
+- [x] `/studio/icons/profiler/tasks/java-kotlin-method-trace.svg`
+- [x] `/studio/icons/profiler/tasks/live-view.svg`
+- [x] `/studio/icons/profiler/tasks/native-allocations.svg`
+- [x] `/studio/icons/profiler/tasks/reduce-jank.svg`
+- [x] `/studio/icons/profiler/tasks/system-trace.svg`
+- [x] `/studio/icons/profiler/tasks/view-power-consumption.svg`
+- [x] `/studio/icons/profiler/toolbar/capture-clock.svg`
+- [x] `/studio/icons/profiler/toolbar/expand-session.svg`
+- [x] `/studio/icons/profiler/toolbar/force-garbage-collection.svg`
+- [x] `/studio/icons/profiler/toolbar/pause-live.svg`
+- [x] `/studio/icons/profiler/toolbar/select-entire-range.svg`
+- [x] `/studio/icons/test/record-espresso-test.svg`
+- [x] `/studio/icons/test/rich-test-result-error.svg`
+- [x] `/studio/icons/test/rich-test-result-failed.svg`
+- [x] `/studio/icons/test/rich-test-result-passed.svg`
 
 ## D112: Android Studio: Gemini (1 of 2)
 
