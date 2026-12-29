@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: size-exception: overlay badge, circles the edge of the icon below -->
+<!-- Source: KDE-plasma-luna icons-svg/status/process/process-ball-green-5.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <radialGradient id="ball13-a" gradientUnits="objectBoundingBox" cx=".35" cy=".3" r=".75">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".3" stop-color="#6dc36d" />
+   <stop offset=".75" stop-color="#1fa31f" />
+   <stop offset="1" stop-color="#1fa31f" />
+  </radialGradient>
+ </defs>
+ <g id="ball">
+  <g id="ball13-ball">
+   <circle cx="3.5" cy="11.5" r="1.85" style="fill:url(#ball13-a);stroke:#ffffff;stroke-width:0.50" />
+  </g>
+ </g>
+</svg>

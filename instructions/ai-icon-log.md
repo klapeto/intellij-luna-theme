@@ -285,6 +285,35 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D131, the moving rings of ReSharper's analysis icon: 16 icons, 32 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D131", a batch
+- **New designs, 16, in `status/process/`:** `process-ball-blue-1` to `-8`, `process-ball-green-1` to `-8`, made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`.
+- **Concept:** the IDE's frames are pieces of a ring that ReSharper seems to lay over its "analysing" icon. Here one glossy ball circles clockwise in 8 steps; frame 8 is at the top, as in the IDE. The white rim keeps it visible.
+- **Choices:** blue, the colour of `process-working`, for loading, errors and warnings: a red or yellow ball can't be seen on our red and yellow signs, and the sign below shows the state. Green for "no errors", where only an hourglass lies below.
+- **Shadows:** none, as for other small marks; with one the ball was darker on every icon it was tried on.
+- **Mapped:**
+  - `status/process/process-ball-blue-1`: `/resharper/SolutionAnalysis/AnimationErrors1.svg`, `/resharper/SolutionAnalysis/AnimationLoading1.svg`, `/resharper/SolutionAnalysis/AnimationWarnings1.svg`
+  - `status/process/process-ball-blue-2`: `/resharper/SolutionAnalysis/AnimationErrors2.svg`, `/resharper/SolutionAnalysis/AnimationLoading2.svg`, `/resharper/SolutionAnalysis/AnimationWarnings2.svg`
+  - `status/process/process-ball-blue-3`: `/resharper/SolutionAnalysis/AnimationErrors3.svg`, `/resharper/SolutionAnalysis/AnimationLoading3.svg`, `/resharper/SolutionAnalysis/AnimationWarnings3.svg`
+  - `status/process/process-ball-blue-4`: `/resharper/SolutionAnalysis/AnimationErrors4.svg`, `/resharper/SolutionAnalysis/AnimationLoading4.svg`, `/resharper/SolutionAnalysis/AnimationWarnings4.svg`
+  - `status/process/process-ball-blue-5`: `/resharper/SolutionAnalysis/AnimationErrors5.svg`, `/resharper/SolutionAnalysis/AnimationLoading5.svg`, `/resharper/SolutionAnalysis/AnimationWarnings5.svg`
+  - `status/process/process-ball-blue-6`: `/resharper/SolutionAnalysis/AnimationErrors6.svg`, `/resharper/SolutionAnalysis/AnimationLoading6.svg`, `/resharper/SolutionAnalysis/AnimationWarnings6.svg`
+  - `status/process/process-ball-blue-7`: `/resharper/SolutionAnalysis/AnimationErrors7.svg`, `/resharper/SolutionAnalysis/AnimationLoading7.svg`, `/resharper/SolutionAnalysis/AnimationWarnings7.svg`
+  - `status/process/process-ball-blue-8`: `/resharper/SolutionAnalysis/AnimationErrors8.svg`, `/resharper/SolutionAnalysis/AnimationLoading8.svg`, `/resharper/SolutionAnalysis/AnimationWarnings8.svg`
+  - `status/process/process-ball-green-1`: `/resharper/SolutionAnalysis/AnimationNoErrors1.svg`
+  - `status/process/process-ball-green-2`: `/resharper/SolutionAnalysis/AnimationNoErrors2.svg`
+  - `status/process/process-ball-green-3`: `/resharper/SolutionAnalysis/AnimationNoErrors3.svg`
+  - `status/process/process-ball-green-4`: `/resharper/SolutionAnalysis/AnimationNoErrors4.svg`
+  - `status/process/process-ball-green-5`: `/resharper/SolutionAnalysis/AnimationNoErrors5.svg`
+  - `status/process/process-ball-green-6`: `/resharper/SolutionAnalysis/AnimationNoErrors6.svg`
+  - `status/process/process-ball-green-7`: `/resharper/SolutionAnalysis/AnimationNoErrors7.svg`
+  - `status/process/process-ball-green-8`: `/resharper/SolutionAnalysis/AnimationNoErrors8.svg`
+- **Deviations:** smaller than 15 px and off the centre, because it is an overlay that must keep its place.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawing at 16 px; all frames laid over `error-hourglass`, `warning-hourglass` and `hourglass` at 16 px; drawn with the SVG engine of the installed Rider; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** whether the IDE lays the frames over the icon was concluded from the pictures, not seen.
+
 ### 2026-12-29 — D130, logos of tools, languages and services (8 of 8): 27 icons, 82 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

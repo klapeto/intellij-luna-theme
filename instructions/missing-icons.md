@@ -22,11 +22,11 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
-| **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
+| **D131 and D132**, D131 done: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2180 icons for 9763 IDE paths. The number of D designs is an upper limit: many
+Already done: 2196 icons for 9795 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -225,7 +225,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D128 (done) | Logos of tools, languages and services (6 of 8) | 42 | 45 |
 | D129 (done) | Logos of tools, languages and services (7 of 8) | 41 | 64 |
 | D130 (done) | Logos of tools, languages and services (8 of 8) | 58 | 82 |
-| D131 | ReSharper: moving rings of the analysis icon | 32 | 32 |
+| D131 (done) | ReSharper: moving rings of the analysis icon | 32 | 32 |
 | D132 | Promotion, surveys, first steps and single icons | 42 | 50 |
 | D133 | Icons of GitHub Actions (1 of 5) | 38 | 38 |
 | D134 | Icons of GitHub Actions (2 of 5) | 39 | 39 |
@@ -5543,38 +5543,38 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D131: ReSharper: moving rings of the analysis icon
 
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationErrors8.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationLoading8.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationNoErrors8.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings1.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings2.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings3.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings4.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings5.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings6.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings7.svg`
-- [ ] `/resharper/SolutionAnalysis/AnimationWarnings8.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors1.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors2.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors3.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors4.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors5.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors6.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors7.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationErrors8.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading1.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading2.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading3.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading4.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading5.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading6.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading7.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationLoading8.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors1.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors2.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors3.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors4.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors5.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors6.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors7.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationNoErrors8.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings1.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings2.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings3.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings4.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings5.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings6.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings7.svg`
+- [x] `/resharper/SolutionAnalysis/AnimationWarnings8.svg`
 
 ## D132: Promotion, surveys, first steps and single icons
 
