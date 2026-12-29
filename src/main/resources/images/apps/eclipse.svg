@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/eclipse.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1427" y="-0.1516" width="1.2854" height="1.3032">
+   <feGaussianBlur stdDeviation="0.8843" />
+  </filter>
+  <linearGradient id="back24-o" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fbcf9a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f7941e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b96f16;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back24-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a6a0c6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3a2c80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2c2160;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-165.555,-230.862) scale(0.32735)">
+     <circle cx="572" cy="775.5" r="63" style="fill:#000000;stroke:#000000;stroke-width:4.22" />
+     <circle cx="583" cy="775.5" r="60.5" style="fill:#000000;stroke:#000000;stroke-width:4.22" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-165.555,-230.862) scale(0.32735)">
+     <circle cx="572" cy="775.5" r="63" style="fill:url(#back24-o);stroke:#8a4d00;stroke-width:4.22" />
+     <circle cx="583" cy="775.5" r="60.5" style="fill:url(#back24-a);stroke:#120a2e;stroke-width:4.22" />
+    </g>
+   </g>
+   <rect x="2" y="5" width="13" height="1" style="fill:#ffffff" />
+   <rect x="2" y="7" width="13" height="1" style="fill:#ffffff" />
+   <rect x="2" y="9" width="13" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D126 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D127 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2046 icons for 9519 IDE paths. The number of D designs is an upper limit: many
+Already done: 2084 icons for 9572 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -220,7 +220,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D124 (done) | Logos of tools, languages and services (2 of 8) | 42 | 75 |
 | D125 (done) | Logos of tools, languages and services (3 of 8) | 41 | 76 |
 | D126 (done) | Logos of tools, languages and services (4 of 8) | 42 | 69 |
-| D127 | Logos of tools, languages and services (5 of 8) | 41 | 53 |
+| D127 (done) | Logos of tools, languages and services (5 of 8) | 41 | 53 |
 | D128 | Logos of tools, languages and services (6 of 8) | 42 | 45 |
 | D129 | Logos of tools, languages and services (7 of 8) | 41 | 64 |
 | D130 | Logos of tools, languages and services (8 of 8) | 58 | 83 |
@@ -5348,47 +5348,47 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D127: Logos of tools, languages and services (5 of 8)
 
-- [ ] `/icons/youtrack.svg`
-- [ ] `/images/intellij/python/black/common/expui/black.svg`
-- [ ] `/images/intellij/python/community/impl/pipenv/common/expui/pipenv.svg`
-- [ ] `/images/intellij/python/pyright/common/expui/basedpyright.svg`
-- [ ] `/images/intellij/python/pyright/common/expui/pyright.svg`
-- [ ] `/images/intellij/python/ruff/common/expui/ruff.svg`
-- [ ] `/images/intellij/python/uv/common/expui/uv.svg`; also: `/images/intellij/python/community/impl/uv/common/expui/uv.svg`, `/icons/com/intellij/python/pyproject/expui/model/preview/uv.svg`
-- [ ] `/images/mavenIgnored.svg`; also: `/images/toolWindowMaven.svg`, `/images/executeMavenGoal.svg`, `/images/expui/build/mavenGoal.svg`, `/images/expui/toolwindow/maven.svg`, `/images/expui/fileTypes/mavenIgnored.svg`, `/images/expui/toolwindow/maven@20x20.svg`
-- [ ] `/modifiers/jetbrains.svg`
-- [ ] `/nodes/cvs_global.svg`
-- [ ] `/nodes/cvs_roots.svg`
-- [ ] `/expui/nodes/folderGithub.svg`
-- [ ] `/org/jetbrains/plugins/cucumber/icons/cucumber.svg`; also: `/org/jetbrains/plugins/cucumber/icons/newui/cucumber.svg`
-- [ ] `/org/jetbrains/plugins/github/githubWarning.svg`
-- [ ] `/org/jetbrains/plugins/gitlab/gitLabToolWindow.svg` (13×13); also: `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow@20x20.svg`
-- [ ] `/org/jetbrains/plugins/gitlab/gitLabWarning.svg`
-- [ ] `/providers/activeMQ.svg`
-- [ ] `/providers/amazonWebServices.svg`
-- [ ] `/providers/apache.svg`
-- [ ] `/providers/apacheDerby.svg`
-- [ ] `/providers/apacheIgnite.svg`
-- [ ] `/providers/apachePhoenix.svg`
-- [ ] `/providers/athena.svg`
-- [ ] `/providers/aws.svg`
-- [ ] `/providers/bigQuery.svg`
-- [ ] `/providers/cassandra.svg`
-- [ ] `/providers/clickHouse.svg`
-- [ ] `/providers/cockroachDB.svg`
-- [ ] `/providers/couchbase.svg`
-- [ ] `/providers/databricks.svg`
-- [ ] `/providers/DB2.svg`
-- [ ] `/providers/denodo.svg`
-- [ ] `/providers/documentDB.svg`
-- [ ] `/providers/duckDB.svg`
-- [ ] `/providers/dynamoDB.svg`
-- [ ] `/providers/eclipse.svg`; also: `/expui/fileTypes/eclipse.svg`
-- [ ] `/providers/elasticsearch.svg`
-- [ ] `/providers/exasol.svg`
-- [ ] `/providers/firebird.svg`
-- [ ] `/providers/gaussDB.svg`
-- [ ] `/providers/geminiDb.svg`
+- [x] `/icons/youtrack.svg`
+- [x] `/images/intellij/python/black/common/expui/black.svg`
+- [x] `/images/intellij/python/community/impl/pipenv/common/expui/pipenv.svg`
+- [x] `/images/intellij/python/pyright/common/expui/basedpyright.svg`
+- [x] `/images/intellij/python/pyright/common/expui/pyright.svg`
+- [x] `/images/intellij/python/ruff/common/expui/ruff.svg`
+- [x] `/images/intellij/python/uv/common/expui/uv.svg`; also: `/images/intellij/python/community/impl/uv/common/expui/uv.svg`, `/icons/com/intellij/python/pyproject/expui/model/preview/uv.svg`
+- [x] `/images/mavenIgnored.svg`; also: `/images/toolWindowMaven.svg`, `/images/executeMavenGoal.svg`, `/images/expui/build/mavenGoal.svg`, `/images/expui/toolwindow/maven.svg`, `/images/expui/fileTypes/mavenIgnored.svg`, `/images/expui/toolwindow/maven@20x20.svg`
+- [x] `/modifiers/jetbrains.svg`
+- [x] `/nodes/cvs_global.svg`
+- [x] `/nodes/cvs_roots.svg`
+- [x] `/expui/nodes/folderGithub.svg`
+- [x] `/org/jetbrains/plugins/cucumber/icons/cucumber.svg`; also: `/org/jetbrains/plugins/cucumber/icons/newui/cucumber.svg`
+- [x] `/org/jetbrains/plugins/github/githubWarning.svg`
+- [x] `/org/jetbrains/plugins/gitlab/gitLabToolWindow.svg` (13×13); also: `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow@20x20.svg`
+- [x] `/org/jetbrains/plugins/gitlab/gitLabWarning.svg`
+- [x] `/providers/activeMQ.svg`
+- [x] `/providers/amazonWebServices.svg`
+- [x] `/providers/apache.svg`
+- [x] `/providers/apacheDerby.svg`
+- [x] `/providers/apacheIgnite.svg`
+- [x] `/providers/apachePhoenix.svg`
+- [x] `/providers/athena.svg`
+- [x] `/providers/aws.svg`
+- [x] `/providers/bigQuery.svg`
+- [x] `/providers/cassandra.svg`
+- [x] `/providers/clickHouse.svg`
+- [x] `/providers/cockroachDB.svg`
+- [x] `/providers/couchbase.svg`
+- [x] `/providers/databricks.svg`
+- [x] `/providers/DB2.svg`
+- [x] `/providers/denodo.svg`
+- [x] `/providers/documentDB.svg`
+- [x] `/providers/duckDB.svg`
+- [x] `/providers/dynamoDB.svg`
+- [x] `/providers/eclipse.svg`; also: `/expui/fileTypes/eclipse.svg`
+- [x] `/providers/elasticsearch.svg`
+- [x] `/providers/exasol.svg`
+- [x] `/providers/firebird.svg`
+- [x] `/providers/gaussDB.svg`
+- [x] `/providers/geminiDb.svg`
 
 ## D128: Logos of tools, languages and services (6 of 8)
 

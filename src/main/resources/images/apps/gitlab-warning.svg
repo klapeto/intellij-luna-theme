@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/gitlab-warning.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back32-logo15-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9e80;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#eb4b2b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c9330f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-logo15-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb380;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#fc6d26;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e05a14;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-logo15-c" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#fca326;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 8.578 1.234 C 8.057 1.263 7.577 1.55 7.164 1.964 A 0.613 0.613 0 0 0 7.031 2.176 L 0.639 18.351 L 0.626 18.378 A 0.613 0.613 0 0 0 0.613 18.417 A 0.613 0.613 0 0 0 0.613 18.431 C 0.61 18.442 0.603 18.453 0.6 18.464 C -0.634 22.751 0.393 26.474 3.6 29.263 A 0.613 0.613 0 0 0 3.626 29.289 L 14.79 37.758 A 0.613 0.613 0 0 0 15.016 38.176 L 22.615 44.276 A 0.613 0.613 0 0 0 23.385 44.276 L 30.985 38.176 A 0.613 0.613 0 0 0 31.211 37.758 L 42.368 29.289 A 0.613 0.613 0 0 0 42.401 29.263 C 45.608 26.474 46.635 22.751 45.401 18.464 C 45.398 18.453 45.391 18.442 45.388 18.431 A 0.613 0.613 0 0 0 45.388 18.417 A 0.613 0.613 0 0 0 45.368 18.378 L 45.361 18.351 A 0.613 0.613 0 0 0 45.322 18.271 L 38.97 2.176 A 0.613 0.613 0 0 0 38.837 1.964 C 38.365 1.491 37.805 1.185 37.198 1.24 C 36.591 1.295 36.095 1.695 35.704 2.242 A 0.613 0.613 0 0 0 35.631 2.382 L 30.978 14.389 L 15.022 14.389 L 10.37 2.382 A 0.613 0.613 0 0 0 10.297 2.242 C 9.906 1.695 9.41 1.295 8.803 1.24 C 8.727 1.233 8.652 1.229 8.578 1.234 z " transform="translate(6.7500,6.3529) scale(0.90241,0.90241) translate(-7.5067,-7.4400) scale(0.32609)" />
+  </clipPath>
+  <linearGradient id="front33-warning12-linearGradient993">
+   <stop id="front33-warning12-stop989" offset="0" style="stop-color:#ffd202;stop-opacity:1" />
+   <stop id="front33-warning12-stop991" offset="1" style="stop-color:#fff801;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front33-warning12-linearGradient987">
+   <stop style="stop-color:#9886ba;stop-opacity:1" offset="0" id="front33-warning12-stop981" />
+   <stop id="front33-warning12-stop983" offset="0.5" style="stop-color:#1b053a;stop-opacity:1" />
+   <stop style="stop-color:#010001;stop-opacity:1" offset="1" id="front33-warning12-stop985" />
+  </linearGradient>
+  <linearGradient id="front33-warning12-linearGradient965">
+   <stop id="front33-warning12-stop961" offset="0" style="stop-color:#fff3ff;stop-opacity:1" />
+   <stop style="stop-color:#190439;stop-opacity:1" offset="0.5" id="front33-warning12-stop969" />
+   <stop id="front33-warning12-stop963" offset="1" style="stop-color:#010001;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front33-warning12-linearGradient913">
+   <stop id="front33-warning12-stop909" offset="0" style="stop-color:#dab000;stop-opacity:1" />
+   <stop id="front33-warning12-stop911" offset="1" style="stop-color:#f7f700;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(-3.038287)" gradientUnits="userSpaceOnUse" y2="1" x2="-56.432289" y1="44" x1="-56.432289" id="front33-warning12-linearGradient915" xlink:href="#front33-warning12-linearGradient913" />
+  <radialGradient gradientTransform="matrix(1.1619337,-1.1619337,1.1619337,1.1619337,-36.509791,-73.308192)" gradientUnits="userSpaceOnUse" r="3.4962177" fy="39.448181" fx="-57.593822" cy="39.448181" cx="-57.593822" id="front33-warning12-radialGradient967" xlink:href="#front33-warning12-linearGradient965" />
+  <radialGradient gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,3.653654,0,-60.369535)" r="3.5" fy="23.439772" fx="-58.816338" cy="23.439772" cx="-58.816338" id="front33-warning12-radialGradient979" xlink:href="#front33-warning12-linearGradient987" />
+  <linearGradient gradientUnits="userSpaceOnUse" y2="10.5" x2="-62.432289" y1="40" x1="-62.932289" id="front33-warning12-linearGradient995" xlink:href="#front33-warning12-linearGradient993" />
+  <filter height="1.0955434" y="-0.04777169" width="1.096461" x="-0.048230505" id="front33-warning12-filter997" style="color-interpolation-filters:sRGB">
+   <feGaussianBlur id="front33-warning12-feGaussianBlur999" stdDeviation="0.66069923" />
+  </filter>
+  <filter height="1.0806152" y="-0.040307618" width="1.0978165" x="-0.048908265" id="front33-warning12-filter1001" style="color-interpolation-filters:sRGB">
+   <feGaussianBlur id="front33-warning12-feGaussianBlur1003" stdDeviation="0.65249604" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.7500,6.3529) scale(0.90241,0.90241) translate(-7.5067,-7.4400)">
+     <g>
+      <g transform="scale(0.32609)">
+       <path d="M1.2 18.6 C8 19.4 15 23.4 23 30.6 L15.6 37.6 L4 28.8 Q-.6 24.8 1.2 18.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M44.8 18.6 C38 19.4 31 23.4 23 30.6 L30.4 37.6 L42 28.8 Q46.6 24.8 44.8 18.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M23 30.6 L30.6 37.7 L23 43.8 L15.4 37.7 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M7.6 2.4 Q8.8 1.2 9.8 2.6 L14.6 15 H31.4 L36.2 2.6 Q37.2 1.2 38.4 2.4 L44.8 18.6 C38 19.4 31 23.4 23 30.6 C15 23.4 8 19.4 1.2 18.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.1348,11.0000) scale(0.17730,0.17730) translate(-23.8000,-22.5600)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(1.0128633,0,0,1.0128633,96.321902,-0.24691986)">
+       <path d="m -59.512896,0.25 c -1.434593,0.016284 -2.73419,0.8495727 -3.347657,2.1464844 l -17.5,36.9999996 c -1.176437,2.488033 0.638479,5.353634 3.390625,5.353516 h 35.5 c 2.769292,-0.0012 4.582262,-2.900233 3.371094,-5.390625 l -18,-37 C -56.733301,1.0553001 -58.062758,0.23389601 -59.512896,0.25 Z" style="fill:#000000;stroke-width:7.5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none;fill-rule:nonzero" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back32-logo">
+   <g transform="translate(6.7500,6.3529) scale(0.90241,0.90241) translate(-7.5067,-7.4400)">
+    <g id="back32-logo15-logo">
+     <g transform="scale(0.32609)">
+      <path d="M1.2 18.6 C8 19.4 15 23.4 23 30.6 L15.6 37.6 L4 28.8 Q-.6 24.8 1.2 18.6 z" style="fill:url(#back32-logo15-b);stroke:#801a00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M44.8 18.6 C38 19.4 31 23.4 23 30.6 L30.4 37.6 L42 28.8 Q46.6 24.8 44.8 18.6 z" style="fill:url(#back32-logo15-b);stroke:#801a00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M23 30.6 L30.6 37.7 L23 43.8 L15.4 37.7 z" style="fill:url(#back32-logo15-c);stroke:#994d00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M7.6 2.4 Q8.8 1.2 9.8 2.6 L14.6 15 H31.4 L36.2 2.6 Q37.2 1.2 38.4 2.4 L44.8 18.6 C38 19.4 31 23.4 23 30.6 C15 23.4 8 19.4 1.2 18.6 z" style="fill:url(#back32-logo15-a);stroke:#801a00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M -59.508 0.254 C -60.943 0.27 -62.245 1.1 -62.858 2.397 L -80.358 39.397 C -81.534 41.885 -79.727 44.748 -76.975 44.748 L -41.465 44.748 C -38.696 44.747 -36.882 41.855 -38.093 39.364 L -56.104 2.364 C -56.739 1.06 -58.058 0.238 -59.508 0.254 z " transform="translate(-0.5,0.4) translate(11.1348,11.0000) scale(0.17730,0.17730) translate(-23.8000,-22.5600) translate(-12.567709) matrix(1.0128633,0,0,1.0128633,96.321902,-0.24691986)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front33-warning">
+   <g transform="translate(11.1348,11.0000) scale(0.17730,0.17730) translate(-23.8000,-22.5600)">
+    <g transform="translate(-12.567709)" id="front33-warning12-layer1">
+     <g transform="matrix(1.0128633,0,0,1.0128633,96.321902,-0.24691986)" id="front33-warning12-g1018">
+      <path style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:url(#front33-warning12-linearGradient915);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:7.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1" d="m -59.512896,0.25 c -1.434593,0.016284 -2.73419,0.8495727 -3.347657,2.1464844 l -17.5,36.9999996 c -1.176437,2.488033 0.638479,5.353634 3.390625,5.353516 h 35.5 c 2.769292,-0.0012 4.582262,-2.900233 3.371094,-5.390625 l -18,-37 C -56.733301,1.0553001 -58.062758,0.23389601 -59.512896,0.25 Z" id="front33-warning12-path907" />
+      <path id="front33-warning12-path917" d="m -59.470578,0.90018611 c 0,0 -1.972099,4.45188079 -2.422507,5.40407269 l -12.84849,30.2651922 c -0.863739,1.826713 -0.7194,2.660135 1.301224,2.660049 l 28.340721,0.521667 c 2.033213,-8.81e-4 2.275824,-1.380517 1.386586,-3.208961 L -56.928634,6.2770131 C -57.39446,5.319562 -59.470578,0.90018611 -59.470578,0.90018611 Z" style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#ffff5c;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5.5065;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#front33-warning12-filter1001);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1" />
+      <path style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:url(#front33-warning12-linearGradient995);fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:5.5065;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;filter:url(#front33-warning12-filter997);color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000;stop-opacity:1" d="m -59.470578,7.308384 c 0,0 -1.972099,4.26667 -2.422507,5.218862 l -13.775767,26.253951 c -0.863739,1.826713 1.396048,1.718889 3.416672,1.718803 h 26.06408 c 2.033213,-8.81e-4 3.866034,-0.170419 2.976796,-1.998863 L -56.928634,12.5 c -0.465826,-0.957451 -2.541944,-5.191616 -2.541944,-5.191616 z" id="front33-warning12-path921" />
+      <path style="opacity:1;fill:url(#front33-warning12-radialGradient979);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -62.970578,16.5 c 0,-6 7,-6 7,0 0,4 -3.5,16 -3.5,16 0,0 -3.5,-12 -3.5,-16 z" id="front33-warning12-path949" />
+      <circle style="opacity:1;fill:url(#front33-warning12-radialGradient967);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="front33-warning12-path951" cx="-59.474361" cy="37.389847" r="3.4962177" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

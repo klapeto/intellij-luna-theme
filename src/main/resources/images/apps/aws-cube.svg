@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/aws-cube.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back8-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#fff2d9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc73;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back8-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fbdba8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f7b03e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b9842e;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back8-c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eecc98;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d98d1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a36a14;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-410.457,-127.737) scale(0.35055)">
+     <path d="M1236 367 L1298 394 L1236 421 L1175 394 z" style="fill:#000000;stroke:#000000;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1173 402 L1232 430 L1232 493 L1173 463 z" style="fill:#000000;stroke:#000000;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1300 402 L1240 430 L1240 493 L1300 463 z" style="fill:#000000;stroke:#000000;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back8-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-410.457,-127.737) scale(0.35055)">
+     <path d="M1236 367 L1298 394 L1236 421 L1175 394 z" style="fill:url(#back8-a);stroke:#73470a;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1173 402 L1232 430 L1232 493 L1173 463 z" style="fill:url(#back8-b);stroke:#73470a;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1300 402 L1240 430 L1240 493 L1300 463 z" style="fill:url(#back8-c);stroke:#73470a;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

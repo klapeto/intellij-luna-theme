@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/elasticsearch.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back25-y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fae198;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f4bd19;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b78e13;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back25-t" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a7e2dc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3cbeb1;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2d8e85;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back25-p" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f5accb;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e9478b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#af3568;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back25-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a0abcd;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2c458f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#21346b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back25-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#97bab2;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#176655;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#114c40;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back25-l" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cee6a8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#93c83e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#6e962e;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-234.666,-247.871) scale(0.34749)">
+     <ellipse cx="754" cy="749" rx="35" ry="33" transform="rotate(0 754 749)" style="fill:#000000;stroke:#000000;stroke-width:3.09" />
+     <ellipse cx="728" cy="810" rx="33" ry="33" transform="rotate(0 728 810)" style="fill:#000000;stroke:#000000;stroke-width:3.09" />
+     <ellipse cx="706" cy="741" rx="14" ry="14" transform="rotate(0 706 741)" style="fill:#000000;stroke:#000000;stroke-width:3.09" />
+     <ellipse cx="698" cy="776" rx="20" ry="21" transform="rotate(0 698 776)" style="fill:#000000;stroke:#000000;stroke-width:3.09" />
+     <ellipse cx="784" cy="783" rx="21" ry="21" transform="rotate(0 784 783)" style="fill:#000000;stroke:#000000;stroke-width:3.09" />
+     <ellipse cx="774" cy="818" rx="13" ry="14" transform="rotate(0 774 818)" style="fill:#000000;stroke:#000000;stroke-width:3.09" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back25-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-234.666,-247.871) scale(0.34749)">
+     <ellipse cx="754" cy="749" rx="35" ry="33" transform="rotate(0 754 749)" style="fill:url(#back25-y);stroke:#7a5e0c;stroke-width:3.09" />
+     <ellipse cx="728" cy="810" rx="33" ry="33" transform="rotate(0 728 810)" style="fill:url(#back25-t);stroke:#1e5f58;stroke-width:3.09" />
+     <ellipse cx="706" cy="741" rx="14" ry="14" transform="rotate(0 706 741)" style="fill:url(#back25-p);stroke:#742446;stroke-width:3.09" />
+     <ellipse cx="698" cy="776" rx="20" ry="21" transform="rotate(0 698 776)" style="fill:url(#back25-b);stroke:#162248;stroke-width:3.09" />
+     <ellipse cx="784" cy="783" rx="21" ry="21" transform="rotate(0 784 783)" style="fill:url(#back25-g);stroke:#0c332a;stroke-width:3.09" />
+     <ellipse cx="774" cy="818" rx="13" ry="14" transform="rotate(0 774 818)" style="fill:url(#back25-l);stroke:#4a641f;stroke-width:3.09" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

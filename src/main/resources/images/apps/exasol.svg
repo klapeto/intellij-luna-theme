@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/exasol.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back26-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b4d8bc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#59a869;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#437e4f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back26-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c0c0c0;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#565656;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-275.944,-235.546) scale(0.32978)">
+     <path d="M839 721 L883 721 L927 784 L883 847 L839 847 L882 784 z" style="fill:#000000;stroke:#000000;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M933 721 L974 721 L931 778 L911 751 z" style="fill:#000000;stroke:#000000;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M931 790 L974 847 L933 847 L911 818 z" style="fill:#000000;stroke:#000000;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back26-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-275.944,-235.546) scale(0.32978)">
+     <path d="M839 721 L883 721 L927 784 L883 847 L839 847 L882 784 z" style="fill:url(#back26-a);stroke:#1a4d2b;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M933 721 L974 721 L931 778 L911 751 z" style="fill:url(#back26-b);stroke:#262626;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M931 790 L974 847 L933 847 L911 818 z" style="fill:url(#back26-b);stroke:#262626;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/ruff.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1837" y="-0.1225" width="1.3675" height="1.2450">
+   <feGaussianBlur stdDeviation="0.7656" />
+  </filter>
+  <linearGradient id="back36-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d6e491;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a3c20a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a9208;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M5 0 L5 1 L5 1 L5 2 L4 2 L4 3 L4 3 L4 4 L3 4 L3 5 L3 5 L3 6 L2 6 L2 7 L2 7 L2 8 L6 8 L6 9 L6 9 L6 10 L5 10 L5 11 L5 11 L5 12 L4 12 L4 13 L4 13 L4 14 L4 14 L4 15 L6 15 L6 14 L6 14 L6 13 L7 13 L7 12 L8 12 L8 11 L9 11 L9 10 L9 10 L9 9 L10 9 L10 8 L10 8 L10 7 L11 7 L11 6 L11 6 L11 5 L9 5 L9 4 L10 4 L10 3 L11 3 L11 2 L12 2 L12 1 L12 1 L12 0 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back36-logo">
+   <path d="M5 0 L5 1 L5 1 L5 2 L4 2 L4 3 L4 3 L4 4 L3 4 L3 5 L3 5 L3 6 L2 6 L2 7 L2 7 L2 8 L6 8 L6 9 L6 9 L6 10 L5 10 L5 11 L5 11 L5 12 L4 12 L4 13 L4 13 L4 14 L4 14 L4 15 L6 15 L6 14 L6 14 L6 13 L7 13 L7 12 L8 12 L8 11 L9 11 L9 10 L9 10 L9 9 L10 9 L10 8 L10 8 L10 7 L11 7 L11 6 L11 6 L11 5 L9 5 L9 4 L10 4 L10 3 L11 3 L11 2 L12 2 L12 1 L12 1 L12 0 z" style="fill:url(#back36-a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

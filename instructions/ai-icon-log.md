@@ -285,6 +285,61 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D127, logos of tools, languages and services (5 of 8): 38 icons, 53 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D127", a batch
+- **New designs, 37, 36 in `apps/` and `places/folder-github`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `activemq`, `amazon-athena`, `apache`, `apache-derby`, `apache-ignite`, `apache-phoenix`, `aws`, `aws-cube`, `basedpyright`, `bigquery`, `cassandra`, `clickhouse`, `cockroachdb`, `couchbase`, `cucumber`, `cvs`, `cvs-roots`, `databricks`, `db2`, `denodo`, `documentdb`, `duckdb`, `dynamodb`, `eclipse`, `elasticsearch`, `exasol`, `firebird`, `gaussdb`, `geminidb`, `github-warning`, `gitlab-warning`, `pyright`, `python-black`, `ruff`, `uv`, `youtrack`.
+- **Corner mark, 1:** `emblems/jetbrains-mark`, the black tile of `apps/jetbrains-off`, at the lower right like the IDE's, drawn on whole pixels.
+- **From this repository:** `apps/maven`, `apps/gitlab`, `objects/gift` (the logo of Pipenv is a gift).
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `cockroachdb`, `databricks`, `gaussdb`, `geminidb` (lines), `aws` (flat letters), `clickhouse`, `basedpyright` (flat bars and tiles). Internal ones at the lower left of the warning signs and of the GitHub ball on the folder.
+- **Choices:** `mavenIgnored`, grey in the IDE, and the Maven tool window use the full Maven logo, the GitLab tool window the full GitLab logo. `providers/aws` is the box (`aws-cube`), `amazonWebServices` the word (`aws`). CVS keeps the fish of the IDE. At 16 px `python-black` shows only the B, `activemq` has no lines between its dots.
+- **Mapped:**
+  - `apps/activemq`: `/providers/activeMQ.svg`
+  - `apps/amazon-athena`: `/providers/athena.svg`
+  - `apps/apache`: `/providers/apache.svg`
+  - `apps/apache-derby`: `/providers/apacheDerby.svg`
+  - `apps/apache-ignite`: `/providers/apacheIgnite.svg`
+  - `apps/apache-phoenix`: `/providers/apachePhoenix.svg`
+  - `apps/aws`: `/providers/amazonWebServices.svg`
+  - `apps/aws-cube`: `/providers/aws.svg`
+  - `apps/basedpyright`: `/images/intellij/python/pyright/common/expui/basedpyright.svg`
+  - `apps/bigquery`: `/providers/bigQuery.svg`
+  - `apps/cassandra`: `/providers/cassandra.svg`
+  - `apps/clickhouse`: `/providers/clickHouse.svg`
+  - `apps/cockroachdb`: `/providers/cockroachDB.svg`
+  - `apps/couchbase`: `/providers/couchbase.svg`
+  - `apps/cucumber`: `/org/jetbrains/plugins/cucumber/icons/cucumber.svg`, `/org/jetbrains/plugins/cucumber/icons/newui/cucumber.svg`
+  - `apps/cvs`: `/nodes/cvs_global.svg`
+  - `apps/cvs-roots`: `/nodes/cvs_roots.svg`
+  - `apps/databricks`: `/providers/databricks.svg`
+  - `apps/db2`: `/providers/DB2.svg`
+  - `apps/denodo`: `/providers/denodo.svg`
+  - `apps/documentdb`: `/providers/documentDB.svg`
+  - `apps/duckdb`: `/providers/duckDB.svg`
+  - `apps/dynamodb`: `/providers/dynamoDB.svg`
+  - `apps/eclipse`: `/providers/eclipse.svg`, `/expui/fileTypes/eclipse.svg`
+  - `apps/elasticsearch`: `/providers/elasticsearch.svg`
+  - `apps/exasol`: `/providers/exasol.svg`
+  - `apps/firebird`: `/providers/firebird.svg`
+  - `apps/gaussdb`: `/providers/gaussDB.svg`
+  - `apps/geminidb`: `/providers/geminiDb.svg`
+  - `apps/github-warning`: `/org/jetbrains/plugins/github/githubWarning.svg`
+  - `apps/gitlab`: `/org/jetbrains/plugins/gitlab/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow.svg`, `/org/jetbrains/plugins/gitlab/expui/gitLabToolWindow@20x20.svg`
+  - `apps/gitlab-warning`: `/org/jetbrains/plugins/gitlab/gitLabWarning.svg`
+  - `apps/maven`: `/images/mavenIgnored.svg`, `/images/toolWindowMaven.svg`, `/images/executeMavenGoal.svg`, `/images/expui/build/mavenGoal.svg`, `/images/expui/toolwindow/maven.svg`, `/images/expui/fileTypes/mavenIgnored.svg`, `/images/expui/toolwindow/maven@20x20.svg`
+  - `apps/pyright`: `/images/intellij/python/pyright/common/expui/pyright.svg`
+  - `apps/python-black`: `/images/intellij/python/black/common/expui/black.svg`
+  - `apps/ruff`: `/images/intellij/python/ruff/common/expui/ruff.svg`
+  - `apps/uv`: `/images/intellij/python/uv/common/expui/uv.svg`, `/images/intellij/python/community/impl/uv/common/expui/uv.svg`, `/icons/com/intellij/python/pyproject/expui/model/preview/uv.svg`
+  - `apps/youtrack`: `/icons/youtrack.svg`
+  - `emblems/jetbrains-mark`: `/modifiers/jetbrains.svg`
+  - `objects/gift`: `/images/intellij/python/community/impl/pipenv/common/expui/pipenv.svg`
+  - `places/folder-github`: `/expui/nodes/folderGithub.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D126, logos of tools, languages and services (4 of 8): 34 icons, 69 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/activemq.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1811" y="-0.1237" width="1.3621" height="1.2474">
+   <feGaussianBlur stdDeviation="0.7733" />
+  </filter>
+  <linearGradient id="back1-r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ea9c9f;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d1232a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9d1a20;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c3cfa1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#7a942e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5c6f22;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-m" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e49dba;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#c22665;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#921c4c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a9aed3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3f4a9e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2f3876;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-v" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c0aad1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#734399;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#563273;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-108.647,-55.715) scale(0.16064)">
+     <path d="M913.0 394.0 L888.0 437.3 L838.0 437.3 L813.0 394.0 L838.0 350.7 L888.0 350.7 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M826.0 442.0 L801.0 485.3 L751.0 485.3 L726.0 442.0 L751.0 398.7 L801.0 398.7 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M913.0 490.0 L888.0 533.3 L838.0 533.3 L813.0 490.0 L838.0 446.7 L888.0 446.7 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M826.0 538.0 L801.0 581.3 L751.0 581.3 L726.0 538.0 L751.0 494.7 L801.0 494.7 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M913.0 586.0 L888.0 629.3 L838.0 629.3 L813.0 586.0 L838.0 542.7 L888.0 542.7 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-108.647,-55.715) scale(0.16064)">
+     <path d="M913.0 394.0 L888.0 437.3 L838.0 437.3 L813.0 394.0 L838.0 350.7 L888.0 350.7 z" style="fill:url(#back1-r);stroke:#681215;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M826.0 442.0 L801.0 485.3 L751.0 485.3 L726.0 442.0 L751.0 398.7 L801.0 398.7 z" style="fill:url(#back1-g);stroke:#3d4a17;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M913.0 490.0 L888.0 533.3 L838.0 533.3 L813.0 490.0 L838.0 446.7 L888.0 446.7 z" style="fill:url(#back1-m);stroke:#611332;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M826.0 538.0 L801.0 581.3 L751.0 581.3 L726.0 538.0 L751.0 494.7 L801.0 494.7 z" style="fill:url(#back1-b);stroke:#20254f;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M913.0 586.0 L888.0 629.3 L838.0 629.3 L813.0 586.0 L838.0 542.7 L888.0 542.7 z" style="fill:url(#back1-v);stroke:#3a224c;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="863" cy="394" r="13" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <circle cx="776" cy="442" r="13" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <circle cx="863" cy="490" r="13" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <circle cx="776" cy="538" r="13" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <circle cx="863" cy="586" r="13" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

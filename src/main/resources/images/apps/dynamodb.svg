@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/dynamodb.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1552" y="-0.1396" width="1.3103" height="1.2793">
+   <feGaussianBlur stdDeviation="0.8728" />
+  </filter>
+  <linearGradient id="back23-l" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9bb6d1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#205c99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#184573;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back23-m" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a1c0df;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2e73b8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#22568a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back23-r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b6d4ee;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#5c9fd9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4577a3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-111.706,-232.008) scale(0.32735)">
+     <path d="M351 730 L378 711 L378 847 L351 828 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M378 711 L411 711 L411 847 L378 847 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M411 711 L445 711 L445 847 L411 847 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M445 711 L472 730 L472 828 L445 847 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M351 730 L378 711 L445 711 L472 730 L472 828 L445 847 L378 847 L351 828 z" style="fill:none;stroke:#000000;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-111.706,-232.008) scale(0.32735)">
+     <path d="M351 730 L378 711 L378 847 L351 828 z" style="fill:url(#back23-l);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M378 711 L411 711 L411 847 L378 847 z" style="fill:url(#back23-m);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M411 711 L445 711 L445 847 L411 847 z" style="fill:url(#back23-r);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M445 711 L472 730 L472 828 L445 847 z" style="fill:url(#back23-m);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M351 749 L378 744 L445 744 L472 749 L472 758 L445 754 L378 754 L351 758 z" style="fill:#143d66;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M351 777 L378 772 L445 772 L472 777 L472 786 L445 782 L378 782 L351 786 z" style="fill:#143d66;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M351 805 L378 800 L445 800 L472 805 L472 814 L445 810 L378 810 L351 814 z" style="fill:#143d66;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M351 730 L378 711 L445 711 L472 730 L472 828 L445 847 L378 847 L351 828 z" style="fill:none;stroke:#0d2e52;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

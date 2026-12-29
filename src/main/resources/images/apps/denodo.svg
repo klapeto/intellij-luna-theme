@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/denodo.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1482" y="-0.1458" width="1.2965" height="1.2915">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back20-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f9b1ae;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f2524b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b63e38;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back20-k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-383.266,-175.533) scale(0.32856)">
+     <g transform="translate(1236.5,551) rotate(0)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1283,578) rotate(-30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1283,631) rotate(30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1236.5,657.5) rotate(0)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1190,631) rotate(-30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1190,578) rotate(30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+     </g>
+     <rect x="1222" y="590" width="29" height="29" rx="0" style="fill:#000000;stroke:#000000;stroke-width:4.20" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-383.266,-175.533) scale(0.32856)">
+     <g transform="translate(1236.5,551) rotate(0)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#back20-a);stroke:#73140d;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1283,578) rotate(-30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#back20-a);stroke:#73140d;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1283,631) rotate(30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#back20-a);stroke:#73140d;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1236.5,657.5) rotate(0)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#back20-a);stroke:#73140d;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1190,631) rotate(-30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#back20-a);stroke:#73140d;stroke-width:4.20" />
+     </g>
+     <g transform="translate(1190,578) rotate(30)">
+      <rect x="-14.5" y="-14.5" width="29" height="29" rx="0" style="fill:url(#back20-a);stroke:#73140d;stroke-width:4.20" />
+     </g>
+     <rect x="1222" y="590" width="29" height="29" rx="0" style="fill:url(#back20-k);stroke:#000000;stroke-width:4.20" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

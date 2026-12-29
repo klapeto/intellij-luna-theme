@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/couchbase.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back14-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f79c9d;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ed2226;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b21a1c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-221.530,-176.351) scale(0.32978)">
+     <circle cx="741.5" cy="604.5" r="67.5" style="fill:#000000;stroke:#000000;stroke-width:4.18" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-221.530,-176.351) scale(0.32978)">
+     <circle cx="741.5" cy="604.5" r="67.5" style="fill:url(#back14-a);stroke:#660a0d;stroke-width:4.18" />
+    </g>
+   </g>
+   <rect x="3" y="5" width="2" height="5" style="fill:#ffffff" />
+   <rect x="10" y="5" width="2" height="5" style="fill:#ffffff" />
+   <rect x="5" y="7" width="5" height="3" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

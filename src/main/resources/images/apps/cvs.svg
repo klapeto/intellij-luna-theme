@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/cvs.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back16-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f1d6a8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e0a53d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a87c2e;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-213.941,-55.447) scale(0.16010)">
+     <path d="M1384 412 C1350 430 1340 460 1340 490 C1340 498 1341 504 1342 510 H1390 A10 10 0 0 1 1390 530 H1350 C1358 548 1370 560 1384 567 C1430 555 1460 530 1460 490 C1460 450 1430 425 1384 412 z" style="fill:#000000;stroke:#000000;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1411 399 C1425 394 1440 390 1460 390 L1500 350 V396 C1530 405 1560 430 1573 457 L1620 410 L1600 490 L1620 570 L1573 523 C1562 545 1545 562 1526 574 L1540 630 L1485 588 C1460 592 1430 590 1409 580 C1450 565 1480 530 1480 490 C1480 450 1450 415 1411 399 z" style="fill:#000000;stroke:#000000;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back16-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-213.941,-55.447) scale(0.16010)">
+     <path d="M1384 412 C1350 430 1340 460 1340 490 C1340 498 1341 504 1342 510 H1390 A10 10 0 0 1 1390 530 H1350 C1358 548 1370 560 1384 567 C1430 555 1460 530 1460 490 C1460 450 1430 425 1384 412 z" style="fill:url(#back16-a);stroke:#664710;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1411 399 C1425 394 1440 390 1460 390 L1500 350 V396 C1530 405 1560 430 1573 457 L1620 410 L1600 490 L1620 570 L1573 523 C1562 545 1545 562 1526 574 L1540 630 L1485 588 C1460 592 1430 590 1409 580 C1450 565 1480 530 1480 490 C1480 450 1450 415 1411 399 z" style="fill:url(#back16-a);stroke:#664710;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="1398" cy="470" r="22" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/firebird.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back27-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffe61a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffa01a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f0200d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-58.278,-58.196) scale(0.16537)">
+     <path d="M480 355 C410 365 356 420 356 490 C356 550 390 600 443 618 C425 600 417 585 413 568 C385 550 373 520 373 475 C373 420 420 370 480 355 z" style="fill:#000000;stroke:#000000;stroke-width:5.563361493997332;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M498 355 C570 365 627 420 627 490 C627 565 570 627 495 627 C450 627 417 590 417 540 C417 500 440 490 465 482 C485 475 480 455 460 451 C446 452 442 460 442 461 C425 450 425 435 440 430 C450 428 462 428 470 428 L458 413 C485 410 500 432 531 422 C533 430 530 434 520 433 C535 445 535 470 525 490 C505 520 500 535 525 542 C570 545 600 500 598 445 C590 410 560 370 498 355 z" style="fill:#000000;stroke:#000000;stroke-width:5.563361493997332;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back27-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-58.278,-58.196) scale(0.16537)">
+     <path d="M480 355 C410 365 356 420 356 490 C356 550 390 600 443 618 C425 600 417 585 413 568 C385 550 373 520 373 475 C373 420 420 370 480 355 z" style="fill:url(#back27-a);stroke:#8a2600;stroke-width:5.563361493997332;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M498 355 C570 365 627 420 627 490 C627 565 570 627 495 627 C450 627 417 590 417 540 C417 500 440 490 465 482 C485 475 480 455 460 451 C446 452 442 460 442 461 C425 450 425 435 440 430 C450 428 462 428 470 428 L458 413 C485 410 500 432 531 422 C533 430 530 434 520 433 C535 445 535 470 525 490 C505 520 500 535 525 542 C570 545 600 500 598 445 C590 410 560 370 498 355 z" style="fill:url(#back27-a);stroke:#8a2600;stroke-width:5.563361493997332;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

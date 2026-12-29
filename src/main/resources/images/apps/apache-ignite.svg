@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/apache-ignite.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1811" y="-0.1237" width="1.3621" height="1.2474">
+   <feGaussianBlur stdDeviation="0.7733" />
+  </filter>
+  <linearGradient id="back5-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f7999c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ed1c24;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b2151b;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-221.909,-119.216) scale(0.33074)">
+     <path d="M757 362 C737 385 750 397 765 412 C785 430 792 447 784 466 C778 480 771 488 768 495 C766 470 750 458 735 445 C716 430 714 415 720 400 C726 382 742 368 757 362 z" style="fill:#000000;stroke:#000000;stroke-width:2.781680746998666;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M713 396 C694 410 691 429 701 441 C718 458 746 462 759 494 C760 470 743 457 728 445 C711 431 707 415 713 396 z" style="fill:#000000;stroke:#000000;stroke-width:2.781680746998666;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M700 451 C692 463 697 479 712 483 C730 487 745 489 757 498 C750 475 718 474 700 451 z" style="fill:#000000;stroke:#000000;stroke-width:2.781680746998666;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-221.909,-119.216) scale(0.33074)">
+     <path d="M757 362 C737 385 750 397 765 412 C785 430 792 447 784 466 C778 480 771 488 768 495 C766 470 750 458 735 445 C716 430 714 415 720 400 C726 382 742 368 757 362 z" style="fill:url(#back5-a);stroke:#73060a;stroke-width:2.781680746998666;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M713 396 C694 410 691 429 701 441 C718 458 746 462 759 494 C760 470 743 457 728 445 C711 431 707 415 713 396 z" style="fill:url(#back5-a);stroke:#73060a;stroke-width:2.781680746998666;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M700 451 C692 463 697 479 712 483 C730 487 745 489 757 498 C750 475 718 474 700 451 z" style="fill:url(#back5-a);stroke:#73060a;stroke-width:2.781680746998666;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
