@@ -31,6 +31,26 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D116, Android Studio, from A10 to A12: 5 icons, 12 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D116"
+- **New designs, 5:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/alignment/guideline-horizontal`, `actions/alignment/guideline-vertical`, `actions/layout/toggle-switch`, `actions/window/window-toolbar`, `devices/foldable-open`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under the two guidelines (lines). No internal shadows: nothing lies on top of another object.
+- **Mapped:**
+  - `actions/alignment/guideline-horizontal`: `/studio/icons/layout-editor/palette/guideline-horizontal.svg`
+  - `actions/alignment/guideline-vertical`: `/studio/icons/layout-editor/palette/guideline-vertical.svg`
+  - `actions/layout/toggle-switch`: `/studio/icons/layout-editor/menu/switch.svg`
+  - `actions/window/view-list-icons`: `/studio/icons/layout-editor/palette/flow.svg`, `/studio/icons/layout-editor/palette/grid-layout-compat.svg`
+  - `actions/window/window`: `/studio/icons/layout-editor/palette/view.svg`
+  - `actions/window/window-pane-bottom-left`: `/studio/icons/layout-inspector/panel/bottom.svg`
+  - `actions/window/window-toolbar`: `/studio/icons/layout-editor/palette/toolbar.svg`
+  - `devices/foldable-open`: `/studio/icons/emulator/toolbar/fold.svg`, `/studio/icons/emulator/menu/posture-open.svg`, `/studio/icons/emulator/menu/mode-foldable.svg`
+  - `objects/cube`: `/studio/icons/compose/toolbar/run-configuration.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** `/studio/icons/layout-editor/palette/switch.svg` still has the checkbox of an earlier batch; `toggle-switch` would fit it better.
+
 ### 2026-12-29 — D115, Kotlin: 1 icon, 4 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
