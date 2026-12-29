@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 and D134 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D135 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2261 icons for 9922 IDE paths. The number of D designs is an upper limit: many
+Already done: 2275 icons for 9960 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -229,7 +229,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D132 (done) | Promotion, surveys, first steps and single icons | 42 | 50 |
 | D133 (done) | Icons of GitHub Actions (1 of 5) | 38 | 38 |
 | D134 (done) | Icons of GitHub Actions (2 of 5) | 39 | 39 |
-| D135 | Icons of GitHub Actions (3 of 5) | 38 | 38 |
+| D135 (done) | Icons of GitHub Actions (3 of 5) | 38 | 38 |
 | D136 | Icons of GitHub Actions (4 of 5) | 39 | 39 |
 | D137 | Icons of GitHub Actions (5 of 5) | 40 | 40 |
 | D138 | Internal tools of the IDE developers | 14 | 14 |
@@ -5706,44 +5706,44 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D135: Icons of GitHub Actions (3 of 5)
 
-- [ ] `/icons/action/framer.svg` (24×24)
-- [ ] `/icons/action/frown.svg` (24×24)
-- [ ] `/icons/action/git-branch.svg` (24×24)
-- [ ] `/icons/action/git-commit.svg` (24×24)
-- [ ] `/icons/action/git-merge.svg` (24×24)
-- [ ] `/icons/action/git-pull-request.svg` (24×24)
-- [ ] `/icons/action/github.svg` (24×24)
-- [ ] `/icons/action/gitlab.svg` (24×24)
-- [ ] `/icons/action/hard-drive.svg` (24×24)
-- [ ] `/icons/action/hash.svg` (24×24)
-- [ ] `/icons/action/headphones.svg` (24×24)
-- [ ] `/icons/action/heart.svg` (24×24)
-- [ ] `/icons/action/help-circle.svg` (24×24)
-- [ ] `/icons/action/hexagon.svg` (24×24)
-- [ ] `/icons/action/inbox.svg` (24×24)
-- [ ] `/icons/action/instagram.svg` (24×24)
-- [ ] `/icons/action/layers.svg` (24×24)
-- [ ] `/icons/action/life-buoy.svg` (24×24)
-- [ ] `/icons/action/link-2.svg` (24×24)
-- [ ] `/icons/action/linkedin.svg` (24×24)
-- [ ] `/icons/action/loader.svg` (24×24)
-- [ ] `/icons/action/map-pin.svg` (24×24)
-- [ ] `/icons/action/map.svg` (24×24)
-- [ ] `/icons/action/maximize-2.svg` (24×24)
-- [ ] `/icons/action/meh.svg` (24×24)
-- [ ] `/icons/action/message-circle.svg` (24×24)
-- [ ] `/icons/action/message-square.svg` (24×24)
-- [ ] `/icons/action/mic-off.svg` (24×24)
-- [ ] `/icons/action/mic.svg` (24×24)
-- [ ] `/icons/action/minimize-2.svg` (24×24)
-- [ ] `/icons/action/minus-circle.svg` (24×24)
-- [ ] `/icons/action/minus-square.svg` (24×24)
-- [ ] `/icons/action/minus.svg` (24×24)
-- [ ] `/icons/action/moon.svg` (24×24)
-- [ ] `/icons/action/mouse-pointer.svg` (24×24)
-- [ ] `/icons/action/music.svg` (24×24)
-- [ ] `/icons/action/navigation-2.svg` (24×24)
-- [ ] `/icons/action/navigation.svg` (24×24); sister: actions/file/navigation
+- [x] `/icons/action/framer.svg` (24×24)
+- [x] `/icons/action/frown.svg` (24×24)
+- [x] `/icons/action/git-branch.svg` (24×24)
+- [x] `/icons/action/git-commit.svg` (24×24)
+- [x] `/icons/action/git-merge.svg` (24×24)
+- [x] `/icons/action/git-pull-request.svg` (24×24)
+- [x] `/icons/action/github.svg` (24×24)
+- [x] `/icons/action/gitlab.svg` (24×24)
+- [x] `/icons/action/hard-drive.svg` (24×24)
+- [x] `/icons/action/hash.svg` (24×24)
+- [x] `/icons/action/headphones.svg` (24×24)
+- [x] `/icons/action/heart.svg` (24×24)
+- [x] `/icons/action/help-circle.svg` (24×24)
+- [x] `/icons/action/hexagon.svg` (24×24)
+- [x] `/icons/action/inbox.svg` (24×24)
+- [x] `/icons/action/instagram.svg` (24×24)
+- [x] `/icons/action/layers.svg` (24×24)
+- [x] `/icons/action/life-buoy.svg` (24×24)
+- [x] `/icons/action/link-2.svg` (24×24)
+- [x] `/icons/action/linkedin.svg` (24×24)
+- [x] `/icons/action/loader.svg` (24×24)
+- [x] `/icons/action/map-pin.svg` (24×24)
+- [x] `/icons/action/map.svg` (24×24)
+- [x] `/icons/action/maximize-2.svg` (24×24)
+- [x] `/icons/action/meh.svg` (24×24)
+- [x] `/icons/action/message-circle.svg` (24×24)
+- [x] `/icons/action/message-square.svg` (24×24)
+- [x] `/icons/action/mic-off.svg` (24×24)
+- [x] `/icons/action/mic.svg` (24×24)
+- [x] `/icons/action/minimize-2.svg` (24×24)
+- [x] `/icons/action/minus-circle.svg` (24×24)
+- [x] `/icons/action/minus-square.svg` (24×24)
+- [x] `/icons/action/minus.svg` (24×24)
+- [x] `/icons/action/moon.svg` (24×24)
+- [x] `/icons/action/mouse-pointer.svg` (24×24)
+- [x] `/icons/action/music.svg` (24×24)
+- [x] `/icons/action/navigation-2.svg` (24×24)
+- [x] `/icons/action/navigation.svg` (24×24); sister: actions/file/navigation
 
 ## D136: Icons of GitHub Actions (4 of 5)
 

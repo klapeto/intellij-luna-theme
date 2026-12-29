@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/audio-headphones.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1409" y="-0.1537" width="1.2817" height="1.3074">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+  <linearGradient id="back14-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="back14-blue" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#99ccff" />
+   <stop offset="0.45" stop-color="#0083d7" />
+   <stop offset="1" stop-color="#003399" />
+  </linearGradient>
+  <linearGradient id="back14-band" gradientUnits="userSpaceOnUse" x1="6" y1="3" x2="40" y2="27">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#ccccdd" />
+   <stop offset="1" stop-color="#666699" />
+  </linearGradient>
+  <linearGradient id="back14-blue2" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#003399" />
+   <stop offset="0.55" stop-color="#0083d7" />
+   <stop offset="1" stop-color="#3e9ade" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="matrix(0.97967,0,0,0.97967,0.1525,-0.1741) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 6.5,27 C 5,-3.5 41,-3.5 39.5,27" style="fill:none;stroke:#000000;stroke-width:3.0677;stroke-linejoin:round;stroke-linecap:round" />
+   <g>
+    <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g transform="matrix(-1,0,0,1,46,0)">
+    <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-headphones" transform="matrix(0.97967,0,0,0.97967,0.1525,-0.1741) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 6.5,27 C 5,-3.5 41,-3.5 39.5,27" fill="none" stroke="#333333" stroke-width="3.0677" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M 6.5,27 C 5,-3.5 41,-3.5 39.5,27" fill="none" stroke="url(#back14-band)" stroke-width="3.000" stroke-linejoin="round" stroke-linecap="round" />
+   <g>
+    <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" fill="url(#back14-dark)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" fill="url(#back14-blue)" stroke="#003366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   </g>
+   <g transform="matrix(-1,0,0,1,46,0)">
+    <path d="M 9.5,23.5 H 12 C 15,23.5 16.2,26 16.2,33 C 16.2,40 15,42.5 12,42.5 H 9.5 Z" fill="url(#back14-dark)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 10,21.5 V 44.5 C 3.5,45 .6,40 .6,33 C .6,26 3.5,21 10,21.5 Z" fill="url(#back14-blue2)" stroke="#003366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   </g>
+  </g>
+ </g>
+</svg>

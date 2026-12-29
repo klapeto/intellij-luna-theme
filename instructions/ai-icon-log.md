@@ -285,6 +285,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D135, icons of GitHub Actions (3 of 5): 14 icons, 38 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D135", a batch
+- **New designs, 11,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apps/framer`, `instagram`, `linkedin`, `objects/lifebuoy`, `actions/symbols/minus-circle`, `minus-square`, `actions/comment/comment-square`, `actions/map/map-pin`, `map-folded`, `location-arrow`, `location-arrow-up`.
+- **Existing sister icons brought here, 3:** `actions/draw/hexagon-shape`, `actions/player/music-note`, `devices/audio-headphones`.
+- **Choices:** `git-commit` is the green tick, as everywhere in the theme for a commit. `maximize-2` and `minimize-2` are full screen and restore. `navigation` is an arrow for a direction, not the sister's `actions/file/navigation`, which is a page with a pointer.
+- **Shadows:** outer shadow; no internal ones.
+- **Mapped:**
+  - `actions/code/branch`: `/icons/action/git-branch.svg`
+  - `actions/comment/comment-square`: `/icons/action/message-square.svg`
+  - `actions/draw/hexagon-shape`: `/icons/action/hexagon.svg`
+  - `actions/favourites/like-liked`: `/icons/action/heart.svg`
+  - `actions/im/chat`: `/icons/action/message-circle.svg`
+  - `actions/map/location-arrow`: `/icons/action/navigation.svg`
+  - `actions/map/location-arrow-up`: `/icons/action/navigation-2.svg`
+  - `actions/map/map-folded`: `/icons/action/map.svg`
+  - `actions/map/map-pin`: `/icons/action/map-pin.svg`
+  - `actions/network/chain`: `/icons/action/link-2.svg`
+  - `actions/player/music-note`: `/icons/action/music.svg`
+  - `actions/selection/cursor`: `/icons/action/mouse-pointer.svg`
+  - `actions/symbols/commit`: `/icons/action/git-commit.svg`
+  - `actions/symbols/help`: `/icons/action/help-circle.svg`
+  - `actions/symbols/minus-circle`: `/icons/action/minus-circle.svg`
+  - `actions/symbols/minus-square`: `/icons/action/minus-square.svg`
+  - `actions/symbols/remove-inline`: `/icons/action/minus.svg`
+  - `actions/text/hash-sign`: `/icons/action/hash.svg`
+  - `actions/vcs/merge`: `/icons/action/git-merge.svg`
+  - `actions/vcs/pull-request`: `/icons/action/git-pull-request.svg`
+  - `actions/window/dialog-layers`: `/icons/action/layers.svg`
+  - `actions/window/view-fullscreen`: `/icons/action/maximize-2.svg`
+  - `actions/window/view-restore`: `/icons/action/minimize-2.svg`
+  - `apps/framer`: `/icons/action/framer.svg`
+  - `apps/github`: `/icons/action/github.svg`
+  - `apps/gitlab`: `/icons/action/gitlab.svg`
+  - `apps/instagram`: `/icons/action/instagram.svg`
+  - `apps/linkedin`: `/icons/action/linkedin.svg`
+  - `devices/audio-headphones`: `/icons/action/headphones.svg`
+  - `devices/hard-disk`: `/icons/action/hard-drive.svg`
+  - `devices/microphone`: `/icons/action/mic.svg`
+  - `emotes/face-plain`: `/icons/action/meh.svg`
+  - `emotes/face-sad`: `/icons/action/frown.svg`
+  - `objects/lifebuoy`: `/icons/action/life-buoy.svg`
+  - `places/mail-folder-inbox`: `/icons/action/inbox.svg`
+  - `status/audio/microphone-sensitivity-muted`: `/icons/action/mic-off.svg`
+  - `status/process/process-working-1`: `/icons/action/loader.svg`
+  - `status/weather-clear-night`: `/icons/action/moon.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 38 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D134, icons of GitHub Actions (2 of 5): 31 icons, 39 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

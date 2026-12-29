@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/lifebuoy.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <radialGradient id="back11-a" gradientUnits="userSpaceOnUse" cx="6" cy="5.25" r="9.1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".6" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#b3c6e6" />
+  </radialGradient>
+  <radialGradient id="back11-b" gradientUnits="userSpaceOnUse" cx="6" cy="5.25" r="9.1">
+   <stop offset="0" stop-color="#ff8566" />
+   <stop offset=".55" stop-color="#ff3300" />
+   <stop offset="1" stop-color="#b30000" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M0.5 7.5 A7 7 0 1 1 14.5 7.5 A7 7 0 1 1 0.5 7.5 z M4.6 7.5 A2.9 2.9 0 1 0 10.4 7.5 A2.9 2.9 0 1 0 4.6 7.5 z" style="fill:#000000;stroke-width:0;fill-rule:evenodd" />
+   <path d="M0.5 7.5 A7 7 0 1 1 14.5 7.5 A7 7 0 1 1 0.5 7.5 z M4.6 7.5 A2.9 2.9 0 1 0 10.4 7.5 A2.9 2.9 0 1 0 4.6 7.5 z" style="fill:none;stroke:#000000;stroke-width:1;fill-rule:evenodd" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-art">
+   <path d="M0.5 7.5 A7 7 0 1 1 14.5 7.5 A7 7 0 1 1 0.5 7.5 z M4.6 7.5 A2.9 2.9 0 1 0 10.4 7.5 A2.9 2.9 0 1 0 4.6 7.5 z" style="fill:url(#back11-a);fill-rule:evenodd;stroke:none;stroke-width:0" />
+   <path d="M14.04 10.01 A7 7 0 0 1 10.01 14.04 L8.54 10.21 A2.9 2.9 0 0 0 10.21 8.54 z" style="fill:url(#back11-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4.99 14.04 A7 7 0 0 1 0.96 10.01 L4.79 8.54 A2.9 2.9 0 0 0 6.46 10.21 z" style="fill:url(#back11-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.96 4.99 A7 7 0 0 1 4.99 0.96 L6.46 4.79 A2.9 2.9 0 0 0 4.79 6.46 z" style="fill:url(#back11-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10.01 0.96 A7 7 0 0 1 14.04 4.99 L10.21 6.46 A2.9 2.9 0 0 0 8.54 4.79 z" style="fill:url(#back11-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.5 7.5 A7 7 0 1 1 14.5 7.5 A7 7 0 1 1 0.5 7.5 z M4.6 7.5 A2.9 2.9 0 1 0 10.4 7.5 A2.9 2.9 0 1 0 4.6 7.5 z" style="fill:none;fill-rule:evenodd;stroke:#4d1a1a;stroke-width:1" />
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/map/map-pin.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1837" y="-0.1225" width="1.3675" height="1.2450">
+   <feGaussianBlur stdDeviation="0.7656" />
+  </filter>
+  <linearGradient id="back5-pin2-pin20-a" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="back5-pin2-pin20-b" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.36199,1.36199) translate(-8.8533,-5.5067)">
+    <g>
+     <g transform="translate(8.8520,5.5000) scale(0.11224,0.11224) translate(-50.0000,-50.5000)">
+      <path d="M50 97 C44 74 20 62 20 34 A30 30 0 1 1 80 34 C80 62 56 74 50 97 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-pin">
+   <g transform="translate(7.5000,7.5000) scale(1.36199,1.36199) translate(-8.8533,-5.5067)">
+    <g id="back5-pin2-pin">
+     <g transform="translate(8.8520,5.5000) scale(0.11224,0.11224) translate(-50.0000,-50.5000)">
+      <path d="M50 97 C44 74 20 62 20 34 A30 30 0 1 1 80 34 C80 62 56 74 50 97 z" style="fill:url(#back5-pin2-pin20-a);stroke:#990000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M39 34 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 z" style="fill:url(#back5-pin2-pin20-b);stroke:#990000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
