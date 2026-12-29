@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D138 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D139 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2324 icons for 10053 IDE paths. The number of D designs is an upper limit: many
+Already done: 2352 icons for 10100 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -233,7 +233,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D136 (done) | Icons of GitHub Actions (4 of 5) | 39 | 39 |
 | D137 (done) | Icons of GitHub Actions (5 of 5) | 40 | 40 |
 | D138 (done) | Internal tools of the IDE developers | 14 | 14 |
-| D139 | Godot engine node types (1 of 18) | 44 | 47 |
+| D139 (done) | Godot engine node types (1 of 18) | 44 | 47 |
 | D140 | Godot engine node types (2 of 18) | 45 | 45 |
 | D141 | Godot engine node types (3 of 18) | 44 | 46 |
 | D142 | Godot engine node types (4 of 18) | 45 | 48 |
@@ -5849,50 +5849,50 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D139: Godot engine node types (1 of 18)
 
-- [ ] `/icons/godot_editor/2D.svg`
-- [ ] `/icons/godot_editor/3D.svg`
-- [ ] `/icons/godot_editor/AABB.svg` (16×12)
-- [ ] `/icons/godot_editor/AcceptDialog.svg`
-- [ ] `/icons/godot_editor/ActionCopy.svg`
-- [ ] `/icons/godot_editor/ActionCut.svg`
-- [ ] `/icons/godot_editor/ActionPaste.svg`
-- [ ] `/icons/godot_editor/AddSplit.svg`
-- [ ] `/icons/godot_editor/Anchor.svg`; sister: actions/draw/anchor
-- [ ] `/icons/godot_editor/AnimatableBody2D.svg`
-- [ ] `/icons/godot_editor/AnimatableBody3D.svg`
-- [ ] `/icons/godot_editor/AnimatedSprite2D.svg`
-- [ ] `/icons/godot_editor/AnimatedSprite3D.svg`
-- [ ] `/icons/godot_editor/AnimatedTexture.svg`
-- [ ] `/icons/godot_editor/Animation.svg`; also: `/icons/godot_editor/MainMovieWrite.svg`
-- [ ] `/icons/godot_editor/AnimationFilter.svg`
-- [ ] `/icons/godot_editor/AnimationLibrary.svg`
-- [ ] `/icons/godot_editor/AnimationMixer.svg`
-- [ ] `/icons/godot_editor/AnimationPlayer.svg`
-- [ ] `/icons/godot_editor/AnimationTrackGroup.svg`
-- [ ] `/icons/godot_editor/AnimationTree.svg`
-- [ ] `/icons/godot_editor/Area2D.svg`
-- [ ] `/icons/godot_editor/Area3D.svg`
-- [ ] `/icons/godot_editor/ArrayMesh.svg`
-- [ ] `/icons/godot_editor/ArrayOccluder3D.svg`
-- [ ] `/icons/godot_editor/AspectRatioContainer.svg`
-- [ ] `/icons/godot_editor/AssetLib.svg`
-- [ ] `/icons/godot_editor/AtlasTexture.svg`
-- [ ] `/icons/godot_editor/AudioBusBypass.svg`
-- [ ] `/icons/godot_editor/AudioBusLayout.svg`
-- [ ] `/icons/godot_editor/AudioBusMute.svg`
-- [ ] `/icons/godot_editor/AudioBusSolo.svg`
-- [ ] `/icons/godot_editor/AudioListener2D.svg`
-- [ ] `/icons/godot_editor/AudioListener3D.svg`
-- [ ] `/icons/godot_editor/AudioStream.svg`
-- [ ] `/icons/godot_editor/AudioStreamGenerator.svg`
-- [ ] `/icons/godot_editor/AudioStreamMicrophone.svg`
-- [ ] `/icons/godot_editor/AudioStreamMP3.svg`; also: `/icons/godot_editor/AudioStreamWAV.svg`, `/icons/godot_editor/AudioStreamOggVorbis.svg`
-- [ ] `/icons/godot_editor/AudioStreamPlayer.svg`
-- [ ] `/icons/godot_editor/AudioStreamPlayer2D.svg`
-- [ ] `/icons/godot_editor/AudioStreamPlayer3D.svg`
-- [ ] `/icons/godot_editor/AudioStreamPolyphonic.svg`
-- [ ] `/icons/godot_editor/AudioStreamRandomizer.svg`
-- [ ] `/icons/godot_editor/AudioStreamSample.svg`
+- [x] `/icons/godot_editor/2D.svg`
+- [x] `/icons/godot_editor/3D.svg`
+- [x] `/icons/godot_editor/AABB.svg` (16×12)
+- [x] `/icons/godot_editor/AcceptDialog.svg`
+- [x] `/icons/godot_editor/ActionCopy.svg`
+- [x] `/icons/godot_editor/ActionCut.svg`
+- [x] `/icons/godot_editor/ActionPaste.svg`
+- [x] `/icons/godot_editor/AddSplit.svg`
+- [x] `/icons/godot_editor/Anchor.svg`; sister: actions/draw/anchor
+- [x] `/icons/godot_editor/AnimatableBody2D.svg`
+- [x] `/icons/godot_editor/AnimatableBody3D.svg`
+- [x] `/icons/godot_editor/AnimatedSprite2D.svg`
+- [x] `/icons/godot_editor/AnimatedSprite3D.svg`
+- [x] `/icons/godot_editor/AnimatedTexture.svg`
+- [x] `/icons/godot_editor/Animation.svg`; also: `/icons/godot_editor/MainMovieWrite.svg`
+- [x] `/icons/godot_editor/AnimationFilter.svg`
+- [x] `/icons/godot_editor/AnimationLibrary.svg`
+- [x] `/icons/godot_editor/AnimationMixer.svg`
+- [x] `/icons/godot_editor/AnimationPlayer.svg`
+- [x] `/icons/godot_editor/AnimationTrackGroup.svg`
+- [x] `/icons/godot_editor/AnimationTree.svg`
+- [x] `/icons/godot_editor/Area2D.svg`
+- [x] `/icons/godot_editor/Area3D.svg`
+- [x] `/icons/godot_editor/ArrayMesh.svg`
+- [x] `/icons/godot_editor/ArrayOccluder3D.svg`
+- [x] `/icons/godot_editor/AspectRatioContainer.svg`
+- [x] `/icons/godot_editor/AssetLib.svg`
+- [x] `/icons/godot_editor/AtlasTexture.svg`
+- [x] `/icons/godot_editor/AudioBusBypass.svg`
+- [x] `/icons/godot_editor/AudioBusLayout.svg`
+- [x] `/icons/godot_editor/AudioBusMute.svg`
+- [x] `/icons/godot_editor/AudioBusSolo.svg`
+- [x] `/icons/godot_editor/AudioListener2D.svg`
+- [x] `/icons/godot_editor/AudioListener3D.svg`
+- [x] `/icons/godot_editor/AudioStream.svg`
+- [x] `/icons/godot_editor/AudioStreamGenerator.svg`
+- [x] `/icons/godot_editor/AudioStreamMicrophone.svg`
+- [x] `/icons/godot_editor/AudioStreamMP3.svg`; also: `/icons/godot_editor/AudioStreamWAV.svg`, `/icons/godot_editor/AudioStreamOggVorbis.svg`
+- [x] `/icons/godot_editor/AudioStreamPlayer.svg`
+- [x] `/icons/godot_editor/AudioStreamPlayer2D.svg`
+- [x] `/icons/godot_editor/AudioStreamPlayer3D.svg`
+- [x] `/icons/godot_editor/AudioStreamPolyphonic.svg`
+- [x] `/icons/godot_editor/AudioStreamRandomizer.svg`
+- [x] `/icons/godot_editor/AudioStreamSample.svg`
 
 ## D140: Godot engine node types (2 of 18)
 

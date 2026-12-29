@@ -285,6 +285,89 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D139, Godot node types (1 of 18): 28 icons, 47 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D139", a batch
+- **New designs, 27,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/draw/axes-2d`
+  - `actions/draw/axes-3d`
+  - `actions/draw/points-three-add`
+  - `actions/draw/points-two-add`
+  - `actions/object/body-moving-blue`
+  - `actions/object/body-moving-red`
+  - `actions/object/sprite-stack-blue`
+  - `actions/object/sprite-stack-red`
+  - `actions/player/music-note-add`
+  - `actions/player/music-note-play-blue`
+  - `actions/player/music-note-play-green`
+  - `actions/player/music-note-play-red`
+  - `actions/player/music-note-waveform`
+  - `actions/player/signal-pulse`
+  - `actions/selection/area-blue`
+  - `actions/selection/area-red`
+  - `actions/selection/bounding-box-cube`
+  - `actions/text/letter-m`
+  - `actions/text/letter-s`
+  - `objects/die`
+  - `objects/ear-blue`
+  - `objects/ear-red`
+  - `objects/film-off`
+  - `objects/film-play`
+  - `objects/film-reel`
+  - `objects/film-reels`
+  - `objects/film-tree`
+- **Existing sister icon brought here, 1:** `actions/path/format-add-node`.
+- **Choices:** Godot draws its 2D types blue and its 3D types red. The pictures here do the same: the names end in `-blue` and `-red`, and the later Godot batches should follow. The plain sound player has a green arrow. The axes are red (x), green (y) and blue (z), as in Godot. `AABB` shows a cube in its bounding box instead of the letters. The buttons for mute, solo and bypass of a sound bus are the letters M, S and B, as in the IDE.
+- **Shadows:** none for the letters and `signal-pulse`. The lines of `area-*`, `body-moving-*`, `ear-*`, `bounding-box-cube` and `music-note-waveform` have none either, only the solid object beside them. Internal shadows as in the sister: black under the signs on `film-play`, `film-tree`, `music-note-add` and `music-note-play-*`.
+- **Mapped:**
+  - `actions/draw/anchor`: `/icons/godot_editor/Anchor.svg`
+  - `actions/draw/axes-2d`: `/icons/godot_editor/2D.svg`
+  - `actions/draw/axes-3d`: `/icons/godot_editor/3D.svg`
+  - `actions/draw/points-three-add`: `/icons/godot_editor/ArrayMesh.svg`
+  - `actions/draw/points-two-add`: `/icons/godot_editor/ArrayOccluder3D.svg`
+  - `actions/edit/copy`: `/icons/godot_editor/ActionCopy.svg`
+  - `actions/edit/cut`: `/icons/godot_editor/ActionCut.svg`
+  - `actions/edit/filter`: `/icons/godot_editor/AnimationFilter.svg`
+  - `actions/edit/paste`: `/icons/godot_editor/ActionPaste.svg`
+  - `actions/map/map-folded`: `/icons/godot_editor/AtlasTexture.svg`
+  - `actions/network/download`: `/icons/godot_editor/AssetLib.svg`
+  - `actions/object/body-moving-blue`: `/icons/godot_editor/AnimatableBody2D.svg`
+  - `actions/object/body-moving-red`: `/icons/godot_editor/AnimatableBody3D.svg`
+  - `actions/object/sprite-stack-blue`: `/icons/godot_editor/AnimatedSprite2D.svg`
+  - `actions/object/sprite-stack-red`: `/icons/godot_editor/AnimatedSprite3D.svg`
+  - `actions/path/format-add-node`: `/icons/godot_editor/AddSplit.svg`
+  - `actions/pim/rss`: `/icons/godot_editor/AudioStream.svg`
+  - `actions/player/music-note-add`: `/icons/godot_editor/AudioStreamPolyphonic.svg`
+  - `actions/player/music-note-play-blue`: `/icons/godot_editor/AudioStreamPlayer2D.svg`
+  - `actions/player/music-note-play-green`: `/icons/godot_editor/AudioStreamPlayer.svg`
+  - `actions/player/music-note-play-red`: `/icons/godot_editor/AudioStreamPlayer3D.svg`
+  - `actions/player/music-note-waveform`: `/icons/godot_editor/AudioStreamMP3.svg`, `/icons/godot_editor/AudioStreamWAV.svg`, `/icons/godot_editor/AudioStreamOggVorbis.svg`, `/icons/godot_editor/AudioStreamSample.svg`
+  - `actions/player/signal-pulse`: `/icons/godot_editor/AudioStreamGenerator.svg`
+  - `actions/player/view-media-equalizer`: `/icons/godot_editor/AudioBusLayout.svg`
+  - `actions/selection/area-blue`: `/icons/godot_editor/Area2D.svg`
+  - `actions/selection/area-red`: `/icons/godot_editor/Area3D.svg`
+  - `actions/selection/bounding-box-cube`: `/icons/godot_editor/AABB.svg`
+  - `actions/text/bold`: `/icons/godot_editor/AudioBusBypass.svg`
+  - `actions/text/letter-m`: `/icons/godot_editor/AudioBusMute.svg`
+  - `actions/text/letter-s`: `/icons/godot_editor/AudioBusSolo.svg`
+  - `actions/view/aspect-ratio`: `/icons/godot_editor/AspectRatioContainer.svg`
+  - `actions/window/view-list-tree`: `/icons/godot_editor/AnimationTrackGroup.svg`
+  - `actions/window/window-check`: `/icons/godot_editor/AcceptDialog.svg`
+  - `devices/microphone`: `/icons/godot_editor/AudioStreamMicrophone.svg`
+  - `objects/die`: `/icons/godot_editor/AudioStreamRandomizer.svg`
+  - `objects/ear-blue`: `/icons/godot_editor/AudioListener2D.svg`
+  - `objects/ear-red`: `/icons/godot_editor/AudioListener3D.svg`
+  - `objects/film`: `/icons/godot_editor/AnimatedTexture.svg`
+  - `objects/film-off`: `/icons/godot_editor/AnimationMixer.svg`
+  - `objects/film-play`: `/icons/godot_editor/AnimationPlayer.svg`
+  - `objects/film-reel`: `/icons/godot_editor/Animation.svg`, `/icons/godot_editor/MainMovieWrite.svg`
+  - `objects/film-reels`: `/icons/godot_editor/AnimationLibrary.svg`
+  - `objects/film-tree`: `/icons/godot_editor/AnimationTree.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 47 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D138, icons of the internal UI inspector: 5 icons, 14 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

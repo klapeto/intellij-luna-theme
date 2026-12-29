@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/film-tree.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back40-film13-f" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#666680;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#333347;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#14141f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back40-film13-p" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#cceeff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a80e6;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 1.499 1.905e-05 C 0.677 1.905e-05 1.905e-05 0.677 1.905e-05 1.499 L 1.905e-05 13.5 C 1.905e-05 14.323 0.677 15 1.499 15 L 13.5 15 C 14.323 15 15 14.323 15 13.5 L 15 1.499 C 15 0.677 14.323 1.905e-05 13.5 1.905e-05 L 1.499 1.905e-05 z " transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)" />
+  </clipPath>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+     <g>
+      <rect x="0.5" y="0.5" width="14" height="14" rx="1" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <rect x="6.5" y="6.5" width="8" height="8" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back40-film">
+   <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+    <g id="back40-film13-art">
+     <rect x="0.5" y="0.5" width="14" height="14" rx="1" style="fill:url(#back40-film13-f);stroke:#0d0d14;stroke-width:1.00" />
+     <rect x="2" y="2" width="1" height="2" style="fill:#ffffff" />
+     <rect x="2" y="5" width="1" height="2" style="fill:#ffffff" />
+     <rect x="2" y="8" width="1" height="2" style="fill:#ffffff" />
+     <rect x="2" y="11" width="1" height="2" style="fill:#ffffff" />
+     <rect x="12" y="2" width="1" height="2" style="fill:#ffffff" />
+     <rect x="12" y="5" width="1" height="2" style="fill:#ffffff" />
+     <rect x="12" y="8" width="1" height="2" style="fill:#ffffff" />
+     <rect x="12" y="11" width="1" height="2" style="fill:#ffffff" />
+     <rect x="4" y="2" width="7" height="5" style="fill:url(#back40-film13-p)" />
+     <rect x="4" y="8" width="7" height="5" style="fill:url(#back40-film13-p)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 6 6 L 6 15 L 15 15 L 15 6 L 6 6 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front41-tree">
+   <rect x="6.5" y="6.5" width="8" height="8" style="fill:#ffffff;stroke:#0066cc;stroke-width:1" />
+   <rect x="8" y="8" width="2" height="2" style="fill:#0066cc" />
+   <rect x="8" y="10" width="1" height="1" style="fill:#333333" />
+   <rect x="9" y="10" width="1" height="1" style="fill:#333333" />
+   <rect x="8" y="11" width="1" height="1" style="fill:#333333" />
+   <rect x="8" y="12" width="1" height="1" style="fill:#333333" />
+   <rect x="9" y="12" width="1" height="1" style="fill:#333333" />
+   <rect x="10" y="10" width="3" height="1" style="fill:#ff6633" />
+   <rect x="10" y="12" width="3" height="1" style="fill:#009900" />
+  </g>
+ </g>
+</svg>
