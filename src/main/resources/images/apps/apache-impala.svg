@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/apache-impala.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1811" y="-0.1237" width="1.3621" height="1.2474">
+   <feGaussianBlur stdDeviation="0.7733" />
+  </filter>
+  <linearGradient id="back3-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#abc9fe;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4588fc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3466bd;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.795,-2.714) scale(0.16122)">
+     <path d="M117 20 C70 48 58 90 72 122 C95 140 118 150 119 182 C130 182 141 178 140 165 C138 145 110 120 92 112 C80 80 92 45 117 20 z" style="fill:#000000;stroke:#000000;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M198 20 C255 55 258 95 245 122 C215 135 202 148 196 165 C198 175 205 182 212 180 C225 150 235 148 253 140 C256 165 245 178 222 190 L215 205 L225 208 L208 220 C205 260 200 285 185 296 L163 299 C168 290 160 285 150 284 C165 283 172 278 180 265 C165 240 175 225 192 205 C185 195 172 190 174 170 C178 145 210 125 222 112 C235 80 225 45 198 20 z" style="fill:#000000;stroke:#000000;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M68 152 C85 160 95 170 100 182 C82 175 70 165 68 152 z" style="fill:#000000;stroke:#000000;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M105 208 C125 200 140 210 143 240 C135 225 120 212 105 208 z" style="fill:#000000;stroke:#000000;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.795,-2.714) scale(0.16122)">
+     <path d="M117 20 C70 48 58 90 72 122 C95 140 118 150 119 182 C130 182 141 178 140 165 C138 145 110 120 92 112 C80 80 92 45 117 20 z" style="fill:url(#back3-a);stroke:#0d3380;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M198 20 C255 55 258 95 245 122 C215 135 202 148 196 165 C198 175 205 182 212 180 C225 150 235 148 253 140 C256 165 245 178 222 190 L215 205 L225 208 L208 220 C205 260 200 285 185 296 L163 299 C168 290 160 285 150 284 C165 283 172 278 180 265 C165 240 175 225 192 205 C185 195 172 190 174 170 C178 145 210 125 222 112 C235 80 225 45 198 20 z" style="fill:url(#back3-a);stroke:#0d3380;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M68 152 C85 160 95 170 100 182 C82 175 70 165 68 152 z" style="fill:url(#back3-a);stroke:#0d3380;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M105 208 C125 200 140 210 143 240 C135 225 120 212 105 208 z" style="fill:url(#back3-a);stroke:#0d3380;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

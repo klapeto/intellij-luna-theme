@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/liquibase.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1694" y="-0.1298" width="1.3387" height="1.2597">
+   <feGaussianBlur stdDeviation="0.8116" />
+  </filter>
+  <linearGradient id="back15-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a1b8ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#2e62ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#224abf;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.703,-2.703) scale(0.16064)">
+     <ellipse cx="160" cy="62" rx="106" ry="42" transform="rotate(0 160 62)" style="fill:#000000;stroke:#000000;stroke-width:5.73" />
+     <path d="M266 95 C240 120 200 125 160 135 C110 148 56 170 54 220 C100 185 160 190 220 172 C250 162 266 150 266 130 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M266 163 C240 188 190 195 150 205 C110 215 56 230 54 255 C56 268 65 275 72 280 C110 250 160 255 220 240 C250 230 266 220 266 200 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M266 230 C240 250 180 258 150 265 C120 272 105 278 92 288 C110 296 130 300 160 300 C225 300 266 280 266 258 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.703,-2.703) scale(0.16064)">
+     <ellipse cx="160" cy="62" rx="106" ry="42" transform="rotate(0 160 62)" style="fill:url(#back15-a);stroke:#0d1f80;stroke-width:5.73" />
+     <path d="M266 95 C240 120 200 125 160 135 C110 148 56 170 54 220 C100 185 160 190 220 172 C250 162 266 150 266 130 z" style="fill:url(#back15-a);stroke:#0d1f80;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M266 163 C240 188 190 195 150 205 C110 215 56 230 54 255 C56 268 65 275 72 280 C110 250 160 255 220 240 C250 230 266 220 266 200 z" style="fill:url(#back15-a);stroke:#0d1f80;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M266 230 C240 250 180 258 150 265 C120 272 105 278 92 288 C110 296 130 300 160 300 C225 300 266 280 266 258 z" style="fill:url(#back15-a);stroke:#0d1f80;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

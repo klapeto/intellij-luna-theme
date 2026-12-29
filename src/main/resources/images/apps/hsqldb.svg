@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/hsqldb.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1502" y="-0.1440" width="1.3003" height="1.2879">
+   <feGaussianBlur stdDeviation="0.9073" />
+  </filter>
+  <linearGradient id="back10-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d6e7f7;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a3caed;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a98b2;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-333.160,-3.247) scale(0.33224)">
+     <path d="m 1092.6895,101.02734 a 9,9 0 0 0 -6.5469,2.13868 9,9 0 0 0 -0.9766,12.6914 l 24,28 a 9,9 0 0 0 12.6914,0.97656 9,9 0 0 0 0.9766,-12.6914 l -24,-28 a 9,9 0 0 0 -6.1445,-3.11524 z" style="fill:#000000;stroke:#000000;stroke-width:4.1536388140161735;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="1072" cy="75" r="64" style="fill:#000000;stroke:#000000;stroke-width:4.15" />
+     <path d="m 1077.4668,72.626953 a 8.5,8.5 0 0 0 -6.3496,1.416016 8.5,8.5 0 0 0 -2.0742,11.839843 l 40,56.999998 a 8.5,8.5 0 0 0 11.8398,2.07422 8.5,8.5 0 0 0 2.0742,-11.83984 l -40,-57.000003 a 8.5,8.5 0 0 0 -5.4902,-3.490234 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back10-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-333.160,-3.247) scale(0.33224)">
+     <path d="m 1092.6895,101.02734 a 9,9 0 0 0 -6.5469,2.13868 9,9 0 0 0 -0.9766,12.6914 l 24,28 a 9,9 0 0 0 12.6914,0.97656 9,9 0 0 0 0.9766,-12.6914 l -24,-28 a 9,9 0 0 0 -6.1445,-3.11524 z" style="fill:#4f9ad1;stroke:#1a4a73;stroke-width:4.1536388140161735;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="1072" cy="75" r="64" style="fill:url(#back10-a);stroke:#1a4a73;stroke-width:4.15" />
+     <path d="M1027 75 a45 45 0 1 0 90 0 a45 45 0 1 0 -90 0 z M1045 75 a27 27 0 1 0 54 0 a27 27 0 1 0 -54 0 z" style="fill:#4f9ad1;fill-rule:evenodd;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="1072" cy="75" r="10" style="fill:#4f9ad1;stroke:None;stroke-width:0.00" />
+     <path d="m 1077.4668,72.626953 a 8.5,8.5 0 0 0 -6.3496,1.416016 8.5,8.5 0 0 0 -2.0742,11.839843 l 40,56.999998 a 8.5,8.5 0 0 0 11.8398,2.07422 8.5,8.5 0 0 0 2.0742,-11.83984 l -40,-57.000003 a 8.5,8.5 0 0 0 -5.4902,-3.490234 z" style="fill:#4f9ad1;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

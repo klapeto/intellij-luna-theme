@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/tensorflow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1567" y="-0.1384" width="1.3134" height="1.2769">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+  <linearGradient id="back37-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb366;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff7a00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e66a00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back37-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffd27a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff9d00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f08a00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.740,0.740) scale(0.13912)">
+     <path d="M153 0 L20 78 L20 147 L99 102 L99 288 L153 320 z" style="fill:#000000;stroke:#000000;stroke-width:9.919137466307278;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M167 0 L300 78 L300 147 L221 102 L221 135 L260 158 L260 220 L221 198 L221 288 L167 320 z" style="fill:#000000;stroke:#000000;stroke-width:9.919137466307278;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back37-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.740,0.740) scale(0.13912)">
+     <path d="M153 0 L20 78 L20 147 L99 102 L99 288 L153 320 z" style="fill:url(#back37-a);stroke:#803a00;stroke-width:9.919137466307278;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M167 0 L300 78 L300 147 L221 102 L221 135 L260 158 L260 220 L221 198 L221 288 L167 320 z" style="fill:url(#back37-b);stroke:#803a00;stroke-width:9.919137466307278;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

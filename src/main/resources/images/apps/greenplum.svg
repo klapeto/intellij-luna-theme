@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/greenplum.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back8-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cbe6a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8bc832;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#689626;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.703,-2.703) scale(0.16064)">
+     <circle cx="160" cy="160" r="140" style="fill:#000000;stroke:#000000;stroke-width:5.73" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back8-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.703,-2.703) scale(0.16064)">
+     <circle cx="160" cy="160" r="140" style="fill:#8bc832;stroke:#3f6610;stroke-width:5.73" />
+     <circle cx="160" cy="160" r="120" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <path d="M60 160 C60 100 105 60 160 60 C190 60 220 78 240 92 C250 102 248 118 238 126 C190 165 165 195 150 232 C143 246 130 252 118 248 C80 235 60 200 60 160 z M112 160 C112 172 117 185 127 196 C132 202 140 206 146 200 C155 190 165 172 184 156 C192 148 202 142 199 132 C195 122 178 112 160 112 C135 112 112 130 112 160 z" style="fill:url(#back8-a);fill-rule:evenodd;stroke:#3f6610;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

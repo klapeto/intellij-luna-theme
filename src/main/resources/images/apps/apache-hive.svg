@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/apache-hive.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1409" y="-0.1536" width="1.2819" height="1.3072">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back2-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fff9a6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffee1f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6c800;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.513,-1.236) scale(0.16266)">
+     <path d="M102 150 C90 185 95 215 120 245 C145 272 170 282 190 278 C215 272 235 264 248 260 C220 262 195 255 182 245 C185 220 195 200 192 190 L140 130 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M88 24 C120 28 150 40 182 56 C195 45 215 38 230 46 C250 58 255 75 262 88 C256 100 255 108 252 112 C262 128 272 140 273 155 L272 165 H299 C298 185 290 205 280 215 C265 226 240 224 225 215 C220 225 205 224 195 215 C185 205 185 195 188 182 C172 172 165 150 168 128 C140 130 120 140 105 148 L65 148 C55 130 50 115 35 105 C25 85 25 70 34 55 C50 55 62 52 66 48 C72 38 80 30 88 24 z" style="fill:#000000;stroke:#000000;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back2-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.513,-1.236) scale(0.16266)">
+     <path d="M102 150 C90 185 95 215 120 245 C145 272 170 282 190 278 C215 272 235 264 248 260 C220 262 195 255 182 245 C185 220 195 200 192 190 L140 130 z" style="fill:#000000;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M107 160 C120 150 130 140 135 140 C145 175 160 200 172 208 V220 C140 218 115 190 107 160 z" style="fill:#ffee1f;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M125 243 C145 250 165 252 180 250 C187 256 190 262 188 268 C165 272 140 260 125 243 z" style="fill:#ffee1f;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M88 24 C120 28 150 40 182 56 C195 45 215 38 230 46 C250 58 255 75 262 88 C256 100 255 108 252 112 C262 128 272 140 273 155 L272 165 H299 C298 185 290 205 280 215 C265 226 240 224 225 215 C220 225 205 224 195 215 C185 205 185 195 188 182 C172 172 165 150 168 128 C140 130 120 140 105 148 L65 148 C55 130 50 115 35 105 C25 85 25 70 34 55 C50 55 62 52 66 48 C72 38 80 30 88 24 z" style="fill:url(#back2-a);stroke:#000000;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="228" cy="150" rx="12" ry="11" transform="rotate(0 228 150)" style="fill:#000000;stroke:none;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

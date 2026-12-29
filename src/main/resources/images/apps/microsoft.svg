@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/microsoft.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back17-r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f9b09c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f25022;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b63c1a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c5e08c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#7fba00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5f8c00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8cd6f8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#00a4ef;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#007bb3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffe08c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffb900;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf8b00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back17-logo">
+   <rect x="0" y="0" width="7" height="7" rx="0" style="fill:url(#back17-r);stroke:none;stroke-width:0.00" />
+   <rect x="8" y="0" width="7" height="7" rx="0" style="fill:url(#back17-g);stroke:none;stroke-width:0.00" />
+   <rect x="0" y="8" width="7" height="7" rx="0" style="fill:url(#back17-b);stroke:none;stroke-width:0.00" />
+   <rect x="8" y="8" width="7" height="7" rx="0" style="fill:url(#back17-y);stroke:none;stroke-width:0.00" />
+  </g>
+ </g>
+</svg>

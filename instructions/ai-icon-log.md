@@ -285,6 +285,60 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D128, logos of tools, languages and services (6 of 8): 42 icons, 45 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D128", a batch
+- **New designs, 42, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `amazon-redshift`, `apache-hive`, `apache-impala`, `apache-kafka`, `apache-spark`, `google-cloud`, `google-cloud-spanner`, `greenplum`, `h2-database`, `hsqldb`, `ibm`, `influxdb`, `informix`, `intersystems-cache`, `liquibase`, `mariadb`, `microsoft`, `mimer-sql`, `mongodb`, `mysql`, `netezza`, `openedge`, `oracle`, `postgresql`, `presto`, `rabbitmq`, `redis`, `sap-hana`, `singlestore`, `sqlite`, `sql-server`, `sun-microsystems`, `sybase`, `tair`, `tarantool`, `taurusdb`, `tensorflow`, `teradata`, `tibero`, `tidb`, `trino`, `turso`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `influxdb`, `informix`, `apache-kafka`, `sun-microsystems`, `taurusdb` (lines), `ibm`, `sap-hana` (flat letters), `microsoft`, `presto` (flat tiles). No internal ones at 16 px.
+- **Choices:** the names say the product where the IDE's are short: `h2-database`, `apache-hive`, `apache-impala`, `apache-spark`, `apache-kafka`, `amazon-redshift`, `sap-hana`, `sun-microsystems`. At 16 px the eyes, letters and small signs are drawn on whole pixels.
+- **Mapped:**
+  - `apps/amazon-redshift`: `/providers/redshift.svg`
+  - `apps/apache-hive`: `/providers/hive.svg`
+  - `apps/apache-impala`: `/providers/impala.svg`
+  - `apps/apache-kafka`: `/providers/kafka.svg`
+  - `apps/apache-spark`: `/providers/spark.svg`
+  - `apps/google-cloud`: `/providers/googleCloud.svg`, `/studio/icons/common/google-cloud.svg`
+  - `apps/google-cloud-spanner`: `/providers/googleCloudSpanner.svg`
+  - `apps/greenplum`: `/providers/greenplum.svg`
+  - `apps/h2-database`: `/providers/h2.svg`
+  - `apps/hsqldb`: `/providers/hsqldb.svg`
+  - `apps/ibm`: `/providers/ibm.svg`
+  - `apps/influxdb`: `/providers/influxDB.svg`
+  - `apps/informix`: `/providers/informix.svg`
+  - `apps/intersystems-cache`: `/providers/intersystemCache.svg`
+  - `apps/liquibase`: `/providers/liquibase.svg`
+  - `apps/mariadb`: `/providers/mariadb.svg`
+  - `apps/microsoft`: `/providers/microsoft.svg`
+  - `apps/mimer-sql`: `/providers/mimerSQL.svg`
+  - `apps/mongodb`: `/providers/mongoDB.svg`
+  - `apps/mysql`: `/providers/mysql.svg`
+  - `apps/netezza`: `/providers/netezza.svg`
+  - `apps/openedge`: `/providers/openedge.svg`
+  - `apps/oracle`: `/providers/oracle.svg`
+  - `apps/postgresql`: `/providers/postgresql.svg`
+  - `apps/presto`: `/providers/presto.svg`
+  - `apps/rabbitmq`: `/providers/rabbitMQ.svg`
+  - `apps/redis`: `/providers/redis.svg`
+  - `apps/sap-hana`: `/providers/HANA.svg`
+  - `apps/singlestore`: `/providers/singlestore.svg`
+  - `apps/sql-server`: `/providers/sqlServer.svg`
+  - `apps/sqlite`: `/providers/sqlite.svg`
+  - `apps/sun-microsystems`: `/providers/sun.svg`
+  - `apps/sybase`: `/providers/sybase.svg`
+  - `apps/tair`: `/providers/tair.svg`
+  - `apps/tarantool`: `/providers/tarantool.svg`
+  - `apps/taurusdb`: `/providers/taurusDB.svg`
+  - `apps/tensorflow`: `/providers/tensorFlow.svg`, `/icons/dataframes/tensorFlow.svg`, `/icons/com/jetbrains/pythonCore/python/tensorFlow.svg`
+  - `apps/teradata`: `/providers/teradata.svg`
+  - `apps/tibero`: `/providers/tibero.svg`
+  - `apps/tidb`: `/providers/tidb.svg`
+  - `apps/trino`: `/providers/trino.svg`
+  - `apps/turso`: `/providers/turso.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D127, logos of tools, languages and services (5 of 8): 38 icons, 53 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

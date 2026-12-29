@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/tarantool.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1274" y="-0.1737" width="1.2548" height="1.3475">
+   <feGaussianBlur stdDeviation="0.7963" />
+  </filter>
+  <linearGradient id="back35-a" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ff1433;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff7a85;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back35-b" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ff7a85;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff1433;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <g transform="rotate(45 122 160)">
+      <rect x="37.0" y="75.0" width="170" height="170" rx="45" style="fill:#000000;stroke:#000000;stroke-width:8.68" />
+     </g>
+     <g transform="rotate(45 219 160)">
+      <rect x="152.0" y="93.0" width="134" height="134" rx="34" style="fill:#000000;stroke:#000000;stroke-width:8.68" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back35-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <g transform="rotate(45 122 160)">
+      <rect x="37.0" y="75.0" width="170" height="170" rx="45" style="fill:url(#back35-a);stroke:#80000d;stroke-width:8.68" />
+     </g>
+     <g transform="rotate(45 219 160)">
+      <rect x="152.0" y="93.0" width="134" height="134" rx="34" style="fill:url(#back35-b);stroke:#80000d;stroke-width:8.68" />
+     </g>
+     <path d="M139 160 C139 142 160 122 181 100 C203 122 223 142 223 160 C223 178 203 198 181 220 C160 198 139 178 139 160 z" style="fill:#f50a26;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

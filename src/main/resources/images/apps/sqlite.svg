@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/sqlite.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1552" y="-0.1396" width="1.3103" height="1.2793">
+   <feGaussianBlur stdDeviation="0.8728" />
+  </filter>
+  <linearGradient id="back30-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#93c6e8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#0f80cc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0b6099;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back30-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#91aebc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#0a4a6b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#083850;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.439,-2.474) scale(0.16072)">
+     <rect x="40" y="33" width="195" height="235" rx="20" style="fill:#000000;stroke:#000000;stroke-width:8.59" />
+     <path d="M185 297 C178 270 180 240 172 230 C165 215 165 190 178 150 C190 90 225 25 265 20 C290 22 295 60 280 100 C272 130 260 150 250 155 L230 160 L243 163 C235 180 225 195 212 200 C195 205 186 225 184 240 C182 260 183 280 187 297 z" style="fill:#000000;stroke:#000000;stroke-width:8.586253369272239;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back30-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.439,-2.474) scale(0.16072)">
+     <rect x="40" y="33" width="195" height="235" rx="20" style="fill:url(#back30-a);stroke:#073b61;stroke-width:8.59" />
+     <path d="M185 297 C178 270 180 240 172 230 C165 215 165 190 178 150 C190 90 225 25 265 20 C290 22 295 60 280 100 C272 130 260 150 250 155 L230 160 L243 163 C235 180 225 195 212 200 C195 205 186 225 184 240 C182 260 183 280 187 297 z" style="fill:url(#back30-b);stroke:#001a29;stroke-width:8.586253369272239;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M268 42 C220 100 190 165 184 240" style="fill:none;stroke:#cce6f7;stroke-width:14;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

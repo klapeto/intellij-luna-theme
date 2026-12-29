@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/tair.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back34-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f6bf95;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ea7014;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b0540f;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-59.130,-236.718) scale(0.33319)">
+     <path d="M246 712 L266 742 L246 750 L227 742 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M221 751 L246 762 L272 751 L283 768 L246 785 L210 768 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M204 777 L246 796 L289 777 L298 791 L246 814 L195 791 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M189 800 L246 826 L304 800 L314 818 L246 847 L179 818 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back34-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-59.130,-236.718) scale(0.33319)">
+     <path d="M246 712 L266 742 L246 750 L227 742 z" style="fill:url(#back34-a);stroke:#73330a;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M221 751 L246 762 L272 751 L283 768 L246 785 L210 768 z" style="fill:url(#back34-a);stroke:#73330a;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M204 777 L246 796 L289 777 L298 791 L246 814 L195 791 z" style="fill:url(#back34-a);stroke:#73330a;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M189 800 L246 826 L304 800 L314 818 L246 847 L179 818 z" style="fill:url(#back34-a);stroke:#73330a;stroke-width:2.7612;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

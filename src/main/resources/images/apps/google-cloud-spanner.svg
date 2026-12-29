@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/google-cloud-spanner.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1396" y="-0.1552" width="1.2793" height="1.3103">
+   <feGaussianBlur stdDeviation="0.8728" />
+  </filter>
+  <linearGradient id="back7-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aac9fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4286f5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3264b8;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-0.724,-153.908) scale(0.29289)">
+     <path d="M37.10 542.98 Q41.00 536.00 49.00 536.00 L113.00 536.00 Q121.00 536.00 124.90 542.98 L155.10 597.02 Q159.00 604.00 155.10 610.98 L124.90 665.02 Q121.00 672.00 113.00 672.00 L49.00 672.00 Q41.00 672.00 37.10 665.02 L6.90 610.98 Q3.00 604.00 6.90 597.02 z" style="fill:#000000;stroke:#000000;stroke-width:4.711590296495957;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back7-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-0.724,-153.908) scale(0.29289)">
+     <path d="M37.10 542.98 Q41.00 536.00 49.00 536.00 L113.00 536.00 Q121.00 536.00 124.90 542.98 L155.10 597.02 Q159.00 604.00 155.10 610.98 L124.90 665.02 Q121.00 672.00 113.00 672.00 L49.00 672.00 Q41.00 672.00 37.10 665.02 L6.90 610.98 Q3.00 604.00 6.90 597.02 z" style="fill:url(#back7-a);stroke:#0d3380;stroke-width:4.711590296495957;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="6" y="2" width="1" height="2" style="fill:#ffffff" />
+   <rect x="8" y="2" width="1" height="2" style="fill:#ffffff" />
+   <rect x="7" y="4" width="1" height="4" style="fill:#ffffff" />
+   <rect x="6" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="9" width="2" height="1" style="fill:#ffffff" />
+   <rect x="4" y="10" width="1" height="2" style="fill:#ffffff" />
+   <rect x="10" y="9" width="2" height="1" style="fill:#ffffff" />
+   <rect x="10" y="10" width="1" height="2" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

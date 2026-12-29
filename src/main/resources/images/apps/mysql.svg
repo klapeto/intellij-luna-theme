@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/mysql.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1452" y="-0.1489" width="1.2904" height="1.2977">
+   <feGaussianBlur stdDeviation="0.9149" />
+  </filter>
+  <linearGradient id="back20-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#e8f5fc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a3d4ed;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-1.991,-1.833) scale(0.15817)">
+     <path d="M20 40 C18 22 35 18 50 30 C60 38 75 42 90 42 C140 50 180 95 195 140 C205 165 212 180 222 190 C250 200 275 205 290 238 C275 243 255 240 240 243 C260 260 285 265 297 292 C260 285 220 285 195 280 C170 268 155 250 135 225 C120 205 108 190 100 168 C92 185 95 200 90 212 C82 218 72 215 68 205 C58 180 68 150 75 130 C60 118 50 95 42 72 C32 62 22 55 20 40 z" style="fill:#000000;stroke:#000000;stroke-width:15;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-1.991,-1.833) scale(0.15817)">
+     <path d="M20 40 C18 22 35 18 50 30 C60 38 75 42 90 42 C140 50 180 95 195 140 C205 165 212 180 222 190 C250 200 275 205 290 238 C275 243 255 240 240 243 C260 260 285 265 297 292 C260 285 220 285 195 280 C170 268 155 250 135 225 C120 205 108 190 100 168 C92 185 95 200 90 212 C82 218 72 215 68 205 C58 180 68 150 75 130 C60 118 50 95 42 72 C32 62 22 55 20 40 z" style="fill:url(#back20-a);stroke:#1f86bf;stroke-width:15;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="86" cy="74" rx="11" ry="11" transform="rotate(0 86 74)" style="fill:#145c85;stroke:none;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D127 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D128 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2084 icons for 9572 IDE paths. The number of D designs is an upper limit: many
+Already done: 2126 icons for 9617 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -221,7 +221,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D125 (done) | Logos of tools, languages and services (3 of 8) | 41 | 76 |
 | D126 (done) | Logos of tools, languages and services (4 of 8) | 42 | 69 |
 | D127 (done) | Logos of tools, languages and services (5 of 8) | 41 | 53 |
-| D128 | Logos of tools, languages and services (6 of 8) | 42 | 45 |
+| D128 (done) | Logos of tools, languages and services (6 of 8) | 42 | 45 |
 | D129 | Logos of tools, languages and services (7 of 8) | 41 | 64 |
 | D130 | Logos of tools, languages and services (8 of 8) | 58 | 83 |
 | D131 | ReSharper: moving rings of the analysis icon | 32 | 32 |
@@ -5392,48 +5392,48 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D128: Logos of tools, languages and services (6 of 8)
 
-- [ ] `/providers/googleCloud.svg`; same name: `/studio/icons/common/google-cloud.svg`
-- [ ] `/providers/googleCloudSpanner.svg`
-- [ ] `/providers/greenplum.svg`
-- [ ] `/providers/h2.svg`
-- [ ] `/providers/HANA.svg`
-- [ ] `/providers/hive.svg`
-- [ ] `/providers/hsqldb.svg`
-- [ ] `/providers/ibm.svg`
-- [ ] `/providers/impala.svg`
-- [ ] `/providers/influxDB.svg`
-- [ ] `/providers/informix.svg`
-- [ ] `/providers/intersystemCache.svg`
-- [ ] `/providers/kafka.svg`
-- [ ] `/providers/liquibase.svg`
-- [ ] `/providers/mariadb.svg`
-- [ ] `/providers/microsoft.svg`
-- [ ] `/providers/mimerSQL.svg`
-- [ ] `/providers/mongoDB.svg`
-- [ ] `/providers/mysql.svg`
-- [ ] `/providers/netezza.svg`
-- [ ] `/providers/openedge.svg`
-- [ ] `/providers/oracle.svg`
-- [ ] `/providers/postgresql.svg`
-- [ ] `/providers/presto.svg`
-- [ ] `/providers/rabbitMQ.svg`
-- [ ] `/providers/redis.svg`
-- [ ] `/providers/redshift.svg`
-- [ ] `/providers/singlestore.svg`
-- [ ] `/providers/spark.svg`
-- [ ] `/providers/sqlite.svg`
-- [ ] `/providers/sqlServer.svg`
-- [ ] `/providers/sun.svg`
-- [ ] `/providers/sybase.svg`
-- [ ] `/providers/tair.svg`
-- [ ] `/providers/tarantool.svg`
-- [ ] `/providers/taurusDB.svg`
-- [ ] `/providers/tensorFlow.svg`; also: `/icons/dataframes/tensorFlow.svg`, `/icons/com/jetbrains/pythonCore/python/tensorFlow.svg`
-- [ ] `/providers/teradata.svg`
-- [ ] `/providers/tibero.svg`
-- [ ] `/providers/tidb.svg`
-- [ ] `/providers/trino.svg`
-- [ ] `/providers/turso.svg`
+- [x] `/providers/googleCloud.svg`; same name: `/studio/icons/common/google-cloud.svg`
+- [x] `/providers/googleCloudSpanner.svg`
+- [x] `/providers/greenplum.svg`
+- [x] `/providers/h2.svg`
+- [x] `/providers/HANA.svg`
+- [x] `/providers/hive.svg`
+- [x] `/providers/hsqldb.svg`
+- [x] `/providers/ibm.svg`
+- [x] `/providers/impala.svg`
+- [x] `/providers/influxDB.svg`
+- [x] `/providers/informix.svg`
+- [x] `/providers/intersystemCache.svg`
+- [x] `/providers/kafka.svg`
+- [x] `/providers/liquibase.svg`
+- [x] `/providers/mariadb.svg`
+- [x] `/providers/microsoft.svg`
+- [x] `/providers/mimerSQL.svg`
+- [x] `/providers/mongoDB.svg`
+- [x] `/providers/mysql.svg`
+- [x] `/providers/netezza.svg`
+- [x] `/providers/openedge.svg`
+- [x] `/providers/oracle.svg`
+- [x] `/providers/postgresql.svg`
+- [x] `/providers/presto.svg`
+- [x] `/providers/rabbitMQ.svg`
+- [x] `/providers/redis.svg`
+- [x] `/providers/redshift.svg`
+- [x] `/providers/singlestore.svg`
+- [x] `/providers/spark.svg`
+- [x] `/providers/sqlite.svg`
+- [x] `/providers/sqlServer.svg`
+- [x] `/providers/sun.svg`
+- [x] `/providers/sybase.svg`
+- [x] `/providers/tair.svg`
+- [x] `/providers/tarantool.svg`
+- [x] `/providers/taurusDB.svg`
+- [x] `/providers/tensorFlow.svg`; also: `/icons/dataframes/tensorFlow.svg`, `/icons/com/jetbrains/pythonCore/python/tensorFlow.svg`
+- [x] `/providers/teradata.svg`
+- [x] `/providers/tibero.svg`
+- [x] `/providers/tidb.svg`
+- [x] `/providers/trino.svg`
+- [x] `/providers/turso.svg`
 
 ## D129: Logos of tools, languages and services (7 of 8)
 

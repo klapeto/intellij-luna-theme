@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/sql-server.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1583" y="-0.1372" width="1.3166" height="1.2744">
+   <feGaussianBlur stdDeviation="0.8575" />
+  </filter>
+  <linearGradient id="back31-a" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#2e3aa6;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#0a82e0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1ab0ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back31-b" x1="0" y1="0" x2="1" y2="0.2">
+   <stop offset="0" style="stop-color:#2e92e0;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#82b5f2;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b8c4fc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back31-c" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#2e2a8c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0a82e0;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.615,-2.615) scale(0.16010)">
+     <path d="M130 150 H190 V132 C240 136 280 155 280 175 C280 200 225 216 160 216 H130 z" style="fill:#000000;stroke:#000000;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 62 C40 40 95 20 160 20 C225 20 280 40 280 62 V112 C278 126 265 124 255 116 C240 108 210 104 160 104 C90 104 40 84 40 62 z" style="fill:#000000;stroke:#000000;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 62 C40 84 90 104 160 104 H172 C185 104 190 112 190 122 V165 C190 180 182 188 168 188 C95 188 40 172 40 142 z" style="fill:#000000;stroke:#000000;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 212 C42 194 58 196 66 204 C95 214 125 216 160 216 C225 216 280 200 280 175 V258 C280 282 225 300 160 300 C95 300 40 282 40 258 z" style="fill:#000000;stroke:#000000;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back31-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.615,-2.615) scale(0.16010)">
+     <path d="M130 150 H190 V132 C240 136 280 155 280 175 C280 200 225 216 160 216 H130 z" style="fill:url(#back31-c);stroke:#0a2e66;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 62 C40 40 95 20 160 20 C225 20 280 40 280 62 V112 C278 126 265 124 255 116 C240 108 210 104 160 104 C90 104 40 84 40 62 z" style="fill:url(#back31-a);stroke:#0a2e66;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 62 C40 84 90 104 160 104 H172 C185 104 190 112 190 122 V165 C190 180 182 188 168 188 C95 188 40 172 40 142 z" style="fill:url(#back31-b);stroke:#0a2e66;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 212 C42 194 58 196 66 204 C95 214 125 216 160 216 C225 216 280 200 280 175 V258 C280 282 225 300 160 300 C95 300 40 282 40 258 z" style="fill:url(#back31-b);stroke:#0a2e66;stroke-width:6.7043426531826285;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
