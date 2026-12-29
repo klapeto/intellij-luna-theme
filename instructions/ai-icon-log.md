@@ -285,6 +285,77 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D145, Godot node types (7 of 18): 17 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D145", a batch
+- **New designs, 17,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/layout/checkbox-empty-off`
+  - `actions/layout/checkbox-partial-off`
+  - `actions/layout/radio-button-empty-off`
+  - `actions/layout/radio-button-off`
+  - `actions/layout/scroll-button-left`
+  - `actions/layout/scroll-button-left-hover`
+  - `actions/layout/scroll-button-right`
+  - `actions/layout/scroll-button-right-hover`
+  - `actions/layout/scroll-thumb`
+  - `actions/layout/scroll-thumb-hover`
+  - `actions/layout/scroll-thumb-pressed`
+  - `actions/layout/spin-buttons`
+  - `actions/layout/spin-buttons-off`
+  - `actions/window/resize-grip-top-left`
+  - `objects/progress-blocks`
+  - `objects/slider-thumb`
+  - `objects/slider-thumb-hover`
+- **Choices:** the parts of Godot's own controls (`Gui…`) look like the Windows XP control they stand for, at the size of an icon: scroll bar and spin box buttons, the thumbs of scroll bar and slider, progress blocks. States differ: pale blue under the pointer (orange for the slider), dark blue when pressed, grey when disabled. `GuiVisibility…`: the eye, crossed out when hidden, grey for "X-ray".
+- **Shadows:** outer shadow for all, no internal ones, as in the sister.
+- **Mapped:**
+  - `actions/layout/checkbox-empty`: `/icons/godot_editor/GuiUnchecked.svg`
+  - `actions/layout/checkbox-empty-off`: `/icons/godot_editor/GuiUncheckedDisabled.svg`
+  - `actions/layout/checkbox-partial-off`: `/icons/godot_editor/GuiIndeterminateDisabled.svg`
+  - `actions/layout/container-bars`: `/icons/godot_editor/HBoxContainer.svg`
+  - `actions/layout/radio-button`: `/icons/godot_editor/GuiRadioChecked.svg`
+  - `actions/layout/radio-button-empty`: `/icons/godot_editor/GuiRadioUnchecked.svg`
+  - `actions/layout/radio-button-empty-off`: `/icons/godot_editor/GuiRadioUncheckedDisabled.svg`
+  - `actions/layout/radio-button-off`: `/icons/godot_editor/GuiRadioCheckedDisabled.svg`
+  - `actions/layout/scroll-button-left`: `/icons/godot_editor/GuiScrollArrowLeft.svg`
+  - `actions/layout/scroll-button-left-hover`: `/icons/godot_editor/GuiScrollArrowLeftHl.svg`
+  - `actions/layout/scroll-button-right`: `/icons/godot_editor/GuiScrollArrowRight.svg`
+  - `actions/layout/scroll-button-right-hover`: `/icons/godot_editor/GuiScrollArrowRightHl.svg`
+  - `actions/layout/scroll-thumb`: `/icons/godot_editor/GuiScrollGrabber.svg`
+  - `actions/layout/scroll-thumb-hover`: `/icons/godot_editor/GuiScrollGrabberHl.svg`
+  - `actions/layout/scroll-thumb-pressed`: `/icons/godot_editor/GuiScrollGrabberPressed.svg`
+  - `actions/layout/scrollbar`: `/icons/godot_editor/GuiScrollBg.svg`
+  - `actions/layout/spin-buttons`: `/icons/godot_editor/GuiSpinboxUpdown.svg`
+  - `actions/layout/spin-buttons-off`: `/icons/godot_editor/GuiSpinboxUpdownDisabled.svg`
+  - `actions/menu/dropdown`: `/icons/godot_editor/GuiOptionArrow.svg`
+  - `actions/menu/menu-more`: `/icons/godot_editor/GuiTabMenu.svg`, `/icons/godot_editor/GuiTabMenuHl.svg`
+  - `actions/navigation/go-first`: `/icons/godot_editor/GuiTabMirrored.svg`
+  - `actions/navigation/go-last`: `/icons/godot_editor/GuiTab.svg`
+  - `actions/navigation/pan-down`: `/icons/godot_editor/GuiTreeArrowDown.svg`
+  - `actions/navigation/pan-end`: `/icons/godot_editor/GuiTreeArrowRight.svg`
+  - `actions/navigation/pan-start`: `/icons/godot_editor/GuiTreeArrowLeft.svg`
+  - `actions/navigation/pan-up`: `/icons/godot_editor/GuiTreeArrowUp.svg`
+  - `actions/navigation/pan-vertical`: `/icons/godot_editor/GuiTreeUpdown.svg`
+  - `actions/symbols/eye`: `/icons/godot_editor/GuiVisibilityVisible.svg`, `/icons/godot_editor/GuiVisibilityVisibleDark.svg`
+  - `actions/symbols/eye-off`: `/icons/godot_editor/GuiVisibilityXray.svg`
+  - `actions/view/view-hidden`: `/icons/godot_editor/GuiVisibilityHidden.svg`, `/icons/godot_editor/GuiVisibilityHiddenDark.svg`
+  - `actions/window/resize-grip-left`: `/icons/godot_editor/GuiResizerMirrored.svg`
+  - `actions/window/resize-grip-right`: `/icons/godot_editor/GuiResizer.svg`
+  - `actions/window/resize-grip-top-left`: `/icons/godot_editor/GuiResizerTopLeft.svg`
+  - `actions/window/view-split-top-bottom`: `/icons/godot_editor/GuiVsplitBg.svg`
+  - `devices/audio-headphones`: `/icons/godot_editor/Headphones.svg`
+  - `devices/keyboard-spacebar`: `/icons/godot_editor/GuiSpace.svg`
+  - `objects/chessboard`: `/icons/godot_editor/GuiMiniCheckerboard.svg`
+  - `objects/progress-bar`: `/icons/godot_editor/GuiProgressBar.svg`
+  - `objects/progress-blocks`: `/icons/godot_editor/GuiProgressFill.svg`
+  - `objects/slider-thumb`: `/icons/godot_editor/GuiSliderGrabber.svg`
+  - `objects/slider-thumb-hover`: `/icons/godot_editor/GuiSliderGrabberHl.svg`
+  - `objects/slider-ticks`: `/icons/godot_editor/GuiVTick.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D144, Godot node types (6 of 18): 23 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

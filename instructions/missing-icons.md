@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D144 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D145 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2505 icons for 10331 IDE paths. The number of D designs is an upper limit: many
+Already done: 2522 icons for 10376 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -239,7 +239,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D142 (done) | Godot engine node types (4 of 18) | 45 | 48 |
 | D143 (done) | Godot engine node types (5 of 18) | 45 | 47 |
 | D144 (done) | Godot engine node types (6 of 18) | 44 | 45 |
-| D145 | Godot engine node types (7 of 18) | 45 | 45 |
+| D145 (done) | Godot engine node types (7 of 18) | 45 | 45 |
 | D146 | Godot engine node types (8 of 18) | 44 | 46 |
 | D147 | Godot engine node types (9 of 18) | 45 | 45 |
 | D148 | Godot engine node types (10 of 18) | 45 | 46 |
@@ -6134,51 +6134,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D145: Godot engine node types (7 of 18)
 
-- [ ] `/icons/godot_editor/GuiIndeterminateDisabled.svg`
-- [ ] `/icons/godot_editor/GuiMiniCheckerboard.svg`
-- [ ] `/icons/godot_editor/GuiOptionArrow.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiProgressBar.svg`
-- [ ] `/icons/godot_editor/GuiProgressFill.svg`
-- [ ] `/icons/godot_editor/GuiRadioChecked.svg`
-- [ ] `/icons/godot_editor/GuiRadioCheckedDisabled.svg`
-- [ ] `/icons/godot_editor/GuiRadioUnchecked.svg`
-- [ ] `/icons/godot_editor/GuiRadioUncheckedDisabled.svg`
-- [ ] `/icons/godot_editor/GuiResizer.svg`
-- [ ] `/icons/godot_editor/GuiResizerMirrored.svg`
-- [ ] `/icons/godot_editor/GuiResizerTopLeft.svg`
-- [ ] `/icons/godot_editor/GuiScrollArrowLeft.svg`
-- [ ] `/icons/godot_editor/GuiScrollArrowLeftHl.svg`
-- [ ] `/icons/godot_editor/GuiScrollArrowRight.svg`
-- [ ] `/icons/godot_editor/GuiScrollArrowRightHl.svg`
-- [ ] `/icons/godot_editor/GuiScrollBg.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiScrollGrabber.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiScrollGrabberHl.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiScrollGrabberPressed.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiSliderGrabber.svg`
-- [ ] `/icons/godot_editor/GuiSliderGrabberHl.svg`
-- [ ] `/icons/godot_editor/GuiSpace.svg` (8×8)
-- [ ] `/icons/godot_editor/GuiSpinboxUpdown.svg`
-- [ ] `/icons/godot_editor/GuiSpinboxUpdownDisabled.svg`
-- [ ] `/icons/godot_editor/GuiTab.svg` (8×8)
-- [ ] `/icons/godot_editor/GuiTabMenu.svg`
-- [ ] `/icons/godot_editor/GuiTabMenuHl.svg`
-- [ ] `/icons/godot_editor/GuiTabMirrored.svg` (8×8)
-- [ ] `/icons/godot_editor/GuiTreeArrowDown.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiTreeArrowLeft.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiTreeArrowRight.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiTreeArrowUp.svg` (12×12)
-- [ ] `/icons/godot_editor/GuiTreeUpdown.svg`
-- [ ] `/icons/godot_editor/GuiUnchecked.svg`
-- [ ] `/icons/godot_editor/GuiUncheckedDisabled.svg`
-- [ ] `/icons/godot_editor/GuiVisibilityHidden.svg`
-- [ ] `/icons/godot_editor/GuiVisibilityHiddenDark.svg`
-- [ ] `/icons/godot_editor/GuiVisibilityVisible.svg`
-- [ ] `/icons/godot_editor/GuiVisibilityVisibleDark.svg`
-- [ ] `/icons/godot_editor/GuiVisibilityXray.svg`
-- [ ] `/icons/godot_editor/GuiVsplitBg.svg` (8×8)
-- [ ] `/icons/godot_editor/GuiVTick.svg` (16×4)
-- [ ] `/icons/godot_editor/HBoxContainer.svg`
-- [ ] `/icons/godot_editor/Headphones.svg`
+- [x] `/icons/godot_editor/GuiIndeterminateDisabled.svg`
+- [x] `/icons/godot_editor/GuiMiniCheckerboard.svg`
+- [x] `/icons/godot_editor/GuiOptionArrow.svg` (12×12)
+- [x] `/icons/godot_editor/GuiProgressBar.svg`
+- [x] `/icons/godot_editor/GuiProgressFill.svg`
+- [x] `/icons/godot_editor/GuiRadioChecked.svg`
+- [x] `/icons/godot_editor/GuiRadioCheckedDisabled.svg`
+- [x] `/icons/godot_editor/GuiRadioUnchecked.svg`
+- [x] `/icons/godot_editor/GuiRadioUncheckedDisabled.svg`
+- [x] `/icons/godot_editor/GuiResizer.svg`
+- [x] `/icons/godot_editor/GuiResizerMirrored.svg`
+- [x] `/icons/godot_editor/GuiResizerTopLeft.svg`
+- [x] `/icons/godot_editor/GuiScrollArrowLeft.svg`
+- [x] `/icons/godot_editor/GuiScrollArrowLeftHl.svg`
+- [x] `/icons/godot_editor/GuiScrollArrowRight.svg`
+- [x] `/icons/godot_editor/GuiScrollArrowRightHl.svg`
+- [x] `/icons/godot_editor/GuiScrollBg.svg` (12×12)
+- [x] `/icons/godot_editor/GuiScrollGrabber.svg` (12×12)
+- [x] `/icons/godot_editor/GuiScrollGrabberHl.svg` (12×12)
+- [x] `/icons/godot_editor/GuiScrollGrabberPressed.svg` (12×12)
+- [x] `/icons/godot_editor/GuiSliderGrabber.svg`
+- [x] `/icons/godot_editor/GuiSliderGrabberHl.svg`
+- [x] `/icons/godot_editor/GuiSpace.svg` (8×8)
+- [x] `/icons/godot_editor/GuiSpinboxUpdown.svg`
+- [x] `/icons/godot_editor/GuiSpinboxUpdownDisabled.svg`
+- [x] `/icons/godot_editor/GuiTab.svg` (8×8)
+- [x] `/icons/godot_editor/GuiTabMenu.svg`
+- [x] `/icons/godot_editor/GuiTabMenuHl.svg`
+- [x] `/icons/godot_editor/GuiTabMirrored.svg` (8×8)
+- [x] `/icons/godot_editor/GuiTreeArrowDown.svg` (12×12)
+- [x] `/icons/godot_editor/GuiTreeArrowLeft.svg` (12×12)
+- [x] `/icons/godot_editor/GuiTreeArrowRight.svg` (12×12)
+- [x] `/icons/godot_editor/GuiTreeArrowUp.svg` (12×12)
+- [x] `/icons/godot_editor/GuiTreeUpdown.svg`
+- [x] `/icons/godot_editor/GuiUnchecked.svg`
+- [x] `/icons/godot_editor/GuiUncheckedDisabled.svg`
+- [x] `/icons/godot_editor/GuiVisibilityHidden.svg`
+- [x] `/icons/godot_editor/GuiVisibilityHiddenDark.svg`
+- [x] `/icons/godot_editor/GuiVisibilityVisible.svg`
+- [x] `/icons/godot_editor/GuiVisibilityVisibleDark.svg`
+- [x] `/icons/godot_editor/GuiVisibilityXray.svg`
+- [x] `/icons/godot_editor/GuiVsplitBg.svg` (8×8)
+- [x] `/icons/godot_editor/GuiVTick.svg` (16×4)
+- [x] `/icons/godot_editor/HBoxContainer.svg`
+- [x] `/icons/godot_editor/Headphones.svg`
 
 ## D146: Godot engine node types (8 of 18)
 
