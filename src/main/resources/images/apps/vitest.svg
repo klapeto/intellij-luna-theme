@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/vitest.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back31-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c0d298;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#729b1b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#567414;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back31-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#dde8c3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3cc7a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#86995c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back31-y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fee6a0;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#fcc72b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bd9520;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-47.801,-151.921) scale(0.28723)">
+     <path d="M169 603 L181 592 L246 656 L312 592 L324 604 L246 681 z" style="fill:#000000;stroke:#000000;stroke-width:4.804582210242589;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M260 537 L258 573 L286 577 L247 634 L243 600 L217 596 z" style="fill:#000000;stroke:#000000;stroke-width:4.804582210242589;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back31-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-47.801,-151.921) scale(0.28723)">
+     <path d="M169 603 L181 592 L246 656 L312 592 L324 604 L246 681 z" style="fill:url(#back31-a);stroke:#33470d;stroke-width:4.804582210242589;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M169 603 L181 592 L218 628 L206 640 z" style="fill:url(#back31-b);stroke:#33470d;stroke-width:4.804582210242589;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M260 537 L258 573 L286 577 L247 634 L243 600 L217 596 z" style="fill:url(#back31-y);stroke:#805c00;stroke-width:4.804582210242589;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

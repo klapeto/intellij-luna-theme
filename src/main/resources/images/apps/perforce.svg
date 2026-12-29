@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/perforce.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back5-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a4c0f8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3574f0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2857b4;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-54.109,-55.715) scale(0.16064)">
+     <path d="M350 490 C350 478 357 470 366 465 L565 355 C585 343 610 355 610 380 V600 C610 625 585 638 565 626 L499 590 L524 549 L540 557 C556 565 569 555 569 540 V468 L536 487 V518 L476 485 L569 434 V428 C569 412 555 405 540 413 L440 468 C426 478 426 492 440 501 L496 533 L471 574 L366 515 C355 509 350 500 350 490 z" style="fill:#000000;stroke:#000000;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-54.109,-55.715) scale(0.16064)">
+     <path d="M350 490 C350 478 357 470 366 465 L565 355 C585 343 610 355 610 380 V600 C610 625 585 638 565 626 L499 590 L524 549 L540 557 C556 565 569 555 569 540 V468 L536 487 V518 L476 485 L569 434 V428 C569 412 555 405 540 413 L440 468 C426 478 426 492 440 501 L496 533 L471 574 L366 515 C355 509 350 500 350 490 z" style="fill:url(#back5-a);stroke:#0d2e80;stroke-width:5.727;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/vagrant.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1482" y="-0.1458" width="1.2965" height="1.2915">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back28-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#98c6ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1a80ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1460bf;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back28-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#96b7ee;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1560d9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1048a3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-178.917,-250.255) scale(0.35055)">
+     <path d="M514 726 L532 716 L558 731 L558 752 L576 790 L576 843 L552 830 L514 740 z" style="fill:#000000;stroke:#000000;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M638 726 L620 716 L593 731 L593 752 L576 790 L576 843 L600 830 L638 740 z" style="fill:#000000;stroke:#000000;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back28-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-178.917,-250.255) scale(0.35055)">
+     <path d="M514 726 L532 716 L558 731 L558 752 L576 790 L576 843 L552 830 L514 740 z" style="fill:url(#back28-a);stroke:#06285c;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M638 726 L620 716 L593 731 L593 752 L576 790 L576 843 L600 830 L638 740 z" style="fill:url(#back28-b);stroke:#06285c;stroke-width:3.9366576819407015;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M541 741 L558 731 L558 752 L576 790 L576 797 L565 803 z" style="fill:#0d4bb3;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

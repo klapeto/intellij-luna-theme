@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/utplsql.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back27-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b6dfee;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#5cb8d9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#458aa3;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-111.542,-232.008) scale(0.32735)">
+     <path d="M369 711 H444 C460 711 470 722 470 737 V812 C470 820 467 826 462 831 L479 847 H445 L436 838 H369 C353 838 343 827 343 812 V737 C343 722 353 711 369 711 z" style="fill:#000000;stroke:#000000;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back27-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-111.542,-232.008) scale(0.32735)">
+     <path d="M369 711 H444 C460 711 470 722 470 737 V812 C470 820 467 826 462 831 L479 847 H445 L436 838 H369 C353 838 343 827 343 812 V737 C343 722 353 711 369 711 z" style="fill:url(#back27-a);stroke:#1a5c73;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="3" y="2" width="8" height="1" style="fill:#ffffff" />
+   <rect x="2" y="3" width="10" height="1" style="fill:#ffffff" />
+   <rect x="3" y="4" width="8" height="1" style="fill:#ffffff" />
+   <rect x="2" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="7" width="8" height="1" style="fill:#ffffff" />
+   <rect x="2" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="10" width="8" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

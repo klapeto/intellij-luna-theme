@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/aspire.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1389" y="-0.1561" width="1.2778" height="1.3122">
+   <feGaussianBlur stdDeviation="0.8537" />
+  </filter>
+  <linearGradient id="back1-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b1a0ec;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#512bd4;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3d209f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cabef5;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8a6fe8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#6853ae;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-c" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d1c7f7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-51.708,-106.901) scale(0.30493)">
+     <path d="M237.03 369.87 Q245.00 356.00 252.97 369.87 L314.03 476.13 Q322.00 490.00 306.00 490.00 L184.00 490.00 Q168.00 490.00 175.97 476.13 z" style="fill:#000000;stroke:#000000;stroke-width:4.525606469002696;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-51.708,-106.901) scale(0.30493)">
+     <path d="M237.03 369.87 Q245.00 356.00 252.97 369.87 L314.03 476.13 Q322.00 490.00 306.00 490.00 L184.00 490.00 Q168.00 490.00 175.97 476.13 z" style="fill:url(#back1-a);stroke:#1f0d66;stroke-width:4.525606469002696;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M227.07 400.70 Q232.00 392.00 237.00 400.66 L279.00 473.34 Q284.00 482.00 274.00 482.00 L191.00 482.00 Q181.00 482.00 185.93 473.30 z" style="fill:url(#back1-b);stroke:#3d1fa6;stroke-width:4.525606469002696;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M209.08 431.98 Q213.00 425.00 217.01 431.92 L241.99 475.08 Q246.00 482.00 238.00 482.00 L189.00 482.00 Q181.00 482.00 184.92 475.02 z" style="fill:url(#back1-c);stroke:#6b4dd1;stroke-width:4.525606469002696;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

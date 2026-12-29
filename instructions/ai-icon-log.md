@@ -285,6 +285,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D126, logos of tools, languages and services (4 of 8): 34 icons, 69 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D126", a batch
+- **New designs, 34, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `aspire`, `jetbrains-toolbox`, `openrewrite`, `openrouter`, `perforce`, `pi-agent`, `pivotal`, `pixel-star`, `playwright`, `podman`, `project-reactor`, `protractor`, `qnx`, `qodana`, `qt`, `quarkus`, `redmine`, `redoc`, `spring-boot`, `sprintly`, `stm32cubemx`, `swagger`, `tailwind`, `trac`, `trello`, `tsqlt`, `utplsql`, `vagrant`, `vcpkg`, `vite`, `vitest`, `vue`, `werf`, `west`.
+- **From this repository:** `apps/spring`, `apps/meson`, `apps/platformio` (D125), `apps/junie`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `openrewrite`, `redoc`, `project-reactor`, `qnx` (lines and flat letters), `pixel-star`, `pi-agent`, `tsqlt` (flat tiles). No internal ones at 16 px.
+- **Choices:** logos the IDE shows in one grey (OpenRewrite, Pi, Redoc, Aspire, the Toolbox, West) have colours here; the tool window versions use the full logo. `toolwindowLogo` is the logo of Junie. `qtCMake` shows only the Qt tile in the IDE, so it does here. Trac has its own red paw print, not the brown `objects/paw`.
+- **Mapped:**
+  - `apps/aspire`: `/icons/serviceAspire.svg`, `/icons/runConfigAspire.svg`, `/icons/expui/serviceAspire.svg`, `/icons/expui/runConfigAspire.svg`, `/rider/templates/TemplateAspire.svg`, `/rider/expui/templates/TemplateAspire.svg`
+  - `apps/jetbrains-toolbox`: `/icons/toolbox_logo_large.svg`, `/icons/toolboxWelcome.svg`
+  - `apps/junie`: `/icons/toolwindowLogo.svg`
+  - `apps/meson`: `/icons/toolWindowMeson.svg`, `/icons/expui/toolWindowMeson.svg`, `/icons/expui/toolWindowMeson@20x20.svg`
+  - `apps/openrewrite`: `/icons/openRewrite.svg`
+  - `apps/openrouter`: `/icons/openRouter.svg`
+  - `apps/perforce`: `/icons/perforceP4.svg`
+  - `apps/pi-agent`: `/icons/pi.svg`
+  - `apps/pivotal`: `/icons/pivotal.svg`
+  - `apps/pixel-star`: `/icons/Pixel-icon.svg`
+  - `apps/platformio`: `/icons/toolWindowPlatformIO.svg`, `/icons/toolWindowPlatformIO@20x20.svg`
+  - `apps/playwright`: `/icons/playwright.svg`
+  - `apps/podman`: `/icons/expui/podman.svg`
+  - `apps/project-reactor`: `/icons/projectReactor.svg`
+  - `apps/protractor`: `/icons/protractor/protractor.svg`
+  - `apps/qnx`: `/icons/qnx.svg`, `/icons/qnx@24x24.svg`
+  - `apps/qodana`: `/icons/qodana.svg`, `/resharper/Qodana/Qodana.svg`
+  - `apps/qt`: `/icons/qtCMake.svg`, `/icons/expui/qtCMake.svg`
+  - `apps/quarkus`: `/icons/quarkus.svg`, `/icons/quarkusInlay.svg`
+  - `apps/redmine`: `/icons/redmine.svg`
+  - `apps/redoc`: `/icons/redoc.svg`
+  - `apps/spring`: `/icons/spring.svg`, `/icons/expui/spring.svg`, `/icons/spring-promo.svg`, `/icons/newui/spring-promo.svg`, `/modifiers/spring.svg`, `/icons/gutter/spring.svg`, `/icons/expui/gutter/spring@14x14.svg`, `/icons/springToolWindow.svg`, `/icons/expui/springToolWindow.svg`, `/icons/expui/springToolWindow@20x20.svg`
+  - `apps/spring-boot`: `/icons/SpringBoot.svg`, `/icons/SpringInitializr.svg`, `/icons/expui/springBoot.svg`, `/icons/gutter/springBoot.svg`, `/icons/expui/gutter/springBoot@14x14.svg`
+  - `apps/sprintly`: `/icons/sprintly.svg`
+  - `apps/stm32cubemx`: `/icons/STM32CubeMX.svg`, `/icons/expui/STM32CubeMX.svg`
+  - `apps/swagger`: `/icons/swagger.svg`
+  - `apps/tailwind`: `/icons/tailwind_16.svg`
+  - `apps/trac`: `/icons/trac.svg`
+  - `apps/trello`: `/icons/trello.svg`
+  - `apps/tsqlt`: `/icons/tSQLt.svg`
+  - `apps/utplsql`: `/icons/utPLSQL.svg`
+  - `apps/vagrant`: `/icons/vagrant.svg`
+  - `apps/vcpkg`: `/icons/vcpkg.svg`
+  - `apps/vite`: `/icons/vite.svg`
+  - `apps/vitest`: `/icons/testing/vitest/vitest.svg`
+  - `apps/vue`: `/icons/vue.svg`, `/expui/fileTypes/vue.svg`
+  - `apps/werf`: `/icons/werf.svg`, `/icons/newui/werf.svg`
+  - `apps/west`: `/icons/west.svg`, `/icons/westToolWindow.svg`, `/icons/westToolWindow@20x20.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D125, logos of tools, languages and services (3 of 8): 36 icons, 76 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

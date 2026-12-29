@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D125 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D126 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2012 icons for 9450 IDE paths. The number of D designs is an upper limit: many
+Already done: 2046 icons for 9519 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -219,7 +219,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D123 (done) | Logos of tools, languages and services (1 of 8) | 41 | 59 |
 | D124 (done) | Logos of tools, languages and services (2 of 8) | 42 | 75 |
 | D125 (done) | Logos of tools, languages and services (3 of 8) | 41 | 76 |
-| D126 | Logos of tools, languages and services (4 of 8) | 42 | 69 |
+| D126 (done) | Logos of tools, languages and services (4 of 8) | 42 | 69 |
 | D127 | Logos of tools, languages and services (5 of 8) | 41 | 53 |
 | D128 | Logos of tools, languages and services (6 of 8) | 42 | 45 |
 | D129 | Logos of tools, languages and services (7 of 8) | 41 | 64 |
@@ -5303,48 +5303,48 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D126: Logos of tools, languages and services (4 of 8)
 
-- [ ] `/icons/openRewrite.svg`
-- [ ] `/icons/openRouter.svg`
-- [ ] `/icons/perforceP4.svg`
-- [ ] `/icons/pi.svg`
-- [ ] `/icons/pivotal.svg`
-- [ ] `/icons/Pixel-icon.svg` (14×14)
-- [ ] `/icons/playwright.svg`
-- [ ] `/icons/expui/podman.svg`
-- [ ] `/icons/projectReactor.svg`
-- [ ] `/icons/protractor/protractor.svg`
-- [ ] `/icons/qnx.svg`; also: `/icons/qnx@24x24.svg`
-- [ ] `/icons/qodana.svg`; same name: `/resharper/Qodana/Qodana.svg`
-- [ ] `/icons/qtCMake.svg`; also: `/icons/expui/qtCMake.svg`
-- [ ] `/icons/quarkus.svg`
-- [ ] `/icons/quarkusInlay.svg` (12×12)
-- [ ] `/icons/redmine.svg`
-- [ ] `/icons/redoc.svg`
-- [ ] `/icons/serviceAspire.svg`; also: `/icons/runConfigAspire.svg`, `/icons/expui/serviceAspire.svg`, `/icons/expui/runConfigAspire.svg`, `/rider/templates/TemplateAspire.svg`, `/rider/expui/templates/TemplateAspire.svg`
-- [ ] `/icons/spring.svg`; also: `/icons/expui/spring.svg`, `/icons/spring-promo.svg`, `/icons/newui/spring-promo.svg`; same name: `/modifiers/spring.svg`, `/icons/gutter/spring.svg`, `/icons/expui/gutter/spring@14x14.svg`
-- [ ] `/icons/SpringBoot.svg`; also: `/icons/SpringInitializr.svg`, `/icons/expui/springBoot.svg`; same name: `/icons/gutter/springBoot.svg`, `/icons/expui/gutter/springBoot@14x14.svg`
-- [ ] `/icons/springToolWindow.svg` (13×13); also: `/icons/expui/springToolWindow.svg`, `/icons/expui/springToolWindow@20x20.svg`
-- [ ] `/icons/sprintly.svg`
-- [ ] `/icons/STM32CubeMX.svg`; also: `/icons/expui/STM32CubeMX.svg`
-- [ ] `/icons/swagger.svg`
-- [ ] `/icons/tailwind_16.svg`
-- [ ] `/icons/testing/vitest/vitest.svg`
-- [ ] `/icons/toolbox_logo_large.svg` (24×24)
-- [ ] `/icons/toolboxWelcome.svg` (20×20)
-- [ ] `/icons/toolwindowLogo.svg` (20×20)
-- [ ] `/icons/toolWindowMeson.svg` (13×13); also: `/icons/expui/toolWindowMeson.svg`, `/icons/expui/toolWindowMeson@20x20.svg`
-- [ ] `/icons/toolWindowPlatformIO.svg`; also: `/icons/toolWindowPlatformIO@20x20.svg`
-- [ ] `/icons/trac.svg`
-- [ ] `/icons/trello.svg`
-- [ ] `/icons/tSQLt.svg`
-- [ ] `/icons/utPLSQL.svg`
-- [ ] `/icons/vagrant.svg`
-- [ ] `/icons/vcpkg.svg`
-- [ ] `/icons/vite.svg`
-- [ ] `/icons/vue.svg`; also: `/expui/fileTypes/vue.svg`
-- [ ] `/icons/werf.svg`; also: `/icons/newui/werf.svg`
-- [ ] `/icons/west.svg`
-- [ ] `/icons/westToolWindow.svg`; also: `/icons/westToolWindow@20x20.svg`
+- [x] `/icons/openRewrite.svg`
+- [x] `/icons/openRouter.svg`
+- [x] `/icons/perforceP4.svg`
+- [x] `/icons/pi.svg`
+- [x] `/icons/pivotal.svg`
+- [x] `/icons/Pixel-icon.svg` (14×14)
+- [x] `/icons/playwright.svg`
+- [x] `/icons/expui/podman.svg`
+- [x] `/icons/projectReactor.svg`
+- [x] `/icons/protractor/protractor.svg`
+- [x] `/icons/qnx.svg`; also: `/icons/qnx@24x24.svg`
+- [x] `/icons/qodana.svg`; same name: `/resharper/Qodana/Qodana.svg`
+- [x] `/icons/qtCMake.svg`; also: `/icons/expui/qtCMake.svg`
+- [x] `/icons/quarkus.svg`
+- [x] `/icons/quarkusInlay.svg` (12×12)
+- [x] `/icons/redmine.svg`
+- [x] `/icons/redoc.svg`
+- [x] `/icons/serviceAspire.svg`; also: `/icons/runConfigAspire.svg`, `/icons/expui/serviceAspire.svg`, `/icons/expui/runConfigAspire.svg`, `/rider/templates/TemplateAspire.svg`, `/rider/expui/templates/TemplateAspire.svg`
+- [x] `/icons/spring.svg`; also: `/icons/expui/spring.svg`, `/icons/spring-promo.svg`, `/icons/newui/spring-promo.svg`; same name: `/modifiers/spring.svg`, `/icons/gutter/spring.svg`, `/icons/expui/gutter/spring@14x14.svg`
+- [x] `/icons/SpringBoot.svg`; also: `/icons/SpringInitializr.svg`, `/icons/expui/springBoot.svg`; same name: `/icons/gutter/springBoot.svg`, `/icons/expui/gutter/springBoot@14x14.svg`
+- [x] `/icons/springToolWindow.svg` (13×13); also: `/icons/expui/springToolWindow.svg`, `/icons/expui/springToolWindow@20x20.svg`
+- [x] `/icons/sprintly.svg`
+- [x] `/icons/STM32CubeMX.svg`; also: `/icons/expui/STM32CubeMX.svg`
+- [x] `/icons/swagger.svg`
+- [x] `/icons/tailwind_16.svg`
+- [x] `/icons/testing/vitest/vitest.svg`
+- [x] `/icons/toolbox_logo_large.svg` (24×24)
+- [x] `/icons/toolboxWelcome.svg` (20×20)
+- [x] `/icons/toolwindowLogo.svg` (20×20)
+- [x] `/icons/toolWindowMeson.svg` (13×13); also: `/icons/expui/toolWindowMeson.svg`, `/icons/expui/toolWindowMeson@20x20.svg`
+- [x] `/icons/toolWindowPlatformIO.svg`; also: `/icons/toolWindowPlatformIO@20x20.svg`
+- [x] `/icons/trac.svg`
+- [x] `/icons/trello.svg`
+- [x] `/icons/tSQLt.svg`
+- [x] `/icons/utPLSQL.svg`
+- [x] `/icons/vagrant.svg`
+- [x] `/icons/vcpkg.svg`
+- [x] `/icons/vite.svg`
+- [x] `/icons/vue.svg`; also: `/expui/fileTypes/vue.svg`
+- [x] `/icons/werf.svg`; also: `/icons/newui/werf.svg`
+- [x] `/icons/west.svg`
+- [x] `/icons/westToolWindow.svg`; also: `/icons/westToolWindow@20x20.svg`
 
 ## D127: Logos of tools, languages and services (5 of 8)
 

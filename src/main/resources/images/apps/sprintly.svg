@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/sprintly.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1537" y="-0.1409" width="1.3074" height="1.2817">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+  <linearGradient id="back20-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f1aeae;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e04b4b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a83838;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-109.199,-2.714) scale(0.16122)">
+     <path d="M832 64 L856 66 L880 68 L896 85 L912 108 L932 82 L930 70 L940 63 L947 73 L940 86 L915 126 L905 124 L880 106 L878 130 L862 158 L905 180 L912 205 L868 268 L884 294 L872 298 L846 275 L850 265 L882 210 L842 196 L790 244 L735 254 L712 265 L700 296 L693 290 L698 252 L715 252 L750 230 L782 224 L810 180 L826 150 L826 102 L805 108 L800 142 L805 156 L789 160 L788 95 z" style="fill:#000000;stroke:#000000;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="868" cy="44" rx="18" ry="24" transform="rotate(-6 868 44)" style="fill:#000000;stroke:#000000;stroke-width:5.71" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-109.199,-2.714) scale(0.16122)">
+     <path d="M832 64 L856 66 L880 68 L896 85 L912 108 L932 82 L930 70 L940 63 L947 73 L940 86 L915 126 L905 124 L880 106 L878 130 L862 158 L905 180 L912 205 L868 268 L884 294 L872 298 L846 275 L850 265 L882 210 L842 196 L790 244 L735 254 L712 265 L700 296 L693 290 L698 252 L715 252 L750 230 L782 224 L810 180 L826 150 L826 102 L805 108 L800 142 L805 156 L789 160 L788 95 z" style="fill:url(#back20-a);stroke:#661414;stroke-width:5.7065362383281455;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="868" cy="44" rx="18" ry="24" transform="rotate(-6 868 44)" style="fill:url(#back20-a);stroke:#661414;stroke-width:5.71" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

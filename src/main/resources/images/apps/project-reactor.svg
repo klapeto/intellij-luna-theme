@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/project-reactor.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back11-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#bddda9;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#6db33f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#52862f;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back11-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(23.000,23.000) scale(0.34231)">
+     <ellipse cx="0" cy="0" rx="63" ry="35" transform="rotate(0)" style="fill:none;stroke:#5fa832;stroke-width:8.9587" />
+     <ellipse cx="0" cy="0" rx="63" ry="35" transform="rotate(60)" style="fill:none;stroke:#5fa832;stroke-width:8.9587" />
+     <ellipse cx="0" cy="0" rx="63" ry="35" transform="rotate(120)" style="fill:none;stroke:#5fa832;stroke-width:8.9587" />
+     <circle cx="0" cy="0" r="16" style="fill:url(#back11-a);stroke:#2b5c0a;stroke-width:2.6876" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

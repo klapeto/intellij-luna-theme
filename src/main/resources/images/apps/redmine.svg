@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/redmine.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1249" y="-0.1785" width="1.2499" height="1.3570">
+   <feGaussianBlur stdDeviation="0.7809" />
+  </filter>
+  <linearGradient id="back17-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d79090;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a60808;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7c0606;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#df9595;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b81414;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8a0f0f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e89c9c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#cc2424;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#991b1b;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back17-d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eea5a5;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d93838;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a32a2a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-388.983,-60.963) scale(0.33319)">
+     <path d="M1169 298 L1171 266 L1202 272 L1198 298 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(2473.0,0) scale(-1,1)">
+      <path d="M1169 298 L1171 266 L1202 272 L1198 298 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M1173 261 L1188 234 L1212 251 L1204 267 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(2473.0,0) scale(-1,1)">
+      <path d="M1173 261 L1188 234 L1212 251 L1204 267 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M1192 229 L1213 211 L1226 236 L1215 247 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(2473.0,0) scale(-1,1)">
+      <path d="M1192 229 L1213 211 L1226 236 L1215 247 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M1216 206 L1257 206 L1248 232 L1225 232 z" style="fill:#000000;stroke:#000000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back17-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-388.983,-60.963) scale(0.33319)">
+     <path d="M1169 298 L1171 266 L1202 272 L1198 298 z" style="fill:url(#back17-a);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(2473.0,0) scale(-1,1)">
+      <path d="M1169 298 L1171 266 L1202 272 L1198 298 z" style="fill:url(#back17-a);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M1173 261 L1188 234 L1212 251 L1204 267 z" style="fill:url(#back17-b);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(2473.0,0) scale(-1,1)">
+      <path d="M1173 261 L1188 234 L1212 251 L1204 267 z" style="fill:url(#back17-b);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M1192 229 L1213 211 L1226 236 L1215 247 z" style="fill:url(#back17-c);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(2473.0,0) scale(-1,1)">
+      <path d="M1192 229 L1213 211 L1226 236 L1215 247 z" style="fill:url(#back17-c);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M1216 206 L1257 206 L1248 232 L1225 232 z" style="fill:url(#back17-d);stroke:#4d0000;stroke-width:2.7612272120942642;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

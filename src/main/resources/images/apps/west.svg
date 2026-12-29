@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/west.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1170" y="-0.1977" width="1.2340" height="1.3955">
+   <feGaussianBlur stdDeviation="0.7312" />
+  </filter>
+  <linearGradient id="back34-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#24a6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8a4ddb;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-146.759,-51.083) scale(0.14891)">
+     <path d="M990 522 L1026 516 L1021 552 z" style="fill:#000000;stroke:#000000;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1021 552 L1062 568 L1030 585 z" style="fill:#000000;stroke:#000000;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1062 568 L1081 538 L1106 562 z" style="fill:#000000;stroke:#000000;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1106 562 L1145 546 L1138 579 z" style="fill:#000000;stroke:#000000;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1187 410 L1290 410 L1244 454 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1290 410 L1290 513 L1244 454 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1290 513 L1145 546 L1244 454 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1145 546 L1187 410 L1244 454 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1187 410 L1290 410 L1290 513 L1145 546 z" style="fill:none;stroke:#000000;stroke-width:8.237576481122222;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back34-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-146.759,-51.083) scale(0.14891)">
+     <path d="M990 522 L1026 516 L1021 552 z" style="fill:#a873e0;stroke:#26147a;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1021 552 L1062 568 L1030 585 z" style="fill:#8f4dd9;stroke:#26147a;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1062 568 L1081 538 L1106 562 z" style="fill:#a873e0;stroke:#26147a;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1106 562 L1145 546 L1138 579 z" style="fill:#7a24d1;stroke:#26147a;stroke-width:6.1782;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1187 410 L1290 410 L1244 454 z" style="fill:#a6def7;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1290 410 L1290 513 L1244 454 z" style="fill:#1f9ef5;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1290 513 L1145 546 L1244 454 z" style="fill:#4d24c2;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1145 546 L1187 410 L1244 454 z" style="fill:url(#back34-a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1187 410 L1290 410 L1290 513 L1145 546 z" style="fill:none;stroke:#26147a;stroke-width:8.237576481122222;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/vue.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1384" y="-0.1567" width="1.2769" height="1.3134">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+  <linearGradient id="back32-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aadfc7;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#41b883;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#318a62;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back32-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a6b1bc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3a5169;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2c3d4f;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-335.671,-237.760) scale(0.33474)">
+     <path d="M1005 721 L1138 721 L1071.5 837 z" style="fill:#000000;stroke:#000000;stroke-width:4.122641509433963;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back32-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-335.671,-237.760) scale(0.33474)">
+     <path d="M1005 721 L1138 721 L1071.5 837 z" style="fill:url(#back32-a);stroke:#12593a;stroke-width:4.122641509433963;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1031 721 L1057 721 L1071.5 747 L1086 721 L1112 721 L1071.5 792 z" style="fill:url(#back32-b);stroke:#14202b;stroke-width:4.122641509433963;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1057 721 L1086 721 L1071.5 747 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

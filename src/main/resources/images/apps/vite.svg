@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/vite.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1508" y="-0.1434" width="1.3016" height="1.2868">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back30-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#5cd1ff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#8066ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bd34fe;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back30-y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffe79a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffc91f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf9717;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-257.260,-216.604) scale(0.30917)">
+     <path d="M837.85 727.01 Q834.00 720.00 842.00 720.00 L971.00 720.00 Q979.00 720.00 975.19 727.04 L910.81 845.96 Q907.00 853.00 903.15 845.99 z" style="fill:#000000;stroke:#000000;stroke-width:4.4636118598382755;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M888 713 L944 703 L929 743 L944 740 L906 828 L913 790 L897 793 L901 764 L886 768 z" style="fill:#000000;stroke:#000000;stroke-width:4.0172506738544485;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back30-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-257.260,-216.604) scale(0.30917)">
+     <path d="M837.85 727.01 Q834.00 720.00 842.00 720.00 L971.00 720.00 Q979.00 720.00 975.19 727.04 L910.81 845.96 Q907.00 853.00 903.15 845.99 z" style="fill:url(#back30-a);stroke:#2b1a80;stroke-width:4.4636118598382755;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M888 713 L944 703 L929 743 L944 740 L906 828 L913 790 L897 793 L901 764 L886 768 z" style="fill:url(#back30-y);stroke:#805c00;stroke-width:4.0172506738544485;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

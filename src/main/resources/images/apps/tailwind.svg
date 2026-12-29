@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/tailwind.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1200" y="-0.1896" width="1.2401" height="1.3791">
+   <feGaussianBlur stdDeviation="0.7503" />
+  </filter>
+  <linearGradient id="back23-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#96dde6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#16b3c7;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#108695;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.843,-175.540) scale(0.32735)">
+     <path d="M48 594 C52 574 64 565 82 565 C107 565 110 590 128 590 C138 590 145 586 150 578 C146 598 134 607 117 607 C92 607 88 583 71 583 C61 583 54 587 48 594 z" style="fill:#000000;stroke:#000000;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(-34,41)">
+      <path d="M48 594 C52 574 64 565 82 565 C107 565 110 590 128 590 C138 590 145 586 150 578 C146 598 134 607 117 607 C92 607 88 583 71 583 C61 583 54 587 48 594 z" style="fill:#000000;stroke:#000000;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.843,-175.540) scale(0.32735)">
+     <path d="M48 594 C52 574 64 565 82 565 C107 565 110 590 128 590 C138 590 145 586 150 578 C146 598 134 607 117 607 C92 607 88 583 71 583 C61 583 54 587 48 594 z" style="fill:url(#back23-a);stroke:#0d5266;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(-34,41)">
+      <path d="M48 594 C52 574 64 565 82 565 C107 565 110 590 128 590 C138 590 145 586 150 578 C146 598 134 607 117 607 C92 607 88 583 71 583 C61 583 54 587 48 594 z" style="fill:url(#back23-a);stroke:#0d5266;stroke-width:4.215633423180593;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

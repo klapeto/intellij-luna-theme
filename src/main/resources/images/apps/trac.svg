@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/trac.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1646" y="-0.1328" width="1.3292" height="1.2656">
+   <feGaussianBlur stdDeviation="0.8230" />
+  </filter>
+  <linearGradient id="back24-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ea9595;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d11414;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9d0f0f;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-174.002,-2.752) scale(0.17168)">
+     <ellipse cx="1097" cy="127" rx="28" ry="45" transform="rotate(-24 1097 127)" style="fill:#000000;stroke:#000000;stroke-width:5.36" />
+     <ellipse cx="1168" cy="110" rx="27" ry="46" transform="rotate(-3 1168 110)" style="fill:#000000;stroke:#000000;stroke-width:5.36" />
+     <ellipse cx="1086" cy="208" rx="24" ry="39" transform="rotate(-18 1086 208)" style="fill:#000000;stroke:#000000;stroke-width:5.36" />
+     <ellipse cx="1228" cy="162" rx="24" ry="38" transform="rotate(5 1228 162)" style="fill:#000000;stroke:#000000;stroke-width:5.36" />
+     <ellipse cx="1157" cy="38" rx="10" ry="19" transform="rotate(-14 1157 38)" style="fill:#000000;stroke-width:0.00" />
+     <ellipse cx="1074" cy="69" rx="9" ry="17" transform="rotate(-18 1074 69)" style="fill:#000000;stroke-width:0.00" />
+     <ellipse cx="1052" cy="155" rx="9" ry="16" transform="rotate(-18 1052 155)" style="fill:#000000;stroke-width:0.00" />
+     <ellipse cx="1228" cy="103" rx="9" ry="19" transform="rotate(3 1228 103)" style="fill:#000000;stroke-width:0.00" />
+     <path d="M1145 185 C1165 175 1180 180 1188 200 C1200 215 1231 215 1231 232 C1231 255 1205 254 1185 255 C1160 258 1150 281 1130 281 C1112 279 1112 255 1120 240 C1132 225 1130 195 1145 185 z" style="fill:#000000;stroke:#000000;stroke-width:5.358826144953313;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-174.002,-2.752) scale(0.17168)">
+     <ellipse cx="1097" cy="127" rx="28" ry="45" transform="rotate(-24 1097 127)" style="fill:url(#back24-a);stroke:#4d0000;stroke-width:5.36" />
+     <ellipse cx="1168" cy="110" rx="27" ry="46" transform="rotate(-3 1168 110)" style="fill:url(#back24-a);stroke:#4d0000;stroke-width:5.36" />
+     <ellipse cx="1086" cy="208" rx="24" ry="39" transform="rotate(-18 1086 208)" style="fill:url(#back24-a);stroke:#4d0000;stroke-width:5.36" />
+     <ellipse cx="1228" cy="162" rx="24" ry="38" transform="rotate(5 1228 162)" style="fill:url(#back24-a);stroke:#4d0000;stroke-width:5.36" />
+     <ellipse cx="1157" cy="38" rx="10" ry="19" transform="rotate(-14 1157 38)" style="fill:#8c0000;stroke:none;stroke-width:0.00" />
+     <ellipse cx="1074" cy="69" rx="9" ry="17" transform="rotate(-18 1074 69)" style="fill:#8c0000;stroke:none;stroke-width:0.00" />
+     <ellipse cx="1052" cy="155" rx="9" ry="16" transform="rotate(-18 1052 155)" style="fill:#8c0000;stroke:none;stroke-width:0.00" />
+     <ellipse cx="1228" cy="103" rx="9" ry="19" transform="rotate(3 1228 103)" style="fill:#8c0000;stroke:none;stroke-width:0.00" />
+     <path d="M1145 185 C1165 175 1180 180 1188 200 C1200 215 1231 215 1231 232 C1231 255 1205 254 1185 255 C1160 258 1150 281 1130 281 C1112 279 1112 255 1120 240 C1132 225 1130 195 1145 185 z" style="fill:url(#back24-a);stroke:#4d0000;stroke-width:5.358826144953313;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
