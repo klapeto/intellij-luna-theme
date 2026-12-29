@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/mime/shader-file-down.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back31-page46-linearGradient33218">
+   <stop style="stop-color:#ccd5ff;stop-opacity:1" offset="0" id="back31-page46-stop33214" />
+   <stop style="stop-color:#aab3f5;stop-opacity:1" offset="1" id="back31-page46-stop33216" />
+  </linearGradient>
+  <linearGradient id="back31-page46-linearGradient19556">
+   <stop style="stop-color:#a5bdee;stop-opacity:1" offset="0" id="back31-page46-stop19552" />
+   <stop style="stop-color:#bac9f4;stop-opacity:1" offset="1" id="back31-page46-stop19554" />
+  </linearGradient>
+  <linearGradient id="back31-page46-linearGradient10735">
+   <stop style="stop-color:#9dadd9;stop-opacity:1" offset="0" id="back31-page46-stop10731" />
+   <stop style="stop-color:#8b8eb8;stop-opacity:1" offset="1" id="back31-page46-stop10733" />
+  </linearGradient>
+  <linearGradient id="back31-page46-linearGradient1920">
+   <stop style="stop-color:#6e7bae;stop-opacity:1" offset="0" id="back31-page46-stop1916" />
+   <stop style="stop-color:#87a9dc;stop-opacity:1" offset="1" id="back31-page46-stop1918" />
+  </linearGradient>
+  <linearGradient id="back31-page46-linearGradient1601">
+   <stop style="stop-color:#0096fc;stop-opacity:1" offset="0" id="back31-page46-stop1597" />
+   <stop style="stop-color:#0068ce;stop-opacity:1" offset="1" id="back31-page46-stop1599" />
+  </linearGradient>
+  <linearGradient id="back31-page46-linearGradient1562">
+   <stop style="stop-color:#2da8ff;stop-opacity:1" offset="0" id="back31-page46-stop1558" />
+   <stop style="stop-color:#74c0ff;stop-opacity:1" offset="1" id="back31-page46-stop1560" />
+  </linearGradient>
+  <linearGradient id="back31-page46-linearGradient861">
+   <stop style="stop-color:#99ccff;stop-opacity:1;" offset="0" id="back31-page46-stop857" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="back31-page46-stop859" />
+  </linearGradient>
+  <linearGradient xlink:href="#back31-page46-linearGradient1920" id="back31-page46-linearGradient1922" x1="-38.932289" y1="21.5" x2="-38.932289" y2="8" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back31-page46-linearGradient10735" id="back31-page46-linearGradient10737" x1="-37.932289" y1="22" x2="-28.932291" y2="22" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back31-page46-linearGradient19556" id="back31-page46-linearGradient19558" x1="-27.932291" y1="21" x2="-27.932291" y2="11.5" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back31-page46-linearGradient1562" id="back31-page46-linearGradient26952" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.5871812,0,0,1.5871812,-42.560746,7.9304953)" x1="8.0956125" y1="1.4187587" x2="7.2706113" y2="0.4584797" />
+  <linearGradient xlink:href="#back31-page46-linearGradient861" id="back31-page46-linearGradient32816" x1="-28.683321" y1="21.127937" x2="-38.224697" y2="9.0368757" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back31-page46-linearGradient33218" id="back31-page46-linearGradient33220" x1="-30.932291" y1="11" x2="-28.932291" y2="11" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#back31-page46-linearGradient1601" id="back31-page46-linearGradient57243" x1="-31.155609" y1="10.5" x2="-28.432291" y2="10.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(0,-0.25000002)" />
+  <linearGradient id="front-soft" gradientUnits="userSpaceOnUse" x1="12.249" y1="13.628" x2="2.708" y2="1.537">
+   <stop offset="0" stop-color="#5ca3ff" />
+   <stop offset="1" stop-color="#ffffff" />
+  </linearGradient>
+  <clipPath id="front-on">
+   <path d="M 5.499 3.247 C 3.43 3.247 1.748 4.932 1.748 7.001 C 1.748 9.07 3.43 10.752 5.499 10.752 C 7.568 10.752 9.253 9.07 9.253 7.001 C 9.253 4.932 7.568 3.247 5.499 3.247 z M 12.383 8.255 C 9.275 8.255 6.749 10.782 6.749 13.889 C 6.749 16.997 9.275 19.523 12.383 19.523 C 15.49 19.523 18.017 16.997 18.017 13.889 C 18.017 10.782 15.49 8.255 12.383 8.255 z " transform="translate(-0.5,0.5) translate(5.0000,5.0000) scale(0.40107,0.40107) translate(-7.4800,-7.5067) translate(7.5000,7.5000) scale(1.99147,1.99147) translate(-5.5067,-7.0000)" />
+  </clipPath>
+  <radialGradient id="front32-ball48-shaded-ball34-u" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.25" style="stop-color:#66ffb3;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#00b36b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00401a;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient xlink:href="#front32-arrow50-linearGradient1478" id="front32-arrow50-linearGradient1492" x1="-0.79375196" y1="7.9375" x2="-4.233335" y2="3.8364582" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2.6404707,0,0,2.6404709,27.379299,-7.5443943)" />
+  <linearGradient id="front32-arrow50-linearGradient1478">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="front32-arrow50-stop1474" />
+   <stop id="front32-arrow50-stop1496" offset="0.78260881" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop style="stop-color:#ccf4cc;stop-opacity:1" offset="1" id="front32-arrow50-stop1476" />
+  </linearGradient>
+  <linearGradient xlink:href="#front32-arrow50-linearGradient1" id="front32-arrow50-linearGradient2" x1="75.965782" y1="22.114531" x2="232.74486" y2="210.99713" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.06054822,0,0,0.06054823,12.056582,0.24982595)" />
+  <linearGradient id="front32-arrow50-linearGradient1">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="front32-arrow50-stop1" />
+   <stop style="stop-color:#006600;stop-opacity:1" offset="1" id="front32-arrow50-stop2" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.0080,7.5000) scale(0.99911,0.99911) translate(-8.0133,-7.5067)">
+     <g transform="translate(-12.567709)">
+      <g transform="translate(54.005865,-7.4946405)">
+       <path d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" style="fill:#000000;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+       <path d="M -27.932291,22 V 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+       <path d="m -38.932291,22 h 11" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+       <path d="m -30.432291,8 h -8.5 v 14" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+       <path d="m -30.432291,8 2.5,3" style="fill:none;stroke:#000000;stroke-width:1px;stroke-linejoin:miter;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.5000,10.5000) scale(0.56250,0.56250) translate(-8.0000,-8.0000)">
+     <g transform="translate(-12.567709)">
+      <ellipse cy="8" cx="20.567709" rx="7.5102129" ry="7.5102134" style="fill:#000000;stroke:#000000;stroke-width:0.979573;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back31-page">
+   <g transform="translate(6.0080,7.5000) scale(0.99911,0.99911) translate(-8.0133,-7.5067)">
+    <g id="back31-page46-layer1" transform="translate(-12.567709)">
+     <g id="back31-page46-g66635" transform="translate(54.005865,-7.4946405)">
+      <path id="back31-page46-rect32383" style="fill:url(#back31-page46-linearGradient32816);fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000" d="m -38.932289,8 h 8.504071 l 2.495929,3.120377 V 22 h -11 z" />
+      <path style="fill:url(#back31-page46-linearGradient26952);fill-opacity:1;stroke:none;stroke-width:0.419942px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -31.432291,8.1404667 V 11 h 3.499999 L -31.01235,8.1404667 Z" id="back31-page46-path1548-1-7" />
+      <path style="fill:none;stroke:url(#back31-page46-linearGradient57243);stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -31.432291,10.25 h 3" id="back31-page46-path57178" />
+      <path style="fill:#aab3f5;fill-opacity:1;stroke:url(#back31-page46-linearGradient33220);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -27.932291,11 h -3.5" id="back31-page46-path33155" />
+      <path style="fill:none;stroke:url(#back31-page46-linearGradient19558);stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="M -27.932291,22 V 11" id="back31-page46-path1357" />
+      <path style="fill:none;stroke:url(#back31-page46-linearGradient10737);stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -38.932291,22 h 11" id="back31-page46-path1355" />
+      <path style="fill:none;stroke:url(#back31-page46-linearGradient1922);stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -30.432291,8 h -8.5 v 14" id="back31-page46-path1225" />
+      <path style="fill:none;stroke:#87a9dc;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" d="m -30.432291,8 2.5,3" id="back31-page46-path1359" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner">
+  <g clip-path="url(#front-on)">
+   <path d="M2.5,1 h7.76 l2.24,2.8 V14 h-10 z" transform="translate(-1.5)" fill="url(#front-soft)" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front32-ball">
+   <g transform="translate(5.0000,5.0000) scale(0.40107,0.40107) translate(-7.4800,-7.5067)">
+    <g id="front32-ball48-shaded-ball">
+     <g transform="translate(7.5000,7.5000) scale(1.99147,1.99147) translate(-5.5067,-7.0000)">
+      <g id="front32-ball48-shaded-ball34-shaded-ball">
+       <circle cx="5.5" cy="7" r="3.5" style="fill:url(#front32-ball48-shaded-ball34-u);stroke:#00401a;stroke-width:0.50214" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="front32-arrow">
+   <g transform="translate(10.5000,10.5000) scale(0.56250,0.56250) translate(-8.0000,-8.0000)">
+    <g transform="translate(-12.567709)" id="front32-arrow50-layer1">
+     <g id="front32-arrow50-g891" transform="matrix(0.05923479,0,0,0.05923479,12.241208,0.41794423)">
+      <g style="fill:none;fill-opacity:1" transform="matrix(43.609383,0,0,43.609383,-93.083203,-125.84295)" id="front32-arrow50-g1541">
+       <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.68821;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="front32-arrow50-path1519" />
+       <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.68821;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="front32-arrow50-path1521" />
+       <path id="front32-arrow50-path1519-6" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.68821;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+     </g>
+     <ellipse cy="8" cx="20.567709" id="front32-arrow50-path1464" style="fill:url(#front32-arrow50-linearGradient1492);fill-opacity:1;stroke:url(#front32-arrow50-linearGradient2);stroke-width:0.979573;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" rx="7.5102129" ry="7.5102134" />
+     <g style="fill:none;fill-opacity:1" transform="matrix(0,-2.6404707,2.6404709,0,5.1979664,22.147148)" id="front32-arrow50-g1541-3">
+      <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.67328;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 3.836459,5.8208333 1.5875,1.4552086" id="front32-arrow50-path1519-67" />
+      <path style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.67328;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 4.1010421,5.8208335 h 2.778125" id="front32-arrow50-path1521-5" />
+      <path id="front32-arrow50-path1519-6-3" d="m 3.836459,5.8208333 1.5875,-1.4552082" style="fill:none;fill-opacity:1;stroke:#ffffff;stroke-width:0.67328;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/player/signal-pulse-book.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1632" y="-0.1337" width="1.3264" height="1.2675">
+   <feGaussianBlur stdDeviation="0.5015" />
+  </filter>
+  <linearGradient id="front15-book14-linearGradient2">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="front15-book14-stop1" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="1" id="front15-book14-stop2" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient145065">
+   <stop style="stop-color:#ffcc66;stop-opacity:1" offset="0" id="front15-book14-stop145061" />
+   <stop style="stop-color:#f26c21;stop-opacity:1" offset="1" id="front15-book14-stop145063" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient112610">
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="0" id="front15-book14-stop112606" />
+   <stop style="stop-color:#ffcc00;stop-opacity:1" offset="1" id="front15-book14-stop112608" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient77767">
+   <stop style="stop-color:#fff698;stop-opacity:1;" offset="0" id="front15-book14-stop77763" />
+   <stop style="stop-color:#ffbb5b;stop-opacity:1" offset="1" id="front15-book14-stop77765" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient59196">
+   <stop style="stop-color:#ff9933;stop-opacity:1" offset="0" id="front15-book14-stop59192" />
+   <stop style="stop-color:#ffca64;stop-opacity:1" offset="1" id="front15-book14-stop59194" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient27367">
+   <stop style="stop-color:#fffde6;stop-opacity:1" offset="0" id="front15-book14-stop27363" />
+   <stop style="stop-color:#ffff99;stop-opacity:1" offset="1" id="front15-book14-stop27365" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient12482">
+   <stop style="stop-color:#fff58f;stop-opacity:1" offset="0" id="front15-book14-stop12478" />
+   <stop style="stop-color:#f26c21;stop-opacity:1" offset="1" id="front15-book14-stop12480" />
+  </linearGradient>
+  <linearGradient id="front15-book14-linearGradient2220">
+   <stop style="stop-color:#fdbe5c;stop-opacity:1" offset="0" id="front15-book14-stop2216" />
+   <stop style="stop-color:#f58432;stop-opacity:1" offset="1" id="front15-book14-stop2218" />
+  </linearGradient>
+  <linearGradient xlink:href="#front15-book14-linearGradient145065" id="front15-book14-linearGradient2222" x1="-126.74926" y1="131.15268" x2="-149.459" y2="105.65512" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.97233892,-0.82527)" />
+  <linearGradient xlink:href="#front15-book14-linearGradient12482" id="front15-book14-linearGradient12484" x1="-158.63078" y1="120.52324" x2="-153.51373" y2="120.52324" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.97233892,-0.82527)" />
+  <linearGradient xlink:href="#front15-book14-linearGradient27367" id="front15-book14-linearGradient27369" x1="-155.98575" y1="102.25" x2="-133.44029" y2="102.25" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.97233892,-0.82527)" />
+  <linearGradient xlink:href="#front15-book14-linearGradient59196" id="front15-book14-linearGradient59198" x1="-151.4323" y1="104" x2="-149.476" y2="138.36263" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.97233892,-0.82527)" />
+  <linearGradient xlink:href="#front15-book14-linearGradient77767" id="front15-book14-linearGradient77769" x1="-159.06502" y1="101.25516" x2="-125.43229" y2="101.25516" gradientUnits="userSpaceOnUse" gradientTransform="translate(0.97233892,-0.82527)" />
+  <linearGradient xlink:href="#front15-book14-linearGradient2" id="front15-book14-linearGradient112612" x1="-158.22662" y1="111.00167" x2="-150.5226" y2="110.99394" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front15-book14-linearGradient112610" id="front15-book14-linearGradient122893" x1="-156.97015" y1="131.19839" x2="-149.38744" y2="131.19839" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front15-book14-linearGradient2220" id="front15-book14-linearGradient125951" x1="-141.73039" y1="115.09708" x2="-141.73039" y2="99.462532" gradientUnits="userSpaceOnUse" />
+  <linearGradient xlink:href="#front15-book14-linearGradient2220" id="front15-book14-linearGradient184522" gradientUnits="userSpaceOnUse" x1="-141.73039" y1="115.09708" x2="-141.73039" y2="99.462532" gradientTransform="translate(-42.168906,3.3777084)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(11.3552,10.5000) scale(0.59947,0.59947) translate(-8.0000,-7.5067)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.3375252,0,0,0.3375252,78.21056,-33.457847)">
+       <path d="m -173.62891,99.876953 -25.31445,4.046877 -0.006,0.008 c -0.46563,0.0943 -0.78857,0.2419 -0.94531,0.47852 0,0 -0.002,0.002 -0.002,0.002 -0.86139,1.00126 -0.6836,3.46484 -0.6836,3.46484 l 0.18555,3.00782 c -4.5e-4,-10e-4 -0.002,-0.003 -0.002,-0.004 l 0.27148,4.38672 0.98633,16.0039 0.23242,3.76563 0.27734,4.51562 c 0,1.89885 4.504,3.79164 7.52735,3.12305 v 0.006 c 0.29828,-0.0688 0.70269,-0.18621 1.0332,-0.32812 l 23.9668,-8.47657 -0.5,-31.5 -2.70703,0.41993 c -1.66829,-0.26346 -3.03973,-0.51521 -4.32032,-1.00586 z" transform="translate(12.567709)" style="fill:#000000;stroke:#000000;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-pulse" class="no-shadow">
+   <g transform="translate(7.5000,7.2518) scale(1.03401,1.03401) translate(-7.5467,-7.4933)">
+    <g id="back14-pulse16-art">
+     <path d="M.8 8.5 L3.5 10 L7 1 L10 14 L12 7.5 L14.3 8.8" style="fill:none;stroke:#0066cc;stroke-width:0.96711;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front">
+  <g id="front15-book">
+   <g transform="translate(11.3552,10.5000) scale(0.59947,0.59947) translate(-8.0000,-7.5067)">
+    <g id="front15-book14-layer1" transform="translate(-12.567709)">
+     <g id="front15-book14-g197503" transform="matrix(0.3375252,0,0,0.3375252,78.21056,-33.457847)">
+      <path id="front15-book14-path184502" style="fill:url(#front15-book14-linearGradient184522);fill-opacity:1;stroke:#ce451a;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m -173.62891,99.876953 -25.31445,4.046877 -0.006,0.008 c -0.46563,0.0943 -0.78857,0.2419 -0.94531,0.47852 0,0 -0.002,0.002 -0.002,0.002 -0.86139,1.00126 -0.6836,3.46484 -0.6836,3.46484 l 0.18555,3.00782 c -4.5e-4,-10e-4 -0.002,-0.003 -0.002,-0.004 l 0.27148,4.38672 0.98633,16.0039 0.23242,3.76563 0.27734,4.51562 c 0,1.89885 4.504,3.79164 7.52735,3.12305 v 0.006 c 0.29828,-0.0688 0.70269,-0.18621 1.0332,-0.32812 l 23.9668,-8.47657 -0.5,-31.5 -2.70703,0.41993 c -1.66829,-0.26346 -3.03973,-0.51521 -4.32032,-1.00586 z" transform="translate(12.567709)" />
+      <g id="front15-book14-g157605" style="opacity:1" transform="translate(-29.601197,3.3777084)">
+       <path style="fill:url(#front15-book14-linearGradient125951);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="M -156.7741,100.54614 -131.45995,96.5 v 6.67473 l -25.53071,5.52079 -0.43169,-7.2079 z" id="front15-book14-path38259" />
+       <path style="fill:url(#front15-book14-linearGradient27369);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -157.41169,102.21972 25,-4.21972 c 2,1 4.02445,1.213469 7.05452,1.699517 l -25.10278,6.475213 -7,-2 z" id="front15-book14-path1897" />
+       <path style="fill:url(#front15-book14-linearGradient2222);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -148.45995,139.17473 -2,-36 26.02766,-4.17473 0.5,31.5 z" id="front15-book14-path1184" />
+       <path style="fill:url(#front15-book14-linearGradient12484);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -148.45995,139.17473 -2,-36 c -4.53901,1.21622 -7.7535,-1.18922 -6.49112,-2.5514 -1.73048,0.14389 -1.46062,3.87667 -1.46062,3.87667 l 1.95174,31.67469 c 0,2 5,4 8,3 z" id="front15-book14-path1252" />
+       <path style="opacity:1;fill:url(#front15-book14-linearGradient112612);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -149.91169,111 c -4.35008,0.0549 -7.81494,-1.99666 -8.31494,-3.49666 l 0.27032,4.38708 c 2,2.5 5.54462,2.60958 8.04462,2.60958 z" id="front15-book14-path76773" />
+       <path style="opacity:1;fill:url(#front15-book14-linearGradient122893);fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -149.08447,131.17511 c -3.35579,0.32103 -6.74025,-0.8215 -7.88568,-3.28051 l 0.232,3.7652 c 1.03429,2.49155 5.15368,2.84239 7.65368,2.84239 z" id="front15-book14-path77387" />
+       <path style="color:#000000;fill:url(#front15-book14-linearGradient59198);stroke-linecap:round;-inkscape-stroke:none" d="m -150.4593,103.18059 c -0.27634,0.0147 -0.48818,0.25105 -0.47266,0.52734 l 1.99994,35.59639 c 0.29828,-0.0688 0.70128,-0.18564 1.03179,-0.32755 l -1.93796,-35.34675 c -0.0147,-0.27634 -0.34482,-0.46495 -0.62111,-0.44943 z" id="front15-book14-path59157" />
+       <path style="color:#000000;fill:url(#front15-book14-linearGradient77769);fill-opacity:1;stroke-linecap:round;-inkscape-stroke:none" d="m -150.93171,103.11671 c -1.74614,0.46788 -2.96136,0.14736 -4.24507,-0.25383 -0.84273,-0.26338 -1.4499,-0.68409 -1.67023,-1.03573 -0.32303,-0.51555 0.27895,-1.2553 0.37886,-1.32991 -1.28373,0.17157 -1.68814,0.64495 -1.12842,1.80843 0.26818,0.55746 1.37987,1.12915 2.1552,1.3369 1.48154,0.39698 2.67313,0.57701 5.0934,0.0185 L -124.43229,99 Z" id="front15-book14-path48425" />
+       <path style="opacity:1;fill:#edffff;fill-opacity:1;stroke:#ffcc00;stroke-width:1.4827;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -143.91169,108.5 0.11719,6 14,-3.5 -0.13779,-5.5 z" id="front15-book14-path88669" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

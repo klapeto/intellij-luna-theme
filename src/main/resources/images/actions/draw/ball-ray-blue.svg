@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/ball-ray-blue.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1828" y="-0.1229" width="1.3657" height="1.2458">
+   <feGaussianBlur stdDeviation="0.7618" />
+  </filter>
+  <linearGradient id="back8-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M6.5 6 L8.5 6 L8.5 9.5 L12 9.5 L7.5 14.3 L3 9.5 L6.5 9.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="7.5" cy="4.5" r="4" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back8-art">
+   <path d="M6.5 6 L8.5 6 L8.5 9.5 L12 9.5 L7.5 14.3 L3 9.5 L6.5 9.5 z" style="fill:url(#back8-a);stroke:#003399;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="7.5" cy="4.5" r="4" style="fill:url(#back8-a);stroke:#003399;stroke-width:1.00" />
+   <rect x="5" y="3" width="2" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

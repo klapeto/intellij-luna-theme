@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/grid-fade-red.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back11-h" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="15" y2="0">
+   <stop offset="0" stop-color="#ffb3a6" />
+   <stop offset=".35" stop-color="#e62e00" />
+   <stop offset=".65" stop-color="#e62e00" />
+   <stop offset="1" stop-color="#ffb3a6" />
+  </linearGradient>
+  <linearGradient id="back11-u" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="15">
+   <stop offset="0" stop-color="#ffb3a6" />
+   <stop offset=".35" stop-color="#e62e00" />
+   <stop offset=".65" stop-color="#e62e00" />
+   <stop offset="1" stop-color="#ffb3a6" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back11-art">
+   <rect x="0" y="3" width="15" height="2" style="fill:url(#back11-h)" />
+   <rect x="0" y="10" width="15" height="2" style="fill:url(#back11-h)" />
+   <rect x="3" y="0" width="2" height="15" style="fill:url(#back11-u)" />
+   <rect x="10" y="0" width="2" height="15" style="fill:url(#back11-u)" />
+  </g>
+ </g>
+</svg>

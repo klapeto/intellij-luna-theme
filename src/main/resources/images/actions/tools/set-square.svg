@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/tools/set-square.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back24-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M.5 1 V14.5 H14 z M3.5 8.2 V11.5 H6.8 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-art">
+   <path d="M.5 1 V14.5 H14 z M3.5 8.2 V11.5 H6.8 z" style="fill:url(#back24-a);stroke:#804d00;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1" y="5" width="1" height="1" style="fill:#804d00" />
+   <rect x="1" y="7" width="1" height="1" style="fill:#804d00" />
+   <rect x="1" y="9" width="1" height="1" style="fill:#804d00" />
+   <rect x="1" y="11" width="1" height="1" style="fill:#804d00" />
+  </g>
+ </g>
+</svg>

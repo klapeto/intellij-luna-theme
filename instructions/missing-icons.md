@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D151 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D152 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2712 icons for 10648 IDE paths. The number of D designs is an upper limit: many
+Already done: 2749 icons for 10693 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -246,7 +246,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D149 (done) | Godot engine node types (11 of 18) | 44 | 45 |
 | D150 (done) | Godot engine node types (12 of 18) | 45 | 46 |
 | D151 (done) | Godot engine node types (13 of 18) | 44 | 44 |
-| D152 | Godot engine node types (14 of 18) | 45 | 45 |
+| D152 (done) | Godot engine node types (14 of 18) | 45 | 45 |
 | D153 | Godot engine node types (15 of 18) | 45 | 45 |
 | D154 | Godot engine node types (16 of 18) | 44 | 44 |
 | D155 | Godot engine node types (17 of 18) | 45 | 45 |
@@ -6467,51 +6467,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D152: Godot engine node types (14 of 18)
 
-- [ ] `/icons/godot_editor/RemoteTransform3D.svg`
-- [ ] `/icons/godot_editor/RemoveInternal.svg`
-- [ ] `/icons/godot_editor/Reparent.svg`
-- [ ] `/icons/godot_editor/ReparentToNewNode.svg`
-- [ ] `/icons/godot_editor/ResourcePreloader.svg`
-- [ ] `/icons/godot_editor/ReverseGradient.svg`
-- [ ] `/icons/godot_editor/RibbonTrailMesh.svg`
-- [ ] `/icons/godot_editor/RichTextEffect.svg`
-- [ ] `/icons/godot_editor/RichTextLabel.svg`
-- [ ] `/icons/godot_editor/RID.svg` (16×12)
-- [ ] `/icons/godot_editor/RigidBody2D.svg`
-- [ ] `/icons/godot_editor/RigidBody3D.svg`
-- [ ] `/icons/godot_editor/Room.svg`
-- [ ] `/icons/godot_editor/RoomBounds.svg`
-- [ ] `/icons/godot_editor/RootMotionView.svg`
-- [ ] `/icons/godot_editor/Rotate0.svg`
-- [ ] `/icons/godot_editor/Rotate180.svg`
-- [ ] `/icons/godot_editor/Rotate270.svg`
-- [ ] `/icons/godot_editor/Rotate90.svg`
-- [ ] `/icons/godot_editor/Ruler.svg`
-- [ ] `/icons/godot_editor/SampleLibrary.svg`
-- [ ] `/icons/godot_editor/SceneUniqueName.svg`
-- [ ] `/icons/godot_editor/ScriptCreate.svg`
-- [ ] `/icons/godot_editor/ScriptCreateDialog.svg`
-- [ ] `/icons/godot_editor/ScriptExtend.svg`
-- [ ] `/icons/godot_editor/ScriptRemove.svg`
-- [ ] `/icons/godot_editor/ScrollContainer.svg`
-- [ ] `/icons/godot_editor/SegmentShape2D.svg`
-- [ ] `/icons/godot_editor/SeparationRayShape2D.svg`
-- [ ] `/icons/godot_editor/SeparationRayShape3D.svg`
-- [ ] `/icons/godot_editor/ShaderGlobalsOverride.svg`
-- [ ] `/icons/godot_editor/ShaderInclude.svg`
-- [ ] `/icons/godot_editor/ShaderMaterial.svg`
-- [ ] `/icons/godot_editor/ShapeCast2D.svg`
-- [ ] `/icons/godot_editor/ShapeCast3D.svg`
-- [ ] `/icons/godot_editor/ShowInFileSystem.svg`
-- [ ] `/icons/godot_editor/Signal.svg`
-- [ ] `/icons/godot_editor/Signals.svg`
-- [ ] `/icons/godot_editor/SignalsAndGroups.svg`
-- [ ] `/icons/godot_editor/Skeleton2D.svg`
-- [ ] `/icons/godot_editor/Skeleton3D.svg`
-- [ ] `/icons/godot_editor/SkeletonIK3D.svg`
-- [ ] `/icons/godot_editor/Sky.svg`
-- [ ] `/icons/godot_editor/SliderJoint3D.svg`
-- [ ] `/icons/godot_editor/SnapDisable.svg`
+- [x] `/icons/godot_editor/RemoteTransform3D.svg`
+- [x] `/icons/godot_editor/RemoveInternal.svg`
+- [x] `/icons/godot_editor/Reparent.svg`
+- [x] `/icons/godot_editor/ReparentToNewNode.svg`
+- [x] `/icons/godot_editor/ResourcePreloader.svg`
+- [x] `/icons/godot_editor/ReverseGradient.svg`
+- [x] `/icons/godot_editor/RibbonTrailMesh.svg`
+- [x] `/icons/godot_editor/RichTextEffect.svg`
+- [x] `/icons/godot_editor/RichTextLabel.svg`
+- [x] `/icons/godot_editor/RID.svg` (16×12)
+- [x] `/icons/godot_editor/RigidBody2D.svg`
+- [x] `/icons/godot_editor/RigidBody3D.svg`
+- [x] `/icons/godot_editor/Room.svg`
+- [x] `/icons/godot_editor/RoomBounds.svg`
+- [x] `/icons/godot_editor/RootMotionView.svg`
+- [x] `/icons/godot_editor/Rotate0.svg`
+- [x] `/icons/godot_editor/Rotate180.svg`
+- [x] `/icons/godot_editor/Rotate270.svg`
+- [x] `/icons/godot_editor/Rotate90.svg`
+- [x] `/icons/godot_editor/Ruler.svg`
+- [x] `/icons/godot_editor/SampleLibrary.svg`
+- [x] `/icons/godot_editor/SceneUniqueName.svg`
+- [x] `/icons/godot_editor/ScriptCreate.svg`
+- [x] `/icons/godot_editor/ScriptCreateDialog.svg`
+- [x] `/icons/godot_editor/ScriptExtend.svg`
+- [x] `/icons/godot_editor/ScriptRemove.svg`
+- [x] `/icons/godot_editor/ScrollContainer.svg`
+- [x] `/icons/godot_editor/SegmentShape2D.svg`
+- [x] `/icons/godot_editor/SeparationRayShape2D.svg`
+- [x] `/icons/godot_editor/SeparationRayShape3D.svg`
+- [x] `/icons/godot_editor/ShaderGlobalsOverride.svg`
+- [x] `/icons/godot_editor/ShaderInclude.svg`
+- [x] `/icons/godot_editor/ShaderMaterial.svg`
+- [x] `/icons/godot_editor/ShapeCast2D.svg`
+- [x] `/icons/godot_editor/ShapeCast3D.svg`
+- [x] `/icons/godot_editor/ShowInFileSystem.svg`
+- [x] `/icons/godot_editor/Signal.svg`
+- [x] `/icons/godot_editor/Signals.svg`
+- [x] `/icons/godot_editor/SignalsAndGroups.svg`
+- [x] `/icons/godot_editor/Skeleton2D.svg`
+- [x] `/icons/godot_editor/Skeleton3D.svg`
+- [x] `/icons/godot_editor/SkeletonIK3D.svg`
+- [x] `/icons/godot_editor/Sky.svg`
+- [x] `/icons/godot_editor/SliderJoint3D.svg`
+- [x] `/icons/godot_editor/SnapDisable.svg`
 
 ## D153: Godot engine node types (15 of 18)
 

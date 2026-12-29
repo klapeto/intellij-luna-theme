@@ -285,6 +285,100 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D152, Godot node types (14 of 18): 37 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D152", a batch
+- **New designs, 37,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/hierarchy-add`
+  - `actions/code/hierarchy-arrow`
+  - `actions/code/id-badge`
+  - `actions/draw/ball-ray-blue`
+  - `actions/draw/ball-ray-red`
+  - `actions/draw/gradient-reverse`
+  - `actions/draw/grid-fade-red`
+  - `actions/edit/remove-dot`
+  - `actions/layout/container-scroll`
+  - `actions/player/signal-pulse-book`
+  - `actions/player/signal-waves`
+  - `actions/player/signal-waves-group`
+  - `actions/text/text-height-green`
+  - `actions/text/text-star-violet`
+  - `actions/tools/set-square`
+  - `actions/transform/angle-0`
+  - `actions/transform/angle-180`
+  - `actions/transform/angle-270`
+  - `actions/transform/angle-90`
+  - `actions/window/window-script`
+  - `mime/shader-file-down`
+  - `mime/shader-include-file`
+  - `mime/shader-rainbow-file`
+  - `objects/antenna-red`
+  - `objects/beach-ball-blue`
+  - `objects/beach-ball-red`
+  - `objects/cube-open-red`
+  - `objects/ribbon-yellow`
+  - `objects/script-add`
+  - `objects/script-arrow`
+  - `objects/script-remove`
+  - `objects/skull-blue`
+  - `objects/skull-red`
+  - `objects/skull-steel-red`
+  - `objects/sky-dome-blue`
+  - `objects/slider-joint-red`
+  - `places/folder-tree-eye`
+- **Choices:** blue is 2D, red is 3D, as before. `Rotate0` to `Rotate270` fill the dial by that angle. `RID` is a green badge with "ID". `ShaderMaterial` is a file page with the rainbow ball, `Shader` stays the green ball. `Signal` shows the lightning of `MemberSignal`. `RoomBounds` shares the framed cube of `AABB`, `SeparationRayShape2D` and `-3D` the arrows of `RayShape2D` and `-3D`. `SnapDisable` shows the grey magnet the theme uses for snapping switched off.
+- **Shadows:** none for `grid-fade-red`, and none for the lines of `hierarchy-*`, `folder-tree-eye`, `signal-*` and `text-*`; their solid parts keep it. Internal shadow under the front object of `hierarchy-*`, `script-*`, `window-script`, `folder-tree-eye` and on the shader pages, as in the sister.
+- **Mapped:**
+  - `actions/code/event`: `/icons/godot_editor/Signal.svg`
+  - `actions/code/hierarchy-add`: `/icons/godot_editor/ReparentToNewNode.svg`
+  - `actions/code/hierarchy-arrow`: `/icons/godot_editor/Reparent.svg`
+  - `actions/code/id-badge`: `/icons/godot_editor/RID.svg`
+  - `actions/code/package`: `/icons/godot_editor/ResourcePreloader.svg`
+  - `actions/draw/ball-ray-blue`: `/icons/godot_editor/ShapeCast2D.svg`
+  - `actions/draw/ball-ray-red`: `/icons/godot_editor/ShapeCast3D.svg`
+  - `actions/draw/draw-connector`: `/icons/godot_editor/SegmentShape2D.svg`
+  - `actions/draw/gradient-reverse`: `/icons/godot_editor/ReverseGradient.svg`
+  - `actions/draw/grid-fade-red`: `/icons/godot_editor/RootMotionView.svg`
+  - `actions/draw/ray-blue`: `/icons/godot_editor/SeparationRayShape2D.svg`
+  - `actions/edit/remove-dot`: `/icons/godot_editor/RemoveInternal.svg`
+  - `actions/finance/percent`: `/icons/godot_editor/SceneUniqueName.svg`
+  - `actions/layout/container-scroll`: `/icons/godot_editor/ScrollContainer.svg`
+  - `actions/player/signal-pulse-book`: `/icons/godot_editor/SampleLibrary.svg`
+  - `actions/player/signal-waves`: `/icons/godot_editor/Signals.svg`
+  - `actions/player/signal-waves-group`: `/icons/godot_editor/SignalsAndGroups.svg`
+  - `actions/selection/bounding-box-cube`: `/icons/godot_editor/RoomBounds.svg`
+  - `actions/snap/snap-off`: `/icons/godot_editor/SnapDisable.svg`
+  - `actions/text/text-height-green`: `/icons/godot_editor/RichTextLabel.svg`
+  - `actions/text/text-star-violet`: `/icons/godot_editor/RichTextEffect.svg`
+  - `actions/tools/set-square`: `/icons/godot_editor/Ruler.svg`
+  - `actions/transform/angle-0`: `/icons/godot_editor/Rotate0.svg`
+  - `actions/transform/angle-180`: `/icons/godot_editor/Rotate180.svg`
+  - `actions/transform/angle-270`: `/icons/godot_editor/Rotate270.svg`
+  - `actions/transform/angle-90`: `/icons/godot_editor/Rotate90.svg`
+  - `actions/window/window-script`: `/icons/godot_editor/ScriptCreateDialog.svg`
+  - `mime/shader-file-down`: `/icons/godot_editor/ShaderGlobalsOverride.svg`
+  - `mime/shader-include-file`: `/icons/godot_editor/ShaderInclude.svg`
+  - `mime/shader-rainbow-file`: `/icons/godot_editor/ShaderMaterial.svg`
+  - `objects/antenna-red`: `/icons/godot_editor/RemoteTransform3D.svg`
+  - `objects/arrow-up-3d-blue`: `/icons/godot_editor/SeparationRayShape3D.svg`
+  - `objects/beach-ball-blue`: `/icons/godot_editor/RigidBody2D.svg`
+  - `objects/beach-ball-red`: `/icons/godot_editor/RigidBody3D.svg`
+  - `objects/cube-open-red`: `/icons/godot_editor/Room.svg`
+  - `objects/ribbon-yellow`: `/icons/godot_editor/RibbonTrailMesh.svg`
+  - `objects/script-add`: `/icons/godot_editor/ScriptCreate.svg`
+  - `objects/script-arrow`: `/icons/godot_editor/ScriptExtend.svg`
+  - `objects/script-remove`: `/icons/godot_editor/ScriptRemove.svg`
+  - `objects/skull-blue`: `/icons/godot_editor/Skeleton2D.svg`
+  - `objects/skull-red`: `/icons/godot_editor/Skeleton3D.svg`
+  - `objects/skull-steel-red`: `/icons/godot_editor/SkeletonIK3D.svg`
+  - `objects/sky-dome-blue`: `/icons/godot_editor/Sky.svg`
+  - `objects/slider-joint-red`: `/icons/godot_editor/SliderJoint3D.svg`
+  - `places/folder-tree-eye`: `/icons/godot_editor/ShowInFileSystem.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D151, Godot node types (13 of 18): 28 icons, 44 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
