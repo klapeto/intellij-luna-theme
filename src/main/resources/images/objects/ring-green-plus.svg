@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/ring-green-plus.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back34-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M0.5 7.5 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 z M3.6 7.5 a3.9 3.9 0 1 0 7.8 0 a3.9 3.9 0 1 0 -7.8 0 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+   <rect x="7" y="5" width="1" height="1" style="fill:#000000" />
+   <rect x="7" y="6" width="1" height="1" style="fill:#000000" />
+   <rect x="5" y="7" width="1" height="1" style="fill:#000000" />
+   <rect x="6" y="7" width="1" height="1" style="fill:#000000" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#000000" />
+   <rect x="8" y="7" width="1" height="1" style="fill:#000000" />
+   <rect x="9" y="7" width="1" height="1" style="fill:#000000" />
+   <rect x="7" y="8" width="1" height="1" style="fill:#000000" />
+   <rect x="7" y="9" width="1" height="1" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back34-art">
+   <path d="M0.5 7.5 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0 z M3.6 7.5 a3.9 3.9 0 1 0 7.8 0 a3.9 3.9 0 1 0 -7.8 0 z" style="fill-rule:evenodd;fill:url(#back34-a);stroke:#006600;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="7" y="5" width="1" height="1" style="fill:#0066cc" />
+   <rect x="7" y="6" width="1" height="1" style="fill:#0066cc" />
+   <rect x="5" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="6" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="8" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="9" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="7" y="8" width="1" height="1" style="fill:#0066cc" />
+   <rect x="7" y="9" width="1" height="1" style="fill:#0066cc" />
+  </g>
+ </g>
+</svg>

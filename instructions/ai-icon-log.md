@@ -285,6 +285,92 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D142, Godot node types (4 of 18): 35 icons, 48 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D142", a batch
+- **New designs, 29,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/alignment/frame-item-center-tall`
+  - `actions/alignment/frame-item-center-wide`
+  - `actions/alignment/frame-item-full`
+  - `actions/alignment/frame-item-left-tall`
+  - `actions/alignment/frame-item-right`
+  - `actions/alignment/frame-item-right-tall`
+  - `actions/alignment/frame-item-top`
+  - `actions/alignment/frame-item-top-left`
+  - `actions/alignment/frame-item-top-right`
+  - `actions/alignment/frame-item-top-wide`
+  - `actions/draw/image-curve`
+  - `actions/draw/image-curves-rgb`
+  - `actions/draw/path-isometric`
+  - `actions/graphs/easing-constant`
+  - `actions/graphs/easing-in`
+  - `actions/graphs/easing-in-out`
+  - `actions/graphs/easing-linear`
+  - `actions/graphs/easing-out`
+  - `actions/graphs/easing-out-in`
+  - `actions/path/format-node-select`
+  - `devices/cpu-particles-blue`
+  - `devices/cpu-particles-red`
+  - `objects/clapperboard-add`
+  - `objects/cubemap`
+  - `objects/cubemap-array`
+  - `objects/cylinder-blue`
+  - `objects/cylinder-mesh`
+  - `objects/prism-blue`
+  - `objects/ring-green-plus`
+- **Existing sister icons brought here, 6:** `actions/path/format-remove-node`, `format-node-curve`, `format-connect-node`, `actions/edit/edit-copy-path`, `actions/graphs/labplot-xy-curve`, `actions/step/step_object_Spring` (here `step-object-spring`).
+- **Changed, 1:** `actions/path/format-add-node` (D139) has no shadow under its curve any more, as its siblings.
+- **Choices:** the colours of D139 to D141. The `frame-item-*` pictures are complete now. The `easing-*` curves have a colour each, as in Godot, but darker for the light background. The debugger lines show the pictures the IDE's own debugger has here: start, step over, breakpoint, muted breakpoint.
+- **Shadows:** none for `easing-*`, `path-isometric`, `format-node-curve`, `format-connect-node` and `step-object-spring` (its thin coils were blurred), and none under the lines of `cubemap-array`, `format-node-select`, `format-remove-node` and `format-add-node`. Internal shadows as in the sister: black under the plus of `clapperboard-add` and the tile of `image-curve` and `image-curves-rgb`.
+- **Mapped:**
+  - `actions/alignment/frame-item-center-tall`: `/icons/godot_editor/ControlAlignVCenterWide.svg`, `/icons/godot_editor/ControlVcenterWide.svg`
+  - `actions/alignment/frame-item-center-wide`: `/icons/godot_editor/ControlHcenterWide.svg`, `/icons/godot_editor/ControlAlignHCenterWide.svg`
+  - `actions/alignment/frame-item-full`: `/icons/godot_editor/ControlAlignFullRect.svg`, `/icons/godot_editor/ControlAlignWide.svg`
+  - `actions/alignment/frame-item-left-tall`: `/icons/godot_editor/ControlAlignLeftWide.svg`
+  - `actions/alignment/frame-item-right`: `/icons/godot_editor/ControlAlignCenterRight.svg`, `/icons/godot_editor/ControlAlignRightCenter.svg`
+  - `actions/alignment/frame-item-right-tall`: `/icons/godot_editor/ControlAlignRightWide.svg`
+  - `actions/alignment/frame-item-top`: `/icons/godot_editor/ControlAlignCenterTop.svg`, `/icons/godot_editor/ControlAlignTopCenter.svg`
+  - `actions/alignment/frame-item-top-left`: `/icons/godot_editor/ControlAlignTopLeft.svg`
+  - `actions/alignment/frame-item-top-right`: `/icons/godot_editor/ControlAlignTopRight.svg`
+  - `actions/alignment/frame-item-top-wide`: `/icons/godot_editor/ControlAlignTopWide.svg`
+  - `actions/debug/breakpoint`: `/icons/godot_editor/DebugSkipBreakpointsOff.svg`
+  - `actions/debug/breakpoint-mute`: `/icons/godot_editor/DebugSkipBreakpointsOn.svg`
+  - `actions/draw/curve-connector`: `/icons/godot_editor/Curve2D.svg`
+  - `actions/draw/draw-polygon`: `/icons/godot_editor/ConvexPolygonShape2D.svg`
+  - `actions/draw/image-curve`: `/icons/godot_editor/CurveTexture.svg`
+  - `actions/draw/image-curves-rgb`: `/icons/godot_editor/CurveXYZTexture.svg`
+  - `actions/draw/path-isometric`: `/icons/godot_editor/Curve3D.svg`
+  - `actions/edit/edit-copy-path`: `/icons/godot_editor/CopyNodePath.svg`
+  - `actions/graphs/easing-constant`: `/icons/godot_editor/CurveConstant.svg`
+  - `actions/graphs/easing-in`: `/icons/godot_editor/CurveIn.svg`
+  - `actions/graphs/easing-in-out`: `/icons/godot_editor/CurveInOut.svg`
+  - `actions/graphs/easing-linear`: `/icons/godot_editor/CurveLinear.svg`
+  - `actions/graphs/easing-out`: `/icons/godot_editor/CurveOut.svg`
+  - `actions/graphs/easing-out-in`: `/icons/godot_editor/CurveOutIn.svg`
+  - `actions/graphs/labplot-xy-curve`: `/icons/godot_editor/Curve.svg`
+  - `actions/path/format-add-node`: `/icons/godot_editor/CurveCreate.svg`
+  - `actions/path/format-connect-node`: `/icons/godot_editor/CurveClose.svg`
+  - `actions/path/format-node-curve`: `/icons/godot_editor/CurveCurve.svg`
+  - `actions/path/format-node-select`: `/icons/godot_editor/CurveEdit.svg`
+  - `actions/path/format-remove-node`: `/icons/godot_editor/CurveDelete.svg`
+  - `actions/player/start`: `/icons/godot_editor/DebugContinue.svg`
+  - `actions/step/step-object-spring`: `/icons/godot_editor/DampedSpringJoint2D.svg`
+  - `actions/step/step-over`: `/icons/godot_editor/DebugNext.svg`
+  - `devices/cpu-particles-blue`: `/icons/godot_editor/CPUParticles2D.svg`
+  - `devices/cpu-particles-red`: `/icons/godot_editor/CPUParticles3D.svg`
+  - `objects/clapperboard-add`: `/icons/godot_editor/CreateNewSceneFrom.svg`
+  - `objects/cubemap`: `/icons/godot_editor/Cubemap.svg`
+  - `objects/cubemap-array`: `/icons/godot_editor/CubemapArray.svg`
+  - `objects/cylinder-blue`: `/icons/godot_editor/CylinderShape3D.svg`
+  - `objects/cylinder-mesh`: `/icons/godot_editor/CylinderMesh.svg`
+  - `objects/key`: `/icons/godot_editor/CryptoKey.svg`
+  - `objects/prism-blue`: `/icons/godot_editor/ConvexPolygonShape3D.svg`
+  - `objects/ring-green-plus`: `/icons/godot_editor/ControlLayout.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 48 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D141, Godot node types (3 of 18): 28 icons, 46 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

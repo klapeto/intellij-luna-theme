@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D141 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D142 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2413 icons for 10191 IDE paths. The number of D designs is an upper limit: many
+Already done: 2448 icons for 10239 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -236,7 +236,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D139 (done) | Godot engine node types (1 of 18) | 44 | 47 |
 | D140 (done) | Godot engine node types (2 of 18) | 45 | 45 |
 | D141 (done) | Godot engine node types (3 of 18) | 44 | 46 |
-| D142 | Godot engine node types (4 of 18) | 45 | 48 |
+| D142 (done) | Godot engine node types (4 of 18) | 45 | 48 |
 | D143 | Godot engine node types (5 of 18) | 45 | 47 |
 | D144 | Godot engine node types (6 of 18) | 44 | 45 |
 | D145 | Godot engine node types (7 of 18) | 45 | 45 |
@@ -5991,51 +5991,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D142: Godot engine node types (4 of 18)
 
-- [ ] `/icons/godot_editor/ControlAlignCenterRight.svg`; also: `/icons/godot_editor/ControlAlignRightCenter.svg`
-- [ ] `/icons/godot_editor/ControlAlignCenterTop.svg`; also: `/icons/godot_editor/ControlAlignTopCenter.svg`
-- [ ] `/icons/godot_editor/ControlAlignFullRect.svg`
-- [ ] `/icons/godot_editor/ControlAlignLeftWide.svg`
-- [ ] `/icons/godot_editor/ControlAlignRightWide.svg`
-- [ ] `/icons/godot_editor/ControlAlignTopLeft.svg`
-- [ ] `/icons/godot_editor/ControlAlignTopRight.svg`
-- [ ] `/icons/godot_editor/ControlAlignTopWide.svg`
-- [ ] `/icons/godot_editor/ControlAlignVCenterWide.svg`
-- [ ] `/icons/godot_editor/ControlAlignWide.svg`
-- [ ] `/icons/godot_editor/ControlHcenterWide.svg`; also: `/icons/godot_editor/ControlAlignHCenterWide.svg`
-- [ ] `/icons/godot_editor/ControlLayout.svg`
-- [ ] `/icons/godot_editor/ControlVcenterWide.svg`
-- [ ] `/icons/godot_editor/ConvexPolygonShape2D.svg`
-- [ ] `/icons/godot_editor/ConvexPolygonShape3D.svg`
-- [ ] `/icons/godot_editor/CopyNodePath.svg`
-- [ ] `/icons/godot_editor/CPUParticles2D.svg`
-- [ ] `/icons/godot_editor/CPUParticles3D.svg`
-- [ ] `/icons/godot_editor/CreateNewSceneFrom.svg`
-- [ ] `/icons/godot_editor/CryptoKey.svg`
-- [ ] `/icons/godot_editor/Cubemap.svg`
-- [ ] `/icons/godot_editor/CubemapArray.svg`
-- [ ] `/icons/godot_editor/Curve.svg`
-- [ ] `/icons/godot_editor/Curve2D.svg`
-- [ ] `/icons/godot_editor/Curve3D.svg`
-- [ ] `/icons/godot_editor/CurveClose.svg`
-- [ ] `/icons/godot_editor/CurveConstant.svg` (12×12)
-- [ ] `/icons/godot_editor/CurveCreate.svg`
-- [ ] `/icons/godot_editor/CurveCurve.svg`
-- [ ] `/icons/godot_editor/CurveDelete.svg`
-- [ ] `/icons/godot_editor/CurveEdit.svg`
-- [ ] `/icons/godot_editor/CurveIn.svg` (12×12)
-- [ ] `/icons/godot_editor/CurveInOut.svg` (12×12)
-- [ ] `/icons/godot_editor/CurveLinear.svg` (12×12)
-- [ ] `/icons/godot_editor/CurveOut.svg` (12×12)
-- [ ] `/icons/godot_editor/CurveOutIn.svg` (12×12)
-- [ ] `/icons/godot_editor/CurveTexture.svg`
-- [ ] `/icons/godot_editor/CurveXYZTexture.svg`
-- [ ] `/icons/godot_editor/CylinderMesh.svg`
-- [ ] `/icons/godot_editor/CylinderShape3D.svg`
-- [ ] `/icons/godot_editor/DampedSpringJoint2D.svg`
-- [ ] `/icons/godot_editor/DebugContinue.svg`
-- [ ] `/icons/godot_editor/DebugNext.svg`
-- [ ] `/icons/godot_editor/DebugSkipBreakpointsOff.svg` (17×17)
-- [ ] `/icons/godot_editor/DebugSkipBreakpointsOn.svg` (17×17)
+- [x] `/icons/godot_editor/ControlAlignCenterRight.svg`; also: `/icons/godot_editor/ControlAlignRightCenter.svg`
+- [x] `/icons/godot_editor/ControlAlignCenterTop.svg`; also: `/icons/godot_editor/ControlAlignTopCenter.svg`
+- [x] `/icons/godot_editor/ControlAlignFullRect.svg`
+- [x] `/icons/godot_editor/ControlAlignLeftWide.svg`
+- [x] `/icons/godot_editor/ControlAlignRightWide.svg`
+- [x] `/icons/godot_editor/ControlAlignTopLeft.svg`
+- [x] `/icons/godot_editor/ControlAlignTopRight.svg`
+- [x] `/icons/godot_editor/ControlAlignTopWide.svg`
+- [x] `/icons/godot_editor/ControlAlignVCenterWide.svg`
+- [x] `/icons/godot_editor/ControlAlignWide.svg`
+- [x] `/icons/godot_editor/ControlHcenterWide.svg`; also: `/icons/godot_editor/ControlAlignHCenterWide.svg`
+- [x] `/icons/godot_editor/ControlLayout.svg`
+- [x] `/icons/godot_editor/ControlVcenterWide.svg`
+- [x] `/icons/godot_editor/ConvexPolygonShape2D.svg`
+- [x] `/icons/godot_editor/ConvexPolygonShape3D.svg`
+- [x] `/icons/godot_editor/CopyNodePath.svg`
+- [x] `/icons/godot_editor/CPUParticles2D.svg`
+- [x] `/icons/godot_editor/CPUParticles3D.svg`
+- [x] `/icons/godot_editor/CreateNewSceneFrom.svg`
+- [x] `/icons/godot_editor/CryptoKey.svg`
+- [x] `/icons/godot_editor/Cubemap.svg`
+- [x] `/icons/godot_editor/CubemapArray.svg`
+- [x] `/icons/godot_editor/Curve.svg`
+- [x] `/icons/godot_editor/Curve2D.svg`
+- [x] `/icons/godot_editor/Curve3D.svg`
+- [x] `/icons/godot_editor/CurveClose.svg`
+- [x] `/icons/godot_editor/CurveConstant.svg` (12×12)
+- [x] `/icons/godot_editor/CurveCreate.svg`
+- [x] `/icons/godot_editor/CurveCurve.svg`
+- [x] `/icons/godot_editor/CurveDelete.svg`
+- [x] `/icons/godot_editor/CurveEdit.svg`
+- [x] `/icons/godot_editor/CurveIn.svg` (12×12)
+- [x] `/icons/godot_editor/CurveInOut.svg` (12×12)
+- [x] `/icons/godot_editor/CurveLinear.svg` (12×12)
+- [x] `/icons/godot_editor/CurveOut.svg` (12×12)
+- [x] `/icons/godot_editor/CurveOutIn.svg` (12×12)
+- [x] `/icons/godot_editor/CurveTexture.svg`
+- [x] `/icons/godot_editor/CurveXYZTexture.svg`
+- [x] `/icons/godot_editor/CylinderMesh.svg`
+- [x] `/icons/godot_editor/CylinderShape3D.svg`
+- [x] `/icons/godot_editor/DampedSpringJoint2D.svg`
+- [x] `/icons/godot_editor/DebugContinue.svg`
+- [x] `/icons/godot_editor/DebugNext.svg`
+- [x] `/icons/godot_editor/DebugSkipBreakpointsOff.svg` (17×17)
+- [x] `/icons/godot_editor/DebugSkipBreakpointsOn.svg` (17×17)
 
 ## D143: Godot engine node types (5 of 18)
 
