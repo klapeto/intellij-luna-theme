@@ -10131,6 +10131,20 @@
     "/icons/action/youtube.svg": "/images/apps/youtube.svg",
     "/icons/action/zap-off.svg": "/images/objects/lightning-off.svg",
     "/icons/action/zap.svg": "/images/objects/lightning.svg",
-    "/icons/action/command.svg": "/images/actions/symbols/command-key.svg"
+    "/icons/action/command.svg": "/images/actions/symbols/command-key.svg",
+    "/com/intellij/internal/inspector/icons/buttonGroup.svg": "/images/actions/layout/radio-button-group.svg",
+    "/com/intellij/internal/inspector/icons/comboBox.svg": "/images/actions/menu/dropdown.svg",
+    "/com/intellij/internal/inspector/icons/compose.svg": "/images/objects/cube.svg",
+    "/com/intellij/internal/inspector/icons/editorPane.svg": "/images/actions/text/text-frame-color.svg",
+    "/com/intellij/internal/inspector/icons/formattedTextField.svg": "/images/actions/code/text-box-color.svg",
+    "/com/intellij/internal/inspector/icons/label.svg": "/images/actions/text/match-case.svg",
+    "/com/intellij/internal/inspector/icons/panel.svg": "/images/actions/layout/panel.svg",
+    "/com/intellij/internal/inspector/icons/passwordField.svg": "/images/actions/code/password-box.svg",
+    "/com/intellij/internal/inspector/icons/scrollbar.svg": "/images/actions/layout/scrollbar.svg",
+    "/com/intellij/internal/inspector/icons/scrollPane.svg": "/images/actions/window/window-scrollbar-right.svg",
+    "/com/intellij/internal/inspector/icons/splitPane.svg": "/images/actions/window/view-right.svg",
+    "/com/intellij/internal/inspector/icons/tabbedPane.svg": "/images/actions/tab/tab.svg",
+    "/com/intellij/internal/inspector/icons/textPane.svg": "/images/actions/text/text-field-framed.svg",
+    "/com/intellij/internal/inspector/icons/toolbarSeparator.svg": "/images/actions/menu/separator-vertical.svg"
   }
 }

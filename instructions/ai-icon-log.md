@@ -285,6 +285,33 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D138, icons of the internal UI inspector: 5 icons, 14 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D138", a batch
+- **New designs, 4,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/layout/panel`, `radio-button-group`, `actions/text/text-frame-color`, `actions/code/text-box-color`.
+- **Existing sister icon brought here, 1:** `actions/layout/scrollbar` (there `actions/gnumeric/gnumeric-object-scrollbar`).
+- **Choices:** `label` is the "Ab" of `match-case`. `compose` is the cube, as for Android Studio's composable functions. `scrollbar` is upright, the IDE's own lies flat.
+- **Shadows:** outer shadow for all five; no internal ones, as nothing lies on another object.
+- **Mapped:**
+  - `actions/code/password-box`: `/com/intellij/internal/inspector/icons/passwordField.svg`
+  - `actions/code/text-box-color`: `/com/intellij/internal/inspector/icons/formattedTextField.svg`
+  - `actions/layout/panel`: `/com/intellij/internal/inspector/icons/panel.svg`
+  - `actions/layout/radio-button-group`: `/com/intellij/internal/inspector/icons/buttonGroup.svg`
+  - `actions/layout/scrollbar`: `/com/intellij/internal/inspector/icons/scrollbar.svg`
+  - `actions/menu/dropdown`: `/com/intellij/internal/inspector/icons/comboBox.svg`
+  - `actions/menu/separator-vertical`: `/com/intellij/internal/inspector/icons/toolbarSeparator.svg`
+  - `actions/tab/tab`: `/com/intellij/internal/inspector/icons/tabbedPane.svg`
+  - `actions/text/match-case`: `/com/intellij/internal/inspector/icons/label.svg`
+  - `actions/text/text-field-framed`: `/com/intellij/internal/inspector/icons/textPane.svg`
+  - `actions/text/text-frame-color`: `/com/intellij/internal/inspector/icons/editorPane.svg`
+  - `actions/window/view-right`: `/com/intellij/internal/inspector/icons/splitPane.svg`
+  - `actions/window/window-scrollbar-right`: `/com/intellij/internal/inspector/icons/scrollPane.svg`
+  - `objects/cube`: `/com/intellij/internal/inspector/icons/compose.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 14 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D137, icons of GitHub Actions (5 of 5): 24 icons, 40 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
