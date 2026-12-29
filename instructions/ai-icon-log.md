@@ -31,6 +31,37 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D114, Android Studio other icons: 9 icons, 20 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D114"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/cellphone-landscape`, `devices/cellphone-landscape-reverse`, `devices/cellphone-portrait-reverse`, `devices/car-run`, `devices/monitors`, `devices/rotary-controller`, `actions/map/map-marker`.
+- **From the sister, 2:** `actions/system/fingerprint` and `status/wireless/network-mobile-80`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under `fingerprint` (lines) and `network-mobile-80`, as in the sister at 16 px. Blurred internal shadow to the lower left under the start button, the front monitor and the pin.
+- **Choices:** the IDE marks the upper edge of the phone, here it is the aerial: up in portrait, left in landscape. The filter in use has a check mark, to tell it from the plain one. The three flags are blue, yellow (filled) and grey.
+- **Mapped:**
+  - `actions/call/call-start`: `/icons/phone.svg`
+  - `actions/edit/filter-check`: `/icons/filter/filterSelected.svg`
+  - `actions/flag/flag-blue`: `/icons/flag/flag.svg`
+  - `actions/flag/flag-grey`: `/icons/flag/flag_greyed.svg`
+  - `actions/flag/flag-yellow`: `/icons/flag/flag_filled.svg`
+  - `actions/map/map-marker`: `/icons/location.svg`
+  - `actions/system/fingerprint`: `/icons/fingerprint.svg`
+  - `devices/battery`: `/icons/battery.svg`
+  - `devices/camera-photo`: `/icons/camera.svg`
+  - `devices/car-run`: `/icons/sensor-replay.svg`
+  - `devices/cellphone-landscape`: `/icons/landscape.svg`
+  - `devices/cellphone-landscape-reverse`: `/icons/reverse-landscape.svg`
+  - `devices/cellphone-portrait-reverse`: `/icons/reverse-portrait.svg`
+  - `devices/monitors`: `/icons/displays.svg`
+  - `devices/rotary-controller`: `/icons/car-rotary.svg`
+  - `objects/speedometer`: `/icons/sensors.svg`
+  - `status/user/user-online`: `/icons/user-profile-active.svg`, `/intui/icons/user-profile-active.svg`, `/intui/icons/user-profile-active@20x20.svg`
+  - `status/wireless/network-mobile-80`: `/icons/cellular.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** the IDE's flags are 24 px, these are 16×16.
+
 ### 2026-12-29 — D113, Android Studio Gemini 2 of 2: 7 icons, 30 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

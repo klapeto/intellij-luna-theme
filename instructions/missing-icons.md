@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1750 icons for 8501 IDE paths. The number of D designs is an upper limit: many
+Already done: 1759 icons for 8521 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -251,7 +251,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D111 (done) | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
 | D112 (done) | Android Studio: Gemini (1 of 2) | 28 | 31 |
 | D113 (done) | Android Studio: Gemini (2 of 2) | 28 | 30 |
-| D114 | Android Studio: other icons | 18 | 20 |
+| D114 (done) | Android Studio: other icons | 18 | 20 |
 | D115 | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
 | D116 | Android Studio: from A10 to A12 | 9 | 12 |
 | A10 (done) | Known twins (1 of 1) | 0 | 55 |
@@ -4644,24 +4644,24 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D114: Android Studio: other icons
 
-- [ ] `/icons/battery.svg`; sister: devices/battery
-- [ ] `/icons/camera.svg`
-- [ ] `/icons/car-rotary.svg`
-- [ ] `/icons/cellular.svg`
-- [ ] `/icons/displays.svg`
-- [ ] `/icons/filter/filterSelected.svg`
-- [ ] `/icons/fingerprint.svg`; sister: actions/system/fingerprint
-- [ ] `/icons/flag/flag.svg` (24×24)
-- [ ] `/icons/flag/flag_filled.svg` (24×24)
-- [ ] `/icons/flag/flag_greyed.svg` (24×24)
-- [ ] `/icons/landscape.svg`
-- [ ] `/icons/location.svg`
-- [ ] `/icons/phone.svg`
-- [ ] `/icons/reverse-landscape.svg`
-- [ ] `/icons/reverse-portrait.svg`
-- [ ] `/icons/sensor-replay.svg`
-- [ ] `/icons/sensors.svg`
-- [ ] `/icons/user-profile-active.svg`; also: `/intui/icons/user-profile-active.svg`, `/intui/icons/user-profile-active@20x20.svg`
+- [x] `/icons/battery.svg`; sister: devices/battery
+- [x] `/icons/camera.svg`
+- [x] `/icons/car-rotary.svg`
+- [x] `/icons/cellular.svg`
+- [x] `/icons/displays.svg`
+- [x] `/icons/filter/filterSelected.svg`
+- [x] `/icons/fingerprint.svg`; sister: actions/system/fingerprint
+- [x] `/icons/flag/flag.svg` (24×24)
+- [x] `/icons/flag/flag_filled.svg` (24×24)
+- [x] `/icons/flag/flag_greyed.svg` (24×24)
+- [x] `/icons/landscape.svg`
+- [x] `/icons/location.svg`
+- [x] `/icons/phone.svg`
+- [x] `/icons/reverse-landscape.svg`
+- [x] `/icons/reverse-portrait.svg`
+- [x] `/icons/sensor-replay.svg`
+- [x] `/icons/sensors.svg`
+- [x] `/icons/user-profile-active.svg`; also: `/intui/icons/user-profile-active.svg`, `/intui/icons/user-profile-active@20x20.svg`
 
 ## D115: Go, Rust, Kotlin, Groovy and other languages
 

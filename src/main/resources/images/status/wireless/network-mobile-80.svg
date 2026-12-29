@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/status/wireless/network-mobile-80.16.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back11-linearGradient3">
+   <stop style="stop-color:#009900;stop-opacity:1" offset="0" id="back11-stop3" />
+   <stop style="stop-color:#99ff66;stop-opacity:1" offset="1" id="back11-stop4" />
+  </linearGradient>
+  <linearGradient id="back11-linearGradient1">
+   <stop style="stop-color:#5d5d81;stop-opacity:1" offset="0" id="back11-stop1" />
+   <stop style="stop-color:#7373a7;stop-opacity:1" offset="1" id="back11-stop2" />
+  </linearGradient>
+  <linearGradient xlink:href="#back11-linearGradient1" id="back11-linearGradient2" x1="6" y1="44.5" x2="3.4923382" y2="35.5131" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,-0.1641127,-0.3376997)" />
+  <linearGradient xlink:href="#back11-linearGradient3" id="back11-linearGradient5" x1="4.9923382" y1="38.5131" x2="4.9923382" y2="43.0131" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,-0.1641127,-0.3376997)" />
+  <linearGradient xlink:href="#back11-linearGradient3" id="back11-linearGradient8" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,2.835887,-0.3376997)" x1="4.9923391" y1="31.0131" x2="4.9923391" y2="43.0131" />
+  <linearGradient xlink:href="#back11-linearGradient1" id="back11-linearGradient9" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,2.835887,-0.3376997)" x1="6" y1="44.5" x2="2.7423382" y2="29.5131" />
+  <linearGradient xlink:href="#back11-linearGradient3" id="back11-linearGradient11" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,5.835887,-0.3376997)" x1="4.9923391" y1="26.5131" x2="4.9923391" y2="43.0131" />
+  <linearGradient xlink:href="#back11-linearGradient1" id="back11-linearGradient12" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,5.835887,-0.3376997)" x1="6" y1="44.5" x2="2.7423379" y2="25.0131" />
+  <linearGradient xlink:href="#back11-linearGradient3" id="back11-linearGradient14" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,8.585887,-0.171033)" x1="5.7423391" y1="18.5131" x2="5.7423391" y2="42.5131" />
+  <linearGradient xlink:href="#back11-linearGradient1" id="back11-linearGradient15" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,8.585887,-0.171033)" x1="6" y1="44.5" x2="2.4923379" y2="20.7631" />
+  <linearGradient xlink:href="#back11-linearGradient1" id="back11-linearGradient18" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.33333333,0,0,0.33333333,11.835887,-1.921033)" x1="6.2423382" y1="49.0131" x2="2.4923379" y2="20.7631" />
+ </defs>
+ <g id="back">
+  <g id="back11-layer1">
+   <rect style="fill:url(#back11-linearGradient5);fill-rule:evenodd;stroke:url(#back11-linearGradient2);stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect1" width="2" height="3" x="0.5" y="11.5" rx="0.33333334" ry="0.33333334" />
+   <rect style="fill:#ccf4cc;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect5" width="1.3423519" height="1.1706257" x="0.83193207" y="11.829374" />
+   <rect style="fill:url(#back11-linearGradient8);fill-rule:evenodd;stroke:url(#back11-linearGradient9);stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect1-1" width="2" height="5" x="3.5" y="9.5" rx="0.33333334" ry="0.33333334" />
+   <rect style="fill:url(#back11-linearGradient11);fill-rule:evenodd;stroke:url(#back11-linearGradient12);stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect1-1-2" width="2" height="7" x="6.5" y="7.5" rx="0.33333334" ry="0.33333334" />
+   <rect style="fill:url(#back11-linearGradient14);fill-rule:evenodd;stroke:url(#back11-linearGradient15);stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect1-1-2-1" width="2" height="9" x="9.5" y="5.5" rx="0.33333334" ry="0.33333334" />
+   <rect style="fill:#ffffff;fill-rule:evenodd;stroke:url(#back11-linearGradient18);stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;fill-opacity:1" id="back11-rect1-1-2-1-0" width="2" height="11" x="12.5" y="3.5" rx="0.33333334" ry="0.33333334" />
+   <rect style="fill:#ccf4cc;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect5-1" width="1.3381901" height="1.1844282" x="3.8319759" y="9.8155718" />
+   <rect style="fill:#ccf4cc;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect5-1-7" width="1.3443007" height="1.1737809" x="6.8268523" y="7.8262191" />
+   <rect style="fill:#ccf4cc;fill-rule:evenodd;stroke:none;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none" id="back11-rect5-1-7-3" width="1.3362808" height="1.0767002" x="9.8334084" y="5.8273621" />
+  </g>
+ </g>
+</svg>

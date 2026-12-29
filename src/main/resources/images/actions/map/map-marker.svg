@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/map/map-marker.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1617" y="-0.1347" width="1.3234" height="1.2695">
+   <feGaussianBlur stdDeviation="0.8422" />
+  </filter>
+  <linearGradient id="back5-map23-map-a" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b4d9ff;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 15.367 -0.5 A 1.5 1.5 0 0 0 14.35 -0.102 L -0.102 -0.102 L -0.102 14.35 A 1.5 1.5 0 0 0 -0.5 15.367 A 1.5 1.5 0 0 0 -0.102 16.391 L -0.102 29.612 A 1.5 1.5 0 0 0 -0.5 30.636 A 1.5 1.5 0 0 0 -0.102 31.653 L -0.102 46.098 L 14.35 46.098 A 1.5 1.5 0 0 0 15.367 46.503 A 1.5 1.5 0 0 0 16.391 46.098 L 29.612 46.098 A 1.5 1.5 0 0 0 30.636 46.503 A 1.5 1.5 0 0 0 31.653 46.098 L 46.098 46.098 L 46.098 31.653 A 1.5 1.5 0 0 0 46.503 30.636 A 1.5 1.5 0 0 0 46.098 29.612 L 46.098 16.391 A 1.5 1.5 0 0 0 46.503 15.367 A 1.5 1.5 0 0 0 46.098 14.35 L 46.098 -0.102 L 31.653 -0.102 A 1.5 1.5 0 0 0 30.636 -0.5 A 1.5 1.5 0 0 0 29.612 -0.102 L 16.391 -0.102 A 1.5 1.5 0 0 0 15.367 -0.5 z " transform="translate(6.0000,9.0000) scale(0.79929,0.79929) translate(-7.5067,-7.5067) translate(0.150,0.150) scale(0.31957)" />
+  </clipPath>
+  <linearGradient id="front6-pin20-a" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="front6-pin20-b" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cce6ff;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.0000,9.0000) scale(0.79929,0.79929) translate(-7.5067,-7.5067)">
+     <g>
+      <g transform="translate(0.150,0.150) scale(0.31957)">
+       <path d="M1.4 1.4 H44.6 V44.6 H1.4 z" style="fill:#000000;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M15.367 1 V45 M30.633 1 V45 M1 15.367 H45 M1 30.633 H45" style="fill:none;stroke:#000000;stroke-width:3.000;stroke-linejoin:round;stroke-linecap:round" />
+       <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="0" style="fill:none;stroke:#000000;stroke-width:3.000" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(8.8520,5.5000) scale(0.11224,0.11224) translate(-50.0000,-50.5000)">
+     <path d="M50 97 C44 74 20 62 20 34 A30 30 0 1 1 80 34 C80 62 56 74 50 97 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-map">
+   <g transform="translate(6.0000,9.0000) scale(0.79929,0.79929) translate(-7.5067,-7.5067)">
+    <g id="back5-map23-map">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M1.4 1.4 H44.6 V44.6 H1.4 z" style="fill:url(#back5-map23-map-a);stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M15.367 1 V45 M30.633 1 V45 M1 15.367 H45 M1 30.633 H45" style="fill:none;stroke:#3399ff;stroke-width:3.000;stroke-linejoin:round;stroke-linecap:round" />
+      <rect x="1.4" y="1.4" width="43.2" height="43.2" rx="0" style="fill:none;stroke:#003399;stroke-width:3.000" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 49.996 1.498 C 32.076 1.498 17.508 16.084 17.508 34.004 C 17.508 48.718 23.883 59.352 30.715 68.841 C 37.548 78.33 44.756 86.808 47.577 97.623 A 2.5 2.5 0 0 0 52.415 97.623 C 55.236 86.808 62.445 78.33 69.277 68.841 C 76.109 59.352 82.502 48.718 82.502 34.004 C 82.502 16.084 67.916 1.498 49.996 1.498 z " transform="translate(-0.5,0.4) translate(8.8520,5.5000) scale(0.11224,0.11224) translate(-50.0000,-50.5000)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front6-pin">
+   <g transform="translate(8.8520,5.5000) scale(0.11224,0.11224) translate(-50.0000,-50.5000)">
+    <path d="M50 97 C44 74 20 62 20 34 A30 30 0 1 1 80 34 C80 62 56 74 50 97 z" style="fill:url(#front6-pin20-a);stroke:#990000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M39 34 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 z" style="fill:url(#front6-pin20-b);stroke:#990000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>
