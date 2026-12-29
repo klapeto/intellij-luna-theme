@@ -31,6 +31,43 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D112, Android Studio Gemini 1 of 2: 7 icons, 31 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D112"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/comment/comment-wand`, `actions/window/window-wand`, `actions/edit/search-wand`, `actions/file/diff-wand`, `actions/draw/pencil-wand`, `mime/list-wand`, `network/cloud-warning`.
+- **Based on:** each SVG names its source.
+- **Shadows:** internal shadow to the lower left under the wand and the warning sign: blurred, and the squared page gradient on the page of `list-wand`.
+- **Choices:** the wand stands for AI, as it already does for JetBrains' AI Assistant; no Gemini logo.
+- **Mapped:**
+  - `actions/code/bulb-wand`: `/icons/feature-quickfixes.svg`
+  - `actions/code/completion`: `/icons/feature-completion.svg`
+  - `actions/comment/comment-add`: `/icons/planning/editor/add-comment.svg`
+  - `actions/comment/comment-wand`: `/icons/ask-studio-bot.svg`, `/icons/feature-chat.svg`
+  - `actions/draw/pencil-wand`: `/icons/generate-commit-message-gca.svg`
+  - `actions/edit/search-wand`: `/icons/change-review.svg`, `/studio/icons/studio-bot/change-review.svg`
+  - `actions/file/diff-wand`: `/icons/diff-editor.svg`
+  - `actions/im/chat`: `/icons/agent-mode-query.svg`
+  - `actions/layout/checkbox`: `/icons/planning/editor/task-list-item-checked.svg`
+  - `actions/layout/checkbox-partial`: `/icons/planning/editor/task-list-item-in-progress.svg`
+  - `actions/navigation/down-right`: `/icons/down-right-arrow.svg`
+  - `actions/navigation/expand-all`: `/icons/double-arrow-down.svg`
+  - `actions/navigation/move-forward`: `/icons/blue_arrow.svg`
+  - `actions/window/window-wand`: `/icons/ai-studio-provider.svg`
+  - `actions/zoom/zoom-in`: `/icons/planning/editor/loupe.svg`
+  - `mime/document`: `/icons/current-file-context.svg`
+  - `mime/document-wand`: `/icons/agent-context.svg`
+  - `mime/list-wand`: `/icons/outlines_icon.svg`
+  - `network/cloud-warning`: `/icons/cloud_alert.svg`
+  - `objects/ball-blue`: `/icons/action_item_bullet.svg`
+  - `objects/robot`: `/icons/generic-bot-toolwindow.svg`
+  - `objects/wand`: `/icons/ai-action-toolbar.svg`, `/icons/ai-action.svg`, `/studio/icons/studio-bot/generic-ai-action.svg`, `/icons/pen_spark.svg`
+  - `status/security/security-high`: `/icons/permissions/supervised.svg`
+  - `status/security/security-medium`: `/icons/permissions/unrestricted.svg`
+  - `status/security/security-unknown`: `/icons/permissions/strict.svg`, `/icons/tool-calls/security.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** 9 of the IDE's icons have another size (12 to 24 px), these are 16×16.
+
 ### 2026-12-29 — D111, Android Studio profiler, inspectors, logs and tests 2 of 2: 18 icons, 42 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

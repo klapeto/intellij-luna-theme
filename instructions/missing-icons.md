@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1736 icons for 8440 IDE paths. The number of D designs is an upper limit: many
+Already done: 1743 icons for 8471 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -249,7 +249,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D109 (done) | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
 | D110 (done) | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
 | D111 (done) | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
-| D112 | Android Studio: Gemini (1 of 2) | 28 | 31 |
+| D112 (done) | Android Studio: Gemini (1 of 2) | 28 | 31 |
 | D113 | Android Studio: Gemini (2 of 2) | 28 | 30 |
 | D114 | Android Studio: other icons | 18 | 20 |
 | D115 | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
@@ -4582,34 +4582,34 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D112: Android Studio: Gemini (1 of 2)
 
-- [ ] `/icons/action_item_bullet.svg`
-- [ ] `/icons/agent-context.svg`
-- [ ] `/icons/agent-mode-query.svg`
-- [ ] `/icons/ai-action-toolbar.svg`
-- [ ] `/icons/ai-action.svg`; also: `/studio/icons/studio-bot/generic-ai-action.svg`
-- [ ] `/icons/ai-studio-provider.svg`
-- [ ] `/icons/ask-studio-bot.svg`
-- [ ] `/icons/blue_arrow.svg` (24×24)
-- [ ] `/icons/change-review.svg`; also: `/studio/icons/studio-bot/change-review.svg`
-- [ ] `/icons/cloud_alert.svg` (24×24)
-- [ ] `/icons/current-file-context.svg`
-- [ ] `/icons/diff-editor.svg`
-- [ ] `/icons/double-arrow-down.svg`
-- [ ] `/icons/down-right-arrow.svg`
-- [ ] `/icons/feature-chat.svg` (24×24)
-- [ ] `/icons/feature-completion.svg` (24×24)
-- [ ] `/icons/feature-quickfixes.svg` (23×22)
-- [ ] `/icons/generate-commit-message-gca.svg`
-- [ ] `/icons/generic-bot-toolwindow.svg`
-- [ ] `/icons/outlines_icon.svg` (20×20)
-- [ ] `/icons/pen_spark.svg` (12×12)
-- [ ] `/icons/permissions/strict.svg`; also: `/icons/tool-calls/security.svg`; sister: preferences/security
-- [ ] `/icons/permissions/supervised.svg`
-- [ ] `/icons/permissions/unrestricted.svg`
-- [ ] `/icons/planning/editor/add-comment.svg` (24×24)
-- [ ] `/icons/planning/editor/loupe.svg` (24×24)
-- [ ] `/icons/planning/editor/task-list-item-checked.svg`
-- [ ] `/icons/planning/editor/task-list-item-in-progress.svg`
+- [x] `/icons/action_item_bullet.svg`
+- [x] `/icons/agent-context.svg`
+- [x] `/icons/agent-mode-query.svg`
+- [x] `/icons/ai-action-toolbar.svg`
+- [x] `/icons/ai-action.svg`; also: `/studio/icons/studio-bot/generic-ai-action.svg`
+- [x] `/icons/ai-studio-provider.svg`
+- [x] `/icons/ask-studio-bot.svg`
+- [x] `/icons/blue_arrow.svg` (24×24)
+- [x] `/icons/change-review.svg`; also: `/studio/icons/studio-bot/change-review.svg`
+- [x] `/icons/cloud_alert.svg` (24×24)
+- [x] `/icons/current-file-context.svg`
+- [x] `/icons/diff-editor.svg`
+- [x] `/icons/double-arrow-down.svg`
+- [x] `/icons/down-right-arrow.svg`
+- [x] `/icons/feature-chat.svg` (24×24)
+- [x] `/icons/feature-completion.svg` (24×24)
+- [x] `/icons/feature-quickfixes.svg` (23×22)
+- [x] `/icons/generate-commit-message-gca.svg`
+- [x] `/icons/generic-bot-toolwindow.svg`
+- [x] `/icons/outlines_icon.svg` (20×20)
+- [x] `/icons/pen_spark.svg` (12×12)
+- [x] `/icons/permissions/strict.svg`; also: `/icons/tool-calls/security.svg`; sister: preferences/security
+- [x] `/icons/permissions/supervised.svg`
+- [x] `/icons/permissions/unrestricted.svg`
+- [x] `/icons/planning/editor/add-comment.svg` (24×24)
+- [x] `/icons/planning/editor/loupe.svg` (24×24)
+- [x] `/icons/planning/editor/task-list-item-checked.svg`
+- [x] `/icons/planning/editor/task-list-item-in-progress.svg`
 
 ## D113: Android Studio: Gemini (2 of 2)
 
