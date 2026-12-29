@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1706 icons for 8358 IDE paths. The number of D designs is an upper limit: many
+Already done: 1718 icons for 8398 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -247,7 +247,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D107 (done) | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
 | D108 (done) | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
 | D109 (done) | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
-| D110 | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
+| D110 (done) | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
 | D111 | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
 | D112 | Android Studio: Gemini (1 of 2) | 28 | 31 |
 | D113 | Android Studio: Gemini (2 of 2) | 28 | 30 |
@@ -4495,46 +4495,46 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D110: Android Studio: profiler, inspectors, logs and tests (1 of 2)
 
-- [ ] `/studio/icons/app-quality-insights/anr-inline.svg`
-- [ ] `/studio/icons/app-quality-insights/anr-with-note.svg`
-- [ ] `/studio/icons/app-quality-insights/anr.svg`
-- [ ] `/studio/icons/app-quality-insights/early-signal.svg`
-- [ ] `/studio/icons/app-quality-insights/fatal-inline.svg`
-- [ ] `/studio/icons/app-quality-insights/fatal-with-note.svg`
-- [ ] `/studio/icons/app-quality-insights/fresh-signal.svg`
-- [ ] `/studio/icons/app-quality-insights/issue.svg`
-- [ ] `/studio/icons/app-quality-insights/non-fatal-inline.svg`
-- [ ] `/studio/icons/app-quality-insights/non-fatal-with-note.svg`
-- [ ] `/studio/icons/app-quality-insights/non-fatal.svg`
-- [ ] `/studio/icons/app-quality-insights/regressed-signal.svg`
-- [ ] `/studio/icons/app-quality-insights/repetitive-signal.svg`
-- [ ] `/studio/icons/database-inspector/allow-databases-to-close.svg`
-- [ ] `/studio/icons/database-inspector/database-forced-connection.svg`
-- [ ] `/studio/icons/database-inspector/database-offline.svg`
-- [ ] `/studio/icons/database-inspector/database-unavailable.svg`
-- [ ] `/studio/icons/database-inspector/keep-databases-open.svg`
-- [ ] `/studio/icons/database-inspector/new-query.svg`
-- [ ] `/studio/icons/database-inspector/primary-key.svg`
-- [ ] `/studio/icons/layout-inspector/panel/bottom-swap.svg`
-- [ ] `/studio/icons/layout-inspector/panel/left-vertical-swap.svg`
-- [ ] `/studio/icons/layout-inspector/panel/left-vertical.svg`
-- [ ] `/studio/icons/layout-inspector/panel/right-vertical-swap.svg`
-- [ ] `/studio/icons/layout-inspector/panel/right-vertical.svg`
-- [ ] `/studio/icons/layout-inspector/panel/vertical-split-swap.svg`
-- [ ] `/studio/icons/layout-inspector/panel/vertical-split.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/clear-overlay.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/degree.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/live-updates.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/load-overlay.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/mode-2d.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/mode-3d.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/recomposition-children-count.svg`
-- [ ] `/studio/icons/layout-inspector/toolbar/recomposition-count.svg`
-- [ ] `/studio/icons/logcat/input/favorite-filled-hover.svg`
-- [ ] `/studio/icons/logcat/input/favorite-filled.svg`
-- [ ] `/studio/icons/logcat/input/favorite-outline-hover.svg`
-- [ ] `/studio/icons/logcat/toolbar/crash-app.svg`
-- [ ] `/studio/icons/logcat/toolbar/wrap-text.svg`
+- [x] `/studio/icons/app-quality-insights/anr-inline.svg`
+- [x] `/studio/icons/app-quality-insights/anr-with-note.svg`
+- [x] `/studio/icons/app-quality-insights/anr.svg`
+- [x] `/studio/icons/app-quality-insights/early-signal.svg`
+- [x] `/studio/icons/app-quality-insights/fatal-inline.svg`
+- [x] `/studio/icons/app-quality-insights/fatal-with-note.svg`
+- [x] `/studio/icons/app-quality-insights/fresh-signal.svg`
+- [x] `/studio/icons/app-quality-insights/issue.svg`
+- [x] `/studio/icons/app-quality-insights/non-fatal-inline.svg`
+- [x] `/studio/icons/app-quality-insights/non-fatal-with-note.svg`
+- [x] `/studio/icons/app-quality-insights/non-fatal.svg`
+- [x] `/studio/icons/app-quality-insights/regressed-signal.svg`
+- [x] `/studio/icons/app-quality-insights/repetitive-signal.svg`
+- [x] `/studio/icons/database-inspector/allow-databases-to-close.svg`
+- [x] `/studio/icons/database-inspector/database-forced-connection.svg`
+- [x] `/studio/icons/database-inspector/database-offline.svg`
+- [x] `/studio/icons/database-inspector/database-unavailable.svg`
+- [x] `/studio/icons/database-inspector/keep-databases-open.svg`
+- [x] `/studio/icons/database-inspector/new-query.svg`
+- [x] `/studio/icons/database-inspector/primary-key.svg`
+- [x] `/studio/icons/layout-inspector/panel/bottom-swap.svg`
+- [x] `/studio/icons/layout-inspector/panel/left-vertical-swap.svg`
+- [x] `/studio/icons/layout-inspector/panel/left-vertical.svg`
+- [x] `/studio/icons/layout-inspector/panel/right-vertical-swap.svg`
+- [x] `/studio/icons/layout-inspector/panel/right-vertical.svg`
+- [x] `/studio/icons/layout-inspector/panel/vertical-split-swap.svg`
+- [x] `/studio/icons/layout-inspector/panel/vertical-split.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/clear-overlay.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/degree.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/live-updates.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/load-overlay.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/mode-2d.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/mode-3d.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/recomposition-children-count.svg`
+- [x] `/studio/icons/layout-inspector/toolbar/recomposition-count.svg`
+- [x] `/studio/icons/logcat/input/favorite-filled-hover.svg`
+- [x] `/studio/icons/logcat/input/favorite-filled.svg`
+- [x] `/studio/icons/logcat/input/favorite-outline-hover.svg`
+- [x] `/studio/icons/logcat/toolbar/crash-app.svg`
+- [x] `/studio/icons/logcat/toolbar/wrap-text.svg`
 
 ## D111: Android Studio: profiler, inspectors, logs and tests (2 of 2)
 

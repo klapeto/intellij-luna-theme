@@ -31,6 +31,54 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D110, Android Studio profiler, inspectors, logs and tests 1 of 2: 12 icons, 40 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D110"
+- **New designs, 10:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/clock-note`, `objects/lightning`, `objects/explosion`, `actions/symbols/error-note`, `actions/symbols/warning-note`, `actions/network/connect-lock`, `actions/database/database-delete`, `actions/window/dialog-layers-delete`, `actions/window/dialog-layers-up`, `devices/cellphone-refresh`.
+- **From the sister, 2:** `actions/snap/snap-angle`, and `actions/symbols/new-star` from its `emblems/new` (no `.16.svg`, so scaled from the master).
+- **Based on:** each SVG names its source.
+- **Shadows:** none under `snap-angle` (lines) and the green arrows of `cellphone-refresh`; blurred internal shadow to the lower left under the other objects in front.
+- **Choices:** the button that keeps databases open or lets them close has the plug with a lock and the plain plug. An open lock was tried, but at 16 px it looked the same as the closed one.
+- **Mapped:**
+  - `actions/database/database-delete`: `/studio/icons/database-inspector/database-unavailable.svg`
+  - `actions/edit/undo`: `/studio/icons/app-quality-insights/regressed-signal.svg`
+  - `actions/favourites/favourites`: `/studio/icons/logcat/input/favorite-filled-hover.svg`, `/studio/icons/logcat/input/favorite-filled.svg`, `/studio/icons/logcat/input/favorite-outline-hover.svg`
+  - `actions/network/connect`: `/studio/icons/database-inspector/allow-databases-to-close.svg`
+  - `actions/network/connect-lock`: `/studio/icons/database-inspector/keep-databases-open.svg`
+  - `actions/refresh/refresh-arrows`: `/studio/icons/app-quality-insights/repetitive-signal.svg`
+  - `actions/snap/snap-angle`: `/studio/icons/layout-inspector/toolbar/degree.svg`
+  - `actions/symbols/error`: `/studio/icons/app-quality-insights/fatal-inline.svg`
+  - `actions/symbols/error-note`: `/studio/icons/app-quality-insights/fatal-with-note.svg`
+  - `actions/symbols/new-star`: `/studio/icons/app-quality-insights/fresh-signal.svg`
+  - `actions/symbols/warning`: `/studio/icons/app-quality-insights/non-fatal-inline.svg`, `/studio/icons/app-quality-insights/non-fatal.svg`
+  - `actions/symbols/warning-note`: `/studio/icons/app-quality-insights/non-fatal-with-note.svg`
+  - `actions/table/column-key-gold`: `/studio/icons/database-inspector/primary-key.svg`
+  - `actions/table/table-search`: `/studio/icons/database-inspector/new-query.svg`
+  - `actions/text/text-wrap`: `/studio/icons/logcat/toolbar/wrap-text.svg`
+  - `actions/window/dialog-layers`: `/studio/icons/layout-inspector/toolbar/mode-3d.svg`
+  - `actions/window/dialog-layers-delete`: `/studio/icons/layout-inspector/toolbar/clear-overlay.svg`
+  - `actions/window/dialog-layers-up`: `/studio/icons/layout-inspector/toolbar/load-overlay.svg`
+  - `actions/window/view-list-tree`: `/studio/icons/layout-inspector/toolbar/recomposition-children-count.svg`
+  - `actions/window/window-pane-bottom-right`: `/studio/icons/layout-inspector/panel/bottom-swap.svg`
+  - `actions/window/window-pane-left`: `/studio/icons/layout-inspector/panel/vertical-split.svg`
+  - `actions/window/window-pane-left-bottom`: `/studio/icons/layout-inspector/panel/left-vertical.svg`
+  - `actions/window/window-pane-left-top`: `/studio/icons/layout-inspector/panel/left-vertical-swap.svg`
+  - `actions/window/window-pane-right`: `/studio/icons/layout-inspector/panel/vertical-split-swap.svg`
+  - `actions/window/window-pane-right-bottom`: `/studio/icons/layout-inspector/panel/right-vertical.svg`
+  - `actions/window/window-pane-right-top`: `/studio/icons/layout-inspector/panel/right-vertical-swap.svg`
+  - `actions/window/window-stack`: `/studio/icons/layout-inspector/toolbar/recomposition-count.svg`
+  - `devices/cellphone`: `/studio/icons/layout-inspector/toolbar/mode-2d.svg`
+  - `devices/cellphone-refresh`: `/studio/icons/layout-inspector/toolbar/live-updates.svg`
+  - `objects/clock`: `/studio/icons/app-quality-insights/anr-inline.svg`, `/studio/icons/app-quality-insights/anr.svg`
+  - `objects/clock-note`: `/studio/icons/app-quality-insights/anr-with-note.svg`
+  - `objects/database-off`: `/studio/icons/database-inspector/database-offline.svg`
+  - `objects/database-plug`: `/studio/icons/database-inspector/database-forced-connection.svg`
+  - `objects/explosion`: `/studio/icons/app-quality-insights/issue.svg`, `/studio/icons/logcat/toolbar/crash-app.svg`
+  - `objects/lightning`: `/studio/icons/app-quality-insights/early-signal.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D109, Android Studio devices 3 of 3: 17 icons, 32 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
