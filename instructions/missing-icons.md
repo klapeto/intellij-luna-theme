@@ -18,7 +18,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D01 to D98**, done: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **D99 to D116**, done: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
-| **D117 to D119**, D117 done: new pictures for installed plugins | 98 | 98 | 122 |
+| **D117 to D119**, D117 and D118 done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**: window buttons, check boxes and other controls. Try one in a running IDE first | 62 | 62 | 133 |
 | **D121 to D130**: logos | 424 | 424 | 618 |
@@ -26,7 +26,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1773 icons for 8970 IDE paths. The number of D designs is an upper limit: many
+Already done: 1782 icons for 9021 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -209,7 +209,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 
 | D117 (done) | Plugin JetBrains AI Assistant (1 of 2) | 38 | 42 |
-| D118 | Plugin JetBrains AI Assistant (2 of 2) | 38 | 51 |
+| D118 (done) | Plugin JetBrains AI Assistant (2 of 2) | 38 | 51 |
 | D119 | Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before | 22 | 29 |
 | A13 (done) | Known twins (1 of 1) | 0 | 62 |
 | A14 (done) | Same name, to be checked (1 of 1) | 0 | 27 |
@@ -4877,44 +4877,44 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D118: Plugin JetBrains AI Assistant (2 of 2)
 
-- [ ] `/icons/hub/toolbarDisabled.svg` (20×20)
-- [ ] `/icons/insight.svg`
-- [ ] `/icons/insightActive.svg`
-- [ ] `/icons/insightDisabled.svg`
-- [ ] `/icons/intentionBulbInlinePrompt.svg`
-- [ ] `/icons/lightEdit.svg`; also: `/icons/chat/mode/codeGeneration.svg`
-- [ ] `/icons/pauseState.svg` (20×20)
-- [ ] `/icons/pauseStatus.svg`
-- [ ] `/icons/perplexity.svg` (20×20)
-- [ ] `/icons/projectWizard.svg`
-- [ ] `/icons/rate.svg` (20×20)
-- [ ] `/icons/RecapIcon.svg`
-- [ ] `/icons/RecapSuspendedIcon.svg`
-- [ ] `/icons/resetTask.svg`
-- [ ] `/icons/RiderNextCodeReview.svg`
-- [ ] `/icons/RiderNextLogo.svg`
-- [ ] `/icons/RiderNextSend.svg`; also: `/icons/expui/chat/IJNextSend.svg`
-- [ ] `/icons/sendToEditor.svg`; also: `/icons/expui/sendToEditor.svg`
-- [ ] `/icons/sendToJupyter.svg`
-- [ ] `/icons/setCurrentDirectory.svg`
-- [ ] `/icons/smallBetaLabel.svg` (10×16)
-- [ ] `/icons/spinner/01.svg`; also: `/icons/spinner/23.svg`, `/icons/spinner/24.svg`
-- [ ] `/icons/spinner/02.svg`
-- [ ] `/icons/spinner/03.svg`
-- [ ] `/icons/spinner/04.svg`
-- [ ] `/icons/spinner/05.svg`; also: `/icons/spinner/06.svg`, `/icons/spinner/07.svg`
-- [ ] `/icons/spinner/08.svg`
-- [ ] `/icons/spinner/09.svg`
-- [ ] `/icons/spinner/10.svg`
-- [ ] `/icons/spinner/11.svg`; also: `/icons/spinner/12.svg`, `/icons/spinner/13.svg`
-- [ ] `/icons/spinner/14.svg`; same name: `/icons/spinner/16.svg`, `/icons/spinner/20.svg`
-- [ ] `/icons/spinner/15.svg`
-- [ ] `/icons/spinner/17.svg`; also: `/icons/spinner/18.svg`, `/icons/spinner/19.svg`
-- [ ] `/icons/spinner/21.svg`
-- [ ] `/icons/spinner/22.svg`
-- [ ] `/icons/stoppedState.svg` (20×20)
-- [ ] `/icons/stoppedStatus.svg`
-- [ ] `/icons/webSearch/webSearchOn.svg`
+- [x] `/icons/hub/toolbarDisabled.svg` (20×20)
+- [x] `/icons/insight.svg`
+- [x] `/icons/insightActive.svg`
+- [x] `/icons/insightDisabled.svg`
+- [x] `/icons/intentionBulbInlinePrompt.svg`
+- [x] `/icons/lightEdit.svg`; also: `/icons/chat/mode/codeGeneration.svg`
+- [x] `/icons/pauseState.svg` (20×20)
+- [x] `/icons/pauseStatus.svg`
+- [x] `/icons/perplexity.svg` (20×20)
+- [x] `/icons/projectWizard.svg`
+- [x] `/icons/rate.svg` (20×20)
+- [x] `/icons/RecapIcon.svg`
+- [x] `/icons/RecapSuspendedIcon.svg`
+- [x] `/icons/resetTask.svg`
+- [x] `/icons/RiderNextCodeReview.svg`
+- [x] `/icons/RiderNextLogo.svg`
+- [x] `/icons/RiderNextSend.svg`; also: `/icons/expui/chat/IJNextSend.svg`
+- [x] `/icons/sendToEditor.svg`; also: `/icons/expui/sendToEditor.svg`
+- [x] `/icons/sendToJupyter.svg`
+- [x] `/icons/setCurrentDirectory.svg`
+- [x] `/icons/smallBetaLabel.svg` (10×16)
+- [x] `/icons/spinner/01.svg`; also: `/icons/spinner/23.svg`, `/icons/spinner/24.svg`
+- [x] `/icons/spinner/02.svg`
+- [x] `/icons/spinner/03.svg`
+- [x] `/icons/spinner/04.svg`
+- [x] `/icons/spinner/05.svg`; also: `/icons/spinner/06.svg`, `/icons/spinner/07.svg`
+- [x] `/icons/spinner/08.svg`
+- [x] `/icons/spinner/09.svg`
+- [x] `/icons/spinner/10.svg`
+- [x] `/icons/spinner/11.svg`; also: `/icons/spinner/12.svg`, `/icons/spinner/13.svg`
+- [x] `/icons/spinner/14.svg`; same name: `/icons/spinner/16.svg`, `/icons/spinner/20.svg`
+- [x] `/icons/spinner/15.svg`
+- [x] `/icons/spinner/17.svg`; also: `/icons/spinner/18.svg`, `/icons/spinner/19.svg`
+- [x] `/icons/spinner/21.svg`
+- [x] `/icons/spinner/22.svg`
+- [x] `/icons/stoppedState.svg` (20×20)
+- [x] `/icons/stoppedStatus.svg`
+- [x] `/icons/webSearch/webSearchOn.svg`
 
 ## D119: Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before
 

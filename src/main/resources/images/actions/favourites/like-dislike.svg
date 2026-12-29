@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/favourites/like-dislike.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back8-like17-heart76-h" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9980;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b30000;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 26.322 6.988 C 24.933 6.973 23.566 7.066 22.212 7.269 C 11.377 8.894 2 17.603 2 31.009 C 2 42.017 6.261 51.773 14.18 61.862 C 22.098 71.951 33.671 82.493 48.692 95.511 A 2 2 0 0 0 51.319 95.511 C 66.339 82.493 77.913 71.951 85.831 61.862 C 93.749 51.773 97.992 42.017 97.992 31.009 C 97.992 17.603 88.634 8.894 77.799 7.269 C 67.886 5.782 56.706 10.142 50.005 21.006 C 44.22 11.626 35.099 7.078 26.322 6.988 z " transform="translate(5.0000,4.6359) scale(0.66607,0.66607) translate(-7.5067,-7.4933) translate(7.5000,7.5000) scale(0.15625,0.15625) translate(-50.0000,-51.5000)" />
+  </clipPath>
+  <linearGradient id="front9-dislike14-heart4-h" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9980;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b30000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.0000,4.6359) scale(0.66607,0.66607) translate(-7.5067,-7.4933)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15625,0.15625) translate(-50.0000,-51.5000)">
+       <path d="M50 94 C20 68 4 52 4 31 C4 6 38 0 50 25 C62 0 96 6 96 31 C96 52 80 68 50 94 z" style="fill:#000000;stroke:#000000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.0000,10.9503) scale(0.66607,0.66607) translate(-7.5067,-7.4933)">
+     <g>
+      <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-51.3333)">
+       <g transform="translate(5 5) scale(.9)">
+        <path d="M43 94 C13 68 -3 52 -3 31 C-3 6 31 0 43 25 L34 43 L50 57 L36 74 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+        <path d="M57 25 C69 0 103 6 103 31 C103 52 87 68 57 94 L50 74 L64 57 L48 43 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back8-like">
+   <g transform="translate(5.0000,4.6359) scale(0.66607,0.66607) translate(-7.5067,-7.4933)">
+    <g id="back8-like17-heart">
+     <g transform="translate(7.5000,7.5000) scale(0.15625,0.15625) translate(-50.0000,-51.5000)">
+      <path d="M50 94 C20 68 4 52 4 31 C4 6 38 0 50 25 C62 0 96 6 96 31 C96 52 80 68 50 94 z" style="fill:url(#back8-like17-heart76-h);stroke:#800000;stroke-width:4;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M14 32 C14 18 24 13 33 16" style="fill:none;stroke:#ffe0d6;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 19.336 6.479 C 17.921 6.464 16.503 6.576 15.123 6.783 C 4.079 8.44 -5.491 17.369 -5.491 31.002 C -5.491 42.137 -1.178 52.029 6.782 62.172 C 14.742 72.314 26.336 82.86 41.361 95.882 A 2.5 2.5 0 0 0 45.358 93.167 L 38.82 74.509 L 51.939 58.588 A 2.5 2.5 0 0 0 51.657 55.112 L 37.104 42.384 L 45.228 26.115 A 2.5 2.5 0 0 0 45.249 23.921 C 39.621 12.196 29.244 6.586 19.336 6.479 z M 80.676 6.479 C 70.769 6.586 60.37 12.196 54.741 23.921 L 45.771 41.884 A 2.5 2.5 0 0 0 46.357 44.882 L 60.519 57.284 L 48.073 72.402 A 2.5 2.5 0 0 0 47.639 74.835 L 54.633 94.818 A 2.5 2.5 0 0 0 58.629 95.882 C 73.655 82.86 85.249 72.314 93.209 62.172 C 101.169 52.029 105.503 42.137 105.503 31.002 C 105.503 17.369 95.912 8.44 84.868 6.783 C 83.488 6.576 82.091 6.464 80.676 6.479 z " transform="translate(-0.5,0.4) translate(10.0000,10.9503) scale(0.66607,0.66607) translate(-7.5067,-7.4933) translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-51.3333) translate(5 5) scale(.9)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front9-dislike">
+   <g transform="translate(10.0000,10.9503) scale(0.66607,0.66607) translate(-7.5067,-7.4933)">
+    <g id="front9-dislike14-heart">
+     <g transform="translate(7.5000,7.5000) scale(0.15000,0.15000) translate(-50.0000,-51.3333)">
+      <g transform="translate(5 5) scale(.9)">
+       <path d="M43 94 C13 68 -3 52 -3 31 C-3 6 31 0 43 25 L34 43 L50 57 L36 74 z" style="fill:url(#front9-dislike14-heart4-h);stroke:#800000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M57 25 C69 0 103 6 103 31 C103 52 87 68 57 94 L50 74 L64 57 L48 43 z" style="fill:url(#front9-dislike14-heart4-h);stroke:#800000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+       <path d="M7 32 C7 18 17 13 26 16" style="fill:none;stroke:#ffe0d6;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

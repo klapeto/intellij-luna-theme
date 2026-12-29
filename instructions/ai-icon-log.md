@@ -285,6 +285,50 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D118, AI Assistant plugin 2 of 2: 9 icons, 51 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D118"
+- **New designs, 8:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actions/view/clock-focus`, `actions/view/eye-focus-cancel`, `actions/player/pause-focus`, `actions/symbols/checkmark-focus`, `actions/selection/focus-frame`, `actions/favourites/like-dislike`, `apps/notepad-insert`, `places/folder-go`.
+- **From the sister, 1:** `actions/file/document-import`. Its `.16.svg` has a 256 px canvas, so it was scaled to 15 px; it has no internal shadow there and none here.
+- **Based on:** each SVG names its source.
+- **Shadows:** blurred to the lower left under the front heart, the arrows and the ban sign. The corner lines have no outer shadow, so `focus-frame` has none at all.
+- **Choices:** an insight is the eye in its frame, as in D117: grey, coloured if active, with the ban sign if disabled. Rider's "next" pictures keep their frame. `RiderNextCodeReview` shows a tick only, since brackets, tick and frame are too much at 16 px. Rating is the whole and the broken heart, as for the thumbs elsewhere. The notepad stands for Jupyter. `perplexity` is a disc with lines of text in the IDE, not the logo, so it got the text window.
+- **Spinner:** the 24 frames are the eight steps of the busy circle, three frames each: one turn.
+- **Mapped:**
+  - `actions/code/bulb-wand`: `/icons/intentionBulbInlinePrompt.svg`
+  - `actions/edit/reset`: `/icons/resetTask.svg`
+  - `actions/favourites/like-dislike`: `/icons/rate.svg`
+  - `actions/file/document-import`: `/icons/sendToEditor.svg`, `/icons/expui/sendToEditor.svg`
+  - `actions/mail/mail-send`: `/icons/RiderNextSend.svg`, `/icons/expui/chat/IJNextSend.svg`
+  - `actions/player/pause`: `/icons/pauseState.svg`, `/icons/pauseStatus.svg`
+  - `actions/player/pause-focus`: `/icons/RecapSuspendedIcon.svg`
+  - `actions/player/stop`: `/icons/stoppedState.svg`, `/icons/stoppedStatus.svg`
+  - `actions/selection/focus-frame`: `/icons/RiderNextLogo.svg`
+  - `actions/symbols/checkmark-focus`: `/icons/RiderNextCodeReview.svg`
+  - `actions/text/beta`: `/icons/smallBetaLabel.svg`
+  - `actions/view/clock-focus`: `/icons/RecapIcon.svg`
+  - `actions/view/eye-focus`: `/icons/insightActive.svg`
+  - `actions/view/eye-focus-cancel`: `/icons/insightDisabled.svg`
+  - `actions/view/eye-focus-off`: `/icons/insight.svg`
+  - `actions/window/view-list-text`: `/icons/perplexity.svg`
+  - `apps/notepad-insert`: `/icons/sendToJupyter.svg`
+  - `network/browser`: `/icons/webSearch/webSearchOn.svg`
+  - `objects/lightning`: `/icons/lightEdit.svg`, `/icons/chat/mode/codeGeneration.svg`
+  - `objects/wand`: `/icons/projectWizard.svg`
+  - `objects/wand-cancel`: `/icons/hub/toolbarDisabled.svg`
+  - `places/folder-go`: `/icons/setCurrentDirectory.svg`
+  - `status/process/process-working-1`: `/icons/spinner/01.svg`, `/icons/spinner/02.svg`, `/icons/spinner/03.svg`
+  - `status/process/process-working-2`: `/icons/spinner/04.svg`, `/icons/spinner/05.svg`, `/icons/spinner/06.svg`
+  - `status/process/process-working-3`: `/icons/spinner/07.svg`, `/icons/spinner/08.svg`, `/icons/spinner/09.svg`
+  - `status/process/process-working-4`: `/icons/spinner/10.svg`, `/icons/spinner/11.svg`, `/icons/spinner/12.svg`
+  - `status/process/process-working-5`: `/icons/spinner/13.svg`, `/icons/spinner/14.svg`, `/icons/spinner/15.svg`
+  - `status/process/process-working-6`: `/icons/spinner/16.svg`, `/icons/spinner/17.svg`, `/icons/spinner/18.svg`
+  - `status/process/process-working-7`: `/icons/spinner/19.svg`, `/icons/spinner/20.svg`, `/icons/spinner/21.svg`
+  - `status/process/process-working-8`: `/icons/spinner/22.svg`, `/icons/spinner/23.svg`, `/icons/spinner/24.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** `smallBetaLabel` is 10 × 16 in the IDE, the tile is 16 × 16. The states and statuses of pause and stop share one picture each.
+
 ### 2026-12-29 — D117, AI Assistant plugin 1 of 2: 8 icons, 42 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
