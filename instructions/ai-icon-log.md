@@ -29,6 +29,19 @@ than deleting a line.
 
 ## Entries
 
+### 2026-12-29 — Smooth outline for 71 folder icons — modified
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): the pixel-drawn 16 px icons such as `folder-closed` look bad when the IDE scales them; "keep this to folders for now. We used to have a similar icon before we deleted everything, the folder.svg"
+- **Concept:** unchanged. The outline made of whole-pixel steps became a smooth 1 px line with round corners.
+- **Based on:** the shapes of the maintainer's earlier `folder.svg` and `folder-opened.svg` of this repository, taken from git because the maintainer named that icon; everything else is the existing icon.
+- **SVG:** `actions/code/group-by-folder`, `actions/file/store-document`, `actions/folder/folder-add`, `actions/folder/folder-minus`, `actions/folder/folder-open-recent`, `actions/folder/folder-share`, `actions/folder/new-folder`, `actions/navigation/go-child-folder`, `actions/navigation/go-parent-folder`, `actions/window/window-folder`, `network/cloud-folder`, `objects/clapperboard-folder`, `places/document-folder`, `places/folder-android`, `places/folder-annotation`, `places/folder-assembly`, `places/folder-axes`, `places/folder-blue-build`, `places/folder-build`, `places/folder-cube`, `places/folder-database`, `places/folder-diff`, `places/folder-edit`, `places/folder-event`, `places/folder-extension`, `places/folder-extracted`, `places/folder-filter`, `places/folder-function`, `places/folder-game`, `places/folder-git`, `places/folder-github`, `places/folder-go`, `places/folder-green-build`, `places/folder-green`, `places/folder-grey`, `places/folder-important`, `places/folder-link`, `places/folder-locked`, `places/folder-log`, `places/folder-mac`, `places/folder-module`, `places/folder-network`, `places/folder-opened`, `places/folder-orange-add`, `places/folder-orange-build`, `places/folder-orange-module`, `places/folder-orange`, `places/folder-plugin`, `places/folder-project`, `places/folder-python`, `places/folder-refresh`, `places/folder-run`, `places/folder-scroll`, `places/folder-server`, `places/folder-shader`, `places/folder-table`, `places/folder-tar-diff`, `places/folder-tar-off`, `places/folder-tar`, `places/folder-temp`, `places/folder-templates`, `places/folder-test`, `places/folder-text`, `places/folder-tools`, `places/folder-variable`, `places/folder-violet`, `places/folder-wand`, `places/folder-wheel`, `places/folder-windows`, `places/folder`, `places/resources-folder`
+- **Shadow:** outer shadow with the new outline and the same blur; internal shadows unchanged, clipped to the new outline.
+- **Mappings:** none changed.
+- **Verification:** all 71 compared before and after at 16 px and looked at at 20 and 64 px; no stepped outline left; valid XML and no new missing references; plugin built, with all 71 in it. Not yet seen in a running IDE.
+- **Deviations:** the sister keeps its 16 px drawing, so these icons differ slightly from it at 16 px (new exception in AGENTS.md). Coloured folders keep their colours; the yellow ones have the browns of the earlier icon.
+- **Open issues:** other pixel-drawn icons are unchanged, as asked. `folder-tree` and `folder-tree-eye` are small square diagrams and were left as they are.
+
 ### 2026-12-29 — A13 to A21: 391 paths of plugins, Godot, GitHub Actions and small variants for existing icons — mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

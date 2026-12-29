@@ -175,6 +175,11 @@ that once turned the bold arrows of `go-first` and `go-last` into thin ones.
 - Enlarge both at 16 px, the sister's `.16.svg` and the final icon, and compare them side by
   side. The same goes for variants made from such a drawing, such as a grey one, also in the sister.
 
+**Exception, folders:** the IDE enlarges the icons above 100 %, and the sister's 16 px folder,
+drawn in whole-pixel steps, then looks blocky. So folders here have the smooth outline of the
+maintainer's earlier `folder.svg`. After bringing in an icon with a folder, run
+`python3 instructions/smooth-folders.py`. The sister keeps its own drawing.
+
 **Symbols on a file page** stay inside its border, 1.5–2 px from the page's outer edge
 (sister rules, section 6.4); their internal shadow may fall onto the border. If the sister's `.16.svg` breaks this, correct it there first.
 
