@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/colima.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1663" y="-0.1317" width="1.3327" height="1.2634">
+   <feGaussianBlur stdDeviation="0.8230" />
+  </filter>
+  <linearGradient id="back3-a" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3b3c2;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back3-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d7eaa6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a6d13a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7c9d2c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M14.2 .9 C17.5 3.5 17 8 17.5 11 V22 C19 25 23 26 29 25.5 C32 24.5 35 25.5 37 27.5 L40.5 32 L36 30.5 C36.5 33 35.5 35 34.5 36.5 V45.1 H30 V37.5 C27 38.5 23 38.5 20.5 37.5 V45.1 H16 L15 35 C12 31 10.5 27 10.8 21 C11 18 10.5 15 10.5 13 L6 12 C5.5 9.5 6.5 8 9 7.8 L13.3 7 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M19.5 11.5 L33 8.5 L35.5 22 L22 25 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-logo">
+   <g transform="scale(0.32609)">
+    <path d="M14.2 .9 C17.5 3.5 17 8 17.5 11 V22 C19 25 23 26 29 25.5 C32 24.5 35 25.5 37 27.5 L40.5 32 L36 30.5 C36.5 33 35.5 35 34.5 36.5 V45.1 H30 V37.5 C27 38.5 23 38.5 20.5 37.5 V45.1 H16 L15 35 C12 31 10.5 27 10.8 21 C11 18 10.5 15 10.5 13 L6 12 C5.5 9.5 6.5 8 9 7.8 L13.3 7 z" style="fill:url(#back3-a);stroke:#1a1a1a;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M19.5 11.5 L33 8.5 L35.5 22 L22 25 z" style="fill:url(#back3-b);stroke:#3d5c00;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M25 14.5 L26.2 20 M30 13.4 L31.2 19" style="fill:none;stroke:#1a1a1a;stroke-width:3.06;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

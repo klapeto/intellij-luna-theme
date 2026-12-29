@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/cucumber-js.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1464" y="-0.1476" width="1.2928" height="1.2952">
+   <feGaussianBlur stdDeviation="0.9226" />
+  </filter>
+  <linearGradient id="back4-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffdd98;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffb31a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf8614;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back4-cu" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b0dbbc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4fae6a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3b8250;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0.3" y="0.3" width="12.4" height="12.4" rx="2" style="fill:#000000;stroke:#000000;stroke-width:0.60" />
+  </g>
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M33 21 A12.1 12.1 0 1 1 33.6 45.2 L33.6 45.2 L29 45.2 L29.2 44.5 A12.1 12.1 0 0 1 33 21 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back4-tile">
+   <rect x="0.3" y="0.3" width="12.4" height="12.4" rx="2" style="fill:url(#back4-a);stroke:#995c00;stroke-width:0.60" />
+   <rect x="4" y="3" width="2" height="1" style="fill:#1a1a1a" />
+   <rect x="5" y="4" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="5" y="5" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="3" y="6" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="5" y="6" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="4" y="7" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="8" y="3" width="2" height="1" style="fill:#1a1a1a" />
+   <rect x="7" y="4" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="8" y="5" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="9" y="6" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="7" y="7" width="2" height="1" style="fill:#1a1a1a" />
+  </g>
+  <g id="back4-cucumber">
+   <g transform="scale(0.32609)">
+    <path d="M33 21 A12.1 12.1 0 1 1 33.6 45.2 L33.6 45.2 L29 45.2 L29.2 44.5 A12.1 12.1 0 0 1 33 21 z" style="fill:url(#back4-cu);stroke:#1a5c33;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <rect x="10" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="10" width="1" height="1" style="fill:#ffffff" />
+   <rect x="12" y="10" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="12" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="11" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="11" width="1" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

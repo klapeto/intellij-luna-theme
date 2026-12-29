@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/hugging-face.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1439" y="-0.1502" width="1.2879" height="1.3004">
+   <feGaussianBlur stdDeviation="0.8996" />
+  </filter>
+  <radialGradient id="back22-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#fff2a6;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ffd21e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f2a600;stop-opacity:1" />
+  </radialGradient>
+  <linearGradient id="back22-h" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#ffe680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff9d0b;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <circle cx="23" cy="21.5" r="20.6" style="fill:#000000;stroke:#000000;stroke-width:1.84" />
+    <path d="M1 33 C1 30.5 3.5 30 5.2 32 C4 29 6.8 27.3 8.6 29.8 C8.4 26.8 11.6 26 12.8 29 L15 33 C15.5 30.5 18.6 30.5 18.8 33.5 C19 38.5 16 43 10.5 43 C5 43 1 38.5 1 33 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <g transform="translate(46,0) scale(-1,1)">
+     <path d="M1 33 C1 30.5 3.5 30 5.2 32 C4 29 6.8 27.3 8.6 29.8 C8.4 26.8 11.6 26 12.8 29 L15 33 C15.5 30.5 18.6 30.5 18.8 33.5 C19 38.5 16 43 10.5 43 C5 43 1 38.5 1 33 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-logo">
+   <g transform="scale(0.32609)">
+    <circle cx="23" cy="21.5" r="20.6" style="fill:url(#back22-a);stroke:#b37700;stroke-width:1.84" />
+    <g transform="scale(3.06667)">
+     <rect x="5" y="5" width="1" height="2" style="fill:#33210a" />
+     <rect x="9" y="5" width="1" height="2" style="fill:#33210a" />
+     <rect x="5" y="8" width="5" height="1" style="fill:#d92b3a" />
+     <rect x="6" y="9" width="3" height="1" style="fill:#d92b3a" />
+    </g>
+    <path d="M1 33 C1 30.5 3.5 30 5.2 32 C4 29 6.8 27.3 8.6 29.8 C8.4 26.8 11.6 26 12.8 29 L15 33 C15.5 30.5 18.6 30.5 18.8 33.5 C19 38.5 16 43 10.5 43 C5 43 1 38.5 1 33 z" style="fill:url(#back22-h);stroke:#b35900;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <g transform="translate(46,0) scale(-1,1)">
+     <path d="M1 33 C1 30.5 3.5 30 5.2 32 C4 29 6.8 27.3 8.6 29.8 C8.4 26.8 11.6 26 12.8 29 L15 33 C15.5 30.5 18.6 30.5 18.8 33.5 C19 38.5 16 43 10.5 43 C5 43 1 38.5 1 33 z" style="fill:url(#back22-h);stroke:#b35900;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

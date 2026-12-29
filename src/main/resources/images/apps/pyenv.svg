@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/pyenv.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1495" y="-0.1446" width="1.2990" height="1.2892">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back33-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c6c8d2;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#80849a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#606374;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back33-b" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#2e7d4a;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#59b374;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a6e0b8;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.55,0.12) scale(0.44)">
+     <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="rotate(180 51 52.5)">
+      <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:#000000;stroke:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back33-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.55,0.12) scale(0.44)">
+     <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:url(#back33-a);stroke:#33363d;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="38" cy="14" r="5" style="fill:#ffffff" />
+     <g transform="rotate(180 51 52.5)">
+      <path d="M50 2 C30 2 28 10 28 18 V28 H52 V32 H18 C6 32 2 42 2 52 C2 64 6 73 17 73 H26 V60 C26 52 33 46 41 46 H62 C69 46 74 41 74 34 V18 C74 8 66 2 50 2 z" style="fill:url(#back33-b);stroke:#1a5c33;stroke-width:5;stroke-linejoin:round;stroke-linecap:round" />
+      <circle cx="38" cy="14" r="5" style="fill:#ffffff" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

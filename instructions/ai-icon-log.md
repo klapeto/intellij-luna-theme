@@ -285,6 +285,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D124, logos of tools, languages and services (2 of 8): 36 icons, 75 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D124", a batch
+- **New designs, 35, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `anaconda`, `asdf`, `colima`, `cucumber-js`, `cygwin`, `cypress`, `devkit`, `eslint`, `evo`, `figma`, `flyway`, `fogbugz`, `forgejo`, `gemma`, `github-copilot`, `gitlab`, `go-dep`, `godot-disconnected`, `google`, `google-assistant`, `google-closure`, `hugging-face`, `numpy`, `nvidia`, `openai`, `openai-cloud`, `openai-off`, `pandas`, `pip`, `polars`, `prettier`, `pyenv`, `python-poetry`, `pytorch`, `stylelint`.
+- **From the sister:** `objects/drink-beer` (`emotes/drink-beer` there, a folder this repository doesn't have), the mug of Homebrew.
+- **From this repository:** `apps/gemini` (D123).
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `openai`, `openai-off`, `prettier`, `polars` (thin lines and bars) and `pandas` (its bars run into one another with it); in `openai-cloud` only the cloud has one. No internal ones at 16 px.
+- **Choices:** logos the IDE shows in one grey (Hugging Face, Cypress, Copilot, Figma, Gemini, Google Assistant) have their own colours here, so that they are recognised. Only `codexGray` is grey, because it stands beside the coloured one, and the disconnected Godot, so that it differs from the connected one. `gemini.svg` shows a prompt in a frame; it is the star of Gemini here. Origami is the same logo as Poetry. `devkit` is also the IDE's picture for Pico.
+- **Mapped:**
+  - `apps/anaconda`: `/icons/com/jetbrains/pythonCore/python/anaconda.svg`, `/icons/com/jetbrains/pythonCore/python/expui/anaconda.svg`, `/icons/com/intellij/python/sdk/ui/expui/tools/anaconda.svg`, `/icons/com/intellij/python/community/impl/conda/expui/anaconda.svg`, `/images/intellij/python/community/impl/conda/common/expui/anaconda.svg`
+  - `apps/asdf`: `/icons/com/intellij/python/community/system/providers/expui/asdf.svg`
+  - `apps/colima`: `/icons/expui/colima.svg`
+  - `apps/cucumber-js`: `/icons/cucumberJS.svg`
+  - `apps/cygwin`: `/icons/cygwin.svg`
+  - `apps/cypress`: `/icons/cypress.svg`, `/icons/cypress@20x20.svg`
+  - `apps/devkit`: `/icons/devkit.svg`, `/icons/expui/devkit.svg`, `/unityIcons/devices/pico.svg`, `/expui/unityIcons/devices/pico.svg`
+  - `apps/eslint`: `/icons/fileTypes/eslint.svg`, `/icons/expui/fileTypes/eslint.svg`
+  - `apps/evo`: `/icons/evo.svg`, `/icons/com/intellij/python/sdk/ui/expui/evo.svg`
+  - `apps/figma`: `/icons/figma-colorful@20x20.svg`, `/icons/figma.svg`, `/icons/figma@20x20.svg`
+  - `apps/flyway`: `/icons/flyway.svg`
+  - `apps/fogbugz`: `/icons/fogbugz.svg`
+  - `apps/forgejo`: `/icons/forgejo.svg`
+  - `apps/gemini`: `/icons/gemini-logo.svg`, `/icons/gemini/gemini-logo.svg`, `/studio/icons/studio-bot/gemini-logo.svg`, `/icons/gemini.svg`, `/icons/expui/gemini.svg`, `/icons/gemini_spark.svg`
+  - `apps/gemma`: `/icons/gemma.svg`, `/studio/icons/studio-bot/gemma.svg`
+  - `apps/github-copilot`: `/icons/copilot.svg`, `/icons/expui/copilot.svg`, `/icons/agentSetup/clients/githubCopilot.svg`
+  - `apps/gitlab`: `/icons/gitlab.svg`, `/icons/ci/gitLab.svg`, `/org/jetbrains/plugins/gitlab/gitLabLogo.svg`, `/icons/gitlabLogo.svg`
+  - `apps/go-dep`: `/icons/dep.svg`
+  - `apps/godot-disconnected`: `/Icons/GodotDisconnected.svg`, `/expui/GodotDisconnected.svg`, `/icons/GodotDisconnected.svg`
+  - `apps/google`: `/icons/expui/google.svg`
+  - `apps/google-assistant`: `/icons/google-assistant.svg`
+  - `apps/google-closure`: `/icons/fileTypes/closure.svg`
+  - `apps/hugging-face`: `/icons/com.python.community.impl.huggingFace/toolWindowHuggingFace.svg`, `/icons/com.python.community.impl.huggingFace/toolWindowHuggingFace@20x20.svg`
+  - `apps/numpy`: `/icons/dataframes/numPy.svg`, `/icons/com/jetbrains/pythonCore/python/numPy.svg`
+  - `apps/nvidia`: `/icons/cuda.svg`, `/icons/expui/cuda.svg`, `/icons/fileTypes/cu.svg`, `/icons/expui/fileTypes/cu.svg`
+  - `apps/openai`: `/icons/codex.svg`, `/icons/expui/codex.svg`, `/icons/agents/codex.svg`, `/icons/agentSetup/clients/codex.svg`
+  - `apps/openai-cloud`: `/icons/codexCloud.svg`
+  - `apps/openai-off`: `/icons/codexGray.svg`
+  - `apps/pandas`: `/icons/dataframes/pandas.svg`, `/icons/com/jetbrains/pythonCore/python/pandas.svg`
+  - `apps/pip`: `/icons/com/intellij/python/sdk/ui/expui/tools/pip.svg`
+  - `apps/polars`: `/icons/dataframes/polars.svg`, `/icons/com/jetbrains/pythonCore/python/polars.svg`
+  - `apps/prettier`: `/icons/expui/fileTypes/prettier.svg`
+  - `apps/pyenv`: `/icons/com/intellij/python/community/system/providers/expui/pyenv.svg`
+  - `apps/python-poetry`: `/icons/com/intellij/python/pyproject/expui/model/preview/poetry.svg`, `/icons/intellij/python/community/impl/poetry/common/expui/poetry.svg`, `/icons/com/jetbrains/pythonCore/python/origami.svg`
+  - `apps/pytorch`: `/icons/dataframes/pyTorch.svg`
+  - `apps/stylelint`: `/icons/fileTypes/stylelint.svg`, `/icons/expui/fileTypes/stylelint.svg`
+  - `objects/drink-beer`: `/icons/com/intellij/python/community/system/providers/expui/homebrew.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D123, logos of tools, languages and services (1 of 8): 32 icons, 59 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/pytorch.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1617" y="-0.1347" width="1.3234" height="1.2695">
+   <feGaussianBlur stdDeviation="0.8422" />
+  </filter>
+  <linearGradient id="back35-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb399;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f5573a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d1341a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M36.01 13.99 A18.4 18.4 0 1 1 9.99 13.99 L24 .4 V8.2 L14.09 18.09 A12.6 12.6 0 1 0 31.91 18.09 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="30.4" cy="11" r="2.9" style="fill:#000000;stroke:#000000;stroke-width:1.23" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back35-logo">
+   <g transform="scale(0.32609)">
+    <path d="M36.01 13.99 A18.4 18.4 0 1 1 9.99 13.99 L24 .4 V8.2 L14.09 18.09 A12.6 12.6 0 1 0 31.91 18.09 z" style="fill:url(#back35-a);stroke:#8a1f0a;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="30.4" cy="11" r="2.9" style="fill:url(#back35-a);stroke:#8a1f0a;stroke-width:1.23" />
+   </g>
+  </g>
+ </g>
+</svg>

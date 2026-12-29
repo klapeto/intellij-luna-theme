@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/nvidia.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1245" y="-0.1794" width="1.2490" height="1.3587">
+   <feGaussianBlur stdDeviation="0.7848" />
+  </filter>
+  <clipPath id="back24-l">
+   <rect x="0" y="0" width="17" height="46" />
+  </clipPath>
+  <clipPath id="back24-r">
+   <rect x="17" y="0" width="29" height="46" />
+  </clipPath>
+  <linearGradient id="back24-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c1e08c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#76b900;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#588b00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M17 7.8 L45.3 7.8 L45.3 38.2 L17 38.2 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <g clip-path="url(#back24-l)">
+     <path d="M1.4 23 C7 14.5 13.5 12 20 12 C28.5 12 34 17.5 38.5 22.5 C33.5 28.5 27 33.4 20 33.4 C12.5 33.4 6 30 1.4 23 z" style="fill:none;stroke:#000000;stroke-width:3.06;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="20" cy="22.8" r="5" style="fill:#000000;stroke:#000000;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-logo">
+   <g transform="scale(0.32609)">
+    <path d="M17 7.8 L45.3 7.8 L45.3 38.2 L17 38.2 z" style="fill:url(#back24-a);stroke:#335200;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <g clip-path="url(#back24-l)">
+     <path d="M1.4 23 C7 14.5 13.5 12 20 12 C28.5 12 34 17.5 38.5 22.5 C33.5 28.5 27 33.4 20 33.4 C12.5 33.4 6 30 1.4 23 z" style="fill:none;stroke:#5c9900;stroke-width:3.06;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="20" cy="22.8" r="5" style="fill:#5c9900;stroke:None;stroke-width:0.00" />
+    </g>
+    <g clip-path="url(#back24-r)">
+     <path d="M1.4 23 C7 14.5 13.5 12 20 12 C28.5 12 34 17.5 38.5 22.5 C33.5 28.5 27 33.4 20 33.4 C12.5 33.4 6 30 1.4 23 z" style="fill:none;stroke:#ffffff;stroke-width:3.06;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="20" cy="22.8" r="5" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/cygwin.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back5-k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back5-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9af1a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1fe033;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#17a826;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M11 .8 H31 L45.2 5.6 L31 11.2 H18 Q11.6 11.2 11.6 17 V29 Q11.6 34.8 18 34.8 H31 L45.2 40.4 L31 45.2 H11 L.8 35 V11 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M15.5 17.4 H30 L45 23 L30 28.6 H15.5 Q20 23 15.5 17.4 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-logo">
+   <g transform="scale(0.32609)">
+    <path d="M11 .8 H31 L45.2 5.6 L31 11.2 H18 Q11.6 11.2 11.6 17 V29 Q11.6 34.8 18 34.8 H31 L45.2 40.4 L31 45.2 H11 L.8 35 V11 z" style="fill:url(#back5-k);stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M15.5 17.4 H30 L45 23 L30 28.6 H15.5 Q20 23 15.5 17.4 z" style="fill:url(#back5-a);stroke:#00661a;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

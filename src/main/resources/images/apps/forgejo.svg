@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/forgejo.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1837" y="-0.1225" width="1.3675" height="1.2450">
+   <feGaussianBlur stdDeviation="0.7656" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="4" y="3" width="2" height="8" style="fill:#000000" />
+   <rect x="5" y="2" width="2" height="2" style="fill:#000000" />
+   <rect x="6" y="1" width="4" height="2" style="fill:#000000" />
+   <rect x="9" y="0" width="4" height="4" style="fill:#000000" />
+   <rect x="5" y="7" width="2" height="2" style="fill:#000000" />
+   <rect x="6" y="6" width="4" height="2" style="fill:#000000" />
+   <rect x="9" y="5" width="4" height="4" style="fill:#000000" />
+   <rect x="3" y="11" width="4" height="4" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-logo">
+   <rect x="4" y="3" width="2" height="8" style="fill:#f26b0d" />
+   <rect x="5" y="2" width="2" height="2" style="fill:#f26b0d" />
+   <rect x="6" y="1" width="4" height="2" style="fill:#f26b0d" />
+   <rect x="9" y="0" width="4" height="4" style="fill:#f26b0d" />
+   <rect x="10" y="1" width="2" height="2" style="fill:#ffffff" />
+   <rect x="4" y="8" width="2" height="4" style="fill:#cc0a0a" />
+   <rect x="5" y="7" width="2" height="2" style="fill:#cc0a0a" />
+   <rect x="6" y="6" width="4" height="2" style="fill:#cc0a0a" />
+   <rect x="9" y="5" width="4" height="4" style="fill:#cc0a0a" />
+   <rect x="10" y="6" width="2" height="2" style="fill:#ffffff" />
+   <rect x="3" y="11" width="4" height="4" style="fill:#cc0a0a" />
+   <rect x="4" y="12" width="2" height="2" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

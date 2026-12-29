@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/gemma.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back14-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b3d9ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4d9aff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a5ce6;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M23 .8 C24.4 12.6 33.4 21.6 45.2 23 C33.4 24.4 24.4 33.4 23 45.2 C21.6 33.4 12.6 24.4 .8 23 C12.6 21.6 21.6 12.6 23 .8 z M23 15 C22 20 20 22 15 23 C20 24 22 26 23 31 C24 26 26 24 31 23 C26 22 24 20 23 15 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-logo">
+   <g transform="scale(0.32609)">
+    <path d="M23 .8 C24.4 12.6 33.4 21.6 45.2 23 C33.4 24.4 24.4 33.4 23 45.2 C21.6 33.4 12.6 24.4 .8 23 C12.6 21.6 21.6 12.6 23 .8 z M23 15 C22 20 20 22 15 23 C20 24 22 26 23 31 C24 26 26 24 31 23 C26 22 24 20 23 15 z" style="fill:url(#back14-a);stroke:#0d3d99;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round;fill-rule:evenodd" />
+   </g>
+  </g>
+ </g>
+</svg>

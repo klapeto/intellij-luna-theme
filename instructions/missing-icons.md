@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D123 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D124 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1940 icons for 9299 IDE paths. The number of D designs is an upper limit: many
+Already done: 1976 icons for 9374 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -217,7 +217,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D121 (done) | Logos of IDEs and JetBrains products (1 of 2) | 38 | 53 |
 | D122 (done) | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
 | D123 (done) | Logos of tools, languages and services (1 of 8) | 41 | 59 |
-| D124 | Logos of tools, languages and services (2 of 8) | 42 | 75 |
+| D124 (done) | Logos of tools, languages and services (2 of 8) | 42 | 75 |
 | D125 | Logos of tools, languages and services (3 of 8) | 41 | 76 |
 | D126 | Logos of tools, languages and services (4 of 8) | 42 | 69 |
 | D127 | Logos of tools, languages and services (5 of 8) | 41 | 53 |
@@ -5214,48 +5214,48 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D124: Logos of tools, languages and services (2 of 8)
 
-- [ ] `/icons/codex.svg`; also: `/icons/expui/codex.svg`; same name: `/icons/agents/codex.svg`, `/icons/agentSetup/clients/codex.svg`
-- [ ] `/icons/codexCloud.svg`
-- [ ] `/icons/codexGray.svg`
-- [ ] `/icons/expui/colima.svg`
-- [ ] `/icons/com.python.community.impl.huggingFace/toolWindowHuggingFace.svg`; also: `/icons/com.python.community.impl.huggingFace/toolWindowHuggingFace@20x20.svg`
-- [ ] `/icons/com/intellij/python/community/system/providers/expui/asdf.svg`
-- [ ] `/icons/com/intellij/python/community/system/providers/expui/homebrew.svg`
-- [ ] `/icons/com/intellij/python/community/system/providers/expui/pyenv.svg`
-- [ ] `/icons/com/intellij/python/pyproject/expui/model/preview/poetry.svg`; same name: `/icons/intellij/python/community/impl/poetry/common/expui/poetry.svg`
-- [ ] `/icons/com/intellij/python/sdk/ui/expui/tools/pip.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/anaconda.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/anaconda.svg`, `/icons/com/intellij/python/sdk/ui/expui/tools/anaconda.svg`, `/icons/com/intellij/python/community/impl/conda/expui/anaconda.svg`, `/images/intellij/python/community/impl/conda/common/expui/anaconda.svg`
-- [ ] `/icons/com/jetbrains/pythonCore/python/origami.svg`
-- [ ] `/icons/copilot.svg`; also: `/icons/expui/copilot.svg`, `/icons/agentSetup/clients/githubCopilot.svg`
-- [ ] `/icons/cucumberJS.svg`
-- [ ] `/icons/cuda.svg`; also: `/icons/expui/cuda.svg`, `/icons/fileTypes/cu.svg`, `/icons/expui/fileTypes/cu.svg`
-- [ ] `/icons/cygwin.svg`
-- [ ] `/icons/cypress.svg`; also: `/icons/cypress@20x20.svg`
-- [ ] `/icons/dataframes/numPy.svg`; also: `/icons/com/jetbrains/pythonCore/python/numPy.svg`
-- [ ] `/icons/dataframes/pandas.svg`; also: `/icons/com/jetbrains/pythonCore/python/pandas.svg`
-- [ ] `/icons/dataframes/polars.svg`; also: `/icons/com/jetbrains/pythonCore/python/polars.svg`
-- [ ] `/icons/dataframes/pyTorch.svg`
-- [ ] `/icons/dep.svg`
-- [ ] `/icons/devkit.svg`; also: `/icons/expui/devkit.svg`, `/unityIcons/devices/pico.svg`, `/expui/unityIcons/devices/pico.svg`
-- [ ] `/icons/evo.svg`; also: `/icons/com/intellij/python/sdk/ui/expui/evo.svg`
-- [ ] `/icons/figma-colorful@20x20.svg` (20×20)
-- [ ] `/icons/figma.svg`; also: `/icons/figma@20x20.svg`
-- [ ] `/icons/fileTypes/closure.svg`
-- [ ] `/icons/fileTypes/eslint.svg`; also: `/icons/expui/fileTypes/eslint.svg`
-- [ ] `/icons/expui/fileTypes/prettier.svg`
-- [ ] `/icons/fileTypes/stylelint.svg`; also: `/icons/expui/fileTypes/stylelint.svg`
-- [ ] `/icons/flyway.svg`
-- [ ] `/icons/fogbugz.svg`
-- [ ] `/icons/forgejo.svg`
-- [ ] `/icons/gemini-logo.svg`; same name: `/icons/gemini/gemini-logo.svg`, `/studio/icons/studio-bot/gemini-logo.svg`
-- [ ] `/icons/gemini.svg`; also: `/icons/expui/gemini.svg`
-- [ ] `/icons/gemini_spark.svg` (12×12)
-- [ ] `/icons/gemma.svg`; also: `/studio/icons/studio-bot/gemma.svg`
-- [ ] `/icons/gitlab.svg`; also: `/icons/ci/gitLab.svg`, `/org/jetbrains/plugins/gitlab/gitLabLogo.svg`
-- [ ] `/icons/gitlabLogo.svg` (12×12)
-- [ ] `/Icons/GodotDisconnected.svg`; also: `/expui/GodotDisconnected.svg`, `/icons/GodotDisconnected.svg`
-- [ ] `/icons/google-assistant.svg`
-- [ ] `/icons/expui/google.svg`
+- [x] `/icons/codex.svg`; also: `/icons/expui/codex.svg`; same name: `/icons/agents/codex.svg`, `/icons/agentSetup/clients/codex.svg`
+- [x] `/icons/codexCloud.svg`
+- [x] `/icons/codexGray.svg`
+- [x] `/icons/expui/colima.svg`
+- [x] `/icons/com.python.community.impl.huggingFace/toolWindowHuggingFace.svg`; also: `/icons/com.python.community.impl.huggingFace/toolWindowHuggingFace@20x20.svg`
+- [x] `/icons/com/intellij/python/community/system/providers/expui/asdf.svg`
+- [x] `/icons/com/intellij/python/community/system/providers/expui/homebrew.svg`
+- [x] `/icons/com/intellij/python/community/system/providers/expui/pyenv.svg`
+- [x] `/icons/com/intellij/python/pyproject/expui/model/preview/poetry.svg`; same name: `/icons/intellij/python/community/impl/poetry/common/expui/poetry.svg`
+- [x] `/icons/com/intellij/python/sdk/ui/expui/tools/pip.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/anaconda.svg`; also: `/icons/com/jetbrains/pythonCore/python/expui/anaconda.svg`, `/icons/com/intellij/python/sdk/ui/expui/tools/anaconda.svg`, `/icons/com/intellij/python/community/impl/conda/expui/anaconda.svg`, `/images/intellij/python/community/impl/conda/common/expui/anaconda.svg`
+- [x] `/icons/com/jetbrains/pythonCore/python/origami.svg`
+- [x] `/icons/copilot.svg`; also: `/icons/expui/copilot.svg`, `/icons/agentSetup/clients/githubCopilot.svg`
+- [x] `/icons/cucumberJS.svg`
+- [x] `/icons/cuda.svg`; also: `/icons/expui/cuda.svg`, `/icons/fileTypes/cu.svg`, `/icons/expui/fileTypes/cu.svg`
+- [x] `/icons/cygwin.svg`
+- [x] `/icons/cypress.svg`; also: `/icons/cypress@20x20.svg`
+- [x] `/icons/dataframes/numPy.svg`; also: `/icons/com/jetbrains/pythonCore/python/numPy.svg`
+- [x] `/icons/dataframes/pandas.svg`; also: `/icons/com/jetbrains/pythonCore/python/pandas.svg`
+- [x] `/icons/dataframes/polars.svg`; also: `/icons/com/jetbrains/pythonCore/python/polars.svg`
+- [x] `/icons/dataframes/pyTorch.svg`
+- [x] `/icons/dep.svg`
+- [x] `/icons/devkit.svg`; also: `/icons/expui/devkit.svg`, `/unityIcons/devices/pico.svg`, `/expui/unityIcons/devices/pico.svg`
+- [x] `/icons/evo.svg`; also: `/icons/com/intellij/python/sdk/ui/expui/evo.svg`
+- [x] `/icons/figma-colorful@20x20.svg` (20×20)
+- [x] `/icons/figma.svg`; also: `/icons/figma@20x20.svg`
+- [x] `/icons/fileTypes/closure.svg`
+- [x] `/icons/fileTypes/eslint.svg`; also: `/icons/expui/fileTypes/eslint.svg`
+- [x] `/icons/expui/fileTypes/prettier.svg`
+- [x] `/icons/fileTypes/stylelint.svg`; also: `/icons/expui/fileTypes/stylelint.svg`
+- [x] `/icons/flyway.svg`
+- [x] `/icons/fogbugz.svg`
+- [x] `/icons/forgejo.svg`
+- [x] `/icons/gemini-logo.svg`; same name: `/icons/gemini/gemini-logo.svg`, `/studio/icons/studio-bot/gemini-logo.svg`
+- [x] `/icons/gemini.svg`; also: `/icons/expui/gemini.svg`
+- [x] `/icons/gemini_spark.svg` (12×12)
+- [x] `/icons/gemma.svg`; also: `/studio/icons/studio-bot/gemma.svg`
+- [x] `/icons/gitlab.svg`; also: `/icons/ci/gitLab.svg`, `/org/jetbrains/plugins/gitlab/gitLabLogo.svg`
+- [x] `/icons/gitlabLogo.svg` (12×12)
+- [x] `/Icons/GodotDisconnected.svg`; also: `/expui/GodotDisconnected.svg`, `/icons/GodotDisconnected.svg`
+- [x] `/icons/google-assistant.svg`
+- [x] `/icons/expui/google.svg`
 
 ## D125: Logos of tools, languages and services (3 of 8)
 

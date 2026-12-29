@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/gitlab.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1427" y="-0.1516" width="1.2854" height="1.3031">
+   <feGaussianBlur stdDeviation="0.8920" />
+  </filter>
+  <linearGradient id="back16-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9e80;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#eb4b2b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c9330f;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back16-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffb380;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#fc6d26;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e05a14;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back16-c" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffcc80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#fca326;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M1.2 18.6 C8 19.4 15 23.4 23 30.6 L15.6 37.6 L4 28.8 Q-.6 24.8 1.2 18.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M44.8 18.6 C38 19.4 31 23.4 23 30.6 L30.4 37.6 L42 28.8 Q46.6 24.8 44.8 18.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M23 30.6 L30.6 37.7 L23 43.8 L15.4 37.7 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M7.6 2.4 Q8.8 1.2 9.8 2.6 L14.6 15 H31.4 L36.2 2.6 Q37.2 1.2 38.4 2.4 L44.8 18.6 C38 19.4 31 23.4 23 30.6 C15 23.4 8 19.4 1.2 18.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back16-logo">
+   <g transform="scale(0.32609)">
+    <path d="M1.2 18.6 C8 19.4 15 23.4 23 30.6 L15.6 37.6 L4 28.8 Q-.6 24.8 1.2 18.6 z" style="fill:url(#back16-b);stroke:#801a00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M44.8 18.6 C38 19.4 31 23.4 23 30.6 L30.4 37.6 L42 28.8 Q46.6 24.8 44.8 18.6 z" style="fill:url(#back16-b);stroke:#801a00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M23 30.6 L30.6 37.7 L23 43.8 L15.4 37.7 z" style="fill:url(#back16-c);stroke:#994d00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M7.6 2.4 Q8.8 1.2 9.8 2.6 L14.6 15 H31.4 L36.2 2.6 Q37.2 1.2 38.4 2.4 L44.8 18.6 C38 19.4 31 23.4 23 30.6 C15 23.4 8 19.4 1.2 18.6 z" style="fill:url(#back16-a);stroke:#801a00;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>
