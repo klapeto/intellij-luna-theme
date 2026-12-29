@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/color-square-bar.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1274" y="-0.1737" width="1.2548" height="1.3475">
+   <feGaussianBlur stdDeviation="0.7963" />
+  </filter>
+  <linearGradient id="back6-q" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#ff6640;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a0000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-h" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0.000" stop-color="#ff3300" />
+   <stop offset="0.125" stop-color="#ff9900" />
+   <stop offset="0.250" stop-color="#ffee00" />
+   <stop offset="0.375" stop-color="#66cc33" />
+   <stop offset="0.500" stop-color="#00cc99" />
+   <stop offset="0.625" stop-color="#33ccff" />
+   <stop offset="0.750" stop-color="#3366ff" />
+   <stop offset="0.875" stop-color="#9933ff" />
+   <stop offset="1.000" stop-color="#ff3399" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0.5" y="2.5" width="10" height="10" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   <rect x="12.5" y="2.5" width="2" height="10" style="fill:#000000;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-art">
+   <rect x="0.5" y="2.5" width="10" height="10" style="fill:url(#back6-q);stroke:#4d4d66;stroke-width:1" />
+   <rect x="12.5" y="2.5" width="2" height="10" style="fill:url(#back6-h);stroke:#4d4d66;stroke-width:1" />
+  </g>
+ </g>
+</svg>

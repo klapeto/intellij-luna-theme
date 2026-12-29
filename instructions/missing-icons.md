@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D149 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D150 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2651 icons for 10558 IDE paths. The number of D designs is an upper limit: many
+Already done: 2684 icons for 10604 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -244,7 +244,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D147 (done) | Godot engine node types (9 of 18) | 45 | 45 |
 | D148 (done) | Godot engine node types (10 of 18) | 45 | 46 |
 | D149 (done) | Godot engine node types (11 of 18) | 44 | 45 |
-| D150 | Godot engine node types (12 of 18) | 45 | 46 |
+| D150 (done) | Godot engine node types (12 of 18) | 45 | 46 |
 | D151 | Godot engine node types (13 of 18) | 44 | 44 |
 | D152 | Godot engine node types (14 of 18) | 45 | 45 |
 | D153 | Godot engine node types (15 of 18) | 45 | 45 |
@@ -6372,51 +6372,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D150: Godot engine node types (12 of 18)
 
-- [ ] `/icons/godot_editor/PackedInt32Array.svg` (16×12); also: `/icons/godot_editor/PackedInt64Array.svg`
-- [ ] `/icons/godot_editor/PackedScene.svg`
-- [ ] `/icons/godot_editor/PackedStringArray.svg` (16×12)
-- [ ] `/icons/godot_editor/PackedVector2Array.svg` (16×12)
-- [ ] `/icons/godot_editor/PackedVector3Array.svg` (16×12)
-- [ ] `/icons/godot_editor/PageFirst.svg` (12×12)
-- [ ] `/icons/godot_editor/PageLast.svg` (12×12)
-- [ ] `/icons/godot_editor/PageNext.svg` (12×12)
-- [ ] `/icons/godot_editor/PagePrevious.svg` (12×12)
-- [ ] `/icons/godot_editor/Paint.svg`
-- [ ] `/icons/godot_editor/Panel.svg`
-- [ ] `/icons/godot_editor/PanelContainer.svg`
-- [ ] `/icons/godot_editor/Panels1.svg`
-- [ ] `/icons/godot_editor/Panels2.svg`
-- [ ] `/icons/godot_editor/Panels2Alt.svg`
-- [ ] `/icons/godot_editor/Panels3.svg`
-- [ ] `/icons/godot_editor/Panels3Alt.svg`
-- [ ] `/icons/godot_editor/Panels4.svg`
-- [ ] `/icons/godot_editor/PanoramaSkyMaterial.svg`
-- [ ] `/icons/godot_editor/ParallaxBackground.svg`
-- [ ] `/icons/godot_editor/ParallaxLayer.svg`
-- [ ] `/icons/godot_editor/ParticleProcessMaterial.svg`
-- [ ] `/icons/godot_editor/ParticlesMaterial.svg`
-- [ ] `/icons/godot_editor/Path2D.svg`
-- [ ] `/icons/godot_editor/Path3D.svg`
-- [ ] `/icons/godot_editor/PathFollow2D.svg`
-- [ ] `/icons/godot_editor/PathFollow3D.svg`
-- [ ] `/icons/godot_editor/PhysicalBone2D.svg`
-- [ ] `/icons/godot_editor/PhysicalBone3D.svg`
-- [ ] `/icons/godot_editor/PhysicalSkyMaterial.svg`
-- [ ] `/icons/godot_editor/PickerCursor.svg`
-- [ ] `/icons/godot_editor/PickerShapeCircle.svg`
-- [ ] `/icons/godot_editor/PickerShapeRectangle.svg`
-- [ ] `/icons/godot_editor/PickerShapeRectangleWheel.svg`
-- [ ] `/icons/godot_editor/PingPongLoop.svg`
-- [ ] `/icons/godot_editor/PinJoint2D.svg`
-- [ ] `/icons/godot_editor/PinJoint3D.svg`
-- [ ] `/icons/godot_editor/PlaceholderMaterial.svg`
-- [ ] `/icons/godot_editor/PlaceholderMesh.svg`
-- [ ] `/icons/godot_editor/PlaceholderTexture2D.svg`
-- [ ] `/icons/godot_editor/PlaceholderTexture3D.svg`
-- [ ] `/icons/godot_editor/Plane.svg` (16×12)
-- [ ] `/icons/godot_editor/PlaneMesh.svg`
-- [ ] `/icons/godot_editor/PlayBackwards.svg`
-- [ ] `/icons/godot_editor/PlayCustom.svg`
+- [x] `/icons/godot_editor/PackedInt32Array.svg` (16×12); also: `/icons/godot_editor/PackedInt64Array.svg`
+- [x] `/icons/godot_editor/PackedScene.svg`
+- [x] `/icons/godot_editor/PackedStringArray.svg` (16×12)
+- [x] `/icons/godot_editor/PackedVector2Array.svg` (16×12)
+- [x] `/icons/godot_editor/PackedVector3Array.svg` (16×12)
+- [x] `/icons/godot_editor/PageFirst.svg` (12×12)
+- [x] `/icons/godot_editor/PageLast.svg` (12×12)
+- [x] `/icons/godot_editor/PageNext.svg` (12×12)
+- [x] `/icons/godot_editor/PagePrevious.svg` (12×12)
+- [x] `/icons/godot_editor/Paint.svg`
+- [x] `/icons/godot_editor/Panel.svg`
+- [x] `/icons/godot_editor/PanelContainer.svg`
+- [x] `/icons/godot_editor/Panels1.svg`
+- [x] `/icons/godot_editor/Panels2.svg`
+- [x] `/icons/godot_editor/Panels2Alt.svg`
+- [x] `/icons/godot_editor/Panels3.svg`
+- [x] `/icons/godot_editor/Panels3Alt.svg`
+- [x] `/icons/godot_editor/Panels4.svg`
+- [x] `/icons/godot_editor/PanoramaSkyMaterial.svg`
+- [x] `/icons/godot_editor/ParallaxBackground.svg`
+- [x] `/icons/godot_editor/ParallaxLayer.svg`
+- [x] `/icons/godot_editor/ParticleProcessMaterial.svg`
+- [x] `/icons/godot_editor/ParticlesMaterial.svg`
+- [x] `/icons/godot_editor/Path2D.svg`
+- [x] `/icons/godot_editor/Path3D.svg`
+- [x] `/icons/godot_editor/PathFollow2D.svg`
+- [x] `/icons/godot_editor/PathFollow3D.svg`
+- [x] `/icons/godot_editor/PhysicalBone2D.svg`
+- [x] `/icons/godot_editor/PhysicalBone3D.svg`
+- [x] `/icons/godot_editor/PhysicalSkyMaterial.svg`
+- [x] `/icons/godot_editor/PickerCursor.svg`
+- [x] `/icons/godot_editor/PickerShapeCircle.svg`
+- [x] `/icons/godot_editor/PickerShapeRectangle.svg`
+- [x] `/icons/godot_editor/PickerShapeRectangleWheel.svg`
+- [x] `/icons/godot_editor/PingPongLoop.svg`
+- [x] `/icons/godot_editor/PinJoint2D.svg`
+- [x] `/icons/godot_editor/PinJoint3D.svg`
+- [x] `/icons/godot_editor/PlaceholderMaterial.svg`
+- [x] `/icons/godot_editor/PlaceholderMesh.svg`
+- [x] `/icons/godot_editor/PlaceholderTexture2D.svg`
+- [x] `/icons/godot_editor/PlaceholderTexture3D.svg`
+- [x] `/icons/godot_editor/Plane.svg` (16×12)
+- [x] `/icons/godot_editor/PlaneMesh.svg`
+- [x] `/icons/godot_editor/PlayBackwards.svg`
+- [x] `/icons/godot_editor/PlayCustom.svg`
 
 ## D151: Godot engine node types (13 of 18)
 

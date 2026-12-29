@@ -285,6 +285,94 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D150, Godot node types (12 of 18): 33 icons, 46 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D150", a batch
+- **New designs, 33,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/array-integers`
+  - `actions/code/array-strings`
+  - `actions/code/array-vectors-2`
+  - `actions/code/array-vectors-3`
+  - `actions/draw/color-ring-square`
+  - `actions/draw/color-square-bar`
+  - `actions/draw/color-wheel-bar`
+  - `actions/draw/path-curve-arrow-blue`
+  - `actions/draw/path-curve-arrow-red`
+  - `actions/draw/path-curve-blue`
+  - `actions/draw/path-curve-red`
+  - `actions/draw/placeholder-image`
+  - `actions/draw/placeholder-rainbow`
+  - `actions/layers/parallax`
+  - `actions/layers/parallax-blue`
+  - `actions/layout/container-panel`
+  - `actions/selection/mesh-yellow-placeholder`
+  - `actions/tools/pin-blue`
+  - `actions/window/viewports-2-columns`
+  - `actions/window/viewports-2-rows`
+  - `actions/window/viewports-3-columns`
+  - `actions/window/viewports-3-rows`
+  - `actions/window/viewports-4`
+  - `objects/bone-blue-impact`
+  - `objects/bone-red-impact`
+  - `objects/clapperboard`
+  - `objects/clapperboard-folder`
+  - `objects/cloud-particles-rainbow`
+  - `objects/cube-placeholder`
+  - `objects/panorama-rainbow`
+  - `objects/plane-mesh`
+  - `objects/plane-normal`
+  - `objects/sky-rainbow`
+- **Choices:** packed arrays continue the brackets with a sample of their content. Blue is 2D, red is 3D: paths, bones and pins. Rainbow stripes are materials: skies, particles, placeholder. Hatched areas are placeholders. `Panel` and `Panels1` both show `actions/layout/panel`, since one undivided view looks the same. `PickerCursor` shows the plain ring of the other handles and `PingPongLoop` the arrow between two walls of `InterpWrapClamp`.
+- **Shadows:** no outer shadow for `array-*` (flat signs) and for the marks beside the bone of `bone-*-impact`. Internal shadow under the folder of `clapperboard-folder`, as in the sister.
+- **Mapped:**
+  - `actions/code/array-integers`: `/icons/godot_editor/PackedInt32Array.svg`, `/icons/godot_editor/PackedInt64Array.svg`
+  - `actions/code/array-strings`: `/icons/godot_editor/PackedStringArray.svg`
+  - `actions/code/array-vectors-2`: `/icons/godot_editor/PackedVector2Array.svg`
+  - `actions/code/array-vectors-3`: `/icons/godot_editor/PackedVector3Array.svg`
+  - `actions/draw/color-ring-square`: `/icons/godot_editor/PickerShapeRectangleWheel.svg`
+  - `actions/draw/color-square-bar`: `/icons/godot_editor/PickerShapeRectangle.svg`
+  - `actions/draw/color-wheel-bar`: `/icons/godot_editor/PickerShapeCircle.svg`
+  - `actions/draw/draw-brush`: `/icons/godot_editor/Paint.svg`
+  - `actions/draw/path-curve-arrow-blue`: `/icons/godot_editor/PathFollow2D.svg`
+  - `actions/draw/path-curve-arrow-red`: `/icons/godot_editor/PathFollow3D.svg`
+  - `actions/draw/path-curve-blue`: `/icons/godot_editor/Path2D.svg`
+  - `actions/draw/path-curve-red`: `/icons/godot_editor/Path3D.svg`
+  - `actions/draw/placeholder-image`: `/icons/godot_editor/PlaceholderTexture2D.svg`
+  - `actions/draw/placeholder-rainbow`: `/icons/godot_editor/PlaceholderMaterial.svg`
+  - `actions/graphs/wrap-clamp`: `/icons/godot_editor/PingPongLoop.svg`
+  - `actions/layers/parallax`: `/icons/godot_editor/ParallaxBackground.svg`
+  - `actions/layers/parallax-blue`: `/icons/godot_editor/ParallaxLayer.svg`
+  - `actions/layout/container-panel`: `/icons/godot_editor/PanelContainer.svg`
+  - `actions/layout/panel`: `/icons/godot_editor/Panel.svg`, `/icons/godot_editor/Panels1.svg`
+  - `actions/layout/radio-button-empty`: `/icons/godot_editor/PickerCursor.svg`
+  - `actions/navigation/go-first`: `/icons/godot_editor/PageFirst.svg`
+  - `actions/navigation/go-last`: `/icons/godot_editor/PageLast.svg`
+  - `actions/navigation/move-back`: `/icons/godot_editor/PagePrevious.svg`
+  - `actions/navigation/move-forward`: `/icons/godot_editor/PageNext.svg`
+  - `actions/player/play-backward`: `/icons/godot_editor/PlayBackwards.svg`
+  - `actions/selection/mesh-yellow-placeholder`: `/icons/godot_editor/PlaceholderMesh.svg`
+  - `actions/tools/pin`: `/icons/godot_editor/PinJoint3D.svg`
+  - `actions/tools/pin-blue`: `/icons/godot_editor/PinJoint2D.svg`
+  - `actions/window/viewports-2-columns`: `/icons/godot_editor/Panels2Alt.svg`
+  - `actions/window/viewports-2-rows`: `/icons/godot_editor/Panels2.svg`
+  - `actions/window/viewports-3-columns`: `/icons/godot_editor/Panels3Alt.svg`
+  - `actions/window/viewports-3-rows`: `/icons/godot_editor/Panels3.svg`
+  - `actions/window/viewports-4`: `/icons/godot_editor/Panels4.svg`
+  - `objects/bone-blue-impact`: `/icons/godot_editor/PhysicalBone2D.svg`
+  - `objects/bone-red-impact`: `/icons/godot_editor/PhysicalBone3D.svg`
+  - `objects/clapperboard`: `/icons/godot_editor/PackedScene.svg`
+  - `objects/clapperboard-folder`: `/icons/godot_editor/PlayCustom.svg`
+  - `objects/cloud-particles-rainbow`: `/icons/godot_editor/ParticleProcessMaterial.svg`, `/icons/godot_editor/ParticlesMaterial.svg`
+  - `objects/cube-placeholder`: `/icons/godot_editor/PlaceholderTexture3D.svg`
+  - `objects/panorama-rainbow`: `/icons/godot_editor/PanoramaSkyMaterial.svg`
+  - `objects/plane-mesh`: `/icons/godot_editor/PlaneMesh.svg`
+  - `objects/plane-normal`: `/icons/godot_editor/Plane.svg`
+  - `objects/sky-rainbow`: `/icons/godot_editor/PhysicalSkyMaterial.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 46 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D149, Godot node types (11 of 18): 34 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/cloud-particles-rainbow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1489" y="-0.1451" width="1.2978" height="1.2903">
+   <feGaussianBlur stdDeviation="0.8996" />
+  </filter>
+  <linearGradient id="back31-v" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.2000" stop-color="#ff3300" />
+   <stop offset="0.2000" stop-color="#ffcc00" />
+   <stop offset="0.4000" stop-color="#ffcc00" />
+   <stop offset="0.4000" stop-color="#66cc33" />
+   <stop offset="0.6000" stop-color="#66cc33" />
+   <stop offset="0.6000" stop-color="#33cccc" />
+   <stop offset="0.8000" stop-color="#33cccc" />
+   <stop offset="0.8000" stop-color="#3399ff" />
+   <stop offset="1.0000" stop-color="#3399ff" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-5.148,-6.436) scale(0.53,0.54)">
+    <path d="M15.4 28.6 C10.4 28.6 9 21.6 14.4 20.6 C14.6 12.4 25.4 10.6 28 17.6 C34 15.6 38.4 21 35.4 25.6 C34.6 27.6 33 28.6 31 28.6 z" style="fill:#000000;stroke:#000000;stroke-width:1.8692;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <rect x="2" y="11" width="2" height="2" style="fill:#000000" />
+   <rect x="6" y="13" width="2" height="2" style="fill:#000000" />
+   <rect x="10" y="11" width="2" height="2" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back31-art">
+   <g transform="translate(-5.148,-6.436) scale(0.53,0.54)">
+    <path d="M15.4 28.6 C10.4 28.6 9 21.6 14.4 20.6 C14.6 12.4 25.4 10.6 28 17.6 C34 15.6 38.4 21 35.4 25.6 C34.6 27.6 33 28.6 31 28.6 z" style="fill:url(#back31-v);stroke:#1a1a26;stroke-width:1.8692;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <rect x="2" y="11" width="2" height="2" style="fill:#9966ff" />
+   <rect x="6" y="13" width="2" height="2" style="fill:#ff3399" />
+   <rect x="10" y="11" width="2" height="2" style="fill:#9966ff" />
+  </g>
+ </g>
+</svg>
