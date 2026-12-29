@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/cube-cutout.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1415" y="-0.1529" width="1.2831" height="1.3058">
+   <feGaussianBlur stdDeviation="0.8920" />
+  </filter>
+  <linearGradient id="back30-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc9900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(.05,0) scale(0.32609)">
+    <path d="M31 4.6 L44.8 11.8 V34.2 L23 45 L1.2 34.2 V19 A17 17 0 0 0 31 4.6 z" style="fill:#000000;stroke:#000000;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back30-art">
+   <g transform="translate(.05,0) scale(0.32609)">
+    <path d="M31 4.6 L44.8 11.8 V34.2 L23 45 L1.2 34.2 V19 A17 17 0 0 0 31 4.6 z" style="fill:url(#back30-a);stroke:#804d00;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M43.9 12.8 V33.6 L23.4 43.9 V28.4 Q31.4 25.6 33.6 17 z" style="fill:#b37700;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

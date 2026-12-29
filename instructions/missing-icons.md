@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D139 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D140 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2352 icons for 10100 IDE paths. The number of D designs is an upper limit: many
+Already done: 2385 icons for 10145 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -234,7 +234,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D137 (done) | Icons of GitHub Actions (5 of 5) | 40 | 40 |
 | D138 (done) | Internal tools of the IDE developers | 14 | 14 |
 | D139 (done) | Godot engine node types (1 of 18) | 44 | 47 |
-| D140 | Godot engine node types (2 of 18) | 45 | 45 |
+| D140 (done) | Godot engine node types (2 of 18) | 45 | 45 |
 | D141 | Godot engine node types (3 of 18) | 44 | 46 |
 | D142 | Godot engine node types (4 of 18) | 45 | 48 |
 | D143 | Godot engine node types (5 of 18) | 45 | 47 |
@@ -5896,51 +5896,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D140: Godot engine node types (2 of 18)
 
-- [ ] `/icons/godot_editor/AutoEnd.svg`
-- [ ] `/icons/godot_editor/AutoEndBackwards.svg`
-- [ ] `/icons/godot_editor/AutoKey.svg`
-- [ ] `/icons/godot_editor/AutoPlay.svg`
-- [ ] `/icons/godot_editor/AutoPlayBackwards.svg`
-- [ ] `/icons/godot_editor/AutoTriangle.svg`
-- [ ] `/icons/godot_editor/BackBufferCopy.svg`
-- [ ] `/icons/godot_editor/Bake.svg`
-- [ ] `/icons/godot_editor/BaseButton.svg`
-- [ ] `/icons/godot_editor/Basis.svg` (16×12)
-- [ ] `/icons/godot_editor/BezierHandlesBalanced.svg`
-- [ ] `/icons/godot_editor/BezierHandlesFree.svg`
-- [ ] `/icons/godot_editor/BezierHandlesLinear.svg`
-- [ ] `/icons/godot_editor/BezierHandlesMirror.svg`
-- [ ] `/icons/godot_editor/BitMap.svg`
-- [ ] `/icons/godot_editor/Blend.svg`
-- [ ] `/icons/godot_editor/Bone.svg`
-- [ ] `/icons/godot_editor/Bone2D.svg`
-- [ ] `/icons/godot_editor/BoneAttachment3D.svg`
-- [ ] `/icons/godot_editor/BoneMapperHandle.svg` (12×12)
-- [ ] `/icons/godot_editor/BoneMapperHandleCircle.svg` (12×12)
-- [ ] `/icons/godot_editor/BoneMapperHandleSelected.svg` (12×12)
-- [ ] `/icons/godot_editor/BoneTrack.svg`
-- [ ] `/icons/godot_editor/bool.svg`
-- [ ] `/icons/godot_editor/BoxContainer.svg`
-- [ ] `/icons/godot_editor/BoxMesh.svg`
-- [ ] `/icons/godot_editor/BoxOccluder3D.svg`
-- [ ] `/icons/godot_editor/BoxShape3D.svg`
-- [ ] `/icons/godot_editor/ButtonGroup.svg`
-- [ ] `/icons/godot_editor/Callable.svg`
-- [ ] `/icons/godot_editor/Camera2D.svg`
-- [ ] `/icons/godot_editor/Camera3D.svg`
-- [ ] `/icons/godot_editor/CameraAttributes.svg`
-- [ ] `/icons/godot_editor/CameraAttributesPhysical.svg`
-- [ ] `/icons/godot_editor/CameraAttributesPractical.svg`
-- [ ] `/icons/godot_editor/CameraEffects.svg`
-- [ ] `/icons/godot_editor/CameraTexture.svg`
-- [ ] `/icons/godot_editor/CanvasGroup.svg`
-- [ ] `/icons/godot_editor/CanvasItem.svg`
-- [ ] `/icons/godot_editor/CanvasItemMaterial.svg`
-- [ ] `/icons/godot_editor/CanvasItemShader.svg`
-- [ ] `/icons/godot_editor/CanvasItemShaderGraph.svg`
-- [ ] `/icons/godot_editor/CanvasLayer.svg`
-- [ ] `/icons/godot_editor/CanvasModulate.svg`
-- [ ] `/icons/godot_editor/CanvasTexture.svg`
+- [x] `/icons/godot_editor/AutoEnd.svg`
+- [x] `/icons/godot_editor/AutoEndBackwards.svg`
+- [x] `/icons/godot_editor/AutoKey.svg`
+- [x] `/icons/godot_editor/AutoPlay.svg`
+- [x] `/icons/godot_editor/AutoPlayBackwards.svg`
+- [x] `/icons/godot_editor/AutoTriangle.svg`
+- [x] `/icons/godot_editor/BackBufferCopy.svg`
+- [x] `/icons/godot_editor/Bake.svg`
+- [x] `/icons/godot_editor/BaseButton.svg`
+- [x] `/icons/godot_editor/Basis.svg` (16×12)
+- [x] `/icons/godot_editor/BezierHandlesBalanced.svg`
+- [x] `/icons/godot_editor/BezierHandlesFree.svg`
+- [x] `/icons/godot_editor/BezierHandlesLinear.svg`
+- [x] `/icons/godot_editor/BezierHandlesMirror.svg`
+- [x] `/icons/godot_editor/BitMap.svg`
+- [x] `/icons/godot_editor/Blend.svg`
+- [x] `/icons/godot_editor/Bone.svg`
+- [x] `/icons/godot_editor/Bone2D.svg`
+- [x] `/icons/godot_editor/BoneAttachment3D.svg`
+- [x] `/icons/godot_editor/BoneMapperHandle.svg` (12×12)
+- [x] `/icons/godot_editor/BoneMapperHandleCircle.svg` (12×12)
+- [x] `/icons/godot_editor/BoneMapperHandleSelected.svg` (12×12)
+- [x] `/icons/godot_editor/BoneTrack.svg`
+- [x] `/icons/godot_editor/bool.svg`
+- [x] `/icons/godot_editor/BoxContainer.svg`
+- [x] `/icons/godot_editor/BoxMesh.svg`
+- [x] `/icons/godot_editor/BoxOccluder3D.svg`
+- [x] `/icons/godot_editor/BoxShape3D.svg`
+- [x] `/icons/godot_editor/ButtonGroup.svg`
+- [x] `/icons/godot_editor/Callable.svg`
+- [x] `/icons/godot_editor/Camera2D.svg`
+- [x] `/icons/godot_editor/Camera3D.svg`
+- [x] `/icons/godot_editor/CameraAttributes.svg`
+- [x] `/icons/godot_editor/CameraAttributesPhysical.svg`
+- [x] `/icons/godot_editor/CameraAttributesPractical.svg`
+- [x] `/icons/godot_editor/CameraEffects.svg`
+- [x] `/icons/godot_editor/CameraTexture.svg`
+- [x] `/icons/godot_editor/CanvasGroup.svg`
+- [x] `/icons/godot_editor/CanvasItem.svg`
+- [x] `/icons/godot_editor/CanvasItemMaterial.svg`
+- [x] `/icons/godot_editor/CanvasItemShader.svg`
+- [x] `/icons/godot_editor/CanvasItemShaderGraph.svg`
+- [x] `/icons/godot_editor/CanvasLayer.svg`
+- [x] `/icons/godot_editor/CanvasModulate.svg`
+- [x] `/icons/godot_editor/CanvasTexture.svg`
 
 ## D141: Godot engine node types (3 of 18)
 

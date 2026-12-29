@@ -285,6 +285,91 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D140, Godot node types (2 of 18): 33 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D140", a batch
+- **New designs, 28,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/draw/color-frame`
+  - `actions/draw/draw-brush-frame`
+  - `actions/draw/draw-brush-rainbow`
+  - `actions/draw/image-brush`
+  - `actions/draw/triangle-letter-a`
+  - `actions/graphs/node-graph-rainbow`
+  - `actions/layout/container-bars`
+  - `actions/player/marker-a-left`
+  - `actions/player/marker-a-right`
+  - `actions/player/marker-e-left`
+  - `actions/player/marker-e-right`
+  - `actions/selection/circle-selected`
+  - `devices/movie-camera-blue`
+  - `devices/movie-camera-red`
+  - `devices/movie-camera-star-blue`
+  - `devices/movie-camera-star-grey`
+  - `devices/movie-camera-star-violet`
+  - `devices/movie-camera-star-yellow`
+  - `objects/bone`
+  - `objects/bone-blue`
+  - `objects/bone-red`
+  - `objects/bone-violet`
+  - `objects/cube-cutout`
+  - `objects/cube-mesh`
+  - `objects/megaphone`
+  - `objects/oven`
+  - `objects/push-button`
+  - `objects/shader-rainbow`
+- **Existing sister icons brought here, 5:** `actions/path/node-type-smooth`, `node-type-cusp`, `node-type-symmetric`, `format-node-corner`, `devices/input-tvremote`.
+- **Choices:** blue for 2D and red for 3D types, as in D139; violet for the animation track, yellow for the mesh and the occluder, and rainbow stripes for the shader types, as in Godot. `Basis` shows the three axes and `bool` the check box instead of their names in letters. `AutoKey` shows the record button instead of the letters "rec". `BoneMapperHandle` and `BoneMapperHandleCircle` share the white circle.
+- **Shadows:** none for the four path icons (lines and small nodes) and under the corner lines of `circle-selected` and `draw-brush-frame`. Internal shadows as in the sister: black under the star on `movie-camera-star-*` and the brush on `image-brush`.
+- **Mapped:**
+  - `actions/code/variable`: `/icons/godot_editor/BoxShape3D.svg`
+  - `actions/draw/axes-3d`: `/icons/godot_editor/Basis.svg`
+  - `actions/draw/color-frame`: `/icons/godot_editor/CanvasModulate.svg`
+  - `actions/draw/draw-brush`: `/icons/godot_editor/CanvasItem.svg`
+  - `actions/draw/draw-brush-frame`: `/icons/godot_editor/CanvasLayer.svg`
+  - `actions/draw/draw-brush-rainbow`: `/icons/godot_editor/CanvasItemShader.svg`
+  - `actions/draw/image-brush`: `/icons/godot_editor/CanvasTexture.svg`
+  - `actions/draw/triangle-letter-a`: `/icons/godot_editor/AutoTriangle.svg`
+  - `actions/edit/copy`: `/icons/godot_editor/BackBufferCopy.svg`
+  - `actions/graphs/node-graph-rainbow`: `/icons/godot_editor/CanvasItemShaderGraph.svg`
+  - `actions/layout/checkbox`: `/icons/godot_editor/bool.svg`
+  - `actions/layout/container-bars`: `/icons/godot_editor/BoxContainer.svg`
+  - `actions/layout/radio-button-empty`: `/icons/godot_editor/BoneMapperHandle.svg`, `/icons/godot_editor/BoneMapperHandleCircle.svg`
+  - `actions/object/object-group`: `/icons/godot_editor/CanvasGroup.svg`
+  - `actions/path/format-node-corner`: `/icons/godot_editor/BezierHandlesLinear.svg`
+  - `actions/path/node-type-cusp`: `/icons/godot_editor/BezierHandlesFree.svg`
+  - `actions/path/node-type-smooth`: `/icons/godot_editor/BezierHandlesBalanced.svg`
+  - `actions/path/node-type-symmetric`: `/icons/godot_editor/BezierHandlesMirror.svg`
+  - `actions/player/marker-a-left`: `/icons/godot_editor/AutoPlayBackwards.svg`
+  - `actions/player/marker-a-right`: `/icons/godot_editor/AutoPlay.svg`
+  - `actions/player/marker-e-left`: `/icons/godot_editor/AutoEnd.svg`
+  - `actions/player/marker-e-right`: `/icons/godot_editor/AutoEndBackwards.svg`
+  - `actions/player/media-record`: `/icons/godot_editor/AutoKey.svg`
+  - `actions/refresh/shuffle`: `/icons/godot_editor/Blend.svg`
+  - `actions/selection/circle-selected`: `/icons/godot_editor/BoneMapperHandleSelected.svg`
+  - `devices/input-tvremote`: `/icons/godot_editor/ButtonGroup.svg`
+  - `devices/movie-camera-blue`: `/icons/godot_editor/Camera2D.svg`
+  - `devices/movie-camera-red`: `/icons/godot_editor/Camera3D.svg`
+  - `devices/movie-camera-star-blue`: `/icons/godot_editor/CameraAttributesPhysical.svg`
+  - `devices/movie-camera-star-grey`: `/icons/godot_editor/CameraAttributes.svg`
+  - `devices/movie-camera-star-violet`: `/icons/godot_editor/CameraEffects.svg`
+  - `devices/movie-camera-star-yellow`: `/icons/godot_editor/CameraAttributesPractical.svg`
+  - `mime/document-camera`: `/icons/godot_editor/CameraTexture.svg`
+  - `objects/bone`: `/icons/godot_editor/Bone.svg`
+  - `objects/bone-blue`: `/icons/godot_editor/Bone2D.svg`
+  - `objects/bone-red`: `/icons/godot_editor/BoneAttachment3D.svg`
+  - `objects/bone-violet`: `/icons/godot_editor/BoneTrack.svg`
+  - `objects/chessboard`: `/icons/godot_editor/BitMap.svg`
+  - `objects/cube-cutout`: `/icons/godot_editor/BoxOccluder3D.svg`
+  - `objects/cube-mesh`: `/icons/godot_editor/BoxMesh.svg`
+  - `objects/megaphone`: `/icons/godot_editor/Callable.svg`
+  - `objects/oven`: `/icons/godot_editor/Bake.svg`
+  - `objects/push-button`: `/icons/godot_editor/BaseButton.svg`
+  - `objects/shader-rainbow`: `/icons/godot_editor/CanvasItemMaterial.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D139, Godot node types (1 of 18): 28 icons, 47 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

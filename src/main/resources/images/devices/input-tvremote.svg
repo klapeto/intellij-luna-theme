@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/input-tvremote.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1927" y="-0.1188" width="1.3854" height="1.2376">
+   <feGaussianBlur stdDeviation="0.7427" />
+  </filter>
+  <linearGradient id="back40-silver" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#eeeeee" />
+   <stop offset="1" stop-color="#aaaabb" />
+  </linearGradient>
+  <linearGradient id="back40-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="back40-darks" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#cccccc" />
+   <stop offset="1" stop-color="#666666" />
+  </linearGradient>
+  <linearGradient id="back40-blue" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#99ccff" />
+   <stop offset="0.45" stop-color="#0083d7" />
+   <stop offset="1" stop-color="#003399" />
+  </linearGradient>
+  <linearGradient id="back40-red" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#ff794b" />
+   <stop offset="1" stop-color="#cc0000" />
+  </linearGradient>
+  <linearGradient id="back40-grey" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#aaaabb" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="matrix(0.97171,0,0,0.97171,0.0502,0.3944) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 10.00,2.90 Q 10.00,0.50 12.40,0.42 L 30.60,-0.16 Q 33.00,-0.24 35.00,0.63 L 35.00,0.63 Q 37.00,1.51 37.00,3.91 L 37.00,38.25 Q 37.00,40.65 34.65,41.15 L 17.35,44.89 Q 15.00,45.40 12.94,44.17 L 12.06,43.63 Q 10.00,42.40 10.00,40.00 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back40-remote" transform="matrix(0.97171,0,0,0.97171,0.0502,0.3944) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 10.00,2.90 Q 10.00,0.50 12.40,0.42 L 30.60,-0.16 Q 33.00,-0.24 35.00,0.63 L 35.00,0.63 Q 37.00,1.51 37.00,3.91 L 37.00,38.25 Q 37.00,40.65 34.65,41.15 L 17.35,44.89 Q 15.00,45.40 12.94,44.17 L 12.06,43.63 Q 10.00,42.40 10.00,40.00 Z" fill="url(#back40-silver)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M 10.00,2.30 Q 10.00,0.50 11.72,1.02 L 15.00,2.00 L 15.00,44.20 Q 15.00,45.40 13.97,44.78 L 11.54,43.33 Q 10.00,42.40 10.00,40.60 Z" fill="url(#back40-darks)" />
+   <path d="M 15.00,4.10 Q 15.00,2.00 17.10,1.95 L 34.90,1.56 Q 37.00,1.51 37.00,3.61 L 37.00,38.55 Q 37.00,40.65 34.95,41.09 L 17.05,44.96 Q 15.00,45.40 15.00,43.30 Z" fill="url(#back40-dark)" />
+   <path d="M 15.00,42.40 L 15.00,2.50" fill="none" stroke="#ffffff" stroke-width="1.288" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+   <path d="M 10.00,2.90 Q 10.00,0.50 12.40,0.42 L 30.60,-0.16 Q 33.00,-0.24 35.00,0.63 L 35.00,0.63 Q 37.00,1.51 37.00,3.91 L 37.00,38.25 Q 37.00,40.65 34.65,41.15 L 17.35,44.89 Q 15.00,45.40 12.94,44.17 L 12.06,43.63 Q 10.00,42.40 10.00,40.00 Z" fill="none" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   <ellipse rx="3.00" ry="3.00" fill="url(#back40-red)" transform="matrix(1,-0.038,0,1,20.94,5.25)" />
+   <ellipse rx="6.60" ry="6.80" fill="url(#back40-grey)" stroke="#212121" stroke-width="1.288" transform="matrix(1,-0.080,0,1,26.00,14.14)" />
+   <ellipse rx="2.60" ry="2.80" fill="url(#back40-blue)" stroke="#212121" stroke-width="1.104" transform="matrix(1,-0.080,0,1,26.00,14.14)" />
+   <path d="M 18.08,26.50 Q 18.08,25.90 18.67,25.82 L 24.09,25.12 Q 24.68,25.04 24.68,25.64 L 24.68,29.01 Q 24.68,29.61 24.09,29.70 L 18.67,30.52 Q 18.08,30.61 18.08,30.01 Z" fill="#eeeeee" />
+   <path d="M 27.32,25.29 Q 27.32,24.69 27.91,24.61 L 33.33,23.91 Q 33.92,23.83 33.92,24.43 L 33.92,27.60 Q 33.92,28.20 33.33,28.29 L 27.91,29.11 Q 27.32,29.20 27.32,28.60 Z" fill="#eeeeee" />
+   <path d="M 18.08,35.06 Q 18.08,34.46 18.67,34.36 L 24.09,33.44 Q 24.68,33.34 24.68,33.94 L 24.68,37.31 Q 24.68,37.91 24.09,38.02 L 18.67,39.06 Q 18.08,39.17 18.08,38.57 Z" fill="#eeeeee" />
+   <path d="M 27.32,33.49 Q 27.32,32.89 27.91,32.79 L 33.33,31.88 Q 33.92,31.78 33.92,32.38 L 33.92,35.55 Q 33.92,36.15 33.33,36.26 L 27.91,37.29 Q 27.32,37.41 27.32,36.81 Z" fill="#eeeeee" />
+  </g>
+ </g>
+</svg>

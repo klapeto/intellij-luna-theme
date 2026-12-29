@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/movie-camera-star-violet.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back22-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 4 0 C 2.073 0 0.5 1.573 0.5 3.5 C 0.5 4.581 0.995 5.55 1.77 6.193 C 1.312 6.452 1 6.942 1 7.5 L 1 13 C 1 13.822 1.678 14.5 2.5 14.5 L 10 14.5 C 10.822 14.5 11.5 13.822 11.5 13 L 11.5 11.971 L 14.209 13.906 A 0.5 0.5 0 0 0 15 13.5 L 15 6.5 A 0.5 0.5 0 0 0 14.729 6.055 A 0.5 0.5 0 0 0 14.209 6.094 L 11.5 8.029 L 11.5 7.5 C 11.5 6.959 11.207 6.481 10.771 6.217 C 11.791 5.736 12.5 4.697 12.5 3.5 C 12.5 1.849 11.151 0.5 9.5 0.5 C 8.488 0.5 7.589 1.007 7.045 1.779 C 6.442 0.719 5.302 0 4 0 z M 7.045 5.221 C 7.261 5.527 7.533 5.792 7.846 6 L 6.445 6 C 6.68 5.77 6.882 5.508 7.045 5.221 z " />
+  </clipPath>
+  <linearGradient id="front23-s" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e6ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#9966ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#6633cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <circle cx="4" cy="3.5" r="3" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+    <circle cx="9.5" cy="3.5" r="2.5" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+    <path d="M11 9 L14.5 6.5 L14.5 13.5 L11 11 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="1.5" y="6.5" width="9.5" height="7.5" rx="1" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M10.6 7.0 L11.6 9.52 L14.31 9.69 L12.22 11.43 L12.89 14.06 L10.6 12.6 L8.31 14.06 L8.98 11.43 L6.89 9.69 L9.6 9.52 z" style="fill:#000000;stroke:#000000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-camera">
+   <circle cx="4" cy="3.5" r="3" style="fill:url(#back22-a);stroke:#333344;stroke-width:1.00" />
+   <circle cx="9.5" cy="3.5" r="2.5" style="fill:url(#back22-a);stroke:#333344;stroke-width:1.00" />
+   <rect x="3.5" y="3" width="1" height="1" style="fill:#333344" />
+   <rect x="9" y="3" width="1" height="1" style="fill:#333344" />
+   <path d="M11 9 L14.5 6.5 L14.5 13.5 L11 11 z" style="fill:url(#back22-a);stroke:#333344;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1.5" y="6.5" width="9.5" height="7.5" rx="1" style="fill:url(#back22-a);stroke:#333344;stroke-width:1.00" />
+   <rect x="3" y="8" width="3" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 10.572 6.6 A 0.4 0.4 0 0 0 10.229 6.852 L 9.322 9.137 L 6.865 9.291 A 0.4 0.4 0 0 0 6.635 9.998 L 8.529 11.576 L 7.922 13.961 A 0.4 0.4 0 0 0 8.525 14.396 L 10.6 13.074 L 12.676 14.396 A 0.4 0.4 0 0 0 13.277 13.961 L 12.67 11.576 L 14.566 9.998 A 0.4 0.4 0 0 0 14.336 9.291 L 11.879 9.137 L 10.973 6.852 A 0.4 0.4 0 0 0 10.572 6.6 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front23-star">
+   <path d="M10.6 7.0 L11.6 9.52 L14.31 9.69 L12.22 11.43 L12.89 14.06 L10.6 12.6 L8.31 14.06 L8.98 11.43 L6.89 9.69 L9.6 9.52 z" style="fill:url(#front23-s);stroke:#330099;stroke-linejoin:round;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

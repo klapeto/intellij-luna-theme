@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/push-button.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1225" y="-0.1837" width="1.2450" height="1.3675">
+   <feGaussianBlur stdDeviation="0.7656" />
+  </filter>
+  <linearGradient id="back34-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back34-b" x1="0" y1="0" x2="0.2" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3.5 10 V6.5 Q3.5 3.5 6.5 3.5 H8.5 Q11.5 3.5 11.5 6.5 V10 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0.5" y="9.5" width="14" height="3" rx="0.8" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back34-art">
+   <path d="M3.5 10 V6.5 Q3.5 3.5 6.5 3.5 H8.5 Q11.5 3.5 11.5 6.5 V10 z" style="fill:url(#back34-a);stroke:#006600;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0.5" y="9.5" width="14" height="3" rx="0.8" style="fill:url(#back34-b);stroke:#333344;stroke-width:1.00" />
+  </g>
+ </g>
+</svg>
