@@ -31,6 +31,16 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — switch of the palette, Logcat's favourite star — mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "fix the switch and make the grey star"
+- **Mapped:**
+  - `actions/layout/toggle-switch`: `/studio/icons/layout-editor/palette/switch.svg` (was `actions/layout/checkbox`, the same as the checkbox beside it)
+  - `actions/favourites/rating-off`: `/studio/icons/logcat/input/favorite-outline.svg`, `/studio/icons/logcat/input/favorite-outline-hover.svg` (was `actions/favourites/favourites`, the same as when it is on)
+- **Choices:** no new star was drawn: `rating-off` already is the star that is off, for ratings and for other favourites.
+- **Verification:** both stars and the switch looked at side by side at 16 px; only these 3 mappings changed; every mapping has its image. Not tried in a running Android Studio.
+
 ### 2026-12-29 — D116, Android Studio, from A10 to A12: 5 icons, 12 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -49,7 +59,7 @@ than deleting a line.
   - `devices/foldable-open`: `/studio/icons/emulator/toolbar/fold.svg`, `/studio/icons/emulator/menu/posture-open.svg`, `/studio/icons/emulator/menu/mode-foldable.svg`
   - `objects/cube`: `/studio/icons/compose/toolbar/run-configuration.svg`
 - **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
-- **Open issues:** `/studio/icons/layout-editor/palette/switch.svg` still has the checkbox of an earlier batch; `toggle-switch` would fit it better.
+- **Open issues:** none; the switch of the palette was remapped later the same day, see above.
 
 ### 2026-12-29 — D115, Kotlin: 1 icon, 4 mappings — new, mapping
 
