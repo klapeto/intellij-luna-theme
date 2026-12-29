@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/code-with-me.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9264" />
+  </filter>
+  <linearGradient id="back20-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a8f6b8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3dea62;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#2eb04a;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back20-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#bcb3ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#6b57ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5041bf;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M0.8 0.8 L26 0.8 L17.6 34 L0.8 34 z" style="fill:#000000;stroke:#000000;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M28.6 12 L45.2 12 L45.2 45.2 L20 45.2 z" style="fill:#000000;stroke:#000000;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back20-logo">
+   <g transform="scale(0.32609)">
+    <path d="M0.8 0.8 L26 0.8 L17.6 34 L0.8 34 z" style="fill:url(#back20-a);stroke:#007a2b;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M28.6 12 L45.2 12 L45.2 45.2 L20 45.2 z" style="fill:url(#back20-b);stroke:#2f1f99;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+    <g transform="scale(3.06667)">
+     <rect x="2" y="7" width="3" height="2" style="fill:#ffffff" />
+     <rect x="9" y="11" width="4" height="2" style="fill:#ffffff" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

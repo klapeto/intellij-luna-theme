@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/graphql.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <radialGradient id="back25-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ff99dd;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#f01aa8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b30079;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back">
+  <g id="back25-logo">
+   <g transform="scale(0.32609)">
+    <path d="M23 5 L40 14.2 L40 32.4 L23 41 L6 32.4 L6 14.2 z M23 5 L40 32.4 H6 z" style="fill:none;stroke:#e10098;stroke-width:3.0666;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="23" cy="5" r="4.2" style="fill:url(#back25-a);stroke:#66004d;stroke-width:0.92" />
+    <circle cx="40" cy="14.2" r="4.2" style="fill:url(#back25-a);stroke:#66004d;stroke-width:0.92" />
+    <circle cx="40" cy="32.4" r="4.2" style="fill:url(#back25-a);stroke:#66004d;stroke-width:0.92" />
+    <circle cx="23" cy="41" r="4.2" style="fill:url(#back25-a);stroke:#66004d;stroke-width:0.92" />
+    <circle cx="6" cy="32.4" r="4.2" style="fill:url(#back25-a);stroke:#66004d;stroke-width:0.92" />
+    <circle cx="6" cy="14.2" r="4.2" style="fill:url(#back25-a);stroke:#66004d;stroke-width:0.92" />
+   </g>
+  </g>
+ </g>
+</svg>

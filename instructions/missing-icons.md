@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 and D122 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D123 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1908 icons for 9240 IDE paths. The number of D designs is an upper limit: many
+Already done: 1940 icons for 9299 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -216,7 +216,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D120 | Window buttons, check boxes and other controls | 62 | 133 |
 | D121 (done) | Logos of IDEs and JetBrains products (1 of 2) | 38 | 53 |
 | D122 (done) | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
-| D123 | Logos of tools, languages and services (1 of 8) | 41 | 59 |
+| D123 (done) | Logos of tools, languages and services (1 of 8) | 41 | 59 |
 | D124 | Logos of tools, languages and services (2 of 8) | 42 | 75 |
 | D125 | Logos of tools, languages and services (3 of 8) | 41 | 76 |
 | D126 | Logos of tools, languages and services (4 of 8) | 42 | 69 |
@@ -5170,47 +5170,47 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D123: Logos of tools, languages and services (1 of 8)
 
-- [ ] `/codeWithMe/cwmLogoToolbar.svg`
-- [ ] `/CodeWithMeProduct_20.svg` (20×20)
-- [ ] `/com/jetbrains/nodejs/icons/v8.svg` (17×16)
-- [ ] `/com/jetbrains/nodejs/icons/v8_ToolWin.svg` (13×13)
-- [ ] `/expui/fileTypes/bazel.svg`
-- [ ] `/expui/fileTypes/graphql.svg`
-- [ ] `/fileTypes/jupyter.svg`; also: `/expui/fileTypes/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyter.svg`
-- [ ] `/expui/fileTypes/swiftLang.svg`
-- [ ] `/expui/fileTypes/terraform.svg`
-- [ ] `/firebase/firebase-icon.svg`; same name: `/studio/illustrations/common/firebase-icon.svg`
-- [ ] `/expui/Godot.svg`; same name: `/icons/Godot.svg`, `/resharper/Icons/Godot.svg`
-- [ ] `/icons/actixRS.svg`
-- [ ] `/icons/agents/claude-code.svg`; also: `/icons/agentSetup/clients/claude.svg`
-- [ ] `/icons/agentSetup/clients/vscode.svg`
-- [ ] `/icons/agentSetup/clients/windsurf.svg`
-- [ ] `/icons/air.svg`; also: `/icons/agentSetup/clients/air.svg`, `/icons/air@20x20.svg`; same name: `/icons/migration/air.svg`
-- [ ] `/icons/angular2.svg`
-- [ ] `/icons/appEngine.svg`; also: `/icons/expui/appEngine.svg`
-- [ ] `/icons/asana.svg`
-- [ ] `/icons/assembla.svg`
-- [ ] `/icons/asyncAPI.svg`
-- [ ] `/icons/axum.svg`
-- [ ] `/icons/AzureDevOps.svg`
-- [ ] `/icons/AzureDevOpsToolWindow.svg`; also: `/icons/AzureDevOpsToolWindow@20x20.svg`
-- [ ] `/icons/AzureDevOpsWarning.svg`
-- [ ] `/icons/bot-avatar-small.svg`
-- [ ] `/icons/bot-toolwindow.svg` (13×13); also: `/intui/icons/bot-toolwindow.svg`, `/intui/icons/bot-toolwindow@20x20.svg`
-- [ ] `/icons/bugzilla.svg`
-- [ ] `/icons/buildTools/grunt/grunt.svg`
-- [ ] `/icons/buildTools/grunt/grunt_toolwindow.svg` (13×13)
-- [ ] `/icons/buildTools/gulp16.svg`
-- [ ] `/icons/buildTools/gulp_toolwindow.svg` (13×13)
-- [ ] `/icons/bun.svg`
-- [ ] `/icons/ci/bitbucket.svg`
-- [ ] `/icons/ci/circleCI.svg`
-- [ ] `/icons/ci/gitHub.svg`; also: `/vcs/vendors/github.svg`; same name: `/modifiers/github.svg`
-- [ ] `/icons/ci/jenkins.svg`; also: `/expui/fileTypes/jenkins.svg`
-- [ ] `/icons/ci/teamCity.svg`
-- [ ] `/icons/claude.svg`; also: `/icons/expui/claude.svg`
-- [ ] `/icons/claudeCloud.svg`
-- [ ] `/icons/claudeGray.svg`
+- [x] `/codeWithMe/cwmLogoToolbar.svg`
+- [x] `/CodeWithMeProduct_20.svg` (20×20)
+- [x] `/com/jetbrains/nodejs/icons/v8.svg` (17×16)
+- [x] `/com/jetbrains/nodejs/icons/v8_ToolWin.svg` (13×13)
+- [x] `/expui/fileTypes/bazel.svg`
+- [x] `/expui/fileTypes/graphql.svg`
+- [x] `/fileTypes/jupyter.svg`; also: `/expui/fileTypes/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyter.svg`
+- [x] `/expui/fileTypes/swiftLang.svg`
+- [x] `/expui/fileTypes/terraform.svg`
+- [x] `/firebase/firebase-icon.svg`; same name: `/studio/illustrations/common/firebase-icon.svg`
+- [x] `/expui/Godot.svg`; same name: `/icons/Godot.svg`, `/resharper/Icons/Godot.svg`
+- [x] `/icons/actixRS.svg`
+- [x] `/icons/agents/claude-code.svg`; also: `/icons/agentSetup/clients/claude.svg`
+- [x] `/icons/agentSetup/clients/vscode.svg`
+- [x] `/icons/agentSetup/clients/windsurf.svg`
+- [x] `/icons/air.svg`; also: `/icons/agentSetup/clients/air.svg`, `/icons/air@20x20.svg`; same name: `/icons/migration/air.svg`
+- [x] `/icons/angular2.svg`
+- [x] `/icons/appEngine.svg`; also: `/icons/expui/appEngine.svg`
+- [x] `/icons/asana.svg`
+- [x] `/icons/assembla.svg`
+- [x] `/icons/asyncAPI.svg`
+- [x] `/icons/axum.svg`
+- [x] `/icons/AzureDevOps.svg`
+- [x] `/icons/AzureDevOpsToolWindow.svg`; also: `/icons/AzureDevOpsToolWindow@20x20.svg`
+- [x] `/icons/AzureDevOpsWarning.svg`
+- [x] `/icons/bot-avatar-small.svg`
+- [x] `/icons/bot-toolwindow.svg` (13×13); also: `/intui/icons/bot-toolwindow.svg`, `/intui/icons/bot-toolwindow@20x20.svg`
+- [x] `/icons/bugzilla.svg`
+- [x] `/icons/buildTools/grunt/grunt.svg`
+- [x] `/icons/buildTools/grunt/grunt_toolwindow.svg` (13×13)
+- [x] `/icons/buildTools/gulp16.svg`
+- [x] `/icons/buildTools/gulp_toolwindow.svg` (13×13)
+- [x] `/icons/bun.svg`
+- [x] `/icons/ci/bitbucket.svg`
+- [x] `/icons/ci/circleCI.svg`
+- [x] `/icons/ci/gitHub.svg`; also: `/vcs/vendors/github.svg`; same name: `/modifiers/github.svg`
+- [x] `/icons/ci/jenkins.svg`; also: `/expui/fileTypes/jenkins.svg`
+- [x] `/icons/ci/teamCity.svg`
+- [x] `/icons/claude.svg`; also: `/icons/expui/claude.svg`
+- [x] `/icons/claudeCloud.svg`
+- [x] `/icons/claudeGray.svg`
 
 ## D124: Logos of tools, languages and services (2 of 8)
 

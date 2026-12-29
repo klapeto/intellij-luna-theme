@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/terraform.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back33-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c8b0e0;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#844fba;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#633b8c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back33-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b6a3d1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#5c3399;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#452673;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M2.6 0.8 L15 7.8 L15 21 L2.6 14 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M17.3 8.8 L29.3 15.8 L29.3 29 L17.3 22 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M31.6 15.8 L43.4 8.8 L43.4 22 L31.6 29 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M17.3 24.8 L29.3 31.8 L29.3 45.2 L17.3 38.2 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back33-logo">
+   <g transform="scale(0.32609)">
+    <path d="M2.6 0.8 L15 7.8 L15 21 L2.6 14 z" style="fill:url(#back33-a);stroke:#2e1480;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M17.3 8.8 L29.3 15.8 L29.3 29 L17.3 22 z" style="fill:url(#back33-a);stroke:#2e1480;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M31.6 15.8 L43.4 8.8 L43.4 22 L31.6 29 z" style="fill:url(#back33-b);stroke:#2e1480;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M17.3 24.8 L29.3 31.8 L29.3 45.2 L17.3 38.2 z" style="fill:url(#back33-a);stroke:#2e1480;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

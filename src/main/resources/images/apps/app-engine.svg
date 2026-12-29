@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/app-engine.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1476" y="-0.1464" width="1.2952" height="1.2928">
+   <feGaussianBlur stdDeviation="0.9226" />
+  </filter>
+  <linearGradient id="back3-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d4f1ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#74c4e8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3d94bf;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back3-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aac8fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4285f4;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3264b7;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 17.999 0.036 C 13.92 0.036 10.727 1.085 8.457 3.019 C 7.63 2.402 6.605 2.036 5.498 2.036 C 2.765 2.036 0.533 4.269 0.533 7.002 C 0.533 9.334 2.161 11.296 4.336 11.823 C 4.267 12.526 4.235 13.252 4.235 13.998 L 4.235 34.003 C 4.235 37.685 5.58 40.735 8.002 42.807 C 10.424 44.88 13.864 45.97 17.999 45.97 C 22.133 45.97 25.579 44.88 28.001 42.807 C 30.424 40.735 31.768 37.685 31.768 34.003 L 31.768 13.998 C 31.768 13.252 31.736 12.526 31.667 11.823 C 33.842 11.296 35.464 9.334 35.464 7.002 C 35.464 4.269 33.232 2.036 30.499 2.036 C 29.392 2.036 28.367 2.402 27.54 3.019 C 25.27 1.085 22.077 0.036 17.999 0.036 z " transform="scale(0.32609)" />
+  </clipPath>
+  <linearGradient id="front4-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d4f1ff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#74c4e8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3d94bf;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front4-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#aac8fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#4285f4;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3264b7;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="scale(0.32609)">
+     <circle cx="5.5" cy="7" r="4.2" style="fill:#000000;stroke:#000000;stroke-width:1.53" />
+     <circle cx="30.5" cy="7" r="4.2" style="fill:#000000;stroke:#000000;stroke-width:1.53" />
+     <path d="M18 .8 C27 .8 31 6 31 14 V34 C31 41 26 45.2 18 45.2 C10 45.2 5 41 5 34 V14 C5 6 9 .8 18 .8 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="scale(0.32609)">
+     <path d="M25.5 19.5 H37.5 Q39 19.5 39.7 20.7 L45 30.8 Q45.6 32.2 45 33.6 L39.7 44 Q39 45.2 37.5 45.2 H25.5 Q24 45.2 23.3 44 L18 33.6 Q17.4 32.2 18 30.8 L23.3 20.7 Q24 19.5 25.5 19.5 z" style="fill:#000000;stroke:#000000;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-gopher">
+   <g transform="scale(0.32609)">
+    <circle cx="5.5" cy="7" r="4.2" style="fill:url(#back3-a);stroke:#1f5c80;stroke-width:1.53" />
+    <circle cx="30.5" cy="7" r="4.2" style="fill:url(#back3-a);stroke:#1f5c80;stroke-width:1.53" />
+    <path d="M18 .8 C27 .8 31 6 31 14 V34 C31 41 26 45.2 18 45.2 C10 45.2 5 41 5 34 V14 C5 6 9 .8 18 .8 z" style="fill:url(#back3-a);stroke:#1f5c80;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="11.6" cy="12.2" r="4.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    <circle cx="24.4" cy="12.2" r="4.8" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    <circle cx="12.6" cy="12.6" r="2.2" style="fill:#000000;stroke:None;stroke-width:0.00" />
+    <circle cx="23.4" cy="12.6" r="2.2" style="fill:#000000;stroke:None;stroke-width:0.00" />
+    <rect x="16" y="18" width="4" height="4" style="fill:#4d2e1f" />
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 25.497 18.58 C 24.252 18.58 23.119 19.192 22.509 20.239 A 0.92 0.92 0 0 0 22.485 20.275 L 17.184 30.373 A 0.92 0.92 0 0 0 17.154 30.439 C 16.667 31.576 16.667 32.823 17.154 33.961 A 0.92 0.92 0 0 0 17.178 34.021 L 22.479 44.418 A 0.92 0.92 0 0 0 22.509 44.46 C 23.119 45.507 24.252 46.119 25.497 46.119 L 37.5 46.119 C 38.746 46.119 39.884 45.507 40.495 44.46 A 0.92 0.92 0 0 0 40.519 44.418 L 45.82 34.021 A 0.92 0.92 0 0 0 45.844 33.961 C 46.331 32.823 46.331 31.576 45.844 30.439 A 0.92 0.92 0 0 0 45.814 30.373 L 40.513 20.275 A 0.92 0.92 0 0 0 40.495 20.239 C 39.884 19.192 38.746 18.58 37.5 18.58 L 25.497 18.58 z " transform="translate(-0.5,0.4) scale(0.32609)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front4-hexagon">
+   <g transform="scale(0.32609)">
+    <path d="M25.5 19.5 H37.5 Q39 19.5 39.7 20.7 L45 30.8 Q45.6 32.2 45 33.6 L39.7 44 Q39 45.2 37.5 45.2 H25.5 Q24 45.2 23.3 44 L18 33.6 Q17.4 32.2 18 30.8 L23.3 20.7 Q24 19.5 25.5 19.5 z" style="fill:url(#front4-a);stroke:#003399;stroke-width:1.8399999999999999;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <rect x="9" y="8" width="3" height="5" style="fill:#ffffff" />
+   <rect x="8" y="9" width="5" height="3" style="fill:#ffffff" />
+   <rect x="10" y="10" width="1" height="1" style="fill:#1a5ccc" />
+  </g>
+ </g>
+</svg>

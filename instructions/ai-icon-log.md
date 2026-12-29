@@ -285,6 +285,53 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D123, logos of tools, languages and services (1 of 8): 32 icons, 59 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D123", a batch
+- **New designs, 32, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `actix`, `angular`, `app-engine`, `asana`, `assembla`, `asyncapi`, `axum`, `azure-devops`, `azure-devops-warning`, `bazel`, `bitbucket`, `bugzilla`, `bun`, `circleci`, `claude`, `claude-cloud`, `claude-off`, `code-with-me`, `firebase`, `gemini`, `github`, `godot`, `graphql`, `grunt`, `gulp`, `jenkins`, `jetbrains-air`, `jupyter`, `swift`, `teamcity`, `terraform`, `v8`.
+- **From this repository:** `apps/visual-studio-code` and `apps/windsurf` (D122).
+- **Based on:** each SVG names its source.
+- **Shadows:** the blurred internal one under the hexagon of App Engine, to the lower left. No outer shadow: `graphql`, `asyncapi`, `axum` (lines), `claude`, `claude-off` (thin rays); in `claude-cloud` only the cloud has one.
+- **Choices:** logos the IDE shows in one grey, for its tool window buttons (`_toolwindow`, `ToolWindow`) or as a file type (Jupyter), have their own colours here, so that they are recognised; Actix, axum and Air are grey by themselves. Only `claudeGray` is grey, because it stands beside the coloured one. The Android Studio bot is the star of Gemini.
+- **Mapped:**
+  - `apps/actix`: `/icons/actixRS.svg`
+  - `apps/angular`: `/icons/angular2.svg`
+  - `apps/app-engine`: `/icons/appEngine.svg`, `/icons/expui/appEngine.svg`
+  - `apps/asana`: `/icons/asana.svg`
+  - `apps/assembla`: `/icons/assembla.svg`
+  - `apps/asyncapi`: `/icons/asyncAPI.svg`
+  - `apps/axum`: `/icons/axum.svg`
+  - `apps/azure-devops`: `/icons/AzureDevOps.svg`, `/icons/AzureDevOpsToolWindow.svg`, `/icons/AzureDevOpsToolWindow@20x20.svg`
+  - `apps/azure-devops-warning`: `/icons/AzureDevOpsWarning.svg`
+  - `apps/bazel`: `/expui/fileTypes/bazel.svg`
+  - `apps/bitbucket`: `/icons/ci/bitbucket.svg`
+  - `apps/bugzilla`: `/icons/bugzilla.svg`
+  - `apps/bun`: `/icons/bun.svg`
+  - `apps/circleci`: `/icons/ci/circleCI.svg`
+  - `apps/claude`: `/icons/agents/claude-code.svg`, `/icons/agentSetup/clients/claude.svg`, `/icons/claude.svg`, `/icons/expui/claude.svg`
+  - `apps/claude-cloud`: `/icons/claudeCloud.svg`
+  - `apps/claude-off`: `/icons/claudeGray.svg`
+  - `apps/code-with-me`: `/codeWithMe/cwmLogoToolbar.svg`, `/CodeWithMeProduct_20.svg`
+  - `apps/firebase`: `/firebase/firebase-icon.svg`, `/studio/illustrations/common/firebase-icon.svg`
+  - `apps/gemini`: `/icons/bot-avatar-small.svg`, `/icons/bot-toolwindow.svg`, `/intui/icons/bot-toolwindow.svg`, `/intui/icons/bot-toolwindow@20x20.svg`
+  - `apps/github`: `/icons/ci/gitHub.svg`, `/vcs/vendors/github.svg`, `/modifiers/github.svg`
+  - `apps/godot`: `/expui/Godot.svg`, `/icons/Godot.svg`, `/resharper/Icons/Godot.svg`
+  - `apps/graphql`: `/expui/fileTypes/graphql.svg`
+  - `apps/grunt`: `/icons/buildTools/grunt/grunt.svg`, `/icons/buildTools/grunt/grunt_toolwindow.svg`
+  - `apps/gulp`: `/icons/buildTools/gulp16.svg`, `/icons/buildTools/gulp_toolwindow.svg`
+  - `apps/jenkins`: `/icons/ci/jenkins.svg`, `/expui/fileTypes/jenkins.svg`
+  - `apps/jetbrains-air`: `/icons/air.svg`, `/icons/agentSetup/clients/air.svg`, `/icons/air@20x20.svg`, `/icons/migration/air.svg`
+  - `apps/jupyter`: `/fileTypes/jupyter.svg`, `/expui/fileTypes/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/jupyter.svg`, `/icons/org.jetbrains.plugins.notebooks.jupyter/expui/jupyter.svg`
+  - `apps/swift`: `/expui/fileTypes/swiftLang.svg`
+  - `apps/teamcity`: `/icons/ci/teamCity.svg`
+  - `apps/terraform`: `/expui/fileTypes/terraform.svg`
+  - `apps/v8`: `/com/jetbrains/nodejs/icons/v8.svg`, `/com/jetbrains/nodejs/icons/v8_ToolWin.svg`
+  - `apps/visual-studio-code`: `/icons/agentSetup/clients/vscode.svg`
+  - `apps/windsurf`: `/icons/agentSetup/clients/windsurf.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D122, logos of IDEs and JetBrains products (2 of 2): 9 icons, 41 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

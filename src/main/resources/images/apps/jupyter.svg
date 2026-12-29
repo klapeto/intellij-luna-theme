@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/jupyter.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1509" y="-0.1433" width="1.3017" height="1.2866">
+   <feGaussianBlur stdDeviation="0.8958" />
+  </filter>
+  <linearGradient id="back30-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fac29d;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f37726;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b6591c;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="back30-b" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#e6e6e6;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#595959;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M3 17 C6 6 14 .8 23 .8 C32 .8 40 6 43 17 C37 11.5 30 9.5 23 9.5 C16 9.5 9 11.5 3 17 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M3 27 C9 32.5 16 34.5 23 34.5 C30 34.5 37 32.5 43 27 C40 38 32 43.2 23 43.2 C14 43.2 6 38 3 27 z" style="fill:#000000;stroke:#000000;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="38" cy="38" r="7.2" style="fill:#000000;stroke:#000000;stroke-width:1.53" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back30-logo">
+   <g transform="scale(0.32609)">
+    <path d="M3 17 C6 6 14 .8 23 .8 C32 .8 40 6 43 17 C37 11.5 30 9.5 23 9.5 C16 9.5 9 11.5 3 17 z" style="fill:url(#back30-a);stroke:#8a3300;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M3 27 C9 32.5 16 34.5 23 34.5 C30 34.5 37 32.5 43 27 C40 38 32 43.2 23 43.2 C14 43.2 6 38 3 27 z" style="fill:url(#back30-a);stroke:#8a3300;stroke-width:1.5333333333333332;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="38" cy="38" r="7.2" style="fill:url(#back30-b);stroke:#333333;stroke-width:1.53" />
+   </g>
+  </g>
+ </g>
+</svg>

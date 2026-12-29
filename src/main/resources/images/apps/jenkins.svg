@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/jenkins.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1537" y="-0.1409" width="1.3074" height="1.2817">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+  <linearGradient id="back28-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fff0e0;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#f0d0b0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c99a73;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back28-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#a3b6c6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#335c80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#264560;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back28-c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cbcbcb;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#696969;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back28-r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eea3a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d93333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a32626;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M3 45.2 C4 38 9 35 15 33.5 H33 C39 35 43 38 43.6 45.2 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M22 .8 C33 .8 38.5 7 38.5 17 C38.5 30 34 39 26 39 C17 39 11.5 32 10 24 C6 24 5 17 9 16.5 C8 7 13 .8 22 .8 z" style="fill:#000000;stroke:#000000;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back28-logo">
+   <g transform="scale(0.32609)">
+    <path d="M3 45.2 C4 38 9 35 15 33.5 H33 C39 35 43 38 43.6 45.2 z" style="fill:url(#back28-b);stroke:#0d2433;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M17 35 L31 35 L24 45 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M22 .8 C33 .8 38.5 7 38.5 17 C38.5 30 34 39 26 39 C17 39 11.5 32 10 24 C6 24 5 17 9 16.5 C8 7 13 .8 22 .8 z" style="fill:url(#back28-a);stroke:#26140d;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M22 .8 C15 .8 8.6 5 9 16.5 C10 17 11 18 11.4 19.5 C13.6 17 13 13 14 10.5 C16 8.5 19 8 20.5 4.5 C21 3 21.5 2 22 .8 z" style="fill:url(#back28-c);stroke:#262626;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M24 40.5 L14.5 36 L14.5 45.2 z" style="fill:url(#back28-r);stroke:#661010;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M24 40.5 L33.5 36 L33.5 45.2 z" style="fill:url(#back28-r);stroke:#661010;stroke-width:1.2266666666666668;stroke-linejoin:round;stroke-linecap:round" />
+    <g transform="scale(3.06667)">
+     <rect x="5" y="5" width="2" height="1" style="fill:#26140d" />
+     <rect x="9" y="5" width="2" height="1" style="fill:#26140d" />
+     <rect x="8" y="6" width="1" height="2" style="fill:#b37a52" />
+     <rect x="6" y="9" width="5" height="1" style="fill:#595959" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
