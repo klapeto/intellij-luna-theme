@@ -42,13 +42,27 @@ MAX_SIZE = 24          # px; larger pictures are illustrations
 D_SIZE, A_SIZE = 45, 60  # most lines per batch
 LAST_A = 9              # A01 to A09 are finished and no longer in the list; --append goes on after them
 
-# Not listed: (title, pattern on the path)
+# Not listed, because a theme can't or mustn't replace them: (title, pattern on the path)
 LEFT_OUT = [
-    ('Icons of the web pages inside Nx Console, which no theme can replace', r'^/(cloud_fix_webview|generate_ui_v2)/'),
+    ('Pictures of web pages, which no theme can replace',
+     r'^/(cloud_fix_webview|generate_ui_v2|DULPromo|trial|com/intellij/platform/whatsNew|ai-onboarding)/|/bundledSkills/'),
+    ('Shadows, mouse pointers and Touch Bar', r'^/(ide/(shadow|roundShadow)|expui/windows/mouse|mac)/'),
+    ('Parts of the chat bubbles in the AI Assistant plugin', r'^/icons/((selectedM|m)essageTail|separator|chat/emptyPlaceHolder)\.svg$'),
+    ('Checkerboard texture behind transparent pictures', r'^/studio/icons/profiler/overlays/transparent-tile\.svg$'),
+    ('Empty placeholder, a 4 px dot', r'^/nodes/nodePlaceholder\.svg$'),
+    ('Colours of dotMemory\'s charts, for their legends', r'^/resharper/RiderDotMemorySvg/Chart(AllocatedInLoh|FullAllocations|GCTime|HeapGen[0-2]|LOHandPoh|SampledAllocations|TotalUsed|UnmanagedMemory)(Rider(Light|Dark)|Dark)?\.svg$'),
+    ('Colours of dotTrace\'s charts, for their legends', r'^/resharper/DotTraceCore/Legend(BlockingGc|CpuUtilization|Current|Ready|UiFreeze|Waiting)\.svg$'),
+    ('Blank icons of ReSharper, empty on purpose', r'^/resharper/(PsiServices/Empty|Common/(ErrorOff|TransparentNothing)|StructuralSearch/SeverityNone|DotProfiler/InactiveProcess|ExtensionManager/ExtensionBlank)\.svg$'),
+    ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
+    ('Empty frame that ReSharper draws around its bulb', r'^/resharper/Bulb/BulbFrame\.svg$'),
+    ('Dot pattern that ReSharper repeats in the title of its tool windows', r'^/resharper/ToolWindowPattern/Pattern(Unfocused)?\.svg$'),
+    ('Legend samples of ReSharper\'s live charts', r'^/resharper/RealtimeChart/ConfiguratorLegend(Cpu|Memory|SS)\.svg$'),
+    ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
+]
+# Logos: listed since 2026-12-29, before that left out like the ones above. (title, pattern on the path)
+LOGOS = [
     ('Logos in the AI Assistant plugin: ACP, Air, Claude, Codex, Copilot, Gemini, Junie and OpenAI',
      r'^/icons/(expui/(acpAgents|claude|codex|copilot|gemini|junie|openai)|(claude|junie)Cloud|toolwindowLogo|Pixel-icon|migration/air)\.svg$'),
-    ('Parts of the chat bubbles and a joke picture in the AI Assistant plugin',
-     r'^/icons/((selectedM|m)essageTail|separator|chat/emptyPlaceHolder|mew)\.svg$'),
     ('Logos of Anaconda, Evo, Hatch, Hugging Face, pip, TensorFlow and uv in the Python plugin',
      r'^/(icons/(com\.python\.community\.impl\.huggingFace/(logo|toolWindowHuggingFace(@20x20)?)|dataframes/tensorFlow'
      r'|com/intellij/python/(community/impl/conda/expui/anaconda|hatch/expui/logo|sdk/ui/expui/(evo|logo|tools/(anaconda|pip)))'
@@ -60,26 +74,15 @@ LEFT_OUT = [
     ('Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio',
      r'^/(firebase/firebase-icon|icons/(google-assistant|tool-calls/gradle|agents-core/tool-calls/gradle)|studio/icons/(common/google-cloud|avd/device-play-store|shell/filetree/(maven|tflite-file))|studio/illustrations/common/(firebase-icon|google-logo|play-console-icon|play-store))(@20x20)?\.svg$'),
     ('Logo of PyCharm in the Python plugin', r'^/icons/com/(jetbrains/pythonCore/python/pycharm|intellij/python/pyproject/expui/logo)\.svg$'),
-    ('Pictures of Gemini\'s first steps in Android Studio', r'^/icons/onboarding/'),
-    ('Checkerboard texture behind transparent pictures', r'^/studio/icons/profiler/overlays/transparent-tile\.svg$'),
-    ('Window buttons, check boxes, shadows and other parts of the look and feel',
-     r'^/(themes/|linux/theme/|windows/|expui/windows/|mac/|ide/(shadow|roundShadow)/|com/intellij/ide/ui/laf/|icons/expUI/(light|dark)/)'),
-    ('Promotion, "what\'s new", surveys and onboarding',
-     r'^/(DULPromo|trial|com/intellij/platform/whatsNew|expui/(survey|meetNewUi)|ai-onboarding)/|/promo/|Promo\.svg$|/bundledSkills/'),
     ('Logos of IDEs and editors',
      r'^/(artwork|ideIcons|visualStudio|vscode|windsurf|cursor)/|/icons/products/|^/(idea|gateway|rider/rider)[-_]\w+\.svg$'),
     ('Logos of databases, browsers, CI services, issue trackers and AI providers',
      r'^/(providers|xml/browsers|icons/ci)/|resharper/Browsers/|^/icons/(claude|codex\w*|copilot|cursor|gemini|mistral|openai|asana|assembla|bugzilla|fogbugz|forgejo|gitlab|jira|mantis|pivotal|redmine|sprintly|trac|trello|youtrack|lighthouse)\.svg$'),
-    ('Godot engine node types', r'/godot_editor/'),
-    ('Icon set for the branding of GitHub Actions', r'^/icons/action/'),
-    ('Internal tools of the IDE developers', r'^/com/intellij/internal/'),
     ('Logos of Godot and Xcode', r'^/((rider|resharper)/)?(expui/)?([Ii]cons/|toolbar/|toolwindows/|actions/)?(Godot(Disconnected)?|(OpenIn)?Xcode)(@20x20)?\.svg$'),
     ('Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring', r'^/(modifiers/(github|jetbrains|js|kotlin|spring)|icons/kotlinLayer)\.svg$'),
     ('Logo of CVS', r'^/nodes/cvs_(global|roots)\.svg$'),
     ('Folder with the GitHub logo', r'^/expui/nodes/folderGithub\.svg$'),
-    ('Empty placeholder, a 4 px dot', r'^/nodes/nodePlaceholder\.svg$'),
     ('Logo of JetBrains Toolbox', r'^/nodes/toolbox\.svg$'),
-    ('Question mark on a breakpoint, 7 px wide', r'^/(debugger/question_badge|expui/breakpoints/questionBadge)\.svg$'),
     ('Logo of Colima', r'^/icons/expui/colima\.svg$'),
     ('Logos of Podman and werf', r'^/icons/(expui/podman|(newui/)?werf)\.svg$'),
     ('Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west',
@@ -106,9 +109,7 @@ LEFT_OUT = [
     ('Logo of Spring for Spring Boot and inlay hints', r'^/icons/(inlaySpring|SpringBoot|SpringInitializr|expui/springBoot|gutter/spring(Boot)?)\.svg$'),
     ('Logos of Godot, Pico and Unity for Unity development', r'^/resharper/Icons/TemplateGodot\.svg$|^(/expui)?/unityIcons/(common/unityToolWindow|devices/pico|Explorer/UnityAssets)(@20x20)?\.svg$'),
     ('Logos of Silverlight, Unity and Unreal Engine in the profilers', r'^/resharper/DotProfilerAppKind/((Remote)?(Silverlight(App|Min)|UnityAppMin)|UnrealEngine(2|Min)?)\.svg$'),
-    ('Colours of dotMemory\'s charts, for their legends', r'^/resharper/RiderDotMemorySvg/Chart(AllocatedInLoh|FullAllocations|GCTime|HeapGen[0-2]|LOHandPoh|SampledAllocations|TotalUsed|UnmanagedMemory)(Rider(Light|Dark)|Dark)?\.svg$'),
     ('Logo of dotTrace', r'^/resharper/DotTraceCore/DotTrace16\.svg$'),
-    ('Colours of dotTrace\'s charts, for their legends', r'^/resharper/DotTraceCore/Legend(BlockingGc|CpuUtilization|Current|Ready|UiFreeze|Waiting)\.svg$'),
     ('Logo of Mono', r'^/resharper/(expui/)?DotProfilerAppKind/(Remote)?MonoApp(Min)?\.svg$'),
     ('Logos of dotCover and dotMemory', r'^/resharper/(DotCover/OptionsGeneral|Options/DotCoverIntegration|DotCoverProduct/DotCover|DotMemoryPublic/DotMemory)\.svg$'),
     ('Logo of Flyway', r'^/icons/flyway\.svg$'),
@@ -130,24 +131,25 @@ LEFT_OUT = [
     ('Logo of dotUltimate', r'^/rider/(expui/)?general/dotUltimate(@20x20)?\.svg$'),
     ('Logos of Angular, Apple and Blazor in Rider', r'^/rider/(expui/)?(runConfigurations/xamarinApple|templates/Template(Angular|AppleApp|Blazor))\.svg$'),
     ('Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider', r'^/(rider/(expui/)?(templates/Template(GRPC|ReactJS|Redux)|toolwindows/toolWindowUnreal|unreal/(newClass|connectionStatus)|wizard/resharper)|transferSettings/resharper|resharper/(Cpp/Unreal|HomeMode/UnrealEngineWhite40))\.svg$'),
-    ('Blank icons of ReSharper, empty on purpose', r'^/resharper/(PsiServices/Empty|Common/(ErrorOff|TransparentNothing)|StructuralSearch/SeverityNone|DotProfiler/InactiveProcess|ExtensionManager/ExtensionBlank)\.svg$'),
-    ('Colour swatches that ReSharper tints itself', r'^/resharper/ColorIconIdOwner/ColorIconSwatch(Opaque|Transparent)\.svg$'),
-    ('Empty frame that ReSharper draws around its bulb', r'^/resharper/Bulb/BulbFrame\.svg$'),
     ('Logos of OpenRouter and Pi', r'^/icons/(openRouter|pi)\.svg$'),
     ('Logos of Spring, Hibernate, TestNG and Thymeleaf as tool windows and files', r'^/(icons/(expui/)?springToolWindow(@20x20)?|resources/(icons/(hibConsoleToolWindow|Thymeleaf)|testNG))\.svg$'),
     ('Logo of Google', r'^/icons/expui/google\.svg$'),
-    ('White arrows of menus, for selected rows', r'^/icons/ide/(menuArrowSelected|nextStepInverted)\.svg$'),
-    ('Dot pattern that ReSharper repeats in the title of its tool windows', r'^/resharper/ToolWindowPattern/Pattern(Unfocused)?\.svg$'),
-    ('Legend samples of ReSharper\'s live charts', r'^/resharper/RealtimeChart/ConfiguratorLegend(Cpu|Memory|SS)\.svg$'),
     ('Logos of JetBrains and ReSharper in Rider', r'^/resharper/(AIChat/(JBLogo16|ReSharper16x16)|Common/ReSharperLogo|FeaturesInternal/(QuickStart|TypeBrowser)ToolWindow|Services/ReSharperServices16x16|Options/EnvironmentGeneral|ReSharperAiui/AILogo16)\.svg$'),
     ('Logos of Jasmine, Mocha, Node.js, PhantomJS and QUnit in ReSharper', r'^/resharper/(UnitTesting)?JavaScript/(Jasmine|Mocha|NodeJS|PhantomJS|Qunit)\.svg$'),
-    ('Moving ring segments that ReSharper draws over its analysis icon', r'^/resharper/SolutionAnalysis/Animation(Errors|Loading|NoErrors|Warnings)\d\.svg$'),
     ('Logos of Noesis, .NET Aspire, Odin and Unity', r'^/(expui/)?(icons/(Logo/(expui/)?Noesis|(expui/)?(service|runConfig)Aspire)|rider/(expui/)?templates/TemplateAspire|resharper/(expui/)?(Logo/Unity|PsiSymbols/UnityHint|UnityGutter/(UnityLogo|Odin)|UnityFileType/FileUnity|Toolbar/UnityToolbar(Connected|Disconnected)?|InsightUnity/Insight(Odin|Unity)))(@20x20)?\.svg$'),
     ('Logo of OpenAPI', r'^/(icons/oas/openapi|icons/expui/openApi|webreferences/openapi|expui/webReferences/openApi)\.svg$'),
-    ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]
 # Batches of drawings in order of priority: (title, pattern on path or "jar:" + plugin folder)
 TOPICS = [
+    ('Window buttons, check boxes and other controls', r'^/(themes/|linux/theme/|windows/|expui/windows/|com/intellij/ide/ui/laf/|icons/expUI/(light|dark)/)|^/icons/ide/(menuArrowSelected|nextStepInverted)\.svg$'),
+    ('Logos of IDEs and JetBrains products', r'^/(artwork|ideIcons|visualStudio|vscode|windsurf|cursor)/|/icons/products/|^/(idea|gateway|rider/rider)[-_]\w+\.svg$|/(dotUltimate|dotMemory|dotCover|dotTrace16|datagrip|pycharm|JetBrainsClient)|[Jj]unie|jetBrains(Gray)?\.svg$'),
+    ('Icons of GitHub Actions', r'^/icons/action/'),
+    ('Godot engine node types', r'/godot_editor/'),
+    ('Internal tools of the IDE developers', r'^/com/intellij/internal/'),
+    ('Logos of tools, languages and services', '|'.join(f'(?:{p})' for _, p in LOGOS)),
+    ('ReSharper: moving rings of the analysis icon', r'/SolutionAnalysis/Animation\w+\.svg$'),
+    ('Promotion, surveys, first steps and single icons', r'^/(expui/(survey|meetNewUi)|icons/onboarding)/|/promo/|Promo\.svg$'
+     r'|/question_?[bB]adge\.svg$|^/icons/(expui/)?(mew|devkit)\.svg$|^/(expui/fileTypes/(eclipse|jenkins)|vcs/vendors/github)\.svg$|^/intui/icons/bot-toolwindow|/gemma\.svg$|@\d+x\d+\.svg$'),
     ('Plugin JetBrains AI Assistant', r'jar:user:ml-llm'),
     ('Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before',
      r'jar:user:|/environment-night\.svg$|/[Tt]scnFile\.svg$|/toolWindowCSharpPromo@20x20\.svg$'),
@@ -183,6 +185,9 @@ TOPICS = [
     ('ReSharper: options, Visual Studio and product UI', r'/resharper/|jar:rider-theme'),
     ('Other platform icons', r'.'),
 ]
+
+# These come after all others, whatever their place above: large sets for few users
+LATE = ('Icons of GitHub Actions', 'Internal tools of the IDE developers', 'Godot engine node types')
 
 
 def die(msg):
@@ -241,7 +246,7 @@ def jars():
 
 def norm(path):
     """Comparable name: no folder, extension, size suffix, case or separators."""
-    n = re.sub(r'(@20x20)?\.svg$', '', path.rsplit('/', 1)[-1])
+    n = re.sub(r'(@\d+x\d+)?\.svg$', '', path.rsplit('/', 1)[-1])
     return re.sub(r'[^a-z0-9]', '', re.sub(r'_?(\d+x\d+|1[2346]|20)$', '', n).lower())
 
 
@@ -263,7 +268,7 @@ def scan():
         for n in z.namelist():
             if n.endswith('.json') and re.search(r'Icons?Mappings?\.json$', n):
                 walk(json.loads(z.read(n)), '')
-            if not n.endswith('.svg') or n.endswith(('_dark.svg', '_stroke.svg')) or '@' in n.replace('@20x20.svg', ''):
+            if not n.endswith('.svg') or n.endswith(('_dark.svg', '_stroke.svg')) or '@' in re.sub(r'@\d+x\d+\.svg$', '', n):
                 continue
             if '/' + n in icons:
                 continue
@@ -333,7 +338,7 @@ def build(a):
         join(x, y)
     same = {}
     for p, e in icons.items():
-        join(p, p.replace('@20x20', ''))
+        join(p, re.sub(r'@\d+x\d+(?=\.svg$)', '', p))
         join(p, p.replace('/expui/', '/', 1))
         join(p, p.replace('/newui/', '/', 1))
         join(p, same.setdefault(e['hash'], p))
@@ -364,15 +369,12 @@ def build(a):
 
     for g in groups.values():
         new = [p for p in g if p in icons and p not in mapped and p not in listed]
-        if a.append:                                     # left out on purpose, also if looked at before
+        if a.append:                                     # left out on purpose, also if looked at before; a twin is judged by its own path
             why = {p: next((t for t, r in LEFT_OUT if re.search(r, p)), None) for p in new}
-            if any(why.values()):
-                # a twin of a logo is a logo; other reasons, or a twin with an icon, count only for the paths themselves
-                twin = any(p in mapped for p in g) or not any(w and w.startswith('Logo') for w in why.values())
-                for p in new:
-                    left[why[p] or ('' if twin else next(filter(None, why.values())))] += 1
-                new = [p for p in new if twin and not why[p]]
-                del left['']
+            for p in new:
+                if why[p]:
+                    left[why[p]] += 1
+            new = [p for p in new if not why[p]]
         no = [p for p in new if p in checked]
         parts = collections.defaultdict(list)            # twins by table can still show different pictures
         for p in no:
@@ -423,7 +425,7 @@ def build(a):
                    if not (n := f.relative_to(RES / 'images').as_posix()[:-4]).startswith('theme/') and n not in used)
     first = lambda kind: max([int(x) for x in re.findall(rf'^## {kind}(\d+):', old, re.M)] or [0])
     no = first('D')
-    for i, (title, _) in enumerate(TOPICS):
+    for i, (title, _) in sorted(enumerate(TOPICS), key=lambda x: LATE.index(x[1][0]) if x[1][0] in LATE else -1):
         parts = chunks(draw[i], D_SIZE) if draw[i] else []
         for j, rows in enumerate(parts):
             no += 1

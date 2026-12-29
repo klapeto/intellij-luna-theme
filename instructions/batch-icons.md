@@ -60,6 +60,15 @@ option), and `<scratch>` a temporary directory outside the repository.
    skipped, for both repositories. Don't commit unless asked; each repository
    gets its own commit.
 
+## Logos and controls (D120 to D130)
+
+- **Logos** keep their own shape and colours, so that they are recognised at once. Only the
+  finish is Luna: gradient, outline and light. Don't combine or reinterpret them. They are new designs
+  like any other and are made in the sister first.
+- **Window buttons, check boxes and other controls:** nobody has tried yet whether the IDE
+  takes them from a theme. Map one, look at it in a running IDE, and only then do the rest.
+  All states of a control (normal, focused, disabled, selected) are drawn together.
+
 ## Mapping batches (A)
 
 The image must exist. If it doesn't yet, bring it from the sister first.
