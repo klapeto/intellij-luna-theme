@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/photo/aperture.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back4-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e6f7ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#3399ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <circle cx="7.5" cy="7.5" r="7" style="fill:#000000;stroke:#000000;stroke-width:0.00" />
+   <circle cx="7.5" cy="7.5" r="7" style="fill:none;stroke:#000000;stroke-width:0.80" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back4-art">
+   <circle cx="7.5" cy="7.5" r="7" style="fill:#b8b8cc;stroke:None;stroke-width:0.00" />
+   <path d="M10.60 7.50 L13.06 11.76 A7 7 0 0 1 6.59 14.44 L9.05 10.18 z" style="fill:#8f8fa8;stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.05 10.18 L6.59 14.44 A7 7 0 0 1 1.04 10.18 L5.95 10.18 z" style="fill:#adadc2;stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.95 10.18 L1.04 10.18 A7 7 0 0 1 1.94 3.24 L4.40 7.50 z" style="fill:#d1d1de;stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M4.40 7.50 L1.94 3.24 A7 7 0 0 1 8.41 0.56 L5.95 4.82 z" style="fill:#f2f2f7;stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.95 4.82 L8.41 0.56 A7 7 0 0 1 13.96 4.82 L9.05 4.82 z" style="fill:#d1d1de;stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.05 4.82 L13.96 4.82 A7 7 0 0 1 13.06 11.76 L10.60 7.50 z" style="fill:#adadc2;stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10.6 7.5 L9.05 10.18467875173176 L5.950000000000001 10.18467875173176 L4.4 7.5 L5.949999999999998 4.815321248268241 L9.05 4.815321248268241 z" style="fill:url(#back4-a);stroke:#40405c;stroke-width:0.6400000000000001;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="7.5" cy="7.5" r="7" style="fill:none;stroke:#33334d;stroke-width:0.80" />
+  </g>
+ </g>
+</svg>

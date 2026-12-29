@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2215 icons for 9845 IDE paths. The number of D designs is an upper limit: many
+Already done: 2230 icons for 9883 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -227,7 +227,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D130 (done) | Logos of tools, languages and services (8 of 8) | 58 | 82 |
 | D131 (done) | ReSharper: moving rings of the analysis icon | 32 | 32 |
 | D132 (done) | Promotion, surveys, first steps and single icons | 42 | 50 |
-| D133 | Icons of GitHub Actions (1 of 5) | 38 | 38 |
+| D133 (done) | Icons of GitHub Actions (1 of 5) | 38 | 38 |
 | D134 | Icons of GitHub Actions (2 of 5) | 39 | 39 |
 | D135 | Icons of GitHub Actions (3 of 5) | 38 | 38 |
 | D136 | Icons of GitHub Actions (4 of 5) | 39 | 39 |
@@ -5623,44 +5623,44 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D133: Icons of GitHub Actions (1 of 5)
 
-- [ ] `/icons/action/airplay.svg` (24×24)
-- [ ] `/icons/action/alert-circle.svg` (24×24)
-- [ ] `/icons/action/alert-octagon.svg` (24×24)
-- [ ] `/icons/action/alert-triangle.svg` (24×24)
-- [ ] `/icons/action/align-center.svg` (24×24)
-- [ ] `/icons/action/align-justify.svg` (24×24)
-- [ ] `/icons/action/align-left.svg` (24×24)
-- [ ] `/icons/action/align-right.svg` (24×24)
-- [ ] `/icons/action/anchor.svg` (24×24); sister: actions/draw/anchor
-- [ ] `/icons/action/aperture.svg` (24×24)
-- [ ] `/icons/action/arrow-down-circle.svg` (24×24)
-- [ ] `/icons/action/arrow-down-left.svg` (24×24)
-- [ ] `/icons/action/arrow-left-circle.svg` (24×24)
-- [ ] `/icons/action/arrow-right-circle.svg` (24×24)
-- [ ] `/icons/action/arrow-up-circle.svg` (24×24)
-- [ ] `/icons/action/arrow-up-left.svg` (24×24)
-- [ ] `/icons/action/arrow-up-right.svg` (24×24)
-- [ ] `/icons/action/at-sign.svg` (24×24)
-- [ ] `/icons/action/award.svg` (24×24)
-- [ ] `/icons/action/bar-chart-2.svg` (24×24)
-- [ ] `/icons/action/bar-chart.svg` (24×24)
-- [ ] `/icons/action/battery-charging.svg` (24×24)
-- [ ] `/icons/action/bell-off.svg` (24×24)
-- [ ] `/icons/action/bell.svg` (24×24)
-- [ ] `/icons/action/bluetooth.svg` (24×24); sister: devices/bluetooth
-- [ ] `/icons/action/book-open.svg` (24×24)
-- [ ] `/icons/action/box.svg` (24×24); sister: actions/draw/box
-- [ ] `/icons/action/briefcase.svg` (24×24)
-- [ ] `/icons/action/camera-off.svg` (24×24); sister: status/camera/camera-off
-- [ ] `/icons/action/check-circle.svg` (24×24)
-- [ ] `/icons/action/check-square.svg` (24×24)
-- [ ] `/icons/action/chevrons-down.svg` (24×24)
-- [ ] `/icons/action/chevrons-left.svg` (24×24)
-- [ ] `/icons/action/chevrons-right.svg` (24×24)
-- [ ] `/icons/action/chevrons-up.svg` (24×24)
-- [ ] `/icons/action/chrome.svg` (24×24)
-- [ ] `/icons/action/circle.svg` (24×24)
-- [ ] `/icons/action/clipboard.svg` (24×24)
+- [x] `/icons/action/airplay.svg` (24×24)
+- [x] `/icons/action/alert-circle.svg` (24×24)
+- [x] `/icons/action/alert-octagon.svg` (24×24)
+- [x] `/icons/action/alert-triangle.svg` (24×24)
+- [x] `/icons/action/align-center.svg` (24×24)
+- [x] `/icons/action/align-justify.svg` (24×24)
+- [x] `/icons/action/align-left.svg` (24×24)
+- [x] `/icons/action/align-right.svg` (24×24)
+- [x] `/icons/action/anchor.svg` (24×24); sister: actions/draw/anchor
+- [x] `/icons/action/aperture.svg` (24×24)
+- [x] `/icons/action/arrow-down-circle.svg` (24×24)
+- [x] `/icons/action/arrow-down-left.svg` (24×24)
+- [x] `/icons/action/arrow-left-circle.svg` (24×24)
+- [x] `/icons/action/arrow-right-circle.svg` (24×24)
+- [x] `/icons/action/arrow-up-circle.svg` (24×24)
+- [x] `/icons/action/arrow-up-left.svg` (24×24)
+- [x] `/icons/action/arrow-up-right.svg` (24×24)
+- [x] `/icons/action/at-sign.svg` (24×24)
+- [x] `/icons/action/award.svg` (24×24)
+- [x] `/icons/action/bar-chart-2.svg` (24×24)
+- [x] `/icons/action/bar-chart.svg` (24×24)
+- [x] `/icons/action/battery-charging.svg` (24×24)
+- [x] `/icons/action/bell-off.svg` (24×24)
+- [x] `/icons/action/bell.svg` (24×24)
+- [x] `/icons/action/bluetooth.svg` (24×24); sister: devices/bluetooth
+- [x] `/icons/action/book-open.svg` (24×24)
+- [x] `/icons/action/box.svg` (24×24); sister: actions/draw/box
+- [x] `/icons/action/briefcase.svg` (24×24)
+- [x] `/icons/action/camera-off.svg` (24×24); sister: status/camera/camera-off
+- [x] `/icons/action/check-circle.svg` (24×24)
+- [x] `/icons/action/check-square.svg` (24×24)
+- [x] `/icons/action/chevrons-down.svg` (24×24)
+- [x] `/icons/action/chevrons-left.svg` (24×24)
+- [x] `/icons/action/chevrons-right.svg` (24×24)
+- [x] `/icons/action/chevrons-up.svg` (24×24)
+- [x] `/icons/action/chrome.svg` (24×24)
+- [x] `/icons/action/circle.svg` (24×24)
+- [x] `/icons/action/clipboard.svg` (24×24)
 
 ## D134: Icons of GitHub Actions (2 of 5)
 

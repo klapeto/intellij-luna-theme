@@ -285,6 +285,57 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D133, icons of GitHub Actions (1 of 5): 15 icons, 38 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D133", a batch
+- **New designs, 10,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/award`, `bell`, `bell-off`, `book-open`, `briefcase`, `actions/photo/aperture`, `actions/text/at-sign`, `actions/graphs/bars-ascending`, `actions/navigation/arrow-double-up`, `arrow-double-down`.
+- **Existing sister icons brought here, 5:** `actions/draw/anchor`, `draw-circle`, `status/camera/camera-off`, and `devices/bluetooth`, `status/battery/battery-080-charging`, which have no `.16.svg` there and were fitted here from the master.
+- **Choices:** `alert-octagon` is the red `critical` sign, because yellow is taken by `alert-circle` and `alert-triangle`. `airplay` is the monitor that shares its picture.
+- **Shadows:** outer shadow, but none for `at-sign`. Internal shadow under the sign of `bell-off`.
+- **Mapped:**
+  - `actions/alignment/align-horizontal-center`: `/icons/action/align-center.svg`
+  - `actions/alignment/align-horizontal-left`: `/icons/action/align-left.svg`
+  - `actions/alignment/align-horizontal-right`: `/icons/action/align-right.svg`
+  - `actions/draw/anchor`: `/icons/action/anchor.svg`
+  - `actions/draw/draw-circle`: `/icons/action/circle.svg`
+  - `actions/edit/paste`: `/icons/action/clipboard.svg`
+  - `actions/graphs/bars-ascending`: `/icons/action/bar-chart.svg`
+  - `actions/graphs/office-chart-bar`: `/icons/action/bar-chart-2.svg`
+  - `actions/layout/checkbox`: `/icons/action/check-square.svg`
+  - `actions/navigation/arrow-double-down`: `/icons/action/chevrons-down.svg`
+  - `actions/navigation/arrow-double-left`: `/icons/action/chevrons-left.svg`
+  - `actions/navigation/arrow-double-right`: `/icons/action/chevrons-right.svg`
+  - `actions/navigation/arrow-double-up`: `/icons/action/chevrons-up.svg`
+  - `actions/navigation/down-left`: `/icons/action/arrow-down-left.svg`
+  - `actions/navigation/move-back`: `/icons/action/arrow-left-circle.svg`
+  - `actions/navigation/move-down`: `/icons/action/arrow-down-circle.svg`
+  - `actions/navigation/move-forward`: `/icons/action/arrow-right-circle.svg`
+  - `actions/navigation/move-up`: `/icons/action/arrow-up-circle.svg`
+  - `actions/navigation/up-left`: `/icons/action/arrow-up-left.svg`
+  - `actions/navigation/up-right`: `/icons/action/arrow-up-right.svg`
+  - `actions/photo/aperture`: `/icons/action/aperture.svg`
+  - `actions/symbols/warning`: `/icons/action/alert-triangle.svg`
+  - `actions/text/at-sign`: `/icons/action/at-sign.svg`
+  - `actions/text/format-justify-fill`: `/icons/action/align-justify.svg`
+  - `apps/google-chrome`: `/icons/action/chrome.svg`
+  - `devices/bluetooth`: `/icons/action/bluetooth.svg`
+  - `devices/monitor-share`: `/icons/action/airplay.svg`
+  - `emblems/checkmark`: `/icons/action/check-circle.svg`
+  - `emblems/critical`: `/icons/action/alert-octagon.svg`
+  - `emblems/important`: `/icons/action/alert-circle.svg`
+  - `objects/award`: `/icons/action/award.svg`
+  - `objects/bell`: `/icons/action/bell.svg`
+  - `objects/bell-off`: `/icons/action/bell-off.svg`
+  - `objects/book-open`: `/icons/action/book-open.svg`
+  - `objects/briefcase`: `/icons/action/briefcase.svg`
+  - `objects/cube`: `/icons/action/box.svg`
+  - `status/battery/battery-080-charging`: `/icons/action/battery-charging.svg`
+  - `status/camera/camera-off`: `/icons/action/camera-off.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 38 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D132, promotion, surveys, first steps and single icons: 19 icons, 50 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
