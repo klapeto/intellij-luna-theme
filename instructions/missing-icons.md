@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D136 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D137 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2295 icons for 9999 IDE paths. The number of D designs is an upper limit: many
+Already done: 2319 icons for 10039 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -231,7 +231,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D134 (done) | Icons of GitHub Actions (2 of 5) | 39 | 39 |
 | D135 (done) | Icons of GitHub Actions (3 of 5) | 38 | 38 |
 | D136 (done) | Icons of GitHub Actions (4 of 5) | 39 | 39 |
-| D137 | Icons of GitHub Actions (5 of 5) | 40 | 40 |
+| D137 (done) | Icons of GitHub Actions (5 of 5) | 40 | 40 |
 | D138 | Internal tools of the IDE developers | 14 | 14 |
 | D139 | Godot engine node types (1 of 18) | 44 | 47 |
 | D140 | Godot engine node types (2 of 18) | 45 | 45 |
@@ -5789,46 +5789,46 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D137: Icons of GitHub Actions (5 of 5)
 
-- [ ] `/icons/action/sunrise.svg` (24×24)
-- [ ] `/icons/action/sunset.svg` (24×24)
-- [ ] `/icons/action/thermometer.svg` (24×24)
-- [ ] `/icons/action/thumbs-down.svg` (24×24)
-- [ ] `/icons/action/thumbs-up.svg` (24×24)
-- [ ] `/icons/action/toggle-left.svg` (24×24)
-- [ ] `/icons/action/toggle-right.svg` (24×24)
-- [ ] `/icons/action/tool.svg` (24×24)
-- [ ] `/icons/action/trash-2.svg` (24×24)
-- [ ] `/icons/action/trash.svg` (24×24)
-- [ ] `/icons/action/trello.svg` (24×24)
-- [ ] `/icons/action/trending-down.svg` (24×24)
-- [ ] `/icons/action/trending-up.svg` (24×24)
-- [ ] `/icons/action/triangle.svg` (24×24)
-- [ ] `/icons/action/truck.svg` (24×24)
-- [ ] `/icons/action/twitch.svg` (24×24)
-- [ ] `/icons/action/twitter.svg` (24×24)
-- [ ] `/icons/action/umbrella.svg` (24×24)
-- [ ] `/icons/action/underline.svg` (24×24); sister: actions/text/underline
-- [ ] `/icons/action/upload-cloud.svg` (24×24)
-- [ ] `/icons/action/user-check.svg` (24×24)
-- [ ] `/icons/action/user-minus.svg` (24×24)
-- [ ] `/icons/action/user-plus.svg` (24×24)
-- [ ] `/icons/action/user-x.svg` (24×24)
-- [ ] `/icons/action/video-off.svg` (24×24); sister: status/media/video-off
-- [ ] `/icons/action/voicemail.svg` (24×24)
-- [ ] `/icons/action/volume-1.svg` (24×24)
-- [ ] `/icons/action/volume-2.svg` (24×24)
-- [ ] `/icons/action/volume-x.svg` (24×24)
-- [ ] `/icons/action/wifi-off.svg` (24×24)
-- [ ] `/icons/action/wifi.svg` (24×24)
-- [ ] `/icons/action/wind.svg` (24×24)
-- [ ] `/icons/action/x-circle.svg` (24×24)
-- [ ] `/icons/action/x-octagon.svg` (24×24)
-- [ ] `/icons/action/x-square.svg` (24×24)
-- [ ] `/icons/action/x.svg` (24×24)
-- [ ] `/icons/action/youtube.svg` (24×24)
-- [ ] `/icons/action/zap-off.svg` (24×24)
-- [ ] `/icons/action/zap.svg` (24×24)
-- [ ] `/icons/action/command.svg` (other picture; from the A batches)
+- [x] `/icons/action/sunrise.svg` (24×24)
+- [x] `/icons/action/sunset.svg` (24×24)
+- [x] `/icons/action/thermometer.svg` (24×24)
+- [x] `/icons/action/thumbs-down.svg` (24×24)
+- [x] `/icons/action/thumbs-up.svg` (24×24)
+- [x] `/icons/action/toggle-left.svg` (24×24)
+- [x] `/icons/action/toggle-right.svg` (24×24)
+- [x] `/icons/action/tool.svg` (24×24)
+- [x] `/icons/action/trash-2.svg` (24×24)
+- [x] `/icons/action/trash.svg` (24×24)
+- [x] `/icons/action/trello.svg` (24×24)
+- [x] `/icons/action/trending-down.svg` (24×24)
+- [x] `/icons/action/trending-up.svg` (24×24)
+- [x] `/icons/action/triangle.svg` (24×24)
+- [x] `/icons/action/truck.svg` (24×24)
+- [x] `/icons/action/twitch.svg` (24×24)
+- [x] `/icons/action/twitter.svg` (24×24)
+- [x] `/icons/action/umbrella.svg` (24×24)
+- [x] `/icons/action/underline.svg` (24×24); sister: actions/text/underline
+- [x] `/icons/action/upload-cloud.svg` (24×24)
+- [x] `/icons/action/user-check.svg` (24×24)
+- [x] `/icons/action/user-minus.svg` (24×24)
+- [x] `/icons/action/user-plus.svg` (24×24)
+- [x] `/icons/action/user-x.svg` (24×24)
+- [x] `/icons/action/video-off.svg` (24×24); sister: status/media/video-off
+- [x] `/icons/action/voicemail.svg` (24×24)
+- [x] `/icons/action/volume-1.svg` (24×24)
+- [x] `/icons/action/volume-2.svg` (24×24)
+- [x] `/icons/action/volume-x.svg` (24×24)
+- [x] `/icons/action/wifi-off.svg` (24×24)
+- [x] `/icons/action/wifi.svg` (24×24)
+- [x] `/icons/action/wind.svg` (24×24)
+- [x] `/icons/action/x-circle.svg` (24×24)
+- [x] `/icons/action/x-octagon.svg` (24×24)
+- [x] `/icons/action/x-square.svg` (24×24)
+- [x] `/icons/action/x.svg` (24×24)
+- [x] `/icons/action/youtube.svg` (24×24)
+- [x] `/icons/action/zap-off.svg` (24×24)
+- [x] `/icons/action/zap.svg` (24×24)
+- [x] `/icons/action/command.svg` (other picture; from the A batches)
 
 ## D138: Internal tools of the IDE developers
 

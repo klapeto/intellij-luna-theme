@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/umbrella.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1458" y="-0.1482" width="1.2915" height="1.2965">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+  <linearGradient id="back15-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9999;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b30000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M7.5 7.5 V12.5 C7.5 14.8 11 14.8 11 12.6" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M.5 8 A7 7 0 0 1 14.5 8 Q12.2 6.3 10 8 Q7.5 6.3 5 8 Q2.8 6.3 .5 8 z" style="fill:#000000;stroke:#000000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="7" y="0" width="1" height="1" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-art">
+   <path d="M7.5 7.5 V12.5 C7.5 14.8 11 14.8 11 12.6" style="fill:none;stroke:#804000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M.5 8 A7 7 0 0 1 14.5 8 Q12.2 6.3 10 8 Q7.5 6.3 5 8 Q2.8 6.3 .5 8 z" style="fill:url(#back15-a);stroke:#800000;stroke-width:0.8;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="7" y="0" width="1" height="1" style="fill:#804000" />
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/status/weather-sunset.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1464" y="-0.1476" width="1.2928" height="1.2952">
+   <feGaussianBlur stdDeviation="0.9149" />
+  </filter>
+  <radialGradient id="back17-s" gradientUnits="userSpaceOnUse" cx="7" cy="10" r="4.5">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset=".5" stop-color="#ffdd33" />
+   <stop offset="1" stop-color="#ff9900" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M2.8236560772320667 12.470964453001942 L0.6671503256831652 11.039705603375548 L3.1346251065185005 10.258304837418043 z" style="fill:#000000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M3.399229203265371 9.703550812090885 L2.4536594588277225 7.294211315568761 L4.923089536480402 8.069410672303299 z" style="fill:#000000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10.076910463519596 8.069410672303297 L12.546340541172277 7.294211315568762 L11.60077079673463 9.703550812090887 z" style="fill:#000000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M11.865374893481498 10.258304837418041 L14.332849674316835 11.039705603375545 L12.176343922767934 12.47096445300194 z" style="fill:#000000;stroke:#000000;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M3.6 12 A3.9 3.9 0 0 1 11.4 12 z" style="fill:#000000;stroke:#000000;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0" y="12" width="15" height="1" style="fill:#000000" />
+   <rect x="2" y="14" width="11" height="1" style="fill:#000000" />
+   <path d="M7.5 6.8 L11 3.2 H8.8 V.2 H6.2 V3.2 H4 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back17-art">
+   <path d="M2.8236560772320667 12.470964453001942 L0.6671503256831652 11.039705603375548 L3.1346251065185005 10.258304837418043 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M3.399229203265371 9.703550812090885 L2.4536594588277225 7.294211315568761 L4.923089536480402 8.069410672303299 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10.076910463519596 8.069410672303297 L12.546340541172277 7.294211315568762 L11.60077079673463 9.703550812090887 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M11.865374893481498 10.258304837418041 L14.332849674316835 11.039705603375545 L12.176343922767934 12.47096445300194 z" style="fill:#ffcc00;stroke:#ff794b;stroke-width:0.4;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M3.6 12 A3.9 3.9 0 0 1 11.4 12 z" style="fill:url(#back17-s);stroke:#ff794b;stroke-width:0.7;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="0" y="12" width="15" height="1" style="fill:#003399" />
+   <rect x="2" y="14" width="11" height="1" style="fill:#3399ff" />
+   <path d="M7.5 6.8 L11 3.2 H8.8 V.2 H6.2 V3.2 H4 z" style="fill:#0066cc;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

@@ -285,6 +285,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D137, icons of GitHub Actions (5 of 5): 24 icons, 40 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D137", a batch
+- **New designs, 16,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apps/twitch`, `twitter`, `youtube`, `status/weather-sunrise`, `weather-sunset`, `weather-wind`, `objects/truck`, `umbrella`, `lightning-off`, `actions/graphs/trend-up`, `trend-down`, `actions/layout/toggle-switch-off`, `actions/symbols/error-octagon`, `error-square`, `command-key`, `actions/user/user-remove`.
+- **Existing sister icons brought here, 8:** `status/temperature/temperature-warm`, `status/wireless/network-wireless-off`, `network-mobile-100`, `actions/draw/draw-triangle3`, `actions/user/list-remove-user`, and three that have no `.16.svg` there and were fitted here from the master: `actions/text/underline`, `actions/call/call-voicemail`, `status/audio/sound-muted` (there `devices/no-sound`).
+- **Choices:** the thumbs are the heart and the broken heart, as for the IDE's own like and dislike. `tool` is the hammer and wrench. `wifi` is the bars of the signal, as the sister does for wireless networks. `trash` and `trash-2` are the same bin.
+- **Shadows:** outer shadow, but none for the line icons `command-key` and `weather-wind` and the letter `underline`. Internal shadows as in the sister: black under the signs of `lightning-off`, `user-remove` and `list-remove-user`.
+- **Mapped:**
+  - `actions/call/call-voicemail`: `/icons/action/voicemail.svg`
+  - `actions/draw/draw-triangle3`: `/icons/action/triangle.svg`
+  - `actions/favourites/dislike`: `/icons/action/thumbs-down.svg`
+  - `actions/favourites/like-liked`: `/icons/action/thumbs-up.svg`
+  - `actions/graphs/trend-down`: `/icons/action/trending-down.svg`
+  - `actions/graphs/trend-up`: `/icons/action/trending-up.svg`
+  - `actions/layout/toggle-switch`: `/icons/action/toggle-right.svg`
+  - `actions/layout/toggle-switch-off`: `/icons/action/toggle-left.svg`
+  - `actions/network/upload`: `/icons/action/upload-cloud.svg`
+  - `actions/symbols/command-key`: `/icons/action/command.svg`
+  - `actions/symbols/error`: `/icons/action/x-circle.svg`
+  - `actions/symbols/error-octagon`: `/icons/action/x-octagon.svg`
+  - `actions/symbols/error-square`: `/icons/action/x-square.svg`
+  - `actions/symbols/remove`: `/icons/action/x.svg`
+  - `actions/text/underline`: `/icons/action/underline.svg`
+  - `actions/user/list-add-user`: `/icons/action/user-plus.svg`
+  - `actions/user/list-remove-user`: `/icons/action/user-minus.svg`
+  - `actions/user/user-remove`: `/icons/action/user-x.svg`
+  - `apps/trello`: `/icons/action/trello.svg`
+  - `apps/twitch`: `/icons/action/twitch.svg`
+  - `apps/twitter`: `/icons/action/twitter.svg`
+  - `apps/youtube`: `/icons/action/youtube.svg`
+  - `objects/lightning`: `/icons/action/zap.svg`
+  - `objects/lightning-off`: `/icons/action/zap-off.svg`
+  - `objects/tools`: `/icons/action/tool.svg`
+  - `objects/truck`: `/icons/action/truck.svg`
+  - `objects/umbrella`: `/icons/action/umbrella.svg`
+  - `places/trash-empty`: `/icons/action/trash-2.svg`, `/icons/action/trash.svg`
+  - `preferences/sound`: `/icons/action/volume-2.svg`
+  - `status/audio/sound-medium`: `/icons/action/volume-1.svg`
+  - `status/audio/sound-muted`: `/icons/action/volume-x.svg`
+  - `status/camera/camera-video-off`: `/icons/action/video-off.svg`
+  - `status/temperature/temperature-warm`: `/icons/action/thermometer.svg`
+  - `status/user/user-online`: `/icons/action/user-check.svg`
+  - `status/weather-sunrise`: `/icons/action/sunrise.svg`
+  - `status/weather-sunset`: `/icons/action/sunset.svg`
+  - `status/weather-wind`: `/icons/action/wind.svg`
+  - `status/wireless/network-mobile-100`: `/icons/action/wifi.svg`
+  - `status/wireless/network-wireless-off`: `/icons/action/wifi-off.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 40 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D136, icons of GitHub Actions (4 of 5): 19 icons, 39 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
