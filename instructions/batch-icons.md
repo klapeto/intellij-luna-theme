@@ -70,7 +70,8 @@ option), and `<scratch>` a temporary directory outside the repository.
   "IntelliJ" and is light, so the `darcula` and `themes/expUI` paths are never asked for. They keep the
   IDE's size, not 16 px: a 14 px box at (3, 2) on a 19 × 19 canvas, no outer shadow, in `images/theme/`.
 - **Window buttons:** not tried yet. Map one and have the maintainer look at it in a running IDE first.
-- **All controls:** compare the canvas with the IDE's own file; the tree arrows are 9 × 11 and 11 × 9.
+- **All controls:** compare the canvas with the IDE's own file; the tree arrows are 9 × 11 and 11 × 9
+  (our plus and minus boxes are both 11 × 11, so that they stay in place when a node opens).
   All states of a control (normal, focused, disabled, selected) are drawn together.
 
 ## Mapping batches (A)

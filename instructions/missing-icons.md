@@ -20,13 +20,13 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
-| **D120**: window buttons, check boxes and other controls. Check boxes and radio buttons are done; try a window button in a running IDE first | 62 | 62 | 133 |
+| **D120**: window buttons, check boxes and other controls. Check boxes, radio buttons, tree boxes and menu marks are done; try a window button in a running IDE first | 62 | 62 | 133 |
 | **D121 to D130**: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1812 icons for 9066 IDE paths. The number of D designs is an upper limit: many
+Already done: 1819 icons for 9074 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it

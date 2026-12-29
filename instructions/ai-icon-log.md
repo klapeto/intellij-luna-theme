@@ -285,6 +285,18 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D120, tree boxes, menu ticks and menu arrows: 7 controls, 11 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do the tree arrows"
+- **New, all in `images/theme/`:** `tree-plus`, `tree-minus`; `menu-check`, `menu-check-selected`, `menu-check-disabled`; `menu-arrow`, `menu-arrow-selected`.
+- **Not made in the sister:** controls in the IDE's own sizes, like the check boxes. The tree boxes follow the sister's `tree-node-expand` and `tree-node-collapse`; the ticks and arrows are plain one-colour marks as in XP menus.
+- **Size:** tree boxes 9 px on an 11 px canvas, ticks on 16 px, arrows on 12 px. Edges on whole pixels, no shadow.
+- **Mapped:** `treeCollapsed`, `treeExpanded` and their `Selected` versions (the same boxes, they stay readable on blue), `checkmarkSelected`, `checkmarkDisabled` under `/com/intellij/ide/ui/laf/icons/intellij/`; `menuArrowSelected` and `nextStepInverted` under `/icons/ide/`.
+- **Mapping changed:** `checkmark` from `emblems/checkmark`, `menuArrow` and `nextStep` from `actions/navigation/pan-end`, so that all states of a mark match.
+- **Verification:** compared with the IDE's own at real size on white and on the selection blue; drawn with the SVG engine of the installed Rider; the built plugin contains the files and mappings; no other mapping changed.
+- **Open issues:** not seen in a running IDE yet. Of D120 the window buttons remain, after their test.
+
 ### 2026-12-29 — D120, check boxes and radio buttons, and a test for the window buttons: 15 controls, 15 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
