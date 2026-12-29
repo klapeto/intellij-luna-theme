@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1759 icons for 8521 IDE paths. The number of D designs is an upper limit: many
+Already done: 1760 icons for 8525 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -252,7 +252,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D112 (done) | Android Studio: Gemini (1 of 2) | 28 | 31 |
 | D113 (done) | Android Studio: Gemini (2 of 2) | 28 | 30 |
 | D114 (done) | Android Studio: other icons | 18 | 20 |
-| D115 | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
+| D115 (done) | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
 | D116 | Android Studio: from A10 to A12 | 9 | 12 |
 | A10 (done) | Known twins (1 of 1) | 0 | 55 |
 | A11 (done) | Same name, to be checked (1 of 2) | 0 | 65 |
@@ -4665,10 +4665,10 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D115: Go, Rust, Kotlin, Groovy and other languages
 
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/convertJavaToKotlin.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/fieldValueKotlin.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/fieldVariableKotlin.svg`
-- [ ] `/org/jetbrains/kotlin/idea/icons/expui/functionKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/convertJavaToKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/fieldValueKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/fieldVariableKotlin.svg`
+- [x] `/org/jetbrains/kotlin/idea/icons/expui/functionKotlin.svg`
 
 ## D116: Android Studio: from A10 to A12
 

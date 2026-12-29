@@ -31,6 +31,21 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D115, Kotlin: 1 icon, 4 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D115"
+- **New design, 1:** made in KDE-plasma-luna first, see its log of the same day, then brought here from its `.16.svg`: `mime/kotlin-convert`.
+- **Based on:** the SVG names its source.
+- **Shadows:** internal shadow to the lower right under the arrow, as the squared page gradient. It lies below the Kotlin symbol, which it would otherwise give a pale edge.
+- **Choices:** the function and the fields of Kotlin look like those of the other languages, without a Kotlin badge, as the classes already do.
+- **Mapped:**
+  - `actions/code/function`: `/org/jetbrains/kotlin/idea/icons/expui/functionKotlin.svg`
+  - `actions/code/variable`: `/org/jetbrains/kotlin/idea/icons/expui/fieldValueKotlin.svg`, `/org/jetbrains/kotlin/idea/icons/expui/fieldVariableKotlin.svg`
+  - `mime/kotlin-convert`: `/org/jetbrains/kotlin/idea/icons/expui/convertJavaToKotlin.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new design; compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D114, Android Studio other icons: 9 icons, 20 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
