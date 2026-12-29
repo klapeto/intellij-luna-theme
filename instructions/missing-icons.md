@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D140 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D141 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2385 icons for 10145 IDE paths. The number of D designs is an upper limit: many
+Already done: 2413 icons for 10191 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -235,7 +235,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D138 (done) | Internal tools of the IDE developers | 14 | 14 |
 | D139 (done) | Godot engine node types (1 of 18) | 44 | 47 |
 | D140 (done) | Godot engine node types (2 of 18) | 45 | 45 |
-| D141 | Godot engine node types (3 of 18) | 44 | 46 |
+| D141 (done) | Godot engine node types (3 of 18) | 44 | 46 |
 | D142 | Godot engine node types (4 of 18) | 45 | 48 |
 | D143 | Godot engine node types (5 of 18) | 45 | 47 |
 | D144 | Godot engine node types (6 of 18) | 44 | 45 |
@@ -5944,50 +5944,50 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D141: Godot engine node types (3 of 18)
 
-- [ ] `/icons/godot_editor/CapsuleMesh.svg`
-- [ ] `/icons/godot_editor/CapsuleShape2D.svg`
-- [ ] `/icons/godot_editor/CapsuleShape3D.svg`
-- [ ] `/icons/godot_editor/CenterContainer.svg`
-- [ ] `/icons/godot_editor/CenterView.svg`
-- [ ] `/icons/godot_editor/CharacterBody2D.svg`
-- [ ] `/icons/godot_editor/CharacterBody3D.svg`
-- [ ] `/icons/godot_editor/CheckButton.svg`
-- [ ] `/icons/godot_editor/CircleShape2D.svg`
-- [ ] `/icons/godot_editor/ClassList.svg`
-- [ ] `/icons/godot_editor/ClippedCamera3D.svg`
-- [ ] `/icons/godot_editor/CodeEdit.svg`
-- [ ] `/icons/godot_editor/CodeFoldDownArrow.svg` (12×12)
-- [ ] `/icons/godot_editor/CodeFoldedRightArrow.svg` (12×12)
-- [ ] `/icons/godot_editor/CodeHighlighter.svg`
-- [ ] `/icons/godot_editor/CodeRegionFoldDownArrow.svg` (12×12)
-- [ ] `/icons/godot_editor/CodeRegionFoldedRightArrow.svg` (12×12)
-- [ ] `/icons/godot_editor/CollisionPolygon2D.svg`
-- [ ] `/icons/godot_editor/CollisionPolygon3D.svg`
-- [ ] `/icons/godot_editor/CollisionShape2D.svg`
-- [ ] `/icons/godot_editor/CollisionShape3D.svg`
-- [ ] `/icons/godot_editor/Color.svg` (16×12)
-- [ ] `/icons/godot_editor/ColorPick.svg`
-- [ ] `/icons/godot_editor/ColorPickerBarArrow.svg` (16×20)
-- [ ] `/icons/godot_editor/ColorPickerButton.svg`
-- [ ] `/icons/godot_editor/ColorRamp.svg`
-- [ ] `/icons/godot_editor/ColorRect.svg`
-- [ ] `/icons/godot_editor/ColorTrackVu.svg` (16×24)
-- [ ] `/icons/godot_editor/CombineLines.svg`
-- [ ] `/icons/godot_editor/CompressedTexture2D.svg`
-- [ ] `/icons/godot_editor/CompressedTexture3D.svg`
-- [ ] `/icons/godot_editor/ConcavePolygonShape2D.svg`
-- [ ] `/icons/godot_editor/ConcavePolygonShape3D.svg`
-- [ ] `/icons/godot_editor/ConeTwistJoint3D.svg`
-- [ ] `/icons/godot_editor/ConfirmationDialog.svg`
-- [ ] `/icons/godot_editor/Container.svg`
-- [ ] `/icons/godot_editor/ContainerLayout.svg`
-- [ ] `/icons/godot_editor/Control.svg`
-- [ ] `/icons/godot_editor/ControlAlignBottomCenter.svg`; also: `/icons/godot_editor/ControlAlignCenterBottom.svg`
-- [ ] `/icons/godot_editor/ControlAlignBottomLeft.svg`
-- [ ] `/icons/godot_editor/ControlAlignBottomRight.svg`
-- [ ] `/icons/godot_editor/ControlAlignBottomWide.svg`
-- [ ] `/icons/godot_editor/ControlAlignCenter.svg`
-- [ ] `/icons/godot_editor/ControlAlignCenterLeft.svg`; also: `/icons/godot_editor/ControlAlignLeftCenter.svg`
+- [x] `/icons/godot_editor/CapsuleMesh.svg`
+- [x] `/icons/godot_editor/CapsuleShape2D.svg`
+- [x] `/icons/godot_editor/CapsuleShape3D.svg`
+- [x] `/icons/godot_editor/CenterContainer.svg`
+- [x] `/icons/godot_editor/CenterView.svg`
+- [x] `/icons/godot_editor/CharacterBody2D.svg`
+- [x] `/icons/godot_editor/CharacterBody3D.svg`
+- [x] `/icons/godot_editor/CheckButton.svg`
+- [x] `/icons/godot_editor/CircleShape2D.svg`
+- [x] `/icons/godot_editor/ClassList.svg`
+- [x] `/icons/godot_editor/ClippedCamera3D.svg`
+- [x] `/icons/godot_editor/CodeEdit.svg`
+- [x] `/icons/godot_editor/CodeFoldDownArrow.svg` (12×12)
+- [x] `/icons/godot_editor/CodeFoldedRightArrow.svg` (12×12)
+- [x] `/icons/godot_editor/CodeHighlighter.svg`
+- [x] `/icons/godot_editor/CodeRegionFoldDownArrow.svg` (12×12)
+- [x] `/icons/godot_editor/CodeRegionFoldedRightArrow.svg` (12×12)
+- [x] `/icons/godot_editor/CollisionPolygon2D.svg`
+- [x] `/icons/godot_editor/CollisionPolygon3D.svg`
+- [x] `/icons/godot_editor/CollisionShape2D.svg`
+- [x] `/icons/godot_editor/CollisionShape3D.svg`
+- [x] `/icons/godot_editor/Color.svg` (16×12)
+- [x] `/icons/godot_editor/ColorPick.svg`
+- [x] `/icons/godot_editor/ColorPickerBarArrow.svg` (16×20)
+- [x] `/icons/godot_editor/ColorPickerButton.svg`
+- [x] `/icons/godot_editor/ColorRamp.svg`
+- [x] `/icons/godot_editor/ColorRect.svg`
+- [x] `/icons/godot_editor/ColorTrackVu.svg` (16×24)
+- [x] `/icons/godot_editor/CombineLines.svg`
+- [x] `/icons/godot_editor/CompressedTexture2D.svg`
+- [x] `/icons/godot_editor/CompressedTexture3D.svg`
+- [x] `/icons/godot_editor/ConcavePolygonShape2D.svg`
+- [x] `/icons/godot_editor/ConcavePolygonShape3D.svg`
+- [x] `/icons/godot_editor/ConeTwistJoint3D.svg`
+- [x] `/icons/godot_editor/ConfirmationDialog.svg`
+- [x] `/icons/godot_editor/Container.svg`
+- [x] `/icons/godot_editor/ContainerLayout.svg`
+- [x] `/icons/godot_editor/Control.svg`
+- [x] `/icons/godot_editor/ControlAlignBottomCenter.svg`; also: `/icons/godot_editor/ControlAlignCenterBottom.svg`
+- [x] `/icons/godot_editor/ControlAlignBottomLeft.svg`
+- [x] `/icons/godot_editor/ControlAlignBottomRight.svg`
+- [x] `/icons/godot_editor/ControlAlignBottomWide.svg`
+- [x] `/icons/godot_editor/ControlAlignCenter.svg`
+- [x] `/icons/godot_editor/ControlAlignCenterLeft.svg`; also: `/icons/godot_editor/ControlAlignLeftCenter.svg`
 
 ## D142: Godot engine node types (4 of 18)
 

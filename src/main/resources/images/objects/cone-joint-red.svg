@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/cone-joint-red.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1464" y="-0.1476" width="1.2928" height="1.2952">
+   <feGaussianBlur stdDeviation="0.9226" />
+  </filter>
+  <linearGradient id="back28-c" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ff9980;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#990000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M23 1.4 L44.8 35.4 C44.8 41 34 44.6 23 44.6 S1.2 41 1.2 35.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back28-art">
+   <g transform="scale(0.32609)">
+    <path d="M23 1.4 L44.8 35.4 C44.8 41 34 44.6 23 44.6 S1.2 41 1.2 35.4 z" style="fill:url(#back28-c);stroke:#800000;stroke-linejoin:round;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M23 13.5 L33.4 25 L26.1 25 L26.1 38.6 L19.9 38.6 L19.9 25 L12.6 25 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

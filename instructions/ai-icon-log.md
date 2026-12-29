@@ -285,6 +285,90 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D141, Godot node types (3 of 18): 28 icons, 46 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D141", a batch
+- **New designs, 27,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/alignment/frame-item-bottom`
+  - `actions/alignment/frame-item-bottom-left`
+  - `actions/alignment/frame-item-bottom-right`
+  - `actions/alignment/frame-item-bottom-wide`
+  - `actions/alignment/frame-item-center`
+  - `actions/alignment/frame-item-left`
+  - `actions/code/code-highlight`
+  - `actions/draw/polygon-concave-blue`
+  - `actions/draw/square-blue`
+  - `actions/layout/color-picker-button`
+  - `actions/layout/container-center`
+  - `actions/layout/container-dashed`
+  - `actions/layout/container-dashed-item`
+  - `actions/object/runner-blue`
+  - `actions/object/runner-red`
+  - `actions/text/lines-join`
+  - `actions/view/arrows-to-center`
+  - `devices/movie-camera-red-cut`
+  - `mime/cube-compressed`
+  - `mime/image-compressed`
+  - `objects/capsule-mesh`
+  - `objects/cone-joint-red`
+  - `objects/cube-mesh-red`
+  - `objects/cube-open-blue`
+  - `objects/ring-green`
+  - `objects/stairs-mesh-red`
+  - `status/level/level-spectrum`
+- **Existing sister icon brought here, 1:** `actions/draw/tool_polygon`, here `tool-polygon`.
+- **Choices:** the colours of D139 and D140: blue for 2D, red for 3D types, yellow for meshes; green for containers and controls. The `frame-item-*` pictures show where a control sits in its parent; D142 has the other places. The two fold arrows of a code region show the plus and minus boxes of the project tree. `Color` shows the colour wheel instead of the letters "clr".
+- **Shadows:** none for `container-dashed` and `code-highlight`, and none under the lines of `container-dashed-item` and `lines-join`. Internal shadows as in the sister: black under the scissors of `movie-camera-red-cut` and the picker of `color-picker-button` (this one to the lower right, where it is seen); on the pages `image-compressed` and `cube-compressed` the squared page colour under the folder.
+- **Mapped:**
+  - `actions/alignment/frame-item-bottom`: `/icons/godot_editor/ControlAlignBottomCenter.svg`, `/icons/godot_editor/ControlAlignCenterBottom.svg`
+  - `actions/alignment/frame-item-bottom-left`: `/icons/godot_editor/ControlAlignBottomLeft.svg`
+  - `actions/alignment/frame-item-bottom-right`: `/icons/godot_editor/ControlAlignBottomRight.svg`
+  - `actions/alignment/frame-item-bottom-wide`: `/icons/godot_editor/ControlAlignBottomWide.svg`
+  - `actions/alignment/frame-item-center`: `/icons/godot_editor/ControlAlignCenter.svg`
+  - `actions/alignment/frame-item-left`: `/icons/godot_editor/ControlAlignCenterLeft.svg`, `/icons/godot_editor/ControlAlignLeftCenter.svg`
+  - `actions/code/code-highlight`: `/icons/godot_editor/CodeHighlighter.svg`
+  - `actions/code/hierarchy`: `/icons/godot_editor/ClassList.svg`
+  - `actions/draw/color-frame`: `/icons/godot_editor/ColorRect.svg`
+  - `actions/draw/color-picker`: `/icons/godot_editor/ColorPick.svg`
+  - `actions/draw/draw-circle`: `/icons/godot_editor/CircleShape2D.svg`
+  - `actions/draw/paint-gradient-linear`: `/icons/godot_editor/ColorRamp.svg`
+  - `actions/draw/polygon-concave-blue`: `/icons/godot_editor/CollisionPolygon2D.svg`
+  - `actions/draw/square-blue`: `/icons/godot_editor/CollisionShape2D.svg`
+  - `actions/draw/tool-polygon`: `/icons/godot_editor/ConcavePolygonShape2D.svg`
+  - `actions/layout/color-picker-button`: `/icons/godot_editor/ColorPickerButton.svg`
+  - `actions/layout/container-center`: `/icons/godot_editor/CenterContainer.svg`
+  - `actions/layout/container-dashed`: `/icons/godot_editor/Container.svg`
+  - `actions/layout/container-dashed-item`: `/icons/godot_editor/ContainerLayout.svg`
+  - `actions/layout/pill-empty`: `/icons/godot_editor/CapsuleShape2D.svg`
+  - `actions/layout/pill-full`: `/icons/godot_editor/CapsuleShape3D.svg`
+  - `actions/layout/toggle-switch`: `/icons/godot_editor/CheckButton.svg`
+  - `actions/navigation/pan-down`: `/icons/godot_editor/CodeFoldDownArrow.svg`
+  - `actions/navigation/pan-end`: `/icons/godot_editor/CodeFoldedRightArrow.svg`
+  - `actions/navigation/pan-up`: `/icons/godot_editor/ColorPickerBarArrow.svg`
+  - `actions/object/runner-blue`: `/icons/godot_editor/CharacterBody2D.svg`
+  - `actions/object/runner-red`: `/icons/godot_editor/CharacterBody3D.svg`
+  - `actions/text/lines-join`: `/icons/godot_editor/CombineLines.svg`
+  - `actions/view/arrows-to-center`: `/icons/godot_editor/CenterView.svg`
+  - `actions/window/window-question`: `/icons/godot_editor/ConfirmationDialog.svg`
+  - `apps/color-chooser`: `/icons/godot_editor/Color.svg`
+  - `apps/console`: `/icons/godot_editor/CodeEdit.svg`
+  - `devices/movie-camera-red-cut`: `/icons/godot_editor/ClippedCamera3D.svg`
+  - `mime/cube-compressed`: `/icons/godot_editor/CompressedTexture3D.svg`
+  - `mime/image-compressed`: `/icons/godot_editor/CompressedTexture2D.svg`
+  - `objects/capsule-mesh`: `/icons/godot_editor/CapsuleMesh.svg`
+  - `objects/cone-joint-red`: `/icons/godot_editor/ConeTwistJoint3D.svg`
+  - `objects/cube-mesh-red`: `/icons/godot_editor/CollisionShape3D.svg`
+  - `objects/cube-open-blue`: `/icons/godot_editor/ConcavePolygonShape3D.svg`
+  - `objects/ring-green`: `/icons/godot_editor/Control.svg`
+  - `objects/stairs-mesh-red`: `/icons/godot_editor/CollisionPolygon3D.svg`
+  - `status/level/level-spectrum`: `/icons/godot_editor/ColorTrackVu.svg`
+  - `theme/tree-minus`: `/icons/godot_editor/CodeRegionFoldDownArrow.svg`
+  - `theme/tree-plus`: `/icons/godot_editor/CodeRegionFoldedRightArrow.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 46 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D140, Godot node types (2 of 18): 33 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
