@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D145 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D146 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2522 icons for 10376 IDE paths. The number of D designs is an upper limit: many
+Already done: 2553 icons for 10422 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -240,7 +240,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D143 (done) | Godot engine node types (5 of 18) | 45 | 47 |
 | D144 (done) | Godot engine node types (6 of 18) | 44 | 45 |
 | D145 (done) | Godot engine node types (7 of 18) | 45 | 45 |
-| D146 | Godot engine node types (8 of 18) | 44 | 46 |
+| D146 (done) | Godot engine node types (8 of 18) | 44 | 46 |
 | D147 | Godot engine node types (9 of 18) | 45 | 45 |
 | D148 | Godot engine node types (10 of 18) | 45 | 46 |
 | D149 | Godot engine node types (11 of 18) | 44 | 45 |
@@ -6182,50 +6182,50 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D146: Godot engine node types (8 of 18)
 
-- [ ] `/icons/godot_editor/Heart.svg`
-- [ ] `/icons/godot_editor/HeightMapShape3D.svg`
-- [ ] `/icons/godot_editor/HelpSearch.svg`
-- [ ] `/icons/godot_editor/HFlowContainer.svg`
-- [ ] `/icons/godot_editor/HingeJoint3D.svg`
-- [ ] `/icons/godot_editor/HScrollBar.svg`
-- [ ] `/icons/godot_editor/HSeparator.svg`
-- [ ] `/icons/godot_editor/Hsize.svg`
-- [ ] `/icons/godot_editor/HSlider.svg`
-- [ ] `/icons/godot_editor/HSplitContainer.svg`
-- [ ] `/icons/godot_editor/HTTPRequest.svg`
-- [ ] `/icons/godot_editor/ImageTexture.svg`
-- [ ] `/icons/godot_editor/ImageTexture3D.svg`
-- [ ] `/icons/godot_editor/ImmediateGeometry3D.svg`
-- [ ] `/icons/godot_editor/ImmediateMesh.svg`
-- [ ] `/icons/godot_editor/ImportCheck.svg`
-- [ ] `/icons/godot_editor/ImporterMeshInstance3D.svg`
-- [ ] `/icons/godot_editor/ImportFail.svg`; also: `/icons/godot_editor/MissingNode.svg`, `/icons/godot_editor/MissingResource.svg`
-- [ ] `/icons/godot_editor/InformationSign.svg`
-- [ ] `/icons/godot_editor/InputEventAction.svg`
-- [ ] `/icons/godot_editor/InputEventJoypadButton.svg`
-- [ ] `/icons/godot_editor/InputEventJoypadMotion.svg`
-- [ ] `/icons/godot_editor/InputEventKey.svg`
-- [ ] `/icons/godot_editor/InputEventMagnifyGesture.svg`
-- [ ] `/icons/godot_editor/InputEventMIDI.svg`
-- [ ] `/icons/godot_editor/InputEventMouseButton.svg`
-- [ ] `/icons/godot_editor/InputEventMouseMotion.svg`
-- [ ] `/icons/godot_editor/InputEventPanGesture.svg`
-- [ ] `/icons/godot_editor/InputEventScreenDrag.svg`
-- [ ] `/icons/godot_editor/InputEventScreenTouch.svg`
-- [ ] `/icons/godot_editor/InputEventShortcut.svg`
-- [ ] `/icons/godot_editor/InsertAfter.svg`
-- [ ] `/icons/godot_editor/InsertBefore.svg`
-- [ ] `/icons/godot_editor/InstanceOptions.svg`
-- [ ] `/icons/godot_editor/int.svg` (16×12)
-- [ ] `/icons/godot_editor/InterpCubic.svg` (16×8)
-- [ ] `/icons/godot_editor/InterpCubicAngle.svg` (16×8)
-- [ ] `/icons/godot_editor/InterpLinear.svg` (16×8)
-- [ ] `/icons/godot_editor/InterpLinearAngle.svg` (16×8)
-- [ ] `/icons/godot_editor/InterpRaw.svg` (16×8)
-- [ ] `/icons/godot_editor/InterpWrapClamp.svg` (16×8)
-- [ ] `/icons/godot_editor/InterpWrapLoop.svg` (16×8)
-- [ ] `/icons/godot_editor/InverseKinematics.svg`
-- [ ] `/icons/godot_editor/IOSDeviceWired.svg`
+- [x] `/icons/godot_editor/Heart.svg`
+- [x] `/icons/godot_editor/HeightMapShape3D.svg`
+- [x] `/icons/godot_editor/HelpSearch.svg`
+- [x] `/icons/godot_editor/HFlowContainer.svg`
+- [x] `/icons/godot_editor/HingeJoint3D.svg`
+- [x] `/icons/godot_editor/HScrollBar.svg`
+- [x] `/icons/godot_editor/HSeparator.svg`
+- [x] `/icons/godot_editor/Hsize.svg`
+- [x] `/icons/godot_editor/HSlider.svg`
+- [x] `/icons/godot_editor/HSplitContainer.svg`
+- [x] `/icons/godot_editor/HTTPRequest.svg`
+- [x] `/icons/godot_editor/ImageTexture.svg`
+- [x] `/icons/godot_editor/ImageTexture3D.svg`
+- [x] `/icons/godot_editor/ImmediateGeometry3D.svg`
+- [x] `/icons/godot_editor/ImmediateMesh.svg`
+- [x] `/icons/godot_editor/ImportCheck.svg`
+- [x] `/icons/godot_editor/ImporterMeshInstance3D.svg`
+- [x] `/icons/godot_editor/ImportFail.svg`; also: `/icons/godot_editor/MissingNode.svg`, `/icons/godot_editor/MissingResource.svg`
+- [x] `/icons/godot_editor/InformationSign.svg`
+- [x] `/icons/godot_editor/InputEventAction.svg`
+- [x] `/icons/godot_editor/InputEventJoypadButton.svg`
+- [x] `/icons/godot_editor/InputEventJoypadMotion.svg`
+- [x] `/icons/godot_editor/InputEventKey.svg`
+- [x] `/icons/godot_editor/InputEventMagnifyGesture.svg`
+- [x] `/icons/godot_editor/InputEventMIDI.svg`
+- [x] `/icons/godot_editor/InputEventMouseButton.svg`
+- [x] `/icons/godot_editor/InputEventMouseMotion.svg`
+- [x] `/icons/godot_editor/InputEventPanGesture.svg`
+- [x] `/icons/godot_editor/InputEventScreenDrag.svg`
+- [x] `/icons/godot_editor/InputEventScreenTouch.svg`
+- [x] `/icons/godot_editor/InputEventShortcut.svg`
+- [x] `/icons/godot_editor/InsertAfter.svg`
+- [x] `/icons/godot_editor/InsertBefore.svg`
+- [x] `/icons/godot_editor/InstanceOptions.svg`
+- [x] `/icons/godot_editor/int.svg` (16×12)
+- [x] `/icons/godot_editor/InterpCubic.svg` (16×8)
+- [x] `/icons/godot_editor/InterpCubicAngle.svg` (16×8)
+- [x] `/icons/godot_editor/InterpLinear.svg` (16×8)
+- [x] `/icons/godot_editor/InterpLinearAngle.svg` (16×8)
+- [x] `/icons/godot_editor/InterpRaw.svg` (16×8)
+- [x] `/icons/godot_editor/InterpWrapClamp.svg` (16×8)
+- [x] `/icons/godot_editor/InterpWrapLoop.svg` (16×8)
+- [x] `/icons/godot_editor/InverseKinematics.svg`
+- [x] `/icons/godot_editor/IOSDeviceWired.svg`
 
 ## D147: Godot engine node types (9 of 18)
 

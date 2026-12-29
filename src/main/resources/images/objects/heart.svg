@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/heart.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1522" width="1.2842" height="1.3045">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back24-h" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ff9980;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff3300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc0000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M7.5 14 C4.5 11.2 .5 8.6 .5 5 C.5 2.6 2.2 1 4.2 1 C5.7 1 6.9 1.8 7.5 3 C8.1 1.8 9.3 1 10.8 1 C12.8 1 14.5 2.6 14.5 5 C14.5 8.6 10.5 11.2 7.5 14 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-art">
+   <path d="M7.5 14 C4.5 11.2 .5 8.6 .5 5 C.5 2.6 2.2 1 4.2 1 C5.7 1 6.9 1.8 7.5 3 C8.1 1.8 9.3 1 10.8 1 C12.8 1 14.5 2.6 14.5 5 C14.5 8.6 10.5 11.2 7.5 14 z" style="fill:url(#back24-h);stroke:#990000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

@@ -285,6 +285,93 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D146, Godot node types (8 of 18): 31 icons, 46 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D146", a batch
+- **New designs, 30,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/edit/insert-after`
+  - `actions/edit/insert-before`
+  - `actions/graphs/interpolation-cubic`
+  - `actions/graphs/interpolation-cubic-angle`
+  - `actions/graphs/interpolation-linear`
+  - `actions/graphs/interpolation-linear-angle`
+  - `actions/graphs/interpolation-raw`
+  - `actions/graphs/wrap-clamp`
+  - `actions/layout/container-split`
+  - `actions/layout/scrollbar-horizontal`
+  - `actions/selection/frame-nodes-red-info`
+  - `devices/cellphone-drag`
+  - `devices/cellphone-touch`
+  - `devices/game-pad-press`
+  - `devices/joystick-move`
+  - `devices/mouse-move`
+  - `devices/phone-apple-iphone-plug`
+  - `devices/touchpad-magnify`
+  - `devices/touchpad-pan`
+  - `objects/beam-yellow`
+  - `objects/clapperboard-dropdown`
+  - `objects/cube-image`
+  - `objects/heart`
+  - `objects/hill-blue`
+  - `objects/hinge-red`
+  - `objects/key-press-gear`
+  - `objects/key-press-letter`
+  - `objects/key-press-lightning`
+  - `objects/piano-keys-press`
+  - `objects/robot-arm-red`
+- **Existing sister icon brought here, 1:** `actions/system/input-mouse-click-left`.
+- **Choices:** colours as in D139 to D145: red for 3D, yellow for meshes, green for containers. The `InputEvent…` lines show the device with what is pressed or moved: red-orange rays for a press, blue arrows or strokes for a movement. The interpolation lines keep the shape and colour idea of Godot's own icons; a small ring marks the "angle" ones.
+- **Shadows:** none for the five `interpolation-*` icons, which are simple lines; `phone-apple-iphone-plug` keeps the sister's internal shadow under the plug; outer shadow for all others.
+- **Mapped:**
+  - `actions/draw/draw-brush`: `/icons/godot_editor/ImmediateGeometry3D.svg`
+  - `actions/draw/draw-number`: `/icons/godot_editor/int.svg`
+  - `actions/edit/insert-after`: `/icons/godot_editor/InsertAfter.svg`
+  - `actions/edit/insert-before`: `/icons/godot_editor/InsertBefore.svg`
+  - `actions/file/document-preview`: `/icons/godot_editor/HelpSearch.svg`
+  - `actions/graphs/interpolation-cubic`: `/icons/godot_editor/InterpCubic.svg`
+  - `actions/graphs/interpolation-cubic-angle`: `/icons/godot_editor/InterpCubicAngle.svg`
+  - `actions/graphs/interpolation-linear`: `/icons/godot_editor/InterpLinear.svg`
+  - `actions/graphs/interpolation-linear-angle`: `/icons/godot_editor/InterpLinearAngle.svg`
+  - `actions/graphs/interpolation-raw`: `/icons/godot_editor/InterpRaw.svg`
+  - `actions/graphs/wrap-clamp`: `/icons/godot_editor/InterpWrapClamp.svg`
+  - `actions/layout/container-flow`: `/icons/godot_editor/HFlowContainer.svg`
+  - `actions/layout/container-split`: `/icons/godot_editor/HSplitContainer.svg`
+  - `actions/layout/scrollbar-horizontal`: `/icons/godot_editor/HScrollBar.svg`
+  - `actions/menu/separator`: `/icons/godot_editor/HSeparator.svg`
+  - `actions/navigation/pan-horizontal`: `/icons/godot_editor/Hsize.svg`
+  - `actions/player/repeat`: `/icons/godot_editor/InterpWrapLoop.svg`
+  - `actions/selection/frame-nodes-red-info`: `/icons/godot_editor/ImporterMeshInstance3D.svg`
+  - `actions/symbols/information`: `/icons/godot_editor/InformationSign.svg`
+  - `actions/symbols/remove`: `/icons/godot_editor/ImportFail.svg`, `/icons/godot_editor/MissingNode.svg`, `/icons/godot_editor/MissingResource.svg`
+  - `actions/system/input-mouse-click-left`: `/icons/godot_editor/InputEventMouseButton.svg`
+  - `actions/view/preview`: `/icons/godot_editor/ImageTexture.svg`
+  - `devices/cellphone-drag`: `/icons/godot_editor/InputEventScreenDrag.svg`
+  - `devices/cellphone-touch`: `/icons/godot_editor/InputEventScreenTouch.svg`
+  - `devices/game-pad-press`: `/icons/godot_editor/InputEventJoypadButton.svg`
+  - `devices/joystick-move`: `/icons/godot_editor/InputEventJoypadMotion.svg`
+  - `devices/mouse-move`: `/icons/godot_editor/InputEventMouseMotion.svg`
+  - `devices/phone-apple-iphone-plug`: `/icons/godot_editor/IOSDeviceWired.svg`
+  - `devices/touchpad-magnify`: `/icons/godot_editor/InputEventMagnifyGesture.svg`
+  - `devices/touchpad-pan`: `/icons/godot_editor/InputEventPanGesture.svg`
+  - `emblems/checkmark`: `/icons/godot_editor/ImportCheck.svg`
+  - `network/globe-transfer`: `/icons/godot_editor/HTTPRequest.svg`
+  - `objects/beam-yellow`: `/icons/godot_editor/ImmediateMesh.svg`
+  - `objects/clapperboard-dropdown`: `/icons/godot_editor/InstanceOptions.svg`
+  - `objects/cube-image`: `/icons/godot_editor/ImageTexture3D.svg`
+  - `objects/heart`: `/icons/godot_editor/Heart.svg`
+  - `objects/hill-blue`: `/icons/godot_editor/HeightMapShape3D.svg`
+  - `objects/hinge-red`: `/icons/godot_editor/HingeJoint3D.svg`
+  - `objects/key-press-gear`: `/icons/godot_editor/InputEventAction.svg`
+  - `objects/key-press-letter`: `/icons/godot_editor/InputEventKey.svg`
+  - `objects/key-press-lightning`: `/icons/godot_editor/InputEventShortcut.svg`
+  - `objects/piano-keys-press`: `/icons/godot_editor/InputEventMIDI.svg`
+  - `objects/robot-arm-red`: `/icons/godot_editor/InverseKinematics.svg`
+  - `objects/slider`: `/icons/godot_editor/HSlider.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 46 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D145, Godot node types (7 of 18): 17 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
