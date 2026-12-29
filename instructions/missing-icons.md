@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D128 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D129 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2126 icons for 9617 IDE paths. The number of D designs is an upper limit: many
+Already done: 2153 icons for 9681 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -222,7 +222,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D126 (done) | Logos of tools, languages and services (4 of 8) | 42 | 69 |
 | D127 (done) | Logos of tools, languages and services (5 of 8) | 41 | 53 |
 | D128 (done) | Logos of tools, languages and services (6 of 8) | 42 | 45 |
-| D129 | Logos of tools, languages and services (7 of 8) | 41 | 64 |
+| D129 (done) | Logos of tools, languages and services (7 of 8) | 41 | 64 |
 | D130 | Logos of tools, languages and services (8 of 8) | 58 | 83 |
 | D131 | ReSharper: moving rings of the analysis icon | 32 | 32 |
 | D132 | Promotion, surveys, first steps and single icons | 42 | 50 |
@@ -5437,47 +5437,47 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D129: Logos of tools, languages and services (7 of 8)
 
-- [ ] `/providers/vertica.svg`
-- [ ] `/providers/yugabyte.svg`
-- [ ] `/resharper/AIChat/JBLogo16.svg`
-- [ ] `/resharper/Browsers/BrowserChrome.svg`
-- [ ] `/resharper/Browsers/BrowserChromeCanary.svg`
-- [ ] `/resharper/Browsers/BrowserEdge.svg`
-- [ ] `/resharper/Browsers/BrowserFirefox.svg`
-- [ ] `/resharper/Browsers/BrowserFirefoxNightly.svg`
-- [ ] `/resharper/Browsers/BrowserIExplorer.svg`
-- [ ] `/resharper/Browsers/BrowserOpera.svg`
-- [ ] `/resharper/Browsers/BrowserSafari.svg`
-- [ ] `/resharper/Browsers/BrowserSystemDefault.svg`
-- [ ] `/resharper/Common/ReSharperLogo.svg`; also: `/resharper/AIChat/ReSharper16x16.svg`, `/resharper/Services/ReSharperServices16x16.svg`
-- [ ] `/resharper/Cpp/Unreal.svg`
-- [ ] `/resharper/DotCover/OptionsGeneral.svg`; also: `/resharper/Options/DotCoverIntegration.svg`
-- [ ] `/resharper/DotCoverProduct/DotCover.svg`
-- [ ] `/resharper/DotMemoryPublic/DotMemory.svg`
-- [ ] `/resharper/DotProfilerAppKind/MonoApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/MonoAppMin.svg`; also: `/resharper/expui/DotProfilerAppKind/MonoAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteMonoApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteMonoAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteSilverlightApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteSilverlightMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/RemoteUnityAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/SilverlightApp.svg`
-- [ ] `/resharper/DotProfilerAppKind/SilverlightMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnityAppMin.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnrealEngine.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnrealEngine2.svg`
-- [ ] `/resharper/DotProfilerAppKind/UnrealEngineMin.svg`
-- [ ] `/resharper/DotTraceCore/DotTrace16.svg`
-- [ ] `/resharper/FeaturesInternal/QuickStartToolWindow.svg`; also: `/resharper/FeaturesInternal/TypeBrowserToolWindow.svg`
-- [ ] `/resharper/HomeMode/UnrealEngineWhite40.svg`
-- [ ] `/resharper/Icons/TemplateGodot.svg`
-- [ ] `/resharper/InsightUnity/InsightOdin.svg`; also: `/resharper/expui/InsightUnity/InsightOdin.svg`
-- [ ] `/resharper/InsightUnity/InsightUnity.svg`; also: `/resharper/expui/InsightUnity/InsightUnity.svg`
-- [ ] `/resharper/JavaScript/Jasmine.svg`; same name: `/resharper/UnitTestingJavaScript/Jasmine.svg`
-- [ ] `/resharper/JavaScript/Mocha.svg`; same name: `/com/jetbrains/nodejs/icons/mocha.svg`
-- [ ] `/resharper/JavaScript/PhantomJS.svg`
-- [ ] `/resharper/JavaScript/Qunit.svg`; same name: `/resharper/UnitTestingJavaScript/Qunit.svg`
-- [ ] `/resharper/Logo/Unity.svg`; also: `/expui/resharper/Logo/Unity.svg`, `/resharper/expui/Logo/Unity.svg`, `/resharper/PsiSymbols/UnityHint.svg`, `/resharper/Toolbar/UnityToolbar.svg`, `/resharper/UnityGutter/UnityLogo.svg`, `/resharper/UnityFileType/FileUnity.svg`, `/expui/resharper/Toolbar/UnityToolbar.svg`, `/resharper/expui/PsiSymbols/UnityHint.svg`, `/resharper/expui/UnityGutter/UnityLogo.svg`, `/expui/resharper/UnityFileType/FileUnity.svg`, `/resharper/expui/UnityFileType/FileUnity.svg`, `/expui/resharper/Logo/Unity@20x20.svg`, `/expui/resharper/Toolbar/UnityToolbar@20x20.svg`
+- [x] `/providers/vertica.svg`
+- [x] `/providers/yugabyte.svg`
+- [x] `/resharper/AIChat/JBLogo16.svg`
+- [x] `/resharper/Browsers/BrowserChrome.svg`
+- [x] `/resharper/Browsers/BrowserChromeCanary.svg`
+- [x] `/resharper/Browsers/BrowserEdge.svg`
+- [x] `/resharper/Browsers/BrowserFirefox.svg`
+- [x] `/resharper/Browsers/BrowserFirefoxNightly.svg`
+- [x] `/resharper/Browsers/BrowserIExplorer.svg`
+- [x] `/resharper/Browsers/BrowserOpera.svg`
+- [x] `/resharper/Browsers/BrowserSafari.svg`
+- [x] `/resharper/Browsers/BrowserSystemDefault.svg`
+- [x] `/resharper/Common/ReSharperLogo.svg`; also: `/resharper/AIChat/ReSharper16x16.svg`, `/resharper/Services/ReSharperServices16x16.svg`
+- [x] `/resharper/Cpp/Unreal.svg`
+- [x] `/resharper/DotCover/OptionsGeneral.svg`; also: `/resharper/Options/DotCoverIntegration.svg`
+- [x] `/resharper/DotCoverProduct/DotCover.svg`
+- [x] `/resharper/DotMemoryPublic/DotMemory.svg`
+- [x] `/resharper/DotProfilerAppKind/MonoApp.svg`
+- [x] `/resharper/DotProfilerAppKind/MonoAppMin.svg`; also: `/resharper/expui/DotProfilerAppKind/MonoAppMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteMonoApp.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteMonoAppMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteSilverlightApp.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteSilverlightMin.svg`
+- [x] `/resharper/DotProfilerAppKind/RemoteUnityAppMin.svg`
+- [x] `/resharper/DotProfilerAppKind/SilverlightApp.svg`
+- [x] `/resharper/DotProfilerAppKind/SilverlightMin.svg`
+- [x] `/resharper/DotProfilerAppKind/UnityAppMin.svg`
+- [x] `/resharper/DotProfilerAppKind/UnrealEngine.svg`
+- [x] `/resharper/DotProfilerAppKind/UnrealEngine2.svg`
+- [x] `/resharper/DotProfilerAppKind/UnrealEngineMin.svg`
+- [x] `/resharper/DotTraceCore/DotTrace16.svg`
+- [x] `/resharper/FeaturesInternal/QuickStartToolWindow.svg`; also: `/resharper/FeaturesInternal/TypeBrowserToolWindow.svg`
+- [x] `/resharper/HomeMode/UnrealEngineWhite40.svg`
+- [x] `/resharper/Icons/TemplateGodot.svg`
+- [x] `/resharper/InsightUnity/InsightOdin.svg`; also: `/resharper/expui/InsightUnity/InsightOdin.svg`
+- [x] `/resharper/InsightUnity/InsightUnity.svg`; also: `/resharper/expui/InsightUnity/InsightUnity.svg`
+- [x] `/resharper/JavaScript/Jasmine.svg`; same name: `/resharper/UnitTestingJavaScript/Jasmine.svg`
+- [x] `/resharper/JavaScript/Mocha.svg`; same name: `/com/jetbrains/nodejs/icons/mocha.svg`
+- [x] `/resharper/JavaScript/PhantomJS.svg`
+- [x] `/resharper/JavaScript/Qunit.svg`; same name: `/resharper/UnitTestingJavaScript/Qunit.svg`
+- [x] `/resharper/Logo/Unity.svg`; also: `/expui/resharper/Logo/Unity.svg`, `/resharper/expui/Logo/Unity.svg`, `/resharper/PsiSymbols/UnityHint.svg`, `/resharper/Toolbar/UnityToolbar.svg`, `/resharper/UnityGutter/UnityLogo.svg`, `/resharper/UnityFileType/FileUnity.svg`, `/expui/resharper/Toolbar/UnityToolbar.svg`, `/resharper/expui/PsiSymbols/UnityHint.svg`, `/resharper/expui/UnityGutter/UnityLogo.svg`, `/expui/resharper/UnityFileType/FileUnity.svg`, `/resharper/expui/UnityFileType/FileUnity.svg`, `/expui/resharper/Logo/Unity@20x20.svg`, `/expui/resharper/Toolbar/UnityToolbar@20x20.svg`
 
 ## D130: Logos of tools, languages and services (8 of 8)
 

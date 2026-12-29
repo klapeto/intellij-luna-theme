@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/safari.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back18-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8cbfdf;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#0070b8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00548a;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="back18-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#99e6ff;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#1aaef0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0a8fd9;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <circle cx="160" cy="160" r="140" style="fill:#000000;stroke:#000000;stroke-width:8.68" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <circle cx="160" cy="160" r="140" style="fill:url(#back18-b);stroke:#00335c;stroke-width:8.68" />
+     <circle cx="160" cy="160" r="119" style="fill:url(#back18-a);stroke:None;stroke-width:0.00" />
+     <path d="M240 81 L160 160 L139 139 z" style="fill:#ff8080;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M240 81 L181 180 L160 160 z" style="fill:#f00000;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M80 240 L139 139 L160 160 z" style="fill:#ffffff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M80 240 L160 160 L181 180 z" style="fill:#c2c2c2;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

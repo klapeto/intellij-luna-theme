@@ -285,6 +285,49 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D129, logos of tools, languages and services (7 of 8): 27 icons, 64 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D129", a batch
+- **New designs, 25, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `dotcover`, `dotmemory`, `dottrace`, `firefox-nightly`, `google-chrome`, `google-chrome-canary`, `jasmine`, `microsoft-edge`, `mocha`, `mono`, `mono-monitor`, `odin-inspector`, `opera`, `phantomjs`, `qunit`, `resharper`, `safari`, `silverlight`, `silverlight-monitor`, `unity`, `unity-monitor`, `unreal-engine`, `unreal-engine-2`, `vertica`, `yugabyte`.
+- **From the sister's existing drawings:** `firefox-2005` and `internet-explorer`, scaled from their 48 px masters because they have no `.16.svg`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `yugabyte`, `odin-inspector` (lines). Internal, blurred, falling to the lower left: under the monitor of `mono-monitor`, `silverlight-monitor`, `unity-monitor`.
+- **Choices:** the logos the IDE shows in one grey (Mono, Silverlight, Unity, Unreal, Godot) have their own colours. The remote versions carry the monitor of `dotnet-monitor`. The default browser is `network/browser`. The unit test pictures of Jasmine, Mocha and QUnit differ in the IDE but mean the same products, so they share one logo. The white Unreal logo of the home screen uses the black ball.
+- **Mapped:**
+  - `apps/dotcover`: `/resharper/DotCover/OptionsGeneral.svg`, `/resharper/Options/DotCoverIntegration.svg`, `/resharper/DotCoverProduct/DotCover.svg`
+  - `apps/dotmemory`: `/resharper/DotMemoryPublic/DotMemory.svg`
+  - `apps/dottrace`: `/resharper/DotTraceCore/DotTrace16.svg`
+  - `apps/firefox-2005`: `/resharper/Browsers/BrowserFirefox.svg`
+  - `apps/firefox-nightly`: `/resharper/Browsers/BrowserFirefoxNightly.svg`
+  - `apps/godot`: `/resharper/Icons/TemplateGodot.svg`
+  - `apps/google-chrome`: `/resharper/Browsers/BrowserChrome.svg`
+  - `apps/google-chrome-canary`: `/resharper/Browsers/BrowserChromeCanary.svg`
+  - `apps/internet-explorer`: `/resharper/Browsers/BrowserIExplorer.svg`
+  - `apps/jasmine`: `/resharper/JavaScript/Jasmine.svg`, `/resharper/UnitTestingJavaScript/Jasmine.svg`
+  - `apps/jetbrains`: `/resharper/AIChat/JBLogo16.svg`
+  - `apps/microsoft-edge`: `/resharper/Browsers/BrowserEdge.svg`
+  - `apps/mocha`: `/resharper/JavaScript/Mocha.svg`, `/com/jetbrains/nodejs/icons/mocha.svg`
+  - `apps/mono`: `/resharper/DotProfilerAppKind/MonoApp.svg`, `/resharper/DotProfilerAppKind/MonoAppMin.svg`, `/resharper/expui/DotProfilerAppKind/MonoAppMin.svg`
+  - `apps/mono-monitor`: `/resharper/DotProfilerAppKind/RemoteMonoApp.svg`, `/resharper/DotProfilerAppKind/RemoteMonoAppMin.svg`
+  - `apps/odin-inspector`: `/resharper/InsightUnity/InsightOdin.svg`, `/resharper/expui/InsightUnity/InsightOdin.svg`
+  - `apps/opera`: `/resharper/Browsers/BrowserOpera.svg`
+  - `apps/phantomjs`: `/resharper/JavaScript/PhantomJS.svg`
+  - `apps/qunit`: `/resharper/JavaScript/Qunit.svg`, `/resharper/UnitTestingJavaScript/Qunit.svg`
+  - `apps/resharper`: `/resharper/Common/ReSharperLogo.svg`, `/resharper/AIChat/ReSharper16x16.svg`, `/resharper/Services/ReSharperServices16x16.svg`, `/resharper/FeaturesInternal/QuickStartToolWindow.svg`, `/resharper/FeaturesInternal/TypeBrowserToolWindow.svg`
+  - `apps/safari`: `/resharper/Browsers/BrowserSafari.svg`
+  - `apps/silverlight`: `/resharper/DotProfilerAppKind/SilverlightApp.svg`, `/resharper/DotProfilerAppKind/SilverlightMin.svg`
+  - `apps/silverlight-monitor`: `/resharper/DotProfilerAppKind/RemoteSilverlightApp.svg`, `/resharper/DotProfilerAppKind/RemoteSilverlightMin.svg`
+  - `apps/unity`: `/resharper/DotProfilerAppKind/UnityAppMin.svg`, `/resharper/InsightUnity/InsightUnity.svg`, `/resharper/expui/InsightUnity/InsightUnity.svg`, `/resharper/Logo/Unity.svg`, `/expui/resharper/Logo/Unity.svg`, `/resharper/expui/Logo/Unity.svg`, `/resharper/PsiSymbols/UnityHint.svg`, `/resharper/Toolbar/UnityToolbar.svg`, `/resharper/UnityGutter/UnityLogo.svg`, `/resharper/UnityFileType/FileUnity.svg`, `/expui/resharper/Toolbar/UnityToolbar.svg`, `/resharper/expui/PsiSymbols/UnityHint.svg`, `/resharper/expui/UnityGutter/UnityLogo.svg`, `/expui/resharper/UnityFileType/FileUnity.svg`, `/resharper/expui/UnityFileType/FileUnity.svg`, `/expui/resharper/Logo/Unity@20x20.svg`, `/expui/resharper/Toolbar/UnityToolbar@20x20.svg`
+  - `apps/unity-monitor`: `/resharper/DotProfilerAppKind/RemoteUnityAppMin.svg`
+  - `apps/unreal-engine`: `/resharper/Cpp/Unreal.svg`, `/resharper/DotProfilerAppKind/UnrealEngine.svg`, `/resharper/DotProfilerAppKind/UnrealEngineMin.svg`, `/resharper/HomeMode/UnrealEngineWhite40.svg`
+  - `apps/unreal-engine-2`: `/resharper/DotProfilerAppKind/UnrealEngine2.svg`
+  - `apps/vertica`: `/providers/vertica.svg`
+  - `apps/yugabyte`: `/providers/yugabyte.svg`
+  - `network/browser`: `/resharper/Browsers/BrowserSystemDefault.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D128, logos of tools, languages and services (6 of 8): 42 icons, 45 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

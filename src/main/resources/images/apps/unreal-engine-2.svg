@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/unreal-engine-2.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back26-k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-6.680,-6.680) scale(0.18550)">
+     <circle cx="160" cy="160" r="120" style="fill:#000000;stroke:#000000;stroke-width:7.44" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back26-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-6.680,-6.680) scale(0.18550)">
+     <circle cx="160" cy="160" r="120" style="fill:url(#back26-k);stroke:#000000;stroke-width:7.44" />
+    </g>
+   </g>
+   <rect x="4" y="3" width="2" height="7" style="fill:#ffffff" />
+   <rect x="9" y="3" width="2" height="7" style="fill:#ffffff" />
+   <rect x="5" y="10" width="5" height="1" style="fill:#ffffff" />
+   <rect x="6" y="11" width="3" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

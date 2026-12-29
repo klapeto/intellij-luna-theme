@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/google-chrome-canary.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back6-r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d7b98c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#a66300;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7c4a00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eed28c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d99a00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a37400;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-y" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f8e498;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f0c419;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b49313;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#e2c48c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#bf7d00;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#8f5e00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <path d="M45 80 A140 140 0 0 0 150 299.7 L230 180 L107 190 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M286.5 98 A140 140 0 0 1 150 299.7 L221 195 L200 98 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M45 80 A140 140 0 0 1 286.5 98 H160 L100 172 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="160" cy="160" r="140" style="fill:none;stroke:#000000;stroke-width:8.68" />
+     <circle cx="160" cy="160" r="70" style="fill:#000000;stroke:#000000;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <path d="M45 80 A140 140 0 0 0 150 299.7 L230 180 L107 190 z" style="fill:url(#back6-g);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M286.5 98 A140 140 0 0 1 150 299.7 L221 195 L200 98 z" style="fill:url(#back6-y);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M45 80 A140 140 0 0 1 286.5 98 H160 L100 172 z" style="fill:url(#back6-r);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="160" cy="160" r="140" style="fill:none;stroke:#4d2e00;stroke-width:8.68" />
+     <circle cx="160" cy="160" r="70" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <circle cx="160" cy="160" r="48" style="fill:url(#back6-b);stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

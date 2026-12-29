@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/microsoft-edge.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back8-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9ad4f3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1f9fe5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1777ac;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-4.030,-2.440) scale(0.15900)">
+     <path d="M40 120 C50 60 100 20 165 20 C245 20 300 75 300 150 V180 H118 C122 225 160 241 205 241 C235 241 258 232 276 221 V280 C250 294 220 300 190 300 C115 300 68 250 68 190 C68 145 95 110 134 92 C125 103 119 118 118 133 H221 C221 95 205 73 165 72 C110 72 65 90 40 120 z" style="fill:#000000;stroke:#000000;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back8-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-4.030,-2.440) scale(0.15900)">
+     <path d="M40 120 C50 60 100 20 165 20 C245 20 300 75 300 150 V180 H118 C122 225 160 241 205 241 C235 241 258 232 276 221 V280 C250 294 220 300 190 300 C115 300 68 250 68 190 C68 145 95 110 134 92 C125 103 119 118 118 133 H221 C221 95 205 73 165 72 C110 72 65 90 40 120 z" style="fill:url(#back8-a);stroke:#004d80;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

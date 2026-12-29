@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/mocha.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1522" y="-0.1421" width="1.3045" height="1.2842">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back9-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#dbb798;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b0601a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#844814;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-4.030,-2.440) scale(0.15900)">
+     <path d="M170 20 L300 92 L300 228 L170 300 L40 228 L40 92 z" style="fill:#000000;stroke:#000000;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-4.030,-2.440) scale(0.15900)">
+     <path d="M170 20 L300 92 L300 228 L170 300 L40 228 L40 92 z" style="fill:url(#back9-a);stroke:#4d2600;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="7" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="6" width="7" height="2" style="fill:#ffffff" />
+   <rect x="5" y="8" width="5" height="3" style="fill:#ffffff" />
+   <rect x="5" y="7" width="5" height="1" style="fill:#733a08" />
+   <rect x="6" y="8" width="3" height="1" style="fill:#733a08" />
+  </g>
+ </g>
+</svg>

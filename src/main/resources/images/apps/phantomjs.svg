@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/phantomjs.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back15-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#91d2df;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#0a9ab8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#08748a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <path d="M160 20 C90 22 46 75 44 185 C42 215 22 245 20 265 C24 280 40 274 60 268 C85 270 95 285 120 296 C145 290 150 278 170 280 C190 285 200 300 220 300 C240 285 250 272 275 268 C290 272 300 268 300 255 C290 230 276 205 276 175 C272 75 230 20 160 20 z" style="fill:#000000;stroke:#000000;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.15900)">
+     <path d="M160 20 C90 22 46 75 44 185 C42 215 22 245 20 265 C24 280 40 274 60 268 C85 270 95 285 120 296 C145 290 150 278 170 280 C190 285 200 300 220 300 C240 285 250 272 275 268 C290 272 300 268 300 255 C290 230 276 205 276 175 C272 75 230 20 160 20 z" style="fill:url(#back15-a);stroke:#00404d;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M40 258 C60 245 85 225 100 225 C120 230 125 248 140 246 C160 242 175 225 195 228 C210 232 215 245 235 245 C250 240 262 240 270 240 L284 256 C265 252 245 258 235 270 C225 282 215 284 205 280 C185 265 170 255 155 262 C140 272 125 278 112 272 C95 250 70 252 40 258 z" style="fill:#004d59;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="4" y="4" width="3" height="3" style="fill:#ffffff" />
+   <rect x="8" y="4" width="3" height="3" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

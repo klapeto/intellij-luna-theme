@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/yugabyte.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back28-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f8b2a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f05533;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b44026;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back28-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.758) scale(0.15900)">
+     <circle cx="160" cy="160" r="105" style="fill:none;stroke:#322461;stroke-width:14" />
+     <path d="M204 146 C150 210 60 270 26 262 C15 250 35 225 62 202" style="fill:none;stroke:#322461;stroke-width:13;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M300 56 L268 58 L242 76 L202 90 L214 104 L216 122 L232 137 L252 150 L270 132 L274 106 L292 88 z" style="fill:url(#back28-a);stroke:#80200d;stroke-width:8.67924528301887;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
