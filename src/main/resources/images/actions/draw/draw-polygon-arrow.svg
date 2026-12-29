@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/draw-polygon-arrow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 22.893 0.088 A 1.518 1.518 0 0 0 22.108 0.371 L 0.047 16.4 A 1.518 1.518 0 0 0 -0.505 18.097 L 7.917 44.04 A 1.518 1.518 0 0 0 9.359 45.086 L 36.638 45.086 A 1.518 1.518 0 0 0 38.081 44.04 L 46.502 18.097 A 1.518 1.518 0 0 0 45.95 16.4 L 23.89 0.371 A 1.518 1.518 0 0 0 22.893 0.088 z " transform="translate(6.5000,6.2234) scale(0.86436,0.86436) translate(-7.5200,-7.3600) translate(0.150,0.150) scale(0.31957)" />
+  </clipPath>
+  <linearGradient id="front6-arrow10-a" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a75ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front6-arrow10-b" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#0066e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003d99;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(6.5000,6.2234) scale(0.86436,0.86436) translate(-7.5200,-7.3600)">
+     <g>
+      <g transform="translate(0.150,0.150) scale(0.31957)">
+       <path d="M23.00 1.60 L45.06 17.63 L36.64 43.57 L9.36 43.57 L0.94 17.63 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.9752,10.0000) scale(0.66489,0.66489) translate(-7.4933,-7.5200)">
+     <g>
+      <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M7.5 0.52 L7.5 11.58 L13.04 14.54 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 L13.04 14.54 z" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back5-polygon">
+   <g transform="translate(6.5000,6.2234) scale(0.86436,0.86436) translate(-7.5200,-7.3600)">
+    <g id="back5-polygon13-shape">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M23.00 1.60 L45.06 17.63 L36.64 43.57 L9.36 43.57 L0.94 17.63 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 7.501 0.021 A 0.5 0.5 0 0 0 7.034 0.335 L 1.494 14.356 A 0.5 0.5 0 0 0 2.196 14.981 L 7.501 12.147 L 12.803 14.981 A 0.5 0.5 0 0 0 13.506 14.356 L 7.965 0.335 A 0.5 0.5 0 0 0 7.501 0.021 z " transform="translate(-0.5,0.4) translate(10.9752,10.0000) scale(0.66489,0.66489) translate(-7.4933,-7.5200)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front6-arrow">
+   <g transform="translate(10.9752,10.0000) scale(0.66489,0.66489) translate(-7.4933,-7.5200)">
+    <g id="front6-arrow10-art">
+     <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 z" style="fill:url(#front6-arrow10-a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M7.5 0.52 L7.5 11.58 L13.04 14.54 z" style="fill:url(#front6-arrow10-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 L13.04 14.54 z" style="fill:none;stroke:#003380;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/selection/mesh-yellow-arrow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 2.5 0 C 1.125 0 0 1.125 0 2.5 C 0 3.313 0.394 4.039 1 4.496 L 1 10.504 C 0.394 10.961 0 11.687 0 12.5 C 0 13.875 1.125 15 2.5 15 C 3.313 15 4.039 14.606 4.496 14 L 10.504 14 C 10.961 14.606 11.687 15 12.5 15 C 13.875 15 15 13.875 15 12.5 C 15 11.687 14.606 10.961 14 10.504 L 14 4.496 C 14.606 4.039 15 3.313 15 2.5 C 15 1.125 13.875 0 12.5 0 C 11.687 0 10.961 0.394 10.504 1 L 4.496 1 C 4.039 0.394 3.313 0 2.5 0 z M 6 4 L 10.504 4 C 10.645 4.188 10.812 4.355 11 4.496 L 11 9 L 10 9 L 10 8 L 9 8 L 9 7 L 8 7 L 8 6 L 7 6 L 7 5 L 6 5 L 6 4 z M 4 6 L 5 6 L 5 7 L 6 7 L 6 8 L 7 8 L 7 9 L 8 9 L 8 10 L 9 10 L 9 11 L 4.496 11 C 4.355 10.812 4.188 10.645 4 10.504 L 4 6 z " />
+  </clipPath>
+  <linearGradient id="front20-arrow6-a" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a75ff;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front20-arrow6-b" x1="0" y1="0" x2="0.3" y2="1">
+   <stop offset="0" style="stop-color:#0066e6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003d99;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="2" y="11" width="11" height="3" style="fill:#000000" />
+    <rect x="11" y="2" width="3" height="11" style="fill:#000000" />
+    <rect x="3" y="4" width="3" height="1" style="fill:#000000" />
+    <rect x="4" y="5" width="3" height="1" style="fill:#000000" />
+    <rect x="5" y="6" width="3" height="1" style="fill:#000000" />
+    <rect x="6" y="7" width="3" height="1" style="fill:#000000" />
+    <rect x="7" y="8" width="3" height="1" style="fill:#000000" />
+    <rect x="8" y="9" width="3" height="1" style="fill:#000000" />
+    <rect x="2" y="1" width="11" height="3" style="fill:#000000" />
+    <rect x="1" y="2" width="3" height="11" style="fill:#000000" />
+    <circle cx="2.5" cy="2.5" r="2" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+    <circle cx="2.5" cy="12.5" r="2" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+    <circle cx="12.5" cy="2.5" r="2" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+    <circle cx="12.5" cy="12.5" r="2" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.9752,10.0000) scale(0.66489,0.66489) translate(-7.4933,-7.5200)">
+     <g>
+      <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+      <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 L13.04 14.54 z" style="fill:none;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back19-mesh">
+   <rect x="2" y="11" width="11" height="3" style="fill:#996600" />
+   <rect x="11" y="2" width="3" height="11" style="fill:#996600" />
+   <rect x="3" y="4" width="3" height="1" style="fill:#996600" />
+   <rect x="4" y="5" width="3" height="1" style="fill:#996600" />
+   <rect x="5" y="6" width="3" height="1" style="fill:#996600" />
+   <rect x="6" y="7" width="3" height="1" style="fill:#996600" />
+   <rect x="7" y="8" width="3" height="1" style="fill:#996600" />
+   <rect x="8" y="9" width="3" height="1" style="fill:#996600" />
+   <rect x="9" y="10" width="3" height="1" style="fill:#996600" />
+   <rect x="2" y="1" width="11" height="3" style="fill:#996600" />
+   <rect x="1" y="2" width="3" height="11" style="fill:#996600" />
+   <rect x="4" y="2" width="7" height="1" style="fill:#ffcc00" />
+   <rect x="4" y="12" width="7" height="1" style="fill:#ffcc00" />
+   <rect x="2" y="4" width="1" height="7" style="fill:#ffcc00" />
+   <rect x="12" y="4" width="1" height="7" style="fill:#ffcc00" />
+   <rect x="4" y="4" width="1" height="1" style="fill:#ffcc00" />
+   <rect x="5" y="5" width="1" height="1" style="fill:#ffcc00" />
+   <rect x="6" y="6" width="1" height="1" style="fill:#ffcc00" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#ffcc00" />
+   <rect x="8" y="8" width="1" height="1" style="fill:#ffcc00" />
+   <rect x="9" y="9" width="1" height="1" style="fill:#ffcc00" />
+   <rect x="10" y="10" width="1" height="1" style="fill:#ffcc00" />
+   <circle cx="2.5" cy="2.5" r="2" style="fill:#ffd633;stroke:#996600;stroke-width:1.00" />
+   <circle cx="2.5" cy="12.5" r="2" style="fill:#ffd633;stroke:#996600;stroke-width:1.00" />
+   <circle cx="12.5" cy="2.5" r="2" style="fill:#ffd633;stroke:#996600;stroke-width:1.00" />
+   <circle cx="12.5" cy="12.5" r="2" style="fill:#ffd633;stroke:#996600;stroke-width:1.00" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 7.501 0.021 A 0.5 0.5 0 0 0 7.034 0.335 L 1.494 14.356 A 0.5 0.5 0 0 0 2.196 14.981 L 7.501 12.147 L 12.803 14.981 A 0.5 0.5 0 0 0 13.506 14.356 L 7.965 0.335 A 0.5 0.5 0 0 0 7.501 0.021 z " transform="translate(-0.5,0.4) translate(10.9752,10.0000) scale(0.66489,0.66489) translate(-7.4933,-7.5200)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front20-arrow">
+   <g transform="translate(10.9752,10.0000) scale(0.66489,0.66489) translate(-7.4933,-7.5200)">
+    <g id="front20-arrow6-art">
+     <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 z" style="fill:url(#front20-arrow6-a);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M7.5 0.52 L7.5 11.58 L13.04 14.54 z" style="fill:url(#front20-arrow6-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M7.5 0.52 L1.96 14.54 L7.5 11.58 L13.04 14.54 z" style="fill:none;stroke:#003380;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

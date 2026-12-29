@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/photo/overexposure.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1421" y="-0.1523" width="1.2841" height="1.3046">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+  <linearGradient id="back38-picture-u" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#4da6ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#e6f5ff;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="back38-shadow12-clip">
+   <path d="M0.500 1.500 L14.500 1.500 L14.500 13.500 L0.500 13.500 z" />
+  </clipPath>
+  <filter id="back38-shadow12-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="1.533" y="4.6" width="42.934" height="36.8" rx="0" style="fill:#000000;stroke-width:0" />
+    <rect x="1.533" y="4.6" width="42.934" height="36.8" rx="0" style="fill:none;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M33.40 21.40 L35.45 25.75 L39.40 23.01 L39.00 27.80 L43.79 27.40 L41.05 31.35 L45.40 33.40 L41.05 35.45 L43.79 39.40 L39.00 39.00 L39.40 43.79 L35.45 41.05 L33.40 45.40 L31.35 41.05 L27.40 43.79 L27.80 39.00 L23.01 39.40 L25.75 35.45 L21.40 33.40 L25.75 31.35 L23.01 27.40 L27.80 27.80 L27.40 23.01 L31.35 25.75 z" style="fill:#000000;stroke:#000000;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back38-picture">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <rect x="1.533" y="4.6" width="42.934" height="36.8" rx="0" style="fill:url(#back38-picture-u);stroke:none;stroke-width:0" />
+    <circle cx="34.16" cy="14.17" r="4.048" style="fill:#ffee66;stroke:none;stroke-width:0" />
+    <path d="M1.53 28.89 L14.41 17.11 L23.86 26.68 L30.73 21.53 L44.47 32.57 V41.4 H1.53 z" style="fill:#339966;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M1.53 34.78 C14.41 28.89 31.59 38.46 44.47 33.3 V41.4 H1.53 z" style="fill:#66cc33;stroke:none;stroke-width:2.200;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="1.533" y="4.6" width="42.934" height="36.8" rx="0" style="fill:#ffffff;fill-opacity:0.62;stroke:none;stroke-width:0" />
+    <rect x="1.533" y="4.6" width="42.934" height="36.8" rx="0" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+    <path d="M1.533 4.6 H44.467 V41.4 H1.533 z" style="fill:none;stroke:#335c80;stroke-width:3.036" />
+   </g>
+  </g>
+  <g id="back38-sun-shadow" clip-path="url(#back38-shadow12-clip)">
+   <g transform="translate(0.5,0.4)" style="filter:url(#back38-shadow12-blur);opacity:0.5">
+    <g transform="translate(0.150,0.150) scale(0.31957)">
+     <path d="M33.40 21.40 L35.45 25.75 L39.40 23.01 L39.00 27.80 L43.79 27.40 L41.05 31.35 L45.40 33.40 L41.05 35.45 L43.79 39.40 L39.00 39.00 L39.40 43.79 L35.45 41.05 L33.40 45.40 L31.35 41.05 L27.40 43.79 L27.80 39.00 L23.01 39.40 L25.75 35.45 L21.40 33.40 L25.75 31.35 L23.01 27.40 L27.80 27.80 L27.40 23.01 L31.35 25.75 z" style="fill:#000000;stroke:#000000;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="33.4" cy="33.4" r="6.0" style="fill:#000000;stroke:none;stroke-width:0" />
+    </g>
+   </g>
+  </g>
+  <g id="back38-sun">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M33.40 21.40 L35.45 25.75 L39.40 23.01 L39.00 27.80 L43.79 27.40 L41.05 31.35 L45.40 33.40 L41.05 35.45 L43.79 39.40 L39.00 39.00 L39.40 43.79 L35.45 41.05 L33.40 45.40 L31.35 41.05 L27.40 43.79 L27.80 39.00 L23.01 39.40 L25.75 35.45 L21.40 33.40 L25.75 31.35 L23.01 27.40 L27.80 27.80 L27.40 23.01 L31.35 25.75 z" style="fill:#ffcc00;stroke:#b36b00;stroke-width:2.280;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="33.4" cy="33.4" r="6.0" style="fill:#ffee66;stroke:none;stroke-width:0" />
+   </g>
+  </g>
+ </g>
+</svg>

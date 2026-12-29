@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D148 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D149 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2617 icons for 10513 IDE paths. The number of D designs is an upper limit: many
+Already done: 2651 icons for 10558 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -243,7 +243,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D146 (done) | Godot engine node types (8 of 18) | 44 | 46 |
 | D147 (done) | Godot engine node types (9 of 18) | 45 | 45 |
 | D148 (done) | Godot engine node types (10 of 18) | 45 | 46 |
-| D149 | Godot engine node types (11 of 18) | 44 | 45 |
+| D149 (done) | Godot engine node types (11 of 18) | 44 | 45 |
 | D150 | Godot engine node types (12 of 18) | 45 | 46 |
 | D151 | Godot engine node types (13 of 18) | 44 | 44 |
 | D152 | Godot engine node types (14 of 18) | 45 | 45 |
@@ -6325,50 +6325,50 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D149: Godot engine node types (11 of 18)
 
-- [ ] `/icons/godot_editor/MultiplayerSpawner.svg`
-- [ ] `/icons/godot_editor/MultiplayerSynchronizer.svg`
-- [ ] `/icons/godot_editor/Navigation2D.svg`
-- [ ] `/icons/godot_editor/Navigation3D.svg`
-- [ ] `/icons/godot_editor/NavigationAgent2D.svg`
-- [ ] `/icons/godot_editor/NavigationAgent3D.svg`
-- [ ] `/icons/godot_editor/NavigationLink2D.svg`
-- [ ] `/icons/godot_editor/NavigationLink3D.svg`
-- [ ] `/icons/godot_editor/NavigationMesh.svg`
-- [ ] `/icons/godot_editor/NavigationObstacle2D.svg`
-- [ ] `/icons/godot_editor/NavigationObstacle3D.svg`
-- [ ] `/icons/godot_editor/NavigationPolygon.svg`
-- [ ] `/icons/godot_editor/NavigationRegion2D.svg`
-- [ ] `/icons/godot_editor/NavigationRegion3D.svg`
-- [ ] `/icons/godot_editor/NewKey.svg`
-- [ ] `/icons/godot_editor/NewRoot.svg`
-- [ ] `/icons/godot_editor/Nil.svg` (16×12)
-- [ ] `/icons/godot_editor/NinePatchRect.svg`
-- [ ] `/icons/godot_editor/Node2D.svg`
-- [ ] `/icons/godot_editor/Node3D.svg`
-- [ ] `/icons/godot_editor/NodeDisabled.svg`
-- [ ] `/icons/godot_editor/NodeInfo.svg`
-- [ ] `/icons/godot_editor/NodePath.svg` (16×12)
-- [ ] `/icons/godot_editor/NodeWarning.svg`
-- [ ] `/icons/godot_editor/NodeWarnings2.svg`
-- [ ] `/icons/godot_editor/NodeWarnings3.svg`
-- [ ] `/icons/godot_editor/NodeWarnings4Plus.svg`
-- [ ] `/icons/godot_editor/Notification.svg`
-- [ ] `/icons/godot_editor/NotificationDisabled.svg`; sister: actions/notification/notification-disabled
-- [ ] `/icons/godot_editor/ObjectDisabled.svg`
-- [ ] `/icons/godot_editor/Occluder3D.svg`
-- [ ] `/icons/godot_editor/OccluderInstance3D.svg`
-- [ ] `/icons/godot_editor/OccluderPolygon2D.svg`
-- [ ] `/icons/godot_editor/OmniLight3D.svg`
-- [ ] `/icons/godot_editor/OneWayTile.svg`
-- [ ] `/icons/godot_editor/Onion.svg`
-- [ ] `/icons/godot_editor/OptionButton.svg`
-- [ ] `/icons/godot_editor/ORMMaterial3D.svg`
-- [ ] `/icons/godot_editor/OverbrightIndicator.svg`
-- [ ] `/icons/godot_editor/Override.svg`
-- [ ] `/icons/godot_editor/PackedByteArray.svg` (16×12)
-- [ ] `/icons/godot_editor/PackedColorArray.svg` (16×12)
-- [ ] `/icons/godot_editor/PackedDataContainer.svg`
-- [ ] `/icons/godot_editor/PackedFloat32Array.svg` (16×12); also: `/icons/godot_editor/PackedFloat64Array.svg`
+- [x] `/icons/godot_editor/MultiplayerSpawner.svg`
+- [x] `/icons/godot_editor/MultiplayerSynchronizer.svg`
+- [x] `/icons/godot_editor/Navigation2D.svg`
+- [x] `/icons/godot_editor/Navigation3D.svg`
+- [x] `/icons/godot_editor/NavigationAgent2D.svg`
+- [x] `/icons/godot_editor/NavigationAgent3D.svg`
+- [x] `/icons/godot_editor/NavigationLink2D.svg`
+- [x] `/icons/godot_editor/NavigationLink3D.svg`
+- [x] `/icons/godot_editor/NavigationMesh.svg`
+- [x] `/icons/godot_editor/NavigationObstacle2D.svg`
+- [x] `/icons/godot_editor/NavigationObstacle3D.svg`
+- [x] `/icons/godot_editor/NavigationPolygon.svg`
+- [x] `/icons/godot_editor/NavigationRegion2D.svg`
+- [x] `/icons/godot_editor/NavigationRegion3D.svg`
+- [x] `/icons/godot_editor/NewKey.svg`
+- [x] `/icons/godot_editor/NewRoot.svg`
+- [x] `/icons/godot_editor/Nil.svg` (16×12)
+- [x] `/icons/godot_editor/NinePatchRect.svg`
+- [x] `/icons/godot_editor/Node2D.svg`
+- [x] `/icons/godot_editor/Node3D.svg`
+- [x] `/icons/godot_editor/NodeDisabled.svg`
+- [x] `/icons/godot_editor/NodeInfo.svg`
+- [x] `/icons/godot_editor/NodePath.svg` (16×12)
+- [x] `/icons/godot_editor/NodeWarning.svg`
+- [x] `/icons/godot_editor/NodeWarnings2.svg`
+- [x] `/icons/godot_editor/NodeWarnings3.svg`
+- [x] `/icons/godot_editor/NodeWarnings4Plus.svg`
+- [x] `/icons/godot_editor/Notification.svg`
+- [x] `/icons/godot_editor/NotificationDisabled.svg`; sister: actions/notification/notification-disabled
+- [x] `/icons/godot_editor/ObjectDisabled.svg`
+- [x] `/icons/godot_editor/Occluder3D.svg`
+- [x] `/icons/godot_editor/OccluderInstance3D.svg`
+- [x] `/icons/godot_editor/OccluderPolygon2D.svg`
+- [x] `/icons/godot_editor/OmniLight3D.svg`
+- [x] `/icons/godot_editor/OneWayTile.svg`
+- [x] `/icons/godot_editor/Onion.svg`
+- [x] `/icons/godot_editor/OptionButton.svg`
+- [x] `/icons/godot_editor/ORMMaterial3D.svg`
+- [x] `/icons/godot_editor/OverbrightIndicator.svg`
+- [x] `/icons/godot_editor/Override.svg`
+- [x] `/icons/godot_editor/PackedByteArray.svg` (16×12)
+- [x] `/icons/godot_editor/PackedColorArray.svg` (16×12)
+- [x] `/icons/godot_editor/PackedDataContainer.svg`
+- [x] `/icons/godot_editor/PackedFloat32Array.svg` (16×12); also: `/icons/godot_editor/PackedFloat64Array.svg`
 
 ## D150: Godot engine node types (12 of 18)
 

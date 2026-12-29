@@ -285,6 +285,96 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D149, Godot node types (11 of 18): 34 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D149", a batch
+- **New designs, 33,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/array-bytes`
+  - `actions/code/array-colors`
+  - `actions/code/array-floats`
+  - `actions/draw/draw-null`
+  - `actions/draw/draw-polygon-arrow`
+  - `actions/edit/edit-path`
+  - `actions/graphs/node-root`
+  - `actions/layout/container-nine-patch`
+  - `actions/layout/data-container`
+  - `actions/map/location-arrow-up-red`
+  - `actions/map/map-pin-blue`
+  - `actions/map/region-blue`
+  - `actions/map/region-blue-link`
+  - `actions/map/region-red`
+  - `actions/map/region-red-link`
+  - `actions/navigation/chevrons-down`
+  - `actions/selection/mesh-steel-cutout`
+  - `actions/selection/mesh-yellow-arrow`
+  - `actions/symbols/warning-dots-2`
+  - `actions/symbols/warning-dots-3`
+  - `actions/symbols/warning-dots-4`
+  - `devices/network-wireless-hotspot-add`
+  - `devices/network-wireless-hotspot-sync`
+  - `objects/bulb-red`
+  - `objects/crescent-red`
+  - `objects/cube-rgb`
+  - `objects/onion`
+  - `objects/ring-blue`
+  - `objects/ring-off`
+  - `objects/ring-red`
+  - `objects/shadow-polygon-blue`
+  - `objects/traffic-cone-blue`
+  - `objects/traffic-cone-red`
+- **Existing sister icon brought here, 1:** `actions/photo/overexposure`.
+- **Choices:** blue is 2D and red is 3D again: arrows, pins, regions, traffic cones and rings. `NodeWarnings2` to `NodeWarnings4Plus` carry two to four red dots beside the warning sign, as in Godot. Packed arrays are blue brackets with a sample of their content. `NotificationDisabled` shows `objects/bell-off`, not the sister's speech bubble the list suggested, to match the bell of `Notification`. `Override` shows the overriding property.
+- **Shadows:** no outer shadow for `array-bytes`, `array-colors`, `array-floats`, `chevrons-down` (flat signs) and `node-root` (small nodes joined by black lines). Internal shadow under the plus, the arrows and the navigation arrow, as in the sister. At 16 px the chain of `region-*-link` is a flat white sign.
+- **Mapped:**
+  - `actions/code/array-bytes`: `/icons/godot_editor/PackedByteArray.svg`
+  - `actions/code/array-colors`: `/icons/godot_editor/PackedColorArray.svg`
+  - `actions/code/array-floats`: `/icons/godot_editor/PackedFloat32Array.svg`, `/icons/godot_editor/PackedFloat64Array.svg`
+  - `actions/code/property-overriding`: `/icons/godot_editor/Override.svg`
+  - `actions/draw/draw-null`: `/icons/godot_editor/Nil.svg`
+  - `actions/draw/draw-polygon-arrow`: `/icons/godot_editor/NavigationPolygon.svg`
+  - `actions/edit/edit-path`: `/icons/godot_editor/NodePath.svg`
+  - `actions/graphs/node-root`: `/icons/godot_editor/NewRoot.svg`
+  - `actions/layout/container-nine-patch`: `/icons/godot_editor/NinePatchRect.svg`
+  - `actions/layout/data-container`: `/icons/godot_editor/PackedDataContainer.svg`
+  - `actions/map/location-arrow-up`: `/icons/godot_editor/Navigation2D.svg`
+  - `actions/map/location-arrow-up-red`: `/icons/godot_editor/Navigation3D.svg`
+  - `actions/map/map-pin`: `/icons/godot_editor/NavigationAgent3D.svg`
+  - `actions/map/map-pin-blue`: `/icons/godot_editor/NavigationAgent2D.svg`
+  - `actions/map/region-blue`: `/icons/godot_editor/NavigationRegion2D.svg`
+  - `actions/map/region-blue-link`: `/icons/godot_editor/NavigationLink2D.svg`
+  - `actions/map/region-red`: `/icons/godot_editor/NavigationRegion3D.svg`
+  - `actions/map/region-red-link`: `/icons/godot_editor/NavigationLink3D.svg`
+  - `actions/menu/dropdown`: `/icons/godot_editor/OptionButton.svg`
+  - `actions/navigation/chevrons-down`: `/icons/godot_editor/OneWayTile.svg`
+  - `actions/photo/overexposure`: `/icons/godot_editor/OverbrightIndicator.svg`
+  - `actions/selection/mesh-steel-cutout`: `/icons/godot_editor/Occluder3D.svg`
+  - `actions/selection/mesh-yellow-arrow`: `/icons/godot_editor/NavigationMesh.svg`
+  - `actions/symbols/information`: `/icons/godot_editor/NodeInfo.svg`
+  - `actions/symbols/warning`: `/icons/godot_editor/NodeWarning.svg`
+  - `actions/symbols/warning-dots-2`: `/icons/godot_editor/NodeWarnings2.svg`
+  - `actions/symbols/warning-dots-3`: `/icons/godot_editor/NodeWarnings3.svg`
+  - `actions/symbols/warning-dots-4`: `/icons/godot_editor/NodeWarnings4Plus.svg`
+  - `devices/network-wireless-hotspot-add`: `/icons/godot_editor/MultiplayerSpawner.svg`
+  - `devices/network-wireless-hotspot-sync`: `/icons/godot_editor/MultiplayerSynchronizer.svg`
+  - `objects/bell`: `/icons/godot_editor/Notification.svg`
+  - `objects/bell-off`: `/icons/godot_editor/NotificationDisabled.svg`
+  - `objects/bulb-red`: `/icons/godot_editor/OmniLight3D.svg`
+  - `objects/crescent-red`: `/icons/godot_editor/OccluderInstance3D.svg`
+  - `objects/cube-off`: `/icons/godot_editor/ObjectDisabled.svg`
+  - `objects/cube-rgb`: `/icons/godot_editor/ORMMaterial3D.svg`
+  - `objects/key-add`: `/icons/godot_editor/NewKey.svg`
+  - `objects/onion`: `/icons/godot_editor/Onion.svg`
+  - `objects/ring-blue`: `/icons/godot_editor/Node2D.svg`
+  - `objects/ring-off`: `/icons/godot_editor/NodeDisabled.svg`
+  - `objects/ring-red`: `/icons/godot_editor/Node3D.svg`
+  - `objects/shadow-polygon-blue`: `/icons/godot_editor/OccluderPolygon2D.svg`
+  - `objects/traffic-cone-blue`: `/icons/godot_editor/NavigationObstacle2D.svg`
+  - `objects/traffic-cone-red`: `/icons/godot_editor/NavigationObstacle3D.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D148, Godot node types (10 of 18): 28 icons, 46 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

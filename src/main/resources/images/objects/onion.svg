@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/onion.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1446" y="-0.1495" width="1.2891" height="1.2991">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back31-a" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffe6b3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e6a34d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#994d00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(23,23) scale(.98) translate(-23,-23)">
+     <path d="M23 1.4 C24.4 8 30 10 36 14.4 C42 18.6 45 23.4 45 28.4 C45 37 35.6 43.6 23 43.6 C10.4 43.6 1 37 1 28.4 C1 23.4 4 18.6 10 14.4 C16 10 21.6 8 23 1.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back31-art">
+   <g transform="scale(0.32609)">
+    <g transform="translate(23,23) scale(.98) translate(-23,-23)">
+     <path d="M23 1.4 C24.4 8 30 10 36 14.4 C42 18.6 45 23.4 45 28.4 C45 37 35.6 43.6 23 43.6 C10.4 43.6 1 37 1 28.4 C1 23.4 4 18.6 10 14.4 C16 10 21.6 8 23 1.4 z" style="fill:url(#back31-a);stroke:#663300;stroke-linejoin:round;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M23 9 C10 16 10 36 23 43" style="fill:none;stroke:#663300;stroke-linejoin:round;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M23 9 C36 16 36 36 23 43" style="fill:none;stroke:#663300;stroke-linejoin:round;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
