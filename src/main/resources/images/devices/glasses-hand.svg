@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/glasses-hand.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back15-glasses37-gl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 2.97 2 A 0.5 0.5 0 0 0 2.842 2.025 A 0.5 0.5 0 0 0 2.553 2.276 L 0.901 5.582 C 0.351 6.041 -2.413e-06 6.731 -2.413e-06 7.5 L -2.413e-06 9.5 C -2.413e-06 10.877 1.124 11.999 2.501 11.999 L 4.499 11.999 C 5.875 11.999 7 10.877 7 9.5 L 7 7.5 C 7 7.457 7 7.415 6.998 7.372 C 7.176 7.287 7.342 7.251 7.5 7.251 C 7.658 7.251 7.824 7.287 8.003 7.372 C 8.001 7.415 8.001 7.457 8.001 7.5 L 8.001 9.5 C 8.001 10.877 9.123 11.999 10.5 11.999 L 12.5 11.999 C 13.876 11.999 15.001 10.877 15.001 9.5 L 15.001 7.5 C 15.001 6.731 14.65 6.041 14.1 5.582 L 12.448 2.276 A 0.5 0.5 0 0 0 11.777 2.052 A 0.5 0.5 0 0 0 11.553 2.723 L 12.695 5.008 C 12.63 5.003 12.566 4.999 12.5 4.999 L 10.5 4.999 C 9.519 4.999 8.668 5.571 8.259 6.396 C 8.013 6.301 7.76 6.25 7.5 6.25 C 7.241 6.25 6.988 6.301 6.742 6.396 C 6.333 5.571 5.48 4.999 4.499 4.999 L 2.501 4.999 C 2.436 4.999 2.37 5.003 2.306 5.008 L 3.448 2.723 A 0.5 0.5 0 0 0 3.223 2.052 A 0.5 0.5 0 0 0 2.97 2 z " transform="translate(7.0000,4.6625) scale(0.93250,0.93250) translate(-7.5067,-7.0000)" />
+  </clipPath>
+  <linearGradient id="front16-hand34-hand-hd" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.55" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3d1ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.0000,4.6625) scale(0.93250,0.93250) translate(-7.5067,-7.0000)">
+     <g>
+      <path d="M1 6.5 L3 2.5 M14 6.5 L12 2.5 M6 7.5 Q7.5 6 9 7.5" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round" />
+      <rect x="0.5" y="5.5" width="6" height="6" rx="2" style="fill:#000000;stroke:#000000;stroke-width:1" />
+      <rect x="8.5" y="5.5" width="6" height="6" rx="2" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.8868,10.2500) scale(0.64538,0.64538) translate(-7.4933,-7.4933)">
+     <g>
+      <g transform="translate(0.150,0.150) scale(0.31957)">
+       <path d="M16.87 44.47 L16.87 41.40 L4.60 29.13 L4.60 23.00 L7.67 23.00 L16.87 29.13 L16.87 7.67 L23.00 7.67 L23.00 1.53 L29.13 1.53 L29.13 4.60 L35.27 4.60 L35.27 10.73 L41.40 10.73 L41.40 32.20 L38.33 38.33 L38.33 44.47 z M23.0 7.667 V23.0 M29.133 4.6 V23.0 M35.267 10.733 V23.0" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-glasses">
+   <g transform="translate(7.0000,4.6625) scale(0.93250,0.93250) translate(-7.5067,-7.0000)">
+    <g id="back15-glasses37-glasses">
+     <path d="M1 6.5 L3 2.5 M14 6.5 L12 2.5 M6 7.5 Q7.5 6 9 7.5" style="fill:none;stroke:#333333;stroke-width:1;stroke-linecap:round" />
+     <rect x="0.5" y="5.5" width="6" height="6" rx="2" style="fill:url(#back15-glasses37-gl);stroke:#333333;stroke-width:1" />
+     <rect x="8.5" y="5.5" width="6" height="6" rx="2" style="fill:url(#back15-glasses37-gl);stroke:#333333;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 22.997 0.014 A 1.518 1.518 0 0 0 21.482 1.529 L 21.482 6.151 L 16.87 6.151 A 1.518 1.518 0 0 0 15.355 7.666 L 15.355 26.293 L 8.508 21.738 A 1.518 1.518 0 0 0 7.665 21.482 L 4.597 21.482 A 1.518 1.518 0 0 0 3.082 22.998 L 3.082 29.134 A 1.518 1.518 0 0 0 3.527 30.204 L 15.355 42.032 L 15.355 44.466 A 1.518 1.518 0 0 0 16.87 45.991 L 38.329 45.991 A 1.518 1.518 0 0 0 39.844 44.466 L 39.844 38.689 L 42.761 32.875 A 1.518 1.518 0 0 0 42.922 32.202 L 42.922 10.734 A 1.518 1.518 0 0 0 41.397 9.209 L 36.786 9.209 L 36.786 4.597 A 1.518 1.518 0 0 0 35.27 3.082 L 30.649 3.082 L 30.649 1.529 A 1.518 1.518 0 0 0 29.134 0.014 L 22.997 0.014 z " transform="translate(-0.5,0.4) translate(10.8868,10.2500) scale(0.64538,0.64538) translate(-7.4933,-7.4933) translate(0.150,0.150) scale(0.31957)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front16-hand">
+   <g transform="translate(10.8868,10.2500) scale(0.64538,0.64538) translate(-7.4933,-7.4933)">
+    <g id="front16-hand34-hand">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M16.87 44.47 L16.87 41.40 L4.60 29.13 L4.60 23.00 L7.67 23.00 L16.87 29.13 L16.87 7.67 L23.00 7.67 L23.00 1.53 L29.13 1.53 L29.13 4.60 L35.27 4.60 L35.27 10.73 L41.40 10.73 L41.40 32.20 L38.33 38.33 L38.33 44.47 z M23.0 7.667 V23.0 M29.133 4.6 V23.0 M35.267 10.733 V23.0" style="fill:url(#front16-hand34-hand-hd);stroke:#262659;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

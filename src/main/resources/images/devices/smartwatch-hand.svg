@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/smartwatch-hand.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back11-watch31-strap" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#666666;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back11-watch31-case" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#cccccc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666666;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="back11-watch31-screen" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.5" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#003399;stop-opacity:1" />
+  </radialGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 5.1 4.376e-05 A 0.3 0.3 0 0 0 4.8 0.274 L 4.592 2.772 C 3.007 3.75 1.949 5.503 1.949 7.5 C 1.949 9.496 3.007 11.249 4.592 12.228 L 4.8 14.725 A 0.3 0.3 0 0 0 5.1 14.999 L 9.9 14.999 A 0.3 0.3 0 0 0 10.2 14.725 L 10.408 12.228 C 11.637 11.469 12.55 10.243 12.898 8.8 L 13.552 8.8 C 13.879 8.8 14.15 8.526 14.15 8.199 L 14.15 6.801 C 14.15 6.474 13.879 6.2 13.552 6.2 L 12.898 6.2 C 12.55 4.757 11.637 3.531 10.408 2.772 L 10.2 0.274 A 0.3 0.3 0 0 0 9.9 4.376e-05 L 5.1 4.376e-05 z " transform="translate(5.0000,6.1463) scale(0.81878,0.81878) translate(-8.0533,-7.5067)" />
+  </clipPath>
+  <linearGradient id="front12-hand28-hand-hd" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.55" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3d1ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(5.0000,6.1463) scale(0.81878,0.81878) translate(-8.0533,-7.5067)">
+     <g>
+      <path d="M5.1 0.3 H9.9 L10.5 7.5 L9.9 14.7 H5.1 L4.5 7.5 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round" />
+      <rect x="12.35" y="6.5" width="1.5" height="2" rx="0.3" style="fill:#000000;stroke:#000000;stroke-width:0.6" />
+      <circle cx="7.5" cy="7.5" r="5.25" style="fill:#000000;stroke:#000000;stroke-width:0.6" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.8868,10.2500) scale(0.64538,0.64538) translate(-7.4933,-7.4933)">
+     <g>
+      <g transform="translate(0.150,0.150) scale(0.31957)">
+       <path d="M16.87 44.47 L16.87 41.40 L4.60 29.13 L4.60 23.00 L7.67 23.00 L16.87 29.13 L16.87 7.67 L23.00 7.67 L23.00 1.53 L29.13 1.53 L29.13 4.60 L35.27 4.60 L35.27 10.73 L41.40 10.73 L41.40 32.20 L38.33 38.33 L38.33 44.47 z M23.0 7.667 V23.0 M29.133 4.6 V23.0 M35.267 10.733 V23.0" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-watch">
+   <g transform="translate(5.0000,6.1463) scale(0.81878,0.81878) translate(-8.0533,-7.5067)">
+    <g id="back11-watch31-watch">
+     <path d="M5.1 0.3 H9.9 L10.5 7.5 L9.9 14.7 H5.1 L4.5 7.5 z" style="fill:url(#back11-watch31-strap);stroke:#000000;stroke-width:0.6;stroke-linejoin:round" />
+     <rect x="12.35" y="6.5" width="1.5" height="2" rx="0.3" style="fill:#999999;stroke:#333333;stroke-width:0.6" />
+     <circle cx="7.5" cy="7.5" r="5.25" style="fill:url(#back11-watch31-case);stroke:#333333;stroke-width:0.6" />
+     <circle cx="7.5" cy="7.5" r="3.75" style="fill:url(#back11-watch31-screen);stroke:#003366;stroke-width:0.6" />
+     <path d="M7.5 5.0 V7.5 H9.5" style="fill:none;stroke:#ffffff;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 22.997 0.014 A 1.518 1.518 0 0 0 21.482 1.529 L 21.482 6.151 L 16.87 6.151 A 1.518 1.518 0 0 0 15.355 7.666 L 15.355 26.293 L 8.508 21.738 A 1.518 1.518 0 0 0 7.665 21.482 L 4.597 21.482 A 1.518 1.518 0 0 0 3.082 22.998 L 3.082 29.134 A 1.518 1.518 0 0 0 3.527 30.204 L 15.355 42.032 L 15.355 44.466 A 1.518 1.518 0 0 0 16.87 45.991 L 38.329 45.991 A 1.518 1.518 0 0 0 39.844 44.466 L 39.844 38.689 L 42.761 32.875 A 1.518 1.518 0 0 0 42.922 32.202 L 42.922 10.734 A 1.518 1.518 0 0 0 41.397 9.209 L 36.786 9.209 L 36.786 4.597 A 1.518 1.518 0 0 0 35.27 3.082 L 30.649 3.082 L 30.649 1.529 A 1.518 1.518 0 0 0 29.134 0.014 L 22.997 0.014 z " transform="translate(-0.5,0.4) translate(10.8868,10.2500) scale(0.64538,0.64538) translate(-7.4933,-7.4933) translate(0.150,0.150) scale(0.31957)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front12-hand">
+   <g transform="translate(10.8868,10.2500) scale(0.64538,0.64538) translate(-7.4933,-7.4933)">
+    <g id="front12-hand28-hand">
+     <g transform="translate(0.150,0.150) scale(0.31957)">
+      <path d="M16.87 44.47 L16.87 41.40 L4.60 29.13 L4.60 23.00 L7.67 23.00 L16.87 29.13 L16.87 7.67 L23.00 7.67 L23.00 1.53 L29.13 1.53 L29.13 4.60 L35.27 4.60 L35.27 10.73 L41.40 10.73 L41.40 32.20 L38.33 38.33 L38.33 44.47 z M23.0 7.667 V23.0 M29.133 4.6 V23.0 M35.267 10.733 V23.0" style="fill:url(#front12-hand28-hand-hd);stroke:#262659;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

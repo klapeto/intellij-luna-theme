@@ -31,6 +31,50 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D109, Android Studio devices 3 of 3: 17 icons, 32 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D109"
+- **New designs, 15:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `devices/cellphone-gear`, `laptop-resize`, `cellphone-resize`, `tablet-resize`, `foldable-resize`, `smartwatch-1`, `smartwatch-2`, `smartwatch-hand`, `smartwatch-rotate`, `glasses-hand`, `glasses-camera`, `actions/system/shutdown-sound`, `actions/view/eye-focus`, `actions/navigation/hand-focus`, `actions/player/media-record-focus`.
+- **From the sister, 2:** `actions/navigation/handle-move`, and `status/weather-clear` from its `applets/weather-clear`.
+- **Based on:** each SVG names its source.
+- **Shadows:** none under `handle-move`, which has none at 16 px in the sister, and under the green corners of the `-focus` icons; blurred internal shadow to the lower left under the objects in front.
+- **Mapped:**
+  - `actions/clock/history`: `/studio/icons/emulator/toolbar/snapshots.svg`
+  - `actions/favourites/favourites`: `/studio/icons/emulator/tv/watchlist.svg`
+  - `actions/misc/crosshairs`: `/studio/icons/emulator/xr/reset-position.svg`
+  - `actions/navigation/hand-focus`: `/studio/icons/emulator/xr/hand-tracking.svg`
+  - `actions/navigation/handle-move`: `/studio/icons/emulator/xr/pan.svg`
+  - `actions/player/media-record-focus`: `/studio/icons/emulator/toolbar/screen-record.svg`
+  - `actions/player/start`: `/studio/icons/emulator/snapshots/load-snapshot.svg`
+  - `actions/selection/cursor`: `/studio/icons/emulator/xr/interact.svg`
+  - `actions/system/shutdown-sound`: `/studio/icons/emulator/toolbar/power-menu.svg`
+  - `actions/user/user`: `/studio/icons/emulator/tv/dashboard.svg`
+  - `actions/view/eye-focus`: `/studio/icons/emulator/xr/eye-gaze.svg`
+  - `actions/view/view-hidden`: `/studio/icons/emulator/xr/passthrough-off.svg`
+  - `actions/window/window-navigation-bottom`: `/studio/icons/emulator/xr/taskbar.svg`
+  - `actions/window/window-stack`: `/studio/icons/emulator/toolbar/overview.svg`
+  - `actions/zoom/zoom-in`: `/studio/icons/emulator/xr/dolly.svg`
+  - `devices/cellphone-gear`: `/studio/icons/emulator/toolbar/device-settings.svg`
+  - `devices/cellphone-resize`: `/studio/icons/emulator/toolbar/resize-phone.svg`
+  - `devices/foldable-resize`: `/studio/icons/emulator/toolbar/resize-foldable.svg`
+  - `devices/glasses`: `/studio/icons/emulator/xr/glasses-display.svg`
+  - `devices/glasses-camera`: `/studio/icons/emulator/xr/glasses-camera.svg`
+  - `devices/glasses-hand`: `/studio/icons/emulator/xr/glasses-touchbar.svg`
+  - `devices/laptop-resize`: `/studio/icons/emulator/toolbar/resize-desktop.svg`
+  - `devices/peripherals`: `/studio/icons/emulator/xr/mouse-keyboard-mode.svg`
+  - `devices/smartwatch-1`: `/studio/icons/emulator/wear/button-1.svg`
+  - `devices/smartwatch-2`: `/studio/icons/emulator/wear/button-2.svg`
+  - `devices/smartwatch-hand`: `/studio/icons/emulator/wear/palm.svg`
+  - `devices/smartwatch-rotate`: `/studio/icons/emulator/wear/tilt.svg`
+  - `devices/tablet-resize`: `/studio/icons/emulator/toolbar/resize-tablet.svg`
+  - `devices/video-television`: `/studio/icons/emulator/tv/live-channels.svg`
+  - `mime/image-file`: `/studio/icons/emulator/xr/environment.svg`
+  - `objects/heart-pulse`: `/studio/icons/emulator/wear/health-services.svg`
+  - `status/weather-clear`: `/studio/icons/emulator/xr/environment-day.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** none.
+
 ### 2026-12-29 — D108, Android Studio devices 2 of 3: 16 icons, 32 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

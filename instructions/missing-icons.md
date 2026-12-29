@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1689 icons for 8326 IDE paths. The number of D designs is an upper limit: many
+Already done: 1706 icons for 8358 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -246,7 +246,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D106 (done) | Android Studio: layout, navigation and Compose editors (5 of 5) | 45 | 49 |
 | D107 (done) | Android Studio: devices and emulator (1 of 3) | 31 | 61 |
 | D108 (done) | Android Studio: devices and emulator (2 of 3) | 32 | 32 |
-| D109 | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
+| D109 (done) | Android Studio: devices and emulator (3 of 3) | 32 | 32 |
 | D110 | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
 | D111 | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
 | D112 | Android Studio: Gemini (1 of 2) | 28 | 31 |
@@ -4460,38 +4460,38 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D109: Android Studio: devices and emulator (3 of 3)
 
-- [ ] `/studio/icons/emulator/snapshots/load-snapshot.svg`
-- [ ] `/studio/icons/emulator/toolbar/device-settings.svg`
-- [ ] `/studio/icons/emulator/toolbar/overview.svg`
-- [ ] `/studio/icons/emulator/toolbar/power-menu.svg`
-- [ ] `/studio/icons/emulator/toolbar/resize-desktop.svg`
-- [ ] `/studio/icons/emulator/toolbar/resize-foldable.svg`
-- [ ] `/studio/icons/emulator/toolbar/resize-phone.svg`
-- [ ] `/studio/icons/emulator/toolbar/resize-tablet.svg`
-- [ ] `/studio/icons/emulator/toolbar/screen-record.svg`
-- [ ] `/studio/icons/emulator/toolbar/snapshots.svg`
-- [ ] `/studio/icons/emulator/tv/dashboard.svg`
-- [ ] `/studio/icons/emulator/tv/live-channels.svg`
-- [ ] `/studio/icons/emulator/tv/watchlist.svg`
-- [ ] `/studio/icons/emulator/wear/button-1.svg`
-- [ ] `/studio/icons/emulator/wear/button-2.svg`
-- [ ] `/studio/icons/emulator/wear/health-services.svg`
-- [ ] `/studio/icons/emulator/wear/palm.svg`
-- [ ] `/studio/icons/emulator/wear/tilt.svg`
-- [ ] `/studio/icons/emulator/xr/dolly.svg`
-- [ ] `/studio/icons/emulator/xr/environment-day.svg`
-- [ ] `/studio/icons/emulator/xr/environment.svg`
-- [ ] `/studio/icons/emulator/xr/eye-gaze.svg`
-- [ ] `/studio/icons/emulator/xr/glasses-camera.svg`
-- [ ] `/studio/icons/emulator/xr/glasses-display.svg`
-- [ ] `/studio/icons/emulator/xr/glasses-touchbar.svg`
-- [ ] `/studio/icons/emulator/xr/hand-tracking.svg`
-- [ ] `/studio/icons/emulator/xr/interact.svg`
-- [ ] `/studio/icons/emulator/xr/mouse-keyboard-mode.svg`
-- [ ] `/studio/icons/emulator/xr/pan.svg`
-- [ ] `/studio/icons/emulator/xr/passthrough-off.svg`
-- [ ] `/studio/icons/emulator/xr/reset-position.svg`
-- [ ] `/studio/icons/emulator/xr/taskbar.svg`
+- [x] `/studio/icons/emulator/snapshots/load-snapshot.svg`
+- [x] `/studio/icons/emulator/toolbar/device-settings.svg`
+- [x] `/studio/icons/emulator/toolbar/overview.svg`
+- [x] `/studio/icons/emulator/toolbar/power-menu.svg`
+- [x] `/studio/icons/emulator/toolbar/resize-desktop.svg`
+- [x] `/studio/icons/emulator/toolbar/resize-foldable.svg`
+- [x] `/studio/icons/emulator/toolbar/resize-phone.svg`
+- [x] `/studio/icons/emulator/toolbar/resize-tablet.svg`
+- [x] `/studio/icons/emulator/toolbar/screen-record.svg`
+- [x] `/studio/icons/emulator/toolbar/snapshots.svg`
+- [x] `/studio/icons/emulator/tv/dashboard.svg`
+- [x] `/studio/icons/emulator/tv/live-channels.svg`
+- [x] `/studio/icons/emulator/tv/watchlist.svg`
+- [x] `/studio/icons/emulator/wear/button-1.svg`
+- [x] `/studio/icons/emulator/wear/button-2.svg`
+- [x] `/studio/icons/emulator/wear/health-services.svg`
+- [x] `/studio/icons/emulator/wear/palm.svg`
+- [x] `/studio/icons/emulator/wear/tilt.svg`
+- [x] `/studio/icons/emulator/xr/dolly.svg`
+- [x] `/studio/icons/emulator/xr/environment-day.svg`
+- [x] `/studio/icons/emulator/xr/environment.svg`
+- [x] `/studio/icons/emulator/xr/eye-gaze.svg`
+- [x] `/studio/icons/emulator/xr/glasses-camera.svg`
+- [x] `/studio/icons/emulator/xr/glasses-display.svg`
+- [x] `/studio/icons/emulator/xr/glasses-touchbar.svg`
+- [x] `/studio/icons/emulator/xr/hand-tracking.svg`
+- [x] `/studio/icons/emulator/xr/interact.svg`
+- [x] `/studio/icons/emulator/xr/mouse-keyboard-mode.svg`
+- [x] `/studio/icons/emulator/xr/pan.svg`
+- [x] `/studio/icons/emulator/xr/passthrough-off.svg`
+- [x] `/studio/icons/emulator/xr/reset-position.svg`
+- [x] `/studio/icons/emulator/xr/taskbar.svg`
 
 ## D110: Android Studio: profiler, inspectors, logs and tests (1 of 2)
 
