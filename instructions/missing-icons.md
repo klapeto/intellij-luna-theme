@@ -7,14 +7,17 @@ and their names, are the only basis; every icon is made in or brought from KDE-p
 `python3 instructions/icon-batches.py build` on 2026-12-27, which compares
 those icons with `luna.theme.json`. It does not update itself. D01 to D98 are done. Android Studio was
 added on 2026-12-29 with `build --append`: D99 to D115 and A10 to A12. What didn't fit in those went into D116.
+The plugins installed in addition to the bundled ones were added the same day in the same way: D117 to D119, A13 and A14.
 
-IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3, WebStorm 2026.2.0.1, IntelliJ IDEA 2025.2, GoLand 2024.3.5.
+IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3, WebStorm 2026.2.0.1, IntelliJ IDEA 2025.2, GoLand 2024.3.5, plugins installed in them.
 
 | Batches | Icons | Designs to make in the sister | IDE paths |
 |---|---|---|---|
 | **D01 to D98**, done: new picture for missing IDE icons | 3784 | 3784 | 6286 |
-| **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
+| **D99 to D116**, done: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
+| **D117 to D119**: new pictures for installed plugins | 98 | 98 | 122 |
+| **A13 and A14**: only mappings for installed plugins, to be checked | 0 | 0 | 90 |
 
 Already done: 1765 icons for 8537 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
@@ -57,37 +60,43 @@ No IDE path uses these 7 images now. Look here first when a D line needs a pictu
 | Logos of IDEs and editors | 111 |
 | Logos of OpenRouter and Pi | 2 |
 | White arrows of menus, for selected rows | 2 |
+| Icons of the web pages inside Nx Console, which no theme can replace | 30 |
+| Logos in the AI Assistant plugin: ACP, Air, Claude, Codex, Copilot, Gemini, Junie and OpenAI | 12 |
 | Logos of Air, Claude (grey), Cursor, GitHub Copilot, VS Code and Windsurf | 8 |
 | Logos of Angular, Bun, Grunt, gulp, Mocha and V8 | 9 |
 | Logos of Actix, Axum, dep and Google App Engine | 5 |
 | Logos of asdf, Evo, Homebrew, NumPy, pandas, Poetry, Polars, pyenv and PyTorch | 14 |
+| Logos of Anaconda, Evo, Hatch, Hugging Face, pip, TensorFlow and uv in the Python plugin | 14 |
+| Parts of the chat bubbles and a joke picture in the AI Assistant plugin | 4 |
 | Logos of Meson, PlatformIO, Cygwin, MinGW, Lauterbach, Visual C++, QNX, Qt, STM32CubeMX, vcpkg and west | 24 |
 | Logos of CUDA, Closure, ESLint, Gradle, Jest, Prettier, Stylelint and Vue | 21 |
 | Logos of Bootstrap, Cucumber, Cypress, Figma, Flow, Foundation, htmx, Karma and React | 13 |
-| Logos of databases, browsers, CI services, issue trackers and AI providers | 129 |
+| Logos of databases, browsers, CI services, issue trackers and AI providers | 130 |
 | Logos of Jakarta EE, Ktor, Lombok and Maven | 11 |
 | Logos of Anaconda, Black, Hatch, Pipenv, Pyright, Ruff and uv | 10 |
 | Logos of Express, Next.js, Node.js, Nuxt, Playwright, pnpm, Protractor, Vite, Vitest and Yarn | 11 |
 | Logos of Podman and werf | 3 |
 | Logos of Godot and Xcode | 12 |
-| Logos of Gemini and Gemma in Android Studio | 12 |
+| Logos of Gemini and Gemma in Android Studio | 11 |
 | Logos of JetBrains, Junie, Megachat and OpenCode | 12 |
 | Logos of Qodana, Redoc and Swagger | 4 |
 | Logos of tSQLt and utPLSQL | 2 |
+| Logos of Godot, Pico and Unity for Unity development | 10 |
 | Logo of Flyway | 1 |
+| Logos of GitLab, Gradle, Gemini and Nx in plugins | 5 |
 | Logos of JBoss, Maven, Micronaut, MicroProfile, Project Reactor, Quarkus and Spring | 19 |
 | Corner marks with logos: GitHub, JetBrains, JavaScript, Kotlin, Spring | 6 |
 | Window buttons, check boxes, shadows and other parts of the look and feel | 157 |
 | Logos of Tomcat and Vagrant | 2 |
 | Logo of JetBrains Toolbox | 1 |
-| Godot engine node types | 985 |
+| Godot engine node types | 983 |
 | Icon set for the branding of GitHub Actions | 287 |
 | Logos of AsyncAPI, Claude Code, Codex and Junie | 7 |
 | Logo of DataGrip | 1 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Logos of Hibernate and Ktor in the Java plugins | 4 |
 | Logo of CVS | 2 |
-| Promotion, "what's new", surveys and onboarding | 96 |
+| Promotion, "what's new", surveys and onboarding | 93 |
 | Logo of Spring for Spring Boot and inlay hints | 6 |
 | Logo of Perforce | 1 |
 | Logos of Spring, Hibernate, TestNG and Thymeleaf as tool windows and files | 6 |
@@ -103,9 +112,8 @@ No IDE path uses these 7 images now. Look here first when a D line needs a pictu
 | Logos of gRPC, React, Redux, ReSharper and Unreal Engine in Rider | 13 |
 | Empty placeholder, a 4 px dot | 1 |
 | Logo of PyCharm in the Python plugin | 2 |
-| Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio | 12 |
+| Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio | 11 |
 | Question mark on a breakpoint, 7 px wide | 2 |
-| Logos of Godot, Pico and Unity for Unity development | 8 |
 | Folder with the GitHub logo | 1 |
 | Empty frame that ReSharper draws around its bulb | 1 |
 | Logos of JetBrains and ReSharper in Rider | 8 |
@@ -128,8 +136,8 @@ No IDE path uses these 7 images now. Look here first when a D line needs a pictu
 | Logos of Cucumber and Node.js in Gherkin and Kotlin's project wizard | 4 |
 | Checkerboard texture behind transparent pictures | 1 |
 | Colour swatches that ReSharper tints itself | 2 |
-| Pictures larger than 24 px (illustrations and large logos) | 283 |
-| Blank icons | 41 |
+| Pictures larger than 24 px (illustrations and large logos) | 298 |
+| Blank icons | 42 |
 
 Dark versions (`_dark.svg`) are not counted. 220 paths in the theme are in none of these
 IDEs, for example those of Android Studio or older versions; they do no harm.
@@ -259,6 +267,11 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | A12 (done) | Same name, to be checked (2 of 2) | 0 | 62 |
 
 
+| D117 | Plugin JetBrains AI Assistant (1 of 2) | 38 | 42 |
+| D118 | Plugin JetBrains AI Assistant (2 of 2) | 38 | 51 |
+| D119 | Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before | 22 | 29 |
+| A13 | Known twins (1 of 1) | 0 | 62 |
+| A14 | Same name, to be checked (1 of 1) | 0 | 28 |
 
 ## D01: Editor, actions and general controls (1 of 5)
 
@@ -4835,3 +4848,187 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 - [x] `preferences/sound` <- `/studio/icons/profiler/events/volume-up.svg` **[check]**
 - [x] `status/audio/sound-medium` <- `/studio/icons/profiler/events/volume-down.svg` **[check]**
 
+## D117: Plugin JetBrains AI Assistant (1 of 2)
+
+- [ ] `/icons/agent-model.svg`
+- [ ] `/icons/aiAssistantHashTag.svg`
+- [ ] `/icons/aiGroups/AIGroupsLogo.svg`
+- [ ] `/icons/aiGroups/priority/mid.svg`
+- [ ] `/icons/AIInsightItem.svg`
+- [ ] `/icons/AIInsightLoader.svg` (14×14); also: `/icons/aiGroups/AIGroupsLoader.svg`
+- [ ] `/icons/AIInsightWidgetDisabled.svg` (12×12)
+- [ ] `/icons/AIInsightWidgetEnabled.svg` (12×12)
+- [ ] `/icons/aiTree.svg`
+- [ ] `/icons/attached.svg` (13×13)
+- [ ] `/icons/brain.svg`; also: `/icons/chat/model/brain.svg`
+- [ ] `/icons/bullet.svg` (20×20)
+- [ ] `/icons/expui/byokIcon.svg` (15×15)
+- [ ] `/icons/chartGeneration.svg`
+- [ ] `/icons/expui/chat/agentMode.svg`
+- [ ] `/icons/chat/context/autoContextOff.svg`
+- [ ] `/icons/chat/context/autoContextOn.svg`
+- [ ] `/icons/chat/context/pickContextOff.svg`; also: `/icons/chat/contextPicker/pickContextOff.svg`
+- [ ] `/icons/chat/context/pickContextOn.svg`; also: `/icons/chat/contextPicker/pickContextOn.svg`
+- [ ] `/icons/chat/context/scissors.svg`
+- [ ] `/icons/chat/mode/beta_purple.svg`
+- [ ] `/icons/chat/mode/downloadAgent.svg`
+- [ ] `/icons/chat/mode/downloadAgentInProgress.svg`
+- [ ] `/icons/chat/model/beta.svg`
+- [ ] `/icons/expui/chat/sendFollowUp.svg`
+- [ ] `/icons/chatResponse.svg` (20×20)
+- [ ] `/icons/convertToComment.svg`
+- [ ] `/icons/copyChat.svg`
+- [ ] `/icons/copyInsight.svg`
+- [ ] `/icons/doneButton.svg`
+- [ ] `/icons/doneStatus.svg`
+- [ ] `/icons/errorState.svg` (20×20)
+- [ ] `/icons/hideInsight.svg`
+- [ ] `/icons/hub/airplane.svg`
+- [ ] `/icons/hub/airplaneDisabled.svg`
+- [ ] `/icons/hub/experimentalFeatures.svg`
+- [ ] `/icons/hub/logoNoLogin.svg` (20×20)
+- [ ] `/icons/hub/toolbarAirplane.svg` (20×20)
+
+## D118: Plugin JetBrains AI Assistant (2 of 2)
+
+- [ ] `/icons/hub/toolbarDisabled.svg` (20×20)
+- [ ] `/icons/insight.svg`
+- [ ] `/icons/insightActive.svg`
+- [ ] `/icons/insightDisabled.svg`
+- [ ] `/icons/intentionBulbInlinePrompt.svg`
+- [ ] `/icons/lightEdit.svg`; also: `/icons/chat/mode/codeGeneration.svg`
+- [ ] `/icons/pauseState.svg` (20×20)
+- [ ] `/icons/pauseStatus.svg`
+- [ ] `/icons/perplexity.svg` (20×20)
+- [ ] `/icons/projectWizard.svg`
+- [ ] `/icons/rate.svg` (20×20)
+- [ ] `/icons/RecapIcon.svg`
+- [ ] `/icons/RecapSuspendedIcon.svg`
+- [ ] `/icons/resetTask.svg`
+- [ ] `/icons/RiderNextCodeReview.svg`
+- [ ] `/icons/RiderNextLogo.svg`
+- [ ] `/icons/RiderNextSend.svg`; also: `/icons/expui/chat/IJNextSend.svg`
+- [ ] `/icons/sendToEditor.svg`; also: `/icons/expui/sendToEditor.svg`
+- [ ] `/icons/sendToJupyter.svg`
+- [ ] `/icons/setCurrentDirectory.svg`
+- [ ] `/icons/smallBetaLabel.svg` (10×16)
+- [ ] `/icons/spinner/01.svg`; also: `/icons/spinner/23.svg`, `/icons/spinner/24.svg`
+- [ ] `/icons/spinner/02.svg`
+- [ ] `/icons/spinner/03.svg`
+- [ ] `/icons/spinner/04.svg`
+- [ ] `/icons/spinner/05.svg`; also: `/icons/spinner/06.svg`, `/icons/spinner/07.svg`
+- [ ] `/icons/spinner/08.svg`
+- [ ] `/icons/spinner/09.svg`
+- [ ] `/icons/spinner/10.svg`
+- [ ] `/icons/spinner/11.svg`; also: `/icons/spinner/12.svg`, `/icons/spinner/13.svg`
+- [ ] `/icons/spinner/14.svg`; same name: `/icons/spinner/16.svg`, `/icons/spinner/20.svg`
+- [ ] `/icons/spinner/15.svg`
+- [ ] `/icons/spinner/17.svg`; also: `/icons/spinner/18.svg`, `/icons/spinner/19.svg`
+- [ ] `/icons/spinner/21.svg`
+- [ ] `/icons/spinner/22.svg`
+- [ ] `/icons/stoppedState.svg` (20×20)
+- [ ] `/icons/stoppedStatus.svg`
+- [ ] `/icons/webSearch/webSearchOn.svg`
+
+## D119: Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before
+
+- [ ] `/icons/add_sdk.svg`; also: `/icons/expui/addSDK.svg`
+- [ ] `/icons/expui/apiDumpExperimental.svg`
+- [ ] `/icons/expui/apiDumpExposed.svg`
+- [ ] `/icons/expui/apiDumpUnreviewed.svg`
+- [ ] `/icons/default.svg`; also: `/icons/expui/default.svg`
+- [ ] `/icons/devkitDozingOff.svg`; also: `/icons/expui/devkitDozingOff.svg`
+- [ ] `/icons/devkitUnavailable.svg`; also: `/icons/expui/devkitUnavailable.svg`
+- [ ] `/icons/devkitWakingOn.svg`; also: `/icons/expui/devkitWakingOn.svg`
+- [ ] `/icons/gutter/descriptionFile.svg` (12×12)
+- [ ] `/icons/expui/pluginV2.svg`
+- [ ] `/icons/processBack.svg`
+- [ ] `/icons/processBackError.svg`
+- [ ] `/icons/processError.svg`
+- [ ] `/icons/expui/projectService.svg`
+- [ ] `/icons/sdk_closed.svg`; also: `/icons/expui/sdkClosed.svg`
+- [ ] `/icons/expui/service.svg`
+- [ ] `/icons/TscnFile.svg`; also: `/icons/tscnFile.svg`
+- [ ] `/rider/expui/toolwindows/toolWindowCSharpPromo@20x20.svg` (20×20)
+- [ ] `/studio/icons/common/video-capture.svg`
+- [ ] `/studio/icons/emulator/xr/environment-night.svg`
+- [ ] `/studio/icons/emulator/xr/glasses-button-1.svg`
+- [ ] `/studio/icons/emulator/xr/glasses-button-2.svg`
+
+## A13: Known twins (1 of 1)
+
+- [ ] `actions/code/brackets` <- `/icons/codeCell.svg`
+- [ ] `actions/code/dependency-analyzer` <- `/icons/targetgroup.svg`
+- [ ] `actions/code/function` <- `/icons/com/jetbrains/pythonCore/python/function.svg`, `/icons/com/jetbrains/pythonCore/python/expui/function.svg`
+- [ ] `actions/code/module` <- `/icons/skills/skills.svg`
+- [ ] `actions/code/package` <- `/icons/com/intellij/python/sdk/ui/expui/pythonPackages.svg`
+- [ ] `actions/code/variable-star` <- `/icons/com/jetbrains/pythonCore/python/debug/specialVar.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/specialVar.svg`
+- [ ] `actions/debug/bug` <- `/icons/com/jetbrains/pythonCore/python/attachDebugger.svg`, `/icons/com/jetbrains/pythonCore/python/expui/attachDebugger.svg`
+- [ ] `actions/edit/edit` <- `/icons/com/intellij/python/pytools/ui/expui/edit.svg`
+- [ ] `actions/favourites/dislike-off` <- `/icons/Dislike.svg`, `/icons/expui/Dislike.svg`
+- [ ] `actions/favourites/like-off` <- `/icons/Like.svg`, `/icons/expui/Like.svg`
+- [ ] `actions/file/document-analyze` <- `/icons/expui/apiDump.svg`
+- [ ] `actions/im/chat` <- `/icons/aiAssistantChat.svg`
+- [ ] `actions/im/chat` <- `/icons/toolwindow/toolWindowAskAI.svg`, `/icons/toolwindow/toolWindowAskAI@20x20.svg`
+- [ ] `actions/mail/mail-send` <- `/icons/chat/send.svg`, `/icons/expui/chat/send.svg`
+- [ ] `actions/navigation/expand` <- `/icons/chevronDown.svg` **[choose]** or: actions/navigation/move-down
+- [ ] `actions/network/upload` <- `/icons/externalAgent.svg`
+- [ ] `actions/run/run` <- `/icons/com/jetbrains/pythonCore/python/executeCurrentStatement.svg`, `/icons/com/jetbrains/pythonCore/python/expui/executeCurrentStatement.svg`
+- [ ] `actions/sort/queue` <- `/icons/commandQueue.svg`
+- [ ] `actions/step/debug-step-into-user` <- `/icons/com/jetbrains/pythonCore/python/debug/stepIntoMyCode.svg`, `/icons/com/jetbrains/pythonCore/python/expui/debug/stepIntoMyCode.svg`
+- [ ] `actions/symbols/cancel` <- `/icons/adcNotAvailable.svg`
+- [ ] `actions/symbols/eye` <- `/icons/show.svg` **[choose]** or: actions/window/view-groups
+- [ ] `actions/tools/configure` <- `/icons/com/intellij/python/pytools/ui/expui/settings.svg`
+- [ ] `actions/vcs/vcs-pull` <- `/icons/com/intellij/python/pytools/ui/expui/install.svg`
+- [ ] `actions/window/view-right-new` <- `/icons/splitVertically.svg`
+- [ ] `actions/window/window-minimize` <- `/icons/openInToolWindow.svg`
+- [ ] `apps/console` <- `/icons/com/jetbrains/pythonCore/python/ssh.svg`, `/icons/com/jetbrains/pythonCore/python/expui/ssh.svg` **[choose]** or: apps/application, mime/script-file
+- [ ] `apps/notepad-run` <- `/icons/jupyterNotebookRunning.svg`
+- [ ] `emblems/upgrade` <- `/icons/com/intellij/python/pytools/ui/expui/upgrade.svg`
+- [ ] `mime/image-file` <- `/icons/com/jetbrains/pythonCore/python/viewAsImage.svg`, `/icons/com/jetbrains/pythonCore/python/expui/viewAsImage.svg`
+- [ ] `mime/outline-file` <- `/icons/com/intellij/python/community/impl/conda/expui/yaml.svg`
+- [ ] `network/browser` <- `/icons/webSearch/webSearchOff.svg`
+- [ ] `objects/database` <- `/icons/expui/state.svg` **[choose]** or: devices/hard-disk
+- [ ] `objects/database-share` <- `/icons/expui/projectState.svg`
+- [ ] `objects/script` <- `/icons/remoteMapping.svg`, `/icons/expui/remoteMapping.svg`
+- [ ] `places/folder-python` <- `/icons/com/intellij/python/community/impl/pipenv/expui/pythonClosed.svg`
+- [ ] `places/folder-python` <- `/icons/com/intellij/python/venv/expui/virtualEnv.svg`, `/icons/com/jetbrains/pythonCore/python/virtualenv.svg`, `/icons/com/jetbrains/pythonCore/python/expui/virtualEnv.svg`
+- [ ] `places/folder-violet` <- `/icons/com/jetbrains/pythonCore/python/templateRoot.svg`, `/icons/com/jetbrains/pythonCore/python/expui/templateRoot.svg`
+- [ ] `status/mail/mail-attachment` <- `/icons/Attached.svg`, `/icons/expui/Attached.svg`
+- [ ] `status/process/process-working-1` <- `/icons/spinner_gray/step_1.svg`
+- [ ] `status/process/process-working-2` <- `/icons/spinner_gray/step_2.svg`
+- [ ] `status/process/process-working-3` <- `/icons/spinner_gray/step_3.svg`
+- [ ] `status/process/process-working-4` <- `/icons/spinner_gray/step_4.svg`
+- [ ] `status/process/process-working-5` <- `/icons/spinner_gray/step_5.svg`
+- [ ] `status/process/process-working-6` <- `/icons/spinner_gray/step_6.svg`
+- [ ] `status/process/process-working-7` <- `/icons/spinner_gray/step_7.svg`
+- [ ] `status/process/process-working-8` <- `/icons/spinner_gray/step_8.svg`
+
+## A14: Same name, to be checked (1 of 1)
+
+- [ ] `actions/code/git` <- `/icons/vcs.svg` **[check]**
+- [ ] `actions/edit/edit` <- `/icons/edit.svg` **[check]** or: emblems/pencil-mark
+- [ ] `actions/favourites/dislike` <- `/icons/DislikeSelected.svg`, `/icons/expui/DislikeSelected.svg` **[check]**
+- [ ] `actions/favourites/favourites` <- `/icons/bookmarks.svg` **[check]**
+- [ ] `actions/favourites/like-liked` <- `/icons/LikeSelected.svg`, `/icons/expui/LikeSelected.svg` **[check]**
+- [ ] `actions/favourites/like-off` <- `/icons/com.python.community.impl.huggingFace/like.svg` **[check]**
+- [ ] `actions/file/diff` <- `/icons/gutter/diff.svg` **[check]**
+- [ ] `actions/im/chat` <- `/icons/com/intellij/python/pytools/expui/logo.svg` **[check]**
+- [ ] `actions/menu/menu-more` <- `/icons/moreVertical.svg` **[check]**
+- [ ] `actions/navigation/move-down` <- `/icons/down.svg` **[check]** or: emblems/down-mark
+- [ ] `actions/navigation/move-forward` <- `/icons/arrowRight.svg` **[check]** or: actions/navigation/pan-end, emblems/arrow-right-mark
+- [ ] `actions/network/download` <- `/icons/com.python.community.impl.huggingFace/download.svg` **[check]**
+- [ ] `actions/refresh/refresh` <- `/icons/refresh.svg` **[check]** or: emblems/refresh-mark
+- [ ] `actions/symbols/add` <- `/icons/nextFile/add.svg` **[check]** or: emblems/add-mark-top
+- [ ] `actions/symbols/note` <- `/icons/aiGroups/priority/low.svg` **[check]**
+- [ ] `actions/symbols/warning` <- `/icons/aiGroups/priority/high.svg` **[check]**
+- [ ] `actions/window/view-list-text` <- `/icons/editorOnly.svg` **[check]**
+- [ ] `devices/smartwatch-1` <- `/studio/icons/emulator/glasses/button-1.svg` **[check]**
+- [ ] `mime/config-file` <- `/icons/gutter/properties.svg` **[check]** or: preferences/preferences, actions/tools/configure
+- [ ] `mime/image-file` <- `/icons/chat/image.svg` **[check]** or: actions/view/preview
+- [ ] `mime/image-file` <- `/icons/dropAnimation/image.svg` **[check]** or: actions/view/preview
+- [ ] `mime/js-source-file` <- `/icons/dropAnimation/javaScript.svg` **[check]**
+- [ ] `mime/kotlin` <- `/icons/dropAnimation/kotlin.svg` **[check]**
+- [ ] `mime/ruby` <- `/icons/chat/model/ruby.svg` **[check]**
+- [ ] `objects/gift` <- `/icons/chat/model/gift.svg` **[check]**
+- [ ] `objects/plugin` <- `/icons/gutter/plugin.svg` **[check]**

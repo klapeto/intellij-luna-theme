@@ -22,7 +22,8 @@ Usage (from the repository root; BATCH is an ID such as D03 or A01):
                                              "Source: KDE-plasma-luna" line
 
 IDEs are read from the JetBrains Toolbox folder, or from $JETBRAINS_APPS, and Android Studio from its snap
-or from $ANDROID_STUDIO.
+or from $ANDROID_STUDIO. The plugins installed in addition to theirs come last, from the data folders of all
+versions in ~/.local/share/JetBrains and ~/.local/share/Google, or from $JETBRAINS_PLUGINS (separated by ':').
 Needs: inkscape and Pillow for refs and parts. See instructions/batch-icons.md.
 """
 import argparse, collections, hashlib, json, os, pathlib, re, subprocess, sys, tempfile, zipfile
@@ -35,12 +36,25 @@ SISTER = ROOT.parent / 'KDE-plasma-luna/icons-svg'
 DRAW = ROOT / 'instructions/needs-drawing.json'  # {IDE path: why}: looked at, no existing icon fits, so it goes to D
 APPS = pathlib.Path(os.environ.get('JETBRAINS_APPS', pathlib.Path.home() / '.local/share/JetBrains/Toolbox/apps'))
 STUDIO = pathlib.Path(os.environ.get('ANDROID_STUDIO', '/snap/android-studio/current'))
+PLUGINS = [pathlib.Path(p) for p in os.environ.get('JETBRAINS_PLUGINS', ':'.join(
+    str(pathlib.Path.home() / '.local/share' / d) for d in ('JetBrains', 'Google'))).split(':') if p]
 MAX_SIZE = 24          # px; larger pictures are illustrations
 D_SIZE, A_SIZE = 45, 60  # most lines per batch
 LAST_A = 9              # A01 to A09 are finished and no longer in the list; --append goes on after them
 
 # Not listed: (title, pattern on the path)
 LEFT_OUT = [
+    ('Icons of the web pages inside Nx Console, which no theme can replace', r'^/(cloud_fix_webview|generate_ui_v2)/'),
+    ('Logos in the AI Assistant plugin: ACP, Air, Claude, Codex, Copilot, Gemini, Junie and OpenAI',
+     r'^/icons/(expui/(acpAgents|claude|codex|copilot|gemini|junie|openai)|(claude|junie)Cloud|toolwindowLogo|Pixel-icon|migration/air)\.svg$'),
+    ('Parts of the chat bubbles and a joke picture in the AI Assistant plugin',
+     r'^/icons/((selectedM|m)essageTail|separator|chat/emptyPlaceHolder|mew)\.svg$'),
+    ('Logos of Anaconda, Evo, Hatch, Hugging Face, pip, TensorFlow and uv in the Python plugin',
+     r'^/(icons/(com\.python\.community\.impl\.huggingFace/(logo|toolWindowHuggingFace(@20x20)?)|dataframes/tensorFlow'
+     r'|com/intellij/python/(community/impl/conda/expui/anaconda|hatch/expui/logo|sdk/ui/expui/(evo|logo|tools/(anaconda|pip)))'
+     r'|com/jetbrains/pythonCore/python/(expui/)?(anaconda|tensorFlow))|images/intellij/python/community/impl/uv/common/expui/uv)\.svg$'),
+    ('Logos of GitLab, Gradle, Gemini and Nx in plugins',
+     r'^/(icons/(gitlabLogo|nx-console)|org/jetbrains/plugins/gitlab/gitLabLogo|studio/icons/(shell/filetree/gradle-file|studio-bot/gemini-logo))\.svg$'),
     ('Logos of Gemini and Gemma in Android Studio',
      r'^/(icons/(gemini/gemini-logo|agents-core/logo|gemini-logo|gemini_spark|gemma|bot-avatar-small|bot-toolwindow)|studio/icons/studio-bot/gemini-logo-monochrome)(@20x20)?\.svg$'),
     ('Logos of Firebase, Google, Google Assistant, Google Cloud, Google Play and its console, Gradle, Maven and TensorFlow in Android Studio',
@@ -134,6 +148,9 @@ LEFT_OUT = [
 ]
 # Batches of drawings in order of priority: (title, pattern on path or "jar:" + plugin folder)
 TOPICS = [
+    ('Plugin JetBrains AI Assistant', r'jar:user:ml-llm'),
+    ('Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before',
+     r'jar:user:|/environment-night\.svg$|/[Tt]scnFile\.svg$|/toolWindowCSharpPromo@20x20\.svg$'),
     ('Android Studio: main window, common icons and wizards', r'^/studio/icons/(shell|common|misc|wizards|templates|wear|cursors|gutter-icons|ide|menu|actions)/'),
     ('Android Studio: layout, navigation and Compose editors', r'^/studio/icons/(layout-editor|nav-editor|compose|translations-editor|motion-editor)/'),
     ('Android Studio: devices and emulator', r'^/studio/icons/(avd|emulator|device-\w+|devices?)/|jar:directaccess'),
@@ -207,6 +224,17 @@ def jars():
         for jar in sorted(path.rglob('*.jar')):
             try:
                 yield f'{name} {version}', jar.relative_to(path).as_posix(), zipfile.ZipFile(jar)
+            except zipfile.BadZipFile:
+                pass
+    # plugins the user installed; "user:" in the path tells them from bundled ones
+    data = [d for p in PLUGINS if p.is_dir() for d in p.iterdir() if re.search(r'\d{4}\.\d', d.name) and d.is_dir()]
+    for d in sorted(data, key=lambda d: ([int(x) for x in re.findall(r'\d+', d.name)], d.name), reverse=True):
+        for jar in sorted(d.rglob('*.jar')):
+            path = jar.relative_to(d).as_posix().removeprefix('frontend/')
+            if 'luna-theme' in path:               # this theme itself
+                continue
+            try:
+                yield 'plugins installed in them', f'plugins/user:{path}', zipfile.ZipFile(jar)
             except zipfile.BadZipFile:
                 pass
 
@@ -339,7 +367,8 @@ def build(a):
         if a.append:                                     # left out on purpose, also if looked at before
             why = {p: next((t for t, r in LEFT_OUT if re.search(r, p)), None) for p in new}
             if any(why.values()):
-                twin = any(p in mapped for p in g)       # then only the paths themselves, else the whole group
+                # a twin of a logo is a logo; other reasons, or a twin with an icon, count only for the paths themselves
+                twin = any(p in mapped for p in g) or not any(w and w.startswith('Logo') for w in why.values())
                 for p in new:
                     left[why[p] or ('' if twin else next(filter(None, why.values())))] += 1
                 new = [p for p in new if twin and not why[p]]
