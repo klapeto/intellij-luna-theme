@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/object/object-flip-horizontal.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-27; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1440" y="-0.1502" width="1.2879" height="1.3003">
+   <feGaussianBlur stdDeviation="0.9073" />
+  </filter>
+  <linearGradient id="back33-triangles-t1" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#339933;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#004d00;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back33-triangles-t2" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#b3ff80;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4dcc1a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M18.4 5 V41 H.9 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M27.6 5 V41 H45.1 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M23 1.8 V6.0 M23 10 V14.2 M23 18.2 V22.4 M23 26.4 V30.599999999999998 M23 34.6 V38.800000000000004 M23 42.4 V44.2" class="no-shadow" style="fill:none;stroke:#000000;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back33-triangles">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M18.4 5 V41 H.9 z" style="fill:url(#back33-triangles-t1);stroke:#003300;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M27.6 5 V41 H45.1 z" style="fill:url(#back33-triangles-t2);stroke:#006600;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M23 1.8 V6.0 M23 10 V14.2 M23 18.2 V22.4 M23 26.4 V30.599999999999998 M23 34.6 V38.800000000000004 M23 42.4 V44.2" style="fill:none;stroke:#333333;stroke-width:2.400;stroke-linejoin:round;stroke-linecap:round" class="no-shadow" />
+   </g>
+  </g>
+ </g>
+</svg>

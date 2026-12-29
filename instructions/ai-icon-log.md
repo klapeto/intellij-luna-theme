@@ -285,6 +285,88 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D148, Godot node types (10 of 18): 28 icons, 46 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D148", a batch
+- **New designs, 25,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/method-overriding-slot`
+  - `actions/edit/edit-add`
+  - `actions/graphs/interpolation-loop`
+  - `actions/layout/container-margin`
+  - `actions/layout/menu-bar`
+  - `actions/layout/menu-button`
+  - `actions/network/chain-green`
+  - `actions/path/handle-red-select`
+  - `actions/selection/mesh-blue`
+  - `actions/selection/mesh-blue-add`
+  - `actions/selection/mesh-red`
+  - `actions/selection/mesh-red-add`
+  - `actions/selection/mesh-steel`
+  - `actions/selection/mesh-steel-image`
+  - `actions/selection/mesh-yellow`
+  - `actions/selection/mesh-yellow-add`
+  - `actions/selection/mesh-yellow-book`
+  - `actions/window/view-list-select`
+  - `objects/ball-off`
+  - `objects/cube-off`
+  - `objects/drop-rainbow`
+  - `objects/sun-yellow-1`
+  - `objects/sun-yellow-1-off`
+  - `objects/sun-yellow-2`
+  - `objects/sun-yellow-2-off`
+- **Existing sister icons brought here, 3:** `actions/object/object-flip-horizontal`, `actions/object/object-flip-vertical`, `actions/window/window-restore`.
+- **Choices:** meshes are the node frame with a diagonal: yellow for the resource, blue for 2D, red for 3D, steel for the item; a plus marks the multi-meshes. `Mesh` is dark grey in Godot and yellow here, like the other meshes of this theme. The "off" states of the material preview are pale grey. `MiniObject` ("obj") shows the cube of `Object`, `MemberSignal` the lightning of an event.
+- **Shadows:** no outer shadow for `interpolation-loop` (simple lines) and `chain-green` (flat sign). Internal shadow under the plus, the pointer and the book, as in the sister. At 16 px `method-overriding-slot` has no speed lines, so that the method stays readable.
+- **Mapped:**
+  - `actions/code/constant`: `/icons/godot_editor/MemberConstant.svg`
+  - `actions/code/event`: `/icons/godot_editor/MemberSignal.svg`
+  - `actions/code/function`: `/icons/godot_editor/MemberMethod.svg`
+  - `actions/code/method-overriding`: `/icons/godot_editor/MethodOverride.svg`
+  - `actions/code/method-overriding-slot`: `/icons/godot_editor/MethodOverrideAndSlot.svg`
+  - `actions/code/property`: `/icons/godot_editor/MemberProperty.svg`
+  - `actions/edit/edit-add`: `/icons/godot_editor/MultiEdit.svg`
+  - `actions/folder/folder-open`: `/icons/godot_editor/Load.svg`
+  - `actions/graphs/interpolation-loop`: `/icons/godot_editor/LoopInterpolation.svg`
+  - `actions/layout/container-margin`: `/icons/godot_editor/MarginContainer.svg`
+  - `actions/layout/menu-bar`: `/icons/godot_editor/MenuBar.svg`
+  - `actions/layout/menu-button`: `/icons/godot_editor/MenuButton.svg`
+  - `actions/misc/position-blue`: `/icons/godot_editor/Marker2D.svg`
+  - `actions/misc/position-red`: `/icons/godot_editor/Marker3D.svg`
+  - `actions/navigation/move-back`: `/icons/godot_editor/MoveLeft.svg`
+  - `actions/navigation/move-forward`: `/icons/godot_editor/MoveRight.svg`
+  - `actions/network/chain-green`: `/icons/godot_editor/LinkButton.svg`
+  - `actions/object/object-flip-horizontal`: `/icons/godot_editor/MirrorX.svg`
+  - `actions/object/object-flip-vertical`: `/icons/godot_editor/MirrorY.svg`
+  - `actions/path/handle-red-select`: `/icons/godot_editor/MovePoint.svg`
+  - `actions/player/start`: `/icons/godot_editor/MainPlay.svg`, `/icons/godot_editor/TextEditorPlay.svg`
+  - `actions/security/lock`: `/icons/godot_editor/LockViewport.svg`
+  - `actions/selection/mesh-blue`: `/icons/godot_editor/MeshInstance2D.svg`
+  - `actions/selection/mesh-blue-add`: `/icons/godot_editor/MultiMeshInstance2D.svg`
+  - `actions/selection/mesh-red`: `/icons/godot_editor/MeshInstance3D.svg`
+  - `actions/selection/mesh-red-add`: `/icons/godot_editor/MultiMeshInstance3D.svg`
+  - `actions/selection/mesh-steel`: `/icons/godot_editor/MeshItem.svg`
+  - `actions/selection/mesh-steel-image`: `/icons/godot_editor/MeshTexture.svg`
+  - `actions/selection/mesh-yellow`: `/icons/godot_editor/Mesh.svg`
+  - `actions/selection/mesh-yellow-add`: `/icons/godot_editor/MultiMesh.svg`
+  - `actions/selection/mesh-yellow-book`: `/icons/godot_editor/MeshLibrary.svg`
+  - `actions/text/at-sign`: `/icons/godot_editor/MemberAnnotation.svg`
+  - `actions/window/view-list-select`: `/icons/godot_editor/ListSelect.svg`
+  - `actions/window/window-restore`: `/icons/godot_editor/MakeFloating.svg`
+  - `objects/ball-off`: `/icons/godot_editor/MaterialPreviewSphereOff.svg`
+  - `objects/ball-steel`: `/icons/godot_editor/MaterialPreviewSphere.svg`
+  - `objects/cube`: `/icons/godot_editor/MaterialPreviewCube.svg`, `/icons/godot_editor/MiniObject.svg`
+  - `objects/cube-off`: `/icons/godot_editor/MaterialPreviewCubeOff.svg`
+  - `objects/drop-rainbow`: `/icons/godot_editor/MemberTheme.svg`
+  - `objects/ear-red`: `/icons/godot_editor/Listener3D.svg`
+  - `objects/sun-yellow-1`: `/icons/godot_editor/MaterialPreviewLight1.svg`
+  - `objects/sun-yellow-1-off`: `/icons/godot_editor/MaterialPreviewLight1Off.svg`
+  - `objects/sun-yellow-2`: `/icons/godot_editor/MaterialPreviewLight2.svg`
+  - `objects/sun-yellow-2-off`: `/icons/godot_editor/MaterialPreviewLight2Off.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 46 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D147, Godot node types (9 of 18): 36 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/code/method-overriding-slot.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back1-method36-arrow32-a" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+  <clipPath id="back1-method36-arrow-shadow-clip">
+   <path d="M 22.142 1.928 A 0.25 0.25 0 0 0 21.965 2.002 L 18.793 5.174 A 0.25 0.25 0 0 0 18.73 5.281 A 0.25 0.25 0 0 0 18.73 5.283 A 0.25 0.25 0 0 0 18.723 5.31 A 0.25 0.25 0 0 0 18.723 5.316 A 0.25 0.25 0 0 0 18.721 5.373 L 18.721 9.494 A 0.25 0.25 0 0 0 18.798 9.674 L 23.006 13.688 A 0.25 0.25 0 0 0 23.028 13.705 A 0.25 0.25 0 0 0 23.05 13.721 A 0.25 0.25 0 0 0 23.057 13.725 A 0.25 0.25 0 0 0 23.061 13.727 A 0.25 0.25 0 0 0 23.122 13.749 A 0.25 0.25 0 0 0 23.125 13.751 A 0.25 0.25 0 0 0 23.149 13.753 A 0.25 0.25 0 0 0 23.155 13.756 A 0.25 0.25 0 0 0 23.16 13.756 A 0.25 0.25 0 0 0 23.227 13.751 A 0.25 0.25 0 0 0 23.26 13.742 A 0.25 0.25 0 0 0 23.273 13.736 A 0.25 0.25 0 0 0 23.291 13.729 A 0.25 0.25 0 0 0 23.293 13.727 A 0.25 0.25 0 0 0 23.348 13.69 L 26.489 10.778 A 0.25 0.25 0 0 0 26.568 10.595 L 26.568 6.395 A 0.25 0.25 0 0 0 26.565 6.353 A 0.25 0.25 0 0 0 26.561 6.327 A 0.25 0.25 0 0 0 26.559 6.318 A 0.25 0.25 0 0 0 26.559 6.316 A 0.25 0.25 0 0 0 26.548 6.287 A 0.25 0.25 0 0 0 26.537 6.263 A 0.25 0.25 0 0 0 26.513 6.228 A 0.25 0.25 0 0 0 26.495 6.209 L 22.32 2.002 A 0.25 0.25 0 0 0 22.142 1.928 z M 14.569 4.999 L 14.569 6.001 L 17.568 6.001 L 17.568 4.999 L 14.569 4.999 z M 12.568 7.001 L 12.568 8 L 17.568 8 L 17.568 7.001 L 12.568 7.001 z M 13.567 9 L 13.567 10 L 17.568 10 L 17.568 9 L 13.567 9 z " transform="translate(6.2500,9.7143) scale(0.89286,0.89286) translate(-7.0000,-7.8400) translate(-12.567709)" />
+  </clipPath>
+  <filter id="back1-method36-arrow-shadow-blur" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(4.7558,7.5000) scale(0.99911,0.99911) translate(-10.2533,-7.5067)">
+    <g>
+     <g transform="translate(6.2500,9.7143) scale(0.89286,0.89286) translate(-7.0000,-7.8400)">
+      <g transform="translate(-12.567709)">
+       <path d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       <path d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#000000;stroke:#000000;stroke-width:0.5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+    <g>
+     <g transform="translate(11.2500,4.1250) scale(0.08333,0.08333) translate(-50.0000,-49.5000)">
+      <path d="M32 96 V52 H8 L50 3 L92 52 H68 V96 z" style="fill:#000000;stroke:#000000;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <rect x="11" y="1" width="4" height="2" style="fill:#000000" />
+   <rect x="13" y="3" width="2" height="9" style="fill:#000000" />
+   <rect x="11" y="12" width="4" height="2" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-method">
+   <g transform="translate(4.7558,7.5000) scale(0.99911,0.99911) translate(-10.2533,-7.5067)">
+    <g id="back1-method36-method">
+     <g transform="translate(6.2500,9.7143) scale(0.89286,0.89286) translate(-7.0000,-7.8400)">
+      <g id="back1-method36-method31-layer1" transform="translate(-12.567709)">
+       <path id="back1-method36-method31-path1781" d="M 18.970115,5.3500219 22.142209,2.177928 26.31772,6.3858079 23.177994,9.2665869 Z" style="fill:#ff794b;fill-opacity:1;stroke:#ff3300;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path id="back1-method36-method31-path1779" d="m 23.177994,9.2665869 -4.207879,-3.916565 v 4.1431432 l 4.207879,4.0136699 z" style="fill:#ff3300;fill-opacity:1;stroke:#990000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       <path id="back1-method36-method31-path1777" d="m 23.177994,9.2665869 3.139726,-2.880779 v 4.2078791 l -3.139726,2.913148 z" style="fill:#990000;fill-opacity:1;stroke:#700000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      </g>
+     </g>
+    </g>
+    <g id="back1-method36-arrow-shadow" clip-path="url(#back1-method36-arrow-shadow-clip)">
+     <path d="M 50 -0.002 A 3 3 0 0 0 47.726 1.053 L 5.725 50.039 A 3 3 0 0 0 7.998 55.008 L 28.999 55.008 L 28.999 96.002 A 3 3 0 0 0 31.999 99.002 L 68.001 99.002 A 3 3 0 0 0 71.001 96.002 L 71.001 55.008 L 92.002 55.008 A 3 3 0 0 0 94.275 50.039 L 52.274 1.053 A 3 3 0 0 0 50 -0.002 z " transform="translate(-0.5,0.4) translate(11.2500,4.1250) scale(0.08333,0.08333) translate(-50.0000,-49.5000)" style="opacity:0.5;filter:url(#back1-method36-arrow-shadow-blur)" />
+    </g>
+    <g id="back1-method36-arrow">
+     <g transform="translate(11.2500,4.1250) scale(0.08333,0.08333) translate(-50.0000,-49.5000)">
+      <path d="M32 96 V52 H8 L50 3 L92 52 H68 V96 z" style="fill:url(#back1-method36-arrow32-a);stroke:#003399;stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="back1-slot">
+   <rect x="11" y="1" width="4" height="2" style="fill:#009900" />
+   <rect x="13" y="3" width="2" height="9" style="fill:#009900" />
+   <rect x="11" y="12" width="4" height="2" style="fill:#009900" />
+  </g>
+ </g>
+</svg>

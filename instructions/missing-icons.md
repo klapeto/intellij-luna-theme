@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D147 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D148 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2589 icons for 10467 IDE paths. The number of D designs is an upper limit: many
+Already done: 2617 icons for 10513 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -242,7 +242,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D145 (done) | Godot engine node types (7 of 18) | 45 | 45 |
 | D146 (done) | Godot engine node types (8 of 18) | 44 | 46 |
 | D147 (done) | Godot engine node types (9 of 18) | 45 | 45 |
-| D148 | Godot engine node types (10 of 18) | 45 | 46 |
+| D148 (done) | Godot engine node types (10 of 18) | 45 | 46 |
 | D149 | Godot engine node types (11 of 18) | 44 | 45 |
 | D150 | Godot engine node types (12 of 18) | 45 | 46 |
 | D151 | Godot engine node types (13 of 18) | 44 | 44 |
@@ -6277,51 +6277,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D148: Godot engine node types (10 of 18)
 
-- [ ] `/icons/godot_editor/LinkButton.svg`
-- [ ] `/icons/godot_editor/Listener3D.svg`
-- [ ] `/icons/godot_editor/ListSelect.svg`
-- [ ] `/icons/godot_editor/Load.svg`
-- [ ] `/icons/godot_editor/LockViewport.svg`
-- [ ] `/icons/godot_editor/LoopInterpolation.svg`
-- [ ] `/icons/godot_editor/MainPlay.svg`; also: `/icons/godot_editor/TextEditorPlay.svg`
-- [ ] `/icons/godot_editor/MakeFloating.svg`
-- [ ] `/icons/godot_editor/MarginContainer.svg`
-- [ ] `/icons/godot_editor/Marker2D.svg`
-- [ ] `/icons/godot_editor/Marker3D.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewCube.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewCubeOff.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewLight1.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewLight1Off.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewLight2.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewLight2Off.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewSphere.svg`
-- [ ] `/icons/godot_editor/MaterialPreviewSphereOff.svg`
-- [ ] `/icons/godot_editor/MemberAnnotation.svg`
-- [ ] `/icons/godot_editor/MemberConstant.svg`
-- [ ] `/icons/godot_editor/MemberMethod.svg`
-- [ ] `/icons/godot_editor/MemberProperty.svg`
-- [ ] `/icons/godot_editor/MemberSignal.svg`
-- [ ] `/icons/godot_editor/MemberTheme.svg`
-- [ ] `/icons/godot_editor/MenuBar.svg`
-- [ ] `/icons/godot_editor/MenuButton.svg`
-- [ ] `/icons/godot_editor/Mesh.svg`
-- [ ] `/icons/godot_editor/MeshInstance2D.svg`
-- [ ] `/icons/godot_editor/MeshInstance3D.svg`
-- [ ] `/icons/godot_editor/MeshItem.svg`
-- [ ] `/icons/godot_editor/MeshLibrary.svg`
-- [ ] `/icons/godot_editor/MeshTexture.svg`
-- [ ] `/icons/godot_editor/MethodOverride.svg`
-- [ ] `/icons/godot_editor/MethodOverrideAndSlot.svg`
-- [ ] `/icons/godot_editor/MiniObject.svg` (16×12)
-- [ ] `/icons/godot_editor/MirrorX.svg`
-- [ ] `/icons/godot_editor/MirrorY.svg`
-- [ ] `/icons/godot_editor/MoveLeft.svg`
-- [ ] `/icons/godot_editor/MovePoint.svg`
-- [ ] `/icons/godot_editor/MoveRight.svg`
-- [ ] `/icons/godot_editor/MultiEdit.svg`
-- [ ] `/icons/godot_editor/MultiMesh.svg`
-- [ ] `/icons/godot_editor/MultiMeshInstance2D.svg`
-- [ ] `/icons/godot_editor/MultiMeshInstance3D.svg`
+- [x] `/icons/godot_editor/LinkButton.svg`
+- [x] `/icons/godot_editor/Listener3D.svg`
+- [x] `/icons/godot_editor/ListSelect.svg`
+- [x] `/icons/godot_editor/Load.svg`
+- [x] `/icons/godot_editor/LockViewport.svg`
+- [x] `/icons/godot_editor/LoopInterpolation.svg`
+- [x] `/icons/godot_editor/MainPlay.svg`; also: `/icons/godot_editor/TextEditorPlay.svg`
+- [x] `/icons/godot_editor/MakeFloating.svg`
+- [x] `/icons/godot_editor/MarginContainer.svg`
+- [x] `/icons/godot_editor/Marker2D.svg`
+- [x] `/icons/godot_editor/Marker3D.svg`
+- [x] `/icons/godot_editor/MaterialPreviewCube.svg`
+- [x] `/icons/godot_editor/MaterialPreviewCubeOff.svg`
+- [x] `/icons/godot_editor/MaterialPreviewLight1.svg`
+- [x] `/icons/godot_editor/MaterialPreviewLight1Off.svg`
+- [x] `/icons/godot_editor/MaterialPreviewLight2.svg`
+- [x] `/icons/godot_editor/MaterialPreviewLight2Off.svg`
+- [x] `/icons/godot_editor/MaterialPreviewSphere.svg`
+- [x] `/icons/godot_editor/MaterialPreviewSphereOff.svg`
+- [x] `/icons/godot_editor/MemberAnnotation.svg`
+- [x] `/icons/godot_editor/MemberConstant.svg`
+- [x] `/icons/godot_editor/MemberMethod.svg`
+- [x] `/icons/godot_editor/MemberProperty.svg`
+- [x] `/icons/godot_editor/MemberSignal.svg`
+- [x] `/icons/godot_editor/MemberTheme.svg`
+- [x] `/icons/godot_editor/MenuBar.svg`
+- [x] `/icons/godot_editor/MenuButton.svg`
+- [x] `/icons/godot_editor/Mesh.svg`
+- [x] `/icons/godot_editor/MeshInstance2D.svg`
+- [x] `/icons/godot_editor/MeshInstance3D.svg`
+- [x] `/icons/godot_editor/MeshItem.svg`
+- [x] `/icons/godot_editor/MeshLibrary.svg`
+- [x] `/icons/godot_editor/MeshTexture.svg`
+- [x] `/icons/godot_editor/MethodOverride.svg`
+- [x] `/icons/godot_editor/MethodOverrideAndSlot.svg`
+- [x] `/icons/godot_editor/MiniObject.svg` (16×12)
+- [x] `/icons/godot_editor/MirrorX.svg`
+- [x] `/icons/godot_editor/MirrorY.svg`
+- [x] `/icons/godot_editor/MoveLeft.svg`
+- [x] `/icons/godot_editor/MovePoint.svg`
+- [x] `/icons/godot_editor/MoveRight.svg`
+- [x] `/icons/godot_editor/MultiEdit.svg`
+- [x] `/icons/godot_editor/MultiMesh.svg`
+- [x] `/icons/godot_editor/MultiMeshInstance2D.svg`
+- [x] `/icons/godot_editor/MultiMeshInstance3D.svg`
 
 ## D149: Godot engine node types (11 of 18)
 
