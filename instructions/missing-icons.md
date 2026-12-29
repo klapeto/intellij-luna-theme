@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D129 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2153 icons for 9681 IDE paths. The number of D designs is an upper limit: many
+Already done: 2180 icons for 9763 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -66,6 +66,7 @@ No IDE path uses these 7 images now. Look here first when a D line needs a pictu
 |---|---|
 | Pictures of web pages, which no theme can replace | 92 |
 | Shadows, mouse pointers and Touch Bar | 20 |
+| A path that several plugins use for different logos (Gemini, the Python plugin's rabbit) | 1 |
 | Narrow separators, 2 to 5 px wide | 3 |
 | Parts of the chat bubbles in the AI Assistant plugin | 3 |
 | Empty placeholder, a 4 px dot | 1 |
@@ -223,7 +224,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D127 (done) | Logos of tools, languages and services (5 of 8) | 41 | 53 |
 | D128 (done) | Logos of tools, languages and services (6 of 8) | 42 | 45 |
 | D129 (done) | Logos of tools, languages and services (7 of 8) | 41 | 64 |
-| D130 | Logos of tools, languages and services (8 of 8) | 58 | 83 |
+| D130 (done) | Logos of tools, languages and services (8 of 8) | 58 | 82 |
 | D131 | ReSharper: moving rings of the analysis icon | 32 | 32 |
 | D132 | Promotion, surveys, first steps and single icons | 42 | 50 |
 | D133 | Icons of GitHub Actions (1 of 5) | 38 | 38 |
@@ -5481,64 +5482,64 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D130: Logos of tools, languages and services (8 of 8)
 
-- [ ] `/resharper/Options/EnvironmentGeneral.svg`
-- [ ] `/resharper/ReSharperAiui/AILogo16.svg`
-- [ ] `/resharper/Toolbar/UnityToolbarConnected.svg`; also: `/expui/resharper/Toolbar/UnityToolbarConnected.svg`, `/expui/resharper/Toolbar/UnityToolbarConnected@20x20.svg`
-- [ ] `/resharper/Toolbar/UnityToolbarDisconnected.svg`; also: `/expui/resharper/Toolbar/UnityToolbarDisconnected.svg`, `/expui/resharper/Toolbar/UnityToolbarDisconnected@20x20.svg`
-- [ ] `/resharper/UnityGutter/Odin.svg`; also: `/resharper/expui/UnityGutter/Odin.svg`
-- [ ] `/resources/icons/hibConsoleToolWindow.svg` (13×13)
-- [ ] `/resources/icons/Thymeleaf.svg`
-- [ ] `/resources/jboss.svg`
-- [ ] `/resources/testNG.svg`
-- [ ] `/rider/actions/OpenInXcode.svg`; also: `/rider/expui/actions/OpenInXcode.svg`
-- [ ] `/rider/templates/TemplateAngular.svg`; also: `/rider/expui/templates/TemplateAngular.svg`
-- [ ] `/rider/templates/TemplateAppleApp.svg`; also: `/rider/expui/templates/TemplateAppleApp.svg`
-- [ ] `/rider/templates/TemplateBlazor.svg`; also: `/rider/expui/templates/TemplateBlazor.svg`
-- [ ] `/rider/templates/TemplateGRPC.svg`; also: `/rider/expui/templates/TemplateGRPC.svg`
-- [ ] `/rider/templates/TemplateReactJS.svg`; also: `/rider/expui/templates/TemplateReactJS.svg`
-- [ ] `/rider/templates/TemplateRedux.svg`; also: `/rider/expui/templates/TemplateRedux.svg`
-- [ ] `/rider/toolwindows/toolWindowUnreal.svg` (13×13)
-- [ ] `/rider/unreal/newClass.svg`; also: `/rider/unreal/connectionStatus.svg`
-- [ ] `/rider/wizard/resharper.svg` (20×20); also: `/transferSettings/resharper.svg`
-- [ ] `/runConfigurations/tomcat.svg`
-- [ ] `/studio/icons/avd/device-play-store.svg`
-- [ ] `/studio/icons/shell/filetree/tflite-file.svg`
-- [ ] `/studio/icons/studio-bot/gemini-logo-monochrome.svg`
-- [ ] `/studio/illustrations/common/google-logo.svg`
-- [ ] `/studio/illustrations/common/play-console-icon.svg`
-- [ ] `/studio/illustrations/common/play-store.svg`
-- [ ] `/toolbar/Xcode.svg`; same name: `/rider/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode@20x20.svg`
-- [ ] `/unityIcons/common/unityToolWindow.svg` (13×13); also: `/expui/unityIcons/common/unityToolWindow.svg`, `/expui/unityIcons/common/unityToolWindow@20x20.svg`
-- [ ] `/unityIcons/Explorer/UnityAssets.svg`; also: `/expui/unityIcons/Explorer/UnityAssets.svg`
-- [ ] `/xml/browsers/brave.svg`
-- [ ] `/xml/browsers/canary.svg`
-- [ ] `/xml/browsers/chrome.svg`
-- [ ] `/xml/browsers/chromium.svg`
-- [ ] `/xml/browsers/edge.svg`
-- [ ] `/xml/browsers/explorer.svg`; sister: apps/explorer
-- [ ] `/xml/browsers/firefox.svg`
-- [ ] `/xml/browsers/firefoxDeveloper.svg`
-- [ ] `/xml/browsers/nwjs.svg`
-- [ ] `/xml/browsers/opera.svg`
-- [ ] `/xml/browsers/safari.svg`
-- [ ] `/xml/browsers/vivaldi.svg`
-- [ ] `/xml/browsers/yandex.svg`
-- [ ] `/icons/ci/space.svg` (logo; from the A batches)
-- [ ] `/icons/agents-core/logo.svg` (logo; from the A batches)
-- [ ] `/icons/com.python.community.impl.huggingFace/logo.svg` (logo; from the A batches)
-- [ ] `/icons/com/intellij/python/hatch/expui/logo.svg`; also: `/images/intellij/python/hatch/common/expui/logo.svg` (logo; from the A batches)
-- [ ] `/icons/logo.svg`; also: `/icons/com/intellij/python/sdk/ui/expui/logo.svg` (logo; from the A batches)
-- [ ] `/ultimate/pycharmPromo.svg`; also: `/icons/com/jetbrains/pythonCore/python/pycharm.svg`, `/icons/com/intellij/python/pyproject/expui/logo.svg` (logo; from the A batches)
-- [ ] `/cursor/Cursor_20.svg` (logo; from the A batches)
-- [ ] `/icons/agentSetup/clients/cursor.svg` (logo; from the A batches)
-- [ ] `/icons/cursor.svg` (logo; from the A batches)
-- [ ] `/icons/flowjs/Flow16.svg` (logo; from the A batches)
-- [ ] `/ideIcons/GO_20.svg` (logo; from the A batches)
-- [ ] `/icons/logos/jsx_16.svg`; also: `/org/jetbrains/kotlin/idea/icons/wizard/react.svg` (logo; from the A batches)
-- [ ] `/icons/ci/azure.svg` (logo; from the A batches)
-- [ ] `/providers/azure.svg` (logo; from the A batches)
-- [ ] `/providers/snowflake.svg` (logo; from the A batches)
-- [ ] `/nodes/toolbox.svg` (logo; from the A batches)
+- [x] `/resharper/Options/EnvironmentGeneral.svg`
+- [x] `/resharper/ReSharperAiui/AILogo16.svg`
+- [x] `/resharper/Toolbar/UnityToolbarConnected.svg`; also: `/expui/resharper/Toolbar/UnityToolbarConnected.svg`, `/expui/resharper/Toolbar/UnityToolbarConnected@20x20.svg`
+- [x] `/resharper/Toolbar/UnityToolbarDisconnected.svg`; also: `/expui/resharper/Toolbar/UnityToolbarDisconnected.svg`, `/expui/resharper/Toolbar/UnityToolbarDisconnected@20x20.svg`
+- [x] `/resharper/UnityGutter/Odin.svg`; also: `/resharper/expui/UnityGutter/Odin.svg`
+- [x] `/resources/icons/hibConsoleToolWindow.svg` (13×13)
+- [x] `/resources/icons/Thymeleaf.svg`
+- [x] `/resources/jboss.svg`
+- [x] `/resources/testNG.svg`
+- [x] `/rider/actions/OpenInXcode.svg`; also: `/rider/expui/actions/OpenInXcode.svg`
+- [x] `/rider/templates/TemplateAngular.svg`; also: `/rider/expui/templates/TemplateAngular.svg`
+- [x] `/rider/templates/TemplateAppleApp.svg`; also: `/rider/expui/templates/TemplateAppleApp.svg`
+- [x] `/rider/templates/TemplateBlazor.svg`; also: `/rider/expui/templates/TemplateBlazor.svg`
+- [x] `/rider/templates/TemplateGRPC.svg`; also: `/rider/expui/templates/TemplateGRPC.svg`
+- [x] `/rider/templates/TemplateReactJS.svg`; also: `/rider/expui/templates/TemplateReactJS.svg`
+- [x] `/rider/templates/TemplateRedux.svg`; also: `/rider/expui/templates/TemplateRedux.svg`
+- [x] `/rider/toolwindows/toolWindowUnreal.svg` (13×13)
+- [x] `/rider/unreal/newClass.svg`; also: `/rider/unreal/connectionStatus.svg`
+- [x] `/rider/wizard/resharper.svg` (20×20); also: `/transferSettings/resharper.svg`
+- [x] `/runConfigurations/tomcat.svg`
+- [x] `/studio/icons/avd/device-play-store.svg`
+- [x] `/studio/icons/shell/filetree/tflite-file.svg`
+- [x] `/studio/icons/studio-bot/gemini-logo-monochrome.svg`
+- [x] `/studio/illustrations/common/google-logo.svg`
+- [x] `/studio/illustrations/common/play-console-icon.svg`
+- [x] `/studio/illustrations/common/play-store.svg`
+- [x] `/toolbar/Xcode.svg`; same name: `/rider/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode@20x20.svg`
+- [x] `/unityIcons/common/unityToolWindow.svg` (13×13); also: `/expui/unityIcons/common/unityToolWindow.svg`, `/expui/unityIcons/common/unityToolWindow@20x20.svg`
+- [x] `/unityIcons/Explorer/UnityAssets.svg`; also: `/expui/unityIcons/Explorer/UnityAssets.svg`
+- [x] `/xml/browsers/brave.svg`
+- [x] `/xml/browsers/canary.svg`
+- [x] `/xml/browsers/chrome.svg`
+- [x] `/xml/browsers/chromium.svg`
+- [x] `/xml/browsers/edge.svg`
+- [x] `/xml/browsers/explorer.svg`; sister: apps/explorer
+- [x] `/xml/browsers/firefox.svg`
+- [x] `/xml/browsers/firefoxDeveloper.svg`
+- [x] `/xml/browsers/nwjs.svg`
+- [x] `/xml/browsers/opera.svg`
+- [x] `/xml/browsers/safari.svg`
+- [x] `/xml/browsers/vivaldi.svg`
+- [x] `/xml/browsers/yandex.svg`
+- [x] `/icons/ci/space.svg` (logo; from the A batches)
+- [x] `/icons/agents-core/logo.svg` (logo; from the A batches)
+- [x] `/icons/com.python.community.impl.huggingFace/logo.svg` (logo; from the A batches)
+- [x] `/icons/com/intellij/python/hatch/expui/logo.svg`; also: `/images/intellij/python/hatch/common/expui/logo.svg` (logo; from the A batches)
+- [x] `/icons/com/intellij/python/sdk/ui/expui/logo.svg` (logo; from the A batches)
+- [x] `/ultimate/pycharmPromo.svg`; also: `/icons/com/jetbrains/pythonCore/python/pycharm.svg`, `/icons/com/intellij/python/pyproject/expui/logo.svg` (logo; from the A batches)
+- [x] `/cursor/Cursor_20.svg` (logo; from the A batches)
+- [x] `/icons/agentSetup/clients/cursor.svg` (logo; from the A batches)
+- [x] `/icons/cursor.svg` (logo; from the A batches)
+- [x] `/icons/flowjs/Flow16.svg` (logo; from the A batches)
+- [x] `/ideIcons/GO_20.svg` (logo; from the A batches)
+- [x] `/icons/logos/jsx_16.svg`; also: `/org/jetbrains/kotlin/idea/icons/wizard/react.svg` (logo; from the A batches)
+- [x] `/icons/ci/azure.svg` (logo; from the A batches)
+- [x] `/providers/azure.svg` (logo; from the A batches)
+- [x] `/providers/snowflake.svg` (logo; from the A batches)
+- [x] `/nodes/toolbox.svg` (logo; from the A batches)
 
 ## D131: ReSharper: moving rings of the analysis icon
 

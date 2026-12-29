@@ -57,6 +57,7 @@ LEFT_OUT = [
     ('Empty frame that ReSharper draws around its bulb', r'^/resharper/Bulb/BulbFrame\.svg$'),
     ('Dot pattern that ReSharper repeats in the title of its tool windows', r'^/resharper/ToolWindowPattern/Pattern(Unfocused)?\.svg$'),
     ('Legend samples of ReSharper\'s live charts', r'^/resharper/RealtimeChart/ConfiguratorLegend(Cpu|Memory|SS)\.svg$'),
+    ('A path that several plugins use for different logos (Gemini, the Python plugin\'s rabbit)', r'^/icons/logo\.svg$'),
     ('Narrow separators, 2 to 5 px wide', r'^/(general/(divider|dropPlace)|ide/NavBarSeparator)\.svg$'),
 ]
 # Logos: listed since 2026-12-29, before that left out like the ones above. (title, pattern on the path)

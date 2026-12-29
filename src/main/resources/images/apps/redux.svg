@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/redux.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back18-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#c6b1e8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8052cc;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#603e99;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back18-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.225,0.700) scale(0.18979)">
+     <path d="M88 172 C60 130 55 70 75 35 C95 3 145 3 165 40 C171 54 173 68 174 80" style="fill:none;stroke:#7a4dc2;stroke-width:13;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M106 92 C165 88 232 130 232 185 C230 228 180 226 140 216" style="fill:none;stroke:#7a4dc2;stroke-width:13;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M166 148 C150 192 100 224 50 222 C2 218 -3 165 36 115" style="fill:none;stroke:#7a4dc2;stroke-width:13;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="88" cy="172" r="18" style="fill:url(#back18-a);stroke:#30145c;stroke-width:4.85" />
+     <circle cx="106" cy="92" r="18" style="fill:url(#back18-a);stroke:#30145c;stroke-width:4.85" />
+     <circle cx="166" cy="148" r="18" style="fill:url(#back18-a);stroke:#30145c;stroke-width:4.85" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

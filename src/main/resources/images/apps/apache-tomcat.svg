@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/apache-tomcat.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1266" y="-0.1752" width="1.2532" height="1.3504">
+   <feGaussianBlur stdDeviation="0.7848" />
+  </filter>
+  <linearGradient id="back1-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ecd497;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d4a017;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9f7811;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffeeba;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffd966;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bfa34c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.287,-2.076) scale(0.21072)">
+     <path d="M106 172 C70 165 26 130 30 104 C34 82 52 78 70 82" style="fill:none;stroke:#000000;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="76" cy="82" rx="13" ry="7" transform="rotate(8 76 82)" style="fill:#000000;stroke-width:0.00" />
+     <path d="M15 190 C20 165 40 150 60 130 C80 105 105 96 130 96 L150 150 C165 165 190 176 215 178 C226 182 226 193 220 193 H195 C160 182 130 156 100 156 C75 156 50 166 38 190 z" style="fill:#000000;stroke:#000000;stroke-width:5.82122071332637;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M122 44 L142 62 H188 L208 44 C211 75 210 110 195 130 L165 148 L135 130 C120 110 119 75 122 44 z" style="fill:#000000;stroke:#000000;stroke-width:5.82122071332637;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="9" y="3" width="1" height="1" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.287,-2.076) scale(0.21072)">
+     <path d="M106 172 C70 165 26 130 30 104 C34 82 52 78 70 82" style="fill:none;stroke:#1a1200;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="76" cy="82" rx="13" ry="7" transform="rotate(8 76 82)" style="fill:#1a1200;stroke:none;stroke-width:0.00" />
+     <path d="M15 190 C20 165 40 150 60 130 C80 105 105 96 130 96 L150 150 C165 165 190 176 215 178 C226 182 226 193 220 193 H195 C160 182 130 156 100 156 C75 156 50 166 38 190 z" style="fill:url(#back1-a);stroke:#332200;stroke-width:5.82122071332637;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M122 44 L142 62 H188 L208 44 C211 75 210 110 195 130 L165 148 L135 130 C120 110 119 75 122 44 z" style="fill:url(#back1-b);stroke:#332200;stroke-width:5.82122071332637;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="9" y="3" width="1" height="1" style="fill:#1a1200" />
+   <rect x="12" y="3" width="1" height="1" style="fill:#1a1200" />
+   <rect x="10" y="5" width="2" height="1" style="fill:#1a1200" />
+  </g>
+ </g>
+</svg>

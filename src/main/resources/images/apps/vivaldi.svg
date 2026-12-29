@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/vivaldi.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back26-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f8a6a6;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ef3939;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b32b2b;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.21200)">
+     <rect x="15" y="15" width="210" height="210" rx="52" style="fill:#000000;stroke:#000000;stroke-width:6.51" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back26-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.440,-2.440) scale(0.21200)">
+     <rect x="15" y="15" width="210" height="210" rx="52" style="fill:url(#back26-a);stroke:#801414;stroke-width:6.51" />
+     <circle cx="120" cy="120" r="80" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+   <rect x="4" y="5" width="1" height="1" style="fill:#e63535" />
+   <rect x="5" y="5" width="1" height="1" style="fill:#e63535" />
+   <rect x="9" y="5" width="1" height="1" style="fill:#e63535" />
+   <rect x="10" y="5" width="1" height="1" style="fill:#e63535" />
+   <rect x="4" y="6" width="1" height="1" style="fill:#e63535" />
+   <rect x="5" y="6" width="1" height="1" style="fill:#e63535" />
+   <rect x="9" y="6" width="1" height="1" style="fill:#e63535" />
+   <rect x="10" y="6" width="1" height="1" style="fill:#e63535" />
+   <rect x="5" y="7" width="1" height="1" style="fill:#e63535" />
+   <rect x="6" y="7" width="1" height="1" style="fill:#e63535" />
+   <rect x="8" y="7" width="1" height="1" style="fill:#e63535" />
+   <rect x="9" y="7" width="1" height="1" style="fill:#e63535" />
+   <rect x="5" y="8" width="1" height="1" style="fill:#e63535" />
+   <rect x="6" y="8" width="1" height="1" style="fill:#e63535" />
+   <rect x="8" y="8" width="1" height="1" style="fill:#e63535" />
+   <rect x="9" y="8" width="1" height="1" style="fill:#e63535" />
+   <rect x="6" y="9" width="1" height="1" style="fill:#e63535" />
+   <rect x="7" y="9" width="1" height="1" style="fill:#e63535" />
+   <rect x="8" y="9" width="1" height="1" style="fill:#e63535" />
+   <rect x="7" y="10" width="1" height="1" style="fill:#e63535" />
+  </g>
+ </g>
+</svg>

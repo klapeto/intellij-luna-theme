@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/microsoft-azure.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1446" y="-0.1495" width="1.2891" height="1.2991">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back14-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#3385cc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#11579e;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0a4a8c;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back14-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#91c3ed;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#0a7ad6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#085ca0;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back14-c" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#a6eaff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3dbff0;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1f85d1;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-1.506,-1.302) scale(0.20422)">
+     <path d="M85 15 H145 L80 212 C76 220 70 223 63 223 H22 C12 223 8 215 12 205 L70 26 C74 17 80 15 85 15 z" style="fill:#000000;stroke:#000000;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M75 150 H160 L165 223 L140 220 L72 158 C68 154 70 150 75 150 z" style="fill:#000000;stroke:#000000;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M96 15 H150 C158 15 164 18 167 26 L228 205 C231 215 226 223 216 223 H148 C160 220 162 212 158 203 L104 24 C102 18 100 16 96 15 z" style="fill:#000000;stroke:#000000;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-1.506,-1.302) scale(0.20422)">
+     <path d="M85 15 H145 L80 212 C76 220 70 223 63 223 H22 C12 223 8 215 12 205 L70 26 C74 17 80 15 85 15 z" style="fill:url(#back14-a);stroke:#062b54;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M75 150 H160 L165 223 L140 220 L72 158 C68 154 70 150 75 150 z" style="fill:url(#back14-b);stroke:#003d73;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M96 15 H150 C158 15 164 18 167 26 L228 205 C231 215 226 223 216 223 H148 C160 220 162 212 158 203 L104 24 C102 18 100 16 96 15 z" style="fill:url(#back14-c);stroke:#0a4d80;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/white-rabbit.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.2081" y="-0.1136" width="1.4161" height="1.2273">
+   <feGaussianBlur stdDeviation="0.7044" />
+  </filter>
+  <linearGradient id="back27-a" x1="0" y1="0" x2="0.7" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d1d1d1;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.663,0.663) scale(0.18614)">
+     <ellipse cx="103" cy="32" rx="13" ry="31" transform="rotate(-3 103 32)" style="fill:#000000;stroke:#000000;stroke-width:6.59" />
+     <ellipse cx="135" cy="32" rx="13" ry="31" transform="rotate(3 135 32)" style="fill:#000000;stroke:#000000;stroke-width:6.59" />
+     <path d="M80 110 C62 135 72 160 62 178 C48 205 62 236 90 238 H150 C178 236 192 205 176 178 C166 160 176 135 158 110 z" style="fill:#000000;stroke:#000000;stroke-width:6.5900611848977775;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="119" cy="86" rx="48" ry="36" transform="rotate(0 119 86)" style="fill:#000000;stroke:#000000;stroke-width:6.59" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back27-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(0.663,0.663) scale(0.18614)">
+     <ellipse cx="103" cy="32" rx="13" ry="31" transform="rotate(-3 103 32)" style="fill:url(#back27-a);stroke:#1a1a1a;stroke-width:6.59" />
+     <ellipse cx="135" cy="32" rx="13" ry="31" transform="rotate(3 135 32)" style="fill:url(#back27-a);stroke:#1a1a1a;stroke-width:6.59" />
+     <path d="M80 110 C62 135 72 160 62 178 C48 205 62 236 90 238 H150 C178 236 192 205 176 178 C166 160 176 135 158 110 z" style="fill:url(#back27-a);stroke:#1a1a1a;stroke-width:6.5900611848977775;stroke-linejoin:round;stroke-linecap:round" />
+     <ellipse cx="119" cy="86" rx="48" ry="36" transform="rotate(0 119 86)" style="fill:url(#back27-a);stroke:#1a1a1a;stroke-width:6.59" />
+    </g>
+   </g>
+   <rect x="6" y="5" width="1" height="1" style="fill:#1a1a1a" />
+   <rect x="8" y="5" width="1" height="1" style="fill:#1a1a1a" />
+  </g>
+ </g>
+</svg>

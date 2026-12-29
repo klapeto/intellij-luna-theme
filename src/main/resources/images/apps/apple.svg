@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/apple.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1618" y="-0.1346" width="1.3237" height="1.2693">
+   <feGaussianBlur stdDeviation="0.8345" />
+  </filter>
+  <linearGradient id="back2-a" x1="0" y1="0" x2="0.5" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#b8bcc2;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#6b7078;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-6.476,-6.598) scale(0.24462)">
+     <path d="M121 84 C135 78 165 70 190 95 C162 112 166 154 195 164 C185 190 170 212 154 210 C140 205 130 200 112 206 C95 212 88 212 75 198 C50 170 40 125 52 100 C65 78 92 72 121 84 z" style="fill:#000000;stroke:#000000;stroke-width:5.641509433962265;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M121 71 C120 48 138 32 158 30 C160 52 142 70 121 71 z" style="fill:#000000;stroke:#000000;stroke-width:5.641509433962265;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back2-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-6.476,-6.598) scale(0.24462)">
+     <path d="M121 84 C135 78 165 70 190 95 C162 112 166 154 195 164 C185 190 170 212 154 210 C140 205 130 200 112 206 C95 212 88 212 75 198 C50 170 40 125 52 100 C65 78 92 72 121 84 z" style="fill:url(#back2-a);stroke:#333333;stroke-width:5.641509433962265;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M121 71 C120 48 138 32 158 30 C160 52 142 70 121 71 z" style="fill:url(#back2-a);stroke:#333333;stroke-width:5.641509433962265;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

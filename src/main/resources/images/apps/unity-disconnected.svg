@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/unity-disconnected.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1509" y="-0.1433" width="1.3018" height="1.2866">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back24-k" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#333333;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0d0d0d;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 140.015 20 L 33.992 81.017 L 33.992 203.988 L 77.987 178.997 L 77.987 133.992 L 137.995 167.998 L 137.995 244.991 L 84.01 214.014 L 54.007 237.995 L 159.992 299.985 L 266.016 237.995 L 236.012 214.014 L 181.99 244.991 L 181.99 167.998 L 241.998 133.992 L 241.998 178.997 L 285.993 203.988 L 285.993 81.017 L 180.007 20 L 180.007 73.984 L 217.007 93.999 L 159.992 128.006 L 103.015 93.999 L 140.015 73.984 L 140.015 20 z " transform="scale(0.32609) translate(-2.615,-2.615) scale(0.16010)" />
+  </clipPath>
+  <linearGradient id="front25-d" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ee9d9d;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d92626;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a31c1c;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="scale(0.32609)">
+     <g transform="translate(-2.615,-2.615) scale(0.16010)">
+      <path d="M140 20 L34 81 L34 204 L78 179 L78 134 L138 168 L138 245 L84 214 L54 238 L160 300 L266 238 L236 214 L182 245 L182 168 L242 134 L242 179 L286 204 L286 81 L180 20 L180 74 L217 94 L160 128 L103 94 L140 74 z" style="fill:#000000;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <circle cx="3" cy="12" r="2.7" style="fill:#000000;stroke:#000000;stroke-width:0.60" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-unity">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.615,-2.615) scale(0.16010)">
+     <path d="M140 20 L34 81 L34 204 L78 179 L78 134 L138 168 L138 245 L84 214 L54 238 L160 300 L266 238 L236 214 L182 245 L182 168 L242 134 L242 179 L286 204 L286 81 L180 20 L180 74 L217 94 L160 128 L103 94 L140 74 z" style="fill:url(#back24-k);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 3 9 C 1.347 9 0 10.347 0 12 C 0 13.653 1.347 15 3 15 C 4.653 15 6 13.653 6 12 C 6 10.347 4.653 9 3 9 z " transform="translate(0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front25-sign">
+   <circle cx="3" cy="12" r="2.7" style="fill:url(#front25-d);stroke:#730000;stroke-width:0.60" />
+   <rect x="2" y="11" width="2" height="2" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

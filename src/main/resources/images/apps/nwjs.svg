@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/nwjs.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1537" y="-0.1409" width="1.3074" height="1.2817">
+   <feGaussianBlur stdDeviation="0.8805" />
+  </filter>
+  <linearGradient id="back15-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.45" style="stop-color:#b8b8c2;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a7a85;stop-opacity:1" />
+  </linearGradient>
+  <radialGradient id="back15-b" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#5c6680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#14171f;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.843,-3.169) scale(0.21717)">
+     <path d="M110.29 19.91 Q119.00 15.00 127.71 19.91 L204.29 63.09 Q213.00 68.00 213.00 78.00 L213.00 163.00 Q213.00 173.00 204.29 177.91 L127.71 221.09 Q119.00 226.00 110.29 221.09 L33.71 177.91 Q25.00 173.00 25.00 163.00 L25.00 78.00 Q25.00 68.00 33.71 63.09 z" style="fill:#000000;stroke:#000000;stroke-width:6.354447439353101;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.843,-3.169) scale(0.21717)">
+     <path d="M110.29 19.91 Q119.00 15.00 127.71 19.91 L204.29 63.09 Q213.00 68.00 213.00 78.00 L213.00 163.00 Q213.00 173.00 204.29 177.91 L127.71 221.09 Q119.00 226.00 110.29 221.09 L33.71 177.91 Q25.00 173.00 25.00 163.00 L25.00 78.00 Q25.00 68.00 33.71 63.09 z" style="fill:url(#back15-a);stroke:#4d4d57;stroke-width:6.354447439353101;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M113.81 36.01 Q119.00 33.00 124.21 35.98 L190.79 74.02 Q196.00 77.00 196.00 83.00 L196.00 157.00 Q196.00 163.00 190.82 166.03 L124.18 204.97 Q119.00 208.00 113.84 204.94 L48.16 166.06 Q43.00 163.00 43.00 157.00 L43.00 83.00 Q43.00 77.00 48.19 73.99 z" style="fill:url(#back15-b);stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M186 82 L126 132 L112 110 z" style="fill:#1a8cff;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M53 160 L112 110 L126 132 z" style="fill:#f2f2f2;stroke:none;stroke-width:0;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

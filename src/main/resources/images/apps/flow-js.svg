@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/flow-js.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1509" y="-0.1433" width="1.3017" height="1.2866">
+   <feGaussianBlur stdDeviation="0.8958" />
+  </filter>
+  <linearGradient id="back7-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffe8a3;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffcc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf9926;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back7-b" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fdd3a8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#fa9e3d;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bc762e;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back7-c" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fff3ca;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ffe58a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bfac68;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.581,-2.474) scale(0.21318)">
+     <path d="M20 15 L128 15 L158 45 L104 45 L104 85 L90 85 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M35 85 L104 85 L104 150 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M20 140 L104 140 L104 224 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M123 35 L206 35 L206 105 L188 88 L123 66 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M123 66 L178 112 L193 132 L123 132 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M142 112 L193 112 L193 180 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M123 155 L150 155 L220 224 L123 224 z" style="fill:#000000;stroke:#000000;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back7-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.581,-2.474) scale(0.21318)">
+     <path d="M20 15 L128 15 L158 45 L104 45 L104 85 L90 85 z" style="fill:url(#back7-a);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M35 85 L104 85 L104 150 z" style="fill:url(#back7-c);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M20 140 L104 140 L104 224 z" style="fill:url(#back7-a);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M123 35 L206 35 L206 105 L188 88 L123 66 z" style="fill:url(#back7-a);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M123 66 L178 112 L193 132 L123 132 z" style="fill:url(#back7-c);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M142 112 L193 112 L193 180 z" style="fill:url(#back7-b);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M123 155 L150 155 L220 224 L123 224 z" style="fill:url(#back7-b);stroke:#8c5200;stroke-width:4.315695864828813;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

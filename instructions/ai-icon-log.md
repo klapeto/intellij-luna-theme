@@ -285,6 +285,68 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D130, logos of tools, languages and services (8 of 8): 27 icons, 82 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D130", a batch
+- **New designs, 27, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apache-tomcat`, `apple`, `blazor`, `brave`, `chromium`, `firefox-developer-edition`, `flow-js`, `google-play`, `google-play-console`, `grpc`, `jboss`, `jetbrains-ai`, `jetbrains-space`, `microsoft-azure`, `nwjs`, `python-hatch`, `react`, `redux`, `snowflake-db`, `testng`, `thymeleaf`, `unity-connected`, `unity-disconnected`, `vivaldi`, `white-rabbit`, `xcode`, `yandex`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `react`, `redux`, `jetbrains-ai` (lines), `testng` (flat letters). Internal, blurred: under the hammer of `xcode` and the sign of `unity-connected` and `unity-disconnected`.
+- **Choices:** logos the IDE shows in grey (Apple, Blazor, gRPC, React, Redux) have their own colours; Apple is silver. The browser list uses the same Firefox, Edge, Opera and other logos as D129, so Firefox and Edge are the older ones. The old outlined Unity logo shares `unity`.
+- **Left out:** `/icons/logo.svg`. Android Studio's Gemini plugin and the Python plugin use this path for different logos, and one mapping would serve both. `icon-batches.py` now leaves it out.
+- **Mapped:**
+  - `apps/angular`: `/rider/templates/TemplateAngular.svg`, `/rider/expui/templates/TemplateAngular.svg`
+  - `apps/apache-tomcat`: `/runConfigurations/tomcat.svg`
+  - `apps/apple`: `/rider/templates/TemplateAppleApp.svg`, `/rider/expui/templates/TemplateAppleApp.svg`
+  - `apps/azure-devops`: `/icons/ci/azure.svg`
+  - `apps/blazor`: `/rider/templates/TemplateBlazor.svg`, `/rider/expui/templates/TemplateBlazor.svg`
+  - `apps/brave`: `/xml/browsers/brave.svg`
+  - `apps/chromium`: `/xml/browsers/chromium.svg`
+  - `apps/cursor-editor`: `/cursor/Cursor_20.svg`, `/icons/agentSetup/clients/cursor.svg`, `/icons/cursor.svg`
+  - `apps/firefox-2005`: `/xml/browsers/firefox.svg`
+  - `apps/firefox-developer-edition`: `/xml/browsers/firefoxDeveloper.svg`
+  - `apps/flow-js`: `/icons/flowjs/Flow16.svg`
+  - `apps/gemini`: `/studio/icons/studio-bot/gemini-logo-monochrome.svg`, `/icons/agents-core/logo.svg`
+  - `apps/goland`: `/ideIcons/GO_20.svg`
+  - `apps/google`: `/studio/illustrations/common/google-logo.svg`
+  - `apps/google-chrome`: `/xml/browsers/chrome.svg`
+  - `apps/google-chrome-canary`: `/xml/browsers/canary.svg`
+  - `apps/google-play`: `/studio/icons/avd/device-play-store.svg`, `/studio/illustrations/common/play-store.svg`
+  - `apps/google-play-console`: `/studio/illustrations/common/play-console-icon.svg`
+  - `apps/grpc`: `/rider/templates/TemplateGRPC.svg`, `/rider/expui/templates/TemplateGRPC.svg`
+  - `apps/hibernate`: `/resources/icons/hibConsoleToolWindow.svg`
+  - `apps/hugging-face`: `/icons/com.python.community.impl.huggingFace/logo.svg`
+  - `apps/internet-explorer`: `/xml/browsers/explorer.svg`
+  - `apps/jboss`: `/resources/jboss.svg`
+  - `apps/jetbrains-ai`: `/resharper/ReSharperAiui/AILogo16.svg`
+  - `apps/jetbrains-space`: `/icons/ci/space.svg`
+  - `apps/jetbrains-toolbox`: `/nodes/toolbox.svg`
+  - `apps/microsoft-azure`: `/providers/azure.svg`
+  - `apps/microsoft-edge`: `/xml/browsers/edge.svg`
+  - `apps/nwjs`: `/xml/browsers/nwjs.svg`
+  - `apps/odin-inspector`: `/resharper/UnityGutter/Odin.svg`, `/resharper/expui/UnityGutter/Odin.svg`
+  - `apps/opera`: `/xml/browsers/opera.svg`
+  - `apps/pycharm`: `/ultimate/pycharmPromo.svg`, `/icons/com/jetbrains/pythonCore/python/pycharm.svg`, `/icons/com/intellij/python/pyproject/expui/logo.svg`
+  - `apps/python-hatch`: `/icons/com/intellij/python/hatch/expui/logo.svg`, `/images/intellij/python/hatch/common/expui/logo.svg`
+  - `apps/react`: `/rider/templates/TemplateReactJS.svg`, `/rider/expui/templates/TemplateReactJS.svg`, `/icons/logos/jsx_16.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/react.svg`
+  - `apps/redux`: `/rider/templates/TemplateRedux.svg`, `/rider/expui/templates/TemplateRedux.svg`
+  - `apps/resharper`: `/resharper/Options/EnvironmentGeneral.svg`, `/rider/wizard/resharper.svg`, `/transferSettings/resharper.svg`
+  - `apps/safari`: `/xml/browsers/safari.svg`
+  - `apps/snowflake-db`: `/providers/snowflake.svg`
+  - `apps/tensorflow`: `/studio/icons/shell/filetree/tflite-file.svg`
+  - `apps/testng`: `/resources/testNG.svg`
+  - `apps/thymeleaf`: `/resources/icons/Thymeleaf.svg`
+  - `apps/unity`: `/unityIcons/common/unityToolWindow.svg`, `/expui/unityIcons/common/unityToolWindow.svg`, `/expui/unityIcons/common/unityToolWindow@20x20.svg`, `/unityIcons/Explorer/UnityAssets.svg`, `/expui/unityIcons/Explorer/UnityAssets.svg`
+  - `apps/unity-connected`: `/resharper/Toolbar/UnityToolbarConnected.svg`, `/expui/resharper/Toolbar/UnityToolbarConnected.svg`, `/expui/resharper/Toolbar/UnityToolbarConnected@20x20.svg`
+  - `apps/unity-disconnected`: `/resharper/Toolbar/UnityToolbarDisconnected.svg`, `/expui/resharper/Toolbar/UnityToolbarDisconnected.svg`, `/expui/resharper/Toolbar/UnityToolbarDisconnected@20x20.svg`
+  - `apps/unreal-engine`: `/rider/toolwindows/toolWindowUnreal.svg`, `/rider/unreal/newClass.svg`, `/rider/unreal/connectionStatus.svg`
+  - `apps/vivaldi`: `/xml/browsers/vivaldi.svg`
+  - `apps/white-rabbit`: `/icons/com/intellij/python/sdk/ui/expui/logo.svg`
+  - `apps/xcode`: `/rider/actions/OpenInXcode.svg`, `/rider/expui/actions/OpenInXcode.svg`, `/toolbar/Xcode.svg`, `/rider/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode.svg`, `/rider/expui/toolwindows/Xcode@20x20.svg`
+  - `apps/yandex`: `/xml/browsers/yandex.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D129, logos of tools, languages and services (7 of 8): 27 icons, 64 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

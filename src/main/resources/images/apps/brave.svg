@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/brave.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1617" y="-0.1347" width="1.3234" height="1.2695">
+   <feGaussianBlur stdDeviation="0.8422" />
+  </filter>
+  <linearGradient id="back4-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#fdb2a0;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#fb542b;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bc3f20;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.425,-2.119) scale(0.20422)">
+     <path d="M90 15 H157 L175 35 C195 33 205 40 215 54 L210 70 C217 80 212 90 208 105 L190 175 C185 190 180 195 125 231 C65 195 62 190 57 175 L36 90 C32 80 38 75 40 68 L34 55 C45 35 60 33 73 35 z" style="fill:#000000;stroke:#000000;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back4-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.425,-2.119) scale(0.20422)">
+     <path d="M90 15 H157 L175 35 C195 33 205 40 215 54 L210 70 C217 80 212 90 208 105 L190 175 C185 190 180 195 125 231 C65 195 62 190 57 175 L36 90 C32 80 38 75 40 68 L34 55 C45 35 60 33 73 35 z" style="fill:url(#back4-a);stroke:#801a00;stroke-width:6.757412398921834;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="4" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="10" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="10" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="10" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="11" width="1" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>
