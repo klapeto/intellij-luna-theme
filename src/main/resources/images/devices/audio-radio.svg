@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/audio-radio.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back13-top" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#dddde6" />
+  </linearGradient>
+  <linearGradient id="back13-violet" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ccccff" />
+   <stop offset="0.5" stop-color="#9999cc" />
+   <stop offset="1" stop-color="#666699" />
+  </linearGradient>
+  <linearGradient id="back13-violets" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#eeeeff" />
+   <stop offset="1" stop-color="#9999cc" />
+  </linearGradient>
+  <linearGradient id="back13-gold" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset="0.5" stop-color="#ffcc00" />
+   <stop offset="1" stop-color="#cc9900" />
+  </linearGradient>
+  <linearGradient id="back13-chrome" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#bbbbcc" />
+   <stop offset="1" stop-color="#666699" />
+  </linearGradient>
+  <linearGradient id="back13-cone" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#999999" />
+   <stop offset="0.55" stop-color="#555555" />
+   <stop offset="1" stop-color="#6666cc" />
+  </linearGradient>
+  <linearGradient id="back13-rim" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#666666" />
+   <stop offset="1" stop-color="#dddddd" />
+  </linearGradient>
+  <linearGradient id="back13-grey" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="1" stop-color="#aaaabb" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g transform="matrix(0.97700,0,0,0.97700,0.1725,0.2743) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 8,17 L 37,1.8" style="fill:none;stroke:#000000;stroke-width:3.0761;stroke-linejoin:round;stroke-linecap:round" />
+   <ellipse rx="2.00" ry="2.00" transform="matrix(1,0.000,0,1,37.00,2.20)" style="fill:#000000;stroke:#000000;stroke-width:1.840" />
+  </g>
+  <g transform="matrix(0.97700,0,0,0.97700,0.1725,0.2743) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 0.60,17.88 Q 0.60,15.88 2.59,15.70 L 39.09,12.33 Q 41.08,12.14 42.91,12.95 L 43.57,13.23 Q 45.40,14.03 45.40,16.03 L 45.40,35.22 Q 45.40,37.22 43.44,37.62 L 7.96,44.99 Q 6.00,45.40 4.29,44.37 L 2.31,43.19 Q 0.60,42.16 0.60,40.16 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-antenna" transform="matrix(0.97700,0,0,0.97700,0.1725,0.2743) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 8,17 L 37,1.8" fill="none" stroke="#333333" stroke-width="3.0761" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M 8,17 L 37,1.8" fill="none" stroke="#eeeeee" stroke-width="2.000" stroke-linejoin="round" stroke-linecap="round" />
+   <ellipse rx="2.00" ry="2.00" fill="url(#back13-chrome)" stroke="#333333" stroke-width="1.840" transform="matrix(1,0.000,0,1,37.00,2.20)" />
+  </g>
+  <g id="back13-radio" transform="matrix(0.97700,0,0,0.97700,0.1725,0.2743) matrix(0.32609,0,0,0.32609,0,0)">
+   <path d="M 0.60,17.88 Q 0.60,15.88 2.59,15.70 L 39.09,12.33 Q 41.08,12.14 42.91,12.95 L 43.57,13.23 Q 45.40,14.03 45.40,16.03 L 45.40,35.22 Q 45.40,37.22 43.44,37.62 L 7.96,44.99 Q 6.00,45.40 4.29,44.37 L 2.31,43.19 Q 0.60,42.16 0.60,40.16 Z" fill="url(#back13-top)" stroke="#333366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M 0.60,17.38 Q 0.60,15.88 2.04,16.31 L 6.00,17.50 L 6.00,44.40 Q 6.00,45.40 5.14,44.89 L 1.89,42.93 Q 0.60,42.16 0.60,40.66 Z" fill="url(#back13-violets)" />
+   <path d="M 6.00,19.25 Q 6.00,17.50 7.74,17.35 L 43.66,14.19 Q 45.40,14.03 45.40,15.78 L 45.40,35.47 Q 45.40,37.22 43.69,37.57 L 7.71,45.04 Q 6.00,45.40 6.00,43.65 Z" fill="url(#back13-violet)" />
+   <path d="M 6.00,42.90 L 6.00,18.00" fill="none" stroke="#ffffff" stroke-width="1.288" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+   <path d="M 0.60,17.88 Q 0.60,15.88 2.59,15.70 L 39.09,12.33 Q 41.08,12.14 42.91,12.95 L 43.57,13.23 Q 45.40,14.03 45.40,16.03 L 45.40,35.22 Q 45.40,37.22 43.44,37.62 L 7.96,44.99 Q 6.00,45.40 4.29,44.37 L 2.31,43.19 Q 0.60,42.16 0.60,40.16 Z" fill="none" stroke="#333366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   <ellipse rx="8.60" ry="9.00" fill="url(#back13-rim)" stroke="#333366" stroke-width="1.840" transform="matrix(1,-0.150,0,1,16.64,30.41)" />
+   <ellipse rx="6.00" ry="6.40" fill="url(#back13-cone)" stroke="#212121" stroke-width="1.472" transform="matrix(1,-0.150,0,1,16.64,30.41)" />
+   <path d="M 27.28,20.28 Q 27.28,19.68 27.87,19.62 L 42.05,18.10 Q 42.64,18.04 42.64,18.64 L 42.64,24.02 Q 42.64,24.62 42.05,24.71 L 27.87,26.70 Q 27.28,26.78 27.28,26.18 Z" fill="url(#back13-gold)" stroke="#333366" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+   <path d="M 35.94,19.73 L 35.94,25.08" fill="none" stroke="#cc0000" stroke-width="2.000" stroke-linejoin="round" stroke-linecap="round" />
+   <ellipse rx="3.10" ry="3.20" fill="url(#back13-grey)" stroke="#333366" stroke-width="1.840" transform="matrix(1,-0.172,0,1,30.82,32.77)" />
+   <ellipse rx="3.10" ry="3.20" fill="url(#back13-grey)" stroke="#333366" stroke-width="1.840" transform="matrix(1,-0.172,0,1,39.49,31.28)" />
+  </g>
+ </g>
+</svg>

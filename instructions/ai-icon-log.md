@@ -285,6 +285,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D136, icons of GitHub Actions (4 of 5): 19 icons, 39 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D136", a batch
+- **New designs, 8,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apps/pocket`, `slack`, `actions/draw/octagon-shape`, `actions/symbols/plus-circle`, `plus-square`, `actions/call/call-ringing`, `call-forwarded`, `actions/refresh/refresh-arrows-left`.
+- **Existing sister icons brought here, 11:** `status/call/call-missed`, `actions/player/media-seek-backward`, `view-media-equalizer`, `devices/audio-radio`, `actions/pim/rss`, `actions/window/view-sidetree`, and five that have no `.16.svg` there and were fitted here from the master: `status/call/call-outgoing`, `call-incoming`, `objects/shopping-bag` (there `apps/shop`), `actions/refresh/shuffle`, `actions/draw/draw-calligraphic`.
+- **Choices:** `radio` is a radio set; the IDE's picture shows waves around a dot. `share-2` is the open hand, the theme's sign for sharing. `pen-tool` is the pen, not a nib.
+- **Shadows:** outer shadow, but none for the flat `refresh-arrows-left`, as for `refresh-arrows`; no internal ones.
+- **Mapped:**
+  - `actions/call/call-forwarded`: `/icons/action/phone-forwarded.svg`
+  - `actions/call/call-ringing`: `/icons/action/phone-call.svg`
+  - `actions/call/call-stop`: `/icons/action/phone-off.svg`
+  - `actions/draw/draw-calligraphic`: `/icons/action/pen-tool.svg`
+  - `actions/draw/draw-rectangle`: `/icons/action/square.svg`
+  - `actions/draw/octagon-shape`: `/icons/action/octagon.svg`
+  - `actions/edit/cut`: `/icons/action/scissors.svg`
+  - `actions/file/print`: `/icons/action/printer.svg`
+  - `actions/network/shared`: `/icons/action/share-2.svg`
+  - `actions/pim/rss`: `/icons/action/rss.svg`
+  - `actions/player/media-seek-backward`: `/icons/action/rewind.svg`
+  - `actions/player/pause`: `/icons/action/pause-circle.svg`
+  - `actions/player/skip-backwards`: `/icons/action/skip-back.svg`
+  - `actions/player/smiley`: `/icons/action/smile.svg`
+  - `actions/player/start`: `/icons/action/play-circle.svg`
+  - `actions/player/stop`: `/icons/action/stop-circle.svg`
+  - `actions/player/view-media-equalizer`: `/icons/action/sliders.svg`
+  - `actions/refresh/refresh-arrows`: `/icons/action/refresh-cw.svg`
+  - `actions/refresh/refresh-arrows-left`: `/icons/action/refresh-ccw.svg`
+  - `actions/refresh/shuffle`: `/icons/action/shuffle.svg`
+  - `actions/shop/cart`: `/icons/action/shopping-cart.svg`
+  - `actions/symbols/cancel`: `/icons/action/slash.svg`
+  - `actions/symbols/plus-circle`: `/icons/action/plus-circle.svg`
+  - `actions/symbols/plus-square`: `/icons/action/plus-square.svg`
+  - `actions/transform/rotate-left`: `/icons/action/rotate-ccw.svg`
+  - `actions/transform/rotate-right`: `/icons/action/rotate-cw.svg`
+  - `actions/window/view-sidetree`: `/icons/action/sidebar.svg`
+  - `apps/pocket`: `/icons/action/pocket.svg`
+  - `apps/slack`: `/icons/action/slack.svg`
+  - `devices/audio-radio`: `/icons/action/radio.svg`
+  - `devices/phone-apple-iphone`: `/icons/action/smartphone.svg`
+  - `objects/chart/pie`: `/icons/action/pie-chart.svg`
+  - `objects/shopping-bag`: `/icons/action/shopping-bag.svg`
+  - `status/call/call-incoming`: `/icons/action/phone-incoming.svg`
+  - `status/call/call-missed`: `/icons/action/phone-missed.svg`
+  - `status/call/call-outgoing`: `/icons/action/phone-outgoing.svg`
+  - `status/mail/mail-attachment`: `/icons/action/paperclip.svg`
+  - `status/security/shield-cancel`: `/icons/action/shield-off.svg`
+  - `status/weather-clear`: `/icons/action/sun.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 39 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D135, icons of GitHub Actions (3 of 5): 14 icons, 38 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

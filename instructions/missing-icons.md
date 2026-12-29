@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D135 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D136 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2275 icons for 9960 IDE paths. The number of D designs is an upper limit: many
+Already done: 2295 icons for 9999 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -230,7 +230,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D133 (done) | Icons of GitHub Actions (1 of 5) | 38 | 38 |
 | D134 (done) | Icons of GitHub Actions (2 of 5) | 39 | 39 |
 | D135 (done) | Icons of GitHub Actions (3 of 5) | 38 | 38 |
-| D136 | Icons of GitHub Actions (4 of 5) | 39 | 39 |
+| D136 (done) | Icons of GitHub Actions (4 of 5) | 39 | 39 |
 | D137 | Icons of GitHub Actions (5 of 5) | 40 | 40 |
 | D138 | Internal tools of the IDE developers | 14 | 14 |
 | D139 | Godot engine node types (1 of 18) | 44 | 47 |
@@ -5747,45 +5747,45 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D136: Icons of GitHub Actions (4 of 5)
 
-- [ ] `/icons/action/octagon.svg` (24×24)
-- [ ] `/icons/action/paperclip.svg` (24×24)
-- [ ] `/icons/action/pause-circle.svg` (24×24)
-- [ ] `/icons/action/pen-tool.svg` (24×24)
-- [ ] `/icons/action/phone-call.svg` (24×24)
-- [ ] `/icons/action/phone-forwarded.svg` (24×24)
-- [ ] `/icons/action/phone-incoming.svg` (24×24)
-- [ ] `/icons/action/phone-missed.svg` (24×24)
-- [ ] `/icons/action/phone-off.svg` (24×24)
-- [ ] `/icons/action/phone-outgoing.svg` (24×24)
-- [ ] `/icons/action/pie-chart.svg` (24×24); sister: objects/pie-chart
-- [ ] `/icons/action/play-circle.svg` (24×24)
-- [ ] `/icons/action/plus-circle.svg` (24×24)
-- [ ] `/icons/action/plus-square.svg` (24×24)
-- [ ] `/icons/action/pocket.svg` (24×24)
-- [ ] `/icons/action/printer.svg` (24×24); sister: devices/printer
-- [ ] `/icons/action/radio.svg` (24×24)
-- [ ] `/icons/action/refresh-ccw.svg` (24×24)
-- [ ] `/icons/action/refresh-cw.svg` (24×24)
-- [ ] `/icons/action/rewind.svg` (24×24)
-- [ ] `/icons/action/rotate-ccw.svg` (24×24)
-- [ ] `/icons/action/rotate-cw.svg` (24×24)
-- [ ] `/icons/action/rss.svg` (24×24); sister: actions/pim/rss
-- [ ] `/icons/action/scissors.svg` (24×24)
-- [ ] `/icons/action/share-2.svg` (24×24)
-- [ ] `/icons/action/shield-off.svg` (24×24)
-- [ ] `/icons/action/shopping-bag.svg` (24×24)
-- [ ] `/icons/action/shopping-cart.svg` (24×24)
-- [ ] `/icons/action/shuffle.svg` (24×24); sister: actions/refresh/shuffle
-- [ ] `/icons/action/sidebar.svg` (24×24)
-- [ ] `/icons/action/skip-back.svg` (24×24)
-- [ ] `/icons/action/slack.svg` (24×24)
-- [ ] `/icons/action/slash.svg` (24×24)
-- [ ] `/icons/action/sliders.svg` (24×24)
-- [ ] `/icons/action/smartphone.svg` (24×24)
-- [ ] `/icons/action/smile.svg` (24×24)
-- [ ] `/icons/action/square.svg` (24×24)
-- [ ] `/icons/action/stop-circle.svg` (24×24)
-- [ ] `/icons/action/sun.svg` (24×24)
+- [x] `/icons/action/octagon.svg` (24×24)
+- [x] `/icons/action/paperclip.svg` (24×24)
+- [x] `/icons/action/pause-circle.svg` (24×24)
+- [x] `/icons/action/pen-tool.svg` (24×24)
+- [x] `/icons/action/phone-call.svg` (24×24)
+- [x] `/icons/action/phone-forwarded.svg` (24×24)
+- [x] `/icons/action/phone-incoming.svg` (24×24)
+- [x] `/icons/action/phone-missed.svg` (24×24)
+- [x] `/icons/action/phone-off.svg` (24×24)
+- [x] `/icons/action/phone-outgoing.svg` (24×24)
+- [x] `/icons/action/pie-chart.svg` (24×24); sister: objects/pie-chart
+- [x] `/icons/action/play-circle.svg` (24×24)
+- [x] `/icons/action/plus-circle.svg` (24×24)
+- [x] `/icons/action/plus-square.svg` (24×24)
+- [x] `/icons/action/pocket.svg` (24×24)
+- [x] `/icons/action/printer.svg` (24×24); sister: devices/printer
+- [x] `/icons/action/radio.svg` (24×24)
+- [x] `/icons/action/refresh-ccw.svg` (24×24)
+- [x] `/icons/action/refresh-cw.svg` (24×24)
+- [x] `/icons/action/rewind.svg` (24×24)
+- [x] `/icons/action/rotate-ccw.svg` (24×24)
+- [x] `/icons/action/rotate-cw.svg` (24×24)
+- [x] `/icons/action/rss.svg` (24×24); sister: actions/pim/rss
+- [x] `/icons/action/scissors.svg` (24×24)
+- [x] `/icons/action/share-2.svg` (24×24)
+- [x] `/icons/action/shield-off.svg` (24×24)
+- [x] `/icons/action/shopping-bag.svg` (24×24)
+- [x] `/icons/action/shopping-cart.svg` (24×24)
+- [x] `/icons/action/shuffle.svg` (24×24); sister: actions/refresh/shuffle
+- [x] `/icons/action/sidebar.svg` (24×24)
+- [x] `/icons/action/skip-back.svg` (24×24)
+- [x] `/icons/action/slack.svg` (24×24)
+- [x] `/icons/action/slash.svg` (24×24)
+- [x] `/icons/action/sliders.svg` (24×24)
+- [x] `/icons/action/smartphone.svg` (24×24)
+- [x] `/icons/action/smile.svg` (24×24)
+- [x] `/icons/action/square.svg` (24×24)
+- [x] `/icons/action/stop-circle.svg` (24×24)
+- [x] `/icons/action/sun.svg` (24×24)
 
 ## D137: Icons of GitHub Actions (5 of 5)
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/refresh/shuffle.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="icon-blur" x="-0.1567" y="-0.1384" width="1.3134" height="1.2769">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+  <linearGradient id="icon16-linearGradient1006">
+   <stop style="stop-color:#88abf7;stop-opacity:1" offset="0" id="icon16-stop1004" />
+   <stop style="stop-color:#0072f9;stop-opacity:1" offset="1" id="icon16-stop1002" />
+  </linearGradient>
+  <linearGradient id="icon16-linearGradient942">
+   <stop style="stop-color:#0072f9;stop-opacity:1" offset="0" id="icon16-stop938" />
+   <stop style="stop-color:#88abf7;stop-opacity:1" offset="1" id="icon16-stop940" />
+  </linearGradient>
+  <linearGradient xlink:href="#icon16-linearGradient942" id="icon16-linearGradient1618-5" x1="-2.7981372" y1="7.7862825" x2="-1.6334057" y2="8.9143724" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,39.003453,-31.625529,0,349.95695,139.95996)" />
+  <linearGradient gradientTransform="matrix(0,-39.003453,31.625529,0,-63.913588,100.97002)" gradientUnits="userSpaceOnUse" y2="8.9143724" x2="-1.6334057" y1="7.7862825" x1="-2.7981372" id="icon16-linearGradient1618-5-3" xlink:href="#icon16-linearGradient1006" />
+ </defs>
+ <g id="icon-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#icon-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.06222,0.06222) translate(-130.5600,-120.5333)">
+   <g transform="translate(-12.567709)">
+    <path d="M 152.98307,147.14091 C 160.25787,94.325019 125.29623,74.903229 94.409946,74.903229 V 111.02209 L 40.020633,59.423759 94.409946,2.665585 v 30.958994 c 67.401784,0 76.434674,75.114711 58.573124,113.516331 z" style="fill:#000000;stroke:#000000;stroke-width:5.33005;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+    <path d="m 133.06029,93.789073 c -7.2748,52.815887 27.68684,72.237677 58.57312,72.237677 v -36.11886 l 54.38931,51.59833 -54.38931,56.75816 v -30.95899 c -67.40178,0 -76.43468,-75.1147 -58.57312,-113.516317 z" style="fill:#000000;stroke:#000000;stroke-width:5.33005;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+   </g>
+  </g>
+ </g>
+ <g id="icon">
+  <g transform="translate(7.5000,7.5000) scale(0.06222,0.06222) translate(-130.5600,-120.5333)">
+   <g id="icon16-layer1" transform="translate(-12.567709)">
+    <path style="fill:url(#icon16-linearGradient1618-5);fill-opacity:1;stroke:#2f5ab6;stroke-width:5.33005;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1" d="M 152.98307,147.14091 C 160.25787,94.325019 125.29623,74.903229 94.409946,74.903229 V 111.02209 L 40.020633,59.423759 94.409946,2.665585 v 30.958994 c 67.401784,0 76.434674,75.114711 58.573124,113.516331 z" id="icon16-path1610-9" />
+    <path id="icon16-path1610-9-5" d="m 133.06029,93.789073 c -7.2748,52.815887 27.68684,72.237677 58.57312,72.237677 v -36.11886 l 54.38931,51.59833 -54.38931,56.75816 v -30.95899 c -67.40178,0 -76.43468,-75.1147 -58.57312,-113.516317 z" style="fill:url(#icon16-linearGradient1618-5-3);fill-opacity:1;stroke:#2f5ab6;stroke-width:5.33005;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:5.8;stroke-dasharray:none;stroke-opacity:1" />
+   </g>
+  </g>
+ </g>
+</svg>
