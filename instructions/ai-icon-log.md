@@ -285,6 +285,34 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D120, check boxes and radio buttons, and a test for the window buttons: 15 controls, 15 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "Draw them", after the ticked check box had worked
+- **New, all in `images/theme/`:** `check-box`, `check-box-partial` and `option-button`, `option-button-selected`, each also `-focused` and `-disabled`; `check-box-selected-focused` and `-disabled`; `window-close`. `check-box-selected` was redrawn with whole-pixel edges.
+- **Not made in the sister:** they are controls in the IDE's own sizes, not icons, and no KDE application would load them. They follow the sister's `checkbox`, `radio-button` and `exit` drawings, which each file names.
+- **Look:** Windows XP: dark blue frame, green tick, square or dot. Focused is the orange inner frame XP shows under the pointer, in place of the IDE's blue glow; it fits the theme's `focusColor`. Disabled is grey.
+- **Size:** 14 px at (3, 2) on a 19 px canvas; `window-close` 18 px on a 20 px canvas like the IDE's KDE buttons.
+- **Shadow:** none, controls lie flat on their window.
+- **Mapped:** all check box and radio button states under `/com/intellij/ide/ui/laf/icons/intellij/`; `/linux/theme/kde/close.svg` as a test, without its hover, pressed and inactive states.
+- **Not mapped:** the same names under `darcula/` and `themes/expUI/`, which this light theme never asks for.
+- **Verification:** all states compared with the IDE's own at 19 px; drawn with the SVG engine of the installed Rider; the built plugin contains the files and mappings; no earlier mapping changed.
+- **Result:** the maintainer saw the Luna check boxes in a running IDE on 2026-12-29.
+- **Open issues:** whether the close button shows up is not confirmed yet. The rest of D120 (ticks in menus, tree arrows, window buttons) is open.
+
+### 2026-12-29 — check-box-selected, a test for batch D120 — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "try one control"
+- **Purpose:** find out in a running IDE whether check boxes can be replaced by a theme, before the rest of D120 is drawn.
+- **SVG:** `images/theme/check-box-selected.svg`, in `theme/` because it is a control, not an icon. Based on the sister's `actions/gnumeric/gnumeric-object-checkbox.16.svg`.
+- **Size:** a 14 px box at (3, 2) on a 19 px canvas, like the IDE's own. The theme inherits from "IntelliJ", which has `CheckBox.iconSize` 19. The 24 px check boxes belong to the New UI's own themes only.
+- **Shadow:** none, a control lies flat on its window.
+- **Mapped:** `/com/intellij/ide/ui/laf/icons/intellij/checkBoxSelected.svg`, only this state. JetBrains' own light theme replaces the same path in its `icons` section.
+- **Verification:** drawn with the SVG engine of the installed Rider and compared with the IDE's own box at 19 px; the built plugin contains both the file and the mapping.
+- **Result:** works. The maintainer saw the green tick in a running IDE on 2026-12-29.
+- **Open issues:** the other states are still the IDE's own.
+
 ### 2026-12-29 — D119, other installed plugins: 14 icons, 29 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

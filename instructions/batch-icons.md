@@ -65,8 +65,12 @@ option), and `<scratch>` a temporary directory outside the repository.
 - **Logos** keep their own shape and colours, so that they are recognised at once. Only the
   finish is Luna: gradient, outline and light. Don't combine or reinterpret them. They are new designs
   like any other and are made in the sister first.
-- **Window buttons, check boxes and other controls:** nobody has tried yet whether the IDE
-  takes them from a theme. Map one, look at it in a running IDE, and only then do the rest.
+- **Check boxes and radio buttons:** a check box from this theme works in a running IDE (tried by
+  the maintainer on 2026-12-29). Map only `/com/intellij/ide/ui/laf/icons/intellij/…`: the theme inherits from
+  "IntelliJ" and is light, so the `darcula` and `themes/expUI` paths are never asked for. They keep the
+  IDE's size, not 16 px: a 14 px box at (3, 2) on a 19 × 19 canvas, no outer shadow, in `images/theme/`.
+- **Window buttons:** not tried yet. Map one and have the maintainer look at it in a running IDE first.
+- **All controls:** compare the canvas with the IDE's own file; the tree arrows are 9 × 11 and 11 × 9.
   All states of a control (normal, focused, disabled, selected) are drawn together.
 
 ## Mapping batches (A)

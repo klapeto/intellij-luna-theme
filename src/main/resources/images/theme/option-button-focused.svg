@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/layout/radio-button-empty.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:#dcdcd7"/><stop offset="0.5" style="stop-color:#ffffff"/></linearGradient>
+  <linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:#ffedb3"/><stop offset="0.5" style="stop-color:#fbc761"/><stop offset="1" style="stop-color:#e59700"/></linearGradient>
+ </defs>
+ <g id="control">
+  <circle cx="10" cy="9" r="6.5" style="fill:url(#w);stroke:#1c5180;stroke-width:1"/>
+  <circle cx="10" cy="9" r="5" style="fill:none;stroke:url(#o);stroke-width:2"/>
+ </g>
+</svg>

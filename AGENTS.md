@@ -91,7 +91,7 @@ when it combines existing parts.
 
 Icons are sorted by topic like the sister's `icons-svg/`: `actions/<topic>/`,
 `apps/`, `devices/`, `emblems/`, `mime/` (files), `network/`, `objects/`,
-`places/` (folders), `preferences/`, `status/<topic>/`, and `theme/` for
+`places/` (folders), `preferences/`, `status/<topic>/`, and `theme/` for controls (check boxes, window buttons) and
 images that aren't icons.
 
 - Use the folder the sister uses for the same icon. Exceptions: `build`,
