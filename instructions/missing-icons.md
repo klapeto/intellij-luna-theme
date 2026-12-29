@@ -18,7 +18,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D01 to D98**, done: new picture for missing IDE icons | 3784 | 3784 | 6286 |
 | **D99 to D116**, done: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
-| **D117 to D119**, D117 and D118 done: new pictures for installed plugins | 98 | 98 | 122 |
+| **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**: window buttons, check boxes and other controls. Try one in a running IDE first | 62 | 62 | 133 |
 | **D121 to D130**: logos | 424 | 424 | 618 |
@@ -26,7 +26,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1782 icons for 9021 IDE paths. The number of D designs is an upper limit: many
+Already done: 1796 icons for 9050 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -210,7 +210,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 | D117 (done) | Plugin JetBrains AI Assistant (1 of 2) | 38 | 42 |
 | D118 (done) | Plugin JetBrains AI Assistant (2 of 2) | 38 | 51 |
-| D119 | Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before | 22 | 29 |
+| D119 (done) | Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before | 22 | 29 |
 | A13 (done) | Known twins (1 of 1) | 0 | 62 |
 | A14 (done) | Same name, to be checked (1 of 1) | 0 | 27 |
 | D120 | Window buttons, check boxes and other controls | 62 | 133 |
@@ -4918,28 +4918,28 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D119: Plugins Python, Plugin DevKit, Rider Android Support, and icons missed before
 
-- [ ] `/icons/add_sdk.svg`; also: `/icons/expui/addSDK.svg`
-- [ ] `/icons/expui/apiDumpExperimental.svg`
-- [ ] `/icons/expui/apiDumpExposed.svg`
-- [ ] `/icons/expui/apiDumpUnreviewed.svg`
-- [ ] `/icons/default.svg`; also: `/icons/expui/default.svg`
-- [ ] `/icons/devkitDozingOff.svg`; also: `/icons/expui/devkitDozingOff.svg`
-- [ ] `/icons/devkitUnavailable.svg`; also: `/icons/expui/devkitUnavailable.svg`
-- [ ] `/icons/devkitWakingOn.svg`; also: `/icons/expui/devkitWakingOn.svg`
-- [ ] `/icons/gutter/descriptionFile.svg` (12×12)
-- [ ] `/icons/expui/pluginV2.svg`
-- [ ] `/icons/processBack.svg`
-- [ ] `/icons/processBackError.svg`
-- [ ] `/icons/processError.svg`
-- [ ] `/icons/expui/projectService.svg`
-- [ ] `/icons/sdk_closed.svg`; also: `/icons/expui/sdkClosed.svg`
-- [ ] `/icons/expui/service.svg`
-- [ ] `/icons/TscnFile.svg`; also: `/icons/tscnFile.svg`
-- [ ] `/rider/expui/toolwindows/toolWindowCSharpPromo@20x20.svg` (20×20)
-- [ ] `/studio/icons/common/video-capture.svg`
-- [ ] `/studio/icons/emulator/xr/environment-night.svg`
-- [ ] `/studio/icons/emulator/xr/glasses-button-1.svg`
-- [ ] `/studio/icons/emulator/xr/glasses-button-2.svg`
+- [x] `/icons/add_sdk.svg`; also: `/icons/expui/addSDK.svg`
+- [x] `/icons/expui/apiDumpExperimental.svg`
+- [x] `/icons/expui/apiDumpExposed.svg`
+- [x] `/icons/expui/apiDumpUnreviewed.svg`
+- [x] `/icons/default.svg`; also: `/icons/expui/default.svg`
+- [x] `/icons/devkitDozingOff.svg`; also: `/icons/expui/devkitDozingOff.svg`
+- [x] `/icons/devkitUnavailable.svg`; also: `/icons/expui/devkitUnavailable.svg`
+- [x] `/icons/devkitWakingOn.svg`; also: `/icons/expui/devkitWakingOn.svg`
+- [x] `/icons/gutter/descriptionFile.svg` (12×12)
+- [x] `/icons/expui/pluginV2.svg`
+- [x] `/icons/processBack.svg`
+- [x] `/icons/processBackError.svg`
+- [x] `/icons/processError.svg`
+- [x] `/icons/expui/projectService.svg`
+- [x] `/icons/sdk_closed.svg`; also: `/icons/expui/sdkClosed.svg`
+- [x] `/icons/expui/service.svg`
+- [x] `/icons/TscnFile.svg`; also: `/icons/tscnFile.svg`
+- [x] `/rider/expui/toolwindows/toolWindowCSharpPromo@20x20.svg` (20×20)
+- [x] `/studio/icons/common/video-capture.svg`
+- [x] `/studio/icons/emulator/xr/environment-night.svg`
+- [x] `/studio/icons/emulator/xr/glasses-button-1.svg`
+- [x] `/studio/icons/emulator/xr/glasses-button-2.svg`
 
 ## A13: Known twins (1 of 1)
 

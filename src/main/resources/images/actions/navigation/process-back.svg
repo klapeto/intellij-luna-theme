@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/process-back.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1476" y="-0.1464" width="1.2953" height="1.2928">
+   <feGaussianBlur stdDeviation="0.8996" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3 11.5 H10 A1.5 1.5 0 0 0 10 8.5 H5 A3.5 3.5 0 0 1 5 1.5 H10 V3.5 H5 A1.5 1.5 0 0 0 5 6.5 H10 A3.5 3.5 0 0 1 10 13.5 H3 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.6 .4 L14.4 2.5 L9.6 4.6 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="2.4" cy="12.5" r="1.9" style="fill:#000000;stroke:#000000;stroke-width:.7" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-way">
+   <path d="M3 11.5 H10 A1.5 1.5 0 0 0 10 8.5 H5 A3.5 3.5 0 0 1 5 1.5 H10 V3.5 H5 A1.5 1.5 0 0 0 5 6.5 H10 A3.5 3.5 0 0 1 10 13.5 H3 z" style="fill:#cccccc;stroke:#666666;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.6 .4 L14.4 2.5 L9.6 4.6 z" style="fill:#cccccc;stroke:#666666;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="2.4" cy="12.5" r="1.9" style="fill:#ffffff;stroke:#666666;stroke-width:.7" />
+  </g>
+ </g>
+</svg>

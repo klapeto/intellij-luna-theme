@@ -285,6 +285,41 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D119, other installed plugins: 14 icons, 29 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D119"
+- **New designs, 12:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/plugin-add`, `plugin-lightning`, `plugin-sleep`, `plugin-2`, `objects/detective-flask`, `detective-eye`, `apps/services-document`, `actions/navigation/process-back`, `process-error`, `process-back-error`, `devices/glasses-button-1`, `glasses-button-2`.
+- **From the sister, 2:** `mime/application-x-godot-scene` and `status/weather-clear-night` (there in `applets/`, a folder this theme doesn't have).
+- **Based on:** each SVG names its source.
+- **Shadows:** sharp on the page of the Godot scene, in place of the sister's soft light; blurred under the object in the corner of the new designs; all to the lower left.
+- **Choices:** the plugin development kit is the plugin box: grey if unavailable, with the moon if dozing off, with lightning if waking up. The IDE's figure with a hat is the detective: plain if unreviewed, with the flask if experimental, with the eye if exposed. The way of a process is green forwards and grey back, as in the IDE. A service is the two gears used for services elsewhere.
+- **Mapped:**
+  - `actions/favourites/favourites`: `/icons/default.svg`, `/icons/expui/default.svg`
+  - `actions/navigation/process-back`: `/icons/processBack.svg`
+  - `actions/navigation/process-back-error`: `/icons/processBackError.svg`
+  - `actions/navigation/process-error`: `/icons/processError.svg`
+  - `apps/services`: `/icons/expui/service.svg`
+  - `apps/services-document`: `/icons/expui/projectService.svg`
+  - `devices/camera-video`: `/studio/icons/common/video-capture.svg`
+  - `devices/glasses-button-1`: `/studio/icons/emulator/xr/glasses-button-1.svg`
+  - `devices/glasses-button-2`: `/studio/icons/emulator/xr/glasses-button-2.svg`
+  - `mime/application-x-godot-scene`: `/icons/TscnFile.svg`, `/icons/tscnFile.svg`
+  - `mime/document-plugin`: `/icons/gutter/descriptionFile.svg`
+  - `objects/detective`: `/icons/expui/apiDumpUnreviewed.svg`
+  - `objects/detective-eye`: `/icons/expui/apiDumpExposed.svg`
+  - `objects/detective-flask`: `/icons/expui/apiDumpExperimental.svg`
+  - `objects/gift`: `/rider/expui/toolwindows/toolWindowCSharpPromo@20x20.svg`
+  - `objects/plugin-2`: `/icons/expui/pluginV2.svg`
+  - `objects/plugin-add`: `/icons/add_sdk.svg`, `/icons/expui/addSDK.svg`
+  - `objects/plugin-lightning`: `/icons/devkitWakingOn.svg`, `/icons/expui/devkitWakingOn.svg`
+  - `objects/plugin-off`: `/icons/devkitUnavailable.svg`, `/icons/expui/devkitUnavailable.svg`
+  - `objects/plugin-sleep`: `/icons/devkitDozingOff.svg`, `/icons/expui/devkitDozingOff.svg`
+  - `places/folder-plugin`: `/icons/sdk_closed.svg`, `/icons/expui/sdkClosed.svg`
+  - `status/weather-clear-night`: `/studio/icons/emulator/xr/environment-night.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** the gift for the C# promotion doesn't show "C#", which would be unreadable at 16 px. `/icons/default.svg` is a white star on a blue tile in the IDE and the yellow star here.
+
 ### 2026-12-29 — D118, AI Assistant plugin 2 of 2: 9 icons, 51 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

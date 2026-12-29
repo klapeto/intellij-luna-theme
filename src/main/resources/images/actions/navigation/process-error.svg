@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/navigation/process-error.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1476" y="-0.1464" width="1.2952" height="1.2928">
+   <feGaussianBlur stdDeviation="0.9149" />
+  </filter>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 9.605 0.1 A 0.3 0.3 0 0 0 9.301 0.4 L 9.301 1.199 L 5 1.199 C 3.758 1.199 2.789 1.676 2.15 2.395 C 1.512 3.113 1.199 4.058 1.199 5 C 1.199 5.942 1.512 6.887 2.15 7.605 C 2.789 8.324 3.758 8.801 5 8.801 L 10 8.801 C 10.425 8.801 10.705 8.949 10.9 9.168 C 11.095 9.387 11.199 9.692 11.199 10 C 11.199 10.308 11.095 10.613 10.9 10.832 C 10.705 11.051 10.425 11.199 10 11.199 L 4.234 11.199 C 3.826 10.626 3.155 10.25 2.4 10.25 C 1.162 10.25 0.15 11.262 0.15 12.5 C 0.15 13.738 1.162 14.75 2.4 14.75 C 3.155 14.75 3.826 14.374 4.234 13.801 L 10 13.801 C 11.242 13.801 12.211 13.324 12.85 12.605 C 13.488 11.887 13.801 10.942 13.801 10 C 13.801 9.058 13.488 8.113 12.85 7.395 C 12.211 6.676 11.242 6.199 10 6.199 L 5 6.199 C 4.575 6.199 4.295 6.051 4.1 5.832 C 3.905 5.613 3.801 5.308 3.801 5 C 3.801 4.692 3.905 4.387 4.1 4.168 C 4.295 3.949 4.575 3.801 5 3.801 L 9.301 3.801 L 9.301 4.6 A 0.3 0.3 0 0 0 9.721 4.875 L 14.52 2.775 A 0.3 0.3 0 0 0 14.52 2.225 L 9.721 0.125 A 0.3 0.3 0 0 0 9.605 0.1 z " />
+  </clipPath>
+  <linearGradient id="front20-error50-linearGradient1053">
+   <stop style="stop-color:#fc4c4c;stop-opacity:1" offset="0" id="front20-error50-stop1047" />
+   <stop id="front20-error50-stop1049" offset="0.53080672" style="stop-color:#ce0000;stop-opacity:1" />
+   <stop style="stop-color:#9e0000;stop-opacity:1" offset="0.83750206" id="front20-error50-stop1055" />
+   <stop style="stop-color:#770101;stop-opacity:1" offset="1" id="front20-error50-stop1051" />
+  </linearGradient>
+  <radialGradient xlink:href="#front20-error50-linearGradient1053" id="front20-error50-radialGradient892-1" cx="-73.449471" cy="6.6143513" fx="-73.449471" fy="6.6143513" r="22.5" gradientUnits="userSpaceOnUse" gradientTransform="matrix(3.8635202,9.282772,-7.848616,3.26662,431.96578,673.89845)" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <path d="M3 11.5 H10 A1.5 1.5 0 0 0 10 8.5 H5 A3.5 3.5 0 0 1 5 1.5 H10 V3.5 H5 A1.5 1.5 0 0 0 5 6.5 H10 A3.5 3.5 0 0 1 10 13.5 H3 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M9.6 .4 L14.4 2.5 L9.6 4.6 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+    <circle cx="2.4" cy="12.5" r="1.9" style="fill:#000000;stroke:#000000;stroke-width:.7" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(11.2500,11.2500) scale(0.16652,0.16652) translate(-22.5200,-22.5200)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+       <circle cx="135.4584" cy="119.19077" r="100.98163" style="fill:#000000;stroke-width:25.196;stroke-linecap:round;fill-rule:evenodd" />
+       <clipPath>
+        <use xlink:href="#front20-error50-path855" style="fill:#000000" />
+       </clipPath>
+       <path d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" style="fill:#000000;stroke-width:190.545;stroke-linecap:round;fill-rule:evenodd" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back19-way">
+   <path d="M3 11.5 H10 A1.5 1.5 0 0 0 10 8.5 H5 A3.5 3.5 0 0 1 5 1.5 H10 V3.5 H5 A1.5 1.5 0 0 0 5 6.5 H10 A3.5 3.5 0 0 1 10 13.5 H3 z" style="fill:#66cc33;stroke:#006600;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M9.6 .4 L14.4 2.5 L9.6 4.6 z" style="fill:#66cc33;stroke:#006600;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <circle cx="2.4" cy="12.5" r="1.9" style="fill:#ccffcc;stroke:#006600;stroke-width:.7" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 133.549 0.001 A 121 121 0 0 0 12.569 120.981 A 121 121 0 0 0 133.549 242.025 A 121 121 0 0 0 254.593 120.981 A 121 121 0 0 0 133.549 0.001 z " transform="translate(-0.5,0.4) translate(11.2500,11.2500) scale(0.16652,0.16652) translate(-22.5200,-22.5200) translate(-12.567709) matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front20-error">
+   <g transform="translate(11.2500,11.2500) scale(0.16652,0.16652) translate(-22.5200,-22.5200)">
+    <g id="front20-error50-layer1" transform="translate(-12.567709)">
+     <g id="front20-error50-g1131" transform="matrix(0.18595041,0,0,0.18595041,10.230735,-2.941486e-6)">
+      <circle style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke-width:25.196;stroke-linecap:round;stop-color:#000000" id="front20-error50-path855" cx="135.4584" cy="119.19077" r="100.98163" />
+      <clipPath id="front20-error50-shadow-clip1">
+       <use xlink:href="#front20-error50-path855" />
+      </clipPath>
+      <g clip-path="url(#front20-error50-shadow-clip1)" />
+      <path id="front20-error50-path884-4" style="fill:url(#front20-error50-radialGradient892-1);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:190.545;stroke-linecap:round;stop-color:#000000" d="M 133.5677,-3.613399e-6 A 121,121 0 0 0 12.567705,121 121,121 0 0 0 133.5677,242 a 121,121 0 0 0 121,-121 121,121 0 0 0 -121,-121.000003613399 z M 86.354581,52.286299 l 46.456849,46.456849 46.45684,-46.456849 24.2,24.2 -46.45685,46.456851 46.45685,46.45685 -24.2,24.2 -46.45684,-46.45685 -46.456849,46.45685 -24.2,-24.2 46.456849,-46.45685 -46.456849,-46.456851 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

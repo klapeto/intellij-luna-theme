@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/applets/weather-clear-night.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1545" y="-0.1402" width="1.3090" height="1.2804">
+   <feGaussianBlur stdDeviation="0.8690" />
+  </filter>
+  <linearGradient id="back24-moon-fill" x1="1" y1="3" x2="14" y2="24" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.3" stop-color="#ffff99" />
+   <stop offset="1" stop-color="#ffcc00" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.000,0.000) scale(0.5800)">
+    <path d="M 20.271,22.796 A 12.2,12.2 0 1 1 20.271,3.204 A 9.8,9.8 0 0 0 20.271,22.796 Z" style="fill:#000000;stroke:#000000;stroke-width:1.207;stroke-linejoin:round" />
+   </g>
+  </g>
+  <g>
+   <polygon points="11.00,4.20 11.64,5.92 13.47,6.00 12.04,7.14 12.53,8.90 11.00,7.89 9.47,8.90 9.96,7.14 8.53,6.00 10.36,5.92" style="fill:#000000;stroke:#000000;stroke-width:0.300;stroke-linejoin:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-moon">
+   <g transform="translate(0.000,0.000) scale(0.5800)">
+    <path d="M 20.271,22.796 A 12.2,12.2 0 1 1 20.271,3.204 A 9.8,9.8 0 0 0 20.271,22.796 Z" fill="url(#back24-moon-fill)" stroke="#996600" stroke-width="1.207" stroke-linejoin="round" />
+   </g>
+  </g>
+  <g id="back24-star">
+   <polygon points="11.00,4.20 11.64,5.92 13.47,6.00 12.04,7.14 12.53,8.90 11.00,7.89 9.47,8.90 9.96,7.14 8.53,6.00 10.36,5.92" fill="#ffff99" stroke="#996600" stroke-width="0.300" stroke-linejoin="round" />
+  </g>
+ </g>
+</svg>

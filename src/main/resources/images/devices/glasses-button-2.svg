@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/glasses-button-2.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1423" y="-0.1521" width="1.2845" height="1.3041">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back11-back29-gl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 2.969 2 A 0.5 0.5 0 0 0 2.842 2.025 A 0.5 0.5 0 0 0 2.553 2.278 L 0.901 5.581 C 0.351 6.041 1.905e-05 6.732 1.905e-05 7.501 L 1.905e-05 9.501 C 1.905e-05 10.877 1.124 11.999 2.5 11.999 L 4.5 11.999 C 5.876 11.999 7 10.877 7 9.501 L 7 7.501 C 7 7.458 6.999 7.414 6.996 7.372 C 7.175 7.287 7.343 7.251 7.501 7.251 C 7.659 7.251 7.825 7.287 8.003 7.372 C 8.001 7.414 7.999 7.458 7.999 7.501 L 7.999 9.501 C 7.999 10.877 9.123 11.999 10.5 11.999 L 12.499 11.999 C 13.876 11.999 15 10.877 15 9.501 L 15 7.501 C 15 6.732 14.648 6.041 14.099 5.581 L 12.447 2.278 A 0.5 0.5 0 0 0 11.778 2.053 A 0.5 0.5 0 0 0 11.553 2.723 L 12.695 5.008 C 12.63 5.003 12.565 5.001 12.499 5.001 L 10.5 5.001 C 9.519 5.001 8.666 5.571 8.257 6.396 C 8.012 6.301 7.76 6.25 7.501 6.25 C 7.242 6.25 6.988 6.301 6.742 6.396 C 6.333 5.571 5.481 5.001 4.5 5.001 L 2.5 5.001 C 2.435 5.001 2.369 5.003 2.305 5.008 L 3.446 2.723 A 0.5 0.5 0 0 0 3.224 2.053 A 0.5 0.5 0 0 0 2.969 2 z " transform="translate(7.5000,5.9956) scale(0.99911,0.99911) translate(-7.5067,-7.0000)" />
+  </clipPath>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,5.9956) scale(0.99911,0.99911) translate(-7.5067,-7.0000)">
+     <g>
+      <path d="M1 6.5 L3 2.5 M14 6.5 L12 2.5 M6 7.5 Q7.5 6 9 7.5" style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round" />
+      <rect x="0.5" y="5.5" width="6" height="6" rx="2" style="fill:#000000;stroke:#000000;stroke-width:1" />
+      <rect x="8.5" y="5.5" width="6" height="6" rx="2" style="fill:#000000;stroke:#000000;stroke-width:1" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <circle cx="11.5" cy="11.5" r="3.5" style="fill:#000000;stroke:#000000;stroke-width:0.8" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back11-back">
+   <g transform="translate(7.5000,5.9956) scale(0.99911,0.99911) translate(-7.5067,-7.0000)">
+    <g id="back11-back29-glasses">
+     <path d="M1 6.5 L3 2.5 M14 6.5 L12 2.5 M6 7.5 Q7.5 6 9 7.5" style="fill:none;stroke:#333333;stroke-width:1;stroke-linecap:round" />
+     <rect x="0.5" y="5.5" width="6" height="6" rx="2" style="fill:url(#back11-back29-gl);stroke:#333333;stroke-width:1" />
+     <rect x="8.5" y="5.5" width="6" height="6" rx="2" style="fill:url(#back11-back29-gl);stroke:#333333;stroke-width:1" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 11.5 7.6 C 9.351 7.6 7.6 9.351 7.6 11.5 C 7.6 13.649 9.351 15.4 11.5 15.4 C 13.649 15.4 15.4 13.649 15.4 11.5 C 15.4 9.351 13.649 7.6 11.5 7.6 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front12-number">
+   <circle cx="11.5" cy="11.5" r="3.5" style="fill:#0066cc;stroke:#003399;stroke-width:0.8" />
+   <path d="M10 9 H13 V12 H11 V13 H13 V14 H10 V11 H12 V10 H10 z" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>
