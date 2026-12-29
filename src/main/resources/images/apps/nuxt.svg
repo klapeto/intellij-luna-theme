@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: stroke-exception: the logo itself is one thick line -->
+<!-- Source: KDE-plasma-luna icons-svg/apps/nuxt.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1243" y="-0.1798" width="1.2487" height="1.3595">
+   <feGaussianBlur stdDeviation="0.7771" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-235.593,-249.571) scale(0.34945)">
+     <path d="M736 815 H692 Q681 815 687 805 L719 750 Q725 741 731 750 L748 779" style="fill:none;stroke:#000000;stroke-width:21.29811320754718;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M736 815 L759 772 Q765 762 771 772 L793 806 Q798 815 788 815 H758" style="fill:none;stroke:#000000;stroke-width:21.29811320754718;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back28-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-235.593,-249.571) scale(0.34945)">
+     <path d="M736 815 H692 Q681 815 687 805 L719 750 Q725 741 731 750 L748 779" style="fill:none;stroke:#006640;stroke-width:21.29811320754718;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M736 815 L759 772 Q765 762 771 772 L793 806 Q798 815 788 815 H758" style="fill:none;stroke:#006640;stroke-width:21.29811320754718;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M736 815 H692 Q681 815 687 805 L719 750 Q725 741 731 750 L748 779" style="fill:none;stroke:#00dc82;stroke-width:13.4;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M736 815 L759 772 Q765 762 771 772 L793 806 Q798 815 788 815 H758" style="fill:none;stroke:#00dc82;stroke-width:13.4;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

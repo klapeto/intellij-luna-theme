@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/jest.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1559" y="-0.1390" width="1.3119" height="1.2781">
+   <feGaussianBlur stdDeviation="0.8690" />
+  </filter>
+  <linearGradient id="back8-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#eeac9a;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#d9461f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#a33417;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-315.636,-3.049) scale(0.31574)">
+     <path d="M1062 12 L1129 12 L1112 60 L1096 31 L1080 60 z" style="fill:#000000;stroke:#000000;stroke-width:4.3706199460916455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1010 96 C1020 101 1030 100 1037 95 C1032 112 1041 125 1056 114 C1064 107 1060 99 1060 94 C1070 99 1080 99 1088 94 C1094 92 1100 92 1106 94 C1114 101 1126 101 1134 94 C1137 110 1124 119 1104 121 C1086 125 1074 153 1042 153 C1018 153 1006 138 1010 120 z" style="fill:#000000;stroke:#000000;stroke-width:4.3706199460916455;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="1025" cy="79" r="10" style="fill:#000000;stroke:#000000;stroke-width:4.37" />
+     <circle cx="1074" cy="79" r="10" style="fill:#000000;stroke:#000000;stroke-width:4.37" />
+     <circle cx="1121" cy="79" r="10" style="fill:#000000;stroke:#000000;stroke-width:4.37" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back8-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-315.636,-3.049) scale(0.31574)">
+     <path d="M1062 12 L1129 12 L1112 60 L1096 31 L1080 60 z" style="fill:url(#back8-a);stroke:#66140a;stroke-width:4.3706199460916455;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M1010 96 C1020 101 1030 100 1037 95 C1032 112 1041 125 1056 114 C1064 107 1060 99 1060 94 C1070 99 1080 99 1088 94 C1094 92 1100 92 1106 94 C1114 101 1126 101 1134 94 C1137 110 1124 119 1104 121 C1086 125 1074 153 1042 153 C1018 153 1006 138 1010 120 z" style="fill:url(#back8-a);stroke:#66140a;stroke-width:4.3706199460916455;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="1025" cy="79" r="10" style="fill:url(#back8-a);stroke:#66140a;stroke-width:4.37" />
+     <circle cx="1074" cy="79" r="10" style="fill:url(#back8-a);stroke:#66140a;stroke-width:4.37" />
+     <circle cx="1121" cy="79" r="10" style="fill:url(#back8-a);stroke:#66140a;stroke-width:4.37" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

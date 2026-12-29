@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/lighthouse.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back13-r" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b5d2ec;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#5b9bd5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4474a0;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back13-s" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9dbad1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#256699;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1c4c73;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back13-t" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f4c597;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e67f17;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ac5f11;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back13-w" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f2e6b3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back13-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#cbcbcb;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#8c8c8c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#696969;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-275.944,-60.928) scale(0.32978)">
+     <circle cx="906.5" cy="254.5" r="67.5" style="fill:#000000;stroke:#000000;stroke-width:4.18" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back13-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-275.944,-60.928) scale(0.32978)">
+     <circle cx="906.5" cy="254.5" r="67.5" style="fill:url(#back13-r);stroke:#1a4a73;stroke-width:4.18" />
+     <circle cx="906.5" cy="254.5" r="55" style="fill:url(#back13-s);stroke:None;stroke-width:0.00" />
+     <path d="M884 258 H929 L938 300 C920 312 893 312 875 300 z" style="fill:url(#back13-t);stroke:#663300;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <rect x="888" y="208" width="37" height="32" style="fill:url(#back13-w);stroke:#665c33;stroke-width:4.18" />
+     <path d="M876 238 H937 V252 C925 262 888 262 876 252 z" style="fill:url(#back13-w);stroke:#665c33;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M874 209 L906.5 190 L939 209 z" style="fill:url(#back13-g);stroke:#404040;stroke-width:4.184636118598384;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="906" cy="224" r="10" style="fill:#ffb31a;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

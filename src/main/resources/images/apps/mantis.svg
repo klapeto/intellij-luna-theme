@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/mantis.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1445" y="-0.1496" width="1.2890" height="1.2992">
+   <feGaussianBlur stdDeviation="0.8881" />
+  </filter>
+  <linearGradient id="back15-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#b6da9c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#5cad24;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#45821b;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-164.666,-117.547) scale(0.32496)">
+     <path d="M568 498 C530 475 504 434 511 420 C522 410 546 436 551 462 L570 432 L577.5 462 L552 474 z" style="fill:#000000;stroke:#000000;stroke-width:4.246630727762804;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(1155,0) scale(-1,1)">
+      <path d="M568 498 C530 475 504 434 511 420 C522 410 546 436 551 462 L570 432 L577.5 462 L552 474 z" style="fill:#000000;stroke:#000000;stroke-width:4.246630727762804;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M566 390 C562 375 550 368 533 374" style="fill:none;stroke:#000000;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(1155,0) scale(-1,1)">
+      <path d="M566 390 C562 375 550 368 533 374" style="fill:none;stroke:#000000;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M539 404 C545 390 562 386 577.5 386 C593 386 610 390 616 404 C614 425 594 440 577.5 440 C561 440 541 425 539 404 z" style="fill:#000000;stroke:#000000;stroke-width:4.246630727762804;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back15-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-164.666,-117.547) scale(0.32496)">
+     <path d="M568 498 C530 475 504 434 511 420 C522 410 546 436 551 462 L570 432 L577.5 462 L552 474 z" style="fill:url(#back15-a);stroke:#0d4d1f;stroke-width:4.246630727762804;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(1155,0) scale(-1,1)">
+      <path d="M568 498 C530 475 504 434 511 420 C522 410 546 436 551 462 L570 432 L577.5 462 L552 474 z" style="fill:url(#back15-a);stroke:#0d4d1f;stroke-width:4.246630727762804;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M566 390 C562 375 550 368 533 374" style="fill:none;stroke:#0d4d1f;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+     <g transform="translate(1155,0) scale(-1,1)">
+      <path d="M566 390 C562 375 550 368 533 374" style="fill:none;stroke:#0d4d1f;stroke-width:9;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+     <path d="M539 404 C545 390 562 386 577.5 386 C593 386 610 390 616 404 C614 425 594 440 577.5 440 C561 440 541 425 539 404 z" style="fill:url(#back15-a);stroke:#0d4d1f;stroke-width:4.246630727762804;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="4" y="4" width="2" height="2" style="fill:#ffe100" />
+   <rect x="9" y="4" width="2" height="2" style="fill:#ffe100" />
+   <rect x="5" y="5" width="1" height="1" style="fill:#000000" />
+   <rect x="9" y="5" width="1" height="1" style="fill:#000000" />
+  </g>
+ </g>
+</svg>

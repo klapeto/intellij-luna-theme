@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/gradle.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1291" y="-0.1707" width="1.2582" height="1.3414">
+   <feGaussianBlur stdDeviation="0.8001" />
+  </filter>
+  <linearGradient id="back4-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#9ac4ce;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#1f7d91;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#175e6d;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.023,-0.949) scale(0.30703)">
+     <path d="M10 131 C9 100 16 72 36 64 C36 50 52 42 72 42 C90 42 100 46 112 50 C122 54 134 52 137 45 C138 39 131 36 127 41 L120 45 C113 36 120 26 132 25 C146 24 155 36 154 50 C152 72 138 86 124 92 C116 100 112 114 110 131 H97 C96 120 88 116 82 116 C73 116 68 122 67 131 H54 C53 121 47 116 40 116 C32 116 27 122 26 131 z" style="fill:#000000;stroke:#000000;stroke-width:4.494609164420486;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back4-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-2.023,-0.949) scale(0.30703)">
+     <path d="M10 131 C9 100 16 72 36 64 C36 50 52 42 72 42 C90 42 100 46 112 50 C122 54 134 52 137 45 C138 39 131 36 127 41 L120 45 C113 36 120 26 132 25 C146 24 155 36 154 50 C152 72 138 86 124 92 C116 100 112 114 110 131 H97 C96 120 88 116 82 116 C73 116 68 122 67 131 H54 C53 121 47 116 40 116 C32 116 27 122 26 131 z" style="fill:url(#back4-a);stroke:#052a33;stroke-width:4.494609164420486;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+   <rect x="3" y="6" width="1" height="2" style="fill:#ffffff" />
+   <rect x="4" y="8" width="2" height="1" style="fill:#ffffff" />
+   <rect x="6" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="6" width="1" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

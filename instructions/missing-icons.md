@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 to D124 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 to D125 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1976 icons for 9374 IDE paths. The number of D designs is an upper limit: many
+Already done: 2012 icons for 9450 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -218,7 +218,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D122 (done) | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
 | D123 (done) | Logos of tools, languages and services (1 of 8) | 41 | 59 |
 | D124 (done) | Logos of tools, languages and services (2 of 8) | 42 | 75 |
-| D125 | Logos of tools, languages and services (3 of 8) | 41 | 76 |
+| D125 (done) | Logos of tools, languages and services (3 of 8) | 41 | 76 |
 | D126 | Logos of tools, languages and services (4 of 8) | 42 | 69 |
 | D127 | Logos of tools, languages and services (5 of 8) | 41 | 53 |
 | D128 | Logos of tools, languages and services (6 of 8) | 42 | 45 |
@@ -5259,47 +5259,47 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D125: Logos of tools, languages and services (3 of 8)
 
-- [ ] `/icons/gradle.svg`; also: `/icons/gradleFile.svg`, `/icons/expui/gradle.svg`, `/expui/fileTypes/gradle.svg`, `/icons/toolWindowGradle.svg`, `/icons/expui/gradle@20x20.svg`; same name: `/icons/tool-calls/gradle.svg`, `/studio/icons/shell/filetree/gradle-file.svg`
-- [ ] `/icons/hibernate.svg`; also: `/icons/javaee/hibernate.svg`, `/icons/javaee/newui/hibernate.svg`
-- [ ] `/icons/htmx.svg`
-- [ ] `/icons/inlayKtor.svg` (12×12)
-- [ ] `/icons/inlaySpring.svg` (12×12)
-- [ ] `/icons/javaee/jakartaEE.svg`; also: `/icons/javaee/newui/jakartaEE.svg`
-- [ ] `/icons/jest/jest.svg`; also: `/icons/expui/jest/jest.svg`, `/icons/fileTypes/jestSnapshot.svg`
-- [ ] `/icons/jetBrainsClient.svg`
-- [ ] `/icons/jira.svg`
-- [ ] `/icons/karma2.svg`
-- [ ] `/icons/ktor.svg`
-- [ ] `/icons/ktorGutter.svg` (14×14)
-- [ ] `/icons/lauterbach.svg`; also: `/icons/lauterbach@24x24.svg`
-- [ ] `/icons/lighthouse.svg`
-- [ ] `/icons/Logo/Noesis.svg`; also: `/icons/Logo/expui/Noesis.svg`
-- [ ] `/icons/logoPlatformIO.svg`
-- [ ] `/icons/logos/Foundation.svg`
-- [ ] `/icons/logos/twitter-bootstrap-logo.svg`
-- [ ] `/icons/lombok.svg`; also: `/icons/expui/lombok.svg`
-- [ ] `/icons/mantis.svg`
-- [ ] `/icons/expui/maven.svg`; also: `/images/mavenProject.svg`, `/images/mavenRepoLocal.svg`, `/icons/repositoryLibraryLogo.svg`, `/images/expui/build/mavenProject.svg`; same name: `/studio/icons/shell/filetree/maven.svg`
-- [ ] `/icons/megachat.svg`; also: `/icons/megachat@20x20.svg`
-- [ ] `/icons/meson.svg`; also: `/icons/expui/meson.svg`
-- [ ] `/icons/mesonRC.svg`; also: `/icons/expui/mesonRC.svg`
-- [ ] `/icons/micronautLogo.svg`; also: `/icons/newui/micronautLogo.svg`
-- [ ] `/icons/microprofile.svg`
-- [ ] `/icons/minGW.svg`; also: `/icons/minGW@16x16.svg`, `/icons/minGW@24x24.svg`
-- [ ] `/icons/mistral.svg`
-- [ ] `/icons/modPlatformIO.svg`
-- [ ] `/icons/MSVC.svg`
-- [ ] `/icons/newui/micronautInlay.svg` (12×12)
-- [ ] `/icons/nextJsGen.svg`
-- [ ] `/icons/nodejs/express.svg`
-- [ ] `/icons/nodejs/nodejs.svg`; same name: `/resharper/JavaScript/NodeJS.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/nodejs.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/nodejs.svg`
-- [ ] `/icons/nodejs/pnpm.svg`
-- [ ] `/icons/nodejs/yarn.svg`; also: `/icons/expui/nodejs/yarn.svg`
-- [ ] `/icons/nuxt.svg`
-- [ ] `/icons/nx-console.svg`
-- [ ] `/icons/oas/openapi.svg`; also: `/icons/expui/openApi.svg`, `/webreferences/openapi.svg`, `/expui/webReferences/openApi.svg`
-- [ ] `/icons/openai.svg`; also: `/icons/expui/openai.svg`
-- [ ] `/icons/opencode.svg`; also: `/icons/opencodeGray.svg`
+- [x] `/icons/gradle.svg`; also: `/icons/gradleFile.svg`, `/icons/expui/gradle.svg`, `/expui/fileTypes/gradle.svg`, `/icons/toolWindowGradle.svg`, `/icons/expui/gradle@20x20.svg`; same name: `/icons/tool-calls/gradle.svg`, `/studio/icons/shell/filetree/gradle-file.svg`
+- [x] `/icons/hibernate.svg`; also: `/icons/javaee/hibernate.svg`, `/icons/javaee/newui/hibernate.svg`
+- [x] `/icons/htmx.svg`
+- [x] `/icons/inlayKtor.svg` (12×12)
+- [x] `/icons/inlaySpring.svg` (12×12)
+- [x] `/icons/javaee/jakartaEE.svg`; also: `/icons/javaee/newui/jakartaEE.svg`
+- [x] `/icons/jest/jest.svg`; also: `/icons/expui/jest/jest.svg`, `/icons/fileTypes/jestSnapshot.svg`
+- [x] `/icons/jetBrainsClient.svg`
+- [x] `/icons/jira.svg`
+- [x] `/icons/karma2.svg`
+- [x] `/icons/ktor.svg`
+- [x] `/icons/ktorGutter.svg` (14×14)
+- [x] `/icons/lauterbach.svg`; also: `/icons/lauterbach@24x24.svg`
+- [x] `/icons/lighthouse.svg`
+- [x] `/icons/Logo/Noesis.svg`; also: `/icons/Logo/expui/Noesis.svg`
+- [x] `/icons/logoPlatformIO.svg`
+- [x] `/icons/logos/Foundation.svg`
+- [x] `/icons/logos/twitter-bootstrap-logo.svg`
+- [x] `/icons/lombok.svg`; also: `/icons/expui/lombok.svg`
+- [x] `/icons/mantis.svg`
+- [x] `/icons/expui/maven.svg`; also: `/images/mavenProject.svg`, `/images/mavenRepoLocal.svg`, `/icons/repositoryLibraryLogo.svg`, `/images/expui/build/mavenProject.svg`; same name: `/studio/icons/shell/filetree/maven.svg`
+- [x] `/icons/megachat.svg`; also: `/icons/megachat@20x20.svg`
+- [x] `/icons/meson.svg`; also: `/icons/expui/meson.svg`
+- [x] `/icons/mesonRC.svg`; also: `/icons/expui/mesonRC.svg`
+- [x] `/icons/micronautLogo.svg`; also: `/icons/newui/micronautLogo.svg`
+- [x] `/icons/microprofile.svg`
+- [x] `/icons/minGW.svg`; also: `/icons/minGW@16x16.svg`, `/icons/minGW@24x24.svg`
+- [x] `/icons/mistral.svg`
+- [x] `/icons/modPlatformIO.svg`
+- [x] `/icons/MSVC.svg`
+- [x] `/icons/newui/micronautInlay.svg` (12×12)
+- [x] `/icons/nextJsGen.svg`
+- [x] `/icons/nodejs/express.svg`
+- [x] `/icons/nodejs/nodejs.svg`; same name: `/resharper/JavaScript/NodeJS.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/nodejs.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/nodejs.svg`
+- [x] `/icons/nodejs/pnpm.svg`
+- [x] `/icons/nodejs/yarn.svg`; also: `/icons/expui/nodejs/yarn.svg`
+- [x] `/icons/nuxt.svg`
+- [x] `/icons/nx-console.svg`
+- [x] `/icons/oas/openapi.svg`; also: `/icons/expui/openApi.svg`, `/webreferences/openapi.svg`, `/expui/webReferences/openApi.svg`
+- [x] `/icons/openai.svg`; also: `/icons/expui/openai.svg`
+- [x] `/icons/opencode.svg`; also: `/icons/opencodeGray.svg`
 
 ## D126: Logos of tools, languages and services (4 of 8)
 

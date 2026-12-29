@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- luna: stroke-exception: the logo itself is one thick line -->
+<!-- Source: KDE-plasma-luna icons-svg/apps/microprofile.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1213" y="-0.1866" width="1.2426" height="1.3732">
+   <feGaussianBlur stdDeviation="0.7580" />
+  </filter>
+  <radialGradient id="back21-a" cx="0.35" cy="0.3" r="0.8">
+   <stop offset="0" style="stop-color:#ffe6bf;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#ffb340;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#f2991a;stop-opacity:1" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-50.652,-156.723) scale(0.29879)">
+     <path d="M189 632 C205 625 212 600 222 575 C235 595 240 618 252 618 C266 612 270 595 279 578 C285 600 292 625 306 625" style="fill:none;stroke:#000000;stroke-width:21.237196765498652;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="222" cy="574" r="20.309299191374663" style="fill:#000000;stroke:#000000;stroke-width:4.62" />
+     <circle cx="189" cy="632" r="17.309299191374663" style="fill:#000000;stroke:#000000;stroke-width:4.62" />
+     <circle cx="252" cy="618" r="13.309299191374663" style="fill:#000000;stroke:#000000;stroke-width:4.62" />
+     <circle cx="279" cy="578" r="15.309299191374663" style="fill:#000000;stroke:#000000;stroke-width:4.62" />
+     <circle cx="306" cy="625" r="15.309299191374663" style="fill:#000000;stroke:#000000;stroke-width:4.62" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-50.652,-156.723) scale(0.29879)">
+     <path d="M189 632 C205 625 212 600 222 575 C235 595 240 618 252 618 C266 612 270 595 279 578 C285 600 292 625 306 625" style="fill:none;stroke:#8a5200;stroke-width:21.237196765498652;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="222" cy="574" r="20.309299191374663" style="fill:url(#back21-a);stroke:#8a5200;stroke-width:4.62" />
+     <circle cx="189" cy="632" r="17.309299191374663" style="fill:url(#back21-a);stroke:#8a5200;stroke-width:4.62" />
+     <circle cx="252" cy="618" r="13.309299191374663" style="fill:url(#back21-a);stroke:#8a5200;stroke-width:4.62" />
+     <circle cx="279" cy="578" r="15.309299191374663" style="fill:url(#back21-a);stroke:#8a5200;stroke-width:4.62" />
+     <circle cx="306" cy="625" r="15.309299191374663" style="fill:url(#back21-a);stroke:#8a5200;stroke-width:4.62" />
+     <path d="M189 632 C205 625 212 600 222 575 C235 595 240 618 252 618 C266 612 270 595 279 578 C285 600 292 625 306 625" style="fill:none;stroke:#ffb340;stroke-width:12;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="279" cy="578" r="6" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

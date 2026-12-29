@@ -285,6 +285,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D125, logos of tools, languages and services (3 of 8): 36 icons, 76 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D125", a batch
+- **New designs, 35, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `bootstrap`, `express`, `foundation`, `gradle`, `hibernate`, `htmx`, `jakarta-ee`, `jest`, `jira`, `karma`, `ktor`, `lauterbach`, `lighthouse`, `lombok`, `mantis`, `maven`, `megachat`, `meson`, `meson-rc`, `micronaut`, `microprofile`, `mingw`, `mistral`, `msvc`, `nextjs`, `nodejs`, `noesis`, `nuxt`, `nx`, `openapi`, `opencode`, `platformio`, `pnpm`, `spring`, `yarn`.
+- **Corner mark, 1:** `emblems/platformio-mark`, from `apps/platformio`, at the lower right like the IDE's.
+- **From this repository:** `apps/openai` (D124), `apps/jetbrains-client` (D121).
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer one: `express`, `htmx`, `maven`, `nx` (flat letters and signs), `mistral` and `pnpm` (flat tiles, whose 1 px gaps the shadow fills). No internal ones at 16 px.
+- **Choices:** Gradle, Spring, Mistral and Nx, which the IDE shows in one grey, have their own colours here. The small Ktor, Spring and Micronaut signs in the editor use the full logo. `MSVC` is the purple logo, not the older four-coloured `visual-studio`. `mavenProject` and `mavenRepoLocal`, pages with an "m" in the older look, are the plain "m" of the new one. OpenCode has one version, because its own logo is black and grey.
+- **Mapped:**
+  - `apps/bootstrap`: `/icons/logos/twitter-bootstrap-logo.svg`
+  - `apps/express`: `/icons/nodejs/express.svg`
+  - `apps/foundation`: `/icons/logos/Foundation.svg`
+  - `apps/gradle`: `/icons/gradle.svg`, `/icons/gradleFile.svg`, `/icons/expui/gradle.svg`, `/expui/fileTypes/gradle.svg`, `/icons/toolWindowGradle.svg`, `/icons/expui/gradle@20x20.svg`, `/icons/tool-calls/gradle.svg`, `/studio/icons/shell/filetree/gradle-file.svg`
+  - `apps/hibernate`: `/icons/hibernate.svg`, `/icons/javaee/hibernate.svg`, `/icons/javaee/newui/hibernate.svg`
+  - `apps/htmx`: `/icons/htmx.svg`
+  - `apps/jakarta-ee`: `/icons/javaee/jakartaEE.svg`, `/icons/javaee/newui/jakartaEE.svg`
+  - `apps/jest`: `/icons/jest/jest.svg`, `/icons/expui/jest/jest.svg`, `/icons/fileTypes/jestSnapshot.svg`
+  - `apps/jetbrains-client`: `/icons/jetBrainsClient.svg`
+  - `apps/jira`: `/icons/jira.svg`
+  - `apps/karma`: `/icons/karma2.svg`
+  - `apps/ktor`: `/icons/inlayKtor.svg`, `/icons/ktor.svg`, `/icons/ktorGutter.svg`
+  - `apps/lauterbach`: `/icons/lauterbach.svg`, `/icons/lauterbach@24x24.svg`
+  - `apps/lighthouse`: `/icons/lighthouse.svg`
+  - `apps/lombok`: `/icons/lombok.svg`, `/icons/expui/lombok.svg`
+  - `apps/mantis`: `/icons/mantis.svg`
+  - `apps/maven`: `/icons/expui/maven.svg`, `/images/mavenProject.svg`, `/images/mavenRepoLocal.svg`, `/icons/repositoryLibraryLogo.svg`, `/images/expui/build/mavenProject.svg`, `/studio/icons/shell/filetree/maven.svg`
+  - `apps/megachat`: `/icons/megachat.svg`, `/icons/megachat@20x20.svg`
+  - `apps/meson`: `/icons/meson.svg`, `/icons/expui/meson.svg`
+  - `apps/meson-rc`: `/icons/mesonRC.svg`, `/icons/expui/mesonRC.svg`
+  - `apps/micronaut`: `/icons/micronautLogo.svg`, `/icons/newui/micronautLogo.svg`, `/icons/newui/micronautInlay.svg`
+  - `apps/microprofile`: `/icons/microprofile.svg`
+  - `apps/mingw`: `/icons/minGW.svg`, `/icons/minGW@16x16.svg`, `/icons/minGW@24x24.svg`
+  - `apps/mistral`: `/icons/mistral.svg`
+  - `apps/msvc`: `/icons/MSVC.svg`
+  - `apps/nextjs`: `/icons/nextJsGen.svg`
+  - `apps/nodejs`: `/icons/nodejs/nodejs.svg`, `/resharper/JavaScript/NodeJS.svg`, `/org/jetbrains/kotlin/idea/icons/wizard/nodejs.svg`, `/org/jetbrains/kotlin/idea/icons/expui/wizard/nodejs.svg`
+  - `apps/noesis`: `/icons/Logo/Noesis.svg`, `/icons/Logo/expui/Noesis.svg`
+  - `apps/nuxt`: `/icons/nuxt.svg`
+  - `apps/nx`: `/icons/nx-console.svg`
+  - `apps/openai`: `/icons/openai.svg`, `/icons/expui/openai.svg`
+  - `apps/openapi`: `/icons/oas/openapi.svg`, `/icons/expui/openApi.svg`, `/webreferences/openapi.svg`, `/expui/webReferences/openApi.svg`
+  - `apps/opencode`: `/icons/opencode.svg`, `/icons/opencodeGray.svg`
+  - `apps/platformio`: `/icons/logoPlatformIO.svg`
+  - `apps/pnpm`: `/icons/nodejs/pnpm.svg`
+  - `apps/spring`: `/icons/inlaySpring.svg`
+  - `apps/yarn`: `/icons/nodejs/yarn.svg`, `/icons/expui/nodejs/yarn.svg`
+  - `emblems/platformio-mark`: `/icons/modPlatformIO.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D124, logos of tools, languages and services (2 of 8): 36 icons, 75 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
