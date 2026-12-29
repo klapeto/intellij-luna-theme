@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/path/format-disconnect-node.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <linearGradient id="back36-nodes-g" x1="0" y1="0" x2="0.8" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.3" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back">
+  <g id="back36-nodes">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M1.533 4.6 L10.733 4.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M35.267 4.6 L44.467 4.6" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M10.733 4.6 H35.267" style="fill:none;stroke:#0066cc;stroke-width:3.036;stroke-linecap:round;stroke-linejoin:round" />
+    <rect x="7.667" y="1.533" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <rect x="32.2" y="1.533" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <path d="M1.533 41.4 L10.733 41.4" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <path d="M35.267 41.4 L44.467 41.4" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="7.667" y="38.333" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <rect x="32.2" y="38.333" width="6.13" height="6.13" style="fill:#ffffff;stroke:#000000;stroke-width:3.036" />
+    <g transform="rotate(180 23 23)">
+     <path d="M23 15.7 L30.4 22.9 H26.2 V30.3 H19.8 V22.9 H15.6 z" style="fill:url(#back36-nodes-g);stroke:#006600;stroke-width:2.470;stroke-linejoin:round;stroke-linecap:round" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

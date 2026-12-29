@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D142 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D143 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2448 icons for 10239 IDE paths. The number of D designs is an upper limit: many
+Already done: 2482 icons for 10286 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -237,7 +237,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D140 (done) | Godot engine node types (2 of 18) | 45 | 45 |
 | D141 (done) | Godot engine node types (3 of 18) | 44 | 46 |
 | D142 (done) | Godot engine node types (4 of 18) | 45 | 48 |
-| D143 | Godot engine node types (5 of 18) | 45 | 47 |
+| D143 (done) | Godot engine node types (5 of 18) | 45 | 47 |
 | D144 | Godot engine node types (6 of 18) | 44 | 45 |
 | D145 | Godot engine node types (7 of 18) | 45 | 45 |
 | D146 | Godot engine node types (8 of 18) | 44 | 46 |
@@ -6039,51 +6039,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D143: Godot engine node types (5 of 18)
 
-- [ ] `/icons/godot_editor/DebugStep.svg`
-- [ ] `/icons/godot_editor/Decal.svg`
-- [ ] `/icons/godot_editor/DeleteSplit.svg`
-- [ ] `/icons/godot_editor/DirAccess.svg`
-- [ ] `/icons/godot_editor/DirectionalLight2D.svg`
-- [ ] `/icons/godot_editor/DirectionalLight3D.svg`
-- [ ] `/icons/godot_editor/DistractionFree.svg`
-- [ ] `/icons/godot_editor/EditAddRemove.svg`
-- [ ] `/icons/godot_editor/EditBezier.svg`
-- [ ] `/icons/godot_editor/EditInternal.svg`
-- [ ] `/icons/godot_editor/EditKey.svg`
-- [ ] `/icons/godot_editor/Editor3DHandle.svg`
-- [ ] `/icons/godot_editor/EditorBoneHandle.svg` (8×8)
-- [ ] `/icons/godot_editor/EditorControlAnchor.svg`
-- [ ] `/icons/godot_editor/EditorCurveHandle.svg`
-- [ ] `/icons/godot_editor/EditorHandle.svg` (10×10)
-- [ ] `/icons/godot_editor/EditorHandleAdd.svg` (10×10)
-- [ ] `/icons/godot_editor/EditorHandleDisabled.svg` (10×10)
-- [ ] `/icons/godot_editor/EditorInternalHandle.svg` (10×10)
-- [ ] `/icons/godot_editor/EditorPathSharpHandle.svg`
-- [ ] `/icons/godot_editor/EditorPathSmoothHandle.svg`
-- [ ] `/icons/godot_editor/EditorPivot.svg`
-- [ ] `/icons/godot_editor/EditorPlugin.svg`
-- [ ] `/icons/godot_editor/EditorPosition.svg`
-- [ ] `/icons/godot_editor/EditorPositionPrevious.svg`
-- [ ] `/icons/godot_editor/EditorPositionUnselected.svg`
-- [ ] `/icons/godot_editor/EditPivot.svg`
-- [ ] `/icons/godot_editor/EditResource.svg` (8×8)
-- [ ] `/icons/godot_editor/Eraser.svg`
-- [ ] `/icons/godot_editor/ExpandBottomDock.svg`
-- [ ] `/icons/godot_editor/FileAccess.svg`
-- [ ] `/icons/godot_editor/FileBroken.svg`
-- [ ] `/icons/godot_editor/FileDead.svg`
-- [ ] `/icons/godot_editor/FileDialog.svg`; also: `/icons/godot_editor/EditorFileDialog.svg`
-- [ ] `/icons/godot_editor/FileList.svg`; also: `/icons/godot_editor/AnimationTrackList.svg`
-- [ ] `/icons/godot_editor/Filesystem.svg`
-- [ ] `/icons/godot_editor/FileThumbnail.svg`
-- [ ] `/icons/godot_editor/FileTree.svg`
-- [ ] `/icons/godot_editor/FixedMaterial.svg`
-- [ ] `/icons/godot_editor/FixedSpatialMaterial.svg`
-- [ ] `/icons/godot_editor/float.svg`
-- [ ] `/icons/godot_editor/FlowContainer.svg`
-- [ ] `/icons/godot_editor/FogMaterial.svg`
-- [ ] `/icons/godot_editor/FogVolume.svg`
-- [ ] `/icons/godot_editor/FontData.svg`
+- [x] `/icons/godot_editor/DebugStep.svg`
+- [x] `/icons/godot_editor/Decal.svg`
+- [x] `/icons/godot_editor/DeleteSplit.svg`
+- [x] `/icons/godot_editor/DirAccess.svg`
+- [x] `/icons/godot_editor/DirectionalLight2D.svg`
+- [x] `/icons/godot_editor/DirectionalLight3D.svg`
+- [x] `/icons/godot_editor/DistractionFree.svg`
+- [x] `/icons/godot_editor/EditAddRemove.svg`
+- [x] `/icons/godot_editor/EditBezier.svg`
+- [x] `/icons/godot_editor/EditInternal.svg`
+- [x] `/icons/godot_editor/EditKey.svg`
+- [x] `/icons/godot_editor/Editor3DHandle.svg`
+- [x] `/icons/godot_editor/EditorBoneHandle.svg` (8×8)
+- [x] `/icons/godot_editor/EditorControlAnchor.svg`
+- [x] `/icons/godot_editor/EditorCurveHandle.svg`
+- [x] `/icons/godot_editor/EditorHandle.svg` (10×10)
+- [x] `/icons/godot_editor/EditorHandleAdd.svg` (10×10)
+- [x] `/icons/godot_editor/EditorHandleDisabled.svg` (10×10)
+- [x] `/icons/godot_editor/EditorInternalHandle.svg` (10×10)
+- [x] `/icons/godot_editor/EditorPathSharpHandle.svg`
+- [x] `/icons/godot_editor/EditorPathSmoothHandle.svg`
+- [x] `/icons/godot_editor/EditorPivot.svg`
+- [x] `/icons/godot_editor/EditorPlugin.svg`
+- [x] `/icons/godot_editor/EditorPosition.svg`
+- [x] `/icons/godot_editor/EditorPositionPrevious.svg`
+- [x] `/icons/godot_editor/EditorPositionUnselected.svg`
+- [x] `/icons/godot_editor/EditPivot.svg`
+- [x] `/icons/godot_editor/EditResource.svg` (8×8)
+- [x] `/icons/godot_editor/Eraser.svg`
+- [x] `/icons/godot_editor/ExpandBottomDock.svg`
+- [x] `/icons/godot_editor/FileAccess.svg`
+- [x] `/icons/godot_editor/FileBroken.svg`
+- [x] `/icons/godot_editor/FileDead.svg`
+- [x] `/icons/godot_editor/FileDialog.svg`; also: `/icons/godot_editor/EditorFileDialog.svg`
+- [x] `/icons/godot_editor/FileList.svg`; also: `/icons/godot_editor/AnimationTrackList.svg`
+- [x] `/icons/godot_editor/Filesystem.svg`
+- [x] `/icons/godot_editor/FileThumbnail.svg`
+- [x] `/icons/godot_editor/FileTree.svg`
+- [x] `/icons/godot_editor/FixedMaterial.svg`
+- [x] `/icons/godot_editor/FixedSpatialMaterial.svg`
+- [x] `/icons/godot_editor/float.svg`
+- [x] `/icons/godot_editor/FlowContainer.svg`
+- [x] `/icons/godot_editor/FogMaterial.svg`
+- [x] `/icons/godot_editor/FogVolume.svg`
+- [x] `/icons/godot_editor/FontData.svg`
 
 ## D144: Godot engine node types (6 of 18)
 

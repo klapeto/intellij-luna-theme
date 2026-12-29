@@ -285,6 +285,92 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D143, Godot node types (5 of 18): 34 icons, 47 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D143", a batch
+- **New designs, 29,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/alignment/anchor-pin`
+  - `actions/draw/draw-number-decimal`
+  - `actions/edit/edit-dot`
+  - `actions/edit/edit-keyframe`
+  - `actions/edit/edit-plus-minus`
+  - `actions/layout/container-flow`
+  - `actions/misc/pivot-red`
+  - `actions/misc/pivot-select`
+  - `actions/misc/position-blue`
+  - `actions/misc/position-off`
+  - `actions/misc/position-red`
+  - `actions/path/handle-add`
+  - `actions/path/handle-black`
+  - `actions/path/handle-blue`
+  - `actions/path/handle-off`
+  - `actions/path/handle-red`
+  - `actions/path/node-diamond`
+  - `actions/path/node-square`
+  - `actions/window/window-folder`
+  - `actions/window/window-pane-bottom-up`
+  - `mime/file-broken`
+  - `mime/file-dead`
+  - `objects/ball-steel`
+  - `objects/fog-rainbow`
+  - `objects/fog-red`
+  - `objects/sticker-red`
+  - `objects/sun-blue`
+  - `objects/sun-red`
+  - `places/folder-tree`
+- **Existing sister icons brought here, 5:** `actions/path/format-disconnect-node`, `actions/draw/draw-bezier-curves`, `actions/draw/draw-eraser`, `actions/window/view-list`, `mime/font-file-ttf`.
+- **Choices:** the colours of D139 to D142, rainbow stripes for the fog material and red for the fog volume. `handle-*`: the points to drag in the editor, by colour; `EditorCurveHandle` has the empty radio button, as `BoneMapperHandle`. `float` shows 0.5 on the blue disc of `draw-number`, because Godot's own picture is the letters "flt".
+- **Shadows:** none for `node-diamond`, `node-square`, `format-disconnect-node` and `draw-bezier-curves`, and none under the lines of `fog-*` and `folder-tree` and the signs of `edit-plus-minus`. Internal shadows as in the sister: black under the pointer of `pivot-select` and the folder of `window-folder`.
+- **Mapped:**
+  - `actions/alignment/anchor-pin`: `/icons/godot_editor/EditorControlAnchor.svg`
+  - `actions/draw/draw-bezier-curves`: `/icons/godot_editor/EditBezier.svg`
+  - `actions/draw/draw-eraser`: `/icons/godot_editor/Eraser.svg`
+  - `actions/draw/draw-number-decimal`: `/icons/godot_editor/float.svg`
+  - `actions/edit/edit-dot`: `/icons/godot_editor/EditInternal.svg`
+  - `actions/edit/edit-keyframe`: `/icons/godot_editor/EditKey.svg`
+  - `actions/edit/edit-plus-minus`: `/icons/godot_editor/EditAddRemove.svg`
+  - `actions/file/document-import`: `/icons/godot_editor/FileAccess.svg`
+  - `actions/folder/folder-open`: `/icons/godot_editor/DirAccess.svg`
+  - `actions/layout/container-flow`: `/icons/godot_editor/FlowContainer.svg`
+  - `actions/layout/radio-button-empty`: `/icons/godot_editor/EditorCurveHandle.svg`
+  - `actions/misc/pivot-red`: `/icons/godot_editor/EditorPivot.svg`
+  - `actions/misc/pivot-select`: `/icons/godot_editor/EditPivot.svg`
+  - `actions/misc/position-blue`: `/icons/godot_editor/EditorPositionPrevious.svg`
+  - `actions/misc/position-off`: `/icons/godot_editor/EditorPositionUnselected.svg`
+  - `actions/misc/position-red`: `/icons/godot_editor/EditorPosition.svg`
+  - `actions/navigation/move-forward`: `/icons/godot_editor/EditResource.svg`
+  - `actions/path/format-disconnect-node`: `/icons/godot_editor/DeleteSplit.svg`
+  - `actions/path/handle-add`: `/icons/godot_editor/EditorHandleAdd.svg`
+  - `actions/path/handle-black`: `/icons/godot_editor/EditorBoneHandle.svg`
+  - `actions/path/handle-blue`: `/icons/godot_editor/EditorInternalHandle.svg`
+  - `actions/path/handle-off`: `/icons/godot_editor/EditorHandleDisabled.svg`
+  - `actions/path/handle-red`: `/icons/godot_editor/Editor3DHandle.svg`, `/icons/godot_editor/EditorHandle.svg`
+  - `actions/path/node-diamond`: `/icons/godot_editor/EditorPathSharpHandle.svg`
+  - `actions/path/node-square`: `/icons/godot_editor/EditorPathSmoothHandle.svg`
+  - `actions/step/trace-into`: `/icons/godot_editor/DebugStep.svg`
+  - `actions/window/view-fullscreen`: `/icons/godot_editor/DistractionFree.svg`
+  - `actions/window/view-list`: `/icons/godot_editor/FileList.svg`, `/icons/godot_editor/AnimationTrackList.svg`
+  - `actions/window/view-list-icons`: `/icons/godot_editor/FileThumbnail.svg`
+  - `actions/window/view-list-tree`: `/icons/godot_editor/FileTree.svg`
+  - `actions/window/window-folder`: `/icons/godot_editor/FileDialog.svg`, `/icons/godot_editor/EditorFileDialog.svg`
+  - `actions/window/window-pane-bottom-up`: `/icons/godot_editor/ExpandBottomDock.svg`
+  - `mime/file-broken`: `/icons/godot_editor/FileBroken.svg`
+  - `mime/file-dead`: `/icons/godot_editor/FileDead.svg`
+  - `mime/font-file-ttf`: `/icons/godot_editor/FontData.svg`
+  - `objects/ball-steel`: `/icons/godot_editor/FixedMaterial.svg`
+  - `objects/fog-rainbow`: `/icons/godot_editor/FogMaterial.svg`
+  - `objects/fog-red`: `/icons/godot_editor/FogVolume.svg`
+  - `objects/plugin`: `/icons/godot_editor/EditorPlugin.svg`
+  - `objects/shader-rainbow`: `/icons/godot_editor/FixedSpatialMaterial.svg`
+  - `objects/sticker-red`: `/icons/godot_editor/Decal.svg`
+  - `objects/sun-blue`: `/icons/godot_editor/DirectionalLight2D.svg`
+  - `objects/sun-red`: `/icons/godot_editor/DirectionalLight3D.svg`
+  - `places/folder-tree`: `/icons/godot_editor/Filesystem.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 47 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D142, Godot node types (4 of 18): 35 icons, 48 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
