@@ -285,6 +285,98 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D156, Godot node types (18 of 18): 33 icons, 56 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D156", a batch
+- **New designs, 33,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/formula-globe`
+  - `actions/code/function-ball-green`
+  - `actions/code/function-ball-violet`
+  - `actions/draw/boundary-blue`
+  - `actions/graphs/graph-node-input`
+  - `actions/graphs/graph-node-play`
+  - `actions/graphs/matrix-by-vector`
+  - `actions/graphs/matrix-compose`
+  - `actions/graphs/matrix-decompose`
+  - `actions/graphs/uniform-color`
+  - `actions/graphs/uniform-cubemap`
+  - `actions/graphs/uniform-image`
+  - `actions/graphs/uniform-matrix`
+  - `actions/graphs/uniform-number`
+  - `actions/graphs/uniform-vector`
+  - `actions/graphs/vector-compose`
+  - `actions/graphs/vector-decompose`
+  - `actions/graphs/vector-distance`
+  - `actions/graphs/vector-length`
+  - `actions/layout/container-split-rows`
+  - `actions/sort/sort-y-blue`
+  - `objects/boundary-3d-blue`
+  - `objects/cube-red-light`
+  - `objects/frustum-green`
+  - `objects/key-lightning`
+  - `objects/light-pixels`
+  - `objects/plane-blue`
+  - `objects/planet-moon`
+  - `objects/slider-vertical`
+  - `objects/xr-anchor`
+  - `objects/xr-camera`
+  - `objects/xr-controller`
+  - `objects/xr-origin`
+- **Choices:** uniforms of a visual shader are a value in a violet tile. Matrices are red, vectors green, numbers violet, as in Godot; the function and operator pictures of whole and decimal numbers are shared. `WorldEnvironment` shows the globe with gear, since `Environment` is the globe; `World2D` a map, `World3D` a planet with its moon. Blue is 2D, also in the shapes for 3D collisions, as in Godot. The XR nodes are red with the letters "XR". `VoxelGI` is a red cube with light, `VoxelGIData` pixels with light, like the baked light pair. `VisualShaderPort` shows the grey triangle of the immediate transition; `VisualShaderNodeComment` the hash sign; `Zoom` and `ZoomMore` share one picture.
+- **Shadows:** none for `matrix-by-vector` and `vector-length`, and none for the lines of the compose, decompose and distance icons, the letters of `xr-*` and `formula-globe` and the squares of `light-pixels`; their solid parts keep it. Internal shadow under the arrow of `graph-node-input`, as in the sister.
+- **Mapped:**
+  - `actions/code/formula-globe`: `/icons/godot_editor/VisualShaderNodeGlobalExpression.svg`
+  - `actions/code/function-ball-green`: `/icons/godot_editor/VisualShaderNodeVectorFunc.svg`
+  - `actions/code/function-ball-violet`: `/icons/godot_editor/VisualShaderNodeIntFunc.svg`, `/icons/godot_editor/VisualShaderNodeFloatFunc.svg`
+  - `actions/draw/boundary-blue`: `/icons/godot_editor/WorldBoundaryShape2D.svg`
+  - `actions/draw/image-curve`: `/icons/godot_editor/VisualShaderNodeCurveTexture.svg`, `/icons/godot_editor/VisualShaderNodeCurveXYZTexture.svg`
+  - `actions/gnumeric/gnumeric-formulaguru`: `/icons/godot_editor/VisualShaderNodeExpression.svg`
+  - `actions/graphs/graph-node-input`: `/icons/godot_editor/VisualShaderNodeInput.svg`
+  - `actions/graphs/graph-node-play`: `/icons/godot_editor/VisualShaderNodeIntOp.svg`, `/icons/godot_editor/VisualShaderNodeFloatOp.svg`
+  - `actions/graphs/matrix-by-vector`: `/icons/godot_editor/VisualShaderNodeTransformVecMult.svg`
+  - `actions/graphs/matrix-compose`: `/icons/godot_editor/VisualShaderNodeTransformCompose.svg`
+  - `actions/graphs/matrix-decompose`: `/icons/godot_editor/VisualShaderNodeTransformDecompose.svg`
+  - `actions/graphs/uniform-color`: `/icons/godot_editor/VisualShaderNodeColorUniform.svg`
+  - `actions/graphs/uniform-cubemap`: `/icons/godot_editor/VisualShaderNodeCubemapUniform.svg`
+  - `actions/graphs/uniform-image`: `/icons/godot_editor/VisualShaderNodeTextureUniform.svg`, `/icons/godot_editor/VisualShaderGraphTextureUniform.svg`, `/icons/godot_editor/VisualShaderNodeTexture3DUniform.svg`, `/icons/godot_editor/VisualShaderNodeTexture2DArrayUniform.svg`, `/icons/godot_editor/VisualShaderNodeTextureUniformTriplanar.svg`
+  - `actions/graphs/uniform-matrix`: `/icons/godot_editor/VisualShaderNodeTransformUniform.svg`
+  - `actions/graphs/uniform-number`: `/icons/godot_editor/VisualShaderNodeIntUniform.svg`, `/icons/godot_editor/VisualShaderNodeFloatUniform.svg`
+  - `actions/graphs/uniform-vector`: `/icons/godot_editor/VisualShaderNodeVec3Uniform.svg`
+  - `actions/graphs/vector-compose`: `/icons/godot_editor/VisualShaderNodeVectorCompose.svg`
+  - `actions/graphs/vector-decompose`: `/icons/godot_editor/VisualShaderNodeVectorDecompose.svg`
+  - `actions/graphs/vector-distance`: `/icons/godot_editor/VisualShaderNodeVectorDistance.svg`
+  - `actions/graphs/vector-length`: `/icons/godot_editor/VisualShaderNodeVectorLen.svg`
+  - `actions/layout/container-split-rows`: `/icons/godot_editor/VSplitContainer.svg`
+  - `actions/layout/scrollbar`: `/icons/godot_editor/VScrollBar.svg`
+  - `actions/map/map-folded`: `/icons/godot_editor/World2D.svg`
+  - `actions/menu/separator-vertical`: `/icons/godot_editor/VSeparator.svg`
+  - `actions/player/transition-immediate`: `/icons/godot_editor/VisualShaderPort.svg`
+  - `actions/sort/sort-y-blue`: `/icons/godot_editor/YSort.svg`
+  - `actions/text/hash-sign`: `/icons/godot_editor/VisualShaderNodeComment.svg`
+  - `actions/zoom/zoom-in`: `/icons/godot_editor/Zoom.svg`, `/icons/godot_editor/ZoomMore.svg`
+  - `actions/zoom/zoom-original`: `/icons/godot_editor/ZoomReset.svg`
+  - `actions/zoom/zoom-out`: `/icons/godot_editor/ZoomLess.svg`
+  - `mime/certificate`: `/icons/godot_editor/X509Certificate.svg`
+  - `network/globe-gear`: `/icons/godot_editor/WorldEnvironment.svg`
+  - `objects/boundary-3d-blue`: `/icons/godot_editor/WorldBoundaryShape3D.svg`
+  - `objects/cube-red-light`: `/icons/godot_editor/VoxelGI.svg`
+  - `objects/cubemap`: `/icons/godot_editor/VisualShaderNodeCubemap.svg`
+  - `objects/frustum-green`: `/icons/godot_editor/Projection.svg`
+  - `objects/key-lightning`: `/icons/godot_editor/Shortcut.svg`
+  - `objects/light-pixels`: `/icons/godot_editor/VoxelGIData.svg`
+  - `objects/plane-blue`: `/icons/godot_editor/WorldMarginShape3D.svg`
+  - `objects/planet-moon`: `/icons/godot_editor/World3D.svg`
+  - `objects/ring-off`: `/icons/godot_editor/Node.svg`
+  - `objects/slider-vertical`: `/icons/godot_editor/VSlider.svg`
+  - `objects/xr-anchor`: `/icons/godot_editor/XRAnchor3D.svg`
+  - `objects/xr-camera`: `/icons/godot_editor/XRCamera3D.svg`
+  - `objects/xr-controller`: `/icons/godot_editor/XRController3D.svg`
+  - `objects/xr-origin`: `/icons/godot_editor/XROrigin3D.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D155, Godot node types (17 of 18): 31 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

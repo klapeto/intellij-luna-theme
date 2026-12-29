@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D155 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2836 icons for 10827 IDE paths. The number of D designs is an upper limit: many
+Already done: 2869 icons for 10883 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -250,7 +250,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D153 (done) | Godot engine node types (15 of 18) | 45 | 45 |
 | D154 (done) | Godot engine node types (16 of 18) | 44 | 44 |
 | D155 (done) | Godot engine node types (17 of 18) | 45 | 45 |
-| D156 | Godot engine node types (18 of 18) | 48 | 56 |
+| D156 (done) | Godot engine node types (18 of 18) | 48 | 56 |
 | A15 (done) | Known twins (1 of 2) | 0 | 47 |
 | A16 (done) | Known twins (2 of 2) | 0 | 43 |
 | A17 (done) | Same name, to be checked (1 of 5) | 0 | 42 |
@@ -6658,54 +6658,54 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D156: Godot engine node types (18 of 18)
 
-- [ ] `/icons/godot_editor/VisualShaderNodeColorUniform.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeComment.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeCubemap.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeCubemapUniform.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeCurveTexture.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeCurveXYZTexture.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeExpression.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeGlobalExpression.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeInput.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeIntFunc.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeFloatFunc.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeIntOp.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeFloatOp.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeIntUniform.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeFloatUniform.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeTextureUniform.svg` (14×14); also: `/icons/godot_editor/VisualShaderGraphTextureUniform.svg`, `/icons/godot_editor/VisualShaderNodeTexture3DUniform.svg`, `/icons/godot_editor/VisualShaderNodeTexture2DArrayUniform.svg`, `/icons/godot_editor/VisualShaderNodeTextureUniformTriplanar.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeTransformCompose.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeTransformDecompose.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeTransformUniform.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeTransformVecMult.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeVec3Uniform.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeVectorCompose.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeVectorDecompose.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeVectorDistance.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeVectorFunc.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeVectorLen.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderPort.svg` (10×10)
-- [ ] `/icons/godot_editor/VoxelGI.svg`
-- [ ] `/icons/godot_editor/VoxelGIData.svg`
-- [ ] `/icons/godot_editor/VScrollBar.svg`
-- [ ] `/icons/godot_editor/VSeparator.svg`
-- [ ] `/icons/godot_editor/VSlider.svg`
-- [ ] `/icons/godot_editor/VSplitContainer.svg`
-- [ ] `/icons/godot_editor/World2D.svg`
-- [ ] `/icons/godot_editor/World3D.svg`
-- [ ] `/icons/godot_editor/WorldBoundaryShape2D.svg`
-- [ ] `/icons/godot_editor/WorldBoundaryShape3D.svg`
-- [ ] `/icons/godot_editor/WorldEnvironment.svg`
-- [ ] `/icons/godot_editor/WorldMarginShape3D.svg`
-- [ ] `/icons/godot_editor/X509Certificate.svg`
-- [ ] `/icons/godot_editor/XRAnchor3D.svg`
-- [ ] `/icons/godot_editor/XRCamera3D.svg`
-- [ ] `/icons/godot_editor/XRController3D.svg`
-- [ ] `/icons/godot_editor/XROrigin3D.svg`
-- [ ] `/icons/godot_editor/YSort.svg`
-- [ ] `/icons/godot_editor/Zoom.svg`
-- [ ] `/icons/godot_editor/ZoomLess.svg`
-- [ ] `/icons/godot_editor/ZoomMore.svg`
-- [ ] `/icons/godot_editor/ZoomReset.svg`
-- [ ] `/icons/godot_editor/Node.svg` (other picture; from the A batches)
-- [ ] `/icons/godot_editor/Projection.svg` (other picture; from the A batches)
-- [ ] `/icons/godot_editor/Shortcut.svg` (other picture; from the A batches)
+- [x] `/icons/godot_editor/VisualShaderNodeColorUniform.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeComment.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeCubemap.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeCubemapUniform.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeCurveTexture.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeCurveXYZTexture.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeExpression.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeGlobalExpression.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeInput.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeIntFunc.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeFloatFunc.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeIntOp.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeFloatOp.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeIntUniform.svg` (14×14); also: `/icons/godot_editor/VisualShaderNodeFloatUniform.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeTextureUniform.svg` (14×14); also: `/icons/godot_editor/VisualShaderGraphTextureUniform.svg`, `/icons/godot_editor/VisualShaderNodeTexture3DUniform.svg`, `/icons/godot_editor/VisualShaderNodeTexture2DArrayUniform.svg`, `/icons/godot_editor/VisualShaderNodeTextureUniformTriplanar.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeTransformCompose.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeTransformDecompose.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeTransformUniform.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeTransformVecMult.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeVec3Uniform.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeVectorCompose.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeVectorDecompose.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeVectorDistance.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeVectorFunc.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeVectorLen.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderPort.svg` (10×10)
+- [x] `/icons/godot_editor/VoxelGI.svg`
+- [x] `/icons/godot_editor/VoxelGIData.svg`
+- [x] `/icons/godot_editor/VScrollBar.svg`
+- [x] `/icons/godot_editor/VSeparator.svg`
+- [x] `/icons/godot_editor/VSlider.svg`
+- [x] `/icons/godot_editor/VSplitContainer.svg`
+- [x] `/icons/godot_editor/World2D.svg`
+- [x] `/icons/godot_editor/World3D.svg`
+- [x] `/icons/godot_editor/WorldBoundaryShape2D.svg`
+- [x] `/icons/godot_editor/WorldBoundaryShape3D.svg`
+- [x] `/icons/godot_editor/WorldEnvironment.svg`
+- [x] `/icons/godot_editor/WorldMarginShape3D.svg`
+- [x] `/icons/godot_editor/X509Certificate.svg`
+- [x] `/icons/godot_editor/XRAnchor3D.svg`
+- [x] `/icons/godot_editor/XRCamera3D.svg`
+- [x] `/icons/godot_editor/XRController3D.svg`
+- [x] `/icons/godot_editor/XROrigin3D.svg`
+- [x] `/icons/godot_editor/YSort.svg`
+- [x] `/icons/godot_editor/Zoom.svg`
+- [x] `/icons/godot_editor/ZoomLess.svg`
+- [x] `/icons/godot_editor/ZoomMore.svg`
+- [x] `/icons/godot_editor/ZoomReset.svg`
+- [x] `/icons/godot_editor/Node.svg` (other picture; from the A batches)
+- [x] `/icons/godot_editor/Projection.svg` (other picture; from the A batches)
+- [x] `/icons/godot_editor/Shortcut.svg` (other picture; from the A batches)
 
 ## A15: Known twins (1 of 2)
 
