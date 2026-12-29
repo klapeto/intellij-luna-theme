@@ -285,6 +285,52 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D121, logos of IDEs and JetBrains products (1 of 2): 33 icons, 53 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "looks ok, continue next", meaning batch D121
+- **New designs, 33, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `appcode`, `appcode-eap`, `clion`, `clion-eap`, `cursor-editor`, `datagrip`, `dataspell`, `dataspell-eap`, `goland`, `goland-eap`, `intellij-idea`, `intellij-idea-eap`, `jetbrains`, `jetbrains-aqua`, `jetbrains-fleet`, `jetbrains-gateway`, `jetbrains-gateway-eap`, `jetbrains-off`, `junie`, `junie-cloud`, `junie-off`, `phpstorm`, `phpstorm-eap`, `pycharm`, `pycharm-eap`, `rider`, `rider-eap`, `rubymine`, `rubymine-eap`, `rustrover`, `rustrover-eap`, `webstorm`, `webstorm-eap`.
+- **From this repository:** `objects/android` for the small Android Studio picture.
+- **Based on:** each SVG names its source.
+- **Shadows:** the blurred internal one only under the cloud of Junie. Under the "EAP" badge there is none at 16 px, because the badge is as wide as the logo.
+- **Choices:** the logos keep their shapes, colours and letters. The IDE has an older, square version of some (`/artwork/`, `/idea_16.svg`); both get the current logo. The 20 and 24 px paths get the same picture. Grey versions are called `-off`.
+- **Mapped:**
+  - `apps/appcode`: `/icons/products/appcode.svg`, `/ideIcons/AC_20.svg`, `/ideIcons/AC_24.svg`
+  - `apps/appcode-eap`: `/icons/products/appcodeEAP.svg`
+  - `apps/clion`: `/artwork/clion_16.svg`, `/icons/products/clion.svg`, `/ideIcons/CL_20.svg`
+  - `apps/clion-eap`: `/artwork/clion-eap_16.svg`, `/icons/products/clionEAP.svg`
+  - `apps/cursor-editor`: `/cursor/Cursor_24.svg`
+  - `apps/datagrip`: `/icons/datagrip.svg`
+  - `apps/dataspell`: `/icons/products/dataspell.svg`
+  - `apps/dataspell-eap`: `/icons/products/dataspellEAP.svg`
+  - `apps/goland`: `/artwork/goland_16.svg`, `/icons/products/goland.svg`
+  - `apps/goland-eap`: `/artwork/goland-eap_16.svg`, `/icons/products/golandEAP.svg`
+  - `apps/intellij-idea`: `/idea_16.svg`, `/icons/products/idea.svg`
+  - `apps/intellij-idea-eap`: `/idea-eap_16.svg`, `/icons/products/ideaEAP.svg`
+  - `apps/jetbrains`: `/icons/jetBrains.svg`, `/icons/expui/jetBrains.svg`
+  - `apps/jetbrains-aqua`: `/ideIcons/Aqua_20.svg`, `/ideIcons/Aqua_24.svg`
+  - `apps/jetbrains-fleet`: `/icons/products/fleet.svg`
+  - `apps/jetbrains-gateway`: `/gateway_16.svg`
+  - `apps/jetbrains-gateway-eap`: `/gateway_16_EAP.svg`
+  - `apps/jetbrains-off`: `/icons/jetBrainsGray.svg`
+  - `apps/junie`: `/icons/junie.svg`, `/icons/expui/junie.svg`, `/icons/agents/junie.svg`, `/icons/agentSetup/clients/junie.svg`, `/resharper/Common/Junie.svg`, `/resharper/expui/Common/Junie.svg`, `/icons/JunieIcon.svg`
+  - `apps/junie-cloud`: `/icons/junieCloud.svg`
+  - `apps/junie-off`: `/icons/junieGray.svg`
+  - `apps/phpstorm`: `/icons/products/phpstorm.svg`
+  - `apps/phpstorm-eap`: `/icons/products/phpstormEAP.svg`
+  - `apps/pycharm`: `/icons/products/pycharm.svg`
+  - `apps/pycharm-eap`: `/icons/products/pycharmEAP.svg`
+  - `apps/rider-eap`: `/icons/products/riderEAP.svg`
+  - `apps/rubymine`: `/icons/products/rubymine.svg`
+  - `apps/rubymine-eap`: `/icons/products/rubymineEAP.svg`
+  - `apps/rustrover`: `/icons/products/rustrover.svg`
+  - `apps/rustrover-eap`: `/icons/products/rustroverEAP.svg`
+  - `apps/webstorm`: `/artwork/webstorm_16.svg`, `/icons/products/webstorm.svg`
+  - `apps/webstorm-eap`: `/artwork/webstorm-eap_16.svg`, `/icons/products/webstormEAP.svg`
+  - `objects/android`: `/artwork/androidstudio-small.svg`, `/artwork/preview/androidstudio-small.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** `apps/rider` isn't mapped yet, its path is in D122.
+
 ### 2026-12-29 — title bar buttons — renamed
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

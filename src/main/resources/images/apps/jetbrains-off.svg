@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/jetbrains-off.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back18-j" x1="0" y1="1" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#d2d2e0;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#aeaebc;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#9393a1;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#9494a2;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back18-t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#9898a6;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#11111f;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00000e;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M5.24 1.36 Q6.30 0.30 7.80 0.30 L13.20 0.30 Q14.70 0.30 14.70 1.80 L14.70 7.20 Q14.70 8.70 13.64 9.76 L9.76 13.64 Q8.70 14.70 7.20 14.70 L1.80 14.70 Q0.30 14.70 0.30 13.20 L0.30 7.80 Q0.30 6.30 1.36 5.24 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back18-shapes">
+   <path d="M5.24 1.36 Q6.30 0.30 7.80 0.30 L13.20 0.30 Q14.70 0.30 14.70 1.80 L14.70 7.20 Q14.70 8.70 13.64 9.76 L9.76 13.64 Q8.70 14.70 7.20 14.70 L1.80 14.70 Q0.30 14.70 0.30 13.20 L0.30 7.80 Q0.30 6.30 1.36 5.24 z" style="fill:url(#back18-j);stroke:#282836;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back18-tile">
+   <rect x="2" y="4" width="9" height="9" style="fill:url(#back18-t)" />
+   <rect x="3" y="10" width="4" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

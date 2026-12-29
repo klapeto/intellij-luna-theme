@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/datagrip.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back6-b0" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#8ceec6;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#00d980;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#00a964;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-b1" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffabf7;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#ff45ed;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#c736b9;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-b2" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#c0b3ff;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#7256ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#5943c7;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M0.30 7.06 Q0.30 6.00 1.32 5.72 L4.68 4.78 Q5.70 4.50 6.29 5.38 L9.91 10.82 Q10.50 11.70 10.19 12.72 L9.91 13.68 Q9.60 14.70 8.54 14.70 L1.36 14.70 Q0.30 14.70 0.30 13.64 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1.62 2.68 Q1.62 1.62 2.68 1.62 L6.44 1.62 Q7.50 1.62 8.29 2.33 L13.91 7.39 Q14.70 8.10 14.70 9.16 L14.70 12.44 Q14.70 13.50 13.64 13.50 L12.16 13.50 Q11.10 13.50 10.28 12.82 L2.44 6.38 Q1.62 5.70 1.62 4.64 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M7.56 0.95 Q8.40 0.30 9.46 0.30 L12.44 0.30 Q13.50 0.30 13.66 1.35 L14.54 7.35 Q14.70 8.40 13.64 8.49 L12.16 8.61 Q11.10 8.70 10.41 7.89 L6.39 3.21 Q5.70 2.40 6.54 1.75 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g>
+   <rect x="2" y="2" width="11" height="11" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-shapes">
+   <path d="M0.30 7.06 Q0.30 6.00 1.32 5.72 L4.68 4.78 Q5.70 4.50 6.29 5.38 L9.91 10.82 Q10.50 11.70 10.19 12.72 L9.91 13.68 Q9.60 14.70 8.54 14.70 L1.36 14.70 Q0.30 14.70 0.30 13.64 z" style="fill:url(#back6-b0);stroke:#006c40;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M1.62 2.68 Q1.62 1.62 2.68 1.62 L6.44 1.62 Q7.50 1.62 8.29 2.33 L13.91 7.39 Q14.70 8.10 14.70 9.16 L14.70 12.44 Q14.70 13.50 13.64 13.50 L12.16 13.50 Q11.10 13.50 10.28 12.82 L2.44 6.38 Q1.62 5.70 1.62 4.64 z" style="fill:url(#back6-b1);stroke:#802276;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M7.56 0.95 Q8.40 0.30 9.46 0.30 L12.44 0.30 Q13.50 0.30 13.66 1.35 L14.54 7.35 Q14.70 8.40 13.64 8.49 L12.16 8.61 Q11.10 8.70 10.41 7.89 L6.39 3.21 Q5.70 2.40 6.54 1.75 z" style="fill:url(#back6-b2);stroke:#392b80;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back6-tile">
+   <rect x="2" y="2" width="11" height="11" style="fill:url(#back6-t)" />
+   <rect x="3" y="4" width="3" height="1" style="fill:#ffffff" />
+   <rect x="3" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="6" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="8" width="3" height="1" style="fill:#ffffff" />
+   <rect x="9" y="4" width="3" height="1" style="fill:#ffffff" />
+   <rect x="8" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="6" width="2" height="1" style="fill:#ffffff" />
+   <rect x="8" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="8" width="3" height="1" style="fill:#ffffff" />
+   <rect x="3" y="10" width="4" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

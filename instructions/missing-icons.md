@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1866 icons for 9146 IDE paths. The number of D designs is an upper limit: many
+Already done: 1898 icons for 9199 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -214,7 +214,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | A13 (done) | Known twins (1 of 1) | 0 | 62 |
 | A14 (done) | Same name, to be checked (1 of 1) | 0 | 27 |
 | D120 | Window buttons, check boxes and other controls | 62 | 133 |
-| D121 | Logos of IDEs and JetBrains products (1 of 2) | 38 | 53 |
+| D121 (done) | Logos of IDEs and JetBrains products (1 of 2) | 38 | 53 |
 | D122 | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
 | D123 | Logos of tools, languages and services (1 of 8) | 41 | 59 |
 | D124 | Logos of tools, languages and services (2 of 8) | 42 | 75 |
@@ -5088,44 +5088,44 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D121: Logos of IDEs and JetBrains products (1 of 2)
 
-- [ ] `/artwork/androidstudio-small.svg`; also: `/artwork/preview/androidstudio-small.svg`
-- [ ] `/artwork/clion-eap_16.svg`; same name: `/icons/products/clionEAP.svg`
-- [ ] `/artwork/clion_16.svg`; same name: `/icons/products/clion.svg`
-- [ ] `/artwork/goland-eap_16.svg`; same name: `/icons/products/golandEAP.svg`
-- [ ] `/artwork/goland_16.svg`; same name: `/icons/products/goland.svg`
-- [ ] `/artwork/webstorm-eap_16.svg`; same name: `/icons/products/webstormEAP.svg`
-- [ ] `/artwork/webstorm_16.svg`; same name: `/icons/products/webstorm.svg`
-- [ ] `/cursor/Cursor_24.svg` (24×24)
-- [ ] `/gateway_16.svg`
-- [ ] `/gateway_16_EAP.svg`
-- [ ] `/icons/datagrip.svg`
-- [ ] `/icons/jetBrains.svg`; also: `/icons/expui/jetBrains.svg`
-- [ ] `/icons/jetBrainsGray.svg`
-- [ ] `/icons/junie.svg`; also: `/icons/expui/junie.svg`; same name: `/icons/agents/junie.svg`, `/icons/agentSetup/clients/junie.svg`, `/resharper/Common/Junie.svg`, `/resharper/expui/Common/Junie.svg`
-- [ ] `/icons/junieCloud.svg`
-- [ ] `/icons/junieGray.svg`
-- [ ] `/icons/JunieIcon.svg` (13×15)
-- [ ] `/icons/products/appcode.svg`
-- [ ] `/icons/products/appcodeEAP.svg`
-- [ ] `/icons/products/dataspell.svg`
-- [ ] `/icons/products/dataspellEAP.svg`
-- [ ] `/icons/products/fleet.svg`
-- [ ] `/icons/products/phpstorm.svg`
-- [ ] `/icons/products/phpstormEAP.svg`
-- [ ] `/icons/products/pycharm.svg`
-- [ ] `/icons/products/pycharmEAP.svg`
-- [ ] `/icons/products/riderEAP.svg`
-- [ ] `/icons/products/rubymine.svg`
-- [ ] `/icons/products/rubymineEAP.svg`
-- [ ] `/icons/products/rustrover.svg`
-- [ ] `/icons/products/rustroverEAP.svg`
-- [ ] `/idea-eap_16.svg`; same name: `/icons/products/ideaEAP.svg`
-- [ ] `/idea_16.svg`; same name: `/icons/products/idea.svg`
-- [ ] `/ideIcons/AC_20.svg` (20×20)
-- [ ] `/ideIcons/AC_24.svg` (24×24)
-- [ ] `/ideIcons/Aqua_20.svg` (20×20)
-- [ ] `/ideIcons/Aqua_24.svg` (24×24)
-- [ ] `/ideIcons/CL_20.svg` (20×20)
+- [x] `/artwork/androidstudio-small.svg`; also: `/artwork/preview/androidstudio-small.svg`
+- [x] `/artwork/clion-eap_16.svg`; same name: `/icons/products/clionEAP.svg`
+- [x] `/artwork/clion_16.svg`; same name: `/icons/products/clion.svg`
+- [x] `/artwork/goland-eap_16.svg`; same name: `/icons/products/golandEAP.svg`
+- [x] `/artwork/goland_16.svg`; same name: `/icons/products/goland.svg`
+- [x] `/artwork/webstorm-eap_16.svg`; same name: `/icons/products/webstormEAP.svg`
+- [x] `/artwork/webstorm_16.svg`; same name: `/icons/products/webstorm.svg`
+- [x] `/cursor/Cursor_24.svg` (24×24)
+- [x] `/gateway_16.svg`
+- [x] `/gateway_16_EAP.svg`
+- [x] `/icons/datagrip.svg`
+- [x] `/icons/jetBrains.svg`; also: `/icons/expui/jetBrains.svg`
+- [x] `/icons/jetBrainsGray.svg`
+- [x] `/icons/junie.svg`; also: `/icons/expui/junie.svg`; same name: `/icons/agents/junie.svg`, `/icons/agentSetup/clients/junie.svg`, `/resharper/Common/Junie.svg`, `/resharper/expui/Common/Junie.svg`
+- [x] `/icons/junieCloud.svg`
+- [x] `/icons/junieGray.svg`
+- [x] `/icons/JunieIcon.svg` (13×15)
+- [x] `/icons/products/appcode.svg`
+- [x] `/icons/products/appcodeEAP.svg`
+- [x] `/icons/products/dataspell.svg`
+- [x] `/icons/products/dataspellEAP.svg`
+- [x] `/icons/products/fleet.svg`
+- [x] `/icons/products/phpstorm.svg`
+- [x] `/icons/products/phpstormEAP.svg`
+- [x] `/icons/products/pycharm.svg`
+- [x] `/icons/products/pycharmEAP.svg`
+- [x] `/icons/products/riderEAP.svg`
+- [x] `/icons/products/rubymine.svg`
+- [x] `/icons/products/rubymineEAP.svg`
+- [x] `/icons/products/rustrover.svg`
+- [x] `/icons/products/rustroverEAP.svg`
+- [x] `/idea-eap_16.svg`; same name: `/icons/products/ideaEAP.svg`
+- [x] `/idea_16.svg`; same name: `/icons/products/idea.svg`
+- [x] `/ideIcons/AC_20.svg` (20×20)
+- [x] `/ideIcons/AC_24.svg` (24×24)
+- [x] `/ideIcons/Aqua_20.svg` (20×20)
+- [x] `/ideIcons/Aqua_24.svg` (24×24)
+- [x] `/ideIcons/CL_20.svg` (20×20)
 
 ## D122: Logos of IDEs and JetBrains products (2 of 2)
 

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/junie-off.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back22-n" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#eaeaf8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#aaaab8;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#757583;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M5.30 0.30 H9.70 V4.70 H5.30 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.30 5.30 H4.70 V9.70 H0.30 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10.30 5.30 H14.70 C14.90 11.00 11.50 14.70 5.30 14.70 V10.30 C8.50 10.00 10.00 8.50 10.30 5.30 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-mark">
+   <path d="M5.30 0.30 H9.70 V4.70 H5.30 z" style="fill:url(#back22-n);stroke:#383846;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M0.30 5.30 H4.70 V9.70 H0.30 z" style="fill:url(#back22-n);stroke:#383846;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M10.30 5.30 H14.70 C14.90 11.00 11.50 14.70 5.30 14.70 V10.30 C8.50 10.00 10.00 8.50 10.30 5.30 z" style="fill:url(#back22-n);stroke:#383846;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>
