@@ -285,6 +285,13 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — title bar buttons — renamed
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** no request; a correction found while checking D121
+- **Change:** the 48 title bar buttons `theme/window-*` are now `theme/title-bar-*`, because `window-minimize` and `window-maximize` existed in `actions/window/` too. Pictures and mapped paths are the same.
+- **Verification:** each file name exists once; every mapping has its image.
+
 ### 2026-12-29 — D120, window buttons: 47 controls, 72 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
@@ -293,7 +300,7 @@ than deleting a line.
 - **Not made in the sister:** controls in the IDE's own sizes, like the check boxes. They follow the sister's `exit`, `window-minimize`, `window-maximize` and `window-restore`.
 - **Look:** Windows XP: blue tile with a white frame, red for close. Lighter under the pointer, darker when pressed, pale in an inactive window. No shadow, signs on whole pixels.
 - **Mapped:** all of D120 under `/linux/theme/kde/`, `/linux/theme/gnome/`, `/windows/`, `/expui/windows/` and `/icons/expUI/light/` (Rider's theme pack).
-- **Verification:** drawn at real size on a Luna blue title bar and with the SVG engine of the installed Rider; canvas sizes equal the IDE's own; the built plugin contains the files and mappings; no earlier mapping changed. Seen in a running IDE by the maintainer: only the red close button.
+- **Verification:** drawn at real size on a Luna blue title bar and with the SVG engine of the installed Rider; canvas sizes equal the IDE's own; the built plugin contains the files and mappings; no earlier mapping changed. The maintainer looked at the buttons in a running IDE on KDE on 2026-12-29: ok.
 - **Open issues:** the GNOME and Windows buttons can't be tried on the maintainer's KDE desktop. On Windows the IDE paints its own background behind the button under the pointer.
 
 ### 2026-12-29 — D120, tree boxes, menu ticks and menu arrows: 7 controls, 11 mappings — new, mapping
