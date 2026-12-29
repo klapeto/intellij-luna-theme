@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/transform/transform-browse.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-26; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1585" y="-0.1370" width="1.3171" height="1.2741">
+   <feGaussianBlur stdDeviation="0.8422" />
+  </filter>
+  <linearGradient id="back32-hand-hd" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.55" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#b3d1ff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M16.87 44.47 L16.87 41.40 L4.60 29.13 L4.60 23.00 L7.67 23.00 L16.87 29.13 L16.87 7.67 L23.00 7.67 L23.00 1.53 L29.13 1.53 L29.13 4.60 L35.27 4.60 L35.27 10.73 L41.40 10.73 L41.40 32.20 L38.33 38.33 L38.33 44.47 z M23.0 7.667 V23.0 M29.133 4.6 V23.0 M35.267 10.733 V23.0" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back32-hand">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M16.87 44.47 L16.87 41.40 L4.60 29.13 L4.60 23.00 L7.67 23.00 L16.87 29.13 L16.87 7.67 L23.00 7.67 L23.00 1.53 L29.13 1.53 L29.13 4.60 L35.27 4.60 L35.27 10.73 L41.40 10.73 L41.40 32.20 L38.33 38.33 L38.33 44.47 z M23.0 7.667 V23.0 M29.133 4.6 V23.0 M35.267 10.733 V23.0" style="fill:url(#back32-hand-hd);stroke:#262659;stroke-width:3.036;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+</svg>

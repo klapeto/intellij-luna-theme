@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/selection/checklist.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.3307" y="-0.0945" width="1.6615" height="1.1890">
+   <feGaussianBlur stdDeviation="0.5513" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="0.5" y="0.5" width="3" height="3" style="fill:#000000;stroke:#000000;stroke-width:1" />
+    <rect x="0.5" y="5.5" width="3" height="3" style="fill:#000000;stroke:#000000;stroke-width:1" />
+    <rect x="0.5" y="10.5" width="3" height="3" style="fill:#000000;stroke:#000000;stroke-width:1" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back21-lines" class="no-shadow">
+   <rect x="6" y="1" width="9" height="2" style="fill:#4d4d59" />
+   <rect x="6" y="6" width="9" height="2" style="fill:#4d4d59" />
+   <rect x="6" y="11" width="9" height="2" style="fill:#4d4d59" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front22-art">
+   <rect x="0.5" y="0.5" width="3" height="3" style="fill:#33b300;stroke:#1a4d80;stroke-width:1" />
+   <rect x="0.5" y="5.5" width="3" height="3" style="fill:#33b300;stroke:#1a4d80;stroke-width:1" />
+   <rect x="0.5" y="10.5" width="3" height="3" style="fill:#33b300;stroke:#1a4d80;stroke-width:1" />
+  </g>
+ </g>
+</svg>

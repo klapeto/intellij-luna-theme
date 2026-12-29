@@ -285,6 +285,82 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D154, Godot node types (16 of 18): 25 icons, 44 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D154", a batch
+- **New designs, 24,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/draw/asterisk-rainbow`
+  - `actions/draw/image-progress`
+  - `actions/draw/triangle-nodes`
+  - `actions/graphs/track-capture`
+  - `actions/graphs/track-continuous`
+  - `actions/graphs/track-discrete`
+  - `actions/graphs/track-trigger`
+  - `actions/graphs/transition-arrow`
+  - `actions/layout/container-image`
+  - `actions/layout/panel-add`
+  - `actions/map/tile-map`
+  - `actions/map/tile-set`
+  - `actions/player/transition-end`
+  - `actions/player/transition-end-auto`
+  - `actions/player/transition-immediate`
+  - `actions/player/transition-immediate-auto`
+  - `actions/player/transition-sync`
+  - `actions/selection/checklist`
+  - `actions/selection/checklist-empty`
+  - `actions/selection/checklist-two`
+  - `actions/window/list-highlight`
+  - `objects/bone-cursor`
+  - `objects/ring-rainbow`
+  - `objects/torus-mesh`
+- **Already in the sister:** `actions/navigation/hand`, from its `actions/transform/transform-browse`, which it also serves as `hand`.
+- **Choices:** the animation transitions are green when they run automatically and grey when not; the "Big" ones share the picture. `TrackCapture`, a "CA" in Godot, shows a captured dot with a curve starting there; `TrackTrigger`, a "T", the lightning with dots. `ThemeSelectAll` and `ThemeSelectFull` differ in one or two columns of ticks. `TileSelection`, a square handle, shows the round handle of `EditorBoneHandle`. `TrackAddKey` and its hover version share the green plus.
+- **Shadows:** none for `tile-map` and the four `track-*`, and none for the tiles of `tile-set` and the lines of `checklist*` and `transition-arrow`; their solid parts keep it. Internal shadow under the front object of `image-progress`, `bone-cursor` and `tile-set`, as in the sister.
+- **Mapped:**
+  - `actions/draw/asterisk-rainbow`: `/icons/godot_editor/ThemeRemoveAllItems.svg`
+  - `actions/draw/axes-2d`: `/icons/godot_editor/Transform2D.svg`
+  - `actions/draw/axes-3d`: `/icons/godot_editor/Transform3D.svg`
+  - `actions/draw/image-progress`: `/icons/godot_editor/TextureProgressBar.svg`
+  - `actions/draw/triangle-nodes`: `/icons/godot_editor/ToolTriangle.svg`
+  - `actions/graphs/track-capture`: `/icons/godot_editor/TrackCapture.svg`
+  - `actions/graphs/track-continuous`: `/icons/godot_editor/TrackContinuous.svg`
+  - `actions/graphs/track-discrete`: `/icons/godot_editor/TrackDiscrete.svg`
+  - `actions/graphs/track-trigger`: `/icons/godot_editor/TrackTrigger.svg`
+  - `actions/graphs/transition-arrow`: `/icons/godot_editor/ToolConnect.svg`
+  - `actions/layout/checkbox`: `/icons/godot_editor/TileChecked.svg`
+  - `actions/layout/checkbox-empty`: `/icons/godot_editor/TileUnchecked.svg`
+  - `actions/layout/container-image`: `/icons/godot_editor/TextureRect.svg`
+  - `actions/layout/panel-add`: `/icons/godot_editor/ToolAddNode.svg`
+  - `actions/map/tile-map`: `/icons/godot_editor/TileMap.svg`
+  - `actions/map/tile-set`: `/icons/godot_editor/TileSet.svg`
+  - `actions/navigation/hand`: `/icons/godot_editor/ToolPan.svg`
+  - `actions/navigation/handle-move`: `/icons/godot_editor/ToolMove.svg`
+  - `actions/navigation/pan-down`: `/icons/godot_editor/TimelineIndicator.svg`
+  - `actions/path/handle-black`: `/icons/godot_editor/TileSelection.svg`
+  - `actions/player/transition-end`: `/icons/godot_editor/TransitionEnd.svg`, `/icons/godot_editor/TransitionEndBig.svg`
+  - `actions/player/transition-end-auto`: `/icons/godot_editor/TransitionEndAuto.svg`, `/icons/godot_editor/TransitionEndAutoBig.svg`
+  - `actions/player/transition-immediate`: `/icons/godot_editor/TransitionImmediate.svg`, `/icons/godot_editor/TransitionImmediateBig.svg`
+  - `actions/player/transition-immediate-auto`: `/icons/godot_editor/TransitionImmediateAuto.svg`, `/icons/godot_editor/TransitionImmediateAutoBig.svg`
+  - `actions/player/transition-sync`: `/icons/godot_editor/TransitionSync.svg`
+  - `actions/selection/checklist`: `/icons/godot_editor/ThemeSelectAll.svg`
+  - `actions/selection/checklist-empty`: `/icons/godot_editor/ThemeDeselectAll.svg`
+  - `actions/selection/checklist-two`: `/icons/godot_editor/ThemeSelectFull.svg`
+  - `actions/selection/cursor`: `/icons/godot_editor/ToolSelect.svg`
+  - `actions/symbols/add`: `/icons/godot_editor/TrackAddKey.svg`, `/icons/godot_editor/TrackAddKeyHl.svg`
+  - `actions/transform/transform-rotate`: `/icons/godot_editor/ToolRotate.svg`
+  - `actions/transform/transform-scale`: `/icons/godot_editor/ToolScale.svg`
+  - `actions/window/list-highlight`: `/icons/godot_editor/TileMapHighlightSelected.svg`
+  - `devices/input-touchscreen`: `/icons/godot_editor/TouchScreenButton.svg`
+  - `objects/bone-cursor`: `/icons/godot_editor/ToolBoneSelect.svg`
+  - `objects/diamond-white`: `/icons/godot_editor/TrackColor.svg`
+  - `objects/drop-rainbow`: `/icons/godot_editor/Theme.svg`
+  - `objects/ring-rainbow`: `/icons/godot_editor/ThemeRemoveCustomItems.svg`
+  - `objects/torus-mesh`: `/icons/godot_editor/TorusMesh.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 44 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D153, Godot node types (15 of 18): 31 icons, 45 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

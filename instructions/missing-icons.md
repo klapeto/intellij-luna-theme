@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D153 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D154 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2780 icons for 10738 IDE paths. The number of D designs is an upper limit: many
+Already done: 2805 icons for 10782 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -248,7 +248,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D151 (done) | Godot engine node types (13 of 18) | 44 | 44 |
 | D152 (done) | Godot engine node types (14 of 18) | 45 | 45 |
 | D153 (done) | Godot engine node types (15 of 18) | 45 | 45 |
-| D154 | Godot engine node types (16 of 18) | 44 | 44 |
+| D154 (done) | Godot engine node types (16 of 18) | 44 | 44 |
 | D155 | Godot engine node types (17 of 18) | 45 | 45 |
 | D156 | Godot engine node types (18 of 18) | 48 | 56 |
 | A15 (done) | Known twins (1 of 2) | 0 | 47 |
@@ -6563,50 +6563,50 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D154: Godot engine node types (16 of 18)
 
-- [ ] `/icons/godot_editor/TextureProgressBar.svg`
-- [ ] `/icons/godot_editor/TextureRect.svg`
-- [ ] `/icons/godot_editor/Theme.svg`
-- [ ] `/icons/godot_editor/ThemeDeselectAll.svg`
-- [ ] `/icons/godot_editor/ThemeRemoveAllItems.svg`
-- [ ] `/icons/godot_editor/ThemeRemoveCustomItems.svg`
-- [ ] `/icons/godot_editor/ThemeSelectAll.svg`
-- [ ] `/icons/godot_editor/ThemeSelectFull.svg`
-- [ ] `/icons/godot_editor/TileChecked.svg`
-- [ ] `/icons/godot_editor/TileMap.svg`
-- [ ] `/icons/godot_editor/TileMapHighlightSelected.svg`
-- [ ] `/icons/godot_editor/TileSelection.svg` (5×5)
-- [ ] `/icons/godot_editor/TileSet.svg`
-- [ ] `/icons/godot_editor/TileUnchecked.svg`
-- [ ] `/icons/godot_editor/TimelineIndicator.svg`
-- [ ] `/icons/godot_editor/ToolAddNode.svg`
-- [ ] `/icons/godot_editor/ToolBoneSelect.svg`
-- [ ] `/icons/godot_editor/ToolConnect.svg`
-- [ ] `/icons/godot_editor/ToolMove.svg`
-- [ ] `/icons/godot_editor/ToolPan.svg`
-- [ ] `/icons/godot_editor/ToolRotate.svg`
-- [ ] `/icons/godot_editor/ToolScale.svg`
-- [ ] `/icons/godot_editor/ToolSelect.svg`
-- [ ] `/icons/godot_editor/ToolTriangle.svg`
-- [ ] `/icons/godot_editor/TorusMesh.svg`
-- [ ] `/icons/godot_editor/TouchScreenButton.svg`
-- [ ] `/icons/godot_editor/TrackAddKey.svg` (8×8)
-- [ ] `/icons/godot_editor/TrackAddKeyHl.svg` (8×8)
-- [ ] `/icons/godot_editor/TrackCapture.svg` (16×8)
-- [ ] `/icons/godot_editor/TrackColor.svg` (10×10)
-- [ ] `/icons/godot_editor/TrackContinuous.svg` (16×8)
-- [ ] `/icons/godot_editor/TrackDiscrete.svg` (16×8)
-- [ ] `/icons/godot_editor/TrackTrigger.svg` (16×8)
-- [ ] `/icons/godot_editor/Transform2D.svg` (16×12)
-- [ ] `/icons/godot_editor/Transform3D.svg` (16×12)
-- [ ] `/icons/godot_editor/TransitionEnd.svg`
-- [ ] `/icons/godot_editor/TransitionEndAuto.svg`
-- [ ] `/icons/godot_editor/TransitionEndAutoBig.svg` (20×20)
-- [ ] `/icons/godot_editor/TransitionEndBig.svg` (20×20)
-- [ ] `/icons/godot_editor/TransitionImmediate.svg`
-- [ ] `/icons/godot_editor/TransitionImmediateAuto.svg`
-- [ ] `/icons/godot_editor/TransitionImmediateAutoBig.svg` (20×20)
-- [ ] `/icons/godot_editor/TransitionImmediateBig.svg` (20×20)
-- [ ] `/icons/godot_editor/TransitionSync.svg`
+- [x] `/icons/godot_editor/TextureProgressBar.svg`
+- [x] `/icons/godot_editor/TextureRect.svg`
+- [x] `/icons/godot_editor/Theme.svg`
+- [x] `/icons/godot_editor/ThemeDeselectAll.svg`
+- [x] `/icons/godot_editor/ThemeRemoveAllItems.svg`
+- [x] `/icons/godot_editor/ThemeRemoveCustomItems.svg`
+- [x] `/icons/godot_editor/ThemeSelectAll.svg`
+- [x] `/icons/godot_editor/ThemeSelectFull.svg`
+- [x] `/icons/godot_editor/TileChecked.svg`
+- [x] `/icons/godot_editor/TileMap.svg`
+- [x] `/icons/godot_editor/TileMapHighlightSelected.svg`
+- [x] `/icons/godot_editor/TileSelection.svg` (5×5)
+- [x] `/icons/godot_editor/TileSet.svg`
+- [x] `/icons/godot_editor/TileUnchecked.svg`
+- [x] `/icons/godot_editor/TimelineIndicator.svg`
+- [x] `/icons/godot_editor/ToolAddNode.svg`
+- [x] `/icons/godot_editor/ToolBoneSelect.svg`
+- [x] `/icons/godot_editor/ToolConnect.svg`
+- [x] `/icons/godot_editor/ToolMove.svg`
+- [x] `/icons/godot_editor/ToolPan.svg`
+- [x] `/icons/godot_editor/ToolRotate.svg`
+- [x] `/icons/godot_editor/ToolScale.svg`
+- [x] `/icons/godot_editor/ToolSelect.svg`
+- [x] `/icons/godot_editor/ToolTriangle.svg`
+- [x] `/icons/godot_editor/TorusMesh.svg`
+- [x] `/icons/godot_editor/TouchScreenButton.svg`
+- [x] `/icons/godot_editor/TrackAddKey.svg` (8×8)
+- [x] `/icons/godot_editor/TrackAddKeyHl.svg` (8×8)
+- [x] `/icons/godot_editor/TrackCapture.svg` (16×8)
+- [x] `/icons/godot_editor/TrackColor.svg` (10×10)
+- [x] `/icons/godot_editor/TrackContinuous.svg` (16×8)
+- [x] `/icons/godot_editor/TrackDiscrete.svg` (16×8)
+- [x] `/icons/godot_editor/TrackTrigger.svg` (16×8)
+- [x] `/icons/godot_editor/Transform2D.svg` (16×12)
+- [x] `/icons/godot_editor/Transform3D.svg` (16×12)
+- [x] `/icons/godot_editor/TransitionEnd.svg`
+- [x] `/icons/godot_editor/TransitionEndAuto.svg`
+- [x] `/icons/godot_editor/TransitionEndAutoBig.svg` (20×20)
+- [x] `/icons/godot_editor/TransitionEndBig.svg` (20×20)
+- [x] `/icons/godot_editor/TransitionImmediate.svg`
+- [x] `/icons/godot_editor/TransitionImmediateAuto.svg`
+- [x] `/icons/godot_editor/TransitionImmediateAutoBig.svg` (20×20)
+- [x] `/icons/godot_editor/TransitionImmediateBig.svg` (20×20)
+- [x] `/icons/godot_editor/TransitionSync.svg`
 
 ## D155: Godot engine node types (17 of 18)
 

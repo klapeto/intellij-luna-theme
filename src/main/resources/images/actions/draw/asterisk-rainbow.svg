@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/draw/asterisk-rainbow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back1-v" gradientUnits="userSpaceOnUse" x1="0" y1="0.00" x2="0" y2="15.00">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="0" y="3" width="2" height="2" style="fill:#000000" />
+   <rect x="1" y="4" width="2" height="2" style="fill:#000000" />
+   <rect x="3" y="5" width="2" height="2" style="fill:#000000" />
+   <rect x="8" y="8" width="2" height="2" style="fill:#000000" />
+   <rect x="10" y="9" width="2" height="2" style="fill:#000000" />
+   <rect x="12" y="10" width="2" height="2" style="fill:#000000" />
+   <rect x="13" y="11" width="2" height="2" style="fill:#000000" />
+   <rect x="13" y="3" width="2" height="2" style="fill:#000000" />
+   <rect x="12" y="4" width="2" height="2" style="fill:#000000" />
+   <rect x="10" y="5" width="2" height="2" style="fill:#000000" />
+   <rect x="5" y="8" width="2" height="2" style="fill:#000000" />
+   <rect x="3" y="9" width="2" height="2" style="fill:#000000" />
+   <rect x="1" y="10" width="2" height="2" style="fill:#000000" />
+   <rect x="0" y="11" width="2" height="2" style="fill:#000000" />
+   <rect x="6" y="0" width="3" height="15" style="fill:#000000" />
+   <rect x="5" y="6" width="5" height="3" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-art">
+   <rect x="7" y="0" width="1" height="15" style="fill:url(#back1-v)" />
+   <rect x="0" y="3" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="1" y="4" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="3" y="5" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="5" y="6" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="8" y="8" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="10" y="9" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="12" y="10" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="13" y="11" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="13" y="3" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="12" y="4" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="10" y="5" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="8" y="6" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="5" y="8" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="3" y="9" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="1" y="10" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="0" y="11" width="2" height="2" style="fill:url(#back1-v)" />
+   <rect x="6" y="0" width="3" height="15" style="fill:url(#back1-v)" />
+   <rect x="5" y="6" width="5" height="3" style="fill:url(#back1-v)" />
+  </g>
+ </g>
+</svg>
