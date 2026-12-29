@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 and D134 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2230 icons for 9883 IDE paths. The number of D designs is an upper limit: many
+Already done: 2261 icons for 9922 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -228,7 +228,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D131 (done) | ReSharper: moving rings of the analysis icon | 32 | 32 |
 | D132 (done) | Promotion, surveys, first steps and single icons | 42 | 50 |
 | D133 (done) | Icons of GitHub Actions (1 of 5) | 38 | 38 |
-| D134 | Icons of GitHub Actions (2 of 5) | 39 | 39 |
+| D134 (done) | Icons of GitHub Actions (2 of 5) | 39 | 39 |
 | D135 | Icons of GitHub Actions (3 of 5) | 38 | 38 |
 | D136 | Icons of GitHub Actions (4 of 5) | 39 | 39 |
 | D137 | Icons of GitHub Actions (5 of 5) | 40 | 40 |
@@ -5664,45 +5664,45 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D134: Icons of GitHub Actions (2 of 5)
 
-- [ ] `/icons/action/cloud-drizzle.svg` (24×24)
-- [ ] `/icons/action/cloud-lightning.svg` (24×24)
-- [ ] `/icons/action/cloud-off.svg` (24×24)
-- [ ] `/icons/action/cloud-rain.svg` (24×24)
-- [ ] `/icons/action/cloud-snow.svg` (24×24)
-- [ ] `/icons/action/codepen.svg` (24×24)
-- [ ] `/icons/action/codesandbox.svg` (24×24)
-- [ ] `/icons/action/coffee.svg` (24×24)
-- [ ] `/icons/action/columns.svg` (24×24)
-- [ ] `/icons/action/corner-down-left.svg` (24×24)
-- [ ] `/icons/action/corner-down-right.svg` (24×24)
-- [ ] `/icons/action/corner-left-down.svg` (24×24)
-- [ ] `/icons/action/corner-left-up.svg` (24×24)
-- [ ] `/icons/action/corner-right-down.svg` (24×24)
-- [ ] `/icons/action/corner-right-up.svg` (24×24)
-- [ ] `/icons/action/corner-up-left.svg` (24×24)
-- [ ] `/icons/action/corner-up-right.svg` (24×24)
-- [ ] `/icons/action/credit-card.svg` (24×24)
-- [ ] `/icons/action/crosshair.svg` (24×24)
-- [ ] `/icons/action/disc.svg` (24×24)
-- [ ] `/icons/action/divide-circle.svg` (24×24)
-- [ ] `/icons/action/divide-square.svg` (24×24)
-- [ ] `/icons/action/divide.svg` (24×24)
-- [ ] `/icons/action/dollar-sign.svg` (24×24)
-- [ ] `/icons/action/download-cloud.svg` (24×24)
-- [ ] `/icons/action/dribbble.svg` (24×24)
-- [ ] `/icons/action/droplet.svg` (24×24)
-- [ ] `/icons/action/edit-2.svg` (24×24)
-- [ ] `/icons/action/edit-3.svg` (24×24)
-- [ ] `/icons/action/facebook.svg` (24×24)
-- [ ] `/icons/action/fast-forward.svg` (24×24)
-- [ ] `/icons/action/feather.svg` (24×24)
-- [ ] `/icons/action/figma.svg` (24×24)
-- [ ] `/icons/action/file-minus.svg` (24×24)
-- [ ] `/icons/action/file-plus.svg` (24×24)
-- [ ] `/icons/action/file-text.svg` (24×24)
-- [ ] `/icons/action/film.svg` (24×24)
-- [ ] `/icons/action/folder-minus.svg` (24×24)
-- [ ] `/icons/action/folder-plus.svg` (24×24)
+- [x] `/icons/action/cloud-drizzle.svg` (24×24)
+- [x] `/icons/action/cloud-lightning.svg` (24×24)
+- [x] `/icons/action/cloud-off.svg` (24×24)
+- [x] `/icons/action/cloud-rain.svg` (24×24)
+- [x] `/icons/action/cloud-snow.svg` (24×24)
+- [x] `/icons/action/codepen.svg` (24×24)
+- [x] `/icons/action/codesandbox.svg` (24×24)
+- [x] `/icons/action/coffee.svg` (24×24)
+- [x] `/icons/action/columns.svg` (24×24)
+- [x] `/icons/action/corner-down-left.svg` (24×24)
+- [x] `/icons/action/corner-down-right.svg` (24×24)
+- [x] `/icons/action/corner-left-down.svg` (24×24)
+- [x] `/icons/action/corner-left-up.svg` (24×24)
+- [x] `/icons/action/corner-right-down.svg` (24×24)
+- [x] `/icons/action/corner-right-up.svg` (24×24)
+- [x] `/icons/action/corner-up-left.svg` (24×24)
+- [x] `/icons/action/corner-up-right.svg` (24×24)
+- [x] `/icons/action/credit-card.svg` (24×24)
+- [x] `/icons/action/crosshair.svg` (24×24)
+- [x] `/icons/action/disc.svg` (24×24)
+- [x] `/icons/action/divide-circle.svg` (24×24)
+- [x] `/icons/action/divide-square.svg` (24×24)
+- [x] `/icons/action/divide.svg` (24×24)
+- [x] `/icons/action/dollar-sign.svg` (24×24)
+- [x] `/icons/action/download-cloud.svg` (24×24)
+- [x] `/icons/action/dribbble.svg` (24×24)
+- [x] `/icons/action/droplet.svg` (24×24)
+- [x] `/icons/action/edit-2.svg` (24×24)
+- [x] `/icons/action/edit-3.svg` (24×24)
+- [x] `/icons/action/facebook.svg` (24×24)
+- [x] `/icons/action/fast-forward.svg` (24×24)
+- [x] `/icons/action/feather.svg` (24×24)
+- [x] `/icons/action/figma.svg` (24×24)
+- [x] `/icons/action/file-minus.svg` (24×24)
+- [x] `/icons/action/file-plus.svg` (24×24)
+- [x] `/icons/action/file-text.svg` (24×24)
+- [x] `/icons/action/film.svg` (24×24)
+- [x] `/icons/action/folder-minus.svg` (24×24)
+- [x] `/icons/action/folder-plus.svg` (24×24)
 
 ## D135: Icons of GitHub Actions (3 of 5)
 

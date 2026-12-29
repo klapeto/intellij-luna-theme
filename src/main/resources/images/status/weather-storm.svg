@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/applets/weather-storm.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1464" y="-0.1476" width="1.2928" height="1.2952">
+   <feGaussianBlur stdDeviation="0.9226" />
+  </filter>
+  <linearGradient id="back29-back-fill" x1="1" y1="10.5" x2="41" y2="31" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#ccccff" />
+   <stop offset="0.35" stop-color="#9999cc" />
+   <stop offset="1" stop-color="#333366" />
+  </linearGradient>
+  <linearGradient id="back29-dark-fill" x1="1" y1="10.5" x2="41" y2="31" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.3" stop-color="#ccccff" />
+   <stop offset="1" stop-color="#666699" />
+  </linearGradient>
+  <linearGradient id="back29-drop-fill" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#b4e2ff" />
+   <stop offset="0.45" stop-color="#0099ff" />
+   <stop offset="1" stop-color="#0066cc" />
+  </linearGradient>
+  <linearGradient id="back29-bolt-fill" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffff99" />
+   <stop offset="0.45" stop-color="#ffcc00" />
+   <stop offset="1" stop-color="#ff9933" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(5.000,-2.200) scale(0.2300)">
+    <path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" style="fill:#000000;stroke:#000000;stroke-width:3.043;stroke-linejoin:round" />
+   </g>
+  </g>
+  <g>
+   <g transform="translate(0.000,0.270) scale(0.3100)">
+    <path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" style="fill:#000000;stroke:#000000;stroke-width:2.258;stroke-linejoin:round" />
+   </g>
+  </g>
+  <g>
+   <g transform="translate(2.500,13.100) scale(0.5000)">
+    <path d="M 0.6,-3.3 C 0.9,-1.6 2.3,-0.6 2.3,1.1 A 2.3,2.2 0 0 1 -2.3,1.1 C -2.3,-0.6 -0.2,-1.4 0.6,-3.3 Z" style="fill:#000000;stroke:#000000;stroke-width:0.900;stroke-linejoin:round" />
+   </g>
+   <g transform="translate(12.500,13.100) scale(0.5000)">
+    <path d="M 0.6,-3.3 C 0.9,-1.6 2.3,-0.6 2.3,1.1 A 2.3,2.2 0 0 1 -2.3,1.1 C -2.3,-0.6 -0.2,-1.4 0.6,-3.3 Z" style="fill:#000000;stroke:#000000;stroke-width:0.900;stroke-linejoin:round" />
+   </g>
+  </g>
+  <g>
+   <g transform="translate(7.500,10.700) scale(0.4000)">
+    <path d="M 2.5,-10 H -3 L -5.5,0.5 H -1.2 L -3.5,10 L 5.5,-3 H 1.2 Z" style="fill:#000000;stroke:#000000;stroke-width:1.250;stroke-linejoin:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back29-back-cloud">
+   <g transform="translate(5.000,-2.200) scale(0.2300)">
+    <path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" fill="url(#back29-back-fill)" stroke="#333366" stroke-width="3.043" stroke-linejoin="round" />
+   </g>
+  </g>
+  <g id="back29-cloud">
+   <g transform="translate(0.000,0.270) scale(0.3100)">
+    <path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" fill="url(#back29-dark-fill)" stroke="#333366" stroke-width="2.258" stroke-linejoin="round" />
+   </g>
+  </g>
+  <g id="back29-rain">
+   <g transform="translate(2.500,13.100) scale(0.5000)">
+    <path d="M 0.6,-3.3 C 0.9,-1.6 2.3,-0.6 2.3,1.1 A 2.3,2.2 0 0 1 -2.3,1.1 C -2.3,-0.6 -0.2,-1.4 0.6,-3.3 Z" fill="url(#back29-drop-fill)" stroke="#003399" stroke-width="0.900" stroke-linejoin="round" />
+   </g>
+   <g transform="translate(12.500,13.100) scale(0.5000)">
+    <path d="M 0.6,-3.3 C 0.9,-1.6 2.3,-0.6 2.3,1.1 A 2.3,2.2 0 0 1 -2.3,1.1 C -2.3,-0.6 -0.2,-1.4 0.6,-3.3 Z" fill="url(#back29-drop-fill)" stroke="#003399" stroke-width="0.900" stroke-linejoin="round" />
+   </g>
+  </g>
+  <g id="back29-lightning">
+   <g transform="translate(7.500,10.700) scale(0.4000)">
+    <path d="M 2.5,-10 H -3 L -5.5,0.5 H -1.2 L -3.5,10 L 5.5,-3 H 1.2 Z" fill="url(#back29-bolt-fill)" stroke="#996600" stroke-width="1.250" stroke-linejoin="round" />
+   </g>
+  </g>
+ </g>
+</svg>

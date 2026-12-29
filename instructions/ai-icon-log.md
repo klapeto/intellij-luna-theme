@@ -285,6 +285,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D134, icons of GitHub Actions (2 of 5): 31 icons, 39 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D134", a batch
+- **New designs, 22,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apps/codepen`, `codesandbox`, `dribbble`, `facebook`, `network/cloud-off`, `objects/cup`, `feather`, `film`, `actions/symbols/divide`, `divide-circle`, `divide-square`, `actions/file/document-add`, `document-minus`, `actions/folder/folder-minus`, and the eight bent arrows `actions/navigation/turn-*`.
+- **Existing sister icons brought here, 9:** `status/weather-showers`, `weather-showers-scattered`, `weather-snow`, `weather-storm` (there in `applets/`), `objects/credit-card` (there `actions/finance/view-financial-account-credit-card`), `actions/folder/folder-add`, `actions/text/format-currency`, `actions/draw/draw-freehand`, and `devices/disk`, which has no `.16.svg` there and was fitted here from the master.
+- **Choices:** `download-cloud` is the theme's usual download picture, the globe with the green arrow; the sister uses its download icon for `cloud-download` too. `columns` is the window with columns.
+- **Shadows:** outer shadow, but none for the line logos `codepen` and `codesandbox` and the flat sign `format-currency`. Internal shadows as in the sister: black under the signs of `cloud-off` and `folder-minus`, on the page under those of `document-add` and `document-minus`.
+- **Mapped:**
+  - `actions/draw/draw-freehand`: `/icons/action/edit-3.svg`
+  - `actions/edit/edit`: `/icons/action/edit-2.svg`
+  - `actions/file/document-add`: `/icons/action/file-plus.svg`
+  - `actions/file/document-minus`: `/icons/action/file-minus.svg`
+  - `actions/folder/folder-add`: `/icons/action/folder-plus.svg`
+  - `actions/folder/folder-minus`: `/icons/action/folder-minus.svg`
+  - `actions/misc/crosshairs`: `/icons/action/crosshair.svg`
+  - `actions/navigation/turn-down-left`: `/icons/action/corner-down-left.svg`
+  - `actions/navigation/turn-down-right`: `/icons/action/corner-down-right.svg`
+  - `actions/navigation/turn-left-down`: `/icons/action/corner-left-down.svg`
+  - `actions/navigation/turn-left-up`: `/icons/action/corner-left-up.svg`
+  - `actions/navigation/turn-right-down`: `/icons/action/corner-right-down.svg`
+  - `actions/navigation/turn-right-up`: `/icons/action/corner-right-up.svg`
+  - `actions/navigation/turn-up-left`: `/icons/action/corner-up-left.svg`
+  - `actions/navigation/turn-up-right`: `/icons/action/corner-up-right.svg`
+  - `actions/network/download`: `/icons/action/download-cloud.svg`
+  - `actions/photo/raindrop-single`: `/icons/action/droplet.svg`
+  - `actions/player/media-seek-forward`: `/icons/action/fast-forward.svg`
+  - `actions/symbols/divide`: `/icons/action/divide.svg`
+  - `actions/symbols/divide-circle`: `/icons/action/divide-circle.svg`
+  - `actions/symbols/divide-square`: `/icons/action/divide-square.svg`
+  - `actions/text/format-currency`: `/icons/action/dollar-sign.svg`
+  - `actions/window/view-file-columns`: `/icons/action/columns.svg`
+  - `apps/codepen`: `/icons/action/codepen.svg`
+  - `apps/codesandbox`: `/icons/action/codesandbox.svg`
+  - `apps/dribbble`: `/icons/action/dribbble.svg`
+  - `apps/facebook`: `/icons/action/facebook.svg`
+  - `apps/figma`: `/icons/action/figma.svg`
+  - `devices/disk`: `/icons/action/disc.svg`
+  - `mime/document`: `/icons/action/file-text.svg`
+  - `network/cloud-off`: `/icons/action/cloud-off.svg`
+  - `objects/credit-card`: `/icons/action/credit-card.svg`
+  - `objects/cup`: `/icons/action/coffee.svg`
+  - `objects/feather`: `/icons/action/feather.svg`
+  - `objects/film`: `/icons/action/film.svg`
+  - `status/weather-showers`: `/icons/action/cloud-rain.svg`
+  - `status/weather-showers-scattered`: `/icons/action/cloud-drizzle.svg`
+  - `status/weather-snow`: `/icons/action/cloud-snow.svg`
+  - `status/weather-storm`: `/icons/action/cloud-lightning.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 39 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D133, icons of GitHub Actions (1 of 5): 15 icons, 38 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

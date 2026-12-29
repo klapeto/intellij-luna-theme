@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/disk.svg -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="icon-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="icon32-linearGradient55884">
+   <stop style="stop-color:#fffaff;stop-opacity:1" offset="0" id="icon32-stop55880" />
+   <stop style="stop-color:#ffccff;stop-opacity:1" offset="0.5" id="icon32-stop55937" />
+   <stop style="stop-color:#fffaff;stop-opacity:1" offset="1" id="icon32-stop55882" />
+  </linearGradient>
+  <linearGradient id="icon32-linearGradient3025">
+   <stop style="stop-color:#f4f4ff;stop-opacity:1" offset="0" id="icon32-stop3021" />
+   <stop style="stop-color:#ccccff;stop-opacity:1" offset="0.5" id="icon32-stop18581" />
+   <stop style="stop-color:#f4f4ff;stop-opacity:1" offset="1" id="icon32-stop3023" />
+  </linearGradient>
+  <linearGradient xlink:href="#icon32-linearGradient3025" id="icon32-linearGradient3027" x1="-129.4323" y1="84.5" x2="-103.43229" y2="112" gradientUnits="userSpaceOnUse" gradientTransform="translate(-12.567709)" />
+  <linearGradient xlink:href="#icon32-linearGradient55884" id="icon32-linearGradient55886" x1="-123.89017" y1="98.650002" x2="-108.07941" y2="98.650002" gradientUnits="userSpaceOnUse" />
+ </defs>
+ <g id="icon-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#icon-blur)">
+  <g transform="translate(7.5000,7.5000) scale(0.33304,0.33304) translate(-22.5200,-22.5200)">
+   <g transform="translate(-12.567709)">
+    <g transform="matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066)">
+     <path d="M -128.34961,77 A 21.650003,21.650003 0 0 0 -150,98.650391 21.650003,21.650003 0 0 0 -128.34961,120.30078 21.650003,21.650003 0 0 0 -106.69922,98.650391 21.650003,21.650003 0 0 0 -128.34961,77 Z m 0,18.476562 a 3.173094,3.173094 0 0 1 3.17188,3.173829 3.173094,3.173094 0 0 1 -3.17188,3.171879 3.173094,3.173094 0 0 1 -3.17383,-3.171879 3.173094,3.173094 0 0 1 3.17383,-3.173829 z" transform="translate(12.567709)" style="fill:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+     <path d="m -128.34961,77 c -11.95727,-2.14e-4 -21.6506,9.693122 -21.65039,21.650391 -2.1e-4,11.957269 9.69312,21.650599 21.65039,21.650389 11.95727,2.1e-4 21.6506,-9.69312 21.65039,-21.650389 C -106.69901,86.693122 -116.39234,76.999786 -128.34961,77 Z m 0.007,18.281289 c 1.75226,6.71e-4 3.30905,1.636638 3.30865,3.388903 -6.7e-4,1.751498 -1.59285,3.306748 -3.34435,3.307418 -1.75227,4.1e-4 -3.27781,-1.57495 -3.27848,-3.327219 -4e-4,-1.753026 1.56115,-3.369508 3.31418,-3.369102 z" transform="translate(12.567709)" style="fill:none;stroke:#000000;stroke-width:1.50032834;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none;fill-rule:evenodd" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="icon">
+  <g transform="translate(7.5000,7.5000) scale(0.33304,0.33304) translate(-22.5200,-22.5200)">
+   <g transform="translate(-12.567709)" id="icon32-layer1">
+    <g id="icon32-g84489" transform="matrix(1.0044468,0,0,1.0044468,151.36446,-76.589066)">
+     <path id="icon32-circle2983" style="opacity:1;fill:url(#icon32-linearGradient3027);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" d="M -128.34961,77 A 21.650003,21.650003 0 0 0 -150,98.650391 21.650003,21.650003 0 0 0 -128.34961,120.30078 21.650003,21.650003 0 0 0 -106.69922,98.650391 21.650003,21.650003 0 0 0 -128.34961,77 Z m 0,18.476562 a 3.173094,3.173094 0 0 1 3.17188,3.173829 3.173094,3.173094 0 0 1 -3.17188,3.171879 3.173094,3.173094 0 0 1 -3.17383,-3.171879 3.173094,3.173094 0 0 1 3.17383,-3.173829 z" transform="translate(12.567709)" />
+     <path id="icon32-path1609" style="opacity:1;fill:#ccccff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -141.69922,82 c -2.79019,0.521739 -8.5,10.039896 -8.5,17 h 18.73242 a 3.173094,3.173094 0 0 1 -0.0566,-0.349609 3.173094,3.173094 0 0 1 1.67578,-2.75586 z m 16.50195,17 a 3.173094,3.173094 0 0 1 -1.64062,2.4375 L -113.69922,115 c 3.55638,-3.55638 7.5,-11 7,-16 z" transform="translate(12.567709)" />
+     <path id="icon32-path1891" style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" d="m -136.69922,78.5 c -5,2.5 -9.5,7.5 -11.5,11 l 16.79492,8.398438 a 3.173094,3.173094 0 0 1 2.39258,-2.316407 z m 11.38867,21.041016 a 3.173094,3.173094 0 0 1 -2.37109,2.207034 L -118.69922,118 c 4,-1.5 10,-8.5 10.5,-11 z" transform="translate(12.567709)" />
+     <path id="icon32-path959" style="opacity:1;fill:none;fill-rule:evenodd;stroke:#666666;stroke-width:1.50032834;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m -128.34961,77 c -11.95727,-2.14e-4 -21.6506,9.693122 -21.65039,21.650391 -2.1e-4,11.957269 9.69312,21.650599 21.65039,21.650389 11.95727,2.1e-4 21.6506,-9.69312 21.65039,-21.650389 C -106.69901,86.693122 -116.39234,76.999786 -128.34961,77 Z m 0.007,18.281289 c 1.75226,6.71e-4 3.30905,1.636638 3.30865,3.388903 -6.7e-4,1.751498 -1.59285,3.306748 -3.34435,3.307418 -1.75227,4.1e-4 -3.27781,-1.57495 -3.27848,-3.327219 -4e-4,-1.753026 1.56115,-3.369508 3.31418,-3.369102 z" transform="translate(12.567709)" />
+     <circle style="opacity:1;fill:none;fill-rule:evenodd;stroke:url(#icon32-linearGradient55886);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stop-color:#000000" id="icon32-circle2560" cx="-115.78229" cy="98.650002" r="6.8500004" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

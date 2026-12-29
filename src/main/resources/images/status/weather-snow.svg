@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/applets/weather-snow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1342" y="-0.1624" width="1.2685" height="1.3249">
+   <feGaussianBlur stdDeviation="0.8460" />
+  </filter>
+  <linearGradient id="back30-cloud-fill" x1="1" y1="10.5" x2="41" y2="31" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.434" stop-color="#deffff" />
+   <stop offset="1" stop-color="#99ccff" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(-0.100,-2.885) scale(0.3450)">
+    <path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" style="fill:#000000;stroke:#000000;stroke-width:2.029;stroke-linejoin:round" />
+   </g>
+  </g>
+  <g>
+   <path d="M 2.5,10.0 V 13.0 M 1.0,11.5 H 4.0" style="fill:none;stroke:#000000;stroke-width:1" />
+   <path d="M 7.5,10.0 V 13.0 M 6.0,11.5 H 9.0" style="fill:none;stroke:#000000;stroke-width:1" />
+   <path d="M 12.5,10.0 V 13.0 M 11.0,11.5 H 14.0" style="fill:none;stroke:#000000;stroke-width:1" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back30-cloud">
+   <g transform="translate(-0.100,-2.885) scale(0.3450)">
+    <path d="m 7.5,33 c -4,0 -6,-3 -6,-6 0,-3.5 2.5,-6 6,-6.5 0.5,-5.5 4.000106,-9.467456 9,-9.5 4.05321,-0.02638 8.5,3 8.5,8.51694 2.690482,-1.90159 5.30837,-2.076932 7.032264,-1.323807 1.723895,0.753124 3.819199,3.182529 3.141278,5.881999 C 39,22.459783 41.832478,24.264836 42.586771,26.488362 43.341064,28.711888 42.633892,33 37,33 Z" fill="url(#back30-cloud-fill)" stroke="#333366" stroke-width="2.029" stroke-linejoin="round" />
+   </g>
+  </g>
+  <g id="back30-snow">
+   <path d="M 2.5,10.0 V 13.0 M 1.0,11.5 H 4.0" fill="none" stroke="#0083d7" stroke-width="1" />
+   <rect x="2.0" y="11.0" width="1" height="1" fill="#ffffff" />
+   <path d="M 7.5,10.0 V 13.0 M 6.0,11.5 H 9.0" fill="none" stroke="#0083d7" stroke-width="1" />
+   <rect x="7.0" y="11.0" width="1" height="1" fill="#ffffff" />
+   <path d="M 12.5,10.0 V 13.0 M 11.0,11.5 H 14.0" fill="none" stroke="#0083d7" stroke-width="1" />
+   <rect x="12.0" y="11.0" width="1" height="1" fill="#ffffff" />
+  </g>
+ </g>
+</svg>

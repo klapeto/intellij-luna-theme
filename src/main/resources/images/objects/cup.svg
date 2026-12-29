@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/cup.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1360" y="-0.1600" width="1.2719" height="1.3199">
+   <feGaussianBlur stdDeviation="0.8498" />
+  </filter>
+  <linearGradient id="back24-cup8-w" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#99ccff;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.69940,1.69940) translate(-10.4933,-11.1733)">
+    <g>
+     <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#000000;stroke:#000000;stroke-width:0.58844" />
+     <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#000000;stroke-width:0.58844" />
+     <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:#000000;stroke:#000000;stroke-width:0.58844;stroke-linejoin:round" />
+     <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#000000;stroke:#000000;stroke-width:.5" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-cup">
+   <g transform="translate(7.5000,7.5000) scale(1.69940,1.69940) translate(-10.4933,-11.1733)">
+    <g id="back24-cup8-cup">
+     <ellipse cx="10.5" cy="13.5" rx="4.1" ry="1.1" style="fill:#cce6ff;stroke:#003399;stroke-width:0.58844" />
+     <path d="M12.6 9.6 C15.2 9 15 12 12 12" style="fill:none;stroke:#003399;stroke-width:0.58844" />
+     <path d="M7.3 8.7 C7.3 11.6 8 13.4 10.2 13.4 C12.4 13.4 13.1 11.6 13.1 8.7 z" style="fill:url(#back24-cup8-w);stroke:#003399;stroke-width:0.58844;stroke-linejoin:round" />
+     <ellipse cx="10.2" cy="8.7" rx="2.8" ry="1" style="fill:#804000;stroke:#663300;stroke-width:.5" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
