@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/object/object-ungroup.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-25; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9034" />
+  </filter>
+  <linearGradient id="back35-objects-yl" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffff99;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ffcc00;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M10.733 1.533 H1.533 V10.733" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M35.267 1.533 H44.467 V10.733" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M1.533 35.267 V44.467 H10.733" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M44.467 35.267 V44.467 H35.267" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M7.667 7.667 H23.0 V23.0 H7.667 z" style="fill:#000000;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <circle cx="32.2" cy="32.2" r="7.4" style="fill:#000000;stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back35-objects">
+   <g transform="translate(0.150,0.150) scale(0.31957)">
+    <path d="M10.733 1.533 H1.533 V10.733" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M35.267 1.533 H44.467 V10.733" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M1.533 35.267 V44.467 H10.733" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M44.467 35.267 V44.467 H35.267" style="fill:none;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter;stroke-linecap:miter" />
+    <path d="M7.667 7.667 H23.0 V23.0 H7.667 z" style="fill:#99ccff;stroke:#000000;stroke-width:3.036;stroke-linejoin:miter" />
+    <circle cx="32.2" cy="32.2" r="7.4" style="fill:url(#back35-objects-yl);stroke:#000000;stroke-width:3.036" />
+   </g>
+  </g>
+ </g>
+</svg>

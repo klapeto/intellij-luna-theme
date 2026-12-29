@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/bone-broken.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back32-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#f2ead9;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ccba94;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M9.5 .5 C11.5 .5 11.5 2.5 12 3 C13.5 3 14.5 3.5 14.5 5 C14.5 6.8 12.5 7 11.3 6.3 L10 7.5 L7.5 5 L8.7 3.7 C8 2.5 8.2 .5 9.5 .5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.5 14.5 C3.5 14.5 3.5 12.5 3 12 C1.5 12 .5 11.5 .5 10 C.5 8.2 2.5 8 3.7 8.7 L5 7.5 L7.5 10 L6.3 11.3 C7 12.5 6.8 14.5 5.5 14.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back32-art">
+   <path d="M9.5 .5 C11.5 .5 11.5 2.5 12 3 C13.5 3 14.5 3.5 14.5 5 C14.5 6.8 12.5 7 11.3 6.3 L10 7.5 L7.5 5 L8.7 3.7 C8 2.5 8.2 .5 9.5 .5 z" style="fill:url(#back32-a);stroke:#665533;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M5.5 14.5 C3.5 14.5 3.5 12.5 3 12 C1.5 12 .5 11.5 .5 10 C.5 8.2 2.5 8 3.7 8.7 L5 7.5 L7.5 10 L6.3 11.3 C7 12.5 6.8 14.5 5.5 14.5 z" style="fill:url(#back32-a);stroke:#665533;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

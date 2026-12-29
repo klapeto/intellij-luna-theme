@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/tube-mesh.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1482" y="-0.1458" width="1.2965" height="1.2915">
+   <feGaussianBlur stdDeviation="0.9111" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M3.5 .5 H11.5 C15.2 5 15.2 10 11.5 14.5 H3.5 C-.2 10 -.2 5 3.5 .5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back33-art">
+   <path d="M3.5 .5 H11.5 C15.2 5 15.2 10 11.5 14.5 H3.5 C-.2 10 -.2 5 3.5 .5 z" style="fill:#fff2b3;stroke:#b37700;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="1" y="5" width="13" height="1" style="fill:#b37700" />
+   <rect x="1" y="9" width="13" height="1" style="fill:#b37700" />
+  </g>
+ </g>
+</svg>

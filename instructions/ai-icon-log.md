@@ -285,6 +285,92 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D155, Godot node types (17 of 18): 31 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D155", a batch
+- **New designs, 30,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/code/any-badge`
+  - `actions/code/uv-badge`
+  - `actions/code/vector-2`
+  - `actions/code/vector-2i`
+  - `actions/code/vector-3`
+  - `actions/code/vector-3i`
+  - `actions/code/vector-4`
+  - `actions/code/vector-4i`
+  - `actions/draw/color-circles-rgb`
+  - `actions/draw/draw-number-unsigned`
+  - `actions/graphs/crossfade`
+  - `actions/graphs/crossfade-off`
+  - `actions/graphs/graph-node-rgb`
+  - `actions/layout/container-flow-vertical`
+  - `actions/layout/container-play`
+  - `actions/layout/container-rows`
+  - `actions/player/signal-waves-play`
+  - `actions/player/transition-sync-auto`
+  - `actions/selection/corner-nodes-red`
+  - `actions/transform/transpose`
+  - `actions/transform/tween-violet`
+  - `actions/view/eye-focus-blue`
+  - `actions/view/eye-focus-red`
+  - `actions/view/eye-notify-blue`
+  - `actions/view/eye-notify-red`
+  - `actions/window/viewport-image`
+  - `mime/shader-blocks-file`
+  - `objects/bone-broken`
+  - `objects/tube-mesh`
+  - `objects/wheel-red`
+- **Already in the sister:** `actions/object/object-ungroup`.
+- **Choices:** the vector types are badges, violet, magenta and pink for 2, 3 and 4 parts, as in the packed arrays; `Variant` and `Uv` are badges too. `uint` is the round number badge with "+1". Blue is 2D, red is 3D: the eye in a frame is the enabler, the eye with an exclamation mark the notifier. `UseBlendEnable` shows two overlapping fades, `UseBlendDisable` a hard cut. `VideoPlayer` and `VideoStreamPlayer` share one picture. `UndoRedo` shows the undo arrow, as in Godot; `VisualShaderNodeBooleanUniform` the check box of `bool`; `TripleBar` the menu; `VehicleBody3D` the car.
+- **Shadows:** none for `tween-violet`, and none for the lines of `signal-waves-play` and the corners of `eye-focus-*`; their solid parts keep it. Internal shadow under the ball of `shader-blocks-file`, as in the sister.
+- **Mapped:**
+  - `actions/code/any-badge`: `/icons/godot_editor/Variant.svg`
+  - `actions/code/branch`: `/icons/godot_editor/VcsBranches.svg`
+  - `actions/code/uv-badge`: `/icons/godot_editor/Uv.svg`
+  - `actions/code/vector-2`: `/icons/godot_editor/Vector2.svg`
+  - `actions/code/vector-2i`: `/icons/godot_editor/Vector2i.svg`
+  - `actions/code/vector-3`: `/icons/godot_editor/Vector3.svg`
+  - `actions/code/vector-3i`: `/icons/godot_editor/Vector3i.svg`
+  - `actions/code/vector-4`: `/icons/godot_editor/Vector4.svg`
+  - `actions/code/vector-4i`: `/icons/godot_editor/Vector4i.svg`
+  - `actions/draw/color-circles-rgb`: `/icons/godot_editor/VisualShaderNodeColorConstant.svg`
+  - `actions/draw/draw-number-unsigned`: `/icons/godot_editor/uint.svg`
+  - `actions/edit/undo`: `/icons/godot_editor/UndoRedo.svg`
+  - `actions/graphs/crossfade`: `/icons/godot_editor/UseBlendEnable.svg`
+  - `actions/graphs/crossfade-off`: `/icons/godot_editor/UseBlendDisable.svg`
+  - `actions/graphs/graph-node-rgb`: `/icons/godot_editor/VisualShaderNodeColorOp.svg`
+  - `actions/layout/checkbox`: `/icons/godot_editor/VisualShaderNodeBooleanUniform.svg`
+  - `actions/layout/container-flow-vertical`: `/icons/godot_editor/VFlowContainer.svg`
+  - `actions/layout/container-play`: `/icons/godot_editor/VideoPlayer.svg`, `/icons/godot_editor/VideoStreamPlayer.svg`
+  - `actions/layout/container-rows`: `/icons/godot_editor/VBoxContainer.svg`
+  - `actions/layout/panel`: `/icons/godot_editor/Viewport.svg`
+  - `actions/localization/character-set`: `/icons/godot_editor/Translation.svg`
+  - `actions/menu/menu-more`: `/icons/godot_editor/TripleBar.svg`
+  - `actions/network/remove-link`: `/icons/godot_editor/Unlinked.svg`
+  - `actions/object/object-ungroup`: `/icons/godot_editor/Ungroup.svg`
+  - `actions/player/signal-waves-play`: `/icons/godot_editor/VideoStream.svg`
+  - `actions/player/transition-sync`: `/icons/godot_editor/TransitionSyncBig.svg`
+  - `actions/player/transition-sync-auto`: `/icons/godot_editor/TransitionSyncAuto.svg`, `/icons/godot_editor/TransitionSyncAutoBig.svg`
+  - `actions/player/video-symbolic`: `/icons/godot_editor/VideoStreamTheora.svg`
+  - `actions/selection/corner-nodes-red`: `/icons/godot_editor/VisualInstance3D.svg`
+  - `actions/transform/transpose`: `/icons/godot_editor/Transpose.svg`
+  - `actions/transform/tween-violet`: `/icons/godot_editor/Tween.svg`
+  - `actions/view/eye-focus-blue`: `/icons/godot_editor/VisibleOnScreenEnabler2D.svg`
+  - `actions/view/eye-focus-red`: `/icons/godot_editor/VisibleOnScreenEnabler3D.svg`
+  - `actions/view/eye-notify-blue`: `/icons/godot_editor/VisibleOnScreenNotifier2D.svg`
+  - `actions/view/eye-notify-red`: `/icons/godot_editor/VisibleOnScreenNotifier3D.svg`
+  - `actions/window/viewport-image`: `/icons/godot_editor/ViewportTexture.svg`
+  - `actions/zoom/zoom-in`: `/icons/godot_editor/ViewportZoom.svg`
+  - `devices/car`: `/icons/godot_editor/VehicleBody3D.svg`
+  - `mime/shader-blocks-file`: `/icons/godot_editor/VisualShader.svg`
+  - `objects/bone-broken`: `/icons/godot_editor/Unbone.svg`
+  - `objects/speedometer`: `/icons/godot_editor/ViewportSpeed.svg`
+  - `objects/tube-mesh`: `/icons/godot_editor/TubeTrailMesh.svg`
+  - `objects/wheel-red`: `/icons/godot_editor/VehicleWheel3D.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D154, Godot node types (16 of 18): 25 icons, 44 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

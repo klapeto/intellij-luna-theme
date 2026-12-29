@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D154 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D155 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2805 icons for 10782 IDE paths. The number of D designs is an upper limit: many
+Already done: 2836 icons for 10827 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -249,7 +249,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D152 (done) | Godot engine node types (14 of 18) | 45 | 45 |
 | D153 (done) | Godot engine node types (15 of 18) | 45 | 45 |
 | D154 (done) | Godot engine node types (16 of 18) | 44 | 44 |
-| D155 | Godot engine node types (17 of 18) | 45 | 45 |
+| D155 (done) | Godot engine node types (17 of 18) | 45 | 45 |
 | D156 | Godot engine node types (18 of 18) | 48 | 56 |
 | A15 (done) | Known twins (1 of 2) | 0 | 47 |
 | A16 (done) | Known twins (2 of 2) | 0 | 43 |
@@ -6610,51 +6610,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D155: Godot engine node types (17 of 18)
 
-- [ ] `/icons/godot_editor/TransitionSyncAuto.svg`
-- [ ] `/icons/godot_editor/TransitionSyncAutoBig.svg` (20×20)
-- [ ] `/icons/godot_editor/TransitionSyncBig.svg` (20×20)
-- [ ] `/icons/godot_editor/Translation.svg`
-- [ ] `/icons/godot_editor/Transpose.svg`
-- [ ] `/icons/godot_editor/TripleBar.svg`
-- [ ] `/icons/godot_editor/TubeTrailMesh.svg`
-- [ ] `/icons/godot_editor/Tween.svg`
-- [ ] `/icons/godot_editor/uint.svg` (16×12)
-- [ ] `/icons/godot_editor/Unbone.svg`
-- [ ] `/icons/godot_editor/UndoRedo.svg`
-- [ ] `/icons/godot_editor/Ungroup.svg`
-- [ ] `/icons/godot_editor/Unlinked.svg`
-- [ ] `/icons/godot_editor/UseBlendDisable.svg`
-- [ ] `/icons/godot_editor/UseBlendEnable.svg`
-- [ ] `/icons/godot_editor/Uv.svg`
-- [ ] `/icons/godot_editor/Variant.svg` (16×12)
-- [ ] `/icons/godot_editor/VBoxContainer.svg`
-- [ ] `/icons/godot_editor/VcsBranches.svg`
-- [ ] `/icons/godot_editor/Vector2.svg` (16×12)
-- [ ] `/icons/godot_editor/Vector2i.svg` (16×12)
-- [ ] `/icons/godot_editor/Vector3.svg` (16×12)
-- [ ] `/icons/godot_editor/Vector3i.svg` (16×12)
-- [ ] `/icons/godot_editor/Vector4.svg` (16×12)
-- [ ] `/icons/godot_editor/Vector4i.svg` (16×12)
-- [ ] `/icons/godot_editor/VehicleBody3D.svg`
-- [ ] `/icons/godot_editor/VehicleWheel3D.svg`
-- [ ] `/icons/godot_editor/VFlowContainer.svg`
-- [ ] `/icons/godot_editor/VideoPlayer.svg`
-- [ ] `/icons/godot_editor/VideoStream.svg`
-- [ ] `/icons/godot_editor/VideoStreamPlayer.svg`
-- [ ] `/icons/godot_editor/VideoStreamTheora.svg`
-- [ ] `/icons/godot_editor/Viewport.svg`
-- [ ] `/icons/godot_editor/ViewportSpeed.svg`
-- [ ] `/icons/godot_editor/ViewportTexture.svg`
-- [ ] `/icons/godot_editor/ViewportZoom.svg`
-- [ ] `/icons/godot_editor/VisibleOnScreenEnabler2D.svg`
-- [ ] `/icons/godot_editor/VisibleOnScreenEnabler3D.svg`
-- [ ] `/icons/godot_editor/VisibleOnScreenNotifier2D.svg`
-- [ ] `/icons/godot_editor/VisibleOnScreenNotifier3D.svg`
-- [ ] `/icons/godot_editor/VisualInstance3D.svg`
-- [ ] `/icons/godot_editor/VisualShader.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeBooleanUniform.svg`
-- [ ] `/icons/godot_editor/VisualShaderNodeColorConstant.svg` (14×14)
-- [ ] `/icons/godot_editor/VisualShaderNodeColorOp.svg` (14×14)
+- [x] `/icons/godot_editor/TransitionSyncAuto.svg`
+- [x] `/icons/godot_editor/TransitionSyncAutoBig.svg` (20×20)
+- [x] `/icons/godot_editor/TransitionSyncBig.svg` (20×20)
+- [x] `/icons/godot_editor/Translation.svg`
+- [x] `/icons/godot_editor/Transpose.svg`
+- [x] `/icons/godot_editor/TripleBar.svg`
+- [x] `/icons/godot_editor/TubeTrailMesh.svg`
+- [x] `/icons/godot_editor/Tween.svg`
+- [x] `/icons/godot_editor/uint.svg` (16×12)
+- [x] `/icons/godot_editor/Unbone.svg`
+- [x] `/icons/godot_editor/UndoRedo.svg`
+- [x] `/icons/godot_editor/Ungroup.svg`
+- [x] `/icons/godot_editor/Unlinked.svg`
+- [x] `/icons/godot_editor/UseBlendDisable.svg`
+- [x] `/icons/godot_editor/UseBlendEnable.svg`
+- [x] `/icons/godot_editor/Uv.svg`
+- [x] `/icons/godot_editor/Variant.svg` (16×12)
+- [x] `/icons/godot_editor/VBoxContainer.svg`
+- [x] `/icons/godot_editor/VcsBranches.svg`
+- [x] `/icons/godot_editor/Vector2.svg` (16×12)
+- [x] `/icons/godot_editor/Vector2i.svg` (16×12)
+- [x] `/icons/godot_editor/Vector3.svg` (16×12)
+- [x] `/icons/godot_editor/Vector3i.svg` (16×12)
+- [x] `/icons/godot_editor/Vector4.svg` (16×12)
+- [x] `/icons/godot_editor/Vector4i.svg` (16×12)
+- [x] `/icons/godot_editor/VehicleBody3D.svg`
+- [x] `/icons/godot_editor/VehicleWheel3D.svg`
+- [x] `/icons/godot_editor/VFlowContainer.svg`
+- [x] `/icons/godot_editor/VideoPlayer.svg`
+- [x] `/icons/godot_editor/VideoStream.svg`
+- [x] `/icons/godot_editor/VideoStreamPlayer.svg`
+- [x] `/icons/godot_editor/VideoStreamTheora.svg`
+- [x] `/icons/godot_editor/Viewport.svg`
+- [x] `/icons/godot_editor/ViewportSpeed.svg`
+- [x] `/icons/godot_editor/ViewportTexture.svg`
+- [x] `/icons/godot_editor/ViewportZoom.svg`
+- [x] `/icons/godot_editor/VisibleOnScreenEnabler2D.svg`
+- [x] `/icons/godot_editor/VisibleOnScreenEnabler3D.svg`
+- [x] `/icons/godot_editor/VisibleOnScreenNotifier2D.svg`
+- [x] `/icons/godot_editor/VisibleOnScreenNotifier3D.svg`
+- [x] `/icons/godot_editor/VisualInstance3D.svg`
+- [x] `/icons/godot_editor/VisualShader.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeBooleanUniform.svg`
+- [x] `/icons/godot_editor/VisualShaderNodeColorConstant.svg` (14×14)
+- [x] `/icons/godot_editor/VisualShaderNodeColorOp.svg` (14×14)
 
 ## D156: Godot engine node types (18 of 18)
 

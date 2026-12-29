@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/view/eye-focus-blue.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1103" y="-0.2205" width="1.2205" height="1.4410">
+   <feGaussianBlur stdDeviation="0.5513" />
+  </filter>
+  <linearGradient id="front24-eye4-linearGradient1273">
+   <stop style="stop-color:#abd5ff;stop-opacity:1" offset="0" id="front24-eye4-stop1267" />
+   <stop id="front24-eye4-stop1269" offset="0.5" style="stop-color:#cacaff;stop-opacity:1" />
+   <stop style="stop-color:#ffffff;stop-opacity:1" offset="1" id="front24-eye4-stop1271" />
+  </linearGradient>
+  <linearGradient id="front24-eye4-linearGradient1242">
+   <stop id="front24-eye4-stop1238" offset="0" style="stop-color:#9999ff;stop-opacity:1" />
+   <stop id="front24-eye4-stop1240" offset="1" style="stop-color:#333399;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front24-eye4-linearGradient1232">
+   <stop id="front24-eye4-stop1228" offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop id="front24-eye4-stop1230" offset="1" style="stop-color:#5465fd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="translate(312.94178,56.365261)" gradientUnits="userSpaceOnUse" y2="44.046867" x2="-252.34164" y1="128.5479" x1="-119.68574" id="front24-eye4-linearGradient1298" xlink:href="#front24-eye4-linearGradient1273" />
+  <linearGradient gradientTransform="translate(-4.2971419)" gradientUnits="userSpaceOnUse" y2="164.9482" x2="168.00951" y1="102.87228" x1="89.51149" id="front24-eye4-linearGradient1345" xlink:href="#front24-eye4-linearGradient1232" />
+  <linearGradient xlink:href="#front24-eye4-linearGradient1242" id="front24-eye4-linearGradient1139" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.2264564,0,0,1.2264564,-38.761422,-19.815461)" x1="102.2962" y1="95.171394" x2="173.05869" y2="142.0565" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(7.5000,7.5000) scale(0.04978,0.04978) translate(-121.3867,-120.9600)">
+     <g transform="translate(-12.567709)">
+      <g transform="translate(0,-15.01593)">
+       <path d="m 15.798101,136.23701 c 14.49656,-17.65202 61.35576,-57.926466 119.814449,-57.926466 57.27207,0 104.96398,43.360606 116.05349,56.867006 -15.46749,15.74938 -45.89469,56.96005 -114.18044,56.96005 -66.227532,0 -105.627019,-39.70743 -121.687499,-55.90059 z" style="fill:#000000;stroke-width:5;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+       <path d="m 136.51542,193.14058 c -58.458689,0 -105.795739,-39.59502 -120.5913,-57.1635 14.197559,-17.56848 61.534609,-57.163504 119.9933,-57.163504 57.27207,0 104.48613,42.681184 115.87464,57.163504 -10.79051,14.48232 -58.00457,57.1635 -115.27664,57.1635 z" style="fill:none;stroke:#000000;stroke-width:6.0265;stroke-linejoin:round;stroke-linecap:butt;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-corners" class="no-shadow">
+   <rect x="0" y="0" width="4" height="1" style="fill:#0066cc" />
+   <rect x="0" y="1" width="1" height="3" style="fill:#0066cc" />
+   <rect x="11" y="0" width="4" height="1" style="fill:#0066cc" />
+   <rect x="14" y="1" width="1" height="3" style="fill:#0066cc" />
+   <rect x="0" y="14" width="4" height="1" style="fill:#0066cc" />
+   <rect x="0" y="11" width="1" height="3" style="fill:#0066cc" />
+   <rect x="11" y="14" width="4" height="1" style="fill:#0066cc" />
+   <rect x="14" y="11" width="1" height="3" style="fill:#0066cc" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front24-eye">
+   <g transform="translate(7.5000,7.5000) scale(0.04978,0.04978) translate(-121.3867,-120.9600)">
+    <g id="front24-eye4-layer1" transform="translate(-12.567709)">
+     <g id="front24-eye4-g1149" transform="translate(0,-15.01593)">
+      <path style="fill:url(#front24-eye4-linearGradient1298);fill-opacity:1;stroke:none;stroke-width:5;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 15.798101,136.23701 c 14.49656,-17.65202 61.35576,-57.926466 119.814449,-57.926466 57.27207,0 104.96398,43.360606 116.05349,56.867006 -15.46749,15.74938 -45.89469,56.96005 -114.18044,56.96005 -66.227532,0 -105.627019,-39.70743 -121.687499,-55.90059 z" id="front24-eye4-path1183" />
+      <path d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 49.07224,-1.055269 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" style="fill:url(#front24-eye4-linearGradient1345);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" id="front24-eye4-path1133" />
+      <path id="front24-eye4-path1203" style="fill:none;fill-opacity:1;fill-rule:evenodd;stroke:url(#front24-eye4-linearGradient1139);stroke-width:6.0265;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" d="m 185.17194,127.59549 c 0,28.50499 -23.10786,51.61285 -51.61285,51.61285 -28.50499,0 -51.612853,-23.10786 -51.612854,-51.61285 0,-19.22594 10.51219,-35.996635 26.102364,-44.877858 l 2.81422,-1.450838 m 41.36607,-1.250536 4.89195,1.646105 c 16.65654,8.561315 28.0511,25.916547 28.0511,45.933127" />
+      <circle r="25.990171" cy="127.59549" cx="133.5591" id="front24-eye4-path1203-3" style="fill:#212121;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000" />
+      <path style="fill:none;fill-opacity:1;stroke:#7075ad;stroke-width:6.0265;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="m 136.51542,193.14058 c -58.458689,0 -105.795739,-39.59502 -120.5913,-57.1635 14.197559,-17.56848 61.534609,-57.163504 119.9933,-57.163504 57.27207,0 104.48613,42.681184 115.87464,57.163504 -10.79051,14.48232 -58.00457,57.1635 -115.27664,57.1635 z" id="front24-eye4-path1130" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
