@@ -285,6 +285,58 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D132, promotion, surveys, first steps and single icons: 19 icons, 50 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D132", a batch
+- **New designs, 13,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `apps/espressif`, `llvm`, `segger`, `stmicroelectronics`, `actions/edit/search-frame`, `network/node-ring`, `objects/rainbow-cat`, `status/day-night`, `day-night-off`, `weather-clear-off`, `weather-clear-night-off`, `emblems/js-mark`, `kotlin-mark`.
+- **Existing sister icons brought here, 5:** `objects/city` (from `actions/map/city`), `emotes/face-sad`, `face-plain`, `face-crying`, `face-smile-big`.
+- **Drawn here:** `theme/question-badge`, the question mark in the IDE's own 7 × 9 px, because it is laid over a breakpoint; a 16 px icon would cover it. White rim, so that it can be read on red.
+- **Choices:** the light, dark and system theme are a sun, a moon and a half of each; the ones not selected are grey, as in the IDE. The survey faces are the sister's yellow ones.
+- **Shadows:** outer shadow, but none for `js-mark` and `stmicroelectronics` (flat letters), `question-badge` and the frame of `search-frame`. Internal shadow only under the head of `rainbow-cat`.
+- **Mapped:**
+  - `actions/code/brackets`: `/icons/onboarding/aida/value-prop-transform.svg`, `/icons/expui/promo/aiLocalCompletion.svg`
+  - `actions/code/bulb`: `/icons/onboarding/aida/value-prop-suggestions.svg`
+  - `actions/comment/comment-off`: `/diff/hiddenComment@14x14.svg`
+  - `actions/comment/comments`: `/icons/onboarding/aida/value-prop-chat.svg`
+  - `actions/edit/search-frame`: `/icons/expui/promo/aiEnterpriseLicensed.svg`, `/icons/expui/promo/aiLocalLicensed.svg`
+  - `actions/network/disconnect`: `/icons/expui/promo/aiLocalDisconnected.svg`
+  - `actions/player/smiley`: `/expui/survey/satisfied.svg`
+  - `actions/symbols/commit`: `/icons/onboarding/aida/value-prop-commit-message.svg`
+  - `apps/espressif`: `/icons/esp@16x16.svg`, `/icons/esp@24x24.svg`
+  - `apps/intellij-idea`: `/ultimate/ideaUltimatePromo.svg`
+  - `apps/llvm`: `/icons/llvm@16x16.svg`, `/icons/llvm@24x24.svg`
+  - `apps/microsoft`: `/icons/microsoft@16x16.svg`, `/icons/microsoft@24x24.svg`
+  - `apps/mongodb`: `/icons/expui/mongoDB@14x14.svg`
+  - `apps/segger`: `/icons/segger@16x16.svg`, `/icons/segger@24x24.svg`
+  - `apps/stmicroelectronics`: `/icons/STM32@16x16.svg`, `/icons/STM32@24x24.svg`
+  - `devices/glasses-button-1`: `/studio/icons/emulator/glasses/button-1.svg`
+  - `emblems/js-mark`: `/modifiers/js.svg`
+  - `emblems/kotlin-mark`: `/modifiers/kotlin.svg`, `/icons/kotlinLayer.svg`
+  - `emotes/face-crying`: `/expui/survey/veryDissatisfied.svg`
+  - `emotes/face-plain`: `/expui/survey/neutral.svg`
+  - `emotes/face-sad`: `/expui/survey/dissatisfied.svg`
+  - `emotes/face-smile-big`: `/expui/survey/verySatisfied.svg`
+  - `mime/document-plugin`: `/icons/expui/gutter/descriptionFile@14x14.svg`
+  - `network/cloud`: `/icons/expui/promo/aiCloudModels.svg`
+  - `network/globe`: `/icons/expui/promo/aiEnterpriseZdr.svg`
+  - `network/node-ring`: `/icons/expui/promo/aiEnterpriseModels.svg`
+  - `objects/city`: `/icons/expui/promo/aiEnterpriseOrg.svg`
+  - `objects/gift`: `/rider/toolwindows/toolWindowCSharpPromo.svg`, `/rider/expui/toolwindows/toolWindowCSharpPromo.svg`
+  - `objects/lightning`: `/icons/expui/promo/aiCloudFeatures.svg`
+  - `objects/rainbow-cat`: `/icons/mew.svg`
+  - `status/day-night`: `/expui/meetNewUi/systemThemeSelected.svg`
+  - `status/day-night-off`: `/expui/meetNewUi/systemTheme.svg`
+  - `status/security/security-high`: `/icons/expui/promo/aiCloudPrivacy.svg`, `/icons/expui/promo/aiEnterprisePrivacy.svg`, `/icons/expui/promo/aiLocalPrivacy.svg`
+  - `status/weather-clear`: `/expui/meetNewUi/lightThemeSelected.svg`
+  - `status/weather-clear-night`: `/expui/meetNewUi/darkThemeSelected.svg`
+  - `status/weather-clear-night-off`: `/expui/meetNewUi/darkTheme.svg`
+  - `status/weather-clear-off`: `/expui/meetNewUi/lightTheme.svg`
+  - `theme/question-badge`: `/debugger/question_badge.svg`, `/expui/breakpoints/questionBadge.svg`
+- **Deviations:** `js-mark`, `kotlin-mark` and `question-badge` are smaller than 15 px, because they are overlays.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; `question-badge` laid over `breakpoint` at 16 px; drawn with the SVG engine of the installed Rider (except `question-badge`); every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D131, the moving rings of ReSharper's analysis icon: 16 icons, 32 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

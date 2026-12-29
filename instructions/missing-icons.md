@@ -22,11 +22,11 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
-| **D131 and D132**, D131 done: analysis rings, promotion and single icons | 74 | 74 | 82 |
+| **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2196 icons for 9795 IDE paths. The number of D designs is an upper limit: many
+Already done: 2215 icons for 9845 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -226,7 +226,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D129 (done) | Logos of tools, languages and services (7 of 8) | 41 | 64 |
 | D130 (done) | Logos of tools, languages and services (8 of 8) | 58 | 82 |
 | D131 (done) | ReSharper: moving rings of the analysis icon | 32 | 32 |
-| D132 | Promotion, surveys, first steps and single icons | 42 | 50 |
+| D132 (done) | Promotion, surveys, first steps and single icons | 42 | 50 |
 | D133 | Icons of GitHub Actions (1 of 5) | 38 | 38 |
 | D134 | Icons of GitHub Actions (2 of 5) | 39 | 39 |
 | D135 | Icons of GitHub Actions (3 of 5) | 38 | 38 |
@@ -5578,48 +5578,48 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D132: Promotion, surveys, first steps and single icons
 
-- [ ] `/debugger/question_badge.svg` (7×9); also: `/expui/breakpoints/questionBadge.svg`
-- [ ] `/diff/hiddenComment@14x14.svg` (14×14)
-- [ ] `/icons/esp@16x16.svg`; same name: `/icons/esp@24x24.svg`
-- [ ] `/icons/expui/gutter/descriptionFile@14x14.svg` (14×14)
-- [ ] `/icons/llvm@16x16.svg`; same name: `/icons/llvm@24x24.svg`
-- [ ] `/icons/mew.svg`
-- [ ] `/icons/microsoft@16x16.svg`; same name: `/icons/microsoft@24x24.svg`
-- [ ] `/icons/expui/mongoDB@14x14.svg` (14×14)
-- [ ] `/icons/onboarding/aida/value-prop-chat.svg`
-- [ ] `/icons/onboarding/aida/value-prop-commit-message.svg`
-- [ ] `/icons/onboarding/aida/value-prop-suggestions.svg`
-- [ ] `/icons/onboarding/aida/value-prop-transform.svg`
-- [ ] `/icons/expui/promo/aiCloudFeatures.svg`
-- [ ] `/icons/expui/promo/aiCloudModels.svg`
-- [ ] `/icons/expui/promo/aiCloudPrivacy.svg`
-- [ ] `/icons/expui/promo/aiEnterpriseLicensed.svg`
-- [ ] `/icons/expui/promo/aiEnterpriseModels.svg`
-- [ ] `/icons/expui/promo/aiEnterpriseOrg.svg`
-- [ ] `/icons/expui/promo/aiEnterprisePrivacy.svg`
-- [ ] `/icons/expui/promo/aiEnterpriseZdr.svg`
-- [ ] `/icons/expui/promo/aiLocalCompletion.svg`
-- [ ] `/icons/expui/promo/aiLocalDisconnected.svg`
-- [ ] `/icons/expui/promo/aiLocalLicensed.svg`
-- [ ] `/icons/expui/promo/aiLocalPrivacy.svg`
-- [ ] `/icons/segger@16x16.svg`; same name: `/icons/segger@24x24.svg`
-- [ ] `/icons/STM32@16x16.svg`; same name: `/icons/STM32@24x24.svg`
-- [ ] `/expui/meetNewUi/darkTheme.svg`
-- [ ] `/expui/meetNewUi/darkThemeSelected.svg`
-- [ ] `/expui/meetNewUi/lightTheme.svg`
-- [ ] `/expui/meetNewUi/lightThemeSelected.svg`
-- [ ] `/expui/meetNewUi/systemTheme.svg`
-- [ ] `/expui/meetNewUi/systemThemeSelected.svg`
-- [ ] `/rider/toolwindows/toolWindowCSharpPromo.svg`; also: `/rider/expui/toolwindows/toolWindowCSharpPromo.svg`
-- [ ] `/expui/survey/dissatisfied.svg` (20×20)
-- [ ] `/expui/survey/neutral.svg` (20×20)
-- [ ] `/expui/survey/satisfied.svg` (20×20)
-- [ ] `/expui/survey/veryDissatisfied.svg` (20×20)
-- [ ] `/expui/survey/verySatisfied.svg` (20×20)
-- [ ] `/ultimate/ideaUltimatePromo.svg`
-- [ ] `/studio/icons/emulator/glasses/button-1.svg` (other picture; from the A batches)
-- [ ] `/modifiers/js.svg` (overlay; from the A batches)
-- [ ] `/modifiers/kotlin.svg`; also: `/icons/kotlinLayer.svg` (overlay; from the A batches)
+- [x] `/debugger/question_badge.svg` (7×9); also: `/expui/breakpoints/questionBadge.svg`
+- [x] `/diff/hiddenComment@14x14.svg` (14×14)
+- [x] `/icons/esp@16x16.svg`; same name: `/icons/esp@24x24.svg`
+- [x] `/icons/expui/gutter/descriptionFile@14x14.svg` (14×14)
+- [x] `/icons/llvm@16x16.svg`; same name: `/icons/llvm@24x24.svg`
+- [x] `/icons/mew.svg`
+- [x] `/icons/microsoft@16x16.svg`; same name: `/icons/microsoft@24x24.svg`
+- [x] `/icons/expui/mongoDB@14x14.svg` (14×14)
+- [x] `/icons/onboarding/aida/value-prop-chat.svg`
+- [x] `/icons/onboarding/aida/value-prop-commit-message.svg`
+- [x] `/icons/onboarding/aida/value-prop-suggestions.svg`
+- [x] `/icons/onboarding/aida/value-prop-transform.svg`
+- [x] `/icons/expui/promo/aiCloudFeatures.svg`
+- [x] `/icons/expui/promo/aiCloudModels.svg`
+- [x] `/icons/expui/promo/aiCloudPrivacy.svg`
+- [x] `/icons/expui/promo/aiEnterpriseLicensed.svg`
+- [x] `/icons/expui/promo/aiEnterpriseModels.svg`
+- [x] `/icons/expui/promo/aiEnterpriseOrg.svg`
+- [x] `/icons/expui/promo/aiEnterprisePrivacy.svg`
+- [x] `/icons/expui/promo/aiEnterpriseZdr.svg`
+- [x] `/icons/expui/promo/aiLocalCompletion.svg`
+- [x] `/icons/expui/promo/aiLocalDisconnected.svg`
+- [x] `/icons/expui/promo/aiLocalLicensed.svg`
+- [x] `/icons/expui/promo/aiLocalPrivacy.svg`
+- [x] `/icons/segger@16x16.svg`; same name: `/icons/segger@24x24.svg`
+- [x] `/icons/STM32@16x16.svg`; same name: `/icons/STM32@24x24.svg`
+- [x] `/expui/meetNewUi/darkTheme.svg`
+- [x] `/expui/meetNewUi/darkThemeSelected.svg`
+- [x] `/expui/meetNewUi/lightTheme.svg`
+- [x] `/expui/meetNewUi/lightThemeSelected.svg`
+- [x] `/expui/meetNewUi/systemTheme.svg`
+- [x] `/expui/meetNewUi/systemThemeSelected.svg`
+- [x] `/rider/toolwindows/toolWindowCSharpPromo.svg`; also: `/rider/expui/toolwindows/toolWindowCSharpPromo.svg`
+- [x] `/expui/survey/dissatisfied.svg` (20×20)
+- [x] `/expui/survey/neutral.svg` (20×20)
+- [x] `/expui/survey/satisfied.svg` (20×20)
+- [x] `/expui/survey/veryDissatisfied.svg` (20×20)
+- [x] `/expui/survey/verySatisfied.svg` (20×20)
+- [x] `/ultimate/ideaUltimatePromo.svg`
+- [x] `/studio/icons/emulator/glasses/button-1.svg` (other picture; from the A batches)
+- [x] `/modifiers/js.svg` (overlay; from the A batches)
+- [x] `/modifiers/kotlin.svg`; also: `/icons/kotlinLayer.svg` (overlay; from the A batches)
 
 ## D133: Icons of GitHub Actions (1 of 5)
 

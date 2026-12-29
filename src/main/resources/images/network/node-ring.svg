@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/network/node-ring.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1415" y="-0.1530" width="1.2830" height="1.3059">
+   <feGaussianBlur stdDeviation="0.8843" />
+  </filter>
+  <radialGradient id="back9-a" cx=".35" cy=".3" r=".75">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset=".35" stop-color="#80bfff" />
+   <stop offset="1" stop-color="#0055e5" />
+  </radialGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <circle cx="7.5" cy="8.4" r="5.15" style="fill:none;stroke:#000000;stroke-width:1" />
+   <circle cx="7.5" cy="3.25" r="2.6" style="fill:#000000;stroke:#000000;stroke-width:0.80" />
+   <circle cx="11.96003082948986" cy="10.975" r="2.6" style="fill:#000000;stroke:#000000;stroke-width:0.80" />
+   <circle cx="3.0399691705101404" cy="10.975" r="2.6" style="fill:#000000;stroke:#000000;stroke-width:0.80" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back9-nodes">
+   <circle cx="7.5" cy="8.4" r="5.15" style="fill:none;stroke:#003399;stroke-width:1" />
+   <circle cx="7.5" cy="3.25" r="2.6" style="fill:url(#back9-a);stroke:#003399;stroke-width:0.80" />
+   <circle cx="11.96003082948986" cy="10.975" r="2.6" style="fill:url(#back9-a);stroke:#003399;stroke-width:0.80" />
+   <circle cx="3.0399691705101404" cy="10.975" r="2.6" style="fill:url(#back9-a);stroke:#003399;stroke-width:0.80" />
+  </g>
+ </g>
+</svg>

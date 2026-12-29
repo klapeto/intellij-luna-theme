@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/espressif.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back3-a" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#f4a39c;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#e63323;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ac261a;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.235,-2.440) scale(0.15900)">
+     <circle cx="165" cy="160" r="140" style="fill:#000000;stroke:#000000;stroke-width:8.68" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back3-logo">
+   <g transform="scale(0.32609)">
+    <g transform="translate(-3.235,-2.440) scale(0.15900)">
+     <circle cx="165" cy="160" r="140" style="fill:url(#back3-a);stroke:#801408;stroke-width:8.68" />
+     <path d="M94 140 C155 146 190 205 176 268" style="fill:none;stroke:#ffffff;stroke-width:19.0;stroke-linejoin:round;stroke-linecap:round" />
+     <path d="M80 84 C160 84 236 160 236 250" style="fill:none;stroke:#ffffff;stroke-width:19.0;stroke-linejoin:round;stroke-linecap:round" />
+     <circle cx="92" cy="226" r="34" style="fill:#ffffff;stroke:None;stroke-width:0.00" />
+     <circle cx="92" cy="226" r="18" style="fill:#e63323;stroke:None;stroke-width:0.00" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

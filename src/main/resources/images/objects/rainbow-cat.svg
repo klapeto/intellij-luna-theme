@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/rainbow-cat.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1366" y="-0.1591" width="1.2732" height="1.3183">
+   <feGaussianBlur stdDeviation="0.8537" />
+  </filter>
+  <linearGradient id="back10-p" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#ffbadd;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff66b3;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#bf4c86;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 4.699 3 C 4.015 3 3.421 3.412 3.152 4 L 0 4 L 0 5.5 L 0 7 L 0 8.5 L 0 10 L 0 11.5 L 0 13 L 4 13 L 4 14 L 6 14 L 6 13 L 10 13 L 10 14 L 12 14 L 12 12.848 C 12.588 12.579 13 11.985 13 11.301 L 13 4.699 C 13 3.766 12.234 3 11.301 3 L 4.699 3 z " />
+  </clipPath>
+  <linearGradient id="front11-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d1d1d1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#999999;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#737373;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front11-g" x1="0" y1="0" x2="0.6" y2="1">
+   <stop offset="0" style="stop-color:#d1d1d1;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#999999;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#737373;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="0" y="4.0" width="4" height="1.5" style="fill:#000000" />
+    <rect x="0" y="5.5" width="4" height="1.5" style="fill:#000000" />
+    <rect x="0" y="7.0" width="4" height="1.5" style="fill:#000000" />
+    <rect x="0" y="8.5" width="4" height="1.5" style="fill:#000000" />
+    <rect x="0" y="10.0" width="4" height="1.5" style="fill:#000000" />
+    <rect x="0" y="11.5" width="4" height="1.5" style="fill:#000000" />
+    <rect x="4" y="12" width="2" height="2" style="fill:#000000" />
+    <rect x="10" y="12" width="2" height="2" style="fill:#000000" />
+    <rect x="3.5" y="3.5" width="9" height="9" rx="1.2" style="fill:#000000;stroke:#000000;stroke-width:1.00" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M7.5 1.6 L9.3 3.5 H12.7 L14.5 1.6 V7.5 A1 1 0 0 1 13.5 8.5 H8.5 A1 1 0 0 1 7.5 7.5 z" style="fill:#000000;stroke:#000000;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back10-cat">
+   <rect x="0" y="4.0" width="4" height="1.5" style="fill:#ff3300" />
+   <rect x="0" y="5.5" width="4" height="1.5" style="fill:#ff9900" />
+   <rect x="0" y="7.0" width="4" height="1.5" style="fill:#ffee00" />
+   <rect x="0" y="8.5" width="4" height="1.5" style="fill:#33cc33" />
+   <rect x="0" y="10.0" width="4" height="1.5" style="fill:#0099ff" />
+   <rect x="0" y="11.5" width="4" height="1.5" style="fill:#6633cc" />
+   <rect x="4" y="12" width="2" height="2" style="fill:#737373" />
+   <rect x="10" y="12" width="2" height="2" style="fill:#737373" />
+   <rect x="3.5" y="3.5" width="9" height="9" rx="1.2" style="fill:url(#back10-p);stroke:#994d66;stroke-width:1.00" />
+   <rect x="5" y="5" width="1" height="1" style="fill:#cc0066" />
+   <rect x="5" y="9" width="1" height="1" style="fill:#cc0066" />
+   <rect x="8" y="10" width="1" height="1" style="fill:#cc0066" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 7.488 1.152 A 0.45 0.45 0 0 0 7.051 1.6 L 7.051 7.5 C 7.051 8.295 7.705 8.949 8.5 8.949 L 13.5 8.949 C 14.295 8.949 14.949 8.295 14.949 7.5 L 14.949 1.6 A 0.45 0.45 0 0 0 14.174 1.291 L 12.506 3.051 L 9.494 3.051 L 7.826 1.291 A 0.45 0.45 0 0 0 7.488 1.152 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front11-head">
+   <path d="M7.5 1.6 L9.3 3.5 H12.7 L14.5 1.6 V7.5 A1 1 0 0 1 13.5 8.5 H8.5 A1 1 0 0 1 7.5 7.5 z" style="fill:url(#front11-g);stroke:#404040;stroke-width:0.9;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="9" y="5" width="1" height="1.5" style="fill:#000000" />
+   <rect x="12" y="5" width="1" height="1.5" style="fill:#000000" />
+  </g>
+ </g>
+</svg>
