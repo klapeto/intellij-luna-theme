@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/player/play-from-start.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back14-disc12-disc61-linearGradient1478">
+   <stop id="back14-disc12-disc61-stop1474" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="0.69999999" id="back14-disc12-disc61-stop1496" />
+   <stop id="back14-disc12-disc61-stop1476" offset="1" style="stop-color:#ccf4cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back14-disc12-disc61-linearGradient1470">
+   <stop id="back14-disc12-disc61-stop1466" offset="0" style="stop-color:#006600;stop-opacity:1" />
+   <stop id="back14-disc12-disc61-stop1468" offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.7526583,0,0,2.7526583,28.339404,-7.8755353)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="back14-disc12-disc61-linearGradient1492" xlink:href="#back14-disc12-disc61-linearGradient1478" />
+  <linearGradient gradientTransform="translate(-1.0000006)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="back14-disc12-disc61-linearGradient903" xlink:href="#back14-disc12-disc61-linearGradient1470" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="translate(7.5000,7.5000) scale(1.00089,1.00089) translate(-7.4933,-7.4933)">
+    <g>
+     <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+      <g transform="translate(-12.567709)">
+       <g transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" style="stroke-width:0.675495;stroke-dasharray:none">
+        <circle cx="21.238405" cy="8.3293037" r="7.8293033" style="fill:#000000;stroke:#000000;stroke-width:0.810154;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-disc">
+   <g transform="translate(7.5000,7.5000) scale(1.00089,1.00089) translate(-7.4933,-7.4933)">
+    <g id="back14-disc12-disc">
+     <g transform="translate(7.5000,7.5000) scale(0.99911,0.99911) translate(-7.5067,-7.5067)">
+      <g id="back14-disc12-disc61-layer1" transform="translate(-12.567709)">
+       <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" id="back14-disc12-disc61-g909">
+        <circle style="fill:url(#back14-disc12-disc61-linearGradient1492);fill-opacity:1;stroke:url(#back14-disc12-disc61-linearGradient903);stroke-width:0.810154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="back14-disc12-disc61-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="back14-sign">
+   <rect x="4" y="4" width="1" height="7" style="fill:#ffffff" />
+   <rect x="7" y="4" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="9" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="10" width="1" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

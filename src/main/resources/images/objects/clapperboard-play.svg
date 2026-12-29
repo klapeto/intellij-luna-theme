@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/clapperboard-play.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back24-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#666680;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#1a1a26;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 0 0 L 0 4 L 11 4 L 12 4 L 14 4 L 14 2 L 14 1 L 14 0 L 0 0 z M 0 5 L 0 14 L 14 14 L 14 5 L 0 5 z " />
+  </clipPath>
+  <linearGradient id="front25-play8-linearGradient1478">
+   <stop id="front25-play8-stop1474" offset="0" style="stop-color:#009900;stop-opacity:1" />
+   <stop style="stop-color:#66cc33;stop-opacity:1" offset="0.69999999" id="front25-play8-stop1496" />
+   <stop id="front25-play8-stop1476" offset="1" style="stop-color:#ccf4cc;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="front25-play8-linearGradient1470">
+   <stop id="front25-play8-stop1466" offset="0" style="stop-color:#006600;stop-opacity:1" />
+   <stop id="front25-play8-stop1468" offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient gradientTransform="matrix(2.7526583,0,0,2.7526583,28.339404,-7.8755353)" gradientUnits="userSpaceOnUse" y2="3.9215407" x2="-4.1303921" y1="7.7993326" x1="-0.98493528" id="front25-play8-linearGradient1492" xlink:href="#front25-play8-linearGradient1478" />
+  <linearGradient gradientTransform="translate(-1.0000006)" gradientUnits="userSpaceOnUse" y2="1.4135063" x2="18.283899" y1="12.930144" x1="28.650116" id="front25-play8-linearGradient903" xlink:href="#front25-play8-linearGradient1470" />
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <rect x="0.5" y="5.5" width="13" height="8" style="fill:#000000;stroke:#000000;stroke-width:1" />
+    <rect x="0" y="0" width="14" height="4" style="fill:#000000" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <g transform="translate(10.5000,10.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
+     <g transform="translate(-12.567709)">
+      <g transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" style="stroke-width:0.675495;stroke-dasharray:none">
+       <circle cx="21.238405" cy="8.3293037" r="7.8293033" style="fill:#000000;stroke:#000000;stroke-width:0.810154;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:none" />
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back24-board">
+   <rect x="0.5" y="5.5" width="13" height="8" style="fill:url(#back24-a);stroke:#1a1a26;stroke-width:1" />
+   <rect x="0" y="0" width="14" height="4" style="fill:#1a1a26" />
+   <rect x="1" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="2" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="13" y="1" width="1" height="1" style="fill:#ffffff" />
+   <rect x="2" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="2" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="5" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="10" y="3" width="1" height="1" style="fill:#ffffff" />
+   <rect x="11" y="3" width="1" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 21.239 0.095 C 16.696 0.095 13.004 3.787 13.004 8.33 C 13.004 12.872 16.696 16.564 21.239 16.564 C 25.782 16.564 29.473 12.872 29.473 8.33 C 29.473 3.787 25.782 0.095 21.239 0.095 z " transform="translate(-0.5,0.4) translate(10.5000,10.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067) translate(-12.567709) matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front25-play">
+   <g transform="translate(10.5000,10.5000) scale(0.59947,0.59947) translate(-7.5067,-7.5067)">
+    <g id="front25-play8-layer1" transform="translate(-12.567709)">
+     <g style="stroke-width:0.675495;stroke-miterlimit:4;stroke-dasharray:none" transform="matrix(0.91081536,0,0,0.91081536,0.72344331,-0.08645775)" id="front25-play8-g909">
+      <circle style="fill:url(#front25-play8-linearGradient1492);fill-opacity:1;stroke:url(#front25-play8-linearGradient903);stroke-width:0.810154;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" id="front25-play8-path1464" cx="21.238405" cy="8.3293037" r="7.8293033" />
+      <path style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.675495;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" d="M 19.570788,12 V 4.5000001 l 4.496921,4.0000001 z" id="front25-play8-path905" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

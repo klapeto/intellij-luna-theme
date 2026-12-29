@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/bulb-blue.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1737" y="-0.1274" width="1.3475" height="1.2548">
+   <feGaussianBlur stdDeviation="0.7963" />
+  </filter>
+  <linearGradient id="back23-b" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#f7f7fa;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#b3b3c6;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#666680;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back23-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#99ccff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#3399ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#0066cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g transform="scale(0.32609)">
+    <path d="M15.4 30.4 A15.4 15.4 0 1 1 30.6 30.4 V33.4 H15.4 z" style="fill:#000000;stroke:#000000;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="15.4" y="33.6" width="15.2" height="7" rx="1.4" style="fill:#000000;stroke:#000000;stroke-width:2.80" />
+    <rect x="18.6" y="40.8" width="8.8" height="5.1" rx="1.4" style="fill:#000000;stroke-width:0.00" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back23-art">
+   <g transform="scale(0.32609)">
+    <path d="M15.4 30.4 A15.4 15.4 0 1 1 30.6 30.4 V33.4 H15.4 z" style="fill:url(#back23-a);stroke:#003399;stroke-linejoin:round;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round" />
+    <rect x="15.4" y="33.6" width="15.2" height="7" rx="1.4" style="fill:url(#back23-b);stroke:#333344;stroke-width:2.80" />
+    <rect x="18.6" y="40.8" width="8.8" height="5.1" rx="1.4" style="fill:#333344;stroke:none;stroke-width:0.00" />
+    <ellipse cx="17" cy="11" rx="4.4" ry="2.8" transform="rotate(-40 17 11)" style="fill:#ffffff;stroke:none;stroke-width:0.00" />
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/objects/arrow-up-3d-blue.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1538" y="-0.1408" width="1.3076" height="1.2815">
+   <feGaussianBlur stdDeviation="0.8652" />
+  </filter>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M7.5 0.68 L1.3 6.26 L5.02 7.5 L5.02 12.77 L7.5 14.32 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M7.5 0.68 L13.7 6.26 L9.98 7.5 L9.98 12.77 L7.5 14.32 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back22-art">
+   <path d="M7.5 0.68 L1.3 6.26 L5.02 7.5 L5.02 12.77 L7.5 14.32 z" style="fill:#99ccff;stroke:#003399;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <path d="M7.5 0.68 L13.7 6.26 L9.98 7.5 L9.98 12.77 L7.5 14.32 z" style="fill:#3366cc;stroke:#003399;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

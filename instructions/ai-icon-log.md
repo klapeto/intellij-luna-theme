@@ -285,6 +285,89 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D151, Godot node types (13 of 18): 28 icons, 44 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D151", a batch
+- **New designs, 28,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/draw/axes-3d-rotate`
+  - `actions/draw/draw-rectangle-integer`
+  - `actions/draw/image-proxy`
+  - `actions/draw/points-three`
+  - `actions/draw/polygon-cutout-yellow`
+  - `actions/draw/quad-red`
+  - `actions/draw/quad-yellow`
+  - `actions/draw/quad-yellow-cutout`
+  - `actions/draw/ray-blue`
+  - `actions/draw/ray-red`
+  - `actions/layout/popup-menu`
+  - `actions/layout/popup-panel`
+  - `actions/player/play-backward-from-end`
+  - `actions/player/play-from-start`
+  - `actions/player/play-travel`
+  - `actions/selection/proximity-group-red`
+  - `actions/selection/region-center`
+  - `actions/symbols/exclamation-square`
+  - `devices/monitor-play`
+  - `objects/antenna-blue`
+  - `objects/arrow-up-3d-blue`
+  - `objects/bulb-blue`
+  - `objects/clapperboard-play`
+  - `objects/portal-red`
+  - `objects/prism-mesh`
+  - `objects/reflection-red`
+  - `objects/sky-dome-rainbow`
+  - `objects/sun-yellow`
+- **Choices:** blue is 2D, red is 3D, yellow is meshes and occluders, rainbow stripes are materials, as before. `RayCast2D` and `RayShape2D` share the blue arrow. `Rect2` is the plain rectangle, `Rect2i` the one with a whole number. `Quaternion` shows axes with a turning arrow. `Range`, the base of all sliders, shows the slider with ticks. `PolygonPathFinder` shows the dashed frame with a pointer, as Godot does.
+- **Shadows:** no outer shadow for `axes-3d-rotate`, thin line arrows at 16 px. Internal shadow under the play sign of `clapperboard-play` and `monitor-play`, as in the sister.
+- **Mapped:**
+  - `actions/draw/axes-3d-rotate`: `/icons/godot_editor/Quaternion.svg`
+  - `actions/draw/draw-rectangle`: `/icons/godot_editor/Rect2.svg`
+  - `actions/draw/draw-rectangle-integer`: `/icons/godot_editor/Rect2i.svg`
+  - `actions/draw/draw-rectangle-rounded`: `/icons/godot_editor/RectangleShape2D.svg`
+  - `actions/draw/image-proxy`: `/icons/godot_editor/ProxyTexture.svg`
+  - `actions/draw/points-three`: `/icons/godot_editor/PointMesh.svg`
+  - `actions/draw/polygon-concave-blue`: `/icons/godot_editor/Polygon2D.svg`
+  - `actions/draw/polygon-cutout-yellow`: `/icons/godot_editor/PolygonOccluder3D.svg`
+  - `actions/draw/quad-red`: `/icons/godot_editor/Quad.svg`
+  - `actions/draw/quad-yellow`: `/icons/godot_editor/QuadMesh.svg`
+  - `actions/draw/quad-yellow-cutout`: `/icons/godot_editor/QuadOccluder3D.svg`
+  - `actions/draw/ray-blue`: `/icons/godot_editor/RayCast2D.svg`, `/icons/godot_editor/RayShape2D.svg`
+  - `actions/draw/ray-red`: `/icons/godot_editor/RayCast3D.svg`
+  - `actions/layout/container-dashed`: `/icons/godot_editor/ReferenceRect.svg`
+  - `actions/layout/popup-menu`: `/icons/godot_editor/PopupMenu.svg`
+  - `actions/layout/popup-panel`: `/icons/godot_editor/PopupPanel.svg`
+  - `actions/misc/position-blue`: `/icons/godot_editor/Position2D.svg`
+  - `actions/misc/position-red`: `/icons/godot_editor/Position3D.svg`
+  - `actions/navigation/pan-end`: `/icons/godot_editor/RangeSliderRight.svg`
+  - `actions/navigation/pan-start`: `/icons/godot_editor/RangeSliderLeft.svg`
+  - `actions/player/play-backward-from-end`: `/icons/godot_editor/PlayStartBackwards.svg`
+  - `actions/player/play-from-start`: `/icons/godot_editor/PlayStart.svg`
+  - `actions/player/play-travel`: `/icons/godot_editor/PlayTravel.svg`
+  - `actions/refresh/refresh`: `/icons/godot_editor/ReloadSmall.svg`
+  - `actions/selection/proximity-group-red`: `/icons/godot_editor/ProximityGroup3D.svg`
+  - `actions/selection/region-center`: `/icons/godot_editor/RegionEdit.svg`
+  - `actions/selection/select-all`: `/icons/godot_editor/PolygonPathFinder.svg`
+  - `actions/symbols/exclamation-square`: `/icons/godot_editor/Popup.svg`
+  - `devices/monitor-play`: `/icons/godot_editor/PlayRemote.svg`
+  - `mime/image-compressed`: `/icons/godot_editor/PortableCompressedTexture2D.svg`
+  - `objects/antenna-blue`: `/icons/godot_editor/RemoteTransform2D.svg`
+  - `objects/arrow-up-3d-blue`: `/icons/godot_editor/RayShape3D.svg`
+  - `objects/bulb-blue`: `/icons/godot_editor/PointLight2D.svg`
+  - `objects/clapperboard-play`: `/icons/godot_editor/PlayScene.svg`
+  - `objects/die`: `/icons/godot_editor/RandomNumberGenerator.svg`
+  - `objects/lightning`: `/icons/godot_editor/Rayito.svg`
+  - `objects/plugin-gear`: `/icons/godot_editor/PluginScript.svg`
+  - `objects/portal-red`: `/icons/godot_editor/Portal.svg`
+  - `objects/prism-mesh`: `/icons/godot_editor/PrismMesh.svg`
+  - `objects/reflection-red`: `/icons/godot_editor/ReflectionProbe.svg`
+  - `objects/sky-dome-rainbow`: `/icons/godot_editor/ProceduralSkyMaterial.svg`
+  - `objects/slider-ticks`: `/icons/godot_editor/Range.svg`
+  - `objects/sun-yellow`: `/icons/godot_editor/PreviewSun.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 44 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D150, Godot node types (12 of 18): 33 icons, 46 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
