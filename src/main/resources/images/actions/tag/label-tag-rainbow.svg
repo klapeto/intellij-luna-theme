@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/actions/tag/label-tag-rainbow.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1372" y="-0.1583" width="1.2744" height="1.3166">
+   <feGaussianBlur stdDeviation="0.8575" />
+  </filter>
+  <linearGradient id="back4-a" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" style="stop-color:#ccffcc;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#66cc33;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#009900;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 5.5 2 A 0.5 0.5 0 0 0 5.146 2.146 L 0.146 7.146 A 0.5 0.5 0 0 0 0.146 7.854 L 5.146 12.854 A 0.5 0.5 0 0 0 5.5 13 L 14.5 13 A 0.5 0.5 0 0 0 15 12.5 L 15 2.5 A 0.5 0.5 0 0 0 14.5 2 L 5.5 2 z " />
+  </clipPath>
+  <linearGradient id="front5-v" gradientUnits="userSpaceOnUse" x1="0" y1="6.00" x2="0" y2="14.50">
+   <stop offset="0.0000" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ff3300" />
+   <stop offset="0.1429" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#ffcc00" />
+   <stop offset="0.2857" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#66cc33" />
+   <stop offset="0.4286" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#33cccc" />
+   <stop offset="0.5714" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#3399ff" />
+   <stop offset="0.7143" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#9966ff" />
+   <stop offset="0.8571" stop-color="#ff6699" />
+   <stop offset="1.0000" stop-color="#ff6699" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <path d="M.5 7.5 L5.5 2.5 H14.5 V12.5 H5.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M10.5 5.5 C11 7.5 14.5 9 14.5 11.3 C14.5 13.3 12.8 14.5 10.5 14.5 C8.2 14.5 6.5 13.3 6.5 11.3 C6.5 9 10 7.5 10.5 5.5 z" style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back4-tag">
+   <path d="M.5 7.5 L5.5 2.5 H14.5 V12.5 H5.5 z" style="fill:url(#back4-a);stroke:#006600;stroke-linejoin:round;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+   <rect x="4" y="7" width="2" height="1" style="fill:#ffffff" />
+   <rect x="4" y="8" width="2" height="1" style="fill:#ffffff" />
+   <rect x="8" y="5" width="5" height="1" style="fill:#ffffff" />
+   <rect x="8" y="8" width="5" height="1" style="fill:#ffffff" />
+   <rect x="8" y="10" width="3" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 10.5 5 A 0.5 0.5 0 0 0 10.016 5.379 C 9.825 6.141 8.913 7.005 7.963 7.93 C 7.013 8.855 6 9.897 6 11.301 C 6 12.442 6.51 13.41 7.332 14.045 C 8.154 14.679 9.263 15 10.5 15 C 11.737 15 12.846 14.679 13.668 14.045 C 14.49 13.41 15 12.442 15 11.301 C 15 9.897 13.987 8.855 13.037 7.93 C 12.087 7.005 11.175 6.141 10.984 5.379 A 0.5 0.5 0 0 0 10.5 5 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front5-drop">
+   <path d="M10.5 5.5 C11 7.5 14.5 9 14.5 11.3 C14.5 13.3 12.8 14.5 10.5 14.5 C8.2 14.5 6.5 13.3 6.5 11.3 C6.5 9 10 7.5 10.5 5.5 z" style="fill:url(#front5-v);stroke:#330066;stroke-width:1;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+ </g>
+</svg>

@@ -23,10 +23,10 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
 | **D121 to D130**, done: logos | 424 | 424 | 617 |
 | **D131 and D132**, done: analysis rings, promotion and single icons | 74 | 74 | 82 |
-| **D133 to D156**, D133 to D146 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
+| **D133 to D156**, D133 to D147 done: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 2553 icons for 10422 IDE paths. The number of D designs is an upper limit: many
+Already done: 2589 icons for 10467 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -241,7 +241,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D144 (done) | Godot engine node types (6 of 18) | 44 | 45 |
 | D145 (done) | Godot engine node types (7 of 18) | 45 | 45 |
 | D146 (done) | Godot engine node types (8 of 18) | 44 | 46 |
-| D147 | Godot engine node types (9 of 18) | 45 | 45 |
+| D147 (done) | Godot engine node types (9 of 18) | 45 | 45 |
 | D148 | Godot engine node types (10 of 18) | 45 | 46 |
 | D149 | Godot engine node types (11 of 18) | 44 | 45 |
 | D150 | Godot engine node types (12 of 18) | 45 | 46 |
@@ -6229,51 +6229,51 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D147: Godot engine node types (9 of 18)
 
-- [ ] `/icons/godot_editor/IOSDeviceWireless.svg`
-- [ ] `/icons/godot_editor/IOSSimulator.svg`
-- [ ] `/icons/godot_editor/ItemList.svg`
-- [ ] `/icons/godot_editor/JoyAxis.svg`
-- [ ] `/icons/godot_editor/JoyButton.svg`
-- [ ] `/icons/godot_editor/Joypad.svg`
-- [ ] `/icons/godot_editor/KeyAnimation.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyAudio.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyBezier.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyBezierHandle.svg` (8×8)
-- [ ] `/icons/godot_editor/KeyBezierPoint.svg` (8×8)
-- [ ] `/icons/godot_editor/KeyBezierSelected.svg` (8×8)
-- [ ] `/icons/godot_editor/KeyBlendShape.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyboardError.svg`
-- [ ] `/icons/godot_editor/KeyboardLabel.svg`
-- [ ] `/icons/godot_editor/KeyboardPhysical.svg`
-- [ ] `/icons/godot_editor/KeyCall.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyEasedSelected.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyHover.svg` (8×8)
-- [ ] `/icons/godot_editor/KeyInvalid.svg` (8×8)
-- [ ] `/icons/godot_editor/KeyNext.svg`
-- [ ] `/icons/godot_editor/KeyPosition.svg`
-- [ ] `/icons/godot_editor/KeyRotation.svg`
-- [ ] `/icons/godot_editor/KeyScale.svg`
-- [ ] `/icons/godot_editor/KeySelected.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyTrackBlendShape.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyTrackPosition.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyTrackRotation.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyTrackScale.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyValue.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyValueEased.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyXform.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyXPosition.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyXRotation.svg` (10×10)
-- [ ] `/icons/godot_editor/KeyXScale.svg` (10×10)
-- [ ] `/icons/godot_editor/Label.svg`
-- [ ] `/icons/godot_editor/Label3D.svg`
-- [ ] `/icons/godot_editor/LabelSettings.svg`
-- [ ] `/icons/godot_editor/LightmapGI.svg`
-- [ ] `/icons/godot_editor/LightmapGIData.svg`
-- [ ] `/icons/godot_editor/LightmapProbe.svg`
-- [ ] `/icons/godot_editor/LightOccluder2D.svg`
-- [ ] `/icons/godot_editor/Line2D.svg`
-- [ ] `/icons/godot_editor/LineEdit.svg`
-- [ ] `/icons/godot_editor/LineShape2D.svg`
+- [x] `/icons/godot_editor/IOSDeviceWireless.svg`
+- [x] `/icons/godot_editor/IOSSimulator.svg`
+- [x] `/icons/godot_editor/ItemList.svg`
+- [x] `/icons/godot_editor/JoyAxis.svg`
+- [x] `/icons/godot_editor/JoyButton.svg`
+- [x] `/icons/godot_editor/Joypad.svg`
+- [x] `/icons/godot_editor/KeyAnimation.svg` (10×10)
+- [x] `/icons/godot_editor/KeyAudio.svg` (10×10)
+- [x] `/icons/godot_editor/KeyBezier.svg` (10×10)
+- [x] `/icons/godot_editor/KeyBezierHandle.svg` (8×8)
+- [x] `/icons/godot_editor/KeyBezierPoint.svg` (8×8)
+- [x] `/icons/godot_editor/KeyBezierSelected.svg` (8×8)
+- [x] `/icons/godot_editor/KeyBlendShape.svg` (10×10)
+- [x] `/icons/godot_editor/KeyboardError.svg`
+- [x] `/icons/godot_editor/KeyboardLabel.svg`
+- [x] `/icons/godot_editor/KeyboardPhysical.svg`
+- [x] `/icons/godot_editor/KeyCall.svg` (10×10)
+- [x] `/icons/godot_editor/KeyEasedSelected.svg` (10×10)
+- [x] `/icons/godot_editor/KeyHover.svg` (8×8)
+- [x] `/icons/godot_editor/KeyInvalid.svg` (8×8)
+- [x] `/icons/godot_editor/KeyNext.svg`
+- [x] `/icons/godot_editor/KeyPosition.svg`
+- [x] `/icons/godot_editor/KeyRotation.svg`
+- [x] `/icons/godot_editor/KeyScale.svg`
+- [x] `/icons/godot_editor/KeySelected.svg` (10×10)
+- [x] `/icons/godot_editor/KeyTrackBlendShape.svg` (10×10)
+- [x] `/icons/godot_editor/KeyTrackPosition.svg` (10×10)
+- [x] `/icons/godot_editor/KeyTrackRotation.svg` (10×10)
+- [x] `/icons/godot_editor/KeyTrackScale.svg` (10×10)
+- [x] `/icons/godot_editor/KeyValue.svg` (10×10)
+- [x] `/icons/godot_editor/KeyValueEased.svg` (10×10)
+- [x] `/icons/godot_editor/KeyXform.svg` (10×10)
+- [x] `/icons/godot_editor/KeyXPosition.svg` (10×10)
+- [x] `/icons/godot_editor/KeyXRotation.svg` (10×10)
+- [x] `/icons/godot_editor/KeyXScale.svg` (10×10)
+- [x] `/icons/godot_editor/Label.svg`
+- [x] `/icons/godot_editor/Label3D.svg`
+- [x] `/icons/godot_editor/LabelSettings.svg`
+- [x] `/icons/godot_editor/LightmapGI.svg`
+- [x] `/icons/godot_editor/LightmapGIData.svg`
+- [x] `/icons/godot_editor/LightmapProbe.svg`
+- [x] `/icons/godot_editor/LightOccluder2D.svg`
+- [x] `/icons/godot_editor/Line2D.svg`
+- [x] `/icons/godot_editor/LineEdit.svg`
+- [x] `/icons/godot_editor/LineShape2D.svg`
 
 ## D148: Godot engine node types (10 of 18)
 

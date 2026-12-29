@@ -285,6 +285,96 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D147, Godot node types (9 of 18): 36 icons, 45 mappings — new, port, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D147", a batch
+- **New designs, 36,** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`:
+  - `actions/draw/line-endless-blue`
+  - `actions/draw/polyline-blue`
+  - `actions/tag/label-tag-green`
+  - `actions/tag/label-tag-rainbow`
+  - `actions/tag/label-tag-red`
+  - `actions/text/text-input`
+  - `actions/transform/track-blend`
+  - `actions/transform/track-position`
+  - `actions/transform/track-rotation`
+  - `actions/transform/track-scale`
+  - `devices/game-pad-buttons`
+  - `devices/game-pad-cross`
+  - `devices/phone-apple-iphone-wireless`
+  - `objects/bulb-half-blue`
+  - `objects/diamond-blue`
+  - `objects/diamond-gold`
+  - `objects/diamond-green`
+  - `objects/diamond-grey`
+  - `objects/diamond-move`
+  - `objects/diamond-orange`
+  - `objects/diamond-pink`
+  - `objects/diamond-rotate`
+  - `objects/diamond-scale`
+  - `objects/diamond-selected`
+  - `objects/diamond-teal`
+  - `objects/diamond-white`
+  - `objects/diamond-yellow`
+  - `objects/key-a`
+  - `objects/key-add`
+  - `objects/key-arabic`
+  - `objects/key-question`
+  - `objects/light-probe-red`
+  - `objects/oven-pixels`
+  - `objects/oven-red`
+  - `objects/square-rounded-grey`
+  - `objects/square-rounded-selected`
+- **Choices:** the keys of an animation track are diamonds in the colours of Godot's own; the same four colours mark position (orange), rotation (pink), scale (gold) and blend shape (teal) in the `track-*` signs. Green label tag for 2D, red for 3D. `IOSSimulator` shows the cellphone on a monitor that the theme has already.
+- **Shadows:** none for the flat signs `track-*` and the lines `polyline-blue`, `line-endless-blue`; none for the waves of `phone-apple-iphone-wireless` and the small signs of `diamond-move`, `diamond-rotate`, `diamond-scale`, only for the object beside them. Internal shadow under the plus of `key-add` and the drop of `label-tag-rainbow`, as in the sister.
+- **Mapped:**
+  - `actions/draw/line-endless-blue`: `/icons/godot_editor/LineShape2D.svg`
+  - `actions/draw/polyline-blue`: `/icons/godot_editor/Line2D.svg`
+  - `actions/path/node-diamond`: `/icons/godot_editor/KeyBezierHandle.svg`
+  - `actions/symbols/remove`: `/icons/godot_editor/KeyInvalid.svg`
+  - `actions/tag/label-tag-green`: `/icons/godot_editor/Label.svg`
+  - `actions/tag/label-tag-rainbow`: `/icons/godot_editor/LabelSettings.svg`
+  - `actions/tag/label-tag-red`: `/icons/godot_editor/Label3D.svg`
+  - `actions/text/text-input`: `/icons/godot_editor/LineEdit.svg`
+  - `actions/transform/track-blend`: `/icons/godot_editor/KeyTrackBlendShape.svg`
+  - `actions/transform/track-position`: `/icons/godot_editor/KeyTrackPosition.svg`
+  - `actions/transform/track-rotation`: `/icons/godot_editor/KeyTrackRotation.svg`
+  - `actions/transform/track-scale`: `/icons/godot_editor/KeyTrackScale.svg`
+  - `actions/window/view-list-icons`: `/icons/godot_editor/ItemList.svg`
+  - `devices/game-controller`: `/icons/godot_editor/Joypad.svg`
+  - `devices/game-pad-buttons`: `/icons/godot_editor/JoyButton.svg`
+  - `devices/game-pad-cross`: `/icons/godot_editor/JoyAxis.svg`
+  - `devices/phone-apple-iphone-wireless`: `/icons/godot_editor/IOSDeviceWireless.svg`
+  - `devices/virtual-cellphone`: `/icons/godot_editor/IOSSimulator.svg`
+  - `objects/bulb-half-blue`: `/icons/godot_editor/LightOccluder2D.svg`
+  - `objects/diamond`: `/icons/godot_editor/KeyAnimation.svg`
+  - `objects/diamond-blue`: `/icons/godot_editor/KeyBezier.svg`
+  - `objects/diamond-gold`: `/icons/godot_editor/KeyXScale.svg`
+  - `objects/diamond-green`: `/icons/godot_editor/KeyCall.svg`
+  - `objects/diamond-grey`: `/icons/godot_editor/KeyBezierPoint.svg`, `/icons/godot_editor/KeyValue.svg`
+  - `objects/diamond-move`: `/icons/godot_editor/KeyPosition.svg`
+  - `objects/diamond-orange`: `/icons/godot_editor/KeyXform.svg`, `/icons/godot_editor/KeyXPosition.svg`
+  - `objects/diamond-pink`: `/icons/godot_editor/KeyXRotation.svg`
+  - `objects/diamond-rotate`: `/icons/godot_editor/KeyRotation.svg`
+  - `objects/diamond-scale`: `/icons/godot_editor/KeyScale.svg`
+  - `objects/diamond-selected`: `/icons/godot_editor/KeyBezierSelected.svg`, `/icons/godot_editor/KeySelected.svg`
+  - `objects/diamond-teal`: `/icons/godot_editor/KeyBlendShape.svg`
+  - `objects/diamond-white`: `/icons/godot_editor/KeyHover.svg`
+  - `objects/diamond-yellow`: `/icons/godot_editor/KeyAudio.svg`
+  - `objects/key-a`: `/icons/godot_editor/KeyboardPhysical.svg`
+  - `objects/key-add`: `/icons/godot_editor/KeyNext.svg`
+  - `objects/key-arabic`: `/icons/godot_editor/KeyboardLabel.svg`
+  - `objects/key-question`: `/icons/godot_editor/KeyboardError.svg`
+  - `objects/light-probe-red`: `/icons/godot_editor/LightmapProbe.svg`
+  - `objects/oven-pixels`: `/icons/godot_editor/LightmapGIData.svg`
+  - `objects/oven-red`: `/icons/godot_editor/LightmapGI.svg`
+  - `objects/square-rounded-grey`: `/icons/godot_editor/KeyValueEased.svg`
+  - `objects/square-rounded-selected`: `/icons/godot_editor/KeyEasedSelected.svg`
+- **Deviations:** none.
+- **Verification:** the sister's `check-icon.py`: 0 errors; compared with the sister's drawings at 16 px; drawn with the SVG engine of the installed Rider; all 45 mapped pictures looked at beside their names; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** pending manual review by the maintainer.
+
 ### 2026-12-29 — D146, Godot node types (8 of 18): 31 icons, 46 mappings — new, port, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

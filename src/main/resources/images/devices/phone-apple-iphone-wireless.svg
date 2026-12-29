@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/devices/phone-apple-iphone-wireless.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1960" y="-0.1176" width="1.3920" height="1.2352">
+   <feGaussianBlur stdDeviation="0.7350" />
+  </filter>
+  <linearGradient id="front15-phone12-silver" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#ffffff" />
+   <stop offset="0.5" stop-color="#eeeeee" />
+   <stop offset="1" stop-color="#aaaabb" />
+  </linearGradient>
+  <linearGradient id="front15-phone12-dark" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#777777" />
+   <stop offset="0.5" stop-color="#444444" />
+   <stop offset="1" stop-color="#212121" />
+  </linearGradient>
+  <linearGradient id="front15-phone12-darks" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#cccccc" />
+   <stop offset="1" stop-color="#666666" />
+  </linearGradient>
+  <linearGradient id="front15-phone12-screen" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0.4" y2="1">
+   <stop offset="0" stop-color="#ccffff" />
+   <stop offset="0.45" stop-color="#2da8ff" />
+   <stop offset="1" stop-color="#0066cc" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <g transform="translate(10.5054,7.5000) scale(1.00626,1.00626) translate(-7.5067,-7.5067)">
+     <g transform="matrix(0.97700,0,0,0.97700,0.2132,0.3150) matrix(0.32609,0,0,0.32609,0,0)">
+      <path d="M 9.80,4.24 Q 9.80,0.64 13.40,0.54 L 29.84,0.11 Q 33.44,0.01 34.72,0.57 L 34.72,0.57 Q 36.00,1.13 36.00,4.73 L 36.00,36.87 Q 36.00,40.47 32.48,41.23 L 16.52,44.65 Q 13.00,45.40 11.40,44.44 L 11.40,44.44 Q 9.80,43.48 9.80,39.88 Z" style="fill:#000000;stroke:#000000;stroke-width:1.840;stroke-linejoin:round;stroke-linecap:round" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back14-waves" class="no-shadow">
+   <rect x="2" y="3" width="1" height="1" style="fill:#0066cc" />
+   <rect x="1" y="4" width="1" height="1" style="fill:#0066cc" />
+   <rect x="0" y="5" width="1" height="1" style="fill:#0066cc" />
+   <rect x="3" y="5" width="1" height="1" style="fill:#0066cc" />
+   <rect x="0" y="6" width="1" height="1" style="fill:#0066cc" />
+   <rect x="2" y="6" width="1" height="1" style="fill:#0066cc" />
+   <rect x="0" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="2" y="7" width="1" height="1" style="fill:#0066cc" />
+   <rect x="0" y="8" width="1" height="1" style="fill:#0066cc" />
+   <rect x="2" y="8" width="1" height="1" style="fill:#0066cc" />
+   <rect x="0" y="9" width="1" height="1" style="fill:#0066cc" />
+   <rect x="3" y="9" width="1" height="1" style="fill:#0066cc" />
+   <rect x="1" y="10" width="1" height="1" style="fill:#0066cc" />
+   <rect x="2" y="11" width="1" height="1" style="fill:#0066cc" />
+  </g>
+ </g>
+ <g id="front">
+  <g id="front15-phone">
+   <g transform="translate(10.5054,7.5000) scale(1.00626,1.00626) translate(-7.5067,-7.5067)">
+    <g id="front15-phone12-phone" transform="matrix(0.97700,0,0,0.97700,0.2132,0.3150) matrix(0.32609,0,0,0.32609,0,0)">
+     <path d="M 9.80,4.24 Q 9.80,0.64 13.40,0.54 L 29.84,0.11 Q 33.44,0.01 34.72,0.57 L 34.72,0.57 Q 36.00,1.13 36.00,4.73 L 36.00,36.87 Q 36.00,40.47 32.48,41.23 L 16.52,44.65 Q 13.00,45.40 11.40,44.44 L 11.40,44.44 Q 9.80,43.48 9.80,39.88 Z" fill="url(#front15-phone12-silver)" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+     <path d="M 9.80,3.34 Q 9.80,0.64 11.40,1.12 L 13.00,1.60 L 13.00,43.60 Q 13.00,45.40 11.46,44.47 L 11.40,44.44 Q 9.80,43.48 9.80,40.78 Z" fill="url(#front15-phone12-darks)" />
+     <path d="M 13.00,4.75 Q 13.00,1.60 16.15,1.54 L 32.85,1.20 Q 36.00,1.13 36.00,4.28 L 36.00,37.32 Q 36.00,40.47 32.92,41.13 L 16.08,44.74 Q 13.00,45.40 13.00,42.25 Z" fill="url(#front15-phone12-dark)" />
+     <path d="M 13.00,40.90 L 13.00,2.10" fill="none" stroke="#ffffff" stroke-width="1.288" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7" />
+     <path d="M 9.80,4.24 Q 9.80,0.64 13.40,0.54 L 29.84,0.11 Q 33.44,0.01 34.72,0.57 L 34.72,0.57 Q 36.00,1.13 36.00,4.73 L 36.00,36.87 Q 36.00,40.47 32.48,41.23 L 16.52,44.65 Q 13.00,45.40 11.40,44.44 L 11.40,44.44 Q 9.80,43.48 9.80,39.88 Z" fill="none" stroke="#212121" stroke-width="1.840" stroke-linejoin="round" stroke-linecap="round" />
+     <path d="M 14.84,6.52 Q 14.84,3.52 17.84,3.43 L 31.16,3.04 Q 34.16,2.96 34.16,5.96 L 34.16,36.08 Q 34.16,39.08 31.22,39.69 L 17.78,42.45 Q 14.84,43.05 14.84,40.05 Z" fill="url(#front15-phone12-screen)" />
+     <path d="M 17.60,8.97 Q 17.60,8.37 18.20,8.34 L 22.52,8.12 Q 23.12,8.09 23.12,8.69 L 23.12,12.51 Q 23.12,13.11 22.52,13.15 L 18.20,13.48 Q 17.60,13.52 17.60,12.92 Z" fill="#ffcc00" />
+     <path d="M 25.88,8.55 Q 25.88,7.95 26.48,7.92 L 30.80,7.69 Q 31.40,7.66 31.40,8.26 L 31.40,11.89 Q 31.40,12.49 30.80,12.54 L 26.48,12.86 Q 25.88,12.90 25.88,12.30 Z" fill="#ffffff" />
+     <path d="M 17.60,17.55 Q 17.60,16.95 18.20,16.90 L 22.52,16.51 Q 23.12,16.46 23.12,17.06 L 23.12,20.88 Q 23.12,21.48 22.52,21.54 L 18.20,22.03 Q 17.60,22.10 17.60,21.50 Z" fill="#ffffff" />
+     <path d="M 25.88,16.81 Q 25.88,16.21 26.48,16.15 L 30.80,15.76 Q 31.40,15.71 31.40,16.31 L 31.40,19.94 Q 31.40,20.54 30.80,20.61 L 26.48,21.10 Q 25.88,21.16 25.88,20.56 Z" fill="#ffcc00" />
+     <path d="M 17.60,26.14 Q 17.60,25.54 18.20,25.46 L 22.52,24.90 Q 23.12,24.82 23.12,25.42 L 23.12,29.24 Q 23.12,29.84 22.53,29.93 L 18.19,30.59 Q 17.60,30.68 17.60,30.08 Z" fill="#ffcc00" />
+     <path d="M 25.88,25.07 Q 25.88,24.47 26.48,24.39 L 30.80,23.83 Q 31.40,23.76 31.40,24.36 L 31.40,27.98 Q 31.40,28.58 30.81,28.67 L 26.47,29.33 Q 25.88,29.42 25.88,28.82 Z" fill="#ffffff" />
+     <path d="M 16.68,36.59 Q 16.68,35.99 17.27,35.89 L 31.73,33.35 Q 32.32,33.25 32.32,33.85 L 32.32,36.66 Q 32.32,37.26 31.73,37.37 L 17.27,40.19 Q 16.68,40.30 16.68,39.70 Z" fill="#deffff" />
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
