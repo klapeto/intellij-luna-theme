@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/jetbrains-client.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back2-j" x1="0" y1="1" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#ffb03a;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#ff4d1a;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#ff0a5c;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d400e6;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back2-t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <filter id="front-lift" x="-.2" y="-.2" width="1.4" height="1.4">
+   <feGaussianBlur stdDeviation="0.25" />
+  </filter>
+  <clipPath id="front-on">
+   <path d="M 7.801 0 C 6.73 0 5.784 0.392 5.027 1.148 L 3.176 3 L 2 3 L 2 4.176 L 1.148 5.027 C 0.392 5.784 0 6.73 0 7.801 L 0 13.199 C 0 13.749 0.142 14.216 0.463 14.537 C 0.784 14.858 1.251 15 1.801 15 L 7.199 15 C 8.27 15 9.216 14.608 9.973 13.852 L 13.852 9.973 C 14.608 9.216 15 8.27 15 7.199 L 15 1.801 C 15 1.251 14.858 0.784 14.537 0.463 C 14.216 0.142 13.749 0 13.199 0 L 7.801 0 z " />
+  </clipPath>
+  <linearGradient id="front3-v" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffffff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#d1d1d1;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <g>
+    <path d="M5.24 1.36 Q6.30 0.30 7.80 0.30 L13.20 0.30 Q14.70 0.30 14.70 1.80 L14.70 7.20 Q14.70 8.70 13.64 9.76 L9.76 13.64 Q8.70 14.70 7.20 14.70 L1.80 14.70 Q0.30 14.70 0.30 13.20 L0.30 7.80 Q0.30 6.30 1.36 5.24 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+   </g>
+   <g>
+    <rect x="2" y="3" width="9" height="9" style="fill:#000000" />
+   </g>
+  </g>
+  <g>
+   <g>
+    <rect x="8.3" y="8.3" width="6.4" height="6.4" rx="1" style="fill:#000000;stroke:#000000;stroke-width:0.6" />
+   </g>
+  </g>
+ </g>
+ <g id="back">
+  <g id="back2-shapes">
+   <path d="M5.24 1.36 Q6.30 0.30 7.80 0.30 L13.20 0.30 Q14.70 0.30 14.70 1.80 L14.70 7.20 Q14.70 8.70 13.64 9.76 L9.76 13.64 Q8.70 14.70 7.20 14.70 L1.80 14.70 Q0.30 14.70 0.30 13.20 L0.30 7.80 Q0.30 6.30 1.36 5.24 z" style="fill:url(#back2-j);stroke:#800040;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back2-tile">
+   <rect x="2" y="3" width="9" height="9" style="fill:url(#back2-t)" />
+   <rect x="3" y="9" width="4" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+ <g id="front-inner" clip-path="url(#front-on)">
+  <path d="M 9.301 8 C 8.586 8 8 8.586 8 9.301 L 8 13.699 C 8 14.414 8.586 15 9.301 15 L 13.699 15 C 14.414 15 15 14.414 15 13.699 L 15 9.301 C 15 8.586 14.414 8 13.699 8 L 9.301 8 z " transform="translate(-0.5,0.4)" style="opacity:0.5;filter:url(#front-lift)" />
+ </g>
+ <g id="front">
+  <g id="front3-waves">
+   <rect x="8.3" y="8.3" width="6.4" height="6.4" rx="1" style="fill:url(#front3-v);stroke:#4d4d4d;stroke-width:0.6" />
+   <rect x="9" y="9" width="3" height="1" style="fill:#000000" />
+   <rect x="12" y="10" width="1" height="1" style="fill:#000000" />
+   <rect x="9" y="11" width="2" height="1" style="fill:#000000" />
+   <rect x="13" y="11" width="1" height="1" style="fill:#000000" />
+   <rect x="11" y="12" width="1" height="1" style="fill:#000000" />
+   <rect x="13" y="12" width="1" height="1" style="fill:#000000" />
+   <rect x="9" y="13" width="1" height="1" style="fill:#000000" />
+   <rect x="11" y="13" width="1" height="1" style="fill:#000000" />
+   <rect x="13" y="13" width="1" height="1" style="fill:#000000" />
+  </g>
+ </g>
+</svg>

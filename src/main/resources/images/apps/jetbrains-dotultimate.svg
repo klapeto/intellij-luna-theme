@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/jetbrains-dotultimate.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back6-t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-s0" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#ffb3f8;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ff45ed;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#cc2ebd;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-s1" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#d98cff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#ad1df5;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#7a0db3;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back6-s2" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#b8adff;stop-opacity:1" />
+   <stop offset="0.4" style="stop-color:#6b57ff;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#4433cc;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <rect x="5.92" y="0.30" width="8.78" height="8.78" rx="1.00" style="fill:#000000;stroke:#000000;stroke-width:0.6" />
+   <rect x="3.11" y="3.11" width="8.78" height="8.78" rx="1.00" style="fill:#000000;stroke:#000000;stroke-width:0.6" />
+   <rect x="0.30" y="5.92" width="8.78" height="8.78" rx="1.00" style="fill:#000000;stroke:#000000;stroke-width:0.6" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back6-squares">
+   <rect x="5.92" y="0.30" width="8.78" height="8.78" rx="1.00" style="fill:url(#back6-s0);stroke:#800073;stroke-width:0.6" />
+   <rect x="3.11" y="3.11" width="8.78" height="8.78" rx="1.00" style="fill:url(#back6-s1);stroke:#4d0080;stroke-width:0.6" />
+   <rect x="0.30" y="5.92" width="8.78" height="8.78" rx="1.00" style="fill:url(#back6-s2);stroke:#291a99;stroke-width:0.6" />
+   <rect x="3" y="6" width="6" height="6" style="fill:url(#back6-t)" />
+   <rect x="4" y="10" width="3" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>

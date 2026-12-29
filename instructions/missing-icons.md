@@ -21,12 +21,12 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D117 to D119**, done: new pictures for installed plugins | 98 | 98 | 122 |
 | **A13 and A14**, done: only mappings for installed plugins | 0 | 0 | 89 |
 | **D120**, done: window buttons, check boxes and other controls, without the paths for dark and New UI themes | 62 | 62 | 133 |
-| **D121 to D130**, D121 done: logos | 424 | 424 | 618 |
+| **D121 to D130**, D121 and D122 done: logos | 424 | 424 | 618 |
 | **D131 and D132**: analysis rings, promotion and single icons | 74 | 74 | 82 |
 | **D133 to D156**: GitHub Actions, internal tools and Godot node types | 1014 | 1014 | 1038 |
 | **A15 to A21**, done: only mappings for all of these and for the 12 to 24 px variants | 0 | 0 | 302 |
 
-Already done: 1898 icons for 9199 IDE paths. The number of D designs is an upper limit: many
+Already done: 1908 icons for 9240 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -215,7 +215,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | A14 (done) | Same name, to be checked (1 of 1) | 0 | 27 |
 | D120 | Window buttons, check boxes and other controls | 62 | 133 |
 | D121 (done) | Logos of IDEs and JetBrains products (1 of 2) | 38 | 53 |
-| D122 | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
+| D122 (done) | Logos of IDEs and JetBrains products (2 of 2) | 38 | 41 |
 | D123 | Logos of tools, languages and services (1 of 8) | 41 | 59 |
 | D124 | Logos of tools, languages and services (2 of 8) | 42 | 75 |
 | D125 | Logos of tools, languages and services (3 of 8) | 41 | 76 |
@@ -5129,44 +5129,44 @@ this theme never asks for; their `intellij` twins are mapped.
 
 ## D122: Logos of IDEs and JetBrains products (2 of 2)
 
-- [ ] `/ideIcons/CL_24.svg` (24×24)
-- [ ] `/ideIcons/DG_20.svg` (20×20)
-- [ ] `/ideIcons/DG_24.svg` (24×24)
-- [ ] `/ideIcons/DS_20.svg` (20×20)
-- [ ] `/ideIcons/DS_24.svg` (24×24)
-- [ ] `/ideIcons/GO_24.svg` (24×24)
-- [ ] `/ideIcons/IC_20.svg` (20×20)
-- [ ] `/ideIcons/IC_24.svg` (24×24)
-- [ ] `/ideIcons/IU_20.svg` (20×20)
-- [ ] `/ideIcons/IU_24.svg` (24×24)
-- [ ] `/ideIcons/MPS_20.svg` (20×20)
-- [ ] `/ideIcons/MPS_24.svg` (24×24)
-- [ ] `/ideIcons/PC_20.svg` (20×20)
-- [ ] `/ideIcons/PC_24.svg` (24×24)
-- [ ] `/ideIcons/PS_20.svg` (20×20)
-- [ ] `/ideIcons/PS_24.svg` (24×24)
-- [ ] `/ideIcons/PY_20.svg` (20×20)
-- [ ] `/ideIcons/PY_24.svg` (24×24)
-- [ ] `/ideIcons/RD_20.svg` (20×20)
-- [ ] `/ideIcons/RD_24.svg` (24×24)
-- [ ] `/ideIcons/RM_20.svg` (20×20)
-- [ ] `/ideIcons/RM_24.svg` (24×24)
-- [ ] `/ideIcons/RR_20.svg` (20×20)
-- [ ] `/ideIcons/RR_24.svg` (24×24)
-- [ ] `/ideIcons/Writerside_20.svg` (20×20)
-- [ ] `/ideIcons/Writerside_24.svg` (24×24)
-- [ ] `/ideIcons/WS_20.svg` (20×20)
-- [ ] `/ideIcons/WS_24.svg` (24×24)
-- [ ] `/JetBrainsClient_16.svg`
-- [ ] `/JetBrainsClient_16_EAP.svg`
-- [ ] `/rider/general/dotUltimate.svg`; also: `/rider/expui/general/dotUltimate.svg`, `/rider/expui/general/dotUltimate@20x20.svg`
-- [ ] `/rider/rider_16.svg`; same name: `/icons/products/rider.svg`
-- [ ] `/rider/rider_16_EAP.svg`
-- [ ] `/visualStudio/VisualStudio_24.svg` (24×24)
-- [ ] `/vscode/VSCode_20.svg` (20×20)
-- [ ] `/vscode/VSCode_24.svg` (24×24)
-- [ ] `/windsurf/Windsurf_20.svg` (20×20)
-- [ ] `/windsurf/Windsurf_24.svg` (24×24)
+- [x] `/ideIcons/CL_24.svg` (24×24)
+- [x] `/ideIcons/DG_20.svg` (20×20)
+- [x] `/ideIcons/DG_24.svg` (24×24)
+- [x] `/ideIcons/DS_20.svg` (20×20)
+- [x] `/ideIcons/DS_24.svg` (24×24)
+- [x] `/ideIcons/GO_24.svg` (24×24)
+- [x] `/ideIcons/IC_20.svg` (20×20)
+- [x] `/ideIcons/IC_24.svg` (24×24)
+- [x] `/ideIcons/IU_20.svg` (20×20)
+- [x] `/ideIcons/IU_24.svg` (24×24)
+- [x] `/ideIcons/MPS_20.svg` (20×20)
+- [x] `/ideIcons/MPS_24.svg` (24×24)
+- [x] `/ideIcons/PC_20.svg` (20×20)
+- [x] `/ideIcons/PC_24.svg` (24×24)
+- [x] `/ideIcons/PS_20.svg` (20×20)
+- [x] `/ideIcons/PS_24.svg` (24×24)
+- [x] `/ideIcons/PY_20.svg` (20×20)
+- [x] `/ideIcons/PY_24.svg` (24×24)
+- [x] `/ideIcons/RD_20.svg` (20×20)
+- [x] `/ideIcons/RD_24.svg` (24×24)
+- [x] `/ideIcons/RM_20.svg` (20×20)
+- [x] `/ideIcons/RM_24.svg` (24×24)
+- [x] `/ideIcons/RR_20.svg` (20×20)
+- [x] `/ideIcons/RR_24.svg` (24×24)
+- [x] `/ideIcons/Writerside_20.svg` (20×20)
+- [x] `/ideIcons/Writerside_24.svg` (24×24)
+- [x] `/ideIcons/WS_20.svg` (20×20)
+- [x] `/ideIcons/WS_24.svg` (24×24)
+- [x] `/JetBrainsClient_16.svg`
+- [x] `/JetBrainsClient_16_EAP.svg`
+- [x] `/rider/general/dotUltimate.svg`; also: `/rider/expui/general/dotUltimate.svg`, `/rider/expui/general/dotUltimate@20x20.svg`
+- [x] `/rider/rider_16.svg`; same name: `/icons/products/rider.svg`
+- [x] `/rider/rider_16_EAP.svg`
+- [x] `/visualStudio/VisualStudio_24.svg` (24×24)
+- [x] `/vscode/VSCode_20.svg` (20×20)
+- [x] `/vscode/VSCode_24.svg` (24×24)
+- [x] `/windsurf/Windsurf_20.svg` (20×20)
+- [x] `/windsurf/Windsurf_24.svg` (24×24)
 
 ## D123: Logos of tools, languages and services (1 of 8)
 

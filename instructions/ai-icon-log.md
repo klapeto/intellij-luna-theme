@@ -285,6 +285,41 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D122, logos of IDEs and JetBrains products (2 of 2): 9 icons, 41 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D122", a batch
+- **New designs, 9, all in `apps/`:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `intellij-idea-ce`, `jetbrains-client`, `jetbrains-client-eap`, `jetbrains-dotultimate`, `jetbrains-mps`, `pycharm-ce`, `visual-studio-code`, `windsurf`, `writerside`.
+- **From this repository:** `apps/visual-studio` and the logos of D121.
+- **Based on:** each SVG names its source.
+- **Shadows:** the blurred internal one under the remote sign of JetBrains Client, to the lower left. Under its "EAP" badge there is none at 16 px, because the badge is as wide as the logo.
+- **Choices:** the community editions of IntelliJ IDEA and PyCharm (`IC_`, `PC_`) have a logo of their own, `-ce`. The IDE's JetBrains Client shows the letters of the IDE it comes with; this theme serves all IDEs, so it is the JetBrains logo with the same remote sign. Visual Studio is the older logo the sister has.
+- **Mapped:**
+  - `apps/clion`: `/ideIcons/CL_24.svg`
+  - `apps/datagrip`: `/ideIcons/DG_20.svg`, `/ideIcons/DG_24.svg`
+  - `apps/dataspell`: `/ideIcons/DS_20.svg`, `/ideIcons/DS_24.svg`
+  - `apps/goland`: `/ideIcons/GO_24.svg`
+  - `apps/intellij-idea`: `/ideIcons/IU_20.svg`, `/ideIcons/IU_24.svg`
+  - `apps/intellij-idea-ce`: `/ideIcons/IC_20.svg`, `/ideIcons/IC_24.svg`
+  - `apps/jetbrains-client`: `/JetBrainsClient_16.svg`
+  - `apps/jetbrains-client-eap`: `/JetBrainsClient_16_EAP.svg`
+  - `apps/jetbrains-dotultimate`: `/rider/general/dotUltimate.svg`, `/rider/expui/general/dotUltimate.svg`, `/rider/expui/general/dotUltimate@20x20.svg`
+  - `apps/jetbrains-mps`: `/ideIcons/MPS_20.svg`, `/ideIcons/MPS_24.svg`
+  - `apps/phpstorm`: `/ideIcons/PS_20.svg`, `/ideIcons/PS_24.svg`
+  - `apps/pycharm`: `/ideIcons/PY_20.svg`, `/ideIcons/PY_24.svg`
+  - `apps/pycharm-ce`: `/ideIcons/PC_20.svg`, `/ideIcons/PC_24.svg`
+  - `apps/rider`: `/ideIcons/RD_20.svg`, `/ideIcons/RD_24.svg`, `/rider/rider_16.svg`, `/icons/products/rider.svg`
+  - `apps/rider-eap`: `/rider/rider_16_EAP.svg`
+  - `apps/rubymine`: `/ideIcons/RM_20.svg`, `/ideIcons/RM_24.svg`
+  - `apps/rustrover`: `/ideIcons/RR_20.svg`, `/ideIcons/RR_24.svg`
+  - `apps/visual-studio`: `/visualStudio/VisualStudio_24.svg`
+  - `apps/visual-studio-code`: `/vscode/VSCode_20.svg`, `/vscode/VSCode_24.svg`
+  - `apps/webstorm`: `/ideIcons/WS_20.svg`, `/ideIcons/WS_24.svg`
+  - `apps/windsurf`: `/windsurf/Windsurf_20.svg`, `/windsurf/Windsurf_24.svg`
+  - `apps/writerside`: `/ideIcons/Writerside_20.svg`, `/ideIcons/Writerside_24.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running IDE.
+- **Open issues:** none.
+
 ### 2026-12-29 — D121, logos of IDEs and JetBrains products (1 of 2): 33 icons, 53 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)

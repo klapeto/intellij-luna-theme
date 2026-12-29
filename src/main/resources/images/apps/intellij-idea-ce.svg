@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" version="1.1">
+<!-- Source: KDE-plasma-luna icons-svg/apps/intellij-idea-ce.16.svg -->
+<!-- AI: created by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+<!-- AI: modified by Claude Code (Claude Opus 5.6 / claude-opus-5-6) on 2026-12-29; see instructions/ai-icon-log.md -->
+ <defs>
+  <filter id="back-blur" x="-0.1470" y="-0.1470" width="1.2940" height="1.2940">
+   <feGaussianBlur stdDeviation="0.9187" />
+  </filter>
+  <linearGradient id="back1-j" x1="0" y1="1" x2="1" y2="0">
+   <stop offset="0" style="stop-color:#0052cc;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a8cff;stop-opacity:1" />
+   <stop offset="0.6" style="stop-color:#4d79ff;stop-opacity:1" />
+   <stop offset="0.78" style="stop-color:#d9368a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#ff2459;stop-opacity:1" />
+  </linearGradient>
+  <linearGradient id="back1-t" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" style="stop-color:#737373;stop-opacity:1" />
+   <stop offset="0.35" style="stop-color:#1a1a1a;stop-opacity:1" />
+   <stop offset="1" style="stop-color:#000000;stop-opacity:1" />
+  </linearGradient>
+ </defs>
+ <g id="back-shadow" transform="translate(0.5,0.5)" style="opacity:0.75;filter:url(#back-blur)">
+  <g>
+   <path d="M5.42 1.18 Q6.30 0.30 7.55 0.30 L13.45 0.30 Q14.70 0.30 14.70 1.55 L14.70 7.45 Q14.70 8.70 13.82 9.58 L9.58 13.82 Q8.70 14.70 7.45 14.70 L1.55 14.70 Q0.30 14.70 0.30 13.45 L0.30 7.55 Q0.30 6.30 1.18 5.42 z" style="fill:#000000;stroke:#000000;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g>
+   <rect x="2" y="2" width="11" height="11" style="fill:#000000" />
+  </g>
+ </g>
+ <g id="back">
+  <g id="back1-shapes">
+   <path d="M5.42 1.18 Q6.30 0.30 7.55 0.30 L13.45 0.30 Q14.70 0.30 14.70 1.55 L14.70 7.45 Q14.70 8.70 13.82 9.58 L9.58 13.82 Q8.70 14.70 7.45 14.70 L1.55 14.70 Q0.30 14.70 0.30 13.45 L0.30 7.55 Q0.30 6.30 1.18 5.42 z" style="fill:url(#back1-j);stroke:#003380;stroke-width:0.6;stroke-linejoin:round;stroke-linecap:round" />
+  </g>
+  <g id="back1-tile">
+   <rect x="2" y="2" width="11" height="11" style="fill:url(#back1-t)" />
+   <rect x="3" y="4" width="3" height="1" style="fill:#ffffff" />
+   <rect x="4" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="4" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="8" width="3" height="1" style="fill:#ffffff" />
+   <rect x="8" y="4" width="2" height="1" style="fill:#ffffff" />
+   <rect x="9" y="5" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="6" width="1" height="1" style="fill:#ffffff" />
+   <rect x="7" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="9" y="7" width="1" height="1" style="fill:#ffffff" />
+   <rect x="8" y="8" width="1" height="1" style="fill:#ffffff" />
+   <rect x="3" y="10" width="4" height="1" style="fill:#ffffff" />
+  </g>
+ </g>
+</svg>
