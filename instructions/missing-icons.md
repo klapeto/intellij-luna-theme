@@ -16,7 +16,7 @@ IDEs compared: JetBrains Rider 2026.3.2, CLion 2026.3.2, Android Studio 2026.2.3
 | **D99 to D116**: the same, for Android Studio | 585 | 585 | 693 |
 | **A10 to A12**, done: only mappings for Android Studio | 0 | 0 | 182 |
 
-Already done: 1743 icons for 8471 IDE paths. The number of D designs is an upper limit: many
+Already done: 1750 icons for 8501 IDE paths. The number of D designs is an upper limit: many
 lines can share a picture with another line, with an existing icon or with one of the sister's.
 
 ## How to use it
@@ -250,7 +250,7 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 | D110 (done) | Android Studio: profiler, inspectors, logs and tests (1 of 2) | 40 | 40 |
 | D111 (done) | Android Studio: profiler, inspectors, logs and tests (2 of 2) | 41 | 42 |
 | D112 (done) | Android Studio: Gemini (1 of 2) | 28 | 31 |
-| D113 | Android Studio: Gemini (2 of 2) | 28 | 30 |
+| D113 (done) | Android Studio: Gemini (2 of 2) | 28 | 30 |
 | D114 | Android Studio: other icons | 18 | 20 |
 | D115 | Go, Rust, Kotlin, Groovy and other languages | 4 | 4 |
 | D116 | Android Studio: from A10 to A12 | 9 | 12 |
@@ -4613,34 +4613,34 @@ IDEs, for example those of Android Studio or older versions; they do no harm.
 
 ## D113: Android Studio: Gemini (2 of 2)
 
-- [ ] `/icons/planning/editor/task-list-item-unchecked.svg`
-- [ ] `/icons/project-context-disabled.svg`
-- [ ] `/icons/quota_exhausted.svg` (24×24)
-- [ ] `/icons/quota_info.svg` (24×24)
-- [ ] `/icons/quota_warn.svg` (24×24)
-- [ ] `/icons/recent-files-context.svg`
-- [ ] `/icons/resolve-conflicts.svg`
-- [ ] `/icons/rules-context.svg`
-- [ ] `/icons/security-large.svg` (24×24)
-- [ ] `/icons/send-prompt.svg`
-- [ ] `/icons/show-recent-chats.svg`
-- [ ] `/icons/slash-action.svg`
-- [ ] `/icons/status-bar-active.svg`
-- [ ] `/icons/status-bar-gca-active.svg`
-- [ ] `/icons/status-bar-gca-ignored.svg`
-- [ ] `/icons/status-bar-gca-inactive.svg`
-- [ ] `/icons/status-bar-gca-offline.svg`
-- [ ] `/icons/status-bar-inactive.svg`
-- [ ] `/icons/status-bar-offline.svg`
-- [ ] `/icons/stop-query.svg`
-- [ ] `/icons/transform-doc.svg`
-- [ ] `/icons/transform-fix.svg`
-- [ ] `/icons/transform-simplify.svg`
-- [ ] `/icons/visibility.svg` (20×20); same name: `/icons/sml/visibility.svg`
-- [ ] `/icons/visibility_off.svg` (20×20); same name: `/icons/sml/visibility_off.svg`
-- [ ] `/icons/whitespace.svg`
-- [ ] `/studio/icons/assistant/app-links/missing-links.svg`
-- [ ] `/studio/icons/studio-bot/ask.svg`
+- [x] `/icons/planning/editor/task-list-item-unchecked.svg`
+- [x] `/icons/project-context-disabled.svg`
+- [x] `/icons/quota_exhausted.svg` (24×24)
+- [x] `/icons/quota_info.svg` (24×24)
+- [x] `/icons/quota_warn.svg` (24×24)
+- [x] `/icons/recent-files-context.svg`
+- [x] `/icons/resolve-conflicts.svg`
+- [x] `/icons/rules-context.svg`
+- [x] `/icons/security-large.svg` (24×24)
+- [x] `/icons/send-prompt.svg`
+- [x] `/icons/show-recent-chats.svg`
+- [x] `/icons/slash-action.svg`
+- [x] `/icons/status-bar-active.svg`
+- [x] `/icons/status-bar-gca-active.svg`
+- [x] `/icons/status-bar-gca-ignored.svg`
+- [x] `/icons/status-bar-gca-inactive.svg`
+- [x] `/icons/status-bar-gca-offline.svg`
+- [x] `/icons/status-bar-inactive.svg`
+- [x] `/icons/status-bar-offline.svg`
+- [x] `/icons/stop-query.svg`
+- [x] `/icons/transform-doc.svg`
+- [x] `/icons/transform-fix.svg`
+- [x] `/icons/transform-simplify.svg`
+- [x] `/icons/visibility.svg` (20×20); same name: `/icons/sml/visibility.svg`
+- [x] `/icons/visibility_off.svg` (20×20); same name: `/icons/sml/visibility_off.svg`
+- [x] `/icons/whitespace.svg`
+- [x] `/studio/icons/assistant/app-links/missing-links.svg`
+- [x] `/studio/icons/studio-bot/ask.svg`
 
 ## D114: Android Studio: other icons
 

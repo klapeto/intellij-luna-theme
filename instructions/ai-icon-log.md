@@ -31,6 +31,45 @@ than deleting a line.
 
 <!-- New entries go directly below this line, newest first. -->
 
+### 2026-12-29 — D113, Android Studio Gemini 2 of 2: 7 icons, 30 mappings — new, mapping
+
+- **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
+- **Requested by / request:** maintainer (klapeto): "do D113"
+- **New designs, 7:** made in KDE-plasma-luna first, see its log of the same day, then brought here from their `.16.svg`: `objects/wand-cancel`, `objects/wand-error`, `actions/vcs/merge-wand`, `actions/code/completion-off`, `actions/text/pilcrow`, `network/globe-cancel`, `mime/document-clock`.
+- **Based on:** each SVG names its source.
+- **Shadows:** no outer shadow under `pilcrow` (a letter) and `merge-wand` (nodes, like the other merge icons). Internal shadow to the lower left under the objects in front: blurred, and the squared page gradient on the page of `document-clock`.
+- **Choices:** the wand stands for AI, as in D112; the quota is a level that runs empty: full and blue, low and yellow, empty and red.
+- **Mapped:**
+  - `actions/code/completion`: `/icons/status-bar-active.svg`
+  - `actions/code/completion-error`: `/icons/status-bar-offline.svg`
+  - `actions/code/completion-off`: `/icons/status-bar-inactive.svg`
+  - `actions/comment/comment-wand`: `/studio/icons/studio-bot/ask.svg`
+  - `actions/im/chat`: `/icons/show-recent-chats.svg`
+  - `actions/layout/checkbox-empty`: `/icons/planning/editor/task-list-item-unchecked.svg`
+  - `actions/mail/mail-send`: `/icons/send-prompt.svg`
+  - `actions/player/stop`: `/icons/stop-query.svg`
+  - `actions/symbols/eye`: `/icons/visibility.svg`, `/icons/sml/visibility.svg`
+  - `actions/text/pilcrow`: `/icons/whitespace.svg`
+  - `actions/vcs/merge-wand`: `/icons/resolve-conflicts.svg`
+  - `actions/view/view-hidden`: `/icons/visibility_off.svg`, `/icons/sml/visibility_off.svg`
+  - `apps/console`: `/icons/slash-action.svg`
+  - `mime/document`: `/icons/transform-doc.svg`
+  - `mime/document-clock`: `/icons/recent-files-context.svg`
+  - `mime/list-file`: `/icons/rules-context.svg`
+  - `network/globe-cancel`: `/studio/icons/assistant/app-links/missing-links.svg`
+  - `objects/tools`: `/icons/transform-fix.svg`
+  - `objects/wand`: `/icons/status-bar-gca-active.svg`, `/icons/transform-simplify.svg`
+  - `objects/wand-cancel`: `/icons/status-bar-gca-ignored.svg`
+  - `objects/wand-error`: `/icons/status-bar-gca-offline.svg`
+  - `objects/wand-off`: `/icons/status-bar-gca-inactive.svg`
+  - `places/folder-grey`: `/icons/project-context-disabled.svg`
+  - `status/level/level-empty-red`: `/icons/quota_exhausted.svg`
+  - `status/level/level-full-blue`: `/icons/quota_info.svg`
+  - `status/level/level-low-yellow`: `/icons/quota_warn.svg`
+  - `status/security/shield`: `/icons/security-large.svg`
+- **Verification:** the sister's `check-icon.py`: 0 errors for the new designs; all compared side by side with the sister's drawing at 16 px; drawn with the SVG engine of the installed Rider; no soft light in any image; every mapping has its image and no earlier mapping changed. Not tried in a running Android Studio.
+- **Open issues:** 6 of the IDE's icons are 20 or 24 px, these are 16×16.
+
 ### 2026-12-29 — D112, Android Studio Gemini 1 of 2: 7 icons, 31 mappings — new, mapping
 
 - **Agent:** Claude Code / Claude Opus 5.6 (claude-opus-5-6)
